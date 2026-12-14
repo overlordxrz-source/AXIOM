@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 — 2026-12-14
+- PI input recorded: Hutter 2002 qualified (restricted asymptotic optimality); H1-R3 compositional representation
+  proposed (untested).
+- E002 (learned blind route selection, H1-R2): `axiom/selection/` (features, regression tree), harness, pilot,
+  post-pilot amendments, confirmatory run, report, REVIEW_002 (established with caveats), corrections on the record.
+- E003 (partial translation under controlled corruption) preregistered: `research/preregistrations/E003.md`.
+
 ## 0.1.0 — 2026-12-14
 - AXIOM-001: `RESEARCH_CHARTER.md`, `HYPOTHESES.md`, `research/foundations/dependency_graph.md`,
   `research/counterexamples/audit_001.md`, `research/literature/prior_art_matrix.md`, evidence ledgers.
