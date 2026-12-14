@@ -499,7 +499,17 @@
     "pilot on e003-pilot seeds; only tightening amendments",
     "CryptoMiniSat installed locally for free (Homebrew 5.18.1) or X1/X2 dropped and reported"
    ],
-   "status": "PREREGISTERED, not run"
+   "status": "PREREGISTERED, not run",
+   "amendments": [
+    {
+     "date": "2026-12-14",
+     "when": "before any E003 code or data",
+     "changes": [
+      "swap-in corruption replaced by cross-group swap (enumeration: 12/16 swap-in outcomes identical to flip, 4/16 distance-3 complements)",
+      "corruption levels deduplicated per V; held-out levels coinciding with a train level at the same V are removed from the held-out set"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -8,6 +8,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 2. `research/experiment_reports/E002.md` (learned route selection, the first test of H1-R2), then `E001.md`, `E001b.md`.
 3. `experiments/registry.json`: preregistrations, amendments, scoring, verdicts.
 4. `research/reviews/REVIEW_001.md`: the independent review of the above; acted on (see addenda in the reports).
+5. `research/reviews/REVIEW_002.md`: the independent review of E002 (established with caveats; acted on in the E002 addendum).
 
 ## 2. Status in ten lines
 
@@ -55,7 +56,8 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 - **A translation's value is relative to what the direct solver already exploits implicitly** (E001). Check
   that before choosing a positive control.
 - **Benefit is per instance, not per problem type** (E001b): parity UNSAT gives a huge saving; parity SAT has no
-  robust direction. *Hypothesis for E002:* a selector must predict hardness, not only recognise structure.
+  robust direction. *Measured in E002:* the selector recognises parity but cannot predict satisfiability, so it
+  pays on SAT parity (1.47× direct). Predicting hardness remains unsolved.
 - **Exact recognition is brittle**: one deleted clause makes the parity route refuse (E001b broken twins).
 - Parse cost dominates op counts and is identical across routes. Report the ex-parse ratio as well.
 - The blind walk must share parsing (arm A3s); arm A3 re-parses per route and roughly doubles the cost.
