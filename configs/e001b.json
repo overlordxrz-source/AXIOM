@@ -1,0 +1,14 @@
+{
+  "experiment": "E001b",
+  "universe_tag": "axiom-u0.1.0",
+  "budget_ops": 5000000,
+  "timing_repeats": 3,
+  "per_cell": 24,
+  "bootstrap_reps": 2000,
+  "blind_library": ["csp.2sat_scc", "csp.xor_gauss", "graph.hops_sat", "csp.direct", "graph.direct"],
+  "strata": [
+    {"name": "tseitin_odd", "parity": "odd", "broken": false, "sizes": [4, 6, 8, 10, 14, 18, 22, 26, 30, 34, 40]},
+    {"name": "tseitin_even", "parity": "even", "broken": false, "sizes": [4, 6, 8, 10, 14, 18, 22, 26, 30, 34, 40]},
+    {"name": "tseitin_broken", "parity": "odd", "broken": true, "sizes": [4, 6, 8, 10, 14, 18, 22, 26, 30, 34, 40]}
+  ]
+}

@@ -183,6 +183,35 @@ def brute_force_sat(n, clauses) -> bool:
     return False
 
 
+def _check_xor_certificate(r: Rendering, xc) -> "Verdict | None":
+    """UNSAT certificate: XOR equations over surface variables (s_i = 'takes its first listed value' / 'is true').
+    Each equation must be implied by the canonical clauses (its full 2^(d-1)-clause group is present, after
+    translating s_i = x_i ⊕ flip_i), and the equations must sum to 0 = 1. Returns None if the certificate is invalid
+    (the caller then checks the UNSAT claim independently)."""
+    sm = r.surface_map
+    cset = {tuple(sorted(c)) for c in r.canonical.structure["clauses"]}
+    acc: dict[int, int] = {}
+    total_rhs = 0
+    for names, rhs in xc:
+        try:
+            vs = [sm["names"].index(x) + 1 for x in names]
+        except ValueError:
+            return None
+        crhs = (rhs + sum(int(sm["flip"][v - 1]) for v in vs)) % 2
+        d = len(vs)
+        for mask in range(1 << d):
+            if bin(mask).count("1") % 2 != crhs:
+                clause = tuple(sorted((-v if (mask >> i) & 1 else v) for i, v in enumerate(vs)))
+                if clause not in cset:
+                    return None
+        for v in vs:
+            acc[v] = acc.get(v, 0) ^ 1
+        total_rhs ^= crhs
+    if any(acc.values()) or total_rhs != 1:
+        return None
+    return Verdict(True, "certified", "valid GF(2) certificate")
+
+
 def verify_sat(r: Rendering, answer: dict, naive_budget: int = 200_000) -> Verdict:
     n, clauses = r.canonical.structure["n"], r.canonical.structure["clauses"]
     if answer.get("sat"):
@@ -195,6 +224,11 @@ def verify_sat(r: Rendering, answer: dict, naive_budget: int = 200_000) -> Verdi
             return Verdict(False, "certified", "assignment incomplete")
         ok = all(any(truth[abs(l)] == (l > 0) for l in c) for c in clauses)
         return Verdict(ok, "certified", "" if ok else "a clause is violated")
+    xc = answer.get("xor_certificate")
+    if xc is not None:
+        v = _check_xor_certificate(r, xc)
+        if v is not None:
+            return v
     cert = answer.get("certificate")
     if cert is not None:
         # cert = {"forward": [(name, value), ...], "backward": [...]}: implication paths x ->* ¬x ->* x

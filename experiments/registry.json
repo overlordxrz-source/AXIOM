@@ -81,6 +81,53 @@
      "pilot_observations": "no wrong answers from valid routes; sham wrong on 1/24; parse dominates op counts at all sizes"
     }
    ]
+  },
+  {
+   "id": "E001b",
+   "title": "Positive control: CNF -> GF(2) translation on Tseitin parity formulas",
+   "type": "exploratory (harness positive control, prerequisite for E002)",
+   "hypotheses": [
+    "H1-R1 (positive control)",
+    "H1-R2 (blind library arm)"
+   ],
+   "registered": "2026-12-14, after a runtime pilot on separate seeds (derive_seed('pilot-e001b',V,i), logic encoding, odd parity, V in 10..40, 3 each; DPLL ops grew ~4x per +4 vertices and hit the 5e6 budget at V=30-40; GF(2) route <= 3.1e3 ops)",
+   "rationale": "E001's 2-SAT control was mis-specified: unit propagation already exploits 2-CNF structure. Tseitin formulas on expanders are reported to need exponential-size resolution refutations (Urquhart 1987; primary source NOT fetched, secondary sources only), and DPLL/CDCL refutations are resolution refutations, so the direct route should blow up while Gaussian elimination is polynomial.",
+   "design": "Random connected cubic graph on V vertices, one variable per edge, XOR per vertex = charge; strata odd (UNSAT), even (SAT), broken (one clause deleted: not an XOR system). 24 instances per V, 3 rotating encodings. Arms A0 direct DPLL, A1 forced GF(2) route with charged refusal+fallback, A2 oracle (upper bound), A3 blind library walk, A3s shared-parse walk. Censored direct runs (budget) are lower bounds on A0, so ratios A1/A0 are upper bounds.",
+   "predictions": [
+    {
+     "id": "Q1",
+     "claim": "tseitin_odd: A1/A0 total-ops ratio < 1 with 95% CI excluding 1 at every V >= 10",
+     "probability": 0.95
+    },
+    {
+     "id": "Q2",
+     "claim": "tseitin_odd: geometric-mean A1/A0 strictly decreases with V over V >= 10 (until censoring flattens it); >= 50% of direct runs censored at V = 40",
+     "probability": 0.75
+    },
+    {
+     "id": "Q3",
+     "claim": "tseitin_even (SAT): A1/A0 < 1 with CI excluding 1 at every V >= 22",
+     "probability": 0.6
+    },
+    {
+     "id": "Q4",
+     "claim": "tseitin_broken: GF(2) route refuses 100% of instances; no verified wrong answer from any valid route in any stratum; every UNSAT answer of the GF(2) route is certified",
+     "probability": 0.97
+    },
+    {
+     "id": "Q5",
+     "claim": "blind arm A3s/A0 < 1 with CI excluding 1 on tseitin_odd at every V >= 10 (the library walk captures the saving despite paying for failed attempts)",
+     "probability": 0.9
+    }
+   ],
+   "success_criteria": "Positive control FIRES if Q1 holds and Q4 holds: the harness can detect a beneficial translation with all costs charged.",
+   "failure_criteria": "Does not fire if Q1 fails; harness invalid if any valid route gives a verified wrong answer or ops are non-deterministic.",
+   "config": "configs/e001b.json",
+   "seeds": "instance_seed(universe_tag, 'e001b', 'csp', stratum, V, i); render seed derive_seed(seed, 'render')",
+   "reproduce": ".venv/bin/python experiments/e001b_parity_control.py --config configs/e001b.json --out results/E001b",
+   "status": "registered",
+   "results": null,
+   "verdict": null
   }
  ]
 }

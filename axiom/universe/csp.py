@@ -39,3 +39,72 @@ def generate(dist: str, n: int, seed: int, alpha: float = 1.0, q3: float = 0.1) 
         clauses[0] = random_clause(rng, n, 3)  # guarantee the deceptive property
     return CanonicalInstance("csp", "sat", {"n": n, "clauses": clauses}, seed,
                              {"dist": dist, "n": n, "alpha": alpha, "q3": q3 if dist == "mixed" else None})
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Tseitin parity formulas (E001b positive control)
+
+def random_cubic_graph(rng: random.Random, V: int, max_tries: int = 1000) -> list[tuple[int, int]]:
+    """Simple random 3-regular graph on V (even) vertices by the configuration model with rejection."""
+    assert V % 2 == 0 and V >= 4
+    for _ in range(max_tries):
+        stubs = [v for v in range(V) for _ in range(3)]
+        rng.shuffle(stubs)
+        edges = [tuple(sorted((stubs[2 * i], stubs[2 * i + 1]))) for i in range(len(stubs) // 2)]
+        if all(a != b for a, b in edges) and len(set(edges)) == len(edges):
+            return edges
+    raise RuntimeError("could not sample a simple cubic graph")
+
+
+def _connected(V: int, edges) -> bool:
+    adj = {v: [] for v in range(V)}
+    for a, b in edges:
+        adj[a].append(b)
+        adj[b].append(a)
+    seen, stack = {0}, [0]
+    while stack:
+        for w in adj[stack.pop()]:
+            if w not in seen:
+                seen.add(w)
+                stack.append(w)
+    return len(seen) == V
+
+
+def xor_clauses(vars_: list[int], rhs: int) -> list[list[int]]:
+    """CNF of x_{v1} ⊕ ... ⊕ x_{vd} = rhs: one clause per forbidden assignment (2^(d-1) clauses of width d)."""
+    out = []
+    d = len(vars_)
+    for mask in range(1 << d):
+        if bin(mask).count("1") % 2 != rhs:  # assignment with wrong parity is forbidden
+            # clause is false exactly at this assignment: literal x if bit=0, ¬x if bit=1
+            out.append([(-v if (mask >> i) & 1 else v) for i, v in enumerate(vars_)])
+    return out
+
+
+def generate_tseitin(V: int, seed: int, parity: str, broken: bool = False) -> CanonicalInstance:
+    """Tseitin formula on a random connected cubic graph: one variable per edge; at each vertex the XOR of its
+    incident edge variables equals the vertex charge. Unsatisfiable iff the total charge is odd (graph connected).
+    ``broken``: delete one clause of one vertex's XOR group, so the input is no longer a system of XORs
+    (deceptive twin: same look, the parity route must refuse)."""
+    assert parity in ("odd", "even")
+    rng = random.Random(seed)
+    while True:
+        edges = random_cubic_graph(rng, V)
+        if _connected(V, edges):
+            break
+    charge = [rng.randint(0, 1) for _ in range(V)]
+    if (sum(charge) % 2 == 1) != (parity == "odd"):
+        charge[0] ^= 1
+    inc = {v: [] for v in range(V)}
+    for j, (a, b) in enumerate(edges):
+        inc[a].append(j + 1)
+        inc[b].append(j + 1)
+    clauses = []
+    for v in range(V):
+        clauses.extend(xor_clauses(inc[v], charge[v]))
+    if broken:
+        del clauses[rng.randrange(len(clauses))]
+    rng.shuffle(clauses)
+    kind = "tseitin_broken" if broken else f"tseitin_{parity}"
+    return CanonicalInstance("csp", "sat", {"n": len(edges), "clauses": clauses}, seed,
+                             {"dist": kind, "V": V, "parity": parity, "broken": broken})

@@ -212,3 +212,41 @@ ROUTES = {
     "graph.hops_sat": graph_hops_sat,
     "graph.sum_for_bottleneck": graph_sum_for_bottleneck,
 }
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Parity route (E001b): CNF -> XOR system -> Gaussian elimination over GF(2)
+
+def csp_xor_gauss(text: str, led: Ledger) -> dict:
+    from ..solvers.gf2 import NotXor, gauss, recover_xors
+
+    sc = _parse_csp(text, led)
+    codes = _codes(sc, led)
+    n = len(sc.names)
+    with led.stage("recognise"):
+        try:
+            eqs = recover_xors(n, codes, led)
+        except NotXor as e:
+            raise NotApplicable(str(e))
+    with led.stage("solve"):
+        sat, res = gauss(n, eqs, led)
+    if sat:
+        ans = _sat_answer(sc, res, led)
+        ans["self_check"] = "pass" if _selfcheck_model(sc, res, led) else "FAIL"
+        return ans
+    with led.stage("decode"):
+        cert = [eqs[k] for k in res]
+        led.tick(sum(len(vs) for vs, _ in cert))
+        surface = [[[sc.names[v] for v in vs], r] for vs, r in cert]
+    with led.stage("verify"):  # the certificate equations must sum to 0 = 1
+        acc, rr = 0, 0
+        for vs, r in cert:
+            led.tick(len(vs))
+            for v in vs:
+                acc ^= 1 << v
+            rr ^= r
+        passed = acc == 0 and rr == 1
+    return {"sat": False, "xor_certificate": surface, "self_check": "pass" if passed else "FAIL"}
+
+
+ROUTES["csp.xor_gauss"] = csp_xor_gauss
