@@ -104,6 +104,10 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
    equivalence test and a planted promotion bug that must fail it. *Gate:* no timing before that test passes; pilot
    on e003-pilot seeds; `brew install cryptominisat` (free, MIT) when E003 runs. *Kill:* FALSIFIED WITHIN SCOPE if no
    partial/hybrid route beats min(direct, complete translation with fallback) at any corruption level ≥ 1.
+4a. **Observations O1–O3** (`research/observations/OBSERVATIONS_001.md`, PI 2026-12-14): meta-reasoning cost
+   (the selector is subject to C_total: budgets, probes, early termination, deliberation vs experimentation);
+   polarity-balance signature (precision/recall, corruption, balanced-decoy false analogies, signature vs invariant);
+   library diversity after E003. Not experiments until preregistered; E003's evaluation unchanged.
 4b. **E002b (optional, before or after E003).** Cheap selector: sampled/early-exit features, single cost-sensitive
    classifier, new seeds, its own preregistration. Tests whether E002's negative learned-vs-static result is about the
    selector's cost or intrinsic to the library.
