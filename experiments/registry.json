@@ -175,9 +175,44 @@
    "config": "configs/e001b.json",
    "seeds": "instance_seed(universe_tag, 'e001b', 'csp', stratum, V, i); render seed derive_seed(seed, 'render')",
    "reproduce": ".venv/bin/python experiments/e001b_parity_control.py --config configs/e001b.json --out results/E001b",
-   "status": "registered",
-   "results": null,
-   "verdict": null
+   "status": "completed",
+   "results": {
+    "location": "results/E001b/ (raw.jsonl, summary.json, tables.md, meta.json; commit b0feb3a, clean tree)",
+    "correctness": "0 verified-wrong answers; GF(2) route: 528 answers all certified (264 UNSAT with GF(2) certificates), 264 refusals (exactly the broken twins); direct DPLL: 600 certified + 134 cross-checked correct, 58 budget-censored (all tseitin_odd V>=30)",
+    "scoring": [
+     {
+      "id": "Q1",
+      "outcome": "HIT",
+      "evidence": "tseitin_odd A1/A0 < 1 with CI excluding 1 at every V, including V=4 (0.79 [0.76,0.81]); V=10 0.285, V=18 0.031, V=26 0.0027, V=30 0.00071"
+     },
+     {
+      "id": "Q2",
+      "outcome": "HIT",
+      "evidence": "strictly decreasing V=10..30; flat/rising after censoring (V=34 0.00071, V=40 0.00085, direct censored 24/24 at V=34 and V=40)"
+     },
+     {
+      "id": "Q3",
+      "outcome": "MISS",
+      "evidence": "tseitin_even A1/A0 = 1.06-1.15 (CIs exclude 1 on the >1 side except V=34). DPLL solves satisfiable parity formulas in linear-looking cost; XOR recognition overhead dominates. Oracle arm (recognition free) A2/A0 = 0.83-0.94: elimination alone is cheaper, recognition is not."
+     },
+     {
+      "id": "Q4",
+      "outcome": "HIT",
+      "evidence": "264/264 broken twins refused; no wrong answers; 264/264 GF(2) UNSAT answers certified"
+     },
+     {
+      "id": "Q5",
+      "outcome": "HIT",
+      "evidence": "A3s/A0 on tseitin_odd: 0.285 [0.257,0.314] at V=10 down to 0.00071 at V=30"
+     }
+    ]
+   },
+   "verdict": {
+    "positive_control": "FIRES: the harness detects a beneficial translation with every cost charged (recognition, failed attempts, certificate)",
+    "H1-R1": "reproduced within scope (UNSAT Tseitin on random cubic graphs, V<=40): exponential-vs-polynomial cost separation between DPLL (no learning) and the GF(2) route, measured",
+    "H1-R2": "not yet tested (needs a learned/blind selector evaluated on held-out encodings): E002",
+    "caveat": "the translation is known engineering (XOR recovery + Gauss in CryptoMiniSat); this is a calibration result, not a discovery"
+   }
   }
  ]
 }
