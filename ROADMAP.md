@@ -4,7 +4,8 @@
 |---|---|---|
 | AXIOM-001 | Charter, hypotheses (strong/restricted/falsifiable), dependency graph, counterexample audit, prior-art matrix | v0.1 done; prior-art section C not yet searched |
 | AXIOM-002 | Universe: generators, renderers, parsers, oracles, verifiers, splits, leakage tests | v0 done for graph traversal and constraint satisfaction (3 encodings each); 4 further families not started |
-| — E001 | Harness calibration: does translation give net savings? | see `research/experiment_reports/E001.md` |
+| — E001 | Harness calibration: does translation give net savings? | done: harness sound; 2-SAT control withdrawn |
+| — E001b | Parity positive control (CNF → GF(2)) | done: fires; harness calibrated both ways |
 | AXIOM-003 | Baselines: symbolic (done for 2 families), learned algorithm selection, small neural (transformer, GNN) | next |
 | AXIOM-004 | HRLR v0 | not started (blocked on 003) |
 | AXIOM-005 | Adaptive structure (H2) | not started |
@@ -13,6 +14,8 @@
 | AXIOM-008 | Recursive meta-optimisation | only after 004–006; read `~/rsi-harness` first |
 
 ## Next executable steps (in order)
+
+See `HANDOFF.md` §6 for the ranked work order with gates and kill criteria. Summary:
 
 1. **E002: learned route selection under blind conditions (H1-R2).** Replace the first-applicable blind walk by a
    cost model trained on a *train* split (features computable from the surface text only), evaluated on held-out
