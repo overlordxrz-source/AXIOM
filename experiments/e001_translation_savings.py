@@ -36,7 +36,19 @@ from axiom.costs import BudgetExceeded, Ledger  # noqa: E402
 from axiom.representations import csp_text, graph_text  # noqa: E402
 from axiom.universe import csp, graphs  # noqa: E402
 from axiom.universe.core import derive_seed, instance_seed, make_blind  # noqa: E402
-from axiom.verifiers.oracle import verify  # noqa: E402
+from axiom.verifiers.oracle import _two_sat_nx, _within_k, verify  # noqa: E402
+
+
+def ground_truth(ci) -> str | None:
+    """Oracle-side truth label for subgrouping (independent of every route, so censoring cannot bias it)."""
+    st = ci.structure
+    if ci.family == "csp":
+        if all(len(c) <= 2 for c in st["clauses"]):
+            return "SAT" if _two_sat_nx(st["n"], st["clauses"]) else "UNSAT"
+        return None  # mixed: labelled later from verified answers
+    if ci.kind == "hop_reach":
+        return "YES" if _within_k(st["n"], st["edges"], st["s"], st["t"], st["k"]) else "NO"
+    return None
 
 BLIND_LIBRARY = ["csp.2sat_scc", "graph.hops_sat", "csp.direct", "graph.direct"]
 
@@ -125,6 +137,12 @@ def evaluate(cfg: dict, out_dir: pathlib.Path, pilot: bool) -> None:
                             res["answer_summary"]["path_len"] = None if a["path"] is None else len(a["path"]) - 1
                     res.pop("answer", None)
                 rec["routes"] = routes
+                rec["truth"] = ground_truth(ci)
+                if rec["truth"] is None and fam == "csp":
+                    for res in routes.values():
+                        if res["status"] == "ok" and res["verdict"]["status"] != "unverified" and res["verdict"]["correct"]:
+                            rec["truth"] = "SAT" if res["answer_summary"]["sat"] else "UNSAT"
+                            break
                 raw.write(json.dumps(rec) + "\n")
             raw.flush()
             print(f"[{time.time() - t_start:7.1f}s] {stratum['name']} n={n} done", flush=True)
@@ -139,17 +157,32 @@ def arm_costs(rec: dict, metric: str) -> dict:
     R = rec["routes"]
     d = R[f"{fam}.direct"]
     t = R["csp.2sat_scc" if fam == "csp" else "graph.hops_sat"]
-    m = (lambda res: res["total_ops"]) if metric == "ops" else (lambda res: res["ns"])
+    if metric == "ops":
+        m = lambda res: res["total_ops"]  # noqa: E731
+        parse_of = lambda res: res["ops"]["parse"]  # noqa: E731
+    elif metric == "ops_xparse":
+        m = lambda res: res["total_ops"] - res["ops"]["parse"]  # noqa: E731
+        parse_of = lambda res: 0  # noqa: E731
+    else:
+        m = lambda res: res["ns"]  # noqa: E731
+        parse_of = lambda res: res["ns_stages_last"]["parse"]  # noqa: E731
     A0 = m(d)
     if t["status"] == "ok":
         A1 = m(t)
     else:  # refusal (or budget) then fall back
         A1 = m(t) + A0
     valid_t = t["status"] == "ok" and t.get("verdict", {}).get("correct", False)
-    rec_cost = t["ops"]["recognise"] if metric == "ops" else t["ns_stages_last"]["recognise"]
+    rec_cost = t["ns_stages_last"]["recognise"] if metric == "ns" else t["ops"]["recognise"]
     A2 = min(A0, m(t) - rec_cost) if valid_t else A0
     A3 = sum(m(R[rn]) for rn in rec["blind_walk"])
-    return {"A0": A0, "A1": A1, "A2": A2, "A3": A3,
+    # A3s (amendment): parse shared across routes of one family; only the first parse per family is paid
+    seen_fam: set = set()
+    A3s = 0
+    for rn in rec["blind_walk"]:
+        f = rn.split(".")[0]
+        A3s += m(R[rn]) - (parse_of(R[rn]) if f in seen_fam else 0)
+        seen_fam.add(f)
+    return {"A0": A0, "A1": A1, "A2": A2, "A3": A3, "A3s": A3s,
             "censored_direct": d["status"] == "budget", "censored_trans": t["status"] == "budget"}
 
 
@@ -191,23 +224,17 @@ def analyse(out_dir: pathlib.Path, cfg: dict) -> dict:
     groups: dict = {}
     for rec in recs:
         fam = "csp" if rec["stratum"].startswith("csp") else "graph"
-        d = rec["routes"][f"{fam}.direct"]
-        truth = None
-        if d["status"] == "ok" and d["verdict"]["status"] != "unverified":
-            if fam == "csp":
-                truth = "SAT" if (d["answer_summary"]["sat"] == d["verdict"]["correct"]) else "UNSAT"
-            elif "reachable" in d["answer_summary"]:
-                truth = "YES" if (d["answer_summary"]["reachable"] == d["verdict"]["correct"]) else "NO"
+        truth = rec.get("truth")
         for sub in ("all", truth):
             if sub is None:
                 continue
             groups.setdefault((rec["stratum"], rec["n"], sub), []).append(rec)
     for (sname, n, sub), rs in sorted(groups.items(), key=lambda kv: (kv[0][0], kv[0][2], kv[0][1])):
         row = {"count": len(rs)}
-        for metric in ("ops", "ns"):
+        for metric in ("ops", "ops_xparse", "ns"):
             costs = [arm_costs(r, metric) for r in rs]
             base = [max(c["A0"], 1) for c in costs]
-            for arm in ("A1", "A2", "A3"):
+            for arm in ("A1", "A2", "A3", "A3s"):
                 est, lo, hi = bootstrap_geo_ratio([max(c[arm], 1) for c in costs], base, cfg["bootstrap_reps"],
                                                   derive_seed(sname, n, sub, arm, metric))
                 row[f"{arm}/A0_{metric}"] = [round(est, 4), round(lo, 4), round(hi, 4)]
