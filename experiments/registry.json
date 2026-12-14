@@ -115,7 +115,8 @@
     "harness": "SOUND (no wrong answers, deterministic, negative and invalid-mapping controls fire) but NOT CALIBRATED for detecting savings: the registered positive control did not fire",
     "positive_control": "WITHDRAWN as a positive control: 2-SAT->SCC was mis-specified. The textbook fact is that 2-SAT is in P, not that DPLL is slow on random 2-SAT; unit propagation already walks the implication edges. See research/experiment_reports/E001.md",
     "H1-R2": "INCONCLUSIVE: untestable on this library (the oracle never selects translation, A2/A0 = 1.00 in every cell)",
-    "next": "E001b (parity positive control) before E002"
+    "next": "E001b (parity positive control) before E002",
+    "revised_2026-12-14": "After REVIEW_001 and E001-r2: the measured direction on 2-SAT is accounting-sensitive. 'DPLL wins at every n' is REVISED to 'no robust direction; within ~0.8-1.4x'. The withdrawal of 2-SAT as a positive control stands (a positive control needs a large, robust saving). Harness soundness unchanged."
    },
    "amendments": [
     {
@@ -211,7 +212,8 @@
     "positive_control": "FIRES: the harness detects a beneficial translation with every cost charged (recognition, failed attempts, certificate)",
     "H1-R1": "reproduced within scope (UNSAT Tseitin on random cubic graphs, V<=40): exponential-vs-polynomial cost separation between DPLL (no learning) and the GF(2) route, measured",
     "H1-R2": "not yet tested (needs a learned/blind selector evaluated on held-out encodings): E002",
-    "caveat": "the translation is known engineering (XOR recovery + Gauss in CryptoMiniSat); this is a calibration result, not a discovery"
+    "caveat": "the translation is known engineering (XOR recovery + Gauss in CryptoMiniSat); this is a calibration result, not a discovery",
+    "revised_2026-12-14": "UNSAT result reviewed (REVIEW_001) and survives complete accounting (E001b-r2). Q3 (SAT) is not merely a miss: the SAT direction is not established either way."
    }
   },
   {
@@ -228,9 +230,15 @@
     }
    ],
    "reproduce": ".venv/bin/python experiments/e001_translation_savings.py --config configs/e001.json --out results/E001_r2",
-   "status": "registered",
-   "results": null,
-   "verdict": null
+   "status": "completed",
+   "results": {
+    "location": "results/E001_r2/ (clean tree)",
+    "key": "csp_2sat (alpha=1.0): A1/A0 1.04 [1.03,1.04] at n=8, 0.94 at n=64, 0.86 at n=512, 0.81 [0.79,0.82] at n=4096 (all instances; SAT subgroup 0.80 [0.78,0.81]; translation now CHEAPER for n>=64); csp_2sat_dense UNSAT: 1.40 at n=8 -> 1.06 [1.05,1.07] at n=4096; oracle A2/A0 min 0.61; graph_hops A1/A0 3.3 (n=8) -> 13.7 (n=512); correctness identical"
+   },
+   "verdict": {
+    "prediction": "MISS: E001's 2-SAT conclusion does not survive complete per-op accounting; the graph_hops half holds",
+    "interpretation": "On random 2-SAT the two routes are within ~0.8-1.4x of each other and the sign depends on which implementation overheads are charged (static branching sort n log n, tautology scan). No large or growing separation in either direction. The E001 claim 'translation never pays on 2-SAT' is REVISED to 'no robust direction'."
+   }
   },
   {
    "id": "E001b-r2",
@@ -246,9 +254,15 @@
     }
    ],
    "reproduce": ".venv/bin/python experiments/e001b_parity_control.py --config configs/e001b.json --out results/E001b_r2",
-   "status": "registered",
-   "results": null,
-   "verdict": null
+   "status": "completed",
+   "results": {
+    "location": "results/E001b_r2/ (clean tree)",
+    "key": "tseitin_odd A1/A0: 0.73 (V=4), 0.30 [0.28,0.33] (V=10), 0.036 (V=18), 0.0034 [0.0031,0.0037] (V=26), <=0.0014 at V>=30 (censored 19/24, 24/24, 24/24; upper bounds). tseitin_even: 0.95 (V=4) -> 1.24 (V=40), sign flips at V~10. broken: forced 1.40-1.65, shared-parse walk 1.19-1.36. 0 wrong; 264/264 GF(2) UNSAT certified."
+   },
+   "verdict": {
+    "prediction": "HIT (Q1 survives complete accounting)",
+    "sat_stratum": "no robust direction (accounting-sensitive, as REVIEW_001 found)"
+   }
   }
  ]
 }

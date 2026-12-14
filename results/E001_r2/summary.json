@@ -1,0 +1,7746 @@
+{
+ "n_records": 984,
+ "strata": {
+  "csp_2sat": {
+   "SAT": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.035,
+      1.0258,
+      1.044
+     ],
+     "A2/A0_ops": [
+      0.9935,
+      0.9876,
+      0.9982
+     ],
+     "A3/A0_ops": [
+      1.035,
+      1.0259,
+      1.0444
+     ],
+     "A3s/A0_ops": [
+      1.035,
+      1.0264,
+      1.0441
+     ],
+     "A0_median_ops": 275.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.083,
+     "A1/A0_ops_xparse": [
+      1.0563,
+      1.0432,
+      1.0682
+     ],
+     "A2/A0_ops_xparse": [
+      0.9888,
+      0.9791,
+      0.9975
+     ],
+     "A3/A0_ops_xparse": [
+      1.0563,
+      1.0427,
+      1.0685
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0563,
+      1.043,
+      1.0681
+     ],
+     "A0_median_ops_xparse": 142.5,
+     "A1/A0_ns": [
+      1.1049,
+      1.0686,
+      1.1388
+     ],
+     "A2/A0_ns": [
+      0.9866,
+      0.9688,
+      0.9989
+     ],
+     "A3/A0_ns": [
+      1.1049,
+      1.068,
+      1.1393
+     ],
+     "A3s/A0_ns": [
+      1.1049,
+      1.0679,
+      1.1403
+     ],
+     "A0_median_ns": 34500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 133.0,
+      "encode": 16.0,
+      "solve": 102.5,
+      "decode": 8.0,
+      "verify": 16.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 8.0,
+      "parse": 133.0,
+      "encode": 32.0,
+      "solve": 88.0,
+      "decode": 8.0,
+      "verify": 16.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0076,
+      1.0053,
+      1.0096
+     ],
+     "A2/A0_ops": [
+      0.9744,
+      0.9713,
+      0.9775
+     ],
+     "A3/A0_ops": [
+      1.0076,
+      1.0053,
+      1.0096
+     ],
+     "A3s/A0_ops": [
+      1.0076,
+      1.0053,
+      1.0095
+     ],
+     "A0_median_ops": 559.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.042,
+     "A1/A0_ops_xparse": [
+      1.0124,
+      1.0082,
+      1.0158
+     ],
+     "A2/A0_ops_xparse": [
+      0.9591,
+      0.9553,
+      0.9623
+     ],
+     "A3/A0_ops_xparse": [
+      1.0124,
+      1.0082,
+      1.0156
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0124,
+      1.0082,
+      1.0156
+     ],
+     "A0_median_ops_xparse": 300.0,
+     "A1/A0_ns": [
+      1.1695,
+      1.1368,
+      1.2
+     ],
+     "A2/A0_ns": [
+      0.9974,
+      0.9942,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1695,
+      1.1391,
+      1.2016
+     ],
+     "A3s/A0_ns": [
+      1.1695,
+      1.1375,
+      1.2011
+     ],
+     "A0_median_ns": 60500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 261.0,
+      "encode": 32.0,
+      "solve": 220.0,
+      "decode": 16.0,
+      "verify": 32.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 16.0,
+      "parse": 261.0,
+      "encode": 64.0,
+      "solve": 176.0,
+      "decode": 16.0,
+      "verify": 32.0
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9711,
+      0.968,
+      0.9742
+     ],
+     "A2/A0_ops": [
+      0.9393,
+      0.9343,
+      0.9442
+     ],
+     "A3/A0_ops": [
+      0.9711,
+      0.9679,
+      0.9743
+     ],
+     "A3s/A0_ops": [
+      0.9711,
+      0.9678,
+      0.9742
+     ],
+     "A0_median_ops": 1150.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9531,
+      0.9467,
+      0.9586
+     ],
+     "A2/A0_ops_xparse": [
+      0.9029,
+      0.8965,
+      0.9083
+     ],
+     "A3/A0_ops_xparse": [
+      0.9531,
+      0.9462,
+      0.9589
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9531,
+      0.9466,
+      0.9586
+     ],
+     "A0_median_ops_xparse": 633.5,
+     "A1/A0_ns": [
+      1.1816,
+      1.1585,
+      1.2037
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1816,
+      1.1591,
+      1.2019
+     ],
+     "A3s/A0_ns": [
+      1.1816,
+      1.1604,
+      1.2035
+     ],
+     "A0_median_ns": 116000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 517.0,
+      "encode": 64.0,
+      "solve": 473.5,
+      "decode": 32.0,
+      "verify": 64.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 32.0,
+      "parse": 517.0,
+      "encode": 128.0,
+      "solve": 352.0,
+      "decode": 32.0,
+      "verify": 64.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9415,
+      0.9346,
+      0.9474
+     ],
+     "A2/A0_ops": [
+      0.9101,
+      0.9008,
+      0.9185
+     ],
+     "A3/A0_ops": [
+      0.9415,
+      0.9347,
+      0.9477
+     ],
+     "A3s/A0_ops": [
+      0.9415,
+      0.9344,
+      0.9474
+     ],
+     "A0_median_ops": 2339.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9111,
+      0.9068,
+      0.9147
+     ],
+     "A2/A0_ops_xparse": [
+      0.8631,
+      0.8591,
+      0.8666
+     ],
+     "A3/A0_ops_xparse": [
+      0.9111,
+      0.9066,
+      0.9147
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9111,
+      0.9066,
+      0.9147
+     ],
+     "A0_median_ops_xparse": 1328.5,
+     "A1/A0_ns": [
+      1.2009,
+      1.182,
+      1.2206
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2009,
+      1.1818,
+      1.2217
+     ],
+     "A3s/A0_ns": [
+      1.2009,
+      1.181,
+      1.2203
+     ],
+     "A0_median_ns": 220500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 1012.0,
+      "encode": 128.0,
+      "solve": 1008.5,
+      "decode": 64.0,
+      "verify": 128.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 64.0,
+      "parse": 1012.0,
+      "encode": 256.0,
+      "solve": 704.0,
+      "decode": 64.0,
+      "verify": 128.0
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9145,
+      0.9064,
+      0.922
+     ],
+     "A2/A0_ops": [
+      0.8844,
+      0.8739,
+      0.8945
+     ],
+     "A3/A0_ops": [
+      0.9145,
+      0.907,
+      0.9219
+     ],
+     "A3s/A0_ops": [
+      0.9145,
+      0.9063,
+      0.9216
+     ],
+     "A0_median_ops": 4844.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.8696,
+      0.8668,
+      0.8722
+     ],
+     "A2/A0_ops_xparse": [
+      0.8238,
+      0.8211,
+      0.8263
+     ],
+     "A3/A0_ops_xparse": [
+      0.8696,
+      0.8666,
+      0.8722
+     ],
+     "A3s/A0_ops_xparse": [
+      0.8696,
+      0.8667,
+      0.8721
+     ],
+     "A0_median_ops_xparse": 2789.0,
+     "A1/A0_ns": [
+      1.2458,
+      1.2292,
+      1.2646
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2458,
+      1.2289,
+      1.2637
+     ],
+     "A3s/A0_ns": [
+      1.2458,
+      1.2291,
+      1.2634
+     ],
+     "A0_median_ns": 442000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 2053.0,
+      "encode": 256.0,
+      "solve": 2149.0,
+      "decode": 128.0,
+      "verify": 256.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 128.0,
+      "parse": 2053.0,
+      "encode": 512.0,
+      "solve": 1408.0,
+      "decode": 128.0,
+      "verify": 256.0
+     }
+    },
+    "256": {
+     "count": 23,
+     "A1/A0_ops": [
+      0.887,
+      0.8776,
+      0.8955
+     ],
+     "A2/A0_ops": [
+      0.8576,
+      0.8465,
+      0.8681
+     ],
+     "A3/A0_ops": [
+      0.887,
+      0.8782,
+      0.8956
+     ],
+     "A3s/A0_ops": [
+      0.887,
+      0.8777,
+      0.8956
+     ],
+     "A0_median_ops": 9923,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.831,
+      0.8279,
+      0.8336
+     ],
+     "A2/A0_ops_xparse": [
+      0.7872,
+      0.7843,
+      0.7898
+     ],
+     "A3/A0_ops_xparse": [
+      0.831,
+      0.8278,
+      0.8336
+     ],
+     "A3s/A0_ops_xparse": [
+      0.831,
+      0.8277,
+      0.8336
+     ],
+     "A0_median_ops_xparse": 5823,
+     "A1/A0_ns": [
+      1.2365,
+      1.2224,
+      1.2512
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2365,
+      1.2222,
+      1.2504
+     ],
+     "A3s/A0_ns": [
+      1.2365,
+      1.2219,
+      1.251
+     ],
+     "A0_median_ns": 924000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 4101,
+      "encode": 512,
+      "solve": 4543,
+      "decode": 256,
+      "verify": 512
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 256,
+      "parse": 4101,
+      "encode": 1024,
+      "solve": 2816,
+      "decode": 256,
+      "verify": 512
+     }
+    },
+    "512": {
+     "count": 23,
+     "A1/A0_ops": [
+      0.8627,
+      0.8515,
+      0.8729
+     ],
+     "A2/A0_ops": [
+      0.8339,
+      0.8209,
+      0.8466
+     ],
+     "A3/A0_ops": [
+      0.8627,
+      0.8511,
+      0.8728
+     ],
+     "A3s/A0_ops": [
+      0.8627,
+      0.852,
+      0.8735
+     ],
+     "A0_median_ops": 20357,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7984,
+      0.7971,
+      0.7995
+     ],
+     "A2/A0_ops_xparse": [
+      0.7564,
+      0.7552,
+      0.7574
+     ],
+     "A3/A0_ops_xparse": [
+      0.7984,
+      0.7972,
+      0.7995
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7984,
+      0.7972,
+      0.7995
+     ],
+     "A0_median_ops_xparse": 12164,
+     "A1/A0_ns": [
+      1.2075,
+      1.1975,
+      1.2176
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2075,
+      1.1981,
+      1.2173
+     ],
+     "A3s/A0_ns": [
+      1.2075,
+      1.1975,
+      1.2185
+     ],
+     "A0_median_ns": 1891000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 8197,
+      "encode": 1024,
+      "solve": 9604,
+      "decode": 512,
+      "verify": 1024
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 512,
+      "parse": 8197,
+      "encode": 2048,
+      "solve": 5632,
+      "decode": 512,
+      "verify": 1024
+     }
+    },
+    "1024": {
+     "count": 23,
+     "A1/A0_ops": [
+      0.8375,
+      0.826,
+      0.849
+     ],
+     "A2/A0_ops": [
+      0.8093,
+      0.7953,
+      0.823
+     ],
+     "A3/A0_ops": [
+      0.8375,
+      0.8247,
+      0.849
+     ],
+     "A3s/A0_ops": [
+      0.8375,
+      0.8257,
+      0.8488
+     ],
+     "A0_median_ops": 41634,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7663,
+      0.765,
+      0.7673
+     ],
+     "A2/A0_ops_xparse": [
+      0.726,
+      0.7247,
+      0.7269
+     ],
+     "A3/A0_ops_xparse": [
+      0.7663,
+      0.7649,
+      0.7673
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7663,
+      0.765,
+      0.7673
+     ],
+     "A0_median_ops_xparse": 25360,
+     "A1/A0_ns": [
+      1.2104,
+      1.2021,
+      1.2183
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2104,
+      1.2019,
+      1.2185
+     ],
+     "A3s/A0_ns": [
+      1.2104,
+      1.2023,
+      1.2185
+     ],
+     "A0_median_ns": 3768000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 15885,
+      "encode": 2048,
+      "solve": 20240,
+      "decode": 1024,
+      "verify": 2048
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 1024,
+      "parse": 15885,
+      "encode": 4096,
+      "solve": 11264,
+      "decode": 1024,
+      "verify": 2048
+     }
+    },
+    "2048": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8175,
+      0.8031,
+      0.8306
+     ],
+     "A2/A0_ops": [
+      0.7905,
+      0.7754,
+      0.8058
+     ],
+     "A3/A0_ops": [
+      0.8175,
+      0.8036,
+      0.8308
+     ],
+     "A3s/A0_ops": [
+      0.8175,
+      0.8032,
+      0.8313
+     ],
+     "A0_median_ops": 85504.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7366,
+      0.7354,
+      0.7374
+     ],
+     "A2/A0_ops_xparse": [
+      0.6978,
+      0.6967,
+      0.6986
+     ],
+     "A3/A0_ops_xparse": [
+      0.7366,
+      0.7354,
+      0.7375
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7366,
+      0.7354,
+      0.7374
+     ],
+     "A0_median_ops_xparse": 52754.0,
+     "A1/A0_ns": [
+      1.2164,
+      1.2032,
+      1.2301
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2164,
+      1.2027,
+      1.2305
+     ],
+     "A3s/A0_ns": [
+      1.2164,
+      1.203,
+      1.2297
+     ],
+     "A0_median_ns": 7580000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 32773.0,
+      "encode": 4096.0,
+      "solve": 42514.0,
+      "decode": 2048.0,
+      "verify": 4096.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 2048.0,
+      "parse": 32773.0,
+      "encode": 8192.0,
+      "solve": 22528.0,
+      "decode": 2048.0,
+      "verify": 4096.0
+     }
+    },
+    "4096": {
+     "count": 21,
+     "A1/A0_ops": [
+      0.7977,
+      0.7817,
+      0.8132
+     ],
+     "A2/A0_ops": [
+      0.7715,
+      0.7537,
+      0.7889
+     ],
+     "A3/A0_ops": [
+      0.7977,
+      0.7811,
+      0.8128
+     ],
+     "A3s/A0_ops": [
+      0.7977,
+      0.7823,
+      0.8128
+     ],
+     "A0_median_ops": 175139,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7097,
+      0.7091,
+      0.7101
+     ],
+     "A2/A0_ops_xparse": [
+      0.6723,
+      0.6718,
+      0.6727
+     ],
+     "A3/A0_ops_xparse": [
+      0.7097,
+      0.7091,
+      0.7101
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7097,
+      0.7091,
+      0.7101
+     ],
+     "A0_median_ops_xparse": 109590,
+     "A1/A0_ns": [
+      1.2108,
+      1.1957,
+      1.2289
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2108,
+      1.1956,
+      1.2294
+     ],
+     "A3s/A0_ns": [
+      1.2108,
+      1.1961,
+      1.23
+     ],
+     "A0_median_ns": 15467000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 65541,
+      "encode": 8192,
+      "solve": 89110,
+      "decode": 4096,
+      "verify": 8192
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 4096,
+      "parse": 65541,
+      "encode": 16384,
+      "solve": 45056,
+      "decode": 4096,
+      "verify": 8192
+     }
+    }
+   },
+   "UNSAT": {
+    "256": {
+     "count": 1,
+     "A1/A0_ops": [
+      1.0056,
+      1.0056,
+      1.0056
+     ],
+     "A2/A0_ops": [
+      0.9776,
+      0.9776,
+      0.9776
+     ],
+     "A3/A0_ops": [
+      1.0056,
+      1.0056,
+      1.0056
+     ],
+     "A3s/A0_ops": [
+      1.0056,
+      1.0056,
+      1.0056
+     ],
+     "A0_median_ops": 9153,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0101,
+      1.0101,
+      1.0101
+     ],
+     "A2/A0_ops_xparse": [
+      0.9594,
+      0.9594,
+      0.9594
+     ],
+     "A3/A0_ops_xparse": [
+      1.0101,
+      1.0101,
+      1.0101
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0101,
+      1.0101,
+      1.0101
+     ],
+     "A0_median_ops_xparse": 5052,
+     "A1/A0_ns": [
+      1.4395,
+      1.4395,
+      1.4395
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4395,
+      1.4395,
+      1.4395
+     ],
+     "A3s/A0_ns": [
+      1.4395,
+      1.4395,
+      1.4395
+     ],
+     "A0_median_ns": 835000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 4101,
+      "encode": 512,
+      "solve": 4540,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 256,
+      "parse": 4101,
+      "encode": 1024,
+      "solve": 2816,
+      "decode": 439,
+      "verify": 568
+     }
+    },
+    "512": {
+     "count": 1,
+     "A1/A0_ops": [
+      1.0164,
+      1.0164,
+      1.0164
+     ],
+     "A2/A0_ops": [
+      0.9875,
+      0.9875,
+      0.9875
+     ],
+     "A3/A0_ops": [
+      1.0164,
+      1.0164,
+      1.0164
+     ],
+     "A3s/A0_ops": [
+      1.0164,
+      1.0164,
+      1.0164
+     ],
+     "A0_median_ops": 17700,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0306,
+      1.0306,
+      1.0306
+     ],
+     "A2/A0_ops_xparse": [
+      0.9767,
+      0.9767,
+      0.9767
+     ],
+     "A3/A0_ops_xparse": [
+      1.0306,
+      1.0306,
+      1.0306
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0306,
+      1.0306,
+      1.0306
+     ],
+     "A0_median_ops_xparse": 9503,
+     "A1/A0_ns": [
+      1.5795,
+      1.5795,
+      1.5795
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5795,
+      1.5795,
+      1.5795
+     ],
+     "A3s/A0_ns": [
+      1.5795,
+      1.5795,
+      1.5795
+     ],
+     "A0_median_ns": 1427000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 8197,
+      "encode": 1024,
+      "solve": 8479,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 512,
+      "parse": 8197,
+      "encode": 2048,
+      "solve": 5632,
+      "decode": 530,
+      "verify": 1072
+     }
+    },
+    "1024": {
+     "count": 1,
+     "A1/A0_ops": [
+      0.6322,
+      0.6322,
+      0.6322
+     ],
+     "A2/A0_ops": [
+      0.6138,
+      0.6138,
+      0.6138
+     ],
+     "A3/A0_ops": [
+      0.6322,
+      0.6322,
+      0.6322
+     ],
+     "A3s/A0_ops": [
+      0.6322,
+      0.6322,
+      0.6322
+     ],
+     "A0_median_ops": 55392,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.4843,
+      0.4843,
+      0.4843
+     ],
+     "A2/A0_ops_xparse": [
+      0.4584,
+      0.4584,
+      0.4584
+     ],
+     "A3/A0_ops_xparse": [
+      0.4843,
+      0.4843,
+      0.4843
+     ],
+     "A3s/A0_ops_xparse": [
+      0.4843,
+      0.4843,
+      0.4843
+     ],
+     "A0_median_ops_xparse": 39501,
+     "A1/A0_ns": [
+      0.6449,
+      0.6449,
+      0.6449
+     ],
+     "A2/A0_ns": [
+      0.6251,
+      0.6251,
+      0.6251
+     ],
+     "A3/A0_ns": [
+      0.6449,
+      0.6449,
+      0.6449
+     ],
+     "A3s/A0_ns": [
+      0.6449,
+      0.6449,
+      0.6449
+     ],
+     "A0_median_ns": 6789000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 15891,
+      "encode": 2048,
+      "solve": 37453,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 1024,
+      "parse": 15891,
+      "encode": 4096,
+      "solve": 11264,
+      "decode": 648,
+      "verify": 2098
+     }
+    },
+    "4096": {
+     "count": 3,
+     "A1/A0_ops": [
+      0.873,
+      0.8497,
+      0.9139
+     ],
+     "A2/A0_ops": [
+      0.8428,
+      0.8115,
+      0.8868
+     ],
+     "A3/A0_ops": [
+      0.873,
+      0.8497,
+      0.9139
+     ],
+     "A3s/A0_ops": [
+      0.873,
+      0.8497,
+      0.9139
+     ],
+     "A0_median_ops": 151029,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.8114,
+      0.7627,
+      0.8515
+     ],
+     "A2/A0_ops_xparse": [
+      0.7672,
+      0.7217,
+      0.8047
+     ],
+     "A3/A0_ops_xparse": [
+      0.8114,
+      0.7627,
+      0.8515
+     ],
+     "A3s/A0_ops_xparse": [
+      0.8114,
+      0.7627,
+      0.8515
+     ],
+     "A0_median_ops_xparse": 90953,
+     "A1/A0_ns": [
+      1.7001,
+      1.4385,
+      1.8573
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7001,
+      1.4385,
+      1.8573
+     ],
+     "A3s/A0_ns": [
+      1.7001,
+      1.4385,
+      1.8573
+     ],
+     "A0_median_ns": 10883000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 63484,
+      "encode": 8192,
+      "solve": 82761,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 4096,
+      "parse": 63484,
+      "encode": 16384,
+      "solve": 45056,
+      "decode": 1050,
+      "verify": 8233
+     }
+    }
+   },
+   "all": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.035,
+      1.0261,
+      1.0441
+     ],
+     "A2/A0_ops": [
+      0.9935,
+      0.9879,
+      0.9982
+     ],
+     "A3/A0_ops": [
+      1.035,
+      1.0257,
+      1.0436
+     ],
+     "A3s/A0_ops": [
+      1.035,
+      1.0262,
+      1.0433
+     ],
+     "A0_median_ops": 275.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.083,
+     "A1/A0_ops_xparse": [
+      1.0563,
+      1.0432,
+      1.0683
+     ],
+     "A2/A0_ops_xparse": [
+      0.9888,
+      0.9794,
+      0.9975
+     ],
+     "A3/A0_ops_xparse": [
+      1.0563,
+      1.0422,
+      1.068
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0563,
+      1.0434,
+      1.0685
+     ],
+     "A0_median_ops_xparse": 142.5,
+     "A1/A0_ns": [
+      1.1049,
+      1.0669,
+      1.141
+     ],
+     "A2/A0_ns": [
+      0.9866,
+      0.9678,
+      0.9978
+     ],
+     "A3/A0_ns": [
+      1.1049,
+      1.0697,
+      1.1379
+     ],
+     "A3s/A0_ns": [
+      1.1049,
+      1.069,
+      1.1398
+     ],
+     "A0_median_ns": 34500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 133.0,
+      "encode": 16.0,
+      "solve": 102.5,
+      "decode": 8.0,
+      "verify": 16.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 8.0,
+      "parse": 133.0,
+      "encode": 32.0,
+      "solve": 88.0,
+      "decode": 8.0,
+      "verify": 16.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0076,
+      1.0052,
+      1.0096
+     ],
+     "A2/A0_ops": [
+      0.9744,
+      0.9711,
+      0.9774
+     ],
+     "A3/A0_ops": [
+      1.0076,
+      1.0054,
+      1.0095
+     ],
+     "A3s/A0_ops": [
+      1.0076,
+      1.0053,
+      1.0096
+     ],
+     "A0_median_ops": 559.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.042,
+     "A1/A0_ops_xparse": [
+      1.0124,
+      1.0084,
+      1.0156
+     ],
+     "A2/A0_ops_xparse": [
+      0.9591,
+      0.9554,
+      0.9622
+     ],
+     "A3/A0_ops_xparse": [
+      1.0124,
+      1.0084,
+      1.0158
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0124,
+      1.0081,
+      1.0157
+     ],
+     "A0_median_ops_xparse": 300.0,
+     "A1/A0_ns": [
+      1.1695,
+      1.1378,
+      1.1997
+     ],
+     "A2/A0_ns": [
+      0.9974,
+      0.9941,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1695,
+      1.1374,
+      1.2008
+     ],
+     "A3s/A0_ns": [
+      1.1695,
+      1.1386,
+      1.2005
+     ],
+     "A0_median_ns": 60500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 261.0,
+      "encode": 32.0,
+      "solve": 220.0,
+      "decode": 16.0,
+      "verify": 32.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 16.0,
+      "parse": 261.0,
+      "encode": 64.0,
+      "solve": 176.0,
+      "decode": 16.0,
+      "verify": 32.0
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9711,
+      0.9678,
+      0.9742
+     ],
+     "A2/A0_ops": [
+      0.9393,
+      0.9345,
+      0.9442
+     ],
+     "A3/A0_ops": [
+      0.9711,
+      0.9677,
+      0.9742
+     ],
+     "A3s/A0_ops": [
+      0.9711,
+      0.9679,
+      0.9743
+     ],
+     "A0_median_ops": 1150.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9531,
+      0.9465,
+      0.9588
+     ],
+     "A2/A0_ops_xparse": [
+      0.9029,
+      0.8965,
+      0.9083
+     ],
+     "A3/A0_ops_xparse": [
+      0.9531,
+      0.9464,
+      0.9586
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9531,
+      0.9462,
+      0.9588
+     ],
+     "A0_median_ops_xparse": 633.5,
+     "A1/A0_ns": [
+      1.1816,
+      1.1615,
+      1.2027
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1816,
+      1.1605,
+      1.2032
+     ],
+     "A3s/A0_ns": [
+      1.1816,
+      1.1599,
+      1.2027
+     ],
+     "A0_median_ns": 116000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 517.0,
+      "encode": 64.0,
+      "solve": 473.5,
+      "decode": 32.0,
+      "verify": 64.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 32.0,
+      "parse": 517.0,
+      "encode": 128.0,
+      "solve": 352.0,
+      "decode": 32.0,
+      "verify": 64.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9415,
+      0.9349,
+      0.9474
+     ],
+     "A2/A0_ops": [
+      0.9101,
+      0.9012,
+      0.9184
+     ],
+     "A3/A0_ops": [
+      0.9415,
+      0.9349,
+      0.9478
+     ],
+     "A3s/A0_ops": [
+      0.9415,
+      0.9351,
+      0.9475
+     ],
+     "A0_median_ops": 2339.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9111,
+      0.9068,
+      0.9148
+     ],
+     "A2/A0_ops_xparse": [
+      0.8631,
+      0.8587,
+      0.8665
+     ],
+     "A3/A0_ops_xparse": [
+      0.9111,
+      0.9066,
+      0.9147
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9111,
+      0.9066,
+      0.9148
+     ],
+     "A0_median_ops_xparse": 1328.5,
+     "A1/A0_ns": [
+      1.2009,
+      1.1812,
+      1.2203
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2009,
+      1.1825,
+      1.2206
+     ],
+     "A3s/A0_ns": [
+      1.2009,
+      1.182,
+      1.2196
+     ],
+     "A0_median_ns": 220500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 1012.0,
+      "encode": 128.0,
+      "solve": 1008.5,
+      "decode": 64.0,
+      "verify": 128.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 64.0,
+      "parse": 1012.0,
+      "encode": 256.0,
+      "solve": 704.0,
+      "decode": 64.0,
+      "verify": 128.0
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.9145,
+      0.9064,
+      0.9218
+     ],
+     "A2/A0_ops": [
+      0.8844,
+      0.874,
+      0.8948
+     ],
+     "A3/A0_ops": [
+      0.9145,
+      0.9063,
+      0.922
+     ],
+     "A3s/A0_ops": [
+      0.9145,
+      0.9062,
+      0.9221
+     ],
+     "A0_median_ops": 4844.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.8696,
+      0.8666,
+      0.8722
+     ],
+     "A2/A0_ops_xparse": [
+      0.8238,
+      0.821,
+      0.8263
+     ],
+     "A3/A0_ops_xparse": [
+      0.8696,
+      0.8666,
+      0.8721
+     ],
+     "A3s/A0_ops_xparse": [
+      0.8696,
+      0.8666,
+      0.8722
+     ],
+     "A0_median_ops_xparse": 2789.0,
+     "A1/A0_ns": [
+      1.2458,
+      1.2285,
+      1.2636
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2458,
+      1.228,
+      1.2636
+     ],
+     "A3s/A0_ns": [
+      1.2458,
+      1.2286,
+      1.2632
+     ],
+     "A0_median_ns": 442000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 2053.0,
+      "encode": 256.0,
+      "solve": 2149.0,
+      "decode": 128.0,
+      "verify": 256.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 128.0,
+      "parse": 2053.0,
+      "encode": 512.0,
+      "solve": 1408.0,
+      "decode": 128.0,
+      "verify": 256.0
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8917,
+      0.8804,
+      0.9051
+     ],
+     "A2/A0_ops": [
+      0.8623,
+      0.8483,
+      0.8763
+     ],
+     "A3/A0_ops": [
+      0.8917,
+      0.8804,
+      0.9044
+     ],
+     "A3s/A0_ops": [
+      0.8917,
+      0.8804,
+      0.905
+     ],
+     "A0_median_ops": 9922.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.958,
+     "A1/A0_ops_xparse": [
+      0.8377,
+      0.829,
+      0.8532
+     ],
+     "A2/A0_ops_xparse": [
+      0.7937,
+      0.7853,
+      0.8083
+     ],
+     "A3/A0_ops_xparse": [
+      0.8377,
+      0.8288,
+      0.8529
+     ],
+     "A3s/A0_ops_xparse": [
+      0.8377,
+      0.8286,
+      0.8528
+     ],
+     "A0_median_ops_xparse": 5823.0,
+     "A1/A0_ns": [
+      1.2444,
+      1.2252,
+      1.2667
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2444,
+      1.2258,
+      1.2676
+     ],
+     "A3s/A0_ns": [
+      1.2444,
+      1.2254,
+      1.2662
+     ],
+     "A0_median_ns": 922500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 4101.0,
+      "encode": 512.0,
+      "solve": 4543.0,
+      "decode": 256.0,
+      "verify": 512.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 256.0,
+      "parse": 4101.0,
+      "encode": 1024.0,
+      "solve": 2816.0,
+      "decode": 256.0,
+      "verify": 512.0
+     }
+    },
+    "512": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8686,
+      0.8543,
+      0.8866
+     ],
+     "A2/A0_ops": [
+      0.8398,
+      0.8233,
+      0.8579
+     ],
+     "A3/A0_ops": [
+      0.8686,
+      0.8542,
+      0.8857
+     ],
+     "A3s/A0_ops": [
+      0.8686,
+      0.8545,
+      0.8849
+     ],
+     "A0_median_ops": 20238.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.958,
+     "A1/A0_ops_xparse": [
+      0.807,
+      0.7975,
+      0.8248
+     ],
+     "A2/A0_ops_xparse": [
+      0.7645,
+      0.7555,
+      0.7817
+     ],
+     "A3/A0_ops_xparse": [
+      0.807,
+      0.7974,
+      0.8246
+     ],
+     "A3s/A0_ops_xparse": [
+      0.807,
+      0.7974,
+      0.8249
+     ],
+     "A0_median_ops_xparse": 12163.5,
+     "A1/A0_ns": [
+      1.2211,
+      1.2001,
+      1.2527
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2211,
+      1.2008,
+      1.2546
+     ],
+     "A3s/A0_ns": [
+      1.2211,
+      1.2002,
+      1.254
+     ],
+     "A0_median_ns": 1888500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 8197.0,
+      "encode": 1024.0,
+      "solve": 9603.5,
+      "decode": 512.0,
+      "verify": 1024.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 512.0,
+      "parse": 8197.0,
+      "encode": 2048.0,
+      "solve": 5632.0,
+      "decode": 512.0,
+      "verify": 1024.0
+     }
+    },
+    "1024": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8277,
+      0.8022,
+      0.8465
+     ],
+     "A2/A0_ops": [
+      0.8,
+      0.7765,
+      0.8193
+     ],
+     "A3/A0_ops": [
+      0.8277,
+      0.805,
+      0.8459
+     ],
+     "A3s/A0_ops": [
+      0.8277,
+      0.8019,
+      0.8458
+     ],
+     "A0_median_ops": 41682.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7518,
+      0.7234,
+      0.7671
+     ],
+     "A2/A0_ops_xparse": [
+      0.7122,
+      0.685,
+      0.7267
+     ],
+     "A3/A0_ops_xparse": [
+      0.7518,
+      0.7228,
+      0.7671
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7518,
+      0.7229,
+      0.767
+     ],
+     "A0_median_ops_xparse": 25360.5,
+     "A1/A0_ns": [
+      1.1791,
+      1.1138,
+      1.2165
+     ],
+     "A2/A0_ns": [
+      0.9806,
+      0.943,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1791,
+      1.1155,
+      1.2168
+     ],
+     "A3s/A0_ns": [
+      1.1791,
+      1.1159,
+      1.2161
+     ],
+     "A0_median_ns": 3775500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 15888.0,
+      "encode": 2048.0,
+      "solve": 20240.5,
+      "decode": 1024.0,
+      "verify": 2048.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 1024.0,
+      "parse": 15888.0,
+      "encode": 4096.0,
+      "solve": 11264.0,
+      "decode": 1024.0,
+      "verify": 2048.0
+     }
+    },
+    "2048": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8175,
+      0.8033,
+      0.8306
+     ],
+     "A2/A0_ops": [
+      0.7905,
+      0.7741,
+      0.8057
+     ],
+     "A3/A0_ops": [
+      0.8175,
+      0.8034,
+      0.8305
+     ],
+     "A3s/A0_ops": [
+      0.8175,
+      0.8033,
+      0.8302
+     ],
+     "A0_median_ops": 85504.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7366,
+      0.7354,
+      0.7374
+     ],
+     "A2/A0_ops_xparse": [
+      0.6978,
+      0.6967,
+      0.6986
+     ],
+     "A3/A0_ops_xparse": [
+      0.7366,
+      0.7354,
+      0.7375
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7366,
+      0.7355,
+      0.7374
+     ],
+     "A0_median_ops_xparse": 52754.0,
+     "A1/A0_ns": [
+      1.2164,
+      1.2026,
+      1.2303
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2164,
+      1.2032,
+      1.2293
+     ],
+     "A3s/A0_ns": [
+      1.2164,
+      1.2037,
+      1.2295
+     ],
+     "A0_median_ns": 7580000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 32773.0,
+      "encode": 4096.0,
+      "solve": 42514.0,
+      "decode": 2048.0,
+      "verify": 4096.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 2048.0,
+      "parse": 32773.0,
+      "encode": 8192.0,
+      "solve": 22528.0,
+      "decode": 2048.0,
+      "verify": 4096.0
+     }
+    },
+    "4096": {
+     "count": 24,
+     "A1/A0_ops": [
+      0.8067,
+      0.7899,
+      0.8232
+     ],
+     "A2/A0_ops": [
+      0.7801,
+      0.7614,
+      0.7988
+     ],
+     "A3/A0_ops": [
+      0.8067,
+      0.7892,
+      0.8245
+     ],
+     "A3s/A0_ops": [
+      0.8067,
+      0.7893,
+      0.8241
+     ],
+     "A0_median_ops": 175127.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.7216,
+      0.7099,
+      0.7371
+     ],
+     "A2/A0_ops_xparse": [
+      0.6835,
+      0.6725,
+      0.6993
+     ],
+     "A3/A0_ops_xparse": [
+      0.7216,
+      0.7097,
+      0.7373
+     ],
+     "A3s/A0_ops_xparse": [
+      0.7216,
+      0.7098,
+      0.7371
+     ],
+     "A0_median_ops_xparse": 109588.0,
+     "A1/A0_ns": [
+      1.2633,
+      1.211,
+      1.3285
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2633,
+      1.209,
+      1.3322
+     ],
+     "A3s/A0_ns": [
+      1.2633,
+      1.2115,
+      1.3347
+     ],
+     "A0_median_ns": 15285500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 65541.0,
+      "encode": 8192.0,
+      "solve": 89109.0,
+      "decode": 4096.0,
+      "verify": 8192.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 4096.0,
+      "parse": 65541.0,
+      "encode": 16384.0,
+      "solve": 45056.0,
+      "decode": 4096.0,
+      "verify": 8192.0
+     }
+    }
+   }
+  },
+  "csp_2sat_dense": {
+   "SAT": {
+    "8": {
+     "count": 22,
+     "A1/A0_ops": [
+      1.0478,
+      1.0367,
+      1.059
+     ],
+     "A2/A0_ops": [
+      0.9953,
+      0.9906,
+      0.9986
+     ],
+     "A3/A0_ops": [
+      1.0478,
+      1.0361,
+      1.0594
+     ],
+     "A3s/A0_ops": [
+      1.0478,
+      1.0363,
+      1.0592
+     ],
+     "A0_median_ops": 369.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.045,
+     "A1/A0_ops_xparse": [
+      1.0777,
+      1.0607,
+      1.0932
+     ],
+     "A2/A0_ops_xparse": [
+      0.9908,
+      0.9813,
+      0.9976
+     ],
+     "A3/A0_ops_xparse": [
+      1.0777,
+      1.0606,
+      1.0937
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0777,
+      1.0611,
+      1.0934
+     ],
+     "A0_median_ops_xparse": 186.5,
+     "A1/A0_ns": [
+      1.1046,
+      1.0836,
+      1.1245
+     ],
+     "A2/A0_ns": [
+      0.9971,
+      0.9924,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1046,
+      1.0833,
+      1.1252
+     ],
+     "A3s/A0_ns": [
+      1.1046,
+      1.0827,
+      1.1254
+     ],
+     "A0_median_ns": 43000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 177.0,
+      "encode": 24.0,
+      "solve": 130.5,
+      "decode": 8.0,
+      "verify": 24.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 12.0,
+      "parse": 177.0,
+      "encode": 48.0,
+      "solve": 112.0,
+      "decode": 8.0,
+      "verify": 24.0
+     }
+    },
+    "16": {
+     "count": 20,
+     "A1/A0_ops": [
+      1.0248,
+      1.0172,
+      1.0319
+     ],
+     "A2/A0_ops": [
+      0.9874,
+      0.9797,
+      0.9936
+     ],
+     "A3/A0_ops": [
+      1.0248,
+      1.017,
+      1.0314
+     ],
+     "A3s/A0_ops": [
+      1.0248,
+      1.0176,
+      1.0315
+     ],
+     "A0_median_ops": 735.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.1,
+     "A1/A0_ops_xparse": [
+      1.0417,
+      1.0302,
+      1.0524
+     ],
+     "A2/A0_ops_xparse": [
+      0.9799,
+      0.9694,
+      0.9896
+     ],
+     "A3/A0_ops_xparse": [
+      1.0417,
+      1.0302,
+      1.0522
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0417,
+      1.0304,
+      1.0523
+     ],
+     "A0_median_ops_xparse": 388.5,
+     "A1/A0_ns": [
+      1.1517,
+      1.129,
+      1.1755
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1517,
+      1.1283,
+      1.1742
+     ],
+     "A3s/A0_ns": [
+      1.1517,
+      1.1276,
+      1.1741
+     ],
+     "A0_median_ns": 78500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 349.0,
+      "encode": 48.0,
+      "solve": 276.5,
+      "decode": 16.0,
+      "verify": 48.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 24.0,
+      "parse": 349.0,
+      "encode": 96.0,
+      "solve": 224.0,
+      "decode": 16.0,
+      "verify": 48.0
+     }
+    },
+    "32": {
+     "count": 15,
+     "A1/A0_ops": [
+      0.9951,
+      0.988,
+      1.0016
+     ],
+     "A2/A0_ops": [
+      0.96,
+      0.9522,
+      0.9661
+     ],
+     "A3/A0_ops": [
+      0.9951,
+      0.9881,
+      1.0016
+     ],
+     "A3s/A0_ops": [
+      0.9951,
+      0.9882,
+      1.0013
+     ],
+     "A0_median_ops": 1523,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.6,
+     "A1/A0_ops_xparse": [
+      0.991,
+      0.9803,
+      1.0008
+     ],
+     "A2/A0_ops_xparse": [
+      0.9327,
+      0.922,
+      0.9426
+     ],
+     "A3/A0_ops_xparse": [
+      0.991,
+      0.9807,
+      1.0011
+     ],
+     "A3s/A0_ops_xparse": [
+      0.991,
+      0.9805,
+      1.0009
+     ],
+     "A0_median_ops_xparse": 818,
+     "A1/A0_ns": [
+      1.1393,
+      1.11,
+      1.1675
+     ],
+     "A2/A0_ns": [
+      0.9965,
+      0.9896,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1393,
+      1.1084,
+      1.1661
+     ],
+     "A3s/A0_ns": [
+      1.1393,
+      1.1095,
+      1.1668
+     ],
+     "A0_median_ns": 154000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 693,
+      "encode": 96,
+      "solve": 594,
+      "decode": 32,
+      "verify": 96
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 48,
+      "parse": 693,
+      "encode": 192,
+      "solve": 448,
+      "decode": 32,
+      "verify": 96
+     }
+    },
+    "64": {
+     "count": 9,
+     "A1/A0_ops": [
+      0.9795,
+      0.9758,
+      0.983
+     ],
+     "A2/A0_ops": [
+      0.9431,
+      0.9375,
+      0.949
+     ],
+     "A3/A0_ops": [
+      0.9795,
+      0.976,
+      0.9828
+     ],
+     "A3s/A0_ops": [
+      0.9795,
+      0.9757,
+      0.9827
+     ],
+     "A0_median_ops": 3052,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9666,
+      0.9591,
+      0.9736
+     ],
+     "A2/A0_ops_xparse": [
+      0.9098,
+      0.9023,
+      0.916
+     ],
+     "A3/A0_ops_xparse": [
+      0.9666,
+      0.9589,
+      0.9733
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9666,
+      0.9594,
+      0.9738
+     ],
+     "A0_median_ops_xparse": 1682,
+     "A1/A0_ns": [
+      1.195,
+      1.1726,
+      1.2145
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.195,
+      1.1709,
+      1.2148
+     ],
+     "A3s/A0_ns": [
+      1.195,
+      1.1719,
+      1.215
+     ],
+     "A0_median_ns": 296000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 1381,
+      "encode": 192,
+      "solve": 1234,
+      "decode": 64,
+      "verify": 192
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 96,
+      "parse": 1381,
+      "encode": 384,
+      "solve": 896,
+      "decode": 64,
+      "verify": 192
+     }
+    },
+    "128": {
+     "count": 3,
+     "A1/A0_ops": [
+      0.9398,
+      0.9177,
+      0.9518
+     ],
+     "A2/A0_ops": [
+      0.8943,
+      0.8733,
+      0.9058
+     ],
+     "A3/A0_ops": [
+      0.9398,
+      0.9177,
+      0.9518
+     ],
+     "A3s/A0_ops": [
+      0.9398,
+      0.9177,
+      0.9518
+     ],
+     "A0_median_ops": 4177,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.9277,
+      0.9017,
+      0.942
+     ],
+     "A2/A0_ops_xparse": [
+      0.8732,
+      0.8486,
+      0.8866
+     ],
+     "A3/A0_ops_xparse": [
+      0.9277,
+      0.9017,
+      0.942
+     ],
+     "A3s/A0_ops_xparse": [
+      0.9277,
+      0.9017,
+      0.942
+     ],
+     "A0_median_ops_xparse": 3472,
+     "A1/A0_ns": [
+      1.2246,
+      1.1629,
+      1.2772
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2246,
+      1.1629,
+      1.2772
+     ],
+     "A3s/A0_ns": [
+      1.2246,
+      1.1629,
+      1.2772
+     ],
+     "A0_median_ns": 505000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 705,
+      "encode": 384,
+      "solve": 2576,
+      "decode": 128,
+      "verify": 384
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 192,
+      "parse": 705,
+      "encode": 768,
+      "solve": 1792,
+      "decode": 128,
+      "verify": 384
+     }
+    },
+    "256": {
+     "count": 3,
+     "A1/A0_ops": [
+      0.9119,
+      0.9014,
+      0.9193
+     ],
+     "A2/A0_ops": [
+      0.8678,
+      0.8578,
+      0.8748
+     ],
+     "A3/A0_ops": [
+      0.9119,
+      0.9014,
+      0.9193
+     ],
+     "A3s/A0_ops": [
+      0.9119,
+      0.9014,
+      0.9193
+     ],
+     "A0_median_ops": 8674,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 1.0,
+     "A1/A0_ops_xparse": [
+      0.8949,
+      0.8826,
+      0.9035
+     ],
+     "A2/A0_ops_xparse": [
+      0.8422,
+      0.8307,
+      0.8504
+     ],
+     "A3/A0_ops_xparse": [
+      0.8949,
+      0.8826,
+      0.9035
+     ],
+     "A3s/A0_ops_xparse": [
+      0.8949,
+      0.8826,
+      0.9035
+     ],
+     "A0_median_ops_xparse": 7265,
+     "A1/A0_ns": [
+      1.215,
+      1.2052,
+      1.2239
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.215,
+      1.2052,
+      1.2239
+     ],
+     "A3s/A0_ns": [
+      1.215,
+      1.2052,
+      1.2239
+     ],
+     "A0_median_ns": 1061000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 1409,
+      "encode": 768,
+      "solve": 5473,
+      "decode": 256,
+      "verify": 768
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 384,
+      "parse": 1409,
+      "encode": 1536,
+      "solve": 3584,
+      "decode": 256,
+      "verify": 768
+     }
+    }
+   },
+   "UNSAT": {
+    "8": {
+     "count": 2,
+     "A1/A0_ops": [
+      1.4019,
+      1.3009,
+      1.5106
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4019,
+      1.3009,
+      1.5106
+     ],
+     "A3s/A0_ops": [
+      1.4019,
+      1.3009,
+      1.5106
+     ],
+     "A0_median_ops": 258.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.6613,
+      1.6513,
+      1.6713
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.6613,
+      1.6513,
+      1.6713
+     ],
+     "A3s/A0_ops_xparse": [
+      1.6613,
+      1.6513,
+      1.6713
+     ],
+     "A0_median_ops_xparse": 147.5,
+     "A1/A0_ns": [
+      1.6366,
+      1.5,
+      1.7857
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6366,
+      1.5,
+      1.7857
+     ],
+     "A3s/A0_ns": [
+      1.6366,
+      1.5,
+      1.7857
+     ],
+     "A0_median_ns": 33000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 111.0,
+      "encode": 24.0,
+      "solve": 123.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 12.0,
+      "parse": 111.0,
+      "encode": 48.0,
+      "solve": 112.0,
+      "decode": 42.0,
+      "verify": 31.0
+     }
+    },
+    "16": {
+     "count": 4,
+     "A1/A0_ops": [
+      1.3001,
+      1.1933,
+      1.3966
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3001,
+      1.1933,
+      1.3966
+     ],
+     "A3s/A0_ops": [
+      1.3001,
+      1.1933,
+      1.3966
+     ],
+     "A0_median_ops": 537.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.4716,
+      1.3274,
+      1.5917
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.4716,
+      1.3274,
+      1.5917
+     ],
+     "A3s/A0_ops_xparse": [
+      1.4716,
+      1.3274,
+      1.5917
+     ],
+     "A0_median_ops_xparse": 318.5,
+     "A1/A0_ns": [
+      1.5353,
+      1.3626,
+      1.6556
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5353,
+      1.3626,
+      1.6556
+     ],
+     "A3s/A0_ns": [
+      1.5353,
+      1.3626,
+      1.6556
+     ],
+     "A0_median_ns": 62000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 219.0,
+      "encode": 48.0,
+      "solve": 270.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 24.0,
+      "parse": 219.0,
+      "encode": 96.0,
+      "solve": 224.0,
+      "decode": 72.5,
+      "verify": 57.0
+     }
+    },
+    "32": {
+     "count": 9,
+     "A1/A0_ops": [
+      1.3177,
+      1.2484,
+      1.398
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3177,
+      1.2487,
+      1.3955
+     ],
+     "A3s/A0_ops": [
+      1.3177,
+      1.2469,
+      1.3969
+     ],
+     "A0_median_ops": 1329,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.5144,
+      1.4655,
+      1.5767
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.5144,
+      1.4636,
+      1.5752
+     ],
+     "A3s/A0_ops_xparse": [
+      1.5144,
+      1.4644,
+      1.5767
+     ],
+     "A0_median_ops_xparse": 654,
+     "A1/A0_ns": [
+      1.611,
+      1.5331,
+      1.7163
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.611,
+      1.5333,
+      1.7111
+     ],
+     "A3s/A0_ns": [
+      1.611,
+      1.5303,
+      1.7141
+     ],
+     "A0_median_ns": 124000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 693,
+      "encode": 96,
+      "solve": 558,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 48,
+      "parse": 693,
+      "encode": 192,
+      "solve": 448,
+      "decode": 184,
+      "verify": 113
+     }
+    },
+    "64": {
+     "count": 15,
+     "A1/A0_ops": [
+      1.2123,
+      1.1771,
+      1.2476
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.2123,
+      1.1786,
+      1.2482
+     ],
+     "A3s/A0_ops": [
+      1.2123,
+      1.1762,
+      1.2491
+     ],
+     "A0_median_ops": 2687,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.3637,
+      1.3203,
+      1.403
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.3637,
+      1.3213,
+      1.4029
+     ],
+     "A3s/A0_ops_xparse": [
+      1.3637,
+      1.321,
+      1.4045
+     ],
+     "A0_median_ops_xparse": 1306,
+     "A1/A0_ns": [
+      1.6095,
+      1.5453,
+      1.6725
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6095,
+      1.5409,
+      1.6739
+     ],
+     "A3s/A0_ns": [
+      1.6095,
+      1.5394,
+      1.6739
+     ],
+     "A0_median_ns": 225000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 1328,
+      "encode": 192,
+      "solve": 1114,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 96,
+      "parse": 1328,
+      "encode": 384,
+      "solve": 896,
+      "decode": 231,
+      "verify": 211
+     }
+    },
+    "128": {
+     "count": 21,
+     "A1/A0_ops": [
+      1.1926,
+      1.1655,
+      1.2224
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1926,
+      1.165,
+      1.2238
+     ],
+     "A3s/A0_ops": [
+      1.1926,
+      1.1647,
+      1.2229
+     ],
+     "A0_median_ops": 5476,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.3464,
+      1.3119,
+      1.3805
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.3464,
+      1.3118,
+      1.379
+     ],
+     "A3s/A0_ops_xparse": [
+      1.3464,
+      1.3104,
+      1.3802
+     ],
+     "A0_median_ops_xparse": 2719,
+     "A1/A0_ns": [
+      1.6305,
+      1.5806,
+      1.6848
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6305,
+      1.5797,
+      1.6841
+     ],
+     "A3s/A0_ns": [
+      1.6305,
+      1.5798,
+      1.6822
+     ],
+     "A0_median_ns": 481000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 2757,
+      "encode": 384,
+      "solve": 2335,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 192,
+      "parse": 2757,
+      "encode": 768,
+      "solve": 1792,
+      "decode": 515,
+      "verify": 407
+     }
+    },
+    "256": {
+     "count": 21,
+     "A1/A0_ops": [
+      1.1481,
+      1.1339,
+      1.1625
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1481,
+      1.1346,
+      1.1627
+     ],
+     "A3s/A0_ops": [
+      1.1481,
+      1.1345,
+      1.1623
+     ],
+     "A0_median_ops": 11157,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.2678,
+      1.2438,
+      1.2923
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.2678,
+      1.2447,
+      1.2923
+     ],
+     "A3s/A0_ops_xparse": [
+      1.2678,
+      1.2464,
+      1.2916
+     ],
+     "A0_median_ops_xparse": 5634,
+     "A1/A0_ns": [
+      1.6415,
+      1.6148,
+      1.6701
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6415,
+      1.6133,
+      1.6687
+     ],
+     "A3s/A0_ns": [
+      1.6415,
+      1.6131,
+      1.6707
+     ],
+     "A0_median_ns": 968000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 5509,
+      "encode": 768,
+      "solve": 4866,
+      "decode": 0,
+      "verify": 0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 384,
+      "parse": 5509,
+      "encode": 1536,
+      "solve": 3584,
+      "decode": 872,
+      "verify": 792
+     }
+    },
+    "512": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1426,
+      1.1244,
+      1.1635
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1426,
+      1.1234,
+      1.1633
+     ],
+     "A3s/A0_ops": [
+      1.1426,
+      1.1239,
+      1.1628
+     ],
+     "A0_median_ops": 22581.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.2364,
+      1.2127,
+      1.2572
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.2364,
+      1.214,
+      1.2592
+     ],
+     "A3s/A0_ops_xparse": [
+      1.2364,
+      1.2132,
+      1.2598
+     ],
+     "A0_median_ops_xparse": 11617.5,
+     "A1/A0_ns": [
+      1.6851,
+      1.6493,
+      1.7223
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6851,
+      1.6503,
+      1.7216
+     ],
+     "A3s/A0_ns": [
+      1.6851,
+      1.6504,
+      1.7221
+     ],
+     "A0_median_ns": 1926000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 11013.0,
+      "encode": 1536.0,
+      "solve": 10081.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 768.0,
+      "parse": 11013.0,
+      "encode": 3072.0,
+      "solve": 7168.0,
+      "decode": 1881.0,
+      "verify": 1566.0
+     }
+    },
+    "1024": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1219,
+      1.1049,
+      1.1403
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1219,
+      1.1058,
+      1.1416
+     ],
+     "A3s/A0_ops": [
+      1.1219,
+      1.106,
+      1.1417
+     ],
+     "A0_median_ops": 45482.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.1986,
+      1.1755,
+      1.2202
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.1986,
+      1.1777,
+      1.2194
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1986,
+      1.1774,
+      1.2201
+     ],
+     "A0_median_ops_xparse": 24137.5,
+     "A1/A0_ns": [
+      1.7207,
+      1.6804,
+      1.7643
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7207,
+      1.6786,
+      1.7688
+     ],
+     "A3s/A0_ns": [
+      1.7207,
+      1.6786,
+      1.7646
+     ],
+     "A0_median_ns": 3775000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 21248.0,
+      "encode": 3072.0,
+      "solve": 21065.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 1536.0,
+      "parse": 21248.0,
+      "encode": 6144.0,
+      "solve": 14336.0,
+      "decode": 4080.0,
+      "verify": 3107.5
+     }
+    },
+    "2048": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0865,
+      1.0745,
+      1.0991
+     ],
+     "A2/A0_ops": [
+      0.9994,
+      0.9983,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.0865,
+      1.0743,
+      1.0978
+     ],
+     "A3s/A0_ops": [
+      1.0865,
+      1.0743,
+      1.0987
+     ],
+     "A0_median_ops": 93489.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.143,
+      1.1236,
+      1.1637
+     ],
+     "A2/A0_ops_xparse": [
+      0.9989,
+      0.9966,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.143,
+      1.1231,
+      1.1631
+     ],
+     "A3s/A0_ops_xparse": [
+      1.143,
+      1.1238,
+      1.163
+     ],
+     "A0_median_ops_xparse": 49835.5,
+     "A1/A0_ns": [
+      1.7223,
+      1.6834,
+      1.765
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7223,
+      1.6845,
+      1.7652
+     ],
+     "A3s/A0_ns": [
+      1.7223,
+      1.6841,
+      1.766
+     ],
+     "A0_median_ns": 7548500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 44037.0,
+      "encode": 6144.0,
+      "solve": 43691.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 3072.0,
+      "parse": 44037.0,
+      "encode": 12288.0,
+      "solve": 28672.0,
+      "decode": 7127.5,
+      "verify": 6181.0
+     }
+    },
+    "4096": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0588,
+      1.048,
+      1.0712
+     ],
+     "A2/A0_ops": [
+      0.9972,
+      0.9942,
+      0.9997
+     ],
+     "A3/A0_ops": [
+      1.0588,
+      1.048,
+      1.0717
+     ],
+     "A3s/A0_ops": [
+      1.0588,
+      1.0474,
+      1.0711
+     ],
+     "A0_median_ops": 191242.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0928,
+      1.0782,
+      1.1065
+     ],
+     "A2/A0_ops_xparse": [
+      0.9954,
+      0.9904,
+      0.9995
+     ],
+     "A3/A0_ops_xparse": [
+      1.0928,
+      1.0788,
+      1.1063
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0928,
+      1.0795,
+      1.1062
+     ],
+     "A0_median_ops_xparse": 103463.0,
+     "A1/A0_ns": [
+      1.7176,
+      1.6274,
+      1.8138
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7176,
+      1.6308,
+      1.808
+     ],
+     "A3s/A0_ns": [
+      1.7176,
+      1.628,
+      1.8132
+     ],
+     "A0_median_ns": 15099500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 88069.0,
+      "encode": 12288.0,
+      "solve": 91175.0,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 6144.0,
+      "parse": 88069.0,
+      "encode": 24576.0,
+      "solve": 57344.0,
+      "decode": 12809.5,
+      "verify": 12325.5
+     }
+    }
+   },
+   "all": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0735,
+      1.0433,
+      1.1156
+     ],
+     "A2/A0_ops": [
+      0.9957,
+      0.9915,
+      0.9988
+     ],
+     "A3/A0_ops": [
+      1.0735,
+      1.0425,
+      1.1156
+     ],
+     "A3s/A0_ops": [
+      1.0735,
+      1.0433,
+      1.115
+     ],
+     "A0_median_ops": 365.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.042,
+     "A1/A0_ops_xparse": [
+      1.1173,
+      1.0714,
+      1.1811
+     ],
+     "A2/A0_ops_xparse": [
+      0.9916,
+      0.9831,
+      0.9981
+     ],
+     "A3/A0_ops_xparse": [
+      1.1173,
+      1.0711,
+      1.1843
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1173,
+      1.0713,
+      1.1788
+     ],
+     "A0_median_ops_xparse": 186.0,
+     "A1/A0_ns": [
+      1.1413,
+      1.0951,
+      1.2021
+     ],
+     "A2/A0_ns": [
+      0.9974,
+      0.993,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.1413,
+      1.0964,
+      1.2062
+     ],
+     "A3s/A0_ns": [
+      1.1413,
+      1.0957,
+      1.2016
+     ],
+     "A0_median_ns": 42500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 177.0,
+      "encode": 24.0,
+      "solve": 130.0,
+      "decode": 8.0,
+      "verify": 24.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 12.0,
+      "parse": 177.0,
+      "encode": 48.0,
+      "solve": 112.0,
+      "decode": 8.0,
+      "verify": 24.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0662,
+      1.0312,
+      1.1137
+     ],
+     "A2/A0_ops": [
+      0.9895,
+      0.9827,
+      0.9949
+     ],
+     "A3/A0_ops": [
+      1.0662,
+      1.0308,
+      1.1133
+     ],
+     "A3s/A0_ops": [
+      1.0662,
+      1.0297,
+      1.1138
+     ],
+     "A0_median_ops": 731.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.083,
+     "A1/A0_ops_xparse": [
+      1.1034,
+      1.0477,
+      1.1703
+     ],
+     "A2/A0_ops_xparse": [
+      0.9832,
+      0.9734,
+      0.9915
+     ],
+     "A3/A0_ops_xparse": [
+      1.1034,
+      1.0522,
+      1.17
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1034,
+      1.0525,
+      1.1671
+     ],
+     "A0_median_ops_xparse": 386.5,
+     "A1/A0_ns": [
+      1.2083,
+      1.1547,
+      1.2732
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2083,
+      1.1552,
+      1.274
+     ],
+     "A3s/A0_ns": [
+      1.2083,
+      1.1561,
+      1.2749
+     ],
+     "A0_median_ns": 77500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 349.0,
+      "encode": 48.0,
+      "solve": 276.5,
+      "decode": 16.0,
+      "verify": 48.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 24.0,
+      "parse": 349.0,
+      "encode": 96.0,
+      "solve": 224.0,
+      "decode": 16.0,
+      "verify": 48.0
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1056,
+      1.0426,
+      1.18
+     ],
+     "A2/A0_ops": [
+      0.9748,
+      0.9657,
+      0.9838
+     ],
+     "A3/A0_ops": [
+      1.1056,
+      1.0463,
+      1.1761
+     ],
+     "A3s/A0_ops": [
+      1.1056,
+      1.044,
+      1.175
+     ],
+     "A0_median_ops": 1419.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.375,
+     "A1/A0_ops_xparse": [
+      1.1618,
+      1.0716,
+      1.2604
+     ],
+     "A2/A0_ops_xparse": [
+      0.9574,
+      0.943,
+      0.9717
+     ],
+     "A3/A0_ops_xparse": [
+      1.1618,
+      1.0714,
+      1.263
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1618,
+      1.073,
+      1.2632
+     ],
+     "A0_median_ops_xparse": 807.0,
+     "A1/A0_ns": [
+      1.2974,
+      1.2074,
+      1.3994
+     ],
+     "A2/A0_ns": [
+      0.9978,
+      0.9935,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.2974,
+      1.2157,
+      1.403
+     ],
+     "A3s/A0_ns": [
+      1.2974,
+      1.2144,
+      1.3964
+     ],
+     "A0_median_ns": 145000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 693.0,
+      "encode": 96.0,
+      "solve": 584.5,
+      "decode": 32.0,
+      "verify": 96.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 48.0,
+      "parse": 693.0,
+      "encode": 192.0,
+      "solve": 448.0,
+      "decode": 32.0,
+      "verify": 96.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1191,
+      1.0682,
+      1.1693
+     ],
+     "A2/A0_ops": [
+      0.9783,
+      0.9667,
+      0.9897
+     ],
+     "A3/A0_ops": [
+      1.1191,
+      1.0698,
+      1.1706
+     ],
+     "A3s/A0_ops": [
+      1.1191,
+      1.0709,
+      1.1702
+     ],
+     "A0_median_ops": 2719.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.375,
+     "A1/A0_ops_xparse": [
+      1.1986,
+      1.1149,
+      1.2843
+     ],
+     "A2/A0_ops_xparse": [
+      0.9652,
+      0.9472,
+      0.9824
+     ],
+     "A3/A0_ops_xparse": [
+      1.1986,
+      1.1146,
+      1.2837
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1986,
+      1.1159,
+      1.2873
+     ],
+     "A0_median_ops_xparse": 1356.5,
+     "A1/A0_ns": [
+      1.4394,
+      1.3538,
+      1.533
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4394,
+      1.3485,
+      1.5386
+     ],
+     "A3s/A0_ns": [
+      1.4394,
+      1.3468,
+      1.5284
+     ],
+     "A0_median_ns": 244500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 1355.0,
+      "encode": 192.0,
+      "solve": 1164.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 96.0,
+      "parse": 1355.0,
+      "encode": 384.0,
+      "solve": 896.0,
+      "decode": 141.5,
+      "verify": 203.5
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1576,
+      1.1111,
+      1.1992
+     ],
+     "A2/A0_ops": [
+      0.9861,
+      0.97,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1576,
+      1.1141,
+      1.2008
+     ],
+     "A3s/A0_ops": [
+      1.1576,
+      1.113,
+      1.199
+     ],
+     "A0_median_ops": 5475.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.125,
+     "A1/A0_ops_xparse": [
+      1.2851,
+      1.2109,
+      1.3512
+     ],
+     "A2/A0_ops_xparse": [
+      0.9832,
+      0.9634,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.2851,
+      1.2147,
+      1.3502
+     ],
+     "A3s/A0_ops_xparse": [
+      1.2851,
+      1.2117,
+      1.3533
+     ],
+     "A0_median_ops_xparse": 2721.0,
+     "A1/A0_ns": [
+      1.5732,
+      1.4989,
+      1.6413
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5732,
+      1.4997,
+      1.6445
+     ],
+     "A3s/A0_ns": [
+      1.5732,
+      1.499,
+      1.6457
+     ],
+     "A0_median_ns": 484000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 2757.0,
+      "encode": 384.0,
+      "solve": 2337.0,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 192.0,
+      "parse": 2757.0,
+      "encode": 768.0,
+      "solve": 1792.0,
+      "decode": 483.5,
+      "verify": 406.0
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1155,
+      1.077,
+      1.148
+     ],
+     "A2/A0_ops": [
+      0.9824,
+      0.9612,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1155,
+      1.0752,
+      1.1494
+     ],
+     "A3s/A0_ops": [
+      1.1155,
+      1.0772,
+      1.1488
+     ],
+     "A0_median_ops": 11086.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.125,
+     "A1/A0_ops_xparse": [
+      1.2138,
+      1.154,
+      1.2676
+     ],
+     "A2/A0_ops_xparse": [
+      0.9788,
+      0.9518,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.2138,
+      1.1504,
+      1.2688
+     ],
+     "A3s/A0_ops_xparse": [
+      1.2138,
+      1.1513,
+      1.264
+     ],
+     "A0_median_ops_xparse": 5636.5,
+     "A1/A0_ns": [
+      1.5809,
+      1.5113,
+      1.6432
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5809,
+      1.5078,
+      1.6423
+     ],
+     "A3s/A0_ns": [
+      1.5809,
+      1.5075,
+      1.6417
+     ],
+     "A0_median_ns": 974000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 5509.0,
+      "encode": 768.0,
+      "solve": 4868.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 384.0,
+      "parse": 5509.0,
+      "encode": 1536.0,
+      "solve": 3584.0,
+      "decode": 821.0,
+      "verify": 792.0
+     }
+    },
+    "512": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1426,
+      1.1241,
+      1.1625
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1426,
+      1.1239,
+      1.1619
+     ],
+     "A3s/A0_ops": [
+      1.1426,
+      1.1248,
+      1.1629
+     ],
+     "A0_median_ops": 22581.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.2364,
+      1.2136,
+      1.2582
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.2364,
+      1.215,
+      1.2581
+     ],
+     "A3s/A0_ops_xparse": [
+      1.2364,
+      1.2135,
+      1.2586
+     ],
+     "A0_median_ops_xparse": 11617.5,
+     "A1/A0_ns": [
+      1.6851,
+      1.6478,
+      1.723
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6851,
+      1.6499,
+      1.724
+     ],
+     "A3s/A0_ns": [
+      1.6851,
+      1.6498,
+      1.724
+     ],
+     "A0_median_ns": 1926000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 11013.0,
+      "encode": 1536.0,
+      "solve": 10081.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 768.0,
+      "parse": 11013.0,
+      "encode": 3072.0,
+      "solve": 7168.0,
+      "decode": 1881.0,
+      "verify": 1566.0
+     }
+    },
+    "1024": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.1219,
+      1.1053,
+      1.1403
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.1219,
+      1.1057,
+      1.1405
+     ],
+     "A3s/A0_ops": [
+      1.1219,
+      1.1042,
+      1.1412
+     ],
+     "A0_median_ops": 45482.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.1986,
+      1.1765,
+      1.2209
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.1986,
+      1.1777,
+      1.221
+     ],
+     "A3s/A0_ops_xparse": [
+      1.1986,
+      1.1768,
+      1.2208
+     ],
+     "A0_median_ops_xparse": 24137.5,
+     "A1/A0_ns": [
+      1.7207,
+      1.6794,
+      1.7681
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7207,
+      1.6785,
+      1.7656
+     ],
+     "A3s/A0_ns": [
+      1.7207,
+      1.6768,
+      1.7643
+     ],
+     "A0_median_ns": 3775000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 21248.0,
+      "encode": 3072.0,
+      "solve": 21065.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 1536.0,
+      "parse": 21248.0,
+      "encode": 6144.0,
+      "solve": 14336.0,
+      "decode": 4080.0,
+      "verify": 3107.5
+     }
+    },
+    "2048": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0865,
+      1.0741,
+      1.0992
+     ],
+     "A2/A0_ops": [
+      0.9994,
+      0.9983,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.0865,
+      1.0747,
+      1.0985
+     ],
+     "A3s/A0_ops": [
+      1.0865,
+      1.0746,
+      1.0986
+     ],
+     "A0_median_ops": 93489.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.143,
+      1.1233,
+      1.1627
+     ],
+     "A2/A0_ops_xparse": [
+      0.9989,
+      0.9966,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.143,
+      1.1229,
+      1.1621
+     ],
+     "A3s/A0_ops_xparse": [
+      1.143,
+      1.1227,
+      1.1626
+     ],
+     "A0_median_ops_xparse": 49835.5,
+     "A1/A0_ns": [
+      1.7223,
+      1.6848,
+      1.7649
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7223,
+      1.6839,
+      1.764
+     ],
+     "A3s/A0_ns": [
+      1.7223,
+      1.6836,
+      1.764
+     ],
+     "A0_median_ns": 7548500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 44037.0,
+      "encode": 6144.0,
+      "solve": 43691.5,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 3072.0,
+      "parse": 44037.0,
+      "encode": 12288.0,
+      "solve": 28672.0,
+      "decode": 7127.5,
+      "verify": 6181.0
+     }
+    },
+    "4096": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.0588,
+      1.0472,
+      1.0708
+     ],
+     "A2/A0_ops": [
+      0.9972,
+      0.9941,
+      0.9997
+     ],
+     "A3/A0_ops": [
+      1.0588,
+      1.048,
+      1.0712
+     ],
+     "A3s/A0_ops": [
+      1.0588,
+      1.0473,
+      1.0707
+     ],
+     "A0_median_ops": 191242.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0928,
+      1.0794,
+      1.1064
+     ],
+     "A2/A0_ops_xparse": [
+      0.9954,
+      0.9901,
+      0.9995
+     ],
+     "A3/A0_ops_xparse": [
+      1.0928,
+      1.079,
+      1.1063
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0928,
+      1.0795,
+      1.1063
+     ],
+     "A0_median_ops_xparse": 103463.0,
+     "A1/A0_ns": [
+      1.7176,
+      1.6286,
+      1.8139
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7176,
+      1.6258,
+      1.8163
+     ],
+     "A3s/A0_ns": [
+      1.7176,
+      1.6302,
+      1.8094
+     ],
+     "A0_median_ns": 15099500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 88069.0,
+      "encode": 12288.0,
+      "solve": 91175.0,
+      "decode": 0.0,
+      "verify": 0.0
+     },
+     "stages_median_csp.2sat_scc": {
+      "recognise": 6144.0,
+      "parse": 88069.0,
+      "encode": 24576.0,
+      "solve": 57344.0,
+      "decode": 12809.5,
+      "verify": 12325.5
+     }
+    }
+   }
+  },
+  "csp_mixed": {
+   "SAT": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3931,
+      1.3372,
+      1.4475
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4911,
+      1.4234,
+      1.5564
+     ],
+     "A3s/A0_ops": [
+      1.1169,
+      1.1034,
+      1.1302
+     ],
+     "A0_median_ops": 286.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0269,
+      1.0205,
+      1.0333
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0269,
+      1.0203,
+      1.0335
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0269,
+      1.0209,
+      1.0333
+     ],
+     "A0_median_ops_xparse": 152.0,
+     "A1/A0_ns": [
+      1.4168,
+      1.3909,
+      1.4395
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5551,
+      1.5288,
+      1.579
+     ],
+     "A3s/A0_ns": [
+      1.1604,
+      1.1395,
+      1.1821
+     ],
+     "A0_median_ns": 34500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 137.0,
+      "encode": 17.0,
+      "solve": 110.0,
+      "decode": 8.0,
+      "verify": 17.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3779,
+      1.3254,
+      1.4343
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4244,
+      1.3604,
+      1.4867
+     ],
+     "A3s/A0_ops": [
+      1.0607,
+      1.0534,
+      1.067
+     ],
+     "A0_median_ops": 574.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0204,
+      1.0159,
+      1.0248
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0204,
+      1.0159,
+      1.025
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0204,
+      1.0158,
+      1.0248
+     ],
+     "A0_median_ops_xparse": 316.0,
+     "A1/A0_ns": [
+      1.4409,
+      1.4186,
+      1.4627
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5337,
+      1.5101,
+      1.5551
+     ],
+     "A3s/A0_ns": [
+      1.1174,
+      1.1097,
+      1.1254
+     ],
+     "A0_median_ns": 61000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 265.0,
+      "encode": 33.5,
+      "solve": 232.5,
+      "decode": 16.0,
+      "verify": 33.5
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3607,
+      1.3094,
+      1.4157
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3838,
+      1.3232,
+      1.4397
+     ],
+     "A3s/A0_ops": [
+      1.032,
+      1.0281,
+      1.0361
+     ],
+     "A0_median_ops": 1192.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0126,
+      1.0087,
+      1.0164
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0126,
+      1.0089,
+      1.0166
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0126,
+      1.0087,
+      1.0165
+     ],
+     "A0_median_ops_xparse": 670.0,
+     "A1/A0_ns": [
+      1.4347,
+      1.4093,
+      1.4593
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5087,
+      1.4825,
+      1.5319
+     ],
+     "A3s/A0_ns": [
+      1.0846,
+      1.0721,
+      1.0963
+     ],
+     "A0_median_ns": 114500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 525.0,
+      "encode": 67.0,
+      "solve": 502.5,
+      "decode": 32.0,
+      "verify": 67.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3528,
+      1.2953,
+      1.4076
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3642,
+      1.3085,
+      1.4186
+     ],
+     "A3s/A0_ops": [
+      1.0172,
+      1.0158,
+      1.0188
+     ],
+     "A0_median_ops": 2422.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0079,
+      1.0054,
+      1.0104
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0079,
+      1.0055,
+      1.0105
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0079,
+      1.0055,
+      1.0105
+     ],
+     "A0_median_ops_xparse": 1379.0,
+     "A1/A0_ns": [
+      1.4363,
+      1.4114,
+      1.46
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4964,
+      1.4682,
+      1.5228
+     ],
+     "A3s/A0_ns": [
+      1.0721,
+      1.0653,
+      1.0802
+     ],
+     "A0_median_ns": 225500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 1051.0,
+      "encode": 134.0,
+      "solve": 1047.0,
+      "decode": 64.0,
+      "verify": 134.0
+     }
+    },
+    "128": {
+     "count": 23,
+     "A1/A0_ops": [
+      1.3384,
+      1.2788,
+      1.3952
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3436,
+      1.2855,
+      1.4006
+     ],
+     "A3s/A0_ops": [
+      1.0082,
+      1.0074,
+      1.009
+     ],
+     "A0_median_ops": 5032,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0043,
+      1.0033,
+      1.0053
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0043,
+      1.0033,
+      1.0053
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0043,
+      1.0033,
+      1.0052
+     ],
+     "A0_median_ops_xparse": 2890,
+     "A1/A0_ns": [
+      1.4375,
+      1.4131,
+      1.4608
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4903,
+      1.4641,
+      1.5157
+     ],
+     "A3s/A0_ns": [
+      1.0632,
+      1.0583,
+      1.0684
+     ],
+     "A0_median_ns": 447000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 2101,
+      "encode": 267,
+      "solve": 2230,
+      "decode": 128,
+      "verify": 267
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3288,
+      1.2755,
+      1.38
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3314,
+      1.2778,
+      1.3833
+     ],
+     "A3s/A0_ops": [
+      1.0037,
+      1.0032,
+      1.0042
+     ],
+     "A0_median_ops": 10236.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A0_median_ops_xparse": 6073.5,
+     "A1/A0_ns": [
+      1.4087,
+      1.3852,
+      1.4301
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4583,
+      1.4313,
+      1.4821
+     ],
+     "A3s/A0_ns": [
+      1.0501,
+      1.0449,
+      1.0552
+     ],
+     "A0_median_ns": 934000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 4173.0,
+      "encode": 537.5,
+      "solve": 4738.5,
+      "decode": 256.0,
+      "verify": 537.5
+     }
+    }
+   },
+   "UNSAT": {
+    "128": {
+     "count": 1,
+     "A1/A0_ops": [
+      1.4859,
+      1.4859,
+      1.4859
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4935,
+      1.4935,
+      1.4935
+     ],
+     "A3s/A0_ops": [
+      1.0078,
+      1.0078,
+      1.0078
+     ],
+     "A0_median_ops": 4367,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0004,
+      1.0004,
+      1.0004
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0004,
+      1.0004,
+      1.0004
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0004,
+      1.0004,
+      1.0004
+     ],
+     "A0_median_ops_xparse": 2246,
+     "A1/A0_ns": [
+      1.6246,
+      1.6246,
+      1.6246
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7009,
+      1.7009,
+      1.7009
+     ],
+     "A3s/A0_ns": [
+      1.0762,
+      1.0762,
+      1.0762
+     ],
+     "A0_median_ns": 341000,
+     "stages_median_csp.direct": {
+      "recognise": 0,
+      "parse": 2121,
+      "encode": 273,
+      "solve": 1973,
+      "decode": 0,
+      "verify": 0
+     }
+    }
+   },
+   "all": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3931,
+      1.3356,
+      1.446
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4911,
+      1.4202,
+      1.5578
+     ],
+     "A3s/A0_ops": [
+      1.1169,
+      1.1038,
+      1.1304
+     ],
+     "A0_median_ops": 286.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0269,
+      1.02,
+      1.0334
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0269,
+      1.0206,
+      1.0333
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0269,
+      1.0207,
+      1.0332
+     ],
+     "A0_median_ops_xparse": 152.0,
+     "A1/A0_ns": [
+      1.4168,
+      1.3927,
+      1.4397
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5551,
+      1.5298,
+      1.578
+     ],
+     "A3s/A0_ns": [
+      1.1604,
+      1.1386,
+      1.1821
+     ],
+     "A0_median_ns": 34500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 137.0,
+      "encode": 17.0,
+      "solve": 110.0,
+      "decode": 8.0,
+      "verify": 17.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3779,
+      1.3215,
+      1.4314
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.4244,
+      1.3654,
+      1.4828
+     ],
+     "A3s/A0_ops": [
+      1.0607,
+      1.0535,
+      1.0674
+     ],
+     "A0_median_ops": 574.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0204,
+      1.016,
+      1.0252
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0204,
+      1.0156,
+      1.0251
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0204,
+      1.0156,
+      1.0251
+     ],
+     "A0_median_ops_xparse": 316.0,
+     "A1/A0_ns": [
+      1.4409,
+      1.4183,
+      1.4621
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5337,
+      1.5105,
+      1.5556
+     ],
+     "A3s/A0_ns": [
+      1.1174,
+      1.1099,
+      1.1258
+     ],
+     "A0_median_ns": 61000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 265.0,
+      "encode": 33.5,
+      "solve": 232.5,
+      "decode": 16.0,
+      "verify": 33.5
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3607,
+      1.304,
+      1.4137
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3838,
+      1.3213,
+      1.4391
+     ],
+     "A3s/A0_ops": [
+      1.032,
+      1.028,
+      1.036
+     ],
+     "A0_median_ops": 1192.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0126,
+      1.0087,
+      1.0166
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0126,
+      1.0091,
+      1.0166
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0126,
+      1.0088,
+      1.0168
+     ],
+     "A0_median_ops_xparse": 670.0,
+     "A1/A0_ns": [
+      1.4347,
+      1.4094,
+      1.4578
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.5087,
+      1.4835,
+      1.532
+     ],
+     "A3s/A0_ns": [
+      1.0846,
+      1.0713,
+      1.0973
+     ],
+     "A0_median_ns": 114500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 525.0,
+      "encode": 67.0,
+      "solve": 502.5,
+      "decode": 32.0,
+      "verify": 67.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3528,
+      1.2947,
+      1.4066
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3642,
+      1.3093,
+      1.4188
+     ],
+     "A3s/A0_ops": [
+      1.0172,
+      1.0158,
+      1.0188
+     ],
+     "A0_median_ops": 2422.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0079,
+      1.0055,
+      1.0104
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0079,
+      1.0054,
+      1.0105
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0079,
+      1.0054,
+      1.0106
+     ],
+     "A0_median_ops_xparse": 1379.0,
+     "A1/A0_ns": [
+      1.4363,
+      1.4128,
+      1.4591
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4964,
+      1.4675,
+      1.523
+     ],
+     "A3s/A0_ns": [
+      1.0721,
+      1.0658,
+      1.0794
+     ],
+     "A0_median_ns": 225500.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 1051.0,
+      "encode": 134.0,
+      "solve": 1047.0,
+      "decode": 64.0,
+      "verify": 134.0
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3442,
+      1.2891,
+      1.3988
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3495,
+      1.2939,
+      1.4049
+     ],
+     "A3s/A0_ops": [
+      1.0082,
+      1.0074,
+      1.0089
+     ],
+     "A0_median_ops": 5011.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0041,
+      1.0031,
+      1.0052
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0041,
+      1.0032,
+      1.0051
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0041,
+      1.0031,
+      1.0051
+     ],
+     "A0_median_ops_xparse": 2889.0,
+     "A1/A0_ns": [
+      1.4448,
+      1.4207,
+      1.4719
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4986,
+      1.4695,
+      1.5284
+     ],
+     "A3s/A0_ns": [
+      1.0637,
+      1.0589,
+      1.0687
+     ],
+     "A0_median_ns": 447000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 2105.0,
+      "encode": 267.5,
+      "solve": 2228.0,
+      "decode": 128.0,
+      "verify": 267.0
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.3288,
+      1.2774,
+      1.3812
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.3314,
+      1.2767,
+      1.3835
+     ],
+     "A3s/A0_ops": [
+      1.0037,
+      1.0032,
+      1.0042
+     ],
+     "A0_median_ops": 10236.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0016,
+      1.0011,
+      1.0021
+     ],
+     "A0_median_ops_xparse": 6073.5,
+     "A1/A0_ns": [
+      1.4087,
+      1.3851,
+      1.4294
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.4583,
+      1.4335,
+      1.4829
+     ],
+     "A3s/A0_ns": [
+      1.0501,
+      1.0448,
+      1.0554
+     ],
+     "A0_median_ns": 934000.0,
+     "stages_median_csp.direct": {
+      "recognise": 0.0,
+      "parse": 4173.0,
+      "encode": 537.5,
+      "solve": 4738.5,
+      "decode": 256.0,
+      "verify": 537.5
+     }
+    }
+   }
+  },
+  "graph_hops": {
+   "NO": {
+    "8": {
+     "count": 7,
+     "A1/A0_ops": [
+      2.9977,
+      2.6595,
+      3.355
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      3.0612,
+      2.7176,
+      3.42
+     ],
+     "A3s/A0_ops": [
+      3.0612,
+      2.7292,
+      3.4259
+     ],
+     "A0_median_ops": 181,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      13.8883,
+      13.2175,
+      14.6506
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      13.8883,
+      13.2,
+      14.645
+     ],
+     "A3s/A0_ops_xparse": [
+      13.8883,
+      13.1727,
+      14.6187
+     ],
+     "A0_median_ops_xparse": 32,
+     "A1/A0_ns": [
+      1.864,
+      1.7748,
+      1.961
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.0503,
+      1.9359,
+      2.1674
+     ],
+     "A3s/A0_ns": [
+      2.0503,
+      1.9376,
+      2.1678
+     ],
+     "A0_median_ns": 22000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 147,
+      "encode": 24,
+      "solve": 7,
+      "decode": 1,
+      "verify": 0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 147,
+      "encode": 73,
+      "solve": 360,
+      "decode": 1,
+      "verify": 0
+     }
+    },
+    "16": {
+     "count": 11,
+     "A1/A0_ops": [
+      5.0249,
+      3.6572,
+      6.8928
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      5.0627,
+      3.763,
+      6.8379
+     ],
+     "A3s/A0_ops": [
+      5.0627,
+      3.7544,
+      6.9749
+     ],
+     "A0_median_ops": 319,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      24.2416,
+      18.623,
+      32.0711
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      24.2416,
+      18.7135,
+      32.4528
+     ],
+     "A3s/A0_ops_xparse": [
+      24.2416,
+      18.8735,
+      31.9392
+     ],
+     "A0_median_ops_xparse": 54,
+     "A1/A0_ns": [
+      2.628,
+      2.1291,
+      3.2611
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.7971,
+      2.3109,
+      3.488
+     ],
+     "A3s/A0_ns": [
+      2.7971,
+      2.2825,
+      3.4523
+     ],
+     "A0_median_ns": 38000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 256,
+      "encode": 48,
+      "solve": 5,
+      "decode": 1,
+      "verify": 0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 256,
+      "encode": 145,
+      "solve": 765,
+      "decode": 1,
+      "verify": 0
+     }
+    },
+    "32": {
+     "count": 9,
+     "A1/A0_ops": [
+      6.0584,
+      3.9367,
+      9.5302
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      6.0798,
+      3.9136,
+      9.4493
+     ],
+     "A3s/A0_ops": [
+      6.0798,
+      3.9556,
+      9.6787
+     ],
+     "A0_median_ops": 714,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      28.6872,
+      21.5322,
+      37.5901
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      28.6872,
+      21.8281,
+      37.6397
+     ],
+     "A3s/A0_ops_xparse": [
+      28.6872,
+      21.9404,
+      38.1451
+     ],
+     "A0_median_ops_xparse": 127,
+     "A1/A0_ns": [
+      3.0996,
+      2.3572,
+      4.1117
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      3.264,
+      2.489,
+      4.2908
+     ],
+     "A3s/A0_ns": [
+      3.264,
+      2.5583,
+      4.3682
+     ],
+     "A0_median_ns": 76000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 507,
+      "encode": 96,
+      "solve": 30,
+      "decode": 1,
+      "verify": 0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 507,
+      "encode": 609,
+      "solve": 4488,
+      "decode": 1,
+      "verify": 0
+     }
+    },
+    "64": {
+     "count": 11,
+     "A1/A0_ops": [
+      7.7634,
+      6.26,
+      9.7887
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      7.7727,
+      6.3004,
+      9.7287
+     ],
+     "A3s/A0_ops": [
+      7.7727,
+      6.3056,
+      9.8644
+     ],
+     "A0_median_ops": 1255,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      44.7269,
+      39.1191,
+      51.839
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      44.7269,
+      39.2445,
+      52.1993
+     ],
+     "A3s/A0_ops_xparse": [
+      44.7269,
+      39.288,
+      51.7345
+     ],
+     "A0_median_ops_xparse": 263,
+     "A1/A0_ns": [
+      4.3108,
+      3.7496,
+      5.0192
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      4.453,
+      3.9019,
+      5.1797
+     ],
+     "A3s/A0_ns": [
+      4.453,
+      3.8997,
+      5.1688
+     ],
+     "A0_median_ns": 144000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 987,
+      "encode": 192,
+      "solve": 70,
+      "decode": 1,
+      "verify": 0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 987,
+      "encode": 1217,
+      "solve": 9445,
+      "decode": 1,
+      "verify": 0
+     }
+    },
+    "128": {
+     "count": 14,
+     "A1/A0_ops": [
+      11.7967,
+      8.7245,
+      16.6704
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      11.8019,
+      8.6427,
+      16.9316
+     ],
+     "A3s/A0_ops": [
+      11.8019,
+      8.7152,
+      16.6446
+     ],
+     "A0_median_ops": 2488.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      68.3907,
+      53.1516,
+      95.3972
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      68.3907,
+      53.1775,
+      96.371
+     ],
+     "A3s/A0_ops_xparse": [
+      68.3907,
+      53.2907,
+      94.783
+     ],
+     "A0_median_ops_xparse": 494.0,
+     "A1/A0_ns": [
+      6.0872,
+      4.9756,
+      7.9717
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      6.2271,
+      5.0459,
+      8.05
+     ],
+     "A3s/A0_ns": [
+      6.2271,
+      5.0694,
+      8.1598
+     ],
+     "A0_median_ns": 281500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 1947.0,
+      "encode": 384.0,
+      "solve": 109.0,
+      "decode": 1.0,
+      "verify": 0.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 1947.0,
+      "encode": 3073.0,
+      "solve": 25594.0,
+      "decode": 1.0,
+      "verify": 0.0
+     }
+    },
+    "256": {
+     "count": 12,
+     "A1/A0_ops": [
+      11.5617,
+      7.2788,
+      21.0021
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      11.5649,
+      7.0287,
+      20.9671
+     ],
+     "A3s/A0_ops": [
+      11.5649,
+      7.1842,
+      20.4107
+     ],
+     "A0_median_ops": 5160.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      64.3286,
+      43.2078,
+      112.1416
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      64.3286,
+      43.8533,
+      110.5274
+     ],
+     "A3s/A0_ops_xparse": [
+      64.3286,
+      43.1075,
+      111.9435
+     ],
+     "A0_median_ops_xparse": 1009.0,
+     "A1/A0_ns": [
+      6.2511,
+      4.3011,
+      10.3945
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      6.4101,
+      4.4525,
+      10.6142
+     ],
+     "A3s/A0_ns": [
+      6.4101,
+      4.498,
+      10.7288
+     ],
+     "A0_median_ns": 552000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 3867.0,
+      "encode": 768.0,
+      "solve": 240.0,
+      "decode": 1.0,
+      "verify": 0.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 3867.0,
+      "encode": 6145.0,
+      "solve": 53385.5,
+      "decode": 1.0,
+      "verify": 0.0
+     }
+    },
+    "512": {
+     "count": 15,
+     "A1/A0_ops": [
+      14.4439,
+      10.5785,
+      20.1475
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      14.4452,
+      10.5109,
+      19.9284
+     ],
+     "A3s/A0_ops": [
+      14.4452,
+      10.7311,
+      20.2346
+     ],
+     "A0_median_ops": 11166,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      75.2918,
+      64.3325,
+      90.6834
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      75.2918,
+      64.9369,
+      92.2522
+     ],
+     "A3s/A0_ops_xparse": [
+      75.2918,
+      64.1177,
+      90.7988
+     ],
+     "A0_median_ops_xparse": 1954,
+     "A1/A0_ns": [
+      6.9757,
+      5.7862,
+      8.8254
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      7.1054,
+      5.8933,
+      8.871
+     ],
+     "A3s/A0_ns": [
+      7.1054,
+      5.8933,
+      8.7962
+     ],
+     "A0_median_ns": 1148000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 7707,
+      "encode": 1536,
+      "solve": 417,
+      "decode": 1,
+      "verify": 0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 7707,
+      "encode": 12289,
+      "solve": 108169,
+      "decode": 1,
+      "verify": 0
+     }
+    }
+   },
+   "YES": {
+    "8": {
+     "count": 17,
+     "A1/A0_ops": [
+      3.4818,
+      2.9732,
+      4.0727
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      3.5417,
+      3.0449,
+      4.1417
+     ],
+     "A3s/A0_ops": [
+      3.5417,
+      3.0794,
+      4.1623
+     ],
+     "A0_median_ops": 212,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      10.1786,
+      9.2454,
+      11.247
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      10.1786,
+      9.2653,
+      11.253
+     ],
+     "A3s/A0_ops_xparse": [
+      10.1786,
+      9.2642,
+      11.2359
+     ],
+     "A0_median_ops_xparse": 63,
+     "A1/A0_ns": [
+      2.3367,
+      2.1908,
+      2.4978
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.4976,
+      2.35,
+      2.6559
+     ],
+     "A3s/A0_ns": [
+      2.4976,
+      2.3506,
+      2.6591
+     ],
+     "A0_median_ns": 28000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 147,
+      "encode": 24,
+      "solve": 11,
+      "decode": 2,
+      "verify": 26
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 147,
+      "encode": 73,
+      "solve": 419,
+      "decode": 5,
+      "verify": 26
+     }
+    },
+    "16": {
+     "count": 13,
+     "A1/A0_ops": [
+      4.447,
+      3.6909,
+      5.5429
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      4.4788,
+      3.7184,
+      5.5766
+     ],
+     "A3s/A0_ops": [
+      4.4788,
+      3.7025,
+      5.5976
+     ],
+     "A0_median_ops": 434,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      14.613,
+      12.2274,
+      17.7158
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      14.613,
+      12.2323,
+      17.8463
+     ],
+     "A3s/A0_ops_xparse": [
+      14.613,
+      12.1564,
+      17.5907
+     ],
+     "A0_median_ops_xparse": 119,
+     "A1/A0_ns": [
+      2.8639,
+      2.4931,
+      3.3334
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.9999,
+      2.6375,
+      3.4586
+     ],
+     "A3s/A0_ns": [
+      2.9999,
+      2.6325,
+      3.4209
+     ],
+     "A0_median_ns": 49000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 267,
+      "encode": 48,
+      "solve": 17,
+      "decode": 3,
+      "verify": 51
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 267,
+      "encode": 225,
+      "solve": 1541,
+      "decode": 10,
+      "verify": 51
+     }
+    },
+    "32": {
+     "count": 15,
+     "A1/A0_ops": [
+      6.3301,
+      4.871,
+      7.9822
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      6.3473,
+      4.8956,
+      8.0934
+     ],
+     "A3s/A0_ops": [
+      6.3473,
+      4.9788,
+      8.0108
+     ],
+     "A0_median_ops": 791,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      19.9546,
+      16.4978,
+      23.6965
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      19.9546,
+      16.6366,
+      23.4668
+     ],
+     "A3s/A0_ops_xparse": [
+      19.9546,
+      16.607,
+      23.7129
+     ],
+     "A0_median_ops_xparse": 246,
+     "A1/A0_ns": [
+      3.5654,
+      3.0807,
+      4.1068
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      3.6901,
+      3.2405,
+      4.2328
+     ],
+     "A3s/A0_ns": [
+      3.6901,
+      3.2197,
+      4.206
+     ],
+     "A0_median_ns": 92000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 507,
+      "encode": 96,
+      "solve": 46,
+      "decode": 4,
+      "verify": 100
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 507,
+      "encode": 609,
+      "solve": 4791,
+      "decode": 13,
+      "verify": 100
+     }
+    },
+    "64": {
+     "count": 13,
+     "A1/A0_ops": [
+      8.7107,
+      7.1676,
+      10.6172
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      8.7184,
+      7.1255,
+      10.5693
+     ],
+     "A3s/A0_ops": [
+      8.7184,
+      7.1192,
+      10.5593
+     ],
+     "A0_median_ops": 1544,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      26.1471,
+      21.9599,
+      30.4788
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      26.1471,
+      21.9898,
+      30.2995
+     ],
+     "A3s/A0_ops_xparse": [
+      26.1471,
+      21.7443,
+      30.5659
+     ],
+     "A0_median_ops_xparse": 553,
+     "A1/A0_ns": [
+      4.5525,
+      3.9031,
+      5.1787
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      4.6627,
+      4.0064,
+      5.2985
+     ],
+     "A3s/A0_ns": [
+      4.6627,
+      3.9997,
+      5.2846
+     ],
+     "A0_median_ns": 185000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 987,
+      "encode": 192,
+      "solve": 157,
+      "decode": 5,
+      "verify": 197
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 987,
+      "encode": 1537,
+      "solve": 12900,
+      "decode": 18,
+      "verify": 197
+     }
+    },
+    "128": {
+     "count": 10,
+     "A1/A0_ops": [
+      9.8893,
+      7.1647,
+      13.4639
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      9.8936,
+      7.2879,
+      13.793
+     ],
+     "A3s/A0_ops": [
+      9.8936,
+      7.2354,
+      13.8875
+     ],
+     "A0_median_ops": 3136.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      31.8093,
+      23.6341,
+      40.1038
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      31.8093,
+      23.9711,
+      40.4757
+     ],
+     "A3s/A0_ops_xparse": [
+      31.8093,
+      23.9652,
+      39.9995
+     ],
+     "A0_median_ops_xparse": 1013.0,
+     "A1/A0_ns": [
+      5.3536,
+      4.1764,
+      6.6838
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      5.4648,
+      4.297,
+      6.7975
+     ],
+     "A3s/A0_ns": [
+      5.4648,
+      4.2535,
+      6.758
+     ],
+     "A0_median_ns": 359000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 1947.0,
+      "encode": 384.0,
+      "solve": 233.0,
+      "decode": 5.5,
+      "verify": 389.5
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 1947.0,
+      "encode": 3387.5,
+      "solve": 29645.0,
+      "decode": 21.5,
+      "verify": 389.5
+     }
+    },
+    "256": {
+     "count": 12,
+     "A1/A0_ops": [
+      11.136,
+      8.6604,
+      14.0431
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      11.1381,
+      8.6897,
+      13.9628
+     ],
+     "A3s/A0_ops": [
+      11.1381,
+      8.7068,
+      13.9981
+     ],
+     "A0_median_ops": 5979.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      35.7438,
+      30.0485,
+      41.4707
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      35.7438,
+      30.0004,
+      41.3972
+     ],
+     "A3s/A0_ops_xparse": [
+      35.7438,
+      30.2179,
+      41.5826
+     ],
+     "A0_median_ops_xparse": 2037.0,
+     "A1/A0_ns": [
+      5.8226,
+      4.9664,
+      6.7035
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      5.9292,
+      5.031,
+      6.8331
+     ],
+     "A3s/A0_ns": [
+      5.9292,
+      5.0412,
+      6.8225
+     ],
+     "A0_median_ns": 693000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 3867.0,
+      "encode": 768.0,
+      "solve": 486.0,
+      "decode": 6.0,
+      "verify": 774.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 3867.0,
+      "encode": 7425.0,
+      "solve": 67463.5,
+      "decode": 24.0,
+      "verify": 774.0
+     }
+    },
+    "512": {
+     "count": 9,
+     "A1/A0_ops": [
+      12.5402,
+      10.6102,
+      14.5929
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      12.5412,
+      10.7468,
+      14.5616
+     ],
+     "A3s/A0_ops": [
+      12.5412,
+      10.6512,
+      14.5213
+     ],
+     "A0_median_ops": 11771,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      42.6761,
+      38.0883,
+      47.3346
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      42.6761,
+      37.9894,
+      47.5358
+     ],
+     "A3s/A0_ops_xparse": [
+      42.6761,
+      38.1029,
+      47.3559
+     ],
+     "A0_median_ops_xparse": 4000,
+     "A1/A0_ns": [
+      6.0886,
+      5.3898,
+      6.8393
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      6.1812,
+      5.4642,
+      6.9633
+     ],
+     "A3s/A0_ns": [
+      6.1812,
+      5.4779,
+      6.9819
+     ],
+     "A0_median_ns": 1506000,
+     "stages_median_graph.direct": {
+      "recognise": 0,
+      "parse": 7707,
+      "encode": 1536,
+      "solve": 914,
+      "decode": 7,
+      "verify": 1543
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1,
+      "parse": 7707,
+      "encode": 17396,
+      "solve": 162122,
+      "decode": 22,
+      "verify": 1543
+     }
+    }
+   },
+   "all": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      3.333,
+      2.9562,
+      3.7671
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      3.3942,
+      3.0114,
+      3.8281
+     ],
+     "A3s/A0_ops": [
+      3.3942,
+      3.0174,
+      3.8556
+     ],
+     "A0_median_ops": 211.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      11.1443,
+      10.1403,
+      12.1677
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      11.1443,
+      10.1473,
+      12.1516
+     ],
+     "A3s/A0_ops_xparse": [
+      11.1443,
+      10.2079,
+      12.1595
+     ],
+     "A0_median_ops_xparse": 60.0,
+     "A1/A0_ns": [
+      2.1876,
+      2.0577,
+      2.3343
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.3579,
+      2.2274,
+      2.5086
+     ],
+     "A3s/A0_ns": [
+      2.3579,
+      2.2285,
+      2.5028
+     ],
+     "A0_median_ns": 27000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 147.0,
+      "encode": 24.0,
+      "solve": 9.0,
+      "decode": 2.0,
+      "verify": 26.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 147.0,
+      "encode": 73.0,
+      "solve": 411.0,
+      "decode": 5.0,
+      "verify": 26.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      4.7031,
+      3.9368,
+      5.6732
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      4.7375,
+      3.9788,
+      5.7006
+     ],
+     "A3s/A0_ops": [
+      4.7375,
+      4.003,
+      5.7416
+     ],
+     "A0_median_ops": 374.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      18.4286,
+      15.338,
+      22.5679
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      18.4286,
+      15.3115,
+      22.7603
+     ],
+     "A3s/A0_ops_xparse": [
+      18.4286,
+      15.3208,
+      22.3964
+     ],
+     "A0_median_ops_xparse": 105.5,
+     "A1/A0_ns": [
+      2.7533,
+      2.4345,
+      3.1265
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      2.9052,
+      2.5958,
+      3.2969
+     ],
+     "A3s/A0_ns": [
+      2.9052,
+      2.5758,
+      3.2771
+     ],
+     "A0_median_ns": 44500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 267.0,
+      "encode": 48.0,
+      "solve": 9.0,
+      "decode": 2.0,
+      "verify": 50.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 267.0,
+      "encode": 225.0,
+      "solve": 1492.5,
+      "decode": 4.5,
+      "verify": 50.0
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      6.2268,
+      4.9716,
+      7.7834
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      6.2456,
+      4.9533,
+      7.7364
+     ],
+     "A3s/A0_ops": [
+      6.2456,
+      5.0016,
+      7.8324
+     ],
+     "A0_median_ops": 763.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      22.8644,
+      19.3457,
+      26.9973
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      22.8644,
+      19.208,
+      27.0324
+     ],
+     "A3s/A0_ops_xparse": [
+      22.8644,
+      19.2443,
+      27.1246
+     ],
+     "A0_median_ops_xparse": 220.5,
+     "A1/A0_ns": [
+      3.383,
+      2.9326,
+      3.871
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      3.5242,
+      3.104,
+      4.009
+     ],
+     "A3s/A0_ns": [
+      3.5242,
+      3.0914,
+      4.0227
+     ],
+     "A0_median_ns": 87500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 507.0,
+      "encode": 96.0,
+      "solve": 42.5,
+      "decode": 2.5,
+      "verify": 98.5
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 507.0,
+      "encode": 609.0,
+      "solve": 4773.5,
+      "decode": 7.0,
+      "verify": 98.5
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      8.2629,
+      7.1116,
+      9.6789
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      8.2715,
+      7.1135,
+      9.5515
+     ],
+     "A3s/A0_ops": [
+      8.2715,
+      7.1031,
+      9.5323
+     ],
+     "A0_median_ops": 1541.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      33.4412,
+      28.473,
+      39.1633
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      33.4412,
+      28.699,
+      39.2113
+     ],
+     "A3s/A0_ops_xparse": [
+      33.4412,
+      28.7,
+      38.8593
+     ],
+     "A0_median_ops_xparse": 409.5,
+     "A1/A0_ns": [
+      4.4401,
+      3.9778,
+      4.9036
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      4.5654,
+      4.1161,
+      5.026
+     ],
+     "A3s/A0_ns": [
+      4.5654,
+      4.1282,
+      5.0499
+     ],
+     "A0_median_ns": 163500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 987.0,
+      "encode": 192.0,
+      "solve": 84.5,
+      "decode": 2.5,
+      "verify": 194.5
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 987.0,
+      "encode": 1372.5,
+      "solve": 11165.5,
+      "decode": 5.5,
+      "verify": 194.5
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      10.9609,
+      8.7233,
+      13.9485
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      10.9657,
+      8.7464,
+      14.1454
+     ],
+     "A3s/A0_ops": [
+      10.9657,
+      8.7904,
+      14.1128
+     ],
+     "A0_median_ops": 2954.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      49.7141,
+      38.9112,
+      64.1094
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      49.7141,
+      38.9324,
+      64.4738
+     ],
+     "A3s/A0_ops_xparse": [
+      49.7141,
+      39.0551,
+      64.2556
+     ],
+     "A0_median_ops_xparse": 568.0,
+     "A1/A0_ns": [
+      5.77,
+      4.8833,
+      6.9855
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      5.8974,
+      5.0032,
+      7.126
+     ],
+     "A3s/A0_ns": [
+      5.8974,
+      4.9959,
+      6.9978
+     ],
+     "A0_median_ns": 292500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 1947.0,
+      "encode": 384.0,
+      "solve": 138.5,
+      "decode": 1.0,
+      "verify": 0.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 1947.0,
+      "encode": 3073.0,
+      "solve": 26450.0,
+      "decode": 1.0,
+      "verify": 0.0
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      11.3469,
+      8.7365,
+      15.2506
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      11.3495,
+      8.5652,
+      15.4975
+     ],
+     "A3s/A0_ops": [
+      11.3495,
+      8.5577,
+      15.5723
+     ],
+     "A0_median_ops": 5956.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      47.9515,
+      38.1403,
+      67.218
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      47.9515,
+      37.5083,
+      66.6976
+     ],
+     "A3s/A0_ops_xparse": [
+      47.9515,
+      37.5906,
+      66.6261
+     ],
+     "A0_median_ops_xparse": 1567.5,
+     "A1/A0_ns": [
+      6.033,
+      4.8926,
+      7.8981
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      6.165,
+      5.0302,
+      8.1508
+     ],
+     "A3s/A0_ns": [
+      6.165,
+      5.0685,
+      7.9143
+     ],
+     "A0_median_ns": 638500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 3867.0,
+      "encode": 768.0,
+      "solve": 330.5,
+      "decode": 2.0,
+      "verify": 385.5
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 3867.0,
+      "encode": 7425.0,
+      "solve": 66722.5,
+      "decode": 4.0,
+      "verify": 385.5
+     }
+    },
+    "512": {
+     "count": 24,
+     "A1/A0_ops": [
+      13.6983,
+      11.0871,
+      17.1603
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      13.6995,
+      11.1861,
+      17.2168
+     ],
+     "A3s/A0_ops": [
+      13.6995,
+      11.139,
+      17.0711
+     ],
+     "A0_median_ops": 11178.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      60.8536,
+      52.3636,
+      71.871
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      60.8536,
+      51.9831,
+      72.1531
+     ],
+     "A3s/A0_ops_xparse": [
+      60.8536,
+      52.6606,
+      71.8689
+     ],
+     "A0_median_ops_xparse": 3143.0,
+     "A1/A0_ns": [
+      6.6288,
+      5.8182,
+      7.7145
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      6.7437,
+      5.9373,
+      7.8044
+     ],
+     "A3s/A0_ns": [
+      6.7437,
+      5.9143,
+      7.806
+     ],
+     "A0_median_ns": 1326500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 7707.0,
+      "encode": 1536.0,
+      "solve": 539.0,
+      "decode": 1.0,
+      "verify": 0.0
+     },
+     "stages_median_graph.hops_sat": {
+      "recognise": 1.0,
+      "parse": 7707.0,
+      "encode": 14838.0,
+      "solve": 135107.0,
+      "decode": 1.0,
+      "verify": 0.0
+     }
+    }
+   }
+  },
+  "graph_shortest": {
+   "all": {
+    "8": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.6776,
+      1.6505,
+      1.7064
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.7809,
+      1.749,
+      1.8172
+     ],
+     "A3s/A0_ops": [
+      1.056,
+      1.0533,
+      1.0587
+     ],
+     "A0_median_ops": 223.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0126,
+      1.012,
+      1.0132
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0126,
+      1.012,
+      1.0132
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0126,
+      1.012,
+      1.0133
+     ],
+     "A0_median_ops_xparse": 79.5,
+     "A1/A0_ns": [
+      1.5358,
+      1.52,
+      1.5518
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.8102,
+      1.7881,
+      1.8305
+     ],
+     "A3s/A0_ns": [
+      1.1539,
+      1.1359,
+      1.1704
+     ],
+     "A0_median_ns": 29000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 138.0,
+      "encode": 24.0,
+      "solve": 27.0,
+      "decode": 3.0,
+      "verify": 27.0
+     }
+    },
+    "16": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.709,
+      1.6734,
+      1.7472
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.7653,
+      1.7267,
+      1.8095
+     ],
+     "A3s/A0_ops": [
+      1.0306,
+      1.029,
+      1.0321
+     ],
+     "A0_median_ops": 415.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0086,
+      1.007,
+      1.0104
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0086,
+      1.0071,
+      1.0104
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0086,
+      1.0071,
+      1.0105
+     ],
+     "A0_median_ops_xparse": 148.0,
+     "A1/A0_ns": [
+      1.5788,
+      1.5507,
+      1.6091
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.8133,
+      1.7736,
+      1.8562
+     ],
+     "A3s/A0_ns": [
+      1.1296,
+      1.1157,
+      1.1434
+     ],
+     "A0_median_ns": 51000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 258.0,
+      "encode": 48.0,
+      "solve": 45.5,
+      "decode": 3.0,
+      "verify": 51.0
+     }
+    },
+    "32": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.6871,
+      1.6546,
+      1.7219
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.715,
+      1.6824,
+      1.7517
+     ],
+     "A3s/A0_ops": [
+      1.0151,
+      1.0145,
+      1.0158
+     ],
+     "A0_median_ops": 805.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0038,
+      1.0033,
+      1.0044
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0038,
+      1.0033,
+      1.0045
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0038,
+      1.0033,
+      1.0044
+     ],
+     "A0_median_ops_xparse": 294.0,
+     "A1/A0_ns": [
+      1.5765,
+      1.5548,
+      1.6007
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7884,
+      1.7554,
+      1.828
+     ],
+     "A3s/A0_ns": [
+      1.0999,
+      1.0865,
+      1.1129
+     ],
+     "A0_median_ns": 98500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 498.0,
+      "encode": 96.0,
+      "solve": 94.5,
+      "decode": 5.0,
+      "verify": 101.0
+     }
+    },
+    "64": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.6832,
+      1.655,
+      1.7104
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.6973,
+      1.6681,
+      1.7253
+     ],
+     "A3s/A0_ops": [
+      1.0076,
+      1.0074,
+      1.0079
+     ],
+     "A0_median_ops": 1597.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0018,
+      1.0017,
+      1.0019
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0018,
+      1.0017,
+      1.0019
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0018,
+      1.0017,
+      1.0019
+     ],
+     "A0_median_ops_xparse": 607.0,
+     "A1/A0_ns": [
+      1.5776,
+      1.56,
+      1.5961
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7733,
+      1.7507,
+      1.7971
+     ],
+     "A3s/A0_ns": [
+      1.1028,
+      1.0918,
+      1.1147
+     ],
+     "A0_median_ns": 193000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 978.0,
+      "encode": 192.0,
+      "solve": 208.5,
+      "decode": 6.0,
+      "verify": 198.0
+     }
+    },
+    "128": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.7091,
+      1.6701,
+      1.7511
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.7165,
+      1.6762,
+      1.7584
+     ],
+     "A3s/A0_ops": [
+      1.004,
+      1.0038,
+      1.0042
+     ],
+     "A0_median_ops": 3249.5,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0012,
+      1.0009,
+      1.0015
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0012,
+      1.0009,
+      1.0014
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0012,
+      1.0009,
+      1.0014
+     ],
+     "A0_median_ops_xparse": 1086.5,
+     "A1/A0_ns": [
+      1.6005,
+      1.5651,
+      1.6422
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.792,
+      1.7467,
+      1.8434
+     ],
+     "A3s/A0_ns": [
+      1.101,
+      1.0898,
+      1.1122
+     ],
+     "A0_median_ns": 378500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 1938.0,
+      "encode": 384.0,
+      "solve": 304.5,
+      "decode": 5.5,
+      "verify": 389.5
+     }
+    },
+    "256": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.7092,
+      1.6737,
+      1.7453
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.7129,
+      1.6778,
+      1.7497
+     ],
+     "A3s/A0_ops": [
+      1.002,
+      1.0019,
+      1.0021
+     ],
+     "A0_median_ops": 6310.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0005,
+      1.0005,
+      1.0007
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0005,
+      1.0005,
+      1.0007
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0005,
+      1.0005,
+      1.0007
+     ],
+     "A0_median_ops_xparse": 2036.5,
+     "A1/A0_ns": [
+      1.5997,
+      1.5751,
+      1.6303
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7872,
+      1.7536,
+      1.8265
+     ],
+     "A3s/A0_ns": [
+      1.0939,
+      1.0857,
+      1.1018
+     ],
+     "A0_median_ns": 705500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 3858.0,
+      "encode": 768.0,
+      "solve": 491.5,
+      "decode": 6.0,
+      "verify": 774.0
+     }
+    },
+    "512": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.6911,
+      1.6592,
+      1.7247
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.6929,
+      1.6604,
+      1.7249
+     ],
+     "A3s/A0_ops": [
+      1.001,
+      1.0009,
+      1.001
+     ],
+     "A0_median_ops": 12787.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0002,
+      1.0002,
+      1.0003
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0002,
+      1.0002,
+      1.0003
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0002,
+      1.0002,
+      1.0003
+     ],
+     "A0_median_ops_xparse": 4591.5,
+     "A1/A0_ns": [
+      1.5259,
+      1.5039,
+      1.5533
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.6902,
+      1.6631,
+      1.7224
+     ],
+     "A3s/A0_ns": [
+      1.0803,
+      1.0742,
+      1.0867
+     ],
+     "A0_median_ns": 1689000.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 7698.0,
+      "encode": 1536.0,
+      "solve": 1617.0,
+      "decode": 7.0,
+      "verify": 1543.0
+     }
+    },
+    "1024": {
+     "count": 24,
+     "A1/A0_ops": [
+      1.7055,
+      1.6702,
+      1.7391
+     ],
+     "A2/A0_ops": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops": [
+      1.7065,
+      1.6738,
+      1.7403
+     ],
+     "A3s/A0_ops": [
+      1.0005,
+      1.0005,
+      1.0005
+     ],
+     "A0_median_ops": 25580.0,
+     "censored_direct": 0,
+     "censored_trans": 0,
+     "trans_wins_frac": 0.0,
+     "A1/A0_ops_xparse": [
+      1.0001,
+      1.0001,
+      1.0002
+     ],
+     "A2/A0_ops_xparse": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ops_xparse": [
+      1.0001,
+      1.0001,
+      1.0002
+     ],
+     "A3s/A0_ops_xparse": [
+      1.0001,
+      1.0001,
+      1.0002
+     ],
+     "A0_median_ops_xparse": 8176.5,
+     "A1/A0_ns": [
+      1.5608,
+      1.5335,
+      1.5952
+     ],
+     "A2/A0_ns": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "A3/A0_ns": [
+      1.7256,
+      1.6894,
+      1.7653
+     ],
+     "A3s/A0_ns": [
+      1.0844,
+      1.0776,
+      1.0912
+     ],
+     "A0_median_ns": 3192500.0,
+     "stages_median_graph.direct": {
+      "recognise": 0.0,
+      "parse": 15378.0,
+      "encode": 3072.0,
+      "solve": 2584.0,
+      "decode": 8.0,
+      "verify": 3080.0
+     }
+    }
+   }
+  }
+ },
+ "correctness": {
+  "csp.direct": {
+   "ok": 624,
+   "correct": 624,
+   "wrong": 0,
+   "unverified": 0,
+   "not_applicable": 0,
+   "budget": 0,
+   "parse_fail": 192,
+   "error": 0
+  },
+  "csp.2sat_scc": {
+   "ok": 480,
+   "correct": 480,
+   "wrong": 0,
+   "unverified": 0,
+   "not_applicable": 144,
+   "budget": 0,
+   "parse_fail": 360,
+   "error": 0
+  },
+  "csp.2sat_sham": {
+   "ok": 624,
+   "correct": 623,
+   "wrong": 1,
+   "unverified": 0,
+   "not_applicable": 0,
+   "budget": 0,
+   "parse_fail": 0,
+   "error": 0
+  },
+  "graph.hops_sat": {
+   "ok": 168,
+   "correct": 168,
+   "wrong": 0,
+   "unverified": 0,
+   "not_applicable": 192,
+   "budget": 0,
+   "parse_fail": 144,
+   "error": 0
+  },
+  "graph.direct": {
+   "ok": 360,
+   "correct": 360,
+   "wrong": 0,
+   "unverified": 0,
+   "not_applicable": 0,
+   "budget": 0,
+   "parse_fail": 0,
+   "error": 0
+  }
+ },
+ "errors": {}
+}
