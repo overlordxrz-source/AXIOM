@@ -1,0 +1,61 @@
+# Prior-art matrix v0.1 (2026-12-14)
+
+**Verification rule.** "VERIFIED" means a primary page (arXiv abstract page or the project's GitHub page) was
+fetched on 2026-12-14 and the title, authors and date below were read from it. "UNVERIFIED" means the
+publisher page refused automated access (HTTP 403, login wall or redirect stub); the entry is kept from general
+knowledge and **must not be cited** until checked. Summaries are our own one-line paraphrases of abstracts only;
+claims inside the papers' bodies have not been checked.
+
+## A. Verified entries
+
+| # | Work | Primary source (fetched) | Date (v1) | Established (per abstract) | Overlap with AXIOM | Open for AXIOM |
+|---|---|---|---|---|---|---|
+| 1 | Large Concept Models (LCM team, Barrault, Duquenne et al., 23 authors) | arxiv.org/abs/2412.08821; code github.com/facebookresearch/large_concept_model (MIT) | 2024-12-11 | Autoregressive prediction of next *sentence embedding* (SONAR space); MSE, diffusion and quantised variants at 1.6B, one scaled to 7B | H3 "next-concept prediction" already exists at the sentence level | Concepts are sentence embeddings, not relational structures; no structure-mapping or transformation prediction |
+| 2 | Coconut: Training LLMs to Reason in a Continuous Latent Space (Hao, Sukhbaatar, Su et al., 7 authors) | arxiv.org/abs/2412.06769 (COLM 2025; v4 2026-08-23) | 2024-12-09 | Feed last hidden state back as next input; continuous thoughts can encode several next steps (BFS-like); gains on planning-heavy logical tasks | H3 "reasoning without language" exists | No explicit relational workspace or cross-domain mapping |
+| 3 | Recurrent-depth latent reasoning (Geiping, McLeish, Jain et al., 9 authors) | arxiv.org/abs/2502.05171 | 2025-02-07 | Iterate a recurrent block at test time; 3.5B model on 800B tokens; compute equivalent up to ~50B params on reasoning benchmarks | H3 "adaptive computation in latent space" | Baseline for H3 (recurrent latent reasoning) |
+| 4 | CLRS Algorithmic Reasoning Benchmark (Veličković, Puigdomènech Badia, Budden et al., 8) | arxiv.org/abs/2205.15659 (ICML 2022); github.com/google-deepmind/clrs (Apache-2.0) | 2022-05-31 | Benchmark of classical algorithms (sorting, search, DP, graph, string, geometry) for neural execution | AXIOM universe overlaps on graph algorithms | CLRS tests *executing* a named algorithm; AXIOM tests *recognising* which structure an unfamiliar encoding hides |
+| 5 | Neural Algorithmic Reasoning (Veličković, Blundell) | arxiv.org/abs/2105.02761 (Patterns, opinion) | 2021-05-06 | Argues for networks that execute algorithms to get algorithm-like generalisation | Motivates H3 solver modules | — |
+| 6 | Lottery Ticket Hypothesis (Frankle, Carbin) | arxiv.org/abs/1803.03635 (ICLR 2019) | 2018-03-09 | Sparse subnetworks (<10–20% size) reset to original init train to comparable accuracy (MNIST, CIFAR-10) | H2 "fewer, right connections" | Tickets found for one task; transfer-utility pruning is H2's question |
+| 7 | RigL: Rigging the Lottery (Evci, Gale, Menick, Castro, Elsen) | arxiv.org/abs/1911.11134 (ICML 2020) | 2019-11-25 | Fixed-budget sparse training with magnitude drop + gradient regrow | H2 baseline B3 | RigL regrows by immediate gradient; H2 proposes future/transfer utility |
+| 8 | I-JEPA (Assran, Duval, Misra et al., 8) | arxiv.org/abs/2301.08243 (ICCV 2023) | 2023-01-19 | Predict target-block representations from context block, no augmentations | H3 latent prediction objective | Collapse risk for latent targets is known territory |
+| 9 | Information Bottleneck (Tishby, Pereira, Bialek) | arxiv.org/abs/physics/0004057 | 2000-04-24 | Compress X while keeping information about Y; generalises rate-distortion; iterative algorithm | §4.5 information-theoretic view | — |
+| 10 | Universal AI / AIXI (Hutter) | arxiv.org/abs/cs/0004001 | 2000-04-03 | Decision theory + Solomonoff induction → AIXI (uncomputable) and AIXI-tl (bounded) | Strong forms of H1/U | Practical bounded versions on structured D |
+| 11 | Fastest and Shortest Algorithm for All Well-Defined Problems (Hutter) | arxiv.org/abs/cs/0206022 (IJFCS 13(3):431–443, 2002) | 2002-06-14 | Algorithm M within factor 5 of the fastest provably-correct program plus lower-order terms | **Directly overlaps H1-S**: a universal-optimality theorem exists | Practical constants on structured D |
+| 12 | Graph Isomorphism in Quasipolynomial Time (Babai) | arxiv.org/abs/1512.03547 | 2015-12-11 | GI, string isomorphism, coset intersection in quasipolynomial time | Cost of recognising structural equivalence | Charged as C_recognise |
+| 13 | DreamCoder (Ellis, Wong, Nye et al., 9) | arxiv.org/abs/2006.08381 | 2020-06-15 | Wake-sleep: grow a library of symbolic abstractions + neural search guidance | **Strong overlap with H2 "reusable abstractions" and AXIOM-008** | Combination with relational latent workspace; cost accounting of discovery |
+| 14 | Slot Attention (Locatello, Weissenborn, Unterthiner et al., 8) | arxiv.org/abs/2006.15055 (NeurIPS 2020) | 2020-06-26 | Exchangeable slots bind to objects via competitive attention | H3 Module 2 candidate (object-centric concept slots) | — |
+| 15 | Levin, Universal Sequential Search Problems | mathnet.ru issue listing: Problemy Peredachi Informatsii 9(3):115–116, 1973 | 1973 | Bibliographic record verified; **content not verified from source** | Levin search = H1 ancestor | — |
+
+## B. Unverified entries (publisher pages blocked; do not cite until checked)
+
+| Work | Why listed | Attempted |
+|---|---|---|
+| Wolpert & Macready, No Free Lunch Theorems for Optimization, IEEE TEC 1997 | Audit item 3 | doi.org/10.1109/4235.585893 → empty IEEE page |
+| Aspvall, Plass & Tarjan, linear-time 2-SAT via SCC, IPL 1979 | E001 positive-control route | doi.org/10.1016/0020-0190(79)90002-4 → redirect stub |
+| Gentner, Structure-Mapping, Cognitive Science 1983 | H2/H3 analogy theory | Wiley 403 |
+| Mocanu et al., SET, Nature Communications 2018 | H2 baseline B3 | login wall |
+| Rice, The Algorithm Selection Problem, 1976 | H1 baseline "algorithm selection" | redirect stub |
+| Smolensky, Tensor product variable binding, AI 1990 | H3 Module 3 | redirect stub |
+| Kanerva, Hyperdimensional Computing, Cogn. Comput. 2009 | H3 Module 3 | login wall |
+| Blum, Machine-independent theory of complexity, JACM 1967 | Audit item 5 | ACM 403 |
+| Papadimitriou & Tsitsiklis, Complexity of MDPs, MOR 1987 | Audit item 10 | INFORMS 403 |
+| LeCun, A Path Towards Autonomous Machine Intelligence, 2022 | JEPA program | OpenReview bot challenge |
+
+## C. Not yet searched (required before any novelty claim)
+
+Manifold alignment; neural architecture search; meta-learning (MAML etc.); continual learning & plasticity loss;
+mechanistic interpretability causal methods (activation patching, causal abstraction); graph transformers;
+learned algorithm selection for SAT (e.g. portfolio solvers); neural SAT solvers; analogy-making systems after
+Gentner; hierarchical latent prediction beyond I-JEPA; category-theoretic compositional ML; 2025–2026 work on
+"concept" / "latent" reasoning models since Coconut.
+
+**Also recorded:** arXiv:1906.10667 was queried by mistake as a sparse-training paper; it is Goyal et al.,
+"Reinforcement Learning with Competitive Ensembles of Information-Constrained Primitives" (2019). Not used.
+
+## D. Novelty position (v0.1)
+
+No novelty is claimed. On current evidence: next-concept prediction (LCM), continuous latent reasoning (Coconut,
+recurrent depth), dynamic sparse topology (RigL), abstraction-library growth (DreamCoder) and a universal-optimality
+theorem (Hutter 2002) all exist. The **candidate** gap, to be checked against section C: a controlled benchmark
+where structure recognition across randomised encodings is separated from algorithm execution, with full cost
+accounting of translation and discovery — and models evaluated on it with causal tests.

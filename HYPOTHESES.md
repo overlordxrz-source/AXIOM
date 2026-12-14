@@ -1,0 +1,129 @@
+# AXIOM hypotheses: strong, restricted and falsifiable forms
+
+Definitions used below (problem class Π, route r = (φ, S, ψ), cost C_total, distribution D) are in
+`RESEARCH_CHARTER.md`. Each hypothesis has its own ledger in `research/evidence/`.
+
+---
+
+## H1 — Universal Optimality Hypothesis (UOH)
+
+**Strong form (H1-S).** For every sufficiently specified problem there is a representation in which its optimal
+solution is cheap to reach, and a general mechanism finds that representation.
+
+*Status: false as stated; kept only as motivation.*
+- For undecidable classes (halting) no representation and no mechanism yields correct answers on all instances.
+- If "cheap" means polynomial and φ must itself be polynomial-time and uniform, H1-S for an NP-complete class implies
+  P = NP (φ then S then ψ is a polynomial algorithm). So H1-S is at least as strong as P = NP, and P = NP would not
+  rescue the undecidable cases.
+- If φ may depend on the instance without limit, H1-S is trivially true (φ maps p to its answer) and empty.
+- Existence of a *fastest* program can fail (Blum speedup), so "the optimal trajectory" need not exist.
+- Hutter's algorithm M (arXiv:cs/0206022, verified) runs within a factor 5 of the fastest program that is provably
+  correct, plus lower-order terms (abstract, verified). It is a genuine universal-optimality theorem. Our reading,
+  tagged ASSUMED until the paper body is checked: the hidden additive constants (from proof enumeration) are so large
+  that the theorem says nothing about practical cost. This is the strongest *proved* relative of H1.
+
+**Restricted form H1-R1 (existence of beneficial routes).** There exist problem classes Π, Π′ and a valid route
+whose total cost is asymptotically lower than the best known direct algorithm on Π *in the same information-access
+model*.
+*Status: textbook-true for specific pairs (e.g. 2-SAT → strongly connected components, Aspvall–Plass–Tarjan 1979;
+bibliographic record UNVERIFIED, see prior-art matrix). Not a research claim; used as a positive control.*
+
+**Restricted form H1-R2 (blind route selection pays for itself).** Fix a finite route library R, a distribution D
+over instances whose hidden structures come from a finite set and whose surface encodings are randomised, and a
+horizon N. There is a fixed procedure M that, without access to the hidden structure, chooses or tries routes, and
+whose expected total cost (recognition + failed attempts + validity checks + solve + decode + verify + discovery/N) is
+
+    (a) ≤ (1 + ε) · E_D[min_{r∈R} C_total(p; r)]        (near-oracle)
+    (b) < E_D[C_direct(p)] on a stated, non-trivial stratum of D (net saving)
+
+with correctness equal to the direct solver's.
+
+**Falsification criteria for H1-R2 (within a given universe).**
+- FALSIFIED WITHIN SCOPE if, in a library containing a route that the oracle arm shows to be beneficial (positive
+  control passes), every blind procedure tried has amortised total cost ≥ direct cost on every size stratum, with
+  95% confidence intervals excluding a saving.
+- CONTRADICTED if blind route selection has lower correctness than direct solving (invalid mappings slip through
+  verification).
+- The trivial rescue "add more routes to R" is not allowed after seeing test results.
+
+**What H1-R2 does not establish even if supported:** universal optimality, anything about classes outside D, or
+anything about routes not in R. Beating a limited library is not universal optimality.
+
+---
+
+## H2 — Structural Intelligence Hypothesis (SIH)
+
+**Strong form (H2-S).** Intelligence, in brains and machines, *is* the discovery and reuse of structural invariants
+across domains, with connections grown and pruned to minimise the cost of correct reasoning; biological pruning
+implements the same principle as H1.
+*Status: not testable as a whole. The biological clause is outside what artificial experiments can establish and
+is recorded only as a hypothesis for neuroscience. "Intelligence is X" is partly a definition; its empirical content
+is stated in H2-R below.*
+
+**Restricted form H2-R (computational).** On a training distribution of several domains that share hidden
+structures, a topology-adaptation rule that scores connections and modules by **estimated transfer utility**
+(utility on held-out *meta-validation* tasks, never on test tasks), and that grows, prunes and reuses modules
+accordingly, yields higher out-of-distribution structural generalisation than:
+B0 dense (same and larger capacity), B1 magnitude pruning, B2 random prune/regrow, B3 dynamic sparse training
+(SET/RigL-style) — at matched parameter, training-compute and tuning budgets, and across a sweep of budgets.
+
+**Mechanism clause H2-M.** Ablating the modules the rule marks as reusable hurts transfer more than ablating
+random modules of equal size.
+
+**Falsification criteria.**
+- CONTRADICTED if the B5 – best(B0..B3) gap on unseen-encoding accuracy is ≤ 0 with a 95% CI excluding the
+  preregistered minimum effect, over ≥ 5 seeds, at ≥ 3 budget points.
+- H2-M FALSIFIED WITHIN SCOPE if targeted and random ablations are indistinguishable.
+- Any gain that disappears when the baseline gets the same extra compute is attributed to compute, not structure.
+
+---
+
+## H3 — Hierarchical Relational Latent Reasoning (HRLR)
+
+**Note on scale.** The expression n^n(n^n) is read as "combinatorially large implicit capacity", not a tensor
+shape. A dimension count shows why it must stay implicit: a dense order-n tensor of side n has n^n entries:
+n = 8 gives 1.7 × 10⁷ floats (feasible), n = 16 gives 1.8 × 10¹⁹ (impossible). Factorised forms (sparse
+hypergraphs, low-rank tensor products, role–filler binding) keep parameters polynomial while the set of
+expressible relational structures grows combinatorially. HRLR is only ever built in factorised form.
+
+**Strong form (H3-S).** Adding a large higher-order relational latent workspace with next-concept/next-structure/
+next-transformation prediction to a language model yields qualitatively better reasoning, cross-domain transfer
+and eventually self-improvement.
+*Status: not testable at AXIOM's scale; motivates H3-R.*
+
+**Restricted form H3-R.** In small models (≤ 10 M parameters) on the AXIOM universe, a model with (i) an explicit
+factorised relational workspace and (ii) a latent transformation-prediction objective achieves higher accuracy on
+held-out surface encodings of seen structures, and on unseen compositions of seen operations, than compute- and
+parameter-matched (a) transformer, (b) graph network, (c) recurrent latent-reasoning model.
+
+**Mechanism clause H3-M.** Causal interventions on the workspace change outputs as predicted: swapping the
+latent structures of two instances swaps their answers; replacing a correct mapping with an incorrect one degrades
+accuracy; a parameter-matched dummy workspace gives no gain.
+
+**Falsification criteria.**
+- CONTRADICTED if the accuracy gap to the best matched baseline is ≤ 0 (95% CI) on held-out encodings.
+- H3-M FALSIFIED WITHIN SCOPE if interventions on the workspace have no predicted effect while accuracy stays high
+  (the answer is computed elsewhere).
+- Representation collapse (latent prediction loss → 0 with constant latents) invalidates a run, not the hypothesis.
+
+---
+
+## Unifying proposition (U)
+
+"Intelligence is the capacity to discover, compose and exploit structure-preserving transformations across problem
+spaces while reorganising one's own architecture to minimise expected cost of correct solutions."
+
+*Status: a proposed definition plus an empirical bet.* A definition cannot be false. Its empirical content is:
+**(U-E)** across systems evaluated on the same held-out structural domains, a measure of route discovery
+(H1-R2-style) and a measure of adaptive reorganisation (H2-R-style) jointly predict cost-per-correct-solution
+better than parameter count or training compute alone. U-E is testable only after H1-R2, H2-R and H3-R each have
+data. Support for any one of H1, H2, H3 does not support U.
+
+## Independence
+
+| if this happens | it does NOT imply |
+|---|---|
+| H1-S is false | anything about H1-R2, H2 or H3 |
+| H1-R2 supported | universal optimality; any claim about H2 or H3 |
+| H3-R supported | H1 in any form; a theory of intelligence; anything about brains |
+| H2-R supported in ANNs | anything about biological pruning |
