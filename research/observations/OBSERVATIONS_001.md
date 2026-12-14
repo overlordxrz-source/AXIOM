@@ -80,7 +80,9 @@ classifier, new seeds.
    corruption seen in training, or require each fast signature to be paired with a cheap certificate check. This
    leads towards the PI's long-term target.
 
-**Prior art to search before any claim:** learned SAT-instance features (SATzilla-style feature sets include
+**Prior-art check (2026-12-14, secondary sources only):** SATzilla's feature set already contains per-variable positive/negative occurrence-ratio statistics (prior-art matrix, 'Added 2026-12-14'). Learning to use a polarity-balance feature is therefore not new; O2's open part is the exact-invariant link and its behaviour on balanced decoys.
+
+**Prior art still to search:** learned SAT-instance features (SATzilla-style feature sets include
 variable-occurrence and polarity statistics), and structure detection in SAT preprocessors (XOR, AND-gate and
 cardinality detection).
 

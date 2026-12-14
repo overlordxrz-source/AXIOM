@@ -62,6 +62,23 @@ positive control, not a contribution.
 **Also recorded:** arXiv:1906.10667 was queried by mistake as a sparse-training paper; it is Goyal et al.,
 "Reinforcement Learning with Competitive Ensembles of Information-Constrained Primitives" (2019). Not used.
 
+
+**Added 2026-12-14 (prior-art check for observation O2, and for E003):**
+- **SAT instance features (SATzilla).** Nudelman et al. 2004 (ubc.ca/labs/lci/papers/docs2004/SATzilla04.pdf) and
+  Xu et al. (arXiv:1111.2249; cs.ubc.ca/~hoos/Publ/XuEtAl12b.pdf) include "balance" features:
+  - the ratio of positive to negative literals per clause;
+  - the ratio of positive to negative occurrences per variable (mean, variation coefficient, min, max, entropy).
+
+  Status: found by web search; **secondary summaries only, the PDFs were not read.** Consequence: E002's `pol_imb` is
+  a member of a known feature family. That a learned selector picks it up is not new. What O2 asks is narrower: it
+  is the exact link to complete XOR groups (a necessary condition) and its failure on balanced decoys.
+- **Proof generation for Gauss–Jordan in CDCL.** Soos and Bryant, arXiv:2304.04292 ("Proof Generation for CDCL
+  Solvers Using Gauss–Jordan Elimination"), adds BDD-based proofs to CryptoMiniSat's Gauss–Jordan elimination. The
+  search summary also says Gauss–Jordan elimination has been compiled into CryptoMiniSat by default since 5.8, and
+  that it switches off automatically when it performs poorly; this matches the `--autodisablegauss` option of the
+  installed 5.18.1. Status: listing found; the paper was not read. Relevant to E003 because CMS UNSAT answers with
+  Gauss come without a proof unless this is enabled; E003 uses CMS X2 (no XOR) for ground truth.
+
 ## D. Novelty position (v0.1)
 
 No novelty is claimed. On current evidence: next-concept prediction (LCM), continuous latent reasoning (Coconut,
