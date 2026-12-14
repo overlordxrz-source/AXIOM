@@ -11,7 +11,9 @@ from __future__ import annotations
 import time
 from dataclasses import dataclass, field
 
-STAGES = ("recognise", "parse", "encode", "solve", "decode", "verify")
+STAGES = ("recognise", "parse", "encode", "solve", "decode", "verify",
+          # E003 (partial translation) stages, added 2026-12-14; zero for every earlier route:
+          "decompose", "translate", "communicate", "reconcile")
 
 
 class BudgetExceeded(Exception):
