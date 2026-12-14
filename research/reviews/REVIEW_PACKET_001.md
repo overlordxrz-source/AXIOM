@@ -8,7 +8,7 @@
 2. **E001.** On random 2-CNF (α = 1.0 and 1.5, n ≤ 4096), translating to an implication graph + SCC never costs less
    than direct DPLL (A1/A0 ≈ 1.45 SAT, ≈ 2.0 UNSAT in counted ops). Translating k-hop reachability into SAT costs
    1.7–4.3× direct BFS. The 2-SAT "positive control" is withdrawn as mis-specified.
-3. **E001b.** On Tseitin parity formulas over random cubic graphs, the CNF → GF(2) route (XOR recovery + Gaussian
+3. **E001b.** *(Scope corrected after review: UNSAT only.)* On Tseitin parity formulas over random cubic graphs, the CNF → GF(2) route (XOR recovery + Gaussian
    elimination) costs less than direct DPLL, by a factor that grows with V. See `research/experiment_reports/E001b.md`
    for the exact registered predictions and their scoring.
 

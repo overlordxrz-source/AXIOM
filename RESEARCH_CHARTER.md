@@ -67,6 +67,10 @@ Total cost of solving p by route r, with route-discovery cost amortised over N i
 * Costs may not be hidden in a pretrained model, an oracle, or preprocessing. An oracle arm is always labelled as
   an upper-bound reference, never as a method.
 * Amortised and per-instance costs are reported in separate columns.
+* **Robustness rule (added after REVIEW_001).** Every op-level site is charged, and costs are cross-checked
+  against CPU time. A cost ratio is called directional only if its CI excludes 1 under every accounting variant
+  considered (including CPU time). Otherwise it is reported as "no robust direction". Small ratios (within
+  [0.5, 2]) proved sensitive to implementation overheads in E001; only large separations have survived so far.
 * Trivial per-instance optimality (an algorithm that hard-codes the answer) is excluded by requiring every route to
   be a fixed program that is run, unchanged, on all instances of the test distribution.
 

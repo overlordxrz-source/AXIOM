@@ -7,7 +7,7 @@ This is the single live handoff. It supersedes nothing (first session).
 1. `HYPOTHESES.md`: what H1, H2, H3 mean in falsifiable form, and the withdrawn 2-SAT control.
 2. `research/experiment_reports/E001.md` and `E001b.md`: the only measurements so far.
 3. `experiments/registry.json`: preregistrations, amendments, scoring, verdicts.
-4. `research/reviews/REVIEW_001.md` (once present): the independent review of the above.
+4. `research/reviews/REVIEW_001.md`: the independent review of the above; acted on (see addenda in the reports).
 
 ## 2. Status in ten lines
 
@@ -17,7 +17,11 @@ This is the single live handoff. It supersedes nothing (first session).
   costs 1.7–4.3× direct). A beneficial one is measured as beneficial (E001b: CNF→GF(2) on unsatisfiable parity
   formulas costs 0.79× direct at V=4 and ≤ 1/1400 at V ≥ 30).
 - The first positive control (2-SAT→SCC) was mis-specified and is **withdrawn**. DPLL's unit propagation already
-  walks the implication graph.
+  walks the implication graph, so under complete accounting the two routes are within 0.8–1.4× with no robust
+  direction (E001-r2).
+- REVIEW_001 (independent agent) is done: harness and E001b-UNSAT are established with caveats, and all caveats
+  have been acted on (complete per-op accounting reruns `results/*_r2/`, wording corrections, Tseitin leakage test,
+  count-preserving broken twin).
 - H1-S (universal optimality, unrestricted): false or ill-posed (audit). H1-R2 (blind route selection pays for
   itself): **not yet tested**, and it is the next experiment.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
@@ -32,16 +36,19 @@ This is the single live handoff. It supersedes nothing (first session).
 | Solvers agree with brute force / Bellman–Ford / independent oracles on small cases | computed exactly (tests) | `tests/test_solvers.py`, `tests/test_parity_route.py` |
 | Verifiers reject planted errors (suboptimal path, non-edge, flipped assignment, forged/tampered certificates) | tests + mutation checks (2 planted bugs caught) | `tests/test_verifiers.py` |
 | Blind routes and parsers cannot read canonical data (AST check), blind payload holds only id + text | tests | `tests/test_leakage.py` |
-| E001 numbers | measured, exploratory, pending review | `results/E001/` |
-| E001b numbers | measured, exploratory, pending review | `results/E001b/` |
+| E001 negative control (hops→SAT harmful, 3–14×) | measured, reviewed (REVIEW_001), robust to accounting | `results/E001_r2/` |
+| E001 2-SAT: no robust direction (0.8–1.4×) | measured, reviewed; earlier "DPLL always wins" REVISED | `results/E001_r2/` |
+| E001b UNSAT parity: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured, reviewed, robust | `results/E001b_r2/` |
+| E001b SAT parity: **no robust direction** | measured, reviewed | `results/E001b_r2/` |
+| `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
 
 - **A translation's value is relative to what the direct solver already exploits implicitly** (E001). Check
   that before choosing a positive control.
-- **Benefit is per instance, not per problem type** (E001b): parity UNSAT gives a huge saving, parity SAT a 6–15%
-  loss. A route selector must predict hardness, not only recognise structure.
+- **Benefit is per instance, not per problem type** (E001b): parity UNSAT gives a huge saving; parity SAT has no
+  robust direction. *Hypothesis for E002:* a selector must predict hardness, not only recognise structure.
 - **Exact recognition is brittle**: one deleted clause makes the parity route refuse (E001b broken twins).
 - Parse cost dominates op counts and is identical across routes. Report the ex-parse ratio as well.
 - The blind walk must share parsing (arm A3s); arm A3 re-parses per route and roughly doubles the cost.
@@ -60,9 +67,8 @@ This is the single live handoff. It supersedes nothing (first session).
 
 ## 6. Work order (ranked)
 
-1. **Act on REVIEW_001.** Fix or withdraw anything it fails, on the record. Only then mark E001/E001b as reviewed
-   in the ledgers.
-   *Kill:* none; mandatory.
+1. ~~Act on REVIEW_001~~ (done 2026-12-14). Unreviewed premise still open: CDCL was not measured, and the
+   Urquhart / Ben-Sasson–Wigderson primary sources were not read.
 2. **E002: learned blind route selection (H1-R2).**
    - *Why:* it is the first test of the actual hypothesis rather than of the harness.
    - *First step:* features computable from surface text only (clause-width histogram, variable-occurrence
@@ -93,6 +99,9 @@ baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rs
   declares all symbols).
 - The leakage test checked "seed not in text" with seeds 0–14, which collide with weights. It now uses 63-bit seeds.
 - `results/*/` refuse overwrite by design; reruns must go to `scratch/`.
+- Incomplete per-op charging flipped the 2-SAT conclusion (REVIEW_001). Charge every op site, and treat ratios
+  near 1 as non-directional unless they are robust across accounting variants and CPU time (charter robustness rule).
+- The "delete" broken twin always has 3 mod 4 clauses, a surface shortcut. Use `broken_mode="flip"` in E002.
 
 ## 8. Standing rules
 

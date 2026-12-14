@@ -32,6 +32,9 @@ direct solver used. On random 2-CNF, DPLL with unit propagation already follows 
 fewer ops than the translated route at every size up to n = 4096 (A1/A0 ≈ 1.45 SAT, ≈ 2.0 UNSAT). Lesson recorded
 in the H1 ledger: a translation's value is relative to what the direct solver already exploits implicitly. The
 replacement positive control is E001b (CNF → GF(2) on Tseitin parity formulas).
+**REVISED 2026-12-14 (REVIEW_001, E001-r2):** the ratios quoted above came from incomplete per-op accounting. Under
+complete accounting the two routes are within 0.8–1.4× with no robust direction. The withdrawal stands, because
+a positive control needs a large, robust saving. E001b provides one: unsatisfiable Tseitin formulas, reviewed.
 
 **Restricted form H1-R2 (blind route selection pays for itself).** Fix a finite route library R, a distribution D
 over instances whose hidden structures come from a finite set and whose surface encodings are randomised, and a
