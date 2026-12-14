@@ -26,7 +26,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
   the r2 counts.
 - H1-S (universal optimality, unrestricted): false or ill-posed (audit). Hutter 2002 is *asymptotic* optimality
   under restricted formal assumptions, not practical universal optimality (PI qualification, recorded).
-- H1-R2 tested in **E002** (review status: see §3). (b) net saving: supported within scope, but carried entirely by
+- H1-R2 tested in **E002**, reviewed by an independent agent (REVIEW_002, established with caveats). (b) net saving: supported within scope, but carried entirely by
   UNSAT parity (without it the selector costs 1.09× direct). (a) near-oracle: not met. Learned vs best static order:
   no robust direction. Main finding: selector features cost ~33% of a direct solve, while recognisers refuse ~free.
 - H1-R3 (compositional representation, PI proposal): preregistered as **E003**, not run.
@@ -47,7 +47,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 | E001b UNSAT parity vs DPLL **without clause learning**: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | E001b SAT parity: **no robust direction** | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
-| E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **review pending (REVIEW_002)** | `results/E002/`, `research/experiment_reports/E002.md` |
+| E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **reviewed (REVIEW_002), established with caveats**: magnitudes are budget-dependent (82% of the A0b sum is censored runs), signs robust | `results/E002/`, `research/experiment_reports/E002.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering

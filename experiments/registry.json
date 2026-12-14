@@ -422,16 +422,84 @@
      "Q8"
     ],
     "score": "8/13",
-    "common_cause_of_misses": "selector feature cost (median 33% of a direct solve) underestimated relative to early-exit recognisers"
+    "common_cause_of_misses": "REVISED after REVIEW_002: two causes, selector feature cost (median 33%; 13% generic only) AND decision quality (on csp_2sat M picks direct though SCC is 0.81-0.93x at n>=128; trees never split on m/n). With free features M/S* = 1.005 [1.003, 1.010] ops.",
+    "pre_pilot_score": "6/11 (Q12, Q13 were written after the pilot)"
    },
    "verdicts": {
     "H1-R2(b)": "SUPPORTED WITHIN SCOPE, carried entirely by tseitin_odd (without it M/A0b = 1.09 [1.06, 1.16] ops); the hand-ordered walk achieves the same",
     "H1-R2(a)": "NOT MET at epsilon 0.15 in ops (M/A2 1.12 [1.08, 1.22]); passes in CPU (1.04): accounting-sensitive, not supported",
     "learning pays": "NOT SUPPORTED: M/S* 1.10 [1.07, 1.18] ops vs 0.975 [0.95, 0.98] CPU, opposite signs",
-    "no harm (tau 0.10)": "fails on 9/10 strata",
+    "no harm (tau 0.10)": "fails on 9/10 strata at the post-pilot tightened tau 0.10; 0 violations at the rule value 0.80",
     "falsified/contradicted": "neither",
-    "review": "pending (self-reported)"
+    "review": "REVIEW_002 (independent agent): established with caveats; caveats acted on in E002.md addendum",
+    "censoring caveat": "82% of A0b and 48% of M summed ops are budget-censored runs: magnitudes (0.17x; 1.09x without tseitin_odd) are budget-dependent, signs robust"
    }
+  },
+  {
+   "id": "E003",
+   "title": "Partial structural translation under controlled corruption (H1-R3)",
+   "type": "confirmatory for sections 8-9 of the preregistration document; the learned-decision stage (section 7) is confirmatory only for P8",
+   "hypotheses": [
+    "H1-R3 (compositional representation, proposed by the PI 2026-12-14)"
+   ],
+   "registered": "2026-12-14, after E002 was reported and reviewed; no E003 code or data exists",
+   "document": "research/preregistrations/E003.md (full design, routes R0-R4, X1-X2, exact-semantics gate, predictions P1-P8, criteria, stop conditions)",
+   "requested_by": "PI (owner), 2026-12-14: compare direct, complete translation with fallback, partial translation, adaptive hybrid, and stronger established solvers including CryptoMiniSat; exact semantic preservation for incomplete XOR groups; account recognition, decomposition, translation, communication, reconciliation, solving and verification.",
+   "no_novelty": "Hybrid SAT-XOR solving is established (CryptoMiniSat Gauss-Jordan in CDCL). The research target is generalised discovery and composition of representations.",
+   "predictions": [
+    {
+     "id": "P1",
+     "claim": "Zero verified wrong answers from R1-R4; planted incomplete-group promotion bug is caught by the brute-force equivalence test",
+     "probability": 0.95
+    },
+    {
+     "id": "P2",
+     "claim": "odd-charge flip-corrupted, g = 1: R3c < 0.1x R0 at every V >= 22 (CI excluding 0.1)",
+     "probability": 0.8
+    },
+    {
+     "id": "P3",
+     "claim": "R2 (XOR-first refutation) gives no saving at any g >= 1 (rank argument)",
+     "probability": 0.97
+    },
+    {
+     "id": "P4",
+     "claim": "a crossover g*(V) for R3c vs R0 exists within range for V <= 22 and increases with V",
+     "probability": 0.65
+    },
+    {
+     "id": "P5",
+     "claim": "R3b >= 10x cheaper than R0 in ops on odd-charge instances at g <= V/4, V >= 26",
+     "probability": 0.6
+    },
+    {
+     "id": "P6",
+     "claim": "CMS with Gauss beats CMS without Gauss in conflicts at g = 0 and the advantage shrinks with g",
+     "probability": 0.7
+    },
+    {
+     "id": "P7",
+     "claim": "on XOR + random remainder, R3b's saving over R0 shrinks monotonically in r",
+     "probability": 0.7
+    },
+    {
+     "id": "P8",
+     "claim": "learned selector beats best static choice on held-out corruption levels in ops, CI excluding 1",
+     "probability": 0.35
+    }
+   ],
+   "criteria": {
+    "SUPPORTED WITHIN SCOPE": "some partial/hybrid route (R3b, R3c, R4) < min(R0, R1) on >= 1 preregistered corruption stratum under all three accountings, CI excluding 1, zero wrong answers",
+    "FALSIFIED WITHIN SCOPE": "no partial/hybrid route beats min(R0, R1) at any g >= 1",
+    "CONTRADICTED": "a partial route returns a verified wrong answer or the equivalence test finds a promoted incomplete group",
+    "learned decision credited": "only if P8 holds under all accountings"
+   },
+   "gates": [
+    "exact-semantics tests + negative control pass before any timing",
+    "pilot on e003-pilot seeds; only tightening amendments",
+    "CryptoMiniSat installed locally for free (Homebrew 5.18.1) or X1/X2 dropped and reported"
+   ],
+   "status": "PREREGISTERED, not run"
   }
  ]
 }
