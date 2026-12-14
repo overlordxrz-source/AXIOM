@@ -77,7 +77,8 @@ def _check_module(path, only_functions=None):
 
 
 def test_route_solver_transformation_code_cannot_touch_canonical_data():
-    for p in [ROOT / "baselines" / "routes.py", *(ROOT / "solvers").glob("*.py"), *(ROOT / "transformations").glob("*.py")]:
+    for p in [ROOT / "baselines" / "routes.py", *(ROOT / "solvers").glob("*.py"), *(ROOT / "transformations").glob("*.py"),
+              *(ROOT / "selection").glob("*.py")]:  # selection added for E002
         _check_module(p)
 
 

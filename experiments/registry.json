@@ -263,6 +263,116 @@
     "prediction": "HIT (Q1 survives complete accounting)",
     "sat_stratum": "no robust direction (accounting-sensitive, as REVIEW_001 found)"
    }
+  },
+  {
+   "id": "E002",
+   "title": "Learned blind route selection (H1-R2)",
+   "type": "confirmatory (criteria fixed here; epsilon and tau fixed from the pilot by the rule below, before the confirmatory run)",
+   "hypotheses": [
+    "H1-R2 (a) near-oracle and (b) net saving",
+    "H1-R2 falsification criterion"
+   ],
+   "registered": "2026-12-14, before any E002 data (a smoke run on tiny sizes with seeds 'e002-smoke-*' checked only that the code runs; its numbers were not used)",
+   "scope_source": "HANDOFF.md section 6 item 2, ROADMAP.md item 1, HYPOTHESES.md H1-R2 falsification criteria (all written before the PI's E003 input). Preserved as instructed by the PI.",
+   "out_of_scope": "Partial translation, decomposition, composition of representations, CryptoMiniSat/CDCL comparison: all E003. HYPOTHESES.md forbids adding routes to R after seeing results, so R is frozen here.",
+   "library_R": [
+    "csp.direct",
+    "csp.2sat_scc",
+    "csp.xor_gauss",
+    "graph.direct",
+    "graph.hops_sat"
+   ],
+   "design": {
+    "distribution_D": "configs/e002.json: 10 strata x sizes, EQUAL instance count per (stratum, size) cell; this fixes the mixture before any data. Encodings rotate (i mod 3).",
+    "strata": "csp_2sat (alpha 1.0), csp_2sat_dense (1.5), csp_mixed, csp_3sat (decoy: random 3-SAT with the same n and m as the Tseitin cells, alpha 8/3), tseitin_odd (UNSAT), tseitin_even (SAT), tseitin_flip (broken twin, flip mode, count-preserving), graph_shortest, graph_widest, graph_hops",
+    "additions_to_the_handoff_text": "csp_3sat decoy (so that the width histogram alone cannot recognise parity), graph_widest, best-static baseline S*, ablation M-, discovery cost. All added before any data; pooled results are also reported without csp_3sat ('all_minus_3sat') so the original stratum list is analysed as written.",
+    "splits": "seed namespaces 'e002-train' (train sizes, 12 per cell) and 'e002-test' (train sizes and larger sizes, 12 per cell); pilot uses 'e002-pilot-train'/'e002-pilot-test' (3 per cell). Leave-one-encoding-out: a test instance is scored by models trained on the other two encodings only.",
+    "arms": "A0b blind always-direct; A2 oracle (recognition free, reference); A3s hand-ordered walk [2sat_scc, xor_gauss]/[hops_sat]; S* best static walk order chosen on train by arithmetic mean ops; M learned selector (features + one regression tree per route on log cost of choosing it; argmin); M- = M without the two group features. Every arm shares one parse and pays blind family detection; any non-answer (refusal, censoring, failed self-check) falls back to the family's direct route and pays for both.",
+    "features_frozen": "axiom/selection/features.py at the registration commit: 12 generic CSP features, 2 group features (ablated in M-), 8 graph features. Feature extraction and tree evaluation are charged as recognise ops.",
+    "model_frozen": "CART regression tree, max_depth 4, min_leaf 8, target log(ops of choosing the route, excluding the shared parse, including fallback). No tuning on test.",
+    "metrics": "ops (primary), ops_xparse, CPU ns. Budget 5e6 ops."
+   },
+   "primary_statistic": "H1-R2 (a) and (b) are stated as expectations, so the PRIMARY statistic is the arithmetic ratio of means (sum M / sum baseline) on the fixed mixture, bootstrap 95% CI resampling within (stratum, size) cells. Geometric-mean ratios are reported per stratum as secondary.",
+   "censoring": "A censored run costs the ops spent (a lower bound). Censored direct runs make M/A0b an upper bound (conservative for a saving). Training labels from censored runs are lower bounds, which biases the selector toward direct (conservative). If an arm's final route is censored the instance counts as UNANSWERED for that arm; answer counts are a criterion (Q1).",
+   "calibration_rule": "From the pilot only: epsilon = max(0.05, 1.5 x (pilot pooled arithmetic M/A2 point estimate - 1)), rounded up to 0.01. tau = max(0.02, 1.5 x pilot 90th percentile of selector overhead (features + model ops) / A0b ops), rounded up to 0.01. Both frozen in configs/e002.json by a commit before the confirmatory run.",
+   "criteria": {
+    "H1-R2(b) SUPPORTED WITHIN SCOPE": "Q1 holds and pooled arithmetic M/A0b upper CI < 1 under ops, ops_xparse and ns (charter robustness rule).",
+    "H1-R2(a) SUPPORTED WITHIN SCOPE": "Q1 holds and pooled arithmetic M/A2 upper CI <= 1 + epsilon (ops).",
+    "learning pays": "credited ONLY if pooled arithmetic M/S* upper CI < 1 under all three accountings. Otherwise the saving is attributed to having the right route in R, not to learning.",
+    "no harm": "per stratum, geometric M/A0b upper CI <= 1 + tau (ops). Violations are reported per stratum.",
+    "FALSIFIED WITHIN SCOPE": "every blind arm (A3s, S*, M, M-) has arithmetic cost/A0b with CI lower bound >= 1 in every (stratum, size) cell.",
+    "CONTRADICTED": "any blind arm gives a verified wrong answer, or answers fewer instances than A0b."
+   },
+   "stated_in_advance": [
+    "The encoding hold-out is nearly vacuous: all three encodings of a family parse to the same SurfaceCNF/SurfaceGraph, so only polarity-sensitive features (neg_frac, pol_imb) can differ (logic has no per-variable polarity flips; scheduling and seating do). The real discovery test is the unknown-encoding experiment (HANDOFF item 3).",
+    "Success would show cheap-feature cost prediction over a hand-built library (dispatch), not discovery of representations. The parsers, the library and the feature list are all hand-written by someone who knew parity was in the universe.",
+    "H1-R2 as worded may already be satisfied by the hand-ordered walk A3s (E001b). The informative quantities are near-oracle regret (a), learned vs best static, no-harm per stratum, the ablation, and the discovery cost."
+   ],
+   "predictions": [
+    {
+     "id": "Q1",
+     "claim": "Zero verified wrong answers for every blind arm; each blind arm answers at least as many test instances as A0b",
+     "probability": 0.97
+    },
+    {
+     "id": "Q2",
+     "claim": "H1-R2(b): pooled arithmetic M/A0b upper CI < 1 under ops, ops_xparse and ns, on 'all' and on 'all_minus_3sat'",
+     "probability": 0.93
+    },
+    {
+     "id": "Q3",
+     "claim": "H1-R2(a): pooled arithmetic M/A2 upper CI <= 1 + epsilon (ops)",
+     "probability": 0.7
+    },
+    {
+     "id": "Q4",
+     "claim": "Learning does NOT detectably beat the best static order on the pooled expectation: pooled arithmetic M/S* CI includes 1 in at least one accounting",
+     "probability": 0.65
+    },
+    {
+     "id": "Q5",
+     "claim": "M beats S* (geometric, ops, CI excluding 1) on at least one of csp_2sat_dense, tseitin_even, csp_mixed, csp_3sat",
+     "probability": 0.6
+    },
+    {
+     "id": "Q6",
+     "claim": "No-harm is violated on tseitin_flip (the selector cannot tell a flip twin from an intact parity formula, chooses xor_gauss, pays the refusal)",
+     "probability": 0.75
+    },
+    {
+     "id": "Q7",
+     "claim": "No-harm holds on every graph stratum and both 2-SAT strata",
+     "probability": 0.7
+    },
+    {
+     "id": "Q8",
+     "claim": "Ablation: pooled arithmetic M-/M CI includes 1 (generic width/occurrence statistics suffice to recognise parity, even with the matched 3-SAT decoy)",
+     "probability": 0.6
+    },
+    {
+     "id": "Q9",
+     "claim": "M chooses csp.xor_gauss on >= 90% of large-size tseitin_odd test instances",
+     "probability": 0.85
+    },
+    {
+     "id": "Q10",
+     "claim": "Discovery cost: break-even horizon vs A0b < 1000 instances; vs S* there is no break-even (mean saving <= 0) or it exceeds 1e4 instances",
+     "probability": 0.55
+    },
+    {
+     "id": "Q11",
+     "claim": "The falsification criterion is not met",
+     "probability": 0.98
+    }
+   ],
+   "stop_conditions": "Stop and report (no reinterpretation) if: the pilot shows any verified wrong answer from a valid route; detection assigns the wrong family; the parse differs across routes of one family (asserted in code); runtime estimate exceeds 3 h.",
+   "artifacts": {
+    "code": "experiments/e002_route_selection.py, axiom/selection/",
+    "config": "configs/e002.json",
+    "pilot_config": "configs/e002_pilot.json",
+    "results": "results/E002/ (refuses overwrite)",
+    "pilot_results": "results/E002_pilot/"
+   }
   }
  ]
 }
