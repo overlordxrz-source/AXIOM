@@ -82,3 +82,17 @@ def test_unsat_certificate_checked_against_canonical_clauses():
     forged = {"forward": [(n2[0], _surface(r2, 0, True)), (n2[0], _surface(r2, 0, False))],
               "backward": [(n2[0], _surface(r2, 0, False)), (n2[0], _surface(r2, 0, True))]}
     assert not verify(r2, {"sat": False, "certificate": forged}).correct
+
+
+def test_networkx_two_sat_oracle_matches_brute_force():
+    import random
+
+    from axiom.universe import csp
+    from axiom.verifiers.oracle import _two_sat_nx, brute_force_sat
+    unsat = 0
+    for seed in range(300):
+        ci = csp.generate("two_sat", random.Random(seed).randint(2, 12), seed, alpha=1.5)
+        n, cl = ci.structure["n"], ci.structure["clauses"]
+        assert _two_sat_nx(n, cl) == brute_force_sat(n, cl)
+        unsat += not brute_force_sat(n, cl)
+    assert unsat > 30

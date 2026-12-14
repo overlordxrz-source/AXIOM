@@ -1,0 +1,33 @@
+{
+  "schema": "axiom-registry-v1",
+  "experiments": [
+    {
+      "id": "E001",
+      "title": "Net computational savings of structural translation (harness calibration)",
+      "type": "exploratory (calibration of the measurement harness; not confirmatory for any hypothesis)",
+      "hypotheses": ["H1-R1 (as positive control)", "H1-R2 (first look: blind library arm)"],
+      "registered": "2026-12-14, before any E001 run (pilot uses separate seeds and is for runtime only)",
+      "design": "4 strata x sizes x 24 instances, 3 rotating surface encodings; arms A0 direct, A1 forced translation with charged refusal+fallback, A2 oracle selection (upper bound), A3 blind first-applicable library walk; C1 sham mapping. Cost = counted primitive ops (primary) and CPU ns (secondary), all stages charged. Ground truth by independent verifiers, never charged.",
+      "predictions": [
+        {"id": "P1a", "claim": "csp_2sat, ground-truth SAT subgroup: A1/A0 total-ops geometric-mean ratio > 1 at every n (DPLL with watched literals is near-linear on satisfiable 2-CNF, SCC has a larger constant)", "probability": 0.55},
+        {"id": "P1b", "claim": "csp_2sat, UNSAT subgroup: A1/A0 < 1 with 95% CI excluding 1 for every n >= 64", "probability": 0.70},
+        {"id": "P1c", "claim": "csp_2sat, UNSAT subgroup: DPLL hits the 5e6-op budget on at least one n=1024 instance", "probability": 0.40},
+        {"id": "P1d", "claim": "csp_2sat, all instances: the A1/A0 ratio at n=1024 is lower than at n=8 (translation benefit grows with size)", "probability": 0.80},
+        {"id": "P2", "claim": "graph_hops (negative control): A1/A0 > 1 with 95% CI excluding 1 at every n, and the ratio grows with n", "probability": 0.85},
+        {"id": "P3", "claim": "sham mapping has a nonzero error rate on csp_mixed; validity-checked routes have zero verified errors anywhere", "probability": 0.97},
+        {"id": "P4", "claim": "blind arm A3: on graph_shortest its overhead vs A0 is <= 10% for n >= 64 (failed parses are cheap); on graph_hops A3 is worse than A0 at every n (applicable is not beneficial)", "probability": 0.85},
+        {"id": "P5", "claim": "csp_mixed: forced translation A1 costs more than A0 at every n (refusal is pure overhead)", "probability": 0.95}
+      ],
+      "success_criteria": "Harness CALIBRATED if P2 and P3 hold and the csp_2sat UNSAT subgroup shows A1/A0 < 1 at large n (the textbook positive control is reproduced).",
+      "failure_criteria": "Harness NOT CALIBRATED if any validity-checked route gives a verified wrong answer, op counts are non-deterministic, the negative control (graph_hops) shows translation winning, or >20% of answers in a stratum used for a claim are unverifiable.",
+      "stop_conditions": ["any verified wrong answer from a valid route", "non-deterministic op counts", "route crashes (status error:*)"],
+      "config": "configs/e001.json",
+      "seeds": "instance_seed(universe_tag, 'e001', family, kind, n, i); render seed = derive_seed(seed, 'render')",
+      "hardware": "results/hardware.json",
+      "reproduce": ".venv/bin/python experiments/e001_translation_savings.py --config configs/e001.json --out results/E001",
+      "status": "registered",
+      "results": null,
+      "verdict": null
+    }
+  ]
+}

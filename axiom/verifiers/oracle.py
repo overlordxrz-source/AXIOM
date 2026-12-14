@@ -160,6 +160,22 @@ def _naive_dpll(clauses, assign, budget):
     return True
 
 
+def _two_sat_nx(n, clauses) -> bool:
+    """Exact 2-SAT decision with networkx SCCs (independent of axiom.solvers). Requires widths <= 2."""
+    import networkx as nx
+
+    g = nx.DiGraph()
+    g.add_nodes_from([v for i in range(1, n + 1) for v in (i, -i)])
+    for c in clauses:
+        a, b = (c[0], c[0]) if len(c) == 1 else c
+        g.add_edge(-a, b)
+        g.add_edge(-b, a)
+    for comp in nx.strongly_connected_components(g):
+        if any(-x in comp for x in comp):
+            return False
+    return True
+
+
 def brute_force_sat(n, clauses) -> bool:
     for bits in product((False, True), repeat=n):
         if all(any(bits[abs(l) - 1] == (l > 0) for l in c) for c in clauses):
@@ -199,6 +215,12 @@ def verify_sat(r: Rendering, answer: dict, naive_budget: int = 200_000) -> Verdi
     if n <= 14:
         truth = brute_force_sat(n, clauses)
         return Verdict(not truth, "certified", "exhaustive")
+    two = [c for c in clauses if len(c) <= 2]
+    if not _two_sat_nx(n, two):
+        # the width<=2 part alone is unsatisfiable, hence so is the whole formula (decided exactly with networkx)
+        return Verdict(True, "certified", "2-clause subformula UNSAT (networkx SCC)")
+    if len(two) == len(clauses):
+        return Verdict(False, "certified", "formula is 2-CNF and satisfiable (networkx SCC)")
     try:
         truth = _naive_dpll(clauses, {}, [naive_budget])
     except TimeoutError:
