@@ -114,3 +114,75 @@ def generate_tseitin(V: int, seed: int, parity: str, broken: bool = False, broke
     kind = "tseitin_broken" if broken else f"tseitin_{parity}"
     return CanonicalInstance("csp", "sat", {"n": len(edges), "clauses": clauses}, seed,
                              {"dist": kind, "V": V, "parity": parity, "broken": broken})
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# E003: Tseitin formulas with controlled corruption, and XOR + random remainder
+
+def _tseitin_groups(V: int, rng: random.Random, parity: str):
+    while True:
+        edges = random_cubic_graph(rng, V)
+        if _connected(V, edges):
+            break
+    charge = [rng.randint(0, 1) for _ in range(V)]
+    if (sum(charge) % 2 == 1) != (parity == "odd"):
+        charge[0] ^= 1
+    inc = {v: [] for v in range(V)}
+    for j, (a, b) in enumerate(edges):
+        inc[a].append(j + 1)
+        inc[b].append(j + 1)
+    groups = [xor_clauses(inc[v], charge[v]) for v in range(V)]
+    return edges, inc, groups
+
+
+def generate_tseitin_corrupt(V: int, seed: int, parity: str, mode: str, g: int) -> CanonicalInstance:
+    """Tseitin formula with g corrupted vertex groups (distinct vertices), count-preserving:
+    mode "flip": negate one literal of one clause of the group (the group keeps 4 clauses: 3 of its parity class,
+                 1 of the other; no longer an XOR).
+    mode "xswap": replace one clause of group A by a clause on a variable triple that is no vertex's triple: one
+                 variable of A and two variables of a vertex B not adjacent to A (random signs). (Amendment A1.)"""
+    assert parity in ("odd", "even") and mode in ("flip", "xswap") and 0 <= g <= V
+    rng = random.Random(seed)
+    edges, inc, groups = _tseitin_groups(V, rng, parity)
+    triples = {tuple(sorted(inc[v])) for v in range(V)}
+    adj = {v: set() for v in range(V)}
+    for a, b in edges:
+        adj[a].add(b)
+        adj[b].add(a)
+    for a in rng.sample(range(V), g):
+        j = rng.randrange(len(groups[a]))
+        c = groups[a][j]
+        if mode == "flip":
+            k = rng.randrange(len(c))
+            groups[a][j] = [(-l if i == k else l) for i, l in enumerate(c)]
+        else:
+            for _ in range(1000):
+                b = rng.randrange(V)
+                if b == a or b in adj[a]:
+                    continue
+                va = rng.choice(inc[a])
+                vb = rng.sample(inc[b], 2)
+                key = tuple(sorted([va] + vb))
+                if len(set(key)) == 3 and key not in triples:
+                    break
+            else:
+                raise RuntimeError("no cross-group triple found")
+            groups[a][j] = [v if rng.random() < 0.5 else -v for v in [va] + vb]
+    clauses = [c for grp in groups for c in grp]
+    rng.shuffle(clauses)
+    return CanonicalInstance("csp", "sat", {"n": len(edges), "clauses": clauses}, seed,
+                             {"dist": f"tseitin_{mode}", "V": V, "parity": parity, "g": g})
+
+
+def generate_xor_remainder(V: int, seed: int, parity: str, r: int) -> CanonicalInstance:
+    """Intact Tseitin formula plus r random 3-clauses over its variables (the XOR part stays exact; the remainder is
+    genuinely non-linear)."""
+    rng = random.Random(seed)
+    edges, inc, groups = _tseitin_groups(V, rng, parity)
+    n = len(edges)
+    clauses = [c for grp in groups for c in grp]
+    for _ in range(r):
+        clauses.append(random_clause(rng, n, 3))
+    rng.shuffle(clauses)
+    return CanonicalInstance("csp", "sat", {"n": n, "clauses": clauses}, seed,
+                             {"dist": "xor_remainder", "V": V, "parity": parity, "r": r})

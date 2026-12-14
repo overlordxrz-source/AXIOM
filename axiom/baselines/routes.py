@@ -250,3 +250,9 @@ def csp_xor_gauss(text: str, led: Ledger) -> dict:
 
 
 ROUTES["csp.xor_gauss"] = csp_xor_gauss
+
+
+# E003 partial routes (registered here so that run_route can find them)
+from .partial_routes import PARTIAL_ROUTES  # noqa: E402
+
+ROUTES.update(PARTIAL_ROUTES)
