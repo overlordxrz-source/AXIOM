@@ -78,3 +78,11 @@ translates pays this. This is the designed negative control.
 - The interesting, still-open H1 question is quantitative and distribution-relative: H1-R2.
 - Prior art (item 6) means AXIOM can contribute measurements and learned mechanisms on structured D, not a new
   existence theorem of universal optimality.
+
+## Addendum 2026-12-14 (after E001)
+
+**15. Worst-case separation ≠ advantage on a distribution.** The registered E001 positive control assumed that the
+polynomial 2-SAT algorithm (SCC) would beat a generic DPLL. It did not, on any size of random 2-CNF tested: DPLL's
+unit propagation is an implicit traversal of the same implication graph, and it stops at the first contradiction
+instead of building the whole graph. A translation's value is relative to the strongest structure the direct solver
+already exploits, and to the instance distribution. This is a concrete instance of item 3 (distribution dependence).

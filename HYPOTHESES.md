@@ -25,8 +25,13 @@ solution is cheap to reach, and a general mechanism finds that representation.
 **Restricted form H1-R1 (existence of beneficial routes).** There exist problem classes Π, Π′ and a valid route
 whose total cost is asymptotically lower than the best known direct algorithm on Π *in the same information-access
 model*.
-*Status: textbook-true for specific pairs (e.g. 2-SAT → strongly connected components, Aspvall–Plass–Tarjan 1979;
-bibliographic record UNVERIFIED, see prior-art matrix). Not a research claim; used as a positive control.*
+*Status: textbook-true for specific pairs in the **worst case** (e.g. 2-SAT is in P via strongly connected
+components, Aspvall–Plass–Tarjan 1979; bibliographic record UNVERIFIED). Not a research claim.*
+~~Used as a positive control.~~ **WITHDRAWN 2026-12-14 (E001):** 2-SAT → SCC is not a positive control for the
+direct solver used. On random 2-CNF, DPLL with unit propagation already follows implication edges and stopped after
+fewer ops than the translated route at every size up to n = 4096 (A1/A0 ≈ 1.45 SAT, ≈ 2.0 UNSAT). Lesson recorded
+in the H1 ledger: a translation's value is relative to what the direct solver already exploits implicitly. The
+replacement positive control is E001b (CNF → GF(2) on Tseitin parity formulas).
 
 **Restricted form H1-R2 (blind route selection pays for itself).** Fix a finite route library R, a distribution D
 over instances whose hidden structures come from a finite set and whose surface encodings are randomised, and a

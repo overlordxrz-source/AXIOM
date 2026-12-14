@@ -64,9 +64,59 @@
    "seeds": "instance_seed(universe_tag, 'e001', family, kind, n, i); render seed = derive_seed(seed, 'render')",
    "hardware": "results/hardware.json",
    "reproduce": ".venv/bin/python experiments/e001_translation_savings.py --config configs/e001.json --out results/E001",
-   "status": "registered",
-   "results": null,
-   "verdict": null,
+   "status": "completed",
+   "results": {
+    "location": "results/E001/ (raw.jsonl, summary.json, tables.md, meta.json; commit 23f3b6a, clean tree)",
+    "correctness": "0 verified-wrong answers from valid routes (624 direct CSP, 480 SCC, 360 graph direct, 168 hops-SAT); 0 crashes; op counts identical across 3 repeats; 1/624 sham answers wrong (csp_mixed n=256; verdict status cross-checked, not certified)",
+    "scoring": [
+     {
+      "id": "P1a",
+      "outcome": "HIT",
+      "evidence": "csp_2sat SAT subgroup A1/A0 = 1.43-1.46 at every n, CIs exclude 1"
+     },
+     {
+      "id": "P1b",
+      "outcome": "MISS (opposite direction)",
+      "evidence": "UNSAT subgroup (pooled strata) A1/A0 ~ 1.9-2.1, CIs exclude 1 on the >1 side at every n >= 64"
+     },
+     {
+      "id": "P1c",
+      "outcome": "MISS",
+      "evidence": "0 budget hits anywhere; DPLL solve-stage median 3.5e3 ops at n=1024 UNSAT"
+     },
+     {
+      "id": "P1d",
+      "outcome": "MISS",
+      "evidence": "csp_2sat all: 1.43 at n=8, 1.44 at n=1024 (flat)"
+     },
+     {
+      "id": "P2",
+      "outcome": "HIT",
+      "evidence": "graph_hops A1/A0 from 1.74 [1.62,1.89] at n=8 to 4.30 [3.66,5.09] at n=512"
+     },
+     {
+      "id": "P3",
+      "outcome": "HIT (weak)",
+      "evidence": "sham wrong on 1/144 csp_mixed instances, cross-checked not certified; unit test tests/test_mapping_validity.py is the stronger evidence"
+     },
+     {
+      "id": "P4",
+      "outcome": "MISS as registered",
+      "evidence": "A3/A0 on graph_shortest ~1.70 (re-parse per route). Amended arm A3s: 1.00-1.06. On graph_hops A3 worse than A0 at every n (that half holds)"
+     },
+     {
+      "id": "P5",
+      "outcome": "HIT",
+      "evidence": "csp_mixed A1/A0 ~1.51-1.54 at every n"
+     }
+    ]
+   },
+   "verdict": {
+    "harness": "SOUND (no wrong answers, deterministic, negative and invalid-mapping controls fire) but NOT CALIBRATED for detecting savings: the registered positive control did not fire",
+    "positive_control": "WITHDRAWN as a positive control: 2-SAT->SCC was mis-specified. The textbook fact is that 2-SAT is in P, not that DPLL is slow on random 2-SAT; unit propagation already walks the implication edges. See research/experiment_reports/E001.md",
+    "H1-R2": "INCONCLUSIVE: untestable on this library (the oracle never selects translation, A2/A0 = 1.00 in every cell)",
+    "next": "E001b (parity positive control) before E002"
+   },
    "amendments": [
     {
      "date": "2026-12-14",

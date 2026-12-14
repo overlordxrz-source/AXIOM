@@ -40,6 +40,10 @@ claims inside the papers' bodies have not been checked.
 | Blum, Machine-independent theory of complexity, JACM 1967 | Audit item 5 | ACM 403 |
 | Papadimitriou & Tsitsiklis, Complexity of MDPs, MOR 1987 | Audit item 10 | INFORMS 403 |
 | LeCun, A Path Towards Autonomous Machine Intelligence, 2022 | JEPA program | OpenReview bot challenge |
+| Urquhart, Hard examples for resolution, JACM 34(1):209–219, 1987 | E001b rationale (Tseitin on expanders: exponential resolution) | ACM DL 403. Bibliographic record and result seen only in search listings and secondary notes (KTH proof-complexity scribe notes, McGill COMP 598 lecture 5, ECCC 2021 survey) — SECONDARY ONLY |
+| Ben-Sasson & Wigderson, Short proofs are narrow, JACM 2001 | width method; Tseitin lower bound | ACM DL 403; secondary listings only |
+| Tseitin 1968/1970 | origin of Tseitin formulas | not located |
+| "DPLL/CDCL runs are resolution refutations" | why the E001b control should bind any resolution-based solver | no primary page fetched yet |
 
 ## C. Not yet searched (required before any novelty claim)
 
@@ -48,6 +52,12 @@ mechanistic interpretability causal methods (activation patching, causal abstrac
 learned algorithm selection for SAT (e.g. portfolio solvers); neural SAT solvers; analogy-making systems after
 Gentner; hierarchical latent prediction beyond I-JEPA; category-theoretic compositional ML; 2025–2026 work on
 "concept" / "latent" reasoning models since Coconut.
+
+**Prior art for E001b (partly verified):** XOR recovery from CNF plus Gaussian elimination is already built into
+CryptoMiniSat. Its Python README (github.com/msoos/cryptominisat, fetched 2026-12-14) lists the options "Recover XORs
+from the clauses" and "Gauss matrices", with a maximum XOR size of 12. The underlying SAT 2009 paper (Soos, Nohl,
+Castelluccia) was not readable (Springer login). So E001b's translation is **known engineering**, used as a
+positive control, not a contribution.
 
 **Also recorded:** arXiv:1906.10667 was queried by mistake as a sparse-training paper; it is Goyal et al.,
 "Reinforcement Learning with Competitive Ensembles of Information-Constrained Primitives" (2019). Not used.
