@@ -1,11 +1,11 @@
 # AXIOM handoff — live (2026-12-14)
 
-This is the single live handoff. It supersedes nothing (first session).
+This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003 preregistered, PI input recorded).
 
 ## 1. Read first
 
 1. `HYPOTHESES.md`: what H1, H2, H3 mean in falsifiable form, and the withdrawn 2-SAT control.
-2. `research/experiment_reports/E001.md` and `E001b.md`: the only measurements so far.
+2. `research/experiment_reports/E002.md` (learned route selection, the first test of H1-R2), then `E001.md`, `E001b.md`.
 3. `experiments/registry.json`: preregistrations, amendments, scoring, verdicts.
 4. `research/reviews/REVIEW_001.md`: the independent review of the above; acted on (see addenda in the reports).
 
@@ -24,12 +24,16 @@ This is the single live handoff. It supersedes nothing (first session).
   have been acted on except one: CDCL is still unmeasured. Acted on: complete per-op accounting reruns
   `results/*_r2/`, wording corrections, Tseitin leakage test, count-preserving broken twin. REVIEW_001b verified
   the r2 counts.
-- H1-S (universal optimality, unrestricted): false or ill-posed (audit). H1-R2 (blind route selection pays for
-  itself): **not yet tested**, and it is the next experiment.
+- H1-S (universal optimality, unrestricted): false or ill-posed (audit). Hutter 2002 is *asymptotic* optimality
+  under restricted formal assumptions, not practical universal optimality (PI qualification, recorded).
+- H1-R2 tested in **E002** (review status: see §3). (b) net saving: supported within scope, but carried entirely by
+  UNSAT parity (without it the selector costs 1.09× direct). (a) near-oracle: not met. Learned vs best static order:
+  no robust direction. Main finding: selector features cost ~33% of a direct solve, while recognisers refuse ~free.
+- H1-R3 (compositional representation, PI proposal): preregistered as **E003**, not run.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
-- Honest odds: that H1-R2 holds *in this universe with a learned cost model*, about 0.6 (the parity case shows that
-  big savings exist and are cheap to recognise). That this says anything beyond the universe: low until families
-  and unknown encodings are added.
+- Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
+  not cheaply refutable (E002b/E003): about 0.5. That any of this says something beyond hand-built libraries: low
+  until the unknown-encoding test.
 
 ## 3. What is established (evidence tag, file)
 
@@ -43,6 +47,7 @@ This is the single live handoff. It supersedes nothing (first session).
 | E001b UNSAT parity vs DPLL **without clause learning**: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | E001b SAT parity: **no robust direction** | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
+| E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **review pending (REVIEW_002)** | `results/E002/`, `research/experiment_reports/E002.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
@@ -56,6 +61,13 @@ This is the single live handoff. It supersedes nothing (first session).
 - The blind walk must share parsing (arm A3s); arm A3 re-parses per route and roughly doubles the cost.
 - Censored direct runs make A1/A0 an upper bound. Never let censoring exaggerate a saving.
 - Op unit = one primitive memory touch; GF(2) row XOR = one op per 64-bit word. CPU time is the cross-check.
+- **A selector must cost less than the decisions it improves** (E002). Early-exit recognisers (2-SAT route stops at
+  the first width-3 clause, hop route after one op) are nearly free; a full feature pass is ~33% of a direct solve.
+  The cheapest feature is often "try the recogniser".
+- **Polarity balance (pol_imb = 0) marks XOR structure** (E002 tree): every Tseitin variable is 4+/4−. Flip twins
+  differ by 0.25/n, below learned thresholds at size.
+- **Outside UNSAT parity, the current library offers ~2% to the oracle** (E002 A2/A0b = 0.978). Selection
+  experiments need libraries where wrong choices are expensive.
 
 ## 5. Toolbox
 
@@ -72,7 +84,7 @@ This is the single live handoff. It supersedes nothing (first session).
 1. ~~Act on REVIEW_001~~ (done 2026-12-14). Follow-up REVIEW_001b done and acted on. Remaining reviewer notes: array allocations are uncharged on both routes;
    the sort charge is a formula (an upper bound, favourable to translation); r2 CPU includes counter overhead. Unreviewed premise still open: CDCL was not measured, and the
    Urquhart / Ben-Sasson–Wigderson primary sources were not read.
-2. **E002: learned blind route selection (H1-R2).**
+2. ~~**E002: learned blind route selection (H1-R2).**~~ Done 2026-12-14 (report E002.md; REVIEW_002). Original text kept:
    - *Why:* it is the first test of the actual hypothesis rather than of the harness.
    - *First step:* features computable from surface text only (clause-width histogram, variable-occurrence
      statistics, a "clause groups over the same variable set" count, question kind). Train a cost-regression or
@@ -85,8 +97,14 @@ This is the single live handoff. It supersedes nothing (first session).
 3. **Unknown-encoding test.** A 4th encoding per family that no parser knows. How many examples does a learner need
    to induce the mapping? This is the first test of *discovery* rather than *dispatch*, and it is where H3 starts
    to be testable.
-4. **Partial translation.** Solve the XOR part by Gaussian elimination and hand the rest to DPLL, on the broken
-   twins. Tests whether approximate mappings keep most of the saving.
+4. **E003, partial translation under controlled corruption (H1-R3).** Preregistered: `research/preregistrations/E003.md`
+   and registry id E003. *First step:* exact XOR recovery that never promotes an incomplete group, with a brute-force
+   equivalence test and a planted promotion bug that must fail it. *Gate:* no timing before that test passes; pilot
+   on e003-pilot seeds; `brew install cryptominisat` (free, MIT) when E003 runs. *Kill:* FALSIFIED WITHIN SCOPE if no
+   partial/hybrid route beats min(direct, complete translation with fallback) at any corruption level ≥ 1.
+4b. **E002b (optional, before or after E003).** Cheap selector: sampled/early-exit features, single cost-sensitive
+   classifier, new seeds, its own preregistration. Tests whether E002's negative learned-vs-static result is about the
+   selector's cost or intrinsic to the library.
 5. **More families** (conservation/flows, symmetry/permutations, optimisation/assignment), so that more than one
    beneficial cross-family translation exists (e.g. bipartite matching ↔ max-flow).
 6. **Prior-art section C** (not yet searched): neural SAT/algorithm selection, analogy systems, causal
@@ -104,7 +122,11 @@ baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rs
 - `results/*/` refuse overwrite by design; reruns must go to `scratch/`.
 - Incomplete per-op charging flipped the 2-SAT conclusion (REVIEW_001). Charge every op site, and treat ratios
   near 1 as non-directional unless they are robust across accounting variants and CPU time (charter robustness rule).
-- The "delete" broken twin always has 3 mod 4 clauses, a surface shortcut. Use `broken_mode="flip"` in E002.
+- The "delete" broken twin always has 3 mod 4 clauses, a surface shortcut. Use `broken_mode="flip"` (done in E002).
+- A pilot-calibration rule can produce a vacuous threshold (E002: τ rule gave 0.80). Check that every calibrated
+  criterion can still fail; only *tighten* after a pilot, on the record.
+- Pooled arithmetic means are dominated by the heaviest stratum. Always report the pooled result with the dominant
+  stratum removed (E002: 0.17× pooled, 1.09× without UNSAT parity).
 
 ## 8. Standing rules
 
