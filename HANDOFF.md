@@ -15,13 +15,15 @@ This is the single live handoff. It supersedes nothing (first session).
   constraint satisfaction, with 3 surface encodings each, plus Tseitin parity.
 - The measurement harness is calibrated both ways. A harmful translation is measured as harmful (E001: hops→SAT
   costs 1.7–4.3× direct). A beneficial one is measured as beneficial (E001b: CNF→GF(2) on unsatisfiable parity
-  formulas costs 0.79× direct at V=4 and ≤ 1/1400 at V ≥ 30).
+  formulas costs 0.73× direct at V=4 and ≤ 1/700 at V ≥ 30 under complete accounting; r2: 1/990 at V=30, 1/720 at
+  V=40, upper bounds because DPLL is censored).
 - The first positive control (2-SAT→SCC) was mis-specified and is **withdrawn**. DPLL's unit propagation already
-  walks the implication graph, so under complete accounting the two routes are within 0.8–1.4× with no robust
-  direction (E001-r2).
+  walks the implication graph. Under complete accounting: no robust direction at α = 1.0; DPLL robustly cheaper on
+  unsatisfiable 2-SAT at α = 1.5 (E001-r2, REVIEW_001b).
 - REVIEW_001 (independent agent) is done: harness and E001b-UNSAT are established with caveats, and all caveats
-  have been acted on (complete per-op accounting reruns `results/*_r2/`, wording corrections, Tseitin leakage test,
-  count-preserving broken twin).
+  have been acted on except one: CDCL is still unmeasured. Acted on: complete per-op accounting reruns
+  `results/*_r2/`, wording corrections, Tseitin leakage test, count-preserving broken twin. REVIEW_001b verified
+  the r2 counts.
 - H1-S (universal optimality, unrestricted): false or ill-posed (audit). H1-R2 (blind route selection pays for
   itself): **not yet tested**, and it is the next experiment.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
@@ -37,9 +39,9 @@ This is the single live handoff. It supersedes nothing (first session).
 | Verifiers reject planted errors (suboptimal path, non-edge, flipped assignment, forged/tampered certificates) | tests + mutation checks (2 planted bugs caught) | `tests/test_verifiers.py` |
 | Blind routes and parsers cannot read canonical data (AST check), blind payload holds only id + text | tests | `tests/test_leakage.py` |
 | E001 negative control (hops→SAT harmful, 1.7–4.3× r1, 3–14× r2) | measured; r1 reviewed; harmful under both accountings | `results/E001/`, `results/E001_r2/` |
-| E001 2-SAT: no robust direction (0.8–1.4×; sign set by whether DPLL's branching sort is charged) | measured; self-implemented correction, NOT yet reviewed | `results/E001_r2/` |
-| E001b UNSAT parity: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured; reviewed (REVIEW_001: survives every correction tried) | `results/E001b_r2/` |
-| E001b SAT parity: **no robust direction** | measured; reviewer independently found the sign accounting-sensitive; r2 numbers not yet reviewed | `results/E001b_r2/` |
+| E001 2-SAT α=1.0: no robust direction (0.81–1.24×; sign set by the DPLL sort charge) · α=1.5 UNSAT: DPLL robustly cheaper (1.06–2.0×) | measured; reviewed (REVIEW_001b) | `results/E001_r2/` |
+| E001b UNSAT parity vs DPLL **without clause learning**: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
+| E001b SAT parity: **no robust direction** | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
@@ -67,8 +69,8 @@ This is the single live handoff. It supersedes nothing (first session).
 
 ## 6. Work order (ranked)
 
-1. ~~Act on REVIEW_001~~ (done 2026-12-14). **Open:** follow-up review of the r2 charge sites (commit 7d68f9a) and r2
-   numbers was requested from the same reviewer; record its verdict in `research/reviews/` and update the labels in §3. Unreviewed premise still open: CDCL was not measured, and the
+1. ~~Act on REVIEW_001~~ (done 2026-12-14). Follow-up REVIEW_001b done and acted on. Remaining reviewer notes: array allocations are uncharged on both routes;
+   the sort charge is a formula (an upper bound, favourable to translation); r2 CPU includes counter overhead. Unreviewed premise still open: CDCL was not measured, and the
    Urquhart / Ben-Sasson–Wigderson primary sources were not read.
 2. **E002: learned blind route selection (H1-R2).**
    - *Why:* it is the first test of the actual hypothesis rather than of the harness.

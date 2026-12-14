@@ -8,7 +8,8 @@
   - **Cost.** Every stage is charged: parsing, recognising structure, encoding, solving, decoding, self-checking.
   - **Checking.** Answers are checked by independent verifiers that use different algorithms.
   - **Status.** Reviewed by an independent agent (REVIEW_001). Every caveat it raised was acted on. The
-    resulting corrections (r2 accounting) are self-implemented and await a follow-up review.
+    resulting corrections (r2 accounting) were checked by a follow-up review (REVIEW_001b). One caveat is open:
+    CDCL is unmeasured.
 - **Positive control (reviewed, robust).** Reading unsatisfiable parity (Tseitin) formulas as linear equations over
   GF(2) instead of as clauses costs 0.30× the direct solver at 10 vertices. At 26 vertices it costs 0.0034×. At
   ≥ 30 vertices it is ≤ 0.0014×, and these are upper bounds because the direct solver hits its budget.
@@ -32,7 +33,7 @@
 |---|---|
 | parity UNSAT: GF(2) vs DPLL | 0.73× (V=4), 0.30× (V=10), 0.036× (V=18), 0.0034× (V=26), ≤0.0014× (V≥30) |
 | parity SAT | 0.95×–1.24×: no robust direction |
-| 2-SAT: SCC vs DPLL | 0.81×–1.40×: no robust direction. The sign is set entirely by whether DPLL's variable sort is charged; without that one charge, DPLL is 1.2–1.6× cheaper. The earlier "DPLL always wins" is revised. |
+| 2-SAT: SCC vs DPLL | α=1.0 (mostly SAT): 0.81–1.24×, no robust direction (the sign is set by whether DPLL's variable sort is charged). α=1.5 UNSAT: DPLL robustly cheaper (1.06–2.0×). |
 | k-hop reachability → SAT | 3.3× (n=8) → 13.7× (n=512): harmful |
 | blind library walk, shared parse, when nothing applies | ≤ 6% overhead; but it takes harmful routes whenever they apply |
 

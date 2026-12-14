@@ -86,6 +86,6 @@ polynomial 2-SAT algorithm (SCC) would beat a generic DPLL. It did not, on any s
 unit propagation is an implicit traversal of the same implication graph, and it stops at the first contradiction
 instead of building the whole graph. A translation's value is relative to the strongest structure the direct solver
 already exploits, and to the instance distribution. This is a concrete instance of item 3 (distribution dependence).
-*Revised after REVIEW_001 / E001-r2: under complete op accounting the direction on random 2-SAT is not robust
-(0.8–1.4×). The point stands in its weaker form: there is no large gap, because the direct solver already exploits
+*Revised after REVIEW_001 / E001-r2: under complete op accounting the direction on random satisfiable 2-SAT is not robust (0.8–1.24×), while on
+unsatisfiable 2-SAT (α = 1.5) DPLL is robustly cheaper (REVIEW_001b). The point stands in its weaker form: there is no large gap, because the direct solver already exploits
 the structure.*
