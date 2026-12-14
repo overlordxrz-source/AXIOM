@@ -400,7 +400,38 @@
      ],
      "scoring_note": "Q4 is scored exactly as written (CI includes 1 in at least one accounting)."
     }
-   ]
+   ],
+   "scoring": {
+    "date": "2026-12-14",
+    "run": "results/E002 (commit 2fb0809, dirty false)",
+    "hits": [
+     "Q1",
+     "Q2",
+     "Q6",
+     "Q9",
+     "Q10",
+     "Q11",
+     "Q12",
+     "Q13"
+    ],
+    "misses": [
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q7",
+     "Q8"
+    ],
+    "score": "8/13",
+    "common_cause_of_misses": "selector feature cost (median 33% of a direct solve) underestimated relative to early-exit recognisers"
+   },
+   "verdicts": {
+    "H1-R2(b)": "SUPPORTED WITHIN SCOPE, carried entirely by tseitin_odd (without it M/A0b = 1.09 [1.06, 1.16] ops); the hand-ordered walk achieves the same",
+    "H1-R2(a)": "NOT MET at epsilon 0.15 in ops (M/A2 1.12 [1.08, 1.22]); passes in CPU (1.04): accounting-sensitive, not supported",
+    "learning pays": "NOT SUPPORTED: M/S* 1.10 [1.07, 1.18] ops vs 0.975 [0.95, 0.98] CPU, opposite signs",
+    "no harm (tau 0.10)": "fails on 9/10 strata",
+    "falsified/contradicted": "neither",
+    "review": "pending (self-reported)"
+   }
   }
  ]
 }

@@ -1,0 +1,240 @@
+{
+ "config": {
+  "experiment": "E002",
+  "universe_tag": "axiom-u0.1.0",
+  "budget_ops": 5000000,
+  "timing_repeats": 3,
+  "bootstrap_reps": 2000,
+  "tree": {
+   "max_depth": 4,
+   "min_leaf": 8
+  },
+  "criteria": {
+   "epsilon": 0.15,
+   "tau": 0.1,
+   "tau_rule_value": 0.8,
+   "note": "epsilon from the preregistered rule on the pilot (1.5 x 0.0975 -> 0.15). tau: the rule gives 0.80, which would let M cost 1.8x direct and still pass (vacuous); AMENDED post-pilot to the stricter fixed tau = 0.10. The rule value is reported alongside."
+  },
+  "splits": {
+   "train": {
+    "seed_split": "e002-train",
+    "per_cell": 12,
+    "size_groups": [
+     "train_sizes"
+    ]
+   },
+   "test": {
+    "seed_split": "e002-test",
+    "per_cell": 12,
+    "size_groups": [
+     "train_sizes",
+     "large_sizes"
+    ]
+   }
+  },
+  "strata": [
+   {
+    "name": "csp_2sat",
+    "family": "csp",
+    "kind": "two_sat",
+    "alpha": 1.0,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512
+    ],
+    "large_sizes": [
+     1024,
+     2048,
+     4096
+    ]
+   },
+   {
+    "name": "csp_2sat_dense",
+    "family": "csp",
+    "kind": "two_sat",
+    "alpha": 1.5,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256,
+     512
+    ],
+    "large_sizes": [
+     1024,
+     2048,
+     4096
+    ]
+   },
+   {
+    "name": "csp_mixed",
+    "family": "csp",
+    "kind": "mixed",
+    "alpha": 1.0,
+    "q3": 0.1,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64
+    ],
+    "large_sizes": [
+     128,
+     256
+    ]
+   },
+   {
+    "name": "csp_3sat",
+    "family": "csp",
+    "kind": "three_sat",
+    "alpha": 2.6666666666666665,
+    "train_sizes": [
+     6,
+     9,
+     12,
+     15,
+     21,
+     27,
+     33
+    ],
+    "large_sizes": [
+     39,
+     45,
+     51,
+     60
+    ]
+   },
+   {
+    "name": "tseitin_odd",
+    "family": "csp",
+    "kind": "tseitin",
+    "parity": "odd",
+    "train_sizes": [
+     4,
+     6,
+     8,
+     10,
+     14,
+     18,
+     22
+    ],
+    "large_sizes": [
+     26,
+     30,
+     34,
+     40
+    ]
+   },
+   {
+    "name": "tseitin_even",
+    "family": "csp",
+    "kind": "tseitin",
+    "parity": "even",
+    "train_sizes": [
+     4,
+     6,
+     8,
+     10,
+     14,
+     18,
+     22
+    ],
+    "large_sizes": [
+     26,
+     30,
+     34,
+     40
+    ]
+   },
+   {
+    "name": "tseitin_flip",
+    "family": "csp",
+    "kind": "tseitin",
+    "parity": "odd",
+    "broken": true,
+    "broken_mode": "flip",
+    "train_sizes": [
+     4,
+     6,
+     8,
+     10,
+     14,
+     18,
+     22
+    ],
+    "large_sizes": [
+     26,
+     30,
+     34,
+     40
+    ]
+   },
+   {
+    "name": "graph_shortest",
+    "family": "graph",
+    "kind": "shortest_path",
+    "out_deg": 3.0,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256
+    ],
+    "large_sizes": [
+     512,
+     1024
+    ]
+   },
+   {
+    "name": "graph_widest",
+    "family": "graph",
+    "kind": "widest_path",
+    "out_deg": 3.0,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64,
+     128,
+     256
+    ],
+    "large_sizes": [
+     512,
+     1024
+    ]
+   },
+   {
+    "name": "graph_hops",
+    "family": "graph",
+    "kind": "hop_reach",
+    "out_deg": 3.0,
+    "train_sizes": [
+     8,
+     16,
+     32,
+     64,
+     128
+    ],
+    "large_sizes": [
+     256,
+     512
+    ]
+   }
+  ]
+ },
+ "split": "train",
+ "started": "2026-12-14T17:28:44",
+ "python": "3.12.11",
+ "machine": "arm64",
+ "commit": "2fb08098398d4ea6bd9c3aaead1f96983aef3931",
+ "dirty": false
+}
