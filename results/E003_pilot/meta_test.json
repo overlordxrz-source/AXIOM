@@ -1,0 +1,61 @@
+{
+ "config": {
+  "experiment": "E003-pilot",
+  "universe_tag": "axiom-u0.1.0",
+  "budget_ops": 5000000,
+  "cms_maxtime": 60,
+  "cms_configs": [
+   "X1",
+   "X1f",
+   "X2"
+  ],
+  "bootstrap_reps": 500,
+  "tree": {
+   "max_depth": 4,
+   "min_leaf": 8
+  },
+  "V": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   40
+  ],
+  "parities": [
+   "odd",
+   "even"
+  ],
+  "families": [
+   "flip",
+   "xswap",
+   "remainder"
+  ],
+  "R4_thresholds": {
+   "iface_max": 12,
+   "residual_frac_max": 0.5,
+   "note": "provisional values used only to exercise the pilot analysis"
+  },
+  "splits": {
+   "train": {
+    "seed_split": "e003-pilot-train",
+    "per_cell": 2,
+    "train_levels_only": true
+   },
+   "test": {
+    "seed_split": "e003-pilot-test",
+    "per_cell": 2
+   }
+  }
+ },
+ "split": "test",
+ "started": "2026-12-14T18:38:34",
+ "python": "3.12.11",
+ "commit": "f9a193b2171976729e253f0d7668edd2cd86539f",
+ "dirty": false,
+ "cms": [
+  "c Using code extensively lifted via LLMs from CaDiCaL, originally by Armin Biere et al."
+ ]
+}

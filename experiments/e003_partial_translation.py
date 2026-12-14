@@ -190,7 +190,9 @@ def arms(rec, metric, T):
     st = rec["stats"]
     dec = R["csp.partial_dpllx"]
     dec_cost = (dec["ops"]["decompose"] if metric != "ns" else dec["ns_stages_last"]["decompose"])
-    frac = st["residual_clauses"] / max(st.get("clauses", 1) or 1, 1)
+    # fraction of constraints left as CNF: residual clauses / (residual clauses + XOR equations)  (amendment A2;
+    # the pilot code divided by a missing field, which made the R3b branch unreachable)
+    frac = st["residual_clauses"] / max(st["residual_clauses"] + st["equations"], 1)
     if st["interface_vars"] <= T["iface_max"]:
         A["R4"], A["R4_choice"] = A["R3c"], "R3c"
     elif frac <= T["residual_frac_max"]:
@@ -334,7 +336,8 @@ def analyse(cfg, out: pathlib.Path) -> dict:
     S["censored_share_ops"] = {k: cen[k] / max(tot[k], 1) for k in tot}
     S["censored_counts"] = {NAMES[rn]: sum(rec["routes"][rn]["status"] == "budget" for rec in test) for rn in ROUTES}
     if (out / "raw_train.jsonl").exists():
-        S["learned"] = learned_stage(cfg, out, test, T)
+        S["learned"] = learned_stage(cfg, out, test, T, "raw")
+        S["learned_log_target"] = learned_stage(cfg, out, test, T, "log")
     return S
 
 
@@ -342,12 +345,15 @@ def choice_cost(rec, arm, metric, T):
     return arms(rec, metric, T)[arm]
 
 
-def learned_stage(cfg, out, test, T):
+def learned_stage(cfg, out, test, T, target="raw"):
+    """target "raw": trees regress raw ops (leaf = arithmetic mean, aligned with the primary statistic; PRIMARY,
+    amendment A2). target "log": trees regress log ops (as in E002; SECONDARY)."""
     train = [json.loads(l) for l in (out / "raw_train.jsonl").open()]
     cands = ["R0", "R1", "R3c", "R3b"]
     trees = {}
     for arm in cands:
-        y = [math.log(max(choice_cost(r, arm, "ops", T), 1)) for r in train]
+        y = [(math.log(max(choice_cost(r, arm, "ops", T), 1)) if target == "log" else choice_cost(r, arm, "ops", T))
+             for r in train]
         trees[arm] = RegressionTree(cfg["tree"]["max_depth"], cfg["tree"]["min_leaf"]).fit([r["feat"] for r in train], y)
     static = min(cands, key=lambda a: statistics.fmean(choice_cost(r, a, "ops", T) for r in train))
     held = [r for r in test if r["level"] not in train_levels(r["family"], r["V"])]
@@ -389,7 +395,8 @@ def main():
         S = analyse(cfg, out)
         (out / "summary.json").write_text(json.dumps(S, indent=1))
         print(json.dumps({"correctness": S["correctness"], "wins": S["H1R3_winning_strata"],
-                          "censored": S["censored_counts"], "learned_P8": (S.get("learned") or {}).get("P8_all_accountings")},
+                          "censored": S["censored_counts"], "learned_P8": (S.get("learned") or {}).get("P8_all_accountings"),
+                          "learned_log_P8": (S.get("learned_log_target") or {}).get("P8_all_accountings")},
                          indent=1))
 
 

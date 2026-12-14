@@ -508,6 +508,34 @@
       "swap-in corruption replaced by cross-group swap (enumeration: 12/16 swap-in outcomes identical to flip, 4/16 distance-3 complements)",
       "corruption levels deduplicated per V; held-out levels coinciding with a train level at the same V are removed from the held-out set"
      ]
+    },
+    {
+     "date": "2026-12-14",
+     "when": "after the pilot (results/E003_pilot/, seeds e003-pilot-*), before any confirmatory data",
+     "pilot_facts": "592 test + 320 train pilot instances; 0 wrong answers from any route or CMS configuration; every instance has ground truth (SAT by exact model check, UNSAT by CMS X2 or certificate). Corrupting an odd-charge formula almost always makes it SATISFIABLE (flip odd g>=1: 108/108 SAT; xswap odd: 108/108 SAT; only intact odd g=0 and remainder-odd are UNSAT), yet still hard for DPLL at small g. 17 censored R0 runs carry 70% of R0's summed ops.",
+     "changes": [
+      "External arm X1f (CMS with Gauss forced: --minmatrixrows 1 --autodisablegauss 0) added before any E003 data, because CMS defaults skip Gauss for matrices with < 10 rows (observed on a V = 40 probe).",
+      "Duplicate cells removed: g = 0 exists only in the flip family (intact formula); xswap g = 0 and remainder r = 0 would be the same instances.",
+      "Remainder family learned-stage split: train r in {ceil(V/8), ceil(V/2)}, held out {ceil(V/4), V}.",
+      "Ground truth rule made explicit: SAT if any route or CMS returns a model that satisfies every clause (exact check); else UNSAT if CMS X2 says UNSAT or a route's certificate verifies; else unverified.",
+      "Criterion tightened: a partial/hybrid route counts as beating min(R0, R1) only if, under all three accountings, its arithmetic ratio CI excludes 1 against BOTH R0 and R1 in the pooled stratum (family, parity, level class across V) AND in at least one cell of that stratum.",
+      "R3c refusals (interface > 20 variables, branch cap) fall back to R0, charged.",
+      "R4 is composed offline from measured stage costs. Its residual fraction is defined as residual clauses / (residual clauses + equations). The pilot code divided by a field that does not exist, which made the R3b branch unreachable (bug found in calibration). Thresholds were frozen by the preregistered pilot rule (grid minimum of pooled arithmetic ops on pilot data only): iface_max = 18, residual_frac_max = 0.6 (R4 = 0.029x R0 pooled on the pilot; the four nearest grid points are within 2%).",
+      "Learned stage: the pilot selector (per-route trees on log cost, as in E002) lost 6.5x to the best static choice (R3b) on held-out levels, and was still 6.5x worse with features free: a decision-quality failure, consistent with a log-cost target being misaligned with an arithmetic-mean evaluation dominated by heavy instances. The E003 preregistration did not fix the model target. PRIMARY learned arm is now per-route trees on RAW ops (leaf = arithmetic mean, aligned with the primary statistic); the log-target arm is kept and reported as SECONDARY. This choice was made after seeing the pilot and is labelled as such; P8 is scored on the primary arm, and on the secondary as well, for transparency.",
+      "R3b is a minimal implementation: it re-eliminates the whole XOR system at every propagation fixpoint (no incremental or watched Gauss as in CryptoMiniSat). Its overhead on easy SAT instances (pilot: 3-6x R0) is partly an implementation cost; this is stated before the confirmatory data."
+     ],
+     "added_predictions": [
+      {
+       "id": "P9",
+       "claim": "(written after the pilot) On remainder-odd instances (intact XOR part inconsistent plus random 3-clauses), R3b and R2 cost < 0.05x R0 at every r level",
+       "probability": 0.85
+      },
+      {
+       "id": "P10",
+       "claim": "(written after the pilot) R4 with the frozen thresholds costs < 0.2x R0 pooled over the whole test distribution (ops), and > 1x R0 on the even-parity strata at g >= 1",
+       "probability": 0.7
+      }
+     ]
     }
    ]
   }
