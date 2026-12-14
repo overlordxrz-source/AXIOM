@@ -36,10 +36,10 @@ This is the single live handoff. It supersedes nothing (first session).
 | Solvers agree with brute force / Bellman–Ford / independent oracles on small cases | computed exactly (tests) | `tests/test_solvers.py`, `tests/test_parity_route.py` |
 | Verifiers reject planted errors (suboptimal path, non-edge, flipped assignment, forged/tampered certificates) | tests + mutation checks (2 planted bugs caught) | `tests/test_verifiers.py` |
 | Blind routes and parsers cannot read canonical data (AST check), blind payload holds only id + text | tests | `tests/test_leakage.py` |
-| E001 negative control (hops→SAT harmful, 3–14×) | measured, reviewed (REVIEW_001), robust to accounting | `results/E001_r2/` |
-| E001 2-SAT: no robust direction (0.8–1.4×) | measured, reviewed; earlier "DPLL always wins" REVISED | `results/E001_r2/` |
-| E001b UNSAT parity: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured, reviewed, robust | `results/E001b_r2/` |
-| E001b SAT parity: **no robust direction** | measured, reviewed | `results/E001b_r2/` |
+| E001 negative control (hops→SAT harmful, 1.7–4.3× r1, 3–14× r2) | measured; r1 reviewed; harmful under both accountings | `results/E001/`, `results/E001_r2/` |
+| E001 2-SAT: no robust direction (0.8–1.4×; sign set by whether DPLL's branching sort is charged) | measured; self-implemented correction, NOT yet reviewed | `results/E001_r2/` |
+| E001b UNSAT parity: translation 0.30× (V=10) → ≤0.0014× (V≥30), all costs charged | measured; reviewed (REVIEW_001: survives every correction tried) | `results/E001b_r2/` |
+| E001b SAT parity: **no robust direction** | measured; reviewer independently found the sign accounting-sensitive; r2 numbers not yet reviewed | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
@@ -67,7 +67,8 @@ This is the single live handoff. It supersedes nothing (first session).
 
 ## 6. Work order (ranked)
 
-1. ~~Act on REVIEW_001~~ (done 2026-12-14). Unreviewed premise still open: CDCL was not measured, and the
+1. ~~Act on REVIEW_001~~ (done 2026-12-14). **Open:** follow-up review of the r2 charge sites (commit 7d68f9a) and r2
+   numbers was requested from the same reviewer; record its verdict in `research/reviews/` and update the labels in §3. Unreviewed premise still open: CDCL was not measured, and the
    Urquhart / Ben-Sasson–Wigderson primary sources were not read.
 2. **E002: learned blind route selection (H1-R2).**
    - *Why:* it is the first test of the actual hypothesis rather than of the harness.
