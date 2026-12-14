@@ -349,6 +349,7 @@ def analyse(cfg: dict, out: pathlib.Path) -> dict:
     pops = {
         "all": lambda r: True,
         "all_minus_3sat": lambda r: r["stratum"] != "csp_3sat",
+        "all_minus_tseitin_odd": lambda r: r["stratum"] != "tseitin_odd",  # amendment (post-pilot)
         "id_sizes": lambda r: r["size_group"] == "train_sizes",
         "large_sizes": lambda r: r["size_group"] == "large_sizes",
     }
@@ -410,11 +411,15 @@ def verdicts(cfg, S) -> dict:
     V["b_net_saving_all_accountings"] = all(P[m]["M/A0b"][2] < 1 for m in METRICS)
     V["a_near_oracle_ops"] = None if eps is None else P["ops"]["M/A2"][2] <= 1 + eps
     V["learning_beats_static_all_accountings"] = all(P[m]["M/S*"][2] < 1 for m in METRICS)
+    V["b_net_saving_without_tseitin_odd"] = {m: S["pooled"]["all_minus_tseitin_odd"][m]["M/A0b"] for m in METRICS}
     V["static_beats_learning_all_accountings"] = all(P[m]["M/S*"][1] > 1 for m in METRICS)
     if tau is not None:
         harms = {s: d["all"]["ops"]["M/A0b_geo"][2] for s, d in S["strata"].items()}
         V["no_harm_tau"] = tau
         V["no_harm_violations"] = {s: u for s, u in harms.items() if u > 1 + tau}
+        V["no_harm_violations_at_rule_tau"] = {s: u for s, u in harms.items() if u > 1 + cfg["criteria"]["tau_rule_value"]}
+        vs_static = {s: d["all"]["ops"]["M/S*_geo"][2] for s, d in S["strata"].items()}
+        V["no_harm_vs_static_violations"] = {s: u for s, u in vs_static.items() if u > 1 + tau}  # amendment
     V["wrong_answers_M"] = S["answers"]["M"]["wrong"]
     V["answer_rate_M_ge_A0b"] = S["answers"]["M"]["answered"] >= S["answers"]["A0b"]["answered"]
     # kill: every blind procedure >= direct on every (stratum, size) cell with CI excluding a saving

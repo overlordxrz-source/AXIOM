@@ -372,7 +372,35 @@
     "pilot_config": "configs/e002_pilot.json",
     "results": "results/E002/ (refuses overwrite)",
     "pilot_results": "results/E002_pilot/"
-   }
+   },
+   "amendments": [
+    {
+     "date": "2026-12-14",
+     "when": "after the pilot (results/E002_pilot/, seeds e002-pilot-*), before any confirmatory data",
+     "pilot_facts": "0 wrong answers in 279 test instances; family detection always correct; runtime 58 s. Selector feature overhead: median 31%, p90 53% of A0b ops. Pooled ops: M/A0b 0.22 [0.11, 0.32], M/A2 1.10, M/S* 1.08 [1.04, 1.23]. Pooled ns: M/S* 0.986 [0.951, 0.997]. M/A0b > 1 on all nine strata other than tseitin_odd.",
+     "changes": [
+      "epsilon = 0.15 by the preregistered rule (unchanged rule).",
+      "tau: the preregistered rule gives 0.80, which makes the no-harm test unable to fail (M could cost 1.8x direct). Verdict uses the STRICTER fixed tau = 0.10; the rule value 0.80 is reported alongside. Only tightening is allowed after a pilot.",
+      "Added no-harm vs S* (per stratum geometric M/S* upper CI <= 1.10), reported, not a verdict on H1-R2.",
+      "Added population all_minus_tseitin_odd: in the pilot the whole pooled saving comes from tseitin_odd, so support for H1-R2(b) must be reported with and without it.",
+      "A2 on graph strata also skips the failed CSP detection parse that blind arms pay; part of M/A2 on graph is that detection cost. Documented, not changed.",
+      "Selector design (features, tree, argmin over independent per-route trees) is NOT changed: changing it now would tune the learned arm on pilot data. A cheaper selector (sampled or early-exit features, a single cost-sensitive classifier) is deferred to a separately preregistered E002b on new seeds."
+     ],
+     "added_predictions": [
+      {
+       "id": "Q12",
+       "claim": "(written after the pilot) pooled arithmetic M/S* > 1 with CI excluding 1 in ops, while in CPU ns the CI does not exclude a ratio <= 1 (learned-vs-static is accounting-sensitive)",
+       "probability": 0.6
+      },
+      {
+       "id": "Q13",
+       "claim": "(written after the pilot) pooled arithmetic M/A0b on all_minus_tseitin_odd > 1 with CI excluding 1 in ops: without the UNSAT parity stratum, the learned selector costs more than always-direct",
+       "probability": 0.85
+      }
+     ],
+     "scoring_note": "Q4 is scored exactly as written (CI includes 1 in at least one accounting)."
+    }
+   ]
   }
  ]
 }
