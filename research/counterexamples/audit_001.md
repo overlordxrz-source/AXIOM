@@ -36,6 +36,9 @@ program; Hutter's M is within factor 5 of the fastest provably-correct program p
 formal universal-optimality result **already exists**. *Kills:* any novelty claim for "a universally optimal
 procedure exists" in that sense. *Survives (and is AXIOM's actual question):* whether the constants can be made
 practical on structured D by learning — i.e. H1-R2 and H3.
+*REVISED 2026-12-14 (PI qualification):* "a formal universal-optimality result already exists" must be read
+narrowly: the result is asymptotic, relative to programs provably correct in a fixed formal system, up to a
+factor 5 plus instance-independent constants. It does not establish unrestricted or practical universal optimality.
 
 **7. Computational lower bounds [textbook].** Comparison sorting needs Ω(n log n) comparisons. A re-representation
 (radix sort) beats it only by **changing the information-access model** (reading digits). *Kills:* comparing routes

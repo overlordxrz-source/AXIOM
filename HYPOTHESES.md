@@ -21,6 +21,12 @@ solution is cheap to reach, and a general mechanism finds that representation.
   correct, plus lower-order terms (abstract, verified). It is a genuine universal-optimality theorem. Our reading,
   tagged ASSUMED until the paper body is checked: the hidden additive constants (from proof enumeration) are so large
   that the theorem says nothing about practical cost. This is the strongest *proved* relative of H1.
+  **REVISED 2026-12-14 (PI qualification, recorded on the owner's instruction):** "genuine universal-optimality
+  theorem" overstates it. Hutter's result is an *asymptotic* optimality statement under *restricted formal
+  assumptions*: it compares M only with programs whose correctness (and time bound) is provable in a fixed formal
+  system, holds up to a multiplicative factor 5 plus additive constants that do not depend on the instance size,
+  and concerns well-defined problems given by a formal specification. It does **not** establish unrestricted or
+  practical universal optimality. The size of the constants remains tagged ASSUMED (paper body not read).
 
 **Restricted form H1-R1 (existence of beneficial routes).** There exist problem classes Π, Π′ and a valid route
 whose total cost is asymptotically lower than the best known direct algorithm on Π *in the same information-access
@@ -57,6 +63,30 @@ with correctness equal to the direct solver's.
 
 **What H1-R2 does not establish even if supported:** universal optimality, anything about classes outside D, or
 anything about routes not in R. Beating a limited library is not universal optimality.
+
+**Restricted form H1-R3 (compositional representation). Proposed by the PI, 2026-12-14; untested.** The cheapest
+valid way to solve an instance may be a *composition* of several representations rather than one: keep the
+structural mappings that hold on part of the instance, send the incompatible remainder through another mechanism,
+and reconcile the outputs exactly. Stated against a fixed library R of complete routes and a fixed library R⁺ ⊇ R
+that also contains partial (decompose → translate part → solve parts → reconcile) routes:
+
+    there is a stratum S of D (instances with partial structure, e.g. controlled corruption of a structured
+    instance) on which a blind procedure over R⁺ has expected total cost < the best blind procedure over R,
+    with correctness equal to the direct solver's, all decomposition/communication/reconciliation costs charged.
+
+A second clause asks whether a learned procedure can decide, without being given the structural class, when to
+*retain*, *partially apply*, *combine* or *abandon* a representation; and, longer term, whether that decision rule
+transfers to unrelated problem families.
+
+*Falsification criteria (within a universe).* FALSIFIED WITHIN SCOPE if, at every preregistered corruption level,
+the best partial/hybrid route costs ≥ min(direct, complete translation with fallback) with 95% CIs excluding a
+saving; CONTRADICTED if any partial route gives a wrong answer that passes its own verification (e.g. an incomplete
+XOR group promoted to an XOR equation). Test: E003 (preregistered after E002).
+
+*No novelty claim.* Hybrid SAT–XOR solving already exists (CryptoMiniSat runs Gauss–Jordan elimination inside
+CDCL; prior-art matrix), as do algorithm portfolios and hybrid solvers. A positive result on SAT–XOR would be a
+reproduction. The research target is the *general* mechanism: discovering and composing useful representations
+without hand-written recognisers, and its transfer across families.
 
 ---
 
@@ -134,5 +164,6 @@ data. Support for any one of H1, H2, H3 does not support U.
 |---|---|
 | H1-S is false | anything about H1-R2, H2 or H3 |
 | H1-R2 supported | universal optimality; any claim about H2 or H3 |
+| H1-R3 supported on SAT–XOR | novelty (it is known); transfer to other families |
 | H3-R supported | H1 in any form; a theory of intelligence; anything about brains |
 | H2-R supported in ANNs | anything about biological pruning |
