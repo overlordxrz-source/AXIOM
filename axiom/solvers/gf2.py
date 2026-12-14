@@ -6,7 +6,8 @@ constraint is then  XOR(vars) = 1 - p  (each clause forbids the one assignment w
 negative literals). Recognition ops: one per literal read, one per clause grouped.
 
 Elimination: equations are Python ints used as bit rows (bit j = variable j, bit nvars = right-hand side).
-Op unit: one machine-word XOR, i.e. ceil((nvars + 1) / 64) per row operation, plus one per pivot search step.
+Op unit: one machine-word XOR, i.e. ceil((nvars + 1) / 64) per row operation (+ ceil(#eqs/64) for the combination
+mask), plus one per row test (pivot search and elimination). Complete per-op charging since REVIEW_001.
 Each row also carries a combination mask over the original equations, so an inconsistency yields a certificate:
 a set of original equations whose sum is 0 = 1.
 """
@@ -31,7 +32,7 @@ def recover_xors(n: int, clauses: list[list[int]], led: Ledger) -> list[tuple[li
     eqs = []
     for key, cs in groups.items():
         d = len(key)
-        led.tick(len(cs))
+        led.tick(len(cs) + 2 * sum(len(c) for c in cs))  # grouping + sort/dedup + parity sum (REVIEW_001)
         if len(cs) != 1 << (d - 1) or len({tuple(sorted(c)) for c in cs}) != len(cs):
             raise NotXor(f"group over {d} vars has {len(cs)} clauses")
         parities = {sum(l & 1 for l in c) % 2 for c in cs}
@@ -44,6 +45,7 @@ def recover_xors(n: int, clauses: list[list[int]], led: Ledger) -> list[tuple[li
 def gauss(n: int, eqs: list[tuple[list[int], int]], led: Ledger):
     """Returns (True, model) or (False, certificate_rows) where certificate_rows indexes into eqs."""
     words = (n + 1 + 63) // 64
+    cwords = (len(eqs) + 63) // 64
     rhs_bit = 1 << n
     rows = []
     for k, (vs, r) in enumerate(eqs):
@@ -68,10 +70,11 @@ def gauss(n: int, eqs: list[tuple[list[int], int]], led: Ledger):
             continue
         rows[r], rows[p] = rows[p], rows[r]
         for i in range(len(rows)):
+            led.tick()  # row test (charged since REVIEW_001)
             if i != r and rows[i][0] & bit:
                 rows[i][0] ^= rows[r][0]
                 rows[i][1] ^= rows[r][1]
-                led.tick(words)
+                led.tick(words + cwords)  # row XOR + combination-mask XOR (mask charged since REVIEW_001)
         pivots.append((col, r))
         r += 1
     for i in range(r, len(rows)):

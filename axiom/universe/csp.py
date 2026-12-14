@@ -81,11 +81,13 @@ def xor_clauses(vars_: list[int], rhs: int) -> list[list[int]]:
     return out
 
 
-def generate_tseitin(V: int, seed: int, parity: str, broken: bool = False) -> CanonicalInstance:
+def generate_tseitin(V: int, seed: int, parity: str, broken: bool = False, broken_mode: str = "delete") -> CanonicalInstance:
     """Tseitin formula on a random connected cubic graph: one variable per edge; at each vertex the XOR of its
     incident edge variables equals the vertex charge. Unsatisfiable iff the total charge is odd (graph connected).
     ``broken``: delete one clause of one vertex's XOR group, so the input is no longer a system of XORs
-    (deceptive twin: same look, the parity route must refuse)."""
+    (deceptive twin: same look, the parity route must refuse).
+    ``broken_mode="flip"`` instead negates one literal of one clause, which keeps the clause count at 4V (the
+    "delete" twin always has 3 mod 4 clauses, a surface shortcut a learned selector could exploit; REVIEW_001)."""
     assert parity in ("odd", "even")
     rng = random.Random(seed)
     while True:
@@ -103,7 +105,11 @@ def generate_tseitin(V: int, seed: int, parity: str, broken: bool = False) -> Ca
     for v in range(V):
         clauses.extend(xor_clauses(inc[v], charge[v]))
     if broken:
-        del clauses[rng.randrange(len(clauses))]
+        j = rng.randrange(len(clauses))
+        if broken_mode == "delete":
+            del clauses[j]
+        else:
+            clauses[j] = [-clauses[j][0]] + clauses[j][1:]
     rng.shuffle(clauses)
     kind = "tseitin_broken" if broken else f"tseitin_{parity}"
     return CanonicalInstance("csp", "sat", {"n": len(edges), "clauses": clauses}, seed,

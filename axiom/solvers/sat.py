@@ -29,7 +29,7 @@ def dpll(n: int, clauses: list[list[int]], led: Ledger) -> tuple[bool, list[bool
     units: list[int] = []
     occ = [0] * n
     for ci, c in enumerate(cls):
-        led.tick(len(c))
+        led.tick(len(c) + len(c) * len(c))  # read + O(w^2) tautology scan (scan charged since REVIEW_001)
         if not c:
             return False, None
         if any((l ^ 1) in c for l in c):  # tautology: always satisfied, never watched
@@ -42,6 +42,7 @@ def dpll(n: int, clauses: list[list[int]], led: Ledger) -> tuple[bool, list[bool
             W[c[0]].append(ci)
             W[c[1]].append(ci)
     order = sorted(range(n), key=lambda v: -occ[v])
+    led.tick(max(1, n * max(1, n.bit_length())))  # branching-order sort (charged since REVIEW_001)
     pos_in_order = {v: k for k, v in enumerate(order)}
 
     def value(l: int) -> int:
@@ -117,11 +118,13 @@ def dpll(n: int, clauses: list[list[int]], led: Ledger) -> tuple[bool, list[bool
             # chronological backtracking
             while stack and stack[-1][2]:
                 stack.pop()
+                led.tick()
             if not stack:
                 return False, None
             tl, dl, _, p = stack.pop()
             for l in trail[tl:]:
                 val[l >> 1] = -1
+                led.tick()  # backtrack undo (charged since REVIEW_001)
             del trail[tl:]
             qhead = tl
             ptr = min(ptr, p)

@@ -213,6 +213,42 @@
     "H1-R2": "not yet tested (needs a learned/blind selector evaluated on held-out encodings): E002",
     "caveat": "the translation is known engineering (XOR recovery + Gauss in CryptoMiniSat); this is a calibration result, not a discovery"
    }
+  },
+  {
+   "id": "E001-r2",
+   "title": "E001 rerun with complete per-op cost accounting (REVIEW_001 finding)",
+   "type": "correction rerun (same seeds, same instances, same code paths; only uncharged op sites now charged)",
+   "registered": "2026-12-14, before the rerun",
+   "changes": "charged: Gaussian-elimination row tests and combination-mask XORs; XOR-recognition sort/dedup/parity; DPLL tautology scan (w^2), branching-order sort (n log n), backtrack undo and flipped-decision pops",
+   "predictions": [
+    {
+     "id": "E001-r2-P",
+     "claim": "All E001 conclusions unchanged: oracle A2/A0 = 1.00 in every cell, graph_hops A1/A0 > 1 with CI excluding 1 at every n",
+     "probability": 0.9
+    }
+   ],
+   "reproduce": ".venv/bin/python experiments/e001_translation_savings.py --config configs/e001.json --out results/E001_r2",
+   "status": "registered",
+   "results": null,
+   "verdict": null
+  },
+  {
+   "id": "E001b-r2",
+   "title": "E001b rerun with complete per-op cost accounting (REVIEW_001 finding)",
+   "type": "correction rerun (same seeds, same instances, same code paths; only uncharged op sites now charged)",
+   "registered": "2026-12-14, before the rerun",
+   "changes": "charged: Gaussian-elimination row tests and combination-mask XORs; XOR-recognition sort/dedup/parity; DPLL tautology scan (w^2), branching-order sort (n log n), backtrack undo and flipped-decision pops",
+   "predictions": [
+    {
+     "id": "E001b-r2-P",
+     "claim": "tseitin_odd: A1/A0 < 1 with CI excluding 1 at every V >= 10 under complete per-op charging (Q1 survives). No directional prediction for tseitin_even: the review showed its sign depends on accounting; it is reported, not scored.",
+     "probability": 0.9
+    }
+   ],
+   "reproduce": ".venv/bin/python experiments/e001b_parity_control.py --config configs/e001b.json --out results/E001b_r2",
+   "status": "registered",
+   "results": null,
+   "verdict": null
   }
  ]
 }

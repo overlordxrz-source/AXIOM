@@ -77,3 +77,15 @@ def test_route_refuses_non_parity_inputs():
         raise AssertionError("2-SAT accepted as XOR system")
     except NotApplicable:
         pass
+
+
+def test_flip_mode_broken_twin_keeps_clause_count_and_is_refused():
+    for seed in range(20):
+        ok = csp.generate_tseitin(8, seed, "odd")
+        br = csp.generate_tseitin(8, seed, "odd", broken=True, broken_mode="flip")
+        assert len(br.structure["clauses"]) == len(ok.structure["clauses"]) == 32
+        try:
+            recover_xors(br.structure["n"], codes(br.structure["clauses"]), Ledger())
+            raise AssertionError("flip-broken Tseitin accepted as XOR system")
+        except NotXor:
+            pass

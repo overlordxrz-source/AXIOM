@@ -22,6 +22,10 @@ def _all_renderings():
             ci = csp.generate(dist, 9, seed)
             for enc in csp_text.ENCODINGS:
                 yield csp_text.render(ci, enc, seed + 1)
+        for parity, broken in (("odd", False), ("even", False), ("odd", True)):  # Tseitin texts (REVIEW_001)
+            ci = csp.generate_tseitin(8, seed, parity, broken)
+            for enc in csp_text.ENCODINGS:
+                yield csp_text.render(ci, enc, seed + 2)
 
 
 def test_blind_instance_has_only_id_and_text():
@@ -35,7 +39,8 @@ def test_blind_payload_contains_no_canonical_metadata():
         payload = json.loads(b.to_json())
         assert set(payload) == {"blind_id", "text"}
         low = b.text.lower()
-        for word in ("canonical", "family", "two_sat", "three_sat", "mixed", "shortest_path", "hop_reach", "dimacs"):
+        for word in ("canonical", "family", "two_sat", "three_sat", "mixed", "shortest_path", "hop_reach", "dimacs",
+                     "tseitin", "parity", "xor", "charge"):
             assert word not in low, word
         assert str(r.canonical.seed) not in b.text
         assert r.canonical.canonical_id() not in b.blind_id and r.canonical.canonical_id() not in b.text
