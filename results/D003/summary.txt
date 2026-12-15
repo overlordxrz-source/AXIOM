@@ -1,0 +1,19 @@
+L, D lower bound 3178 45360
+N, T, L, D lower bound 1 251 3193 45375
+N, T, L, D lower bound 13 3263 3373 45555
+N, T, L, D lower bound 14 3514 3388 45570
+N, T, L, D lower bound 256 64256 7018 49200
+cpu median of per-seed medians in us: setup, one, batch, setup+batch
+S [49.0, 15.0, 3325.5, 3378.0]
+T [55.5, 9.0, 2030.0, 2080.0]
+L [165.5, 2.0, 93.0, 258.0]
+D [20853.0, 3.0, 99.5, 20958.5]
+N [20737.0, 3.0, 115.5, 20862.0]
+wall median of per-seed medians in us: setup, one, batch, setup+batch
+S [48.521, 14.75, 3325.521, 3378.688]
+T [56.02, 9.459, 2029.521, 2080.146]
+L [165.708, 2.104, 93.417, 258.0]
+D [20857.771, 2.875, 99.625, 20964.416]
+N [20751.771, 2.833, 115.73, 20876.292]
+D one-off CPU above T 12
+distinct outputs [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
