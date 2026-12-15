@@ -38,6 +38,11 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 - **H2-E1** (transfer-utility topology rule vs B0–B3, with a meta-validation reserve): code and tests are committed.
   The preregistration (`research/preregistrations/H2E1.md`) waits for its sizing probe, which waits for a free job
   slot.
+- **Queue** (`scripts/queue_after_h3e1.sh`, running): after the H3-E1 grid it starts H3-E1b, the 48 runs on why
+  TP destabilises HRLR (`research/preregistrations/H3E1b.md`), then the H3-E1 mechanism checks (including A3's causal
+  interventions), then the H2-E1 sizing probe (`scratch/h2e1_probe/probe.log`).
+- E004: Kissat wrapper gate passed (`tests/test_kissat.py`). Harness `experiments/e004_refusal.py`, smoke-tested.
+  Next: a pilot at V = 40 (gate 2), a size count (gate 3), then preregistration.
 - E004 has a design draft (`research/preregistrations/E004.md`, NOT yet preregistered). Its gates (Kissat wrapper
   tests, a pilot where every guard fires, a size count) come first.
 - H2-E1's preregistration draft (`research/preregistrations/H2E1.md`, uncommitted until its sizing probe) needs a
