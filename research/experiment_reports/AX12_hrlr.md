@@ -1,6 +1,6 @@
 # AX12 · HRLR training only — removing bit gradients did not restore graph fit
 
-Numeric, seed 221, pending independent review. [Frozen protocol](../preregistrations/AX12.md) · [raw masks and hashes](../../results/AX12_hrlr/run.json) · [run log](../../results/AX12_hrlr/run.log) · [replay packet](../reviews/PACKET_AX12_hrlr.md).
+Numeric, seed 221, [independently replayed](../reviews/REVIEW_AX12_hrlr.md). Removing bit gradients at fixed denominator lost 85 correct graphs and gained 72. This trajectory contrast includes optimizer and clipping effects. [Frozen protocol](../preregistrations/AX12.md) · [raw masks and hashes](../../results/AX12_hrlr/run.json) · [run log](../../results/AX12_hrlr/run.log) · [replay packet](../reviews/PACKET_AX12_hrlr.md).
 
 | Loss / nonpadding labels per step | Whole graphs / 2,416 | Whole bits / 48 | Update CPU s |
 |---|---:|---:|---:|
