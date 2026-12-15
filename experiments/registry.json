@@ -898,6 +898,21 @@
    ],
    "gate": "P1 P2 P3 for design review only",
    "replay": "OMP_NUM_THREADS=4 .venv/bin/python -m experiments.h3e2_size > scratch/h3e2-size-replay.jsonl"
+  },
+  {
+   "id": "F004",
+   "hypothesis": "Context sensitivity of optimal network evaluation",
+   "preregistration": "research/preregistrations/F004.md",
+   "seeds": "complete 1296 weighted tasks",
+   "predictions": [
+    0.9,
+    0.8,
+    0.75,
+    0.95,
+    0.95
+   ],
+   "gate": "stop on mismatch",
+   "replay": ".venv/bin/python -m experiments.f004 > scratch/f004-replay.jsonl"
   }
  ]
 }
