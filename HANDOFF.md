@@ -2,7 +2,7 @@
 
 ## Resume here · noon EST
 
-1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 59/70 terminal logs at 12:22 EST.
+1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 59/70 terminal logs at 12:26 EST.
    Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.
    Detached watcher PID 35398 writes scratch/h2e1v2_finish.log. It waits until 16:00 EST at most for runs done,
    validates all 70 identities and terminal logs, then runs the original analysis once (180 s limit).
@@ -26,10 +26,12 @@
 6. D003 reviewed, research/experiment_reports/D003.md and research/reviews/REVIEW_D003.md. Stop scaling
    D vs L on these folds. Identical evaluators, direct law setup 3178 scalar reads vs ≥45360 search.
    Crossover at 14 queries is L vs dense T only, scalar reads only. Concurrent timings exploratory.
-7. Prioritize H2 when ready. Next discovery question D004: can AXIOM synthesize a useful rewrite cheaply
-   from examples without being told which laws to test? Compare bounded equation search with direct
-   law probes and D002. Require full-table checks, nonassociative decoys, identical downstream budgets
-   and a cheap baseline before scaling. Register first. No D004 data yet.
+7. D004 complete. Read research/experiment_reports/D004.md and research/reviews/REVIEW_D004.md.
+   Exact finite rewrite recovery. 16/32 clean wins against registered baselines at 256 rounds.
+   Improved post-hoc cache tied 16 and beat miner on 16. Park scaling this two-variable workload.
+8. Prioritize H2 review when ready. Next D005 should test reuse of frozen rewrites on larger unseen
+   expressions with many variables. Count distinct inputs, compare local caching and shared subexpressions,
+   include storage, dispatch and failed search. Preregister before generating test data. No D005 runs.
 
 ## Historical context (superseded job states and work orders below)
 
