@@ -1,6 +1,7 @@
 # AXIOM handoff — live (2026-12-14)
 
-This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003 preregistered, PI input recorded).
+This is the single live handoff, updated 2026-12-14 (third pass: E003 run; REVIEW_003 in progress or done, see
+`research/reviews/`).
 
 ## 1. Read first
 
@@ -9,6 +10,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 3. `experiments/registry.json`: preregistrations, amendments, scoring, verdicts.
 4. `research/reviews/REVIEW_001.md`: the independent review of the above; acted on (see addenda in the reports).
 5. `research/reviews/REVIEW_002.md`: the independent review of E002 (established with caveats; acted on in the E002 addendum).
+6. `research/experiment_reports/E003.md` (partial translation under corruption, H1-R3) and `REVIEW_003.md`, if present.
 
 ## 2. Status in ten lines
 
@@ -30,7 +32,13 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 - H1-R2 tested in **E002**, reviewed by an independent agent (REVIEW_002, established with caveats). (b) net saving: supported within scope, but carried entirely by
   UNSAT parity (without it the selector costs 1.09× direct). (a) near-oracle: not met. Learned vs best static order:
   no robust direction. Main finding: selector features cost ~33% of a direct solve, while recognisers refuse ~free.
-- H1-R3 (compositional representation, PI proposal): preregistered as **E003**, not run.
+- H1-R3 (compositional representation, PI proposal), tested in **E003** (review: see REVIEW_003):
+  - Supported only in a narrow band, against DPLL without clause learning. One corrupted XOR group: partial
+    translation costs 0.01–0.016× direct, while complete translation refuses. Intact XOR part plus random
+    remainder: 0.002–0.013×. At g ≥ 4 it costs 1.1–4×.
+  - Corruption makes the formulas SAT and easy, which confounds remaining structure with hardness.
+  - CMS without XOR needs 0 conflicts on every corrupted instance.
+  - The learned keep/partial/abandon selector costs 5.0× the best static choice: decision quality, not feature cost.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
 - Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
   not cheaply refutable (E002b/E003): about 0.5. That any of this says something beyond hand-built libraries: low
@@ -49,6 +57,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 | E001b SAT parity: **no robust direction** | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **reviewed (REVIEW_002), established with caveats**: magnitudes are budget-dependent (82% of the A0b sum is censored runs), signs robust | `results/E002/`, `research/experiment_reports/E002.md` |
+| E003: partial translation (R3c) 0.016×/0.010× direct at g = 1 (flip/xswap odd); R2/R3b 0.002–0.013× on remainder-odd; not significant at g = 2; 1.1–4× at g ≥ 4; learned selector 5.0× static; 0 wrong in 3,552 × 8 | measured; **review pending (REVIEW_003)** | `results/E003/`, `research/experiment_reports/E003.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
@@ -68,6 +77,15 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
   The cheapest feature is often "try the recogniser".
 - **Polarity balance (pol_imb = 0) marks XOR structure** (E002 tree): every Tseitin variable is 4+/4−. Flip twins
   differ by 0.25/n, below learned thresholds at size.
+- **Corrupting a Tseitin group (flip or cross-group swap) lets one vertex take the wrong parity**, so odd-charge
+  (UNSAT) formulas become SAT and easy (E003: 648/648 at g ≥ 1). To study partial structure without that confound,
+  the corruption must preserve UNSAT and hardness (E003b).
+- **A partial mapping pays exactly where the full one breaks on a single defect** (E003 g = 1); beyond that, abandoning
+  the representation is right.
+- **CMS defaults skip Gauss on small matrices.** X1 built no matrix on 9/12 intact V = 26 instances; use
+  `--minmatrixrows 1 --autodisablegauss 0` (X1f) for a fair Gauss arm.
+- **Raw-cost regression trees fail as selectors on heavy-tailed costs** (E002, E003: 5× static). Try a
+  cost-sensitive classifier, or try-cheapest-first with a budget.
 - **Outside UNSAT parity, the current library offers ~2% to the oracle** (E002 A2/A0b = 0.978). Selection
   experiments need libraries where wrong choices are expensive.
 
@@ -79,6 +97,9 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 | `experiments/e001b_parity_control.py` | E001b, reuses E001 harness functions | same pattern with `configs/e001b.json` |
 | `scripts/e001_tables.py`, `scripts/e001b_tables.py` | markdown tables from a summary.json | `.venv/bin/python scripts/e001b_tables.py results/E001b/summary.json` |
 | `axiom/baselines/routes.py` | all routes (direct, 2sat_scc, xor_gauss, hops_sat, shams); `ROUTES[name](text, Ledger())` | see module docstring |
+| `experiments/e003_partial_translation.py` | E003: `measure --split train/test`, `analyse` (strata, cells, CMS, learned stage) | `.venv/bin/python experiments/e003_partial_translation.py analyse --config configs/e003.json --out scratch/X` (copy raw_*.jsonl first) |
+| `axiom/solvers/xor_partial.py`, `axiom/solvers/hybrid.py` | exact partial XOR recovery; RREF projection, residual enumeration, DPLL+Gauss | tests in `tests/test_partial_xor.py` |
+| `axiom/baselines/external.py` | CryptoMiniSat 5.18.1 subprocess (X1 defaults, X1f Gauss forced, X2 XOR off) | `run_cms(n, clauses, "X1f")` |
 | `axiom/verifiers/oracle.py` | `verify(rendering, answer)` → Verdict(correct, status, reason) | evaluation only, never charged |
 
 ## 6. Work order (ranked)
@@ -99,7 +120,7 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 3. **Unknown-encoding test.** A 4th encoding per family that no parser knows. How many examples does a learner need
    to induce the mapping? This is the first test of *discovery* rather than *dispatch*, and it is where H3 starts
    to be testable.
-4. **E003, partial translation under controlled corruption (H1-R3).** Preregistered: `research/preregistrations/E003.md`
+4. ~~**E003**~~ Done 2026-12-14 (report E003.md; act on REVIEW_003 if not yet done). Original text kept: Preregistered: `research/preregistrations/E003.md`
    and registry id E003. *First step:* exact XOR recovery that never promotes an incomplete group, with a brute-force
    equivalence test and a planted promotion bug that must fail it. *Gate:* no timing before that test passes; pilot
    on e003-pilot seeds; `brew install cryptominisat` (free, MIT) when E003 runs. *Kill:* FALSIFIED WITHIN SCOPE if no
@@ -111,6 +132,19 @@ This is the single live handoff, updated 2026-12-14 (second pass: E002 run, E003
 4b. **E002b (optional, before or after E003).** Cheap selector: sampled/early-exit features, single cost-sensitive
    classifier, new seeds, its own preregistration. Tests whether E002's negative learned-vs-static result is about the
    selector's cost or intrinsic to the library.
+4c. **E003b (next, recommended): hardness-preserving corruption.** Corrupt the XOR part so that the formula stays
+   UNSAT and DPLL-hard. Two candidates:
+   - add clauses that break a group's completeness; strengthening a formula can never make an UNSAT formula SAT;
+   - re-encode g groups equivalently, in a form the recogniser does not match (for example, a one-directional
+     encoding through auxiliary variables).
+
+   Do not use paired cancelling defects: they let two vertices flip parity, and the formula becomes SAT. Include a
+   CDCL baseline measured in conflicts. *Why:* E003 confounds
+   remaining structure with instance hardness. *Gate:* the enumeration must show UNSAT at every g before timing.
+   *Kill:* if partial translation stops paying at g ≥ 2 even when hardness is preserved, the boundary result stands.
+4d. **Cheap decision rule (merges E002b with O1).** A try-cheapest-first portfolio with budgets (R2 → R3c capped →
+   R0), compared with the learned trees and the static rule, under C_total. Tests the meta-reasoning observation O1
+   directly.
 5. **More families** (conservation/flows, symmetry/permutations, optimisation/assignment), so that more than one
    beneficial cross-family translation exists (e.g. bipartite matching ↔ max-flow).
 6. **Prior-art section C** (not yet searched): neural SAT/algorithm selection, analogy systems, causal
@@ -131,6 +165,8 @@ baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rs
 - The "delete" broken twin always has 3 mod 4 clauses, a surface shortcut. Use `broken_mode="flip"` (done in E002).
 - A pilot-calibration rule can produce a vacuous threshold (E002: τ rule gave 0.80). Check that every calibrated
   criterion can still fail; only *tighten* after a pilot, on the record.
+- A threshold rule read a stats field that did not exist, which silently made one branch unreachable (E003 R4
+  residual fraction; caught during pilot calibration). Assert that every branch of a rule fires on pilot data.
 - Pooled arithmetic means are dominated by the heaviest stratum. Always report the pooled result with the dominant
   stratum removed (E002: 0.17× pooled, 1.09× without UNSAT parity).
 
