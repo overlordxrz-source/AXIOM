@@ -803,6 +803,19 @@
    ],
    "gate": "P3 and P4 for scaling, correctness mandatory",
    "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d005 > scratch/d005-replay.jsonl"
+  },
+  {
+   "id": "F002",
+   "hypothesis": "Reliability and formula action transfer; depth-first stress",
+   "preregistration": "research/preregistrations/F002.md",
+   "seeds": "exhaustive 1..6",
+   "predictions": [
+    0.99,
+    0.75,
+    0.4
+   ],
+   "gate": "stop on control or mapping failure",
+   "replay": ".venv/bin/python -m experiments.f002 > scratch/f002-replay.jsonl"
   }
  ]
 }
