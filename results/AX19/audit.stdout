@@ -1,0 +1,12 @@
+8221 list {'correct': 1248, 'discordant': 652, 'both': 298, 'complementary': 338, 'invalid_labels': 0, 'invalid_rows': 0} 51.66 53.97 27.98 24.67 10.107809999999999 2416
+8221 aligned {'correct': 2312, 'discordant': 104, 'both': 1104, 'complementary': 1104, 'invalid_labels': 0, 'invalid_rows': 0} 95.70 8.61 91.39 91.39 10.012694 2416
+8221 shared-list {'correct': 802, 'discordant': 376, 'both': 213, 'complementary': 268, 'invalid_labels': 0, 'invalid_rows': 0} 33.20 31.13 22.19 17.63 9.127395 2416
+8221 scrambled {'correct': 2389, 'discordant': 27, 'both': 1181, 'complementary': 1181, 'invalid_labels': 0, 'invalid_rows': 0} 98.88 2.24 97.76 97.76 9.117325 2416
+8221 [-18.460264900662253, 3.187086092715232, 65.68708609271523] 97.76490066225166 {'P1': False, 'P2': True, 'P3': True, 'P4': True}
+8222 list {'correct': 494, 'discordant': 232, 'both': 131, 'complementary': 181, 'invalid_labels': 0, 'invalid_rows': 0} 20.45 19.21 14.98 10.84 10.365441 2416
+8222 aligned {'correct': 2338, 'discordant': 78, 'both': 1130, 'complementary': 1130, 'invalid_labels': 0, 'invalid_rows': 0} 96.77 6.46 93.54 93.54 11.969881 2416
+8222 shared-list {'correct': 592, 'discordant': 188, 'both': 202, 'complementary': 260, 'invalid_labels': 0, 'invalid_rows': 0} 24.50 15.56 21.52 16.72 9.101549000000002 2416
+8222 scrambled {'correct': 2337, 'discordant': 79, 'both': 1129, 'complementary': 1129, 'invalid_labels': 0, 'invalid_rows': 0} 96.73 6.54 93.46 93.46 9.289055999999995 2416
+8222 [4.056291390728477, -0.041390728476821195, 72.22682119205298] 93.46026490066225 {'P1': False, 'P2': True, 'P3': True, 'P4': True}
+{'P1': False, 'P2': True, 'P3': True, 'P4': True} {'d': 32, 'K': 10, 'enc_layers': 2, 'ff': 64} 2.15.0 39.46928024999215 408076288
+new training CPU 36.635324999999995

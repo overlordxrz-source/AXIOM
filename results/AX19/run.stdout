@@ -1,0 +1,6 @@
+controls and digests passed ['2297c26955bf0d40ffb4c3b03aab31b07361144b184c075ad53e63ebfb4d8115', '9198e22743cc964f12ead048ff7efe7ee783209a08993bf59641c218fd216cc4', 'd01967f887bd789a4aed8101a20bc0323bb0bf6b15e09b4496d1960ce8a9f5ee', '27c4ff85df79622e75e78722f4b903372487e0755b7e15b67f16b6448b065b8f'] {'shared-list': {'identities': 2416, 'distinct': 604, 'states_sha256': '76403fbe4d03a5420184962e70f0067502575755f44bd8914e8f420682ab1132'}, 'scrambled': {'identities': 2416, 'distinct': 604, 'states_sha256': '0e66c7596782829c2ea7a6207ebce5119edc7e59569389ab0f85309b77006d32'}, 'one_bit_rejected_at': 4, 'wrong_order_rejected_at': 4}
+8221 shared-list {'correct': 802, 'discordant': 376, 'complementary': 268, 'both': 213, 'invalid_labels': 0, 'invalid_rows': 0} 9.127395
+8221 scrambled {'correct': 2389, 'discordant': 27, 'complementary': 1181, 'both': 1181, 'invalid_labels': 0, 'invalid_rows': 0} 9.117325
+8222 shared-list {'correct': 592, 'discordant': 188, 'complementary': 260, 'both': 202, 'invalid_labels': 0, 'invalid_rows': 0} 9.101549000000002
+8222 scrambled {'correct': 2337, 'discordant': 79, 'complementary': 1129, 'both': 1129, 'invalid_labels': 0, 'invalid_rows': 0} 9.289055999999995
+{'P1': False, 'P2': True, 'P3': True, 'P4': True} 39.46928024999215
