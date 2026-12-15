@@ -699,6 +699,21 @@
     "B6",
     "B7"
    ]
+  },
+  {
+   "id": "D001",
+   "hypothesis": "Blind affine operation induction, exploratory",
+   "preregistration": "research/preregistrations/D001.md",
+   "seeds": "8100..8135",
+   "predictions": [
+    0.9,
+    0.75,
+    0.9,
+    0.95,
+    0.95
+   ],
+   "gate": "Stop on missing full solution, wrong count or failed controls",
+   "replay": ".venv/bin/python experiments/d001.py > scratch/d001-replay.jsonl"
   }
  ]
 }
