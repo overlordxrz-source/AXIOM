@@ -852,6 +852,20 @@
    ],
    "gate": "reject any truth change or lower than unrestricted",
    "replay": ".venv/bin/python -m experiments.f002_regroup > scratch/f002-regroup.jsonl"
+  },
+  {
+   "id": "F003",
+   "hypothesis": "Selector parity low-order statistics vs optimal first query",
+   "preregistration": "research/preregistrations/F003.md",
+   "seeds": "exhaustive k=2,3",
+   "predictions": [
+    0.99,
+    0.95,
+    0.99,
+    0.8
+   ],
+   "gate": "stop on failed control or mismatch",
+   "replay": ".venv/bin/python -m experiments.f003 > scratch/f003-replay.jsonl"
   }
  ]
 }
