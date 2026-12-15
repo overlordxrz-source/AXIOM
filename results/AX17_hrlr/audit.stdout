@@ -1,0 +1,7 @@
+8221 list {'correct': 1248, 'discordant': 652, 'both': 298, 'complementary': 338, 'invalid_labels': 0, 'invalid_rows': 0} 51.66 53.97 27.98 24.67 10.107809999999999 2416
+8221 aligned {'correct': 2312, 'discordant': 104, 'both': 1104, 'complementary': 1104, 'invalid_labels': 0, 'invalid_rows': 0} 95.70 8.61 91.39 91.39 10.012694 2416
+8221 [44.03973509933775, -45.36423841059602, 66.72185430463576] {'P1': True, 'P2': True, 'P3': True}
+8222 list {'correct': 494, 'discordant': 232, 'both': 131, 'complementary': 181, 'invalid_labels': 0, 'invalid_rows': 0} 20.45 19.21 14.98 10.84 10.365441 2416
+8222 aligned {'correct': 2338, 'discordant': 78, 'both': 1130, 'complementary': 1130, 'invalid_labels': 0, 'invalid_rows': 0} 96.77 6.46 93.54 93.54 11.969881 2416
+8222 [76.32450331125828, -12.748344370860927, 82.69867549668874] {'P1': True, 'P2': True, 'P3': True}
+{'P1': True, 'P2': True, 'P3': True} {'list': {'3': 4, '6': 40, '9': 180, '12': 480, '18': 1008, '24': 480, '27': 180, '30': 40, '33': 4}, 'aligned': {'12': 2416}} {'d': 32, 'K': 10, 'enc_layers': 2, 'ff': 64} 2.15.0 47.109611583000515 331792384

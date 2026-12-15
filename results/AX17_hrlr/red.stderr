@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Library/Application Support/Claude/scratch-workspaces/4e56f6dc-caac-4f44-a50b-0ff3aeb5bf8c/9951b4e9-26ee-447c-bdbf-d6cab0c18c5c/scratch-2026-12-14-c3a030/results/AX17_hrlr/test.py", line 2, in <module>
+    assert find_spec('experiments.ax17_hrlr'), 'missing AX17 HRLR runner'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: missing AX17 HRLR runner

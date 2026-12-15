@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/overlord/Library/Application Support/Claude/scratch-workspaces/4e56f6dc-caac-4f44-a50b-0ff3aeb5bf8c/9951b4e9-26ee-447c-bdbf-d6cab0c18c5c/scratch-2026-12-14-c3a030/results/AX17_h2/test.py", line 1, in <module>
+    from experiments.ax17_h2 import decide, best_threshold, np, generate
+ModuleNotFoundError: No module named 'experiments.ax17_h2'
