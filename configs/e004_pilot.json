@@ -1,0 +1,354 @@
+{
+ "namespace": "E004_pilot",
+ "note": "Gate 2 pilot (E004.md section 6): V=40, 3 instances per cell; not confirmatory. F3 levels 1-4 = g in {1,2,4,8}.",
+ "families": [
+  {
+   "name": "F1-shorten-g0-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-shorten-g0-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-shorten-g4-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-shorten-g4-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-shorten-g16-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-shorten-g16-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-split-g0-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-split-g0-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-split-g4-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-split-g4-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-split-g16-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-split-g16-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-mixed-g0-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-mixed-g0-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-mixed-g4-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-mixed-g4-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-mixed-g16-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F1-mixed-g16-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "mixed",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-shorten-g0-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-shorten-g0-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-shorten-g4-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-shorten-g4-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-shorten-g16-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-shorten-g16-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-split-g0-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-split-g0-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-split-g4-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-split-g4-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-split-g16-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-split-g16-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "split",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-mixed-g0-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 0,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-mixed-g0-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 0,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-mixed-g4-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 4,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-mixed-g4-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F2-mixed-g16-r0.05",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-mixed-g16-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "mixed",
+   "g": 16,
+   "rho": 0.4
+  },
+  {
+   "name": "F3-odd-g1",
+   "kind": "corrupt",
+   "parity": "odd",
+   "g": 1
+  },
+  {
+   "name": "F3-odd-g2",
+   "kind": "corrupt",
+   "parity": "odd",
+   "g": 2
+  },
+  {
+   "name": "F3-odd-g4",
+   "kind": "corrupt",
+   "parity": "odd",
+   "g": 4
+  },
+  {
+   "name": "F3-odd-g8",
+   "kind": "corrupt",
+   "parity": "odd",
+   "g": 8
+  },
+  {
+   "name": "F3-even-g1",
+   "kind": "corrupt",
+   "parity": "even",
+   "g": 1
+  },
+  {
+   "name": "F3-even-g2",
+   "kind": "corrupt",
+   "parity": "even",
+   "g": 2
+  },
+  {
+   "name": "F3-even-g4",
+   "kind": "corrupt",
+   "parity": "even",
+   "g": 4
+  },
+  {
+   "name": "F3-even-g8",
+   "kind": "corrupt",
+   "parity": "even",
+   "g": 8
+  },
+  {
+   "name": "F4-r4.26",
+   "kind": "random",
+   "ratio": 4.26
+  }
+ ],
+ "sizes": {
+  "pilot": [
+   40
+  ]
+ },
+ "per_cell": 3,
+ "maxtime": 10
+}
