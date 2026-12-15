@@ -43,7 +43,12 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
   `configs/h2e1v2.json`, `tests/test_h2_modvec.py`). The draft preregistration is `research/preregistrations/H2E1.md`.
   - Next: the sizing probe (queued after the E004 pilot), fill §8, design review, commit as preregistered, tune, then
     70 runs.
-- **E004:** the gate-2 pilot is queued after the ceiling runs (`configs/e004_pilot.json`). Check it with
+- **Ceiling resolved:** the T ceiling run reaches 0.978, so Q5, Q6 and Q11 stand as MISS
+  (`results/H3E1/summary_ceiling.json`).
+- **E004 gate 2 FAILED at V = 40:** there are no CDCL refusals, and the guards take one branch 98–100% of the time.
+  This is recorded in E004.md. A gate-3 size scan (`configs/e004_scan.json`) is queued after the H2 v2 probe. Then
+  redesign the distribution: balanced families, with refusals in train as well as test.
+- *(superseded)* **E004:** the gate-2 pilot is queued after the ceiling runs (`configs/e004_pilot.json`). Check it with
   `scripts/e004_gate2.py results/E004_pilot`.
 - **Slot queue:**
   - slot A: H3-E1b (until about 08:00);
