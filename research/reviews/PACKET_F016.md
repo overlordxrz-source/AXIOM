@@ -1,0 +1,1 @@
+Attack F016 as pure mathematics. Check legal support, local versus full output, calibration example, GF(2) structure, entropy and limits. Avoid extrapolation from any training runs. No experiments needed.
