@@ -1,0 +1,32 @@
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:42:39 2026 GMT
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:42:39 2026 GMT
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:36:20 2026 GMT
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:36:20 2026 GMT
+research/stamps/AX17/digicert.tsr: OK
+research/stamps/AX17/sectigo.tsr: OK
+research/preregistrations/AX17.md: OK
+experiments/f014.py: OK
+experiments/ax17_hrlr.py: OK
+experiments/ax17_h2.py: OK
+results/F014/run.json: OK
+results/AX17_hrlr/run.json: OK
+results/AX17_h2/run/A.npz: OK
+results/AX17_h2/run/B.npz: OK
+results/AX17_h2/run/ax17_h2.py: OK
+results/AX17_h2/run/fit1.npz: OK
+results/AX17_h2/run/fit2.npz: OK
+results/AX17_h2/run/summary.json: OK
+controls and digests passed ['4d7f50c03633ba1a48fa2fa6813e884858bd9d7b86f7ca08751a8c099cc03d6a', '74f27cc3cf0aed37b7cfc4d6a2ca391d9d9229599f1af1dc34c765e7b69244fd', '60f0b216ae00a657e49ca28ba7399444976060a03661b8b89bad29e115327ad7', '27c4ff85df79622e75e78722f4b903372487e0755b7e15b67f16b6448b065b8f'] {'distinct': 604, 'identities': 2416, 'corrupted_target_rejected': True, 'moved': 2048, 'bijection': 'e84e579c64a476cb877980cdbba2be8740bce03bcea1422cb1451aea3d6bdfe6', 'hashes': {'A': {'st': '2364a9688be45381e7576a990d46b5e0a0cf7c3a8d8272ca33a5d04ed314722e', 'ans': '1953973e8023ddbb5a016c67260ee90bebd1097e7a8f3a5f30babebc0c6b6ce8', 'ops': 'd0f5e64e06bb7b65c3ebfa63e8741b89cfb995b7b2856f4ae328db18d2202f08', 'olen': '9141630a325e9949f2b2ab059772c2277cda343792a36cf831722804708b6284'}, 'B': {'st': 'ddec9545023cfeb82a253b7836375ea9f7331480ade7fe2ceabd88dd8925971e', 'ans': '1953973e8023ddbb5a016c67260ee90bebd1097e7a8f3a5f30babebc0c6b6ce8', 'ops': 'd0f5e64e06bb7b65c3ebfa63e8741b89cfb995b7b2856f4ae328db18d2202f08', 'olen': '9141630a325e9949f2b2ab059772c2277cda343792a36cf831722804708b6284'}, 'C': {'st': 'ddec9545023cfeb82a253b7836375ea9f7331480ade7fe2ceabd88dd8925971e', 'ans': 'bafce859410b44bb963a0d9520aee24b9d890b44e92a443e69a41c97fd8ce0df', 'ops': 'd0f5e64e06bb7b65c3ebfa63e8741b89cfb995b7b2856f4ae328db18d2202f08', 'olen': '9141630a325e9949f2b2ab059772c2277cda343792a36cf831722804708b6284'}}}
+8221 B {'raw': {'correct': 1621, 'discordant': 295, 'complementary': 696, 'both': 663, 'invalid_labels': 0, 'invalid_rows': 0}, 'physical': {'correct': 1621, 'discordant': 295, 'complementary': 696, 'both': 663, 'invalid_labels': 0, 'invalid_rows': 0}, 'graph_exact': 0.6709437086092715} 9.576399
+8221 C {'raw': {'correct': 2366, 'discordant': 48, 'complementary': 1159, 'both': 1159, 'invalid_labels': 0, 'invalid_rows': 0}, 'physical': {'correct': 2366, 'discordant': 48, 'complementary': 1159, 'both': 1159, 'invalid_labels': 0, 'invalid_rows': 0}, 'graph_exact': 0.9793046357615894} 9.657438
+8222 B {'raw': {'correct': 1910, 'discordant': 86, 'complementary': 951, 'both': 912, 'invalid_labels': 0, 'invalid_rows': 0}, 'physical': {'correct': 1910, 'discordant': 86, 'complementary': 951, 'both': 912, 'invalid_labels': 0, 'invalid_rows': 0}, 'graph_exact': 0.7905629139072847} 9.368607
+8222 C {'raw': {'correct': 2386, 'discordant': 30, 'complementary': 1178, 'both': 1178, 'invalid_labels': 0, 'invalid_rows': 0}, 'physical': {'correct': 2386, 'discordant': 30, 'complementary': 1178, 'both': 1178, 'invalid_labels': 0, 'invalid_rows': 0}, 'graph_exact': 0.9875827814569537} 9.471819999999997
+{'P1': False, 'P2': True, 'P3': False, 'P4': True} 41.339755875000264

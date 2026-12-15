@@ -1,0 +1,21 @@
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Using configuration from /opt/homebrew/etc/openssl@4/openssl.cnf
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/overlord/Library/Application Support/Claude/scratch-workspaces/4e56f6dc-caac-4f44-a50b-0ff3aeb5bf8c/9951b4e9-26ee-447c-bdbf-d6cab0c18c5c/scratch-2026-12-14-c3a030/experiments/ax20.py", line 159, in <module>
+    run(evidence)
+  File "/Users/overlord/Library/Application Support/Claude/scratch-workspaces/4e56f6dc-caac-4f44-a50b-0ff3aeb5bf8c/9951b4e9-26ee-447c-bdbf-d6cab0c18c5c/scratch-2026-12-14-c3a030/experiments/ax20.py", line 127, in run
+    info['identity'] = dict(steps=len(fresh), rows=fresh.numel(), mapped=digest(mapped))
+                                                                         ^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
