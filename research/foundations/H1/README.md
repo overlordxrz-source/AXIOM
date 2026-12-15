@@ -78,7 +78,7 @@ of one model, not evidence of unrestricted transfer.
 
 [F013](F013.md) recovers transitive symmetry actions from joint costs, fails without that promise and distinguishes formal workspace composition from empirical H3-M. Use [corrected set costs](../../../results/F013b/run.json), not the original occurrence costs. [Review](../../reviews/REVIEW_F013.md).
 
-[F014](F014.md) and [independent review](../../reviews/REVIEW_F014.md): group symmetry stratifies AX15 overlap in-sample, but cannot determine individual training correctness. The registered two-SD residual forecast failed. AX18 separately tests frozen forecasts on new initializations, not new graphs.
+[F014](F014.md) and [independent review](../../reviews/REVIEW_F014.md): group symmetry stratifies AX15 overlap in-sample, but cannot determine individual training correctness. The registered two-SD residual forecast failed. [AX18](../../experiment_reports/AX18.md) verified on new initializations of the same graph tasks: size improved list predictions, worsened aligned predictions. Calibration shift remains a competing explanation.
 
 [F015](F015.md) and [review](../../reviews/REVIEW_F015.md): under arbitrary two-world promises and test repricing, binary optimal-root responses reconstruct test partitions up to flips. General finite alphabets give values and root sets, not necessarily policy trees. Transfer tests must respect ties.
 
