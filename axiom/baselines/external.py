@@ -70,3 +70,46 @@ def run_cms(n: int, clauses: list[list[int]], config: str, maxtime: int = 60, se
                         model[x - 1] = True
         res["model"] = model
     return res
+
+
+KISSAT = shutil.which("kissat") or "/opt/homebrew/bin/kissat"
+
+
+def run_kissat(n: int, clauses: list[list[int]], maxtime: int = 60, seed: int = 0) -> dict:
+    """Kissat 4.0.4 (E004's second strong CDCL; no XOR reasoning). Same interface and accounting as run_cms:
+    clauses as literal codes, cpu_s = child user+sys CPU. A time-out (``s UNKNOWN`` or killed) is status TIMEOUT."""
+    fd, path = tempfile.mkstemp(suffix=".cnf")
+    with os.fdopen(fd, "w") as f:
+        f.write(f"p cnf {n} {len(clauses)}\n")
+        for c in clauses:
+            f.write(" ".join(str((l >> 1) + 1 if not (l & 1) else -((l >> 1) + 1)) for l in c) + " 0\n")
+    before = resource.getrusage(resource.RUSAGE_CHILDREN)
+    try:
+        p = subprocess.run([KISSAT, f"--time={maxtime}", f"--seed={seed}", path], capture_output=True, text=True,
+                           timeout=maxtime + 30)
+        out = p.stdout
+    except subprocess.TimeoutExpired:
+        out = ""
+    finally:
+        os.unlink(path)
+    after = resource.getrusage(resource.RUSAGE_CHILDREN)
+    cpu = (after.ru_utime - before.ru_utime) + (after.ru_stime - before.ru_stime)
+    res = {"config": "kissat", "cpu_s": cpu, "status": "ERROR", "model": None}
+    for line in out.splitlines():
+        if line.startswith("s "):
+            res["status"] = {"s SATISFIABLE": "SAT", "s UNSATISFIABLE": "UNSAT"}.get(line.strip(), "TIMEOUT")
+    if not out:
+        res["status"] = "TIMEOUT"
+    m = re.search(r"^c conflicts:\s+(\d+)", out, re.M)
+    if m:
+        res["conflicts"] = float(m.group(1))
+    if res["status"] == "SAT":
+        model = [False] * n
+        for line in out.splitlines():
+            if line.startswith("v "):
+                for tok in line[2:].split():
+                    x = int(tok)
+                    if x > 0:
+                        model[x - 1] = True
+        res["model"] = model
+    return res
