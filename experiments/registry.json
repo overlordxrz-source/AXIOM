@@ -671,8 +671,10 @@
     "Q11": 0.4
    },
    "amendments": [
-    "A1 (pre-data): lr by val CE; T_xdom ceiling reference; floor rule; Q11 needs CI-backed reversal; compute-matched H@10k vs T@20k; Q8 probe-informed; model files gitignored with hash"
-   ]
+    "A1 (pre-data): lr by val CE; T_xdom ceiling reference; floor rule; Q11 needs CI-backed reversal; compute-matched H@10k vs T@20k; Q8 probe-informed; model files gitignored with hash",
+    "A2 (pre-run, after DESIGN_REVIEW_H3E1): primary shortcut-free subsets with heuristic floors; TP loss same-encoding only (H/V tuning ran under old masking, disclosed); Q7/Q8/Q10/Q11 scoring fixes; compute-matched H@10k vs V@20k; ceiling threshold 0.8; retrieval init control + slot-mean variant; swap test demoted"
+   ],
+   "design_review": "research/reviews/DESIGN_REVIEW_H3E1.md: sound with caveats; all acted on in A2"
   }
  ]
 }

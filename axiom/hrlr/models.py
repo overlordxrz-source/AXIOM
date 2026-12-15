@@ -146,9 +146,13 @@ def run_iter(model, st_ids, st_pad, ops, op_len):
     return W
 
 
-def tp_loss(model, st_ids, st_pad, ops, op_len, tgt_ids, tgt_pad):
-    """Scale-invariant latent prediction loss on items with at least one op."""
+def tp_loss(model, st_ids, st_pad, ops, op_len, tgt_ids, tgt_pad, tp_ok=None):
+    """Scale-invariant latent prediction loss on items with at least one op. Amendment A2: only items whose TP target
+    is in the SAME encoding as the input (tp_ok) count, so TP arms get no cross-encoding target the others lack.
+    Normalisation: divided by the mean (over dimensions) of the target's per-dimension batch variance."""
     sel = op_len > 0
+    if tp_ok is not None:
+        sel = sel & tp_ok
     if not sel.any():
         return torch.zeros((), device=st_ids.device)
     W = model.encode(st_ids[sel], st_pad[sel])
