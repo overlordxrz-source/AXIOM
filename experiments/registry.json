@@ -816,6 +816,19 @@
    ],
    "gate": "stop on control or mapping failure",
    "replay": ".venv/bin/python -m experiments.f002 > scratch/f002-replay.jsonl"
+  },
+  {
+   "id": "H3E2-smoke",
+   "hypothesis": "Engineering preflight only",
+   "preregistration": "research/preregistrations/H3E2_smoke.md",
+   "seeds": "211",
+   "predictions": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "gate": "all controls before any scaling",
+   "replay": "OMP_NUM_THREADS=1 .venv/bin/python -m experiments.h3e2_smoke > scratch/h3e2-replay.jsonl"
   }
  ]
 }
