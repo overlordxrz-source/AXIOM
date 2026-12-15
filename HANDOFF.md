@@ -17,6 +17,25 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 
 ## 2. Status in ten lines
 
+**Newest (2026-12-14, late; PI authorised PyTorch, Kissat and starting H2/H3):**
+- O4 is recorded (`research/observations/OBSERVATIONS_001.md`): existence, visibility, applicability and utility are
+  four different properties.
+- PyTorch 2.15.0 (`.venv`, ml extra) and Kissat 4.0.4 (Homebrew) are installed. numpy is still 2.2.6.
+- **OPS-1 universe** (`axiom/universe/ops.py`): S5 acting on 3 carriers × 3 encodings, shared by H3-E1, H2-E1 and
+  the first slice of E005.
+- **H3-E1** (HRLR prototype vs matched baselines): preregistered with A1 (`research/preregistrations/H3E1.md`). The
+  grid driver is `scripts/h3e1_grid.sh`, writing to `results/H3E1/` (driver.log, tune.jsonl, run_*.jsonl).
+  - If interrupted: rerun the driver. `tune` skips finished trials, but `run` refuses to overwrite, so delete only a
+    run's *incomplete* jsonl (no `"final"` line) first, and record that.
+  - Analyse: `python experiments/h3e1_hrlr.py analyse configs/h3e1.json`.
+  - Mechanism: `python experiments/h3e1_mechanism.py configs/h3e1.json`.
+  - A design review by an independent agent writes `research/reviews/DESIGN_REVIEW_H3E1.md`.
+- **H2-E1** (transfer-utility topology rule vs B0–B3, with a meta-validation reserve): code and tests are committed.
+  The preregistration (`research/preregistrations/H2E1.md`) waits for its sizing probe, which waits for a free job
+  slot.
+- E004 is not yet preregistered. It is next after the H3-E1 run.
+
+
 - AXIOM-001 (foundations) v0.1 is done. AXIOM-002 (universe) v0 is done for 2 of 6 families: graph traversal and
   constraint satisfaction, with 3 surface encodings each, plus Tseitin parity.
 - The measurement harness is calibrated both ways. A harmful translation is measured as harmful (E001: hops→SAT
