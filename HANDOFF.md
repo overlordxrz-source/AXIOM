@@ -29,11 +29,19 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
     run's *incomplete* jsonl (no `"final"` line) first, and record that.
   - Analyse: `python experiments/h3e1_hrlr.py analyse configs/h3e1.json`.
   - Mechanism: `python experiments/h3e1_mechanism.py configs/h3e1.json`.
-  - A design review by an independent agent writes `research/reviews/DESIGN_REVIEW_H3E1.md`.
+  - The design review (independent agent) is done: sound with caveats, all acted on in **A2** before any
+    confirmatory run. A2 adds shortcut-free primary subsets with heuristic floors, same-encoding TP targets, scoring
+    fixes, and a compute-matched H vs V comparison.
+  - The run phase is `scripts/h3e1_runs.sh`; the first driver was stopped for A2, as recorded in driver.log.
+  - Tuning observation (val only): H at seed 100 is far less stable than the probe's seed 0. Watch the positive
+    control (Q1/Q2) per seed.
 - **H2-E1** (transfer-utility topology rule vs B0–B3, with a meta-validation reserve): code and tests are committed.
   The preregistration (`research/preregistrations/H2E1.md`) waits for its sizing probe, which waits for a free job
   slot.
-- E004 is not yet preregistered. It is next after the H3-E1 run.
+- E004 has a design draft (`research/preregistrations/E004.md`, NOT yet preregistered). Its gates (Kissat wrapper
+  tests, a pilot where every guard fires, a size count) come first.
+- H2-E1's preregistration draft (`research/preregistrations/H2E1.md`, uncommitted until its sizing probe) needs a
+  free slot. Then: probe, fill §8, commit, design review, tune, run.
 
 
 - AXIOM-001 (foundations) v0.1 is done. AXIOM-002 (universe) v0 is done for 2 of 6 families: graph traversal and
