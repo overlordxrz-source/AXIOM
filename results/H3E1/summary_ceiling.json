@@ -1,0 +1,27 @@
+{
+ "ceiling_runs": {
+  "H_s1": {
+   "T_xdom_primary": 0.3929203539823009,
+   "T_xdom_all": 0.45066666666666666,
+   "T_iid": 0.7616666666666667,
+   "final": true,
+   "diverged": false
+  },
+  "T_s1": {
+   "T_xdom_primary": 0.9778761061946902,
+   "T_xdom_all": 0.9816666666666667,
+   "T_iid": 0.9906666666666667,
+   "final": true,
+   "diverged": false
+  }
+ },
+ "primary_n": 2260,
+ "informative_threshold": 0.8,
+ "T_xdom_informative": true,
+ "predictions": {
+  "Q5": false,
+  "Q6": false,
+  "Q11": false
+ },
+ "rule": "at least one ceiling run >= 0.8 on the T_xdom primary subset (note C1)"
+}
