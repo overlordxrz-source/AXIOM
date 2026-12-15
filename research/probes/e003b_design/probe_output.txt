@@ -1,0 +1,40 @@
+E003b design probe (2026-12-14, before any E003b code or data). Script: scratch/e003b_probe/probe.py
+(first run: modes split only, V in {40,60}, rho in {0,.05,.15,.4,1}, g in {0,4}; the script was then edited to the
+shorten-only block below, so the first table is transcribed from the terminal output of the first version).
+Seeds: random.Random(1000*s+7), s=0..4 (E003b pilot/confirmatory seeds must be disjoint from these).
+Columns: V rho g {config: (median conflicts, max conflicts)} over 5 seeds; all 100% UNSAT.
+
+split (aux-variable re-encoding of one clause per corrupted group):
+40 0 0 {'X2': (0.0, 0.0), 'X1': (0.0, 0.0)}
+40 0 4 {'X2': (0.0, 0.0), 'X1': (0.0, 0.0)}
+40 0.05 0 {'X2': (0.0, 400.0), 'X1': (0.0, 400.0)}
+40 0.05 4 {'X2': (0.0, 384.0), 'X1': (0.0, 646.0)}
+40 0.15 0 {'X2': (6159.0, 13021.0), 'X1': (0.0, 1272.0)}
+40 0.15 4 {'X2': (4671.0, 13844.0), 'X1': (0.0, 3235.0)}
+40 0.4 0 {'X2': (4892.0, 13493.0), 'X1': (1414.0, 4541.0)}
+40 0.4 4 {'X2': (9258.0, 9987.0), 'X1': (0.0, 3903.0)}
+40 1.0 0 {'X2': (7656.0, 12371.0), 'X1': (0.0, 0.0)}
+40 1.0 4 {'X2': (9394.0, 27060.0), 'X1': (0.0, 10618.0)}
+60 0 0 {'X2': (0.0, 0.0), 'X1': (0.0, 0.0)}
+60 0 4 {'X2': (0.0, 0.0), 'X1': (0.0, 0.0)}
+60 0.05 0 {'X2': (256.0, 7383.0), 'X1': (256.0, 6127.0)}
+60 0.05 4 {'X2': (323.0, 5112.0), 'X1': (252.0, 4766.0)}
+60 0.15 0 {'X2': (13216.0, 20130.0), 'X1': (0.0, 842.0)}
+60 0.15 4 {'X2': (11252.0, 16563.0), 'X1': (0.0, 0.0)}
+60 0.4 0 {'X2': (62518.0, 264487.0), 'X1': (0.0, 0.0)}
+60 0.4 4 {'X2': (41676.0, 154516.0), 'X1': (0.0, 0.0)}
+60 1.0 0 {'X2': (61763.0, 149500.0), 'X1': (0.0, 0.0)}
+60 1.0 4 {'X2': (107153.0, 484954.0), 'X1': (0.0, 0.0)}
+
+shorten (drop the last literal of one clause per corrupted group; strengthening):
+shorten 60 0.15 0 {'X2': (13216.0, 20130.0), 'X1': (0.0, 842.0)}
+shorten 60 0.15 4 {'X2': (3180.0, 16290.0), 'X1': (384.0, 1476.0)}
+shorten 60 0.15 8 {'X2': (5406.0, 10079.0), 'X1': (3472.0, 10420.0)}
+shorten 60 0.15 15 {'X2': (1682.0, 7364.0), 'X1': (1727.0, 2877.0)}
+shorten 60 1.0 0 {'X2': (61763.0, 149500.0), 'X1': (0.0, 0.0)}
+shorten 60 1.0 4 {'X2': (70344.0, 150338.0), 'X1': (1155.0, 4522.0)}
+shorten 60 1.0 8 {'X2': (48303.0, 146392.0), 'X1': (4665.0, 71060.0)}
+shorten 60 1.0 15 {'X2': (17231.0, 230577.0), 'X1': (22728.0, 223409.0)}
+
+CMS 5.18.1 native XOR lines checked on toys: x1⊕x2⊕x3=1 ∧ x1⊕x2=0 SAT with a valid model; x1⊕x2=1 ∧ x1⊕x2=0
+UNSAT; x1⊕x2⊕x3=1 with all three units false UNSAT.

@@ -561,6 +561,61 @@
     "learned_decision": "NOT SUPPORTED: 5.0x best static, 7.8x R4; free features 4.97x (decision quality, not deliberation cost) [REVISED after REVIEW_003: the loss is not general decision noise. 90% of the excess comes from one systematic misrouting (R3c on remainder-odd held-out level V/4, which refuses and falls back to censored R0). On all other held-out strata L/S = 0.52 (post hoc, diagnostic only; P8 remains a MISS). The selector's choices are identical on odd and even formulas: it is parity-blind.]",
     "falsified_or_contradicted": "neither (0 wrong; no incomplete group promoted)"
    }
+  },
+  {
+   "id": "E003b",
+   "title": "Applicability boundaries, repair probes and deterministic guards; hidden XOR structure with corruption and difficulty measured separately",
+   "type": "confirmatory",
+   "hypotheses": [
+    "H1-R3",
+    "H1-R2 (applicability)"
+   ],
+   "registered": "2026-12-14",
+   "document": "research/preregistrations/E003b.md",
+   "requested_by": "PI Dimitar Vagalinski, 2026-12-14",
+   "no_novelty": "XOR detection incl. subsumption, BVE and Gauss-in-CDCL are established (CryptoMiniSat); E003b measures them",
+   "design_probe": "research/probes/e003b_design/ (5 seeds/point, disjoint seeds)",
+   "predictions": [
+    {
+     "id": "Q1",
+     "p": 0.95
+    },
+    {
+     "id": "Q2",
+     "p": 0.8
+    },
+    {
+     "id": "Q3",
+     "p": 0.65
+    },
+    {
+     "id": "Q4",
+     "p": 0.7
+    },
+    {
+     "id": "Q5",
+     "p": 0.8
+    },
+    {
+     "id": "Q6",
+     "p": 0.6
+    },
+    {
+     "id": "Q7",
+     "p": 0.6
+    },
+    {
+     "id": "Q8",
+     "p": 0.7
+    },
+    {
+     "id": "Q9",
+     "p": 0.5
+    }
+   ],
+   "criteria": "see document section 7",
+   "status": "PREREGISTERED, not run",
+   "amendments": []
   }
  ]
 }
