@@ -17,7 +17,21 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 
 ## 2. Status in ten lines
 
-**Newest (2026-12-15 ~05:20):**
+**Newest (2026-12-15 ~05:55):**
+- **H2-E1 v2 is PREREGISTERED** (commit da8b5c8), after two independent reviews (DESIGN_REVIEW_H2E1,
+  REVIEW_H2E1_R1) and revisions R1 and R2.
+- **The R1 probe (§8b):** B0 is identical to every digit. B5 still regrows at 44 of 44 scorings, but its 6k val lag
+  is gone (0.971 vs 0.956). The pre-R1 attribution of the lag to churn is **withdrawn**: the cause was the
+  whole-network Adam reset.
+- **Tuning is running** (slot B; `results/H2E1v2/tune.jsonl`, driver.log).
+- `scripts/h2e1v2_runs.sh` is queued detached:
+  - it waits for "tune done", then runs 70 runs with at most 2 heavy jobs machine-wide (H3-E1b counts);
+  - it never reruns a partial log; it logs PARTIAL instead;
+  - when done: `python experiments/h2e1_modvec.py analyse configs/h2e1v2.json`, then a report and an independent
+    review.
+- **H3-E1b:** 15 of 48 runs at 05:50, in slot A.
+
+**Earlier (2026-12-15 ~05:20):**
 - **H2-E1 v2 design review done** (`research/reviews/DESIGN_REVIEW_H2E1.md`, independent agent): *register after
   fixes*. Its 3 blockers were implementation defects:
   - the scoring batch was arr-only;
