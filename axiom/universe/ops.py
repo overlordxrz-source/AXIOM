@@ -183,7 +183,8 @@ def build_splits(cfg: dict, seed: int) -> dict[str, list[dict]]:
         for d in ("arr", "bits"):
             seqs = op_sequences(0) + op_sequences(1) + seen2
             out += draw(d, list(ENCODINGS), seqs, per)
-        out += draw("graph", list(ENCODINGS), op_sequences(0) + op_sequences(1), k - 2 * per)
+        gseqs = op_sequences(0) + op_sequences(1) + (seen2 + sorted(held) if cfg.get("graph_train_2ops") else [])
+        out += draw("graph", list(ENCODINGS), gseqs, k - 2 * per)
         return out
 
     S = {"train": train_like(cfg["n_train"]), "val": train_like(cfg["n_val"]), "T_iid": train_like(cfg["n_test"])}

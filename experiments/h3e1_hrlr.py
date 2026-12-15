@@ -97,6 +97,20 @@ def exact(model, d, bs=500):
 
 
 @torch.no_grad()
+def val_ce(model, d, bs=500):
+    model.eval()
+    tot, n = 0.0, 0
+    for i in range(0, len(d["olen"]), bs):
+        b = take(d, torch.arange(i, min(i + bs, len(d["olen"]))))
+        lg = logits_of(model, b)
+        m = b["ans"] != -100
+        tot += float(F.cross_entropy(lg.reshape(-1, M.N_CLS), b["ans"].reshape(-1), ignore_index=-100, reduction="sum"))
+        n += int(m.sum())
+    model.train()
+    return tot / n
+
+
+@torch.no_grad()
 def retrieval(model, seed):
     """O4 visibility score: does latent(state in e3) retrieve the same state among latent(all states in e1)?
     Uses the half-B states (whose e3 encodings are never trained). Cosine top-1. Chance = 1/|states|."""
@@ -162,7 +176,7 @@ def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
         if step in checkpoints:
             rec = {"step": step, "wall_s": time.time() - t0, "cpu_s": time.process_time() - cpu0,
                    "train_ce_ema": ce_run, "train_tp_ema": tp_run,
-                   "acc": {k: exact(model, D[k]) for k in eval_sets}}
+                   "acc": {k: exact(model, D[k]) for k in eval_sets}, "val_ce": val_ce(model, D["val"])}
             out.append(rec)
             if log:
                 log(rec)
@@ -199,10 +213,10 @@ def cmd_tune(cfg):
 
 
 def chosen_lr(cfg):
-    rows = [json.loads(x) for x in (ROOT / "results" / cfg["namespace"] / "tune.jsonl").read_text().splitlines()]
+    rows = [json.loads(x) for x in (ROOT / "results" / cfg.get("lr_from", cfg["namespace"]) / "tune.jsonl").read_text().splitlines()]
     best = {}
-    for r in rows:  # highest val exact-match; ties -> smaller lr (preregistered)
-        v = r["res"][-1]["acc"]["val"]["all"] if "acc" in r["res"][-1] else -1
+    for r in rows:  # amendment A1: lowest val cross-entropy at the tuning budget; ties -> smaller lr
+        v = -r["res"][-1]["val_ce"] if "val_ce" in r["res"][-1] else -float("inf")
         key = (v, -r["lr"])
         if r["arm"] not in best or key > best[r["arm"]][0]:
             best[r["arm"]] = (key, r["lr"])
@@ -227,7 +241,10 @@ def cmd_run(cfg, arm, seed):
     if "diverged" in res[-1]:
         log({"diverged": True})
         return
-    torch.save(model.state_dict(), outdir / f"model_{arm}_s{seed}.pt")
+    mp = outdir / f"model_{arm}_s{seed}.pt"
+    torch.save(model.state_dict(), mp)
+    import hashlib
+    meta["model_sha256"] = hashlib.sha256(mp.read_bytes()).hexdigest()
     with f.open("a") as fh:
         fh.write(json.dumps({**meta, "final": True, "retrieval": retrieval(model, cfg["data_seed"] + 1),
                              "params": M.n_params(model)}) + "\n")
@@ -248,9 +265,10 @@ def load_runs(cfg):
     return R
 
 
-def paired(R, a, b, split, step):
-    seeds = sorted(s for (x, s) in R if x == a and (b, s) in R and step in R[(a, s)]["ckpt"] and step in R[(b, s)]["ckpt"])
-    d = [R[(a, s)]["ckpt"][step]["acc"][split]["all"] - R[(b, s)]["ckpt"][step]["acc"][split]["all"] for s in seeds]
+def paired(R, a, b, split, step, step_b=None):
+    step_b = step if step_b is None else step_b
+    seeds = sorted(s for (x, s) in R if x == a and (b, s) in R and step in R[(a, s)]["ckpt"] and step_b in R[(b, s)]["ckpt"])
+    d = [R[(a, s)]["ckpt"][step]["acc"][split]["all"] - R[(b, s)]["ckpt"][step_b]["acc"][split]["all"] for s in seeds]
     if len(d) < 2:
         return {"n": len(d), "mean": float(np.mean(d)) if d else None, "ci": None, "wins": False}
     m, se = float(np.mean(d)), float(np.std(d, ddof=1) / math.sqrt(len(d)))
@@ -275,7 +293,11 @@ def cmd_analyse(cfg):
     for a, b in [("H", "V"), ("H", "T"), ("H", "H-TP"), ("V", "V-TP"), ("V", "T")]:
         for sp in TESTS:
             out["comparisons"][f"{a}>{b}|{sp}"] = paired(R, a, b, sp, last)
+    for sp in TESTS:  # A1: compute-matched pair (H costs ~1.8x T per step): H at 10k vs T at 20k
+        out["comparisons"][f"H@10k>T@20k|{sp}"] = paired(R, "H", "T", sp, 10000, 20000)
     tab = lambda a, sp, st=last: out["table"][a][str(st)][sp]  # noqa: E731
+    # A1 floor rule: a split where every arm is below 0.10 at the final checkpoint is "not tested"
+    out["not_tested"] = [sp for sp in TESTS if all(tab(a, sp) < 0.10 for a in arms)]
     C = out["comparisons"]
     mret = {a: (float(np.mean(list(v.values()))) if v else None) for a, v in out["retrieval"].items()}
     P = out["predictions"]
@@ -289,8 +311,18 @@ def cmd_analyse(cfg):
     P["Q8"] = sum(C[f"H>T|{sp}"]["wins"] for sp in ("T_comp", "T_len3", "T_xdom")) >= 2
     P["Q9"] = mret["H"] >= 0.9
     P["Q10"] = mret["H"] > mret["H-TP"] and mret["V"] > mret["V-TP"]
-    order = lambda st: sorted(arms, key=lambda a: -tab(a, "T_xdom", st))  # noqa: E731
-    P["Q11"] = order(first) != order(last)
+    # A1: Q11 = some pair of arms reverses on T_xdom between the first and last checkpoint, both paired CIs excluding 0
+    rev = []
+    for i, a in enumerate(arms):
+        for b2 in arms[i + 1:]:
+            f1, l1 = paired(R, a, b2, "T_xdom", first), paired(R, a, b2, "T_xdom", last)
+            if f1["ci"] and l1["ci"] and ((f1["ci"][0] > 0 and l1["ci"][1] < 0) or (f1["ci"][1] < 0 and l1["ci"][0] > 0)):
+                rev.append(f"{a}/{b2}")
+    P["Q11"] = bool(rev)
+    out["Q11_reversals"] = rev
+    for q, sps in {"Q5": ["T_xdom"], "Q6": ["T_xdom"]}.items():
+        if all(sp in out["not_tested"] for sp in sps):
+            P[q] = "NOT TESTED (floor)"
     out["mean_retrieval"] = mret
     od = ROOT / "results" / cfg["namespace"] / "summary.json"
     if od.exists():

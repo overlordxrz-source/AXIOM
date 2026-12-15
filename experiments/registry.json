@@ -650,6 +650,29 @@
     "Preregistration section 1 says floor(rho*|E|) edge swaps; the code uses round(): 5 instead of 4 swaps at V = 60, rho = 0.05. All other cells agree.",
     "The G-applic decision logic was never exercised (all 2,080 instances were refuted after Pse), so the guard-vs-oracle result is no evidence for or against guards."
    ]
+  },
+  {
+   "id": "H3E1",
+   "hypothesis": "H3-R (HRLR): relational latent workspace improves compositional, encoding and cross-domain generalisation over matched baselines",
+   "preregistration": "research/preregistrations/H3E1.md",
+   "config": "configs/h3e1.json",
+   "status": "preregistered + A1; tuning next",
+   "predictions": {
+    "Q1": 0.85,
+    "Q2": 0.55,
+    "Q3": 0.8,
+    "Q4": 0.5,
+    "Q5": 0.6,
+    "Q6": 0.55,
+    "Q7": 0.3,
+    "Q8": 0.7,
+    "Q9": 0.45,
+    "Q10": 0.55,
+    "Q11": 0.4
+   },
+   "amendments": [
+    "A1 (pre-data): lr by val CE; T_xdom ceiling reference; floor rule; Q11 needs CI-backed reversal; compute-matched H@10k vs T@20k; Q8 probe-informed; model files gitignored with hash"
+   ]
   }
  ]
 }

@@ -24,6 +24,7 @@ spec = importlib.util.spec_from_file_location("h3", Path(__file__).with_name("h3
 H3 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(H3)
 M, U, PAD = H3.M, H3.U, H3.PAD
+LOOK = {U.state_key(d, s): s for d in U.DOMAINS for s in U.all_states(d)}
 
 
 @torch.no_grad()
@@ -82,7 +83,7 @@ def main(cfgp):
                 tgt = []
                 for i, j in enumerate(perm.tolist()):
                     dom = items[i]["domain"]
-                    st = next(s for s in U.all_states(dom) if U.state_key(dom, s) == items[j]["state"])
+                    st = LOOK[items[j]["state"]]
                     a = list(U.canonical(dom, U.apply_ops(dom, st, items[i]["ops"])))
                     tgt.append(a + [-100] * (M.N_OUT - len(a)))
                 tgt = torch.tensor(tgt)
