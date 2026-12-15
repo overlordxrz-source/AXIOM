@@ -1,0 +1,1 @@
+Independently reconstruct smoothed cell probabilities, all four Brier outcomes and score ordering, raw AX17 row checks, AX13 cross scores. Verify open, forecast and closing signatures, chronology limits and claims. Replay both experiments.ax18_predict and experiments.ax18_score into fresh scratch only. Do not launch training.
