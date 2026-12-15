@@ -643,9 +643,13 @@
    "verdicts": {
     "applicability_boundary": "SUPPORTED for strengthening-hidden structure (shorten, mixed); NOT for split (CMS repairs it)",
     "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s) [REVISED after REVIEW_003b: by the same-solver handover ratio the representational advantage is large (4-14x) at shorten g>=8 / mixed g=16 with h>=1e4, modest (1.2-1.4x) in 5 neighbouring strata, absent elsewhere; the 17-33 ms is CMS per-formula preprocessing, not a fixed per-call cost]",
-    "guard_suffices": "NOT MET (1.257 mean, 1.05 median vs oracle); room ~0.5 ms/instance",
+    "guard_suffices": "NOT MET (1.257 mean, 1.05 median vs oracle); room ~0.5 ms/instance [REVISED: guard branches never fired (0/2080 reached them); no evidence for or against guards]",
     "composition": "subsumption repair (probe) + elimination repair (CMS) compose: Psx 0 conflicts on mixed"
-   }
+   },
+   "errata_after_REVIEW_003b": [
+    "Preregistration section 1 says floor(rho*|E|) edge swaps; the code uses round(): 5 instead of 4 swaps at V = 60, rho = 0.05. All other cells agree.",
+    "The G-applic decision logic was never exercised (all 2,080 instances were refuted after Pse), so the guard-vs-oracle result is no evidence for or against guards."
+   ]
   }
  ]
 }

@@ -2,9 +2,14 @@
 
 **Reviewer:** independent agent with no shared context. I did not produce this work.
 **Date:** 2026-12-14. **Repo HEAD:** 241b621. **Data commit:** ff5a9dd.
-**Constraints kept:** no network; no existing file modified; no git writes. My scripts and outputs are only under
-`scratch/review_003b/`. At most one CMS process ran at a time; nothing ran longer than 20 minutes or used more than
-4 GB, so nothing had to be killed.
+**Constraints kept:**
+- No network.
+- No tracked file modified: `git status --porcelain` shows only this file. Running pytest refreshed the untracked
+  `.pytest_cache`.
+- No git writes.
+- My scripts and outputs are only under `scratch/review_003b/`.
+- At most one CMS process ran at a time. Nothing ran longer than 20 minutes or used more than 4 GB, so nothing had
+  to be killed.
 
 **Verdict, in short:** established with caveats. The correctness and soundness claims (D1) hold, and I checked them
 independently. All 2,080 instances are UNSAT. Ps and Pe are sound under my own brute-force checker, including on
@@ -30,6 +35,17 @@ All are under `scratch/review_003b/`.
 | `soundness.py` | my own brute-force model-set checker for Ps, Pe and Pse; the probes under test are imported, the checker is mine | `soundness.out` |
 | `gen_check.py` | generator checks at V = 6 and 8 by bitset brute force; regenerates 60 E003b instances from their raw seeds | `gen_check.out` |
 | `cms_checks.py` | my own CMS runner: x-line premise, CMS floor, the split/elimination mechanism, structure handover | `cms_*.out` |
+| `cms_control.py` | negative controls for the varelim test; same-session probe timing | `cms_control.out` |
+| `extra3.py`, `extra4.py` | bootstrap CIs and instance-level fractions for the handover ratio | `extra3.out`, `extra4.out` |
+| `exact0.py` | genuine exact = 0 cases for Ps | `exact0.out` |
+
+**Invocations.** Each was run from the repo root, with stdout redirected to the matching `.out` file:
+- `.venv/bin/python -I scratch/review_003b/{my_analysis,extra1,extra2,extra3,extra4}.py results/E003b`
+- `.venv/bin/python scratch/review_003b/soundness.py 4000`
+- `.venv/bin/python scratch/review_003b/gen_check.py`
+- `.venv/bin/python scratch/review_003b/cms_checks.py {premise,floor,mech_split,mech_mixed,handover}`
+- `.venv/bin/python scratch/review_003b/cms_control.py`
+- `.venv/bin/python scratch/review_003b/exact0.py`
 
 ## Dependency chain
 

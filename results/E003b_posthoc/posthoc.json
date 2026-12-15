@@ -385,6 +385,13 @@
    "X1f_median_conflicts": 0.0
   }
  },
+ "Pseg_cost": {
+  "cpu_median_s": 0.0022185,
+  "cpu_max_s": 0.007359,
+  "ops_median": 9221.0,
+  "ops_max": 13954
+ },
+ "guard_branch_reached": 0,
  "Q4_spearman": {
   "shorten": {
    "pooled_bins_ge_1e3": [

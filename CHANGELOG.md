@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.0 — 2026-12-14
+- **E003** (partial translation under controlled corruption, H1-R3):
+  - preregistration, pilot, amendment A2, confirmatory run;
+  - report and REVIEW_003 (established with caveats), with corrections on the record.
+- **E003b** (hidden structure, repair probes, guards):
+  - `axiom/solvers/xor_repair.py`, with gates and planted bugs;
+  - `generate_tseitin_hidden` (rewired ladder);
+  - CMS native XOR input;
+  - design probe, preregistration, amendment A1, pilot, confirmatory run;
+  - report and REVIEW_003b (established with caveats), and a committed post hoc script.
+- Observations O1–O3 recorded. Prior-art additions: SATzilla balance features, CMS Gauss–Jordan proofs.
+- `research/PROGRAM_002.md`: the PI's program after E003b (E004, E005, E006, H2-E1, H3-E1).
+
 ## 0.2.0 — 2026-12-14
 - PI input recorded: Hutter 2002 qualified (restricted asymptotic optimality); H1-R3 compositional representation
   proposed (untested).

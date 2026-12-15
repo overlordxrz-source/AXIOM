@@ -6,23 +6,27 @@
 | AXIOM-002 | Universe: generators, renderers, parsers, oracles, verifiers, splits, leakage tests | v0 done for graph traversal and constraint satisfaction (3 encodings each); 4 further families not started |
 | — E001 | Harness calibration: does translation give net savings? | done: harness sound; 2-SAT control withdrawn |
 | — E001b | Parity positive control (CNF → GF(2)) | done: fires; harness calibrated both ways |
-| AXIOM-003 | Baselines: symbolic (done for 2 families), learned algorithm selection, small neural (transformer, GNN) | next |
-| AXIOM-004 | HRLR v0 | not started (blocked on 003) |
-| AXIOM-005 | Adaptive structure (H2) | not started |
+| — E002 | Learned blind route selection (H1-R2) | done, reviewed: saving only from UNSAT parity; learned ≈ static |
+| — E003 | Partial translation under corruption (H1-R3) | done, reviewed: pays only at one defect; learned selector misroutes on refusals |
+| — E003b | Hidden structure, repair probes, guards; corruption and hardness measured separately | done, reviewed: probes restore XOR applicability where CMS loses it; repairs compose; guards not exercised |
+| AXIOM-003 | Baselines: symbolic (done for 2 families), learned algorithm selection (E002–E004), small neural (transformer, GNN) | in progress |
+| AXIOM-004 | HRLR v0 (H3-E1, smallest prototype) | design in `research/PROGRAM_002.md`; no longer blocked on H1 (PI); needs PyTorch (owner's yes) |
+| AXIOM-005 | Adaptive structure (H2-E1: pruning, growth, abstraction reuse) | design in `research/PROGRAM_002.md`; independent of H1 |
 | AXIOM-006 | Unified evaluation | not started |
 | AXIOM-007 | LLM integration | only if 004–006 warrant it |
 | AXIOM-008 | Recursive meta-optimisation | only after 004–006; read `~/rsi-harness` first |
 
 ## Next executable steps (in order)
 
-See `HANDOFF.md` §6 for the ranked work order with gates and kill criteria. Summary:
+The ranked work order with gates and kill criteria is in `HANDOFF.md` §6, and the PI's program is in
+`research/PROGRAM_002.md`:
 
-1. **E002: learned route selection under blind conditions (H1-R2).** Replace the first-applicable blind walk by a
-   cost model trained on a *train* split (features computable from the surface text only), evaluated on held-out
-   encodings and larger n. Success: regret vs the oracle arm below a preregistered bound while never losing to direct
-   by more than the recognition overhead.
-2. **Unknown-encoding test.** Add a 4th encoding per family that no parser knows; measure how many observations a
-   learner needs to induce a parser/mapping (few-shot structure identification). This is the first point where
-   "discovery" rather than "dispatch" is measured.
-3. Add families: conservation (flows), symmetry (permutation groups), so that cross-family translations other than
-   2-SAT→SCC exist (e.g. bipartite matching ↔ max-flow).
+1. **E004: refusal-aware representation selection,** on a distribution where guards can be wrong: SAT instances,
+   unrecoverable decoys, size caps. Deterministic guards are compared before learned models.
+2. **E005: substantially different families:** GF(2)/Z linear algebra, flows and matchings, permutation groups,
+   modular arithmetic, intervals. Each needs one exact beneficial translation and a verifier.
+3. **E006: transfer** of selection and composition across families.
+4. **In parallel, independent of H1:**
+   - H2-E1: pruning, growth and abstraction reuse;
+   - H3-E1: the smallest HRLR prototype.
+5. **Unknown-encoding test:** discovery rather than dispatch.

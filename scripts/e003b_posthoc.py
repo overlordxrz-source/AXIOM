@@ -32,6 +32,10 @@ for (mode, g, b), rs in sorted(H.items()):
     hand[f"{mode}|{g}|{E.BIN_NAMES[b]}"] = {"n": len(rs), "CMSx_over_X1f": cx / x1f,
         "mean_saving_s": (x1f - cx) / len(rs), "X1f_median_conflicts": st.median(r["cms"]["X1f"]["conflicts"] or 0 for r in rs)}
 out["handover"] = hand
+pc = sorted(r["probes"]["Pse"]["probe_s"] + r["probes"]["Pse"]["gauss_s"] + r["probes"]["Pse"]["cert_s"] for r in recs)
+po = sorted(r["probes"]["Pse"]["probe_ops"] + r["probes"]["Pse"]["gauss_ops"] for r in recs)
+out["Pseg_cost"] = {"cpu_median_s": st.median(pc), "cpu_max_s": pc[-1], "ops_median": st.median(po), "ops_max": po[-1]}
+out["guard_branch_reached"] = sum(1 for r in recs if r["probes"]["Pse"]["consistent"])
 rng = random.Random(7)
 def sp_ci(rs):
     est = E.spearman([r["cms"]["X1"]["conflicts"] or 0 for r in rs], [r["g"] for r in rs])
@@ -61,7 +65,7 @@ for V in cfg["V"]:
 out["Q2_violations"] = {"violations": len(viol), "distinct_series": tot, "list": viol}
 Path("results/E003b_posthoc").mkdir(exist_ok=True)
 Path("results/E003b_posthoc/posthoc.json").write_text(json.dumps(out, indent=1))
-print(json.dumps({"floor": out["cms_cpu_at_0_conflicts"], "Q2": [len(viol), tot], "Q4": q4}, indent=1))
+print(json.dumps({"Pseg_cost": out["Pseg_cost"], "guard_branch_reached": out["guard_branch_reached"], "floor": out["cms_cpu_at_0_conflicts"], "Q2": [len(viol), tot], "Q4": q4}, indent=1))
 for k, v in hand.items():
     if v["CMSx_over_X1f"] < 0.9:
         print(f"{k:22s} CMSx/X1f {v['CMSx_over_X1f']:.2f} saving {1000 * v['mean_saving_s']:.1f} ms X1f med confl {v['X1f_median_conflicts']:.0f}")

@@ -54,9 +54,11 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
     (REVIEW_003b).
   - Deterministic guard: within 1.26× of the oracle.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
-- Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
-  not cheaply refutable (E002b/E003): about 0.5. That any of this says something beyond hand-built libraries: low
-  until the unknown-encoding test.
+- Honest odds:
+  - Learned selection beats the best deterministic guard on a distribution where guards can be wrong (E004): about
+    0.35. Learned arms have lost to static or simple rules in E002 and E003, and E003b never exercised a guard.
+  - Any of this says something beyond hand-written solvers and repairs: low, until a transformation or repair is
+    *discovered* rather than written (E005/E006, the unknown-encoding test).
 
 ## 3. What is established (evidence tag, file)
 
@@ -177,8 +179,10 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 6. **Prior-art section C** (not yet searched): neural SAT/algorithm selection, analogy systems, causal
    interpretability, 2025–26 latent-reasoning work. Required before any novelty claim.
 
-**Parked:** AXIOM-004 (HRLR v0) until E002 and the unknown-encoding test exist; AXIOM-005 (H2) until neural
-baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rsi-harness` before starting AXIOM-008.
+**Not parked any more (PI, 2026-12-14):** H2 (AXIOM-005) and H3 (AXIOM-004, HRLR) need not wait for H1. They start
+as H2-E1 and H3-E1 (`research/PROGRAM_002.md`), each with its own preregistration. H3-E1's baselines need PyTorch,
+which is a download that needs the owner's yes.
+**Still parked:** AXIOM-007/008 until 004–006 give evidence. Read `~/rsi-harness` before starting AXIOM-008.
 
 ## 7. Traps (already happened here)
 
