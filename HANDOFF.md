@@ -218,6 +218,10 @@ which is a download that needs the owner's yes.
 
 ## 7. Traps (already happened here)
 
+- **A zsh job limiter in `$(jobs -r | wc -l)` always sees 0,** because the command substitution is a subshell. The H3-E1
+  driver launched 27 training runs at once (2026-12-15 00:09). They were killed after 30 s, with nothing written.
+  Count processes with `pgrep -f` instead.
+
 - Choosing a "textbook" positive control without checking what the direct solver already does (E001).
 - Logic encoding omitted symbols that appear in no clause, which made assignments look incomplete (fixed; it now
   declares all symbols).
