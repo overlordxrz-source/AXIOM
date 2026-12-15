@@ -499,7 +499,7 @@
     "pilot on e003-pilot seeds; only tightening amendments",
     "CryptoMiniSat installed locally for free (Homebrew 5.18.1) or X1/X2 dropped and reported"
    ],
-   "status": "PREREGISTERED, not run",
+   "status": "RUN 2026-12-14 (results/E003, commit b2dbb8b, clean); self-reported; independent review pending",
    "amendments": [
     {
      "date": "2026-12-14",
@@ -537,7 +537,26 @@
       }
      ]
     }
-   ]
+   ],
+   "scoring": {
+    "P1": "HIT",
+    "P2": "MISS (V=22: 0.41, V=26: 0.35; <0.1 only at V>=30)",
+    "P3": "HIT",
+    "P4": "MISS (crossover at g~2-4, no trend in V)",
+    "P5": "MISS (only g<=1)",
+    "P6": "HIT",
+    "P7": "MISS as written (holds on odd; even has no saving)",
+    "P8": "MISS (L/S = 5.0 [4.2,5.7] ops)",
+    "P9": "HIT (post-pilot)",
+    "P10": "HIT (post-pilot)",
+    "score": "5/10; 3/8 pre-pilot"
+   },
+   "verdicts": {
+    "H1-R3": "SUPPORTED WITHIN SCOPE vs DPLL without clause learning: flip/xswap odd g=1 (R3c 0.016/0.010x R0) and remainder-odd (R2/R3b 0.002-0.013x). Elsewhere partial translation costs 1.1-4x; without those strata R4 = 1.67x R0, oracle 0.886x.",
+    "stronger_solver": "not compared in common units; CMS without XOR needs 0 conflicts on every corrupted instance, so the g=1 advantage is over weak search",
+    "learned_decision": "NOT SUPPORTED: 5.0x best static, 7.8x R4; free features 4.97x (decision quality, not deliberation cost)",
+    "falsified_or_contradicted": "neither (0 wrong; no incomplete group promoted)"
+   }
   }
  ]
 }
