@@ -4,6 +4,36 @@ from pathlib import Path
 import subprocess
 import sys
 import time
+from threading import Timer
+
+
+def monitor(p, rss, start, limit=3600):
+    remaining = lambda: start + limit - time.monotonic()
+    timer = Timer(max(0, remaining()), p.kill)
+    timer.start()
+    try:
+        while p.poll() is None and remaining() > 0:
+            raw = subprocess.run(['ps', '-p', str(p.pid), '-o', 'rss='], text=True,
+                                 capture_output=True, timeout=2)
+            if p.poll() is not None:
+                break
+            kb = int(raw.stdout.strip())
+            print(p.pid, round(time.monotonic()-start, 2), kb, file=rss, flush=True)
+            if kb > 6*1024**2:
+                raise TimeoutError(('RSS', kb))
+            try:
+                p.wait(timeout=max(0, min(2, remaining())))
+            except subprocess.TimeoutExpired:
+                pass
+        if remaining() <= 0:
+            print('deadline', file=rss)
+            raise TimeoutError('deadline')
+    finally:
+        timer.cancel()
+        if p.poll() is None:
+            p.kill()
+            p.wait()
+        print('exit', p.returncode, file=rss, flush=True)
 
 
 def main():
@@ -21,22 +51,7 @@ def main():
         p = subprocess.Popen([sys.executable, '-u', '-m', 'experiments.h3e2_orbit'],
                              stdin=subprocess.DEVNULL, stdout=log, stderr=err,
                              env=dict(os.environ, OMP_NUM_THREADS='4', OPENBLAS_NUM_THREADS='1'))
-        try:
-            while p.poll() is None:
-                elapsed = time.monotonic()-start
-                raw = subprocess.run(['ps', '-p', str(p.pid), '-o', 'rss='], text=True, capture_output=True)
-                if p.poll() is not None:
-                    break
-                kb = int(raw.stdout.strip())
-                print(p.pid, round(elapsed, 2), kb, file=rss, flush=True)
-                if kb > 6*1024**2 or elapsed >= 3600:
-                    raise TimeoutError((elapsed, kb))
-                time.sleep(2)
-        finally:
-            if p.poll() is None:
-                p.kill()
-                p.wait()
-            print('exit', p.returncode, file=rss, flush=True)
+        monitor(p, rss, start)
 
 
 if __name__ == '__main__':

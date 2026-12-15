@@ -16,6 +16,20 @@ HELD = {'bits': {2, 3}, 'graph': {4, 6}}
 CELLS = [(s, mode) for s in (0, 1) for mode in ('off', 'full', 'detach')]
 
 
+def decode(t):
+    if t[0] == 'bits':
+        check(len(t) == 6 and set(t[1:]) <= {'b0', 'b1'}, 'bit tokens')
+        return tuple(int(x[1]) for x in t[1:])
+    check(t[:2] == ['graph', 'edges'] and t[-1] == 'end' and len(t)%3 == 0, 'edges')
+    edges = set()
+    for i in range(2, len(t)-1, 3):
+        check(all(x in ('v0','v1','v2','v3','v4') for x in t[i:i+2]), 'vertex')
+        e = tuple(sorted(int(x[1:]) for x in t[i:i+2]))
+        check(e in h.U.PAIRS and e not in edges and t[i+2] == ';', 'edge')
+        edges.add(e)
+    return frozenset(edges)
+
+
 def audit(train, val):
     def keys(rows):
         return {key for r in rows for key in (
@@ -24,7 +38,14 @@ def audit(train, val):
     check({tuple(r['tokens']) for r in train}.isdisjoint(tuple(r['tokens']) for r in val),
           'token overlap')
     for held, rows in enumerate((train, val)):
+        check(len({(r['state'], r['ops']) for r in rows}) == len(rows), 'duplicate')
         for r in rows:
+            check(r['tokens'][-2:] == ['|', r['ops']], 'operation')
+            x = decode(r['tokens'][:-2])
+            check(h.U.state_key(r['domain'], x) == r['state'], 'source')
+            y = h.U.apply_op(r['domain'], x, r['ops'])
+            check(y == decode(r['tokens_after_first']), 'TP tokens')
+            check(h.U.canonical(r['domain'], y) == r['answer'], 'answer')
             check((sum(r['answer']) in HELD[r['domain']]) == bool(held), 'orbit')
             check(r['state_after_first'] == r['domain']+':'+''.join(map(str, r['answer'])), 'target')
 
@@ -69,6 +90,9 @@ def score(m, data):
 
 
 def run():
+    expected = {(s, mode) for s in range(2) for mode in ['full', 'off', 'detach']}
+    check(set(CELLS) == expected and len(CELLS) == 6, 'cells')
+    seen = set()
     start = time.monotonic()
     torch.set_num_threads(4)
     cfg = json.loads((h.ROOT/'configs/h3e1b.json').read_text())
@@ -108,15 +132,20 @@ def run():
                 check(all(torch.isfinite(p).all() for p in m.parameters()), 'parameter')
                 cpu[k] += time.process_time()-tick
             if step == 30:
-                estimate = (time.monotonic()-begin)*120
+                estimate = time.monotonic()-start + 90 + (time.monotonic()-begin)*((224-seed)*40-1)
                 emit(seed=seed, initial=digest(base), projected=estimate)
                 check(estimate < 3600, 'projection')
             if step % 100 == 0:
                 emit(seed=seed, step=step, elapsed=time.monotonic()-start)
             if step in (600, 1200):
                 for k, m in models.items():
+                    a, bval = score(m, train), score(m, val)
+                    check(all(0 <= v <= 1 for d in (a, bval) for v in d.values()), 'accuracy')
                     emit(seed=seed, step=step, fixed=k[0], mode=k[1], cpu=cpu[k],
-                         batches=batches.hexdigest(), train=score(m, train), val=score(m, val))
+                         batches=batches.hexdigest(), train=a, val=bval)
+                    seen.add((seed, step, k))
+                check({c for s, t, c in seen if (s,t)==(seed,step)} == expected, 'checkpoint')
+    check(len(seen) == 36, 'incomplete')
     emit(complete=True)
 
 
