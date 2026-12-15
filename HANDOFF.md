@@ -17,6 +17,11 @@
    Next test fixed scale crossed with detachment after registration. Earlier H3-R unsupported. E004 redesign open.
    The common principle remains an open question.
 
+4. D001 unknown operation pilot complete, reviewed. See research/experiment_reports/D001.md and
+   research/reviews/REVIEW_D001.md. Inferred the coordinate map and coefficients in 5–9 examples on 36 tables
+   within a supplied affine family. Certification used 49. No speed comparison. Next preregister D002
+   expression search against D001 on fresh families. Keep H2 completion and review first when ready.
+
 ## Historical context (superseded job states and work orders below)
 
 ## 1. Read first
