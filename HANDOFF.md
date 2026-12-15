@@ -38,7 +38,9 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run; REVIE
     remainder: 0.002–0.013×. At g ≥ 4 it costs 1.1–4×.
   - Corruption makes the formulas SAT and easy, which confounds remaining structure with hardness.
   - CMS without XOR needs 0 conflicts on every corrupted instance.
-  - The learned keep/partial/abandon selector costs 5.0× the best static choice: decision quality, not feature cost.
+  - The learned keep/partial/abandon selector costs 5.0× the best static choice. 90% of that comes from one
+    misrouting: it cannot foresee R3c's size-cap refusal. Elsewhere it costs 0.52× static (post hoc).
+  - REVIEW_003: established with caveats. The g = 1 saving is a tail effect: the median instance ratio is about 1.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
 - Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
   not cheaply refutable (E002b/E003): about 0.5. That any of this says something beyond hand-built libraries: low
@@ -57,7 +59,7 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run; REVIE
 | E001b SAT parity: **no robust direction** | measured; reviewed (REVIEW_001, REVIEW_001b) | `results/E001b_r2/` |
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **reviewed (REVIEW_002), established with caveats**: magnitudes are budget-dependent (82% of the A0b sum is censored runs), signs robust | `results/E002/`, `research/experiment_reports/E002.md` |
-| E003: partial translation (R3c) 0.016×/0.010× direct at g = 1 (flip/xswap odd); R2/R3b 0.002–0.013× on remainder-odd; not significant at g = 2; 1.1–4× at g ≥ 4; learned selector 5.0× static; 0 wrong in 3,552 × 8 | measured; **review pending (REVIEW_003)** | `results/E003/`, `research/experiment_reports/E003.md` |
+| E003: partial translation (R3c) 0.016×/0.010× direct at g = 1 (flip/xswap odd); R2/R3b 0.002–0.013× on remainder-odd; not significant at g = 2; 1.1–4× at g ≥ 4; learned selector 5.0× static; 0 wrong in 3,552 × 8 | measured; **reviewed (REVIEW_003), established with caveats**: tail effect (median instance ratio ~1, geomean 0.36–0.39); learned loss = one misrouting (R3c refuses on remainder-odd V/4) | `results/E003/`, `research/experiment_reports/E003.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
@@ -84,8 +86,11 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run; REVIE
   the representation is right.
 - **CMS defaults skip Gauss on small matrices.** X1 built no matrix on 9/12 intact V = 26 instances; use
   `--minmatrixrows 1 --autodisablegauss 0` (X1f) for a fair Gauss arm.
-- **Raw-cost regression trees fail as selectors on heavy-tailed costs** (E002, E003: 5× static). Try a
-  cost-sensitive classifier, or try-cheapest-first with a budget.
+- **Selectors must model refusals** (E003): trees trained where R3c answers sent held-out instances to R3c where it
+  refuses (interface > 20 variables) and falls back to censored DPLL. That one misrouting is 90% of the 5× loss.
+  Use a refusal-aware cost, or try-then-fall-back.
+- **Report median and geometric-mean instance ratios next to the arithmetic mean** (E003: 0.016 arithmetic, 0.91
+  median, 0.36 geometric).
 - **Outside UNSAT parity, the current library offers ~2% to the oracle** (E002 A2/A0b = 0.978). Selection
   experiments need libraries where wrong choices are expensive.
 

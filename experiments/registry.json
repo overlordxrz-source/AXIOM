@@ -499,7 +499,7 @@
     "pilot on e003-pilot seeds; only tightening amendments",
     "CryptoMiniSat installed locally for free (Homebrew 5.18.1) or X1/X2 dropped and reported"
    ],
-   "status": "RUN 2026-12-14 (results/E003, commit b2dbb8b, clean); self-reported; independent review pending",
+   "status": "RUN 2026-12-14; reviewed by an independent agent (REVIEW_003): established with caveats; caveats acted on in the report addendum",
    "amendments": [
     {
      "date": "2026-12-14",
@@ -535,6 +535,10 @@
        "claim": "(written after the pilot) R4 with the frozen thresholds costs < 0.2x R0 pooled over the whole test distribution (ops), and > 1x R0 on the even-parity strata at g >= 1",
        "probability": 0.7
       }
+     ],
+     "errata_after_REVIEW_003": [
+      "'592 test + 320 train pilot instances' is wrong: the pilot train split has 288 instances.",
+      "'the four nearest grid points are within 2%' is wrong: they are within 0.7-2.5% (16,0.6: +2.5%; 20,0.6: +0.7%; 18,0.55: +2.2%; 18,0.65: +1.4%). (18, 0.6) is still the unique pilot optimum."
      ]
     }
    ],
@@ -552,9 +556,9 @@
     "score": "5/10; 3/8 pre-pilot"
    },
    "verdicts": {
-    "H1-R3": "SUPPORTED WITHIN SCOPE vs DPLL without clause learning: flip/xswap odd g=1 (R3c 0.016/0.010x R0) and remainder-odd (R2/R3b 0.002-0.013x). Elsewhere partial translation costs 1.1-4x; without those strata R4 = 1.67x R0, oracle 0.886x.",
+    "H1-R3": "SUPPORTED WITHIN SCOPE vs DPLL without clause learning: flip/xswap odd g=1 (R3c 0.016/0.010x R0) and remainder-odd (R2/R3b 0.002-0.013x). Elsewhere partial translation costs 1.1-4x; without those strata R4 = 1.67x R0, oracle 0.886x. [REVISED after REVIEW_003: arithmetic-mean effect carried by ~10 of 96 instances (96% of R0's cost); median instance ratio 0.91 flip / 1.04 xswap; geometric mean 0.36 / 0.39; not significant at V = 10 (both) or xswap V <= 18.]",
     "stronger_solver": "not compared in common units; CMS without XOR needs 0 conflicts on every corrupted instance, so the g=1 advantage is over weak search",
-    "learned_decision": "NOT SUPPORTED: 5.0x best static, 7.8x R4; free features 4.97x (decision quality, not deliberation cost)",
+    "learned_decision": "NOT SUPPORTED: 5.0x best static, 7.8x R4; free features 4.97x (decision quality, not deliberation cost) [REVISED after REVIEW_003: the loss is not general decision noise. 90% of the excess comes from one systematic misrouting (R3c on remainder-odd held-out level V/4, which refuses and falls back to censored R0). On all other held-out strata L/S = 0.52 (post hoc, diagnostic only; P8 remains a MISS). The selector's choices are identical on odd and even formulas: it is parity-blind.]",
     "falsified_or_contradicted": "neither (0 wrong; no incomplete group promoted)"
    }
   }
