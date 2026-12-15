@@ -1,9 +1,73 @@
-{"namespace": "H2E1v2", "data_seed": 0,
- "universe": {"held_pairs": [["s","r"],["t","R"],["r","t"]], "n_train": 30000, "n_val": 3000, "n_test": 3000, "h2_metaval": true},
- "size": {"d": 64, "D": 128, "hid": 192, "enc_layers": 2, "ff": 128, "n_mod": 8},
- "threads": 4, "batch": 128, "warmup": 500, "wd": 0.01,
- "topo_every": 250, "topo_until": 0.75, "tau": 0.001, "mv_batch": 1000, "consolidate_factor": 0.1, "n_consolidate": 2,
+{
+ "namespace": "H2E1v2",
+ "data_seed": 0,
+ "universe": {
+  "held_pairs": [
+   [
+    "s",
+    "r"
+   ],
+   [
+    "t",
+    "R"
+   ],
+   [
+    "r",
+    "t"
+   ]
+  ],
+  "n_train": 30000,
+  "n_val": 3000,
+  "n_test": 3000,
+  "h2_metaval": true
+ },
+ "size": {
+  "d": 64,
+  "D": 128,
+  "hid": 192,
+  "enc_layers": 2,
+  "ff": 128,
+  "n_mod": 8
+ },
+ "threads": 4,
+ "batch": 128,
+ "warmup": 500,
+ "wd": 0.01,
+ "topo_every": 250,
+ "tau": 0.001,
+ "mv_batch": 1000,
+ "consolidate_factor": 0.1,
+ "n_consolidate": 2,
  "min_effect": 0.02,
- "probe_lr": 0.001, "probe_checkpoints": [2000, 6000, 15000],
- "lr_grid": [0.0003, 0.001, 0.003], "tune_seed": 100, "tune_steps": 6000,
- "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "checkpoints": [2000, 6000, 15000]}
+ "probe_lr": 0.001,
+ "probe_checkpoints": [
+  2000,
+  6000,
+  15000
+ ],
+ "lr_grid": [
+  0.0003,
+  0.001,
+  0.003
+ ],
+ "tune_seed": 100,
+ "tune_steps": 6000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "checkpoints": [
+  2000,
+  6000,
+  15000
+ ],
+ "topo_until_step": 11250
+}

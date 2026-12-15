@@ -126,7 +126,7 @@ def magnitude_prune(model, target):
 
 
 @torch.no_grad()
-def prune_regrow(model, frac, g, by_magnitude):
+def prune_regrow(model, frac, g, by_magnitude, opt=None):
     for W, m in model.masked():
         act = m.flatten().nonzero().squeeze(1)
         k = int(frac * len(act))
@@ -139,6 +139,8 @@ def prune_regrow(model, frac, g, by_magnitude):
         mf[drop] = 0
         mf[grow] = 1
         Wf[grow] = 0.0
+        if opt is not None:
+            zero_moments_at(opt, W, grow)
 
 
 @torch.no_grad()
@@ -174,3 +176,48 @@ def scale_module_grads(model, mods, factor):
         lay.W1.weight.grad[sl] *= factor
         lay.W1.bias.grad[sl] *= factor
         lay.W2.weight.grad[:, sl] *= factor
+
+
+# --- fixes after DESIGN_REVIEW_H2E1 (findings 2, 3, 11) ---
+
+def module_slices(model, mod):
+    """(parameter, index) pairs that make up module mod = (layer, k): W1 rows, W1 bias entries, W2 columns."""
+    i, k = mod
+    lay = model.layers[i]
+    w = lay.ff // lay.n_mod
+    sl = slice(k * w, (k + 1) * w)
+    return [(lay.W1.weight, (sl,)), (lay.W1.bias, (sl,)), (lay.W2.weight, (slice(None), sl))]
+
+
+@torch.no_grad()
+def snapshot(model, mods):
+    return [(p, ix, p[ix].clone()) for mod in mods for (p, ix) in module_slices(model, mod)]
+
+
+@torch.no_grad()
+def blend_update(snaps, factor):
+    """Consolidation (finding 2): scale the UPDATE of consolidated slices, weight decay included:
+    W = W_old + factor * (W_new - W_old). (Scaling the gradient is a no-op under Adam.)"""
+    for p, ix, old in snaps:
+        p[ix] = old + factor * (p[ix] - old)
+
+
+@torch.no_grad()
+def reset_module_moments(opt, model, mod):
+    """Finding 3: on regrowth, zero Adam's moments only for the regrown module's slices; keep step counters."""
+    for p, ix in module_slices(model, mod):
+        st = opt.state.get(p)
+        if st:
+            for key in ("exp_avg", "exp_avg_sq"):
+                if key in st:
+                    st[key][ix] = 0
+
+
+@torch.no_grad()
+def zero_moments_at(opt, W, flat_idx):
+    """Finding 11: zero Adam moments at regrown weight positions (B2, B3)."""
+    st = opt.state.get(W)
+    if st:
+        for key in ("exp_avg", "exp_avg_sq"):
+            if key in st:
+                st[key].view(-1)[flat_idx] = 0

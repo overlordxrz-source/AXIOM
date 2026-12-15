@@ -49,6 +49,14 @@ def ce_on(model, b):
     return float(F.cross_entropy(lg.reshape(-1, H3.M.N_CLS), b["ans"].reshape(-1), ignore_index=-100))
 
 
+def mv_batch(D, cfg):
+    """Finding 1: a FIXED, domain-STRATIFIED meta-validation batch (about n/3 per domain, rng seed 0)."""
+    rng = np.random.default_rng(0)
+    k = cfg["mv_batch"] // len(U.DOMAINS)
+    idx = np.concatenate([rng.choice(np.where(D["metaval"]["dom"] == d)[0], k, replace=False) for d in U.DOMAINS])
+    return H3.take(D["metaval"], torch.tensor(np.sort(idx)))
+
+
 def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
     torch.manual_seed(seed)
     torch.set_num_threads(cfg["threads"])
@@ -59,8 +67,9 @@ def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
         MV.init_sparse(model, 0.5, g)
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=cfg["wd"])
     n, last, P = len(tr["olen"]), max(checkpoints), cfg["topo_every"]
-    mvb = H3.take(D["metaval"], torch.arange(min(cfg["mv_batch"], len(D["metaval"]["olen"]))))
-    consolidated, events, out = [], {"regrown": 0, "scorings": 0, "regrown_mods": []}, []
+    topo_end = cfg["topo_until_step"]  # finding 5: absolute, identical in tuning and confirmatory runs
+    mvb = mv_batch(D, cfg)
+    consolidated, events, out = [], {"regrown": 0, "scorings": 0, "regrown_mods": [], "min_utility": []}, []
     cpu0, ce_ema = time.process_time(), 0.0
     for step in range(1, last + 1):
         for pg in opt.param_groups:
@@ -70,10 +79,11 @@ def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
         loss = F.cross_entropy(lg.reshape(-1, H3.M.N_CLS), b["ans"].reshape(-1), ignore_index=-100)
         opt.zero_grad(set_to_none=True)
         loss.backward()
-        if consolidated:  # B5 reuse: consolidated modules learn at 0.1x
-            MV.scale_module_grads(model, consolidated, cfg["consolidate_factor"])
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        snaps = MV.snapshot(model, consolidated) if consolidated else None
         opt.step()
+        if snaps:  # finding 2: B5 reuse = consolidated modules move at factor x the normal update
+            MV.blend_update(snaps, cfg["consolidate_factor"])
         lv = float(loss.detach())
         ce_ema = 0.98 * ce_ema + 0.02 * lv
         if not math.isfinite(lv):
@@ -82,36 +92,38 @@ def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
         with torch.no_grad():  # keep pruned weights exactly zero (masks also gate the forward pass)
             for W, m in model.masked():
                 W.mul_(m)
-        if arm == "B1" and 500 <= step <= 1500 and step % 100 == 0:
-            MV.magnitude_prune(model, 0.5 * (1 - (1 - (step - 500) / 1000) ** 3))
-        topo_ok = step >= 500 and step % P == 0 and step <= cfg["topo_until"] * last
-        if arm in ("B2", "B3") and topo_ok:
-            MV.prune_regrow(model, 0.1, g, by_magnitude=(arm == "B3"))
-        if arm == "B5" and topo_ok:
-            Um = MV.module_utility(model, lambda mm: ce_on(mm, mvb))
-            events["scorings"] += 1
-            lo = min(Um, key=Um.get)
-            if Um[lo] < cfg["tau"]:
-                MV.regrow_module(model, lo, g)
-                for st in opt.state.values():
-                    st.clear()
-                events["regrown"] += 1
-                events["regrown_mods"].append(list(lo))
-            consolidated = sorted(Um, key=Um.get)[-cfg["n_consolidate"]:]
-        if step in checkpoints:
+        if step in checkpoints:  # finding 4: evaluate BEFORE any topology update at this step
             rec = {"step": step, "cpu_s": time.process_time() - cpu0, "train_ce_ema": ce_ema,
-                   "val_ce": H3.val_ce(model, D["val"]), "nonzero": model.nonzero(), "events": dict(events),
+                   "val_ce": H3.val_ce(model, D["val"]), "nonzero": model.nonzero(),
+                   "events": {**events, "consolidated": [list(c) for c in consolidated]},
                    "acc": {k: H3.exact(model, D[k]) for k in eval_sets}}
             out.append(rec)
             if log:
                 log(rec)
+        if arm == "B1" and 500 <= step <= 1500 and step % 100 == 0:
+            MV.magnitude_prune(model, 0.5 * (1 - (1 - (step - 500) / 1000) ** 3))
+        topo_ok = step >= 500 and step % P == 0 and step <= topo_end
+        if arm in ("B2", "B3") and topo_ok:
+            MV.prune_regrow(model, 0.1, g, by_magnitude=(arm == "B3"), opt=opt)  # finding 11: moments zeroed at grown weights
+        if arm == "B5" and topo_ok:
+            Um = MV.module_utility(model, lambda mm: ce_on(mm, mvb))
+            events["scorings"] += 1
+            lo = min(Um, key=Um.get)
+            events["min_utility"].append(round(Um[lo], 5))
+            if Um[lo] < cfg["tau"]:
+                MV.regrow_module(model, lo, g)
+                MV.reset_module_moments(opt, model, lo)  # finding 3: only the regrown module's moments
+                events["regrown"] += 1
+                events["regrown_mods"].append(list(lo))
+            consolidated = sorted(Um, key=Um.get)[-cfg["n_consolidate"]:]
+    model.consolidated = consolidated
     return out, model
 
 
 @torch.no_grad()
 def mechanism(model, D, rng, cfg):
     """H2-M: ablate the 2 modules with the highest metaval utility vs 10 random 2-module ablations; drop in T_enc."""
-    mvb = H3.take(D["metaval"], torch.arange(min(cfg["mv_batch"], len(D["metaval"]["olen"]))))
+    mvb = mv_batch(D, cfg)
     Um = MV.module_utility(model, lambda mm: ce_on(mm, mvb))
     mods = model.mod_list()
     base = H3.exact(model, D["T_enc"])["all"]
@@ -122,9 +134,12 @@ def mechanism(model, D, rng, cfg):
         model.set_off([])
         return base - a
     top = sorted(Um, key=Um.get)[-2:]
+    # finding 8: B5's "marked reusable" modules = its last consolidated set; B0 (no rule) uses the top-2 by utility
+    marked = [tuple(c) for c in getattr(model, "consolidated", [])] or top
     rand = [drop([mods[i] for i in rng.choice(len(mods), 2, replace=False)]) for _ in range(10)]
     return {"utility": {f"{i}.{k}": v for (i, k), v in Um.items()}, "top2": [list(t) for t in top],
-            "drop_top": drop(top), "drop_random": rand, "drop_random_mean": float(np.mean(rand)), "base_T_enc": base}
+            "marked": [list(t) for t in marked], "drop_marked": drop(marked), "drop_top": drop(top),
+            "drop_random": rand, "drop_random_mean": float(np.mean(rand)), "base_T_enc": base}
 
 
 def cmd_probe(cfg, arms):
@@ -209,38 +224,57 @@ def cmd_analyse(cfg):
             out["gap"][f"{sp}@{st}"] = {"best_baseline": best, **ci([A("B5", s, st, sp) - A(best, s, st, sp) for s in ss])}
             ss = [s for s in ok("B5") if s in ok("B0mv")]
             out["gap"][f"{sp}@{st}|vs_B0mv"] = ci([A("B5", s, st, sp) - A("B0mv", s, st, sp) for s in ss])
+    for st in cps:  # finding 6: selection-free comparator for CONTRADICTED
+        ss = [s for s in ok("B5") if s in ok("B0")]
+        out["gap"][f"T_enc@{st}|vs_B0"] = ci([A("B5", s, st, "T_enc") - A("B0", s, st, "T_enc") for s in ss])
+    out["T_enc_by_domain"] = {a: {str(st): {d: float(np.mean([R[(a, s)]["ckpt"][st]["acc"]["T_enc"].get(d, float("nan")) for s in ok(a)]))
+                                            for d in U.DOMAINS} for st in cps} for a in arms}
+    d = cfg["min_effect"]
     g = [out["gap"][f"T_enc@{st}"] for st in cps]
-    if all(out["table"][a][str(last)]["T_enc"] < 0.10 for a in arms):
+    g0 = [out["gap"][f"T_enc@{st}|vs_B0"] for st in cps]
+    p1 = out["table"]["B0"][str(last)]["T_iid"] >= 0.90
+    if not p1:  # finding 10: the P1 stop rule is enforced
+        v = "NOT COMPARED (P1 failed: B0 < 0.90 on T_iid at the final budget)"
+    elif all(out["table"][a][str(last)]["T_enc"] < 0.10 for a in arms):
         v = "NOT TESTED (T_enc at floor for every arm)"
-    elif sum(x["ci"][0] > 0 for x in g) >= 2:
+    elif sum(x["ci"][0] > 0 and x["mean"] >= d for x in g) >= 2:
         v = "SUPPORTED"
-    elif all(x["ci"][1] < cfg["min_effect"] for x in g):
+    elif all(x["ci"][1] < d for x in g) and all(x["ci"][1] < d for x in g0) and all(x["mean"] <= 0 for x in g0):
         v = "CONTRADICTED"
     else:
         v = "INCONCLUSIVE"
     out["verdict"]["H2-R"] = v
-    out["verdict"]["attributed_to_data"] = v == "SUPPORTED" and out["gap"][f"T_enc@{last}|vs_B0mv"]["mean"] <= 0
-    for a in ("B5", "B0"):
-        ms = [R[(a, s)]["final"]["mechanism"] for s in ok(a) if R[(a, s)]["final"]]
-        out["mechanism"][a] = ci([m["drop_top"] - m["drop_random_mean"] for m in ms])
+    out["verdict"]["scope"] = "the fixed rule tau=0.001, P=250, top-2 consolidation at 0.1x update (finding 7)"
+    mv = out["gap"][f"T_enc@{last}|vs_B0mv"]
+    out["verdict"]["attributed_to_data"] = v == "SUPPORTED" and not mv["ci"][0] > 0  # finding 9
+    mech = {}
+    for a, key in (("B5", "drop_marked"), ("B0", "drop_top")):
+        mech[a] = {s: R[(a, s)]["final"]["mechanism"] for s in ok(a) if R[(a, s)]["final"]}
+        out["mechanism"][a] = ci([m[key] - m["drop_random_mean"] for m in mech[a].values()])
+    ss = [s for s in mech["B5"] if s in mech["B0"]]
+    hm = ci([(mech["B5"][s]["drop_marked"] - mech["B5"][s]["drop_random_mean"]) - (mech["B0"][s]["drop_top"] - mech["B0"][s]["drop_random_mean"]) for s in ss])
+    out["mechanism"]["H2-M_B5_minus_B0"] = hm  # finding 8: the discriminating test
+    out["verdict"]["H2-M"] = "PASS" if hm["ci"][0] > 0 else ("REVERSED (CI below 0)" if hm["ci"][1] < 0 else "FALSIFIED WITHIN SCOPE (CI includes 0)")
+    out["regrowth"] = {s: R[("B5", s)]["ckpt"][last]["events"]["regrown"] for s in ok("B5")}
     T, G, Mh = out["table"], out["gap"], out["mechanism"]
     P = out["predictions"]
-    P["P1"] = T["B0"][str(last)]["T_iid"] >= 0.90
+    P["P1"] = p1
     P["P2"] = max(T[a][str(last)]["T_enc"] for a in arms) >= 0.10
     P["P3"] = v == "SUPPORTED"
     P["P4"] = v == "CONTRADICTED"
+    P["P9"] = v == "INCONCLUSIVE"
     P["P5"] = G[f"T_enc@{last}|vs_B0mv"]["mean"] > 0
     P["P6"] = Mh["B5"]["ci"][0] > 0
     P["P7"] = Mh["B0"]["ci"][0] > 0
     P["P8"] = T["B0L"][str(last)]["T_enc"] >= T["B0"][str(last)]["T_enc"]
-    P["P9"] = v == "INCONCLUSIVE"
+    P["P10"] = out["verdict"]["H2-M"] == "PASS"
     p = ROOT / "results" / cfg["namespace"] / "summary.json"
     if p.exists():
         raise SystemExit(f"refusing to overwrite {p}")
     p.write_text(json.dumps(out, indent=1))
     for a in arms:
         print(a, {sp: round(x, 3) for sp, x in T[a][str(last)].items()}, "cpu", round(out["cpu_s"][a]), "nz", out["nonzero"][a])
-    print(json.dumps({k: out[k] for k in ("gap", "verdict", "mechanism", "predictions", "diverged")}, indent=1))
+    print(json.dumps({k: out[k] for k in ("gap", "verdict", "mechanism", "predictions", "diverged", "regrowth")}, indent=1))
 
 
 if __name__ == "__main__":

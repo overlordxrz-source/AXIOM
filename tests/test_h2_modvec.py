@@ -79,3 +79,54 @@ def test_prune_regrow_keeps_density():
     MV.prune_regrow(m, 0.1, g, by_magnitude=True)
     MV.prune_regrow(m, 0.1, g, by_magnitude=False)
     assert [int(mk.sum()) for _, mk in m.masked()] == before
+
+
+# --- tests for the fixes after DESIGN_REVIEW_H2E1 ---
+
+def test_consolidated_slice_moves_about_factor_as_far():
+    torch.manual_seed(7)
+    m = MV.build("B5", 40, 4, SIZE)
+    opt = torch.optim.AdamW(m.parameters(), lr=1e-3, weight_decay=0.01)
+    ids, pad = _x()
+    cons = [(0, 1)]
+    W = m.layers[0].W1.weight
+    w0 = W.detach().clone()
+    for _ in range(20):
+        opt.zero_grad()
+        m.encode(ids, pad).pow(2).mean().backward()
+        snaps = MV.snapshot(m, cons)
+        opt.step()
+        MV.blend_update(snaps, 0.1)
+    moved = (W.detach() - w0).abs()
+    cons_move = float(moved[16:32].mean()); free_move = float(moved[32:48].mean())
+    assert 0.05 < cons_move / free_move < 0.2  # gradient scaling alone would give ~1.0 under Adam
+
+
+def test_regrowth_resets_only_module_moments():
+    torch.manual_seed(8)
+    m = MV.build("B5", 40, 4, SIZE)
+    opt = torch.optim.AdamW(m.parameters(), lr=1e-3)
+    ids, pad = _x()
+    opt.zero_grad(); m.encode(ids, pad).pow(2).mean().backward(); opt.step()
+    W1 = m.layers[1].W1.weight
+    MV.reset_module_moments(opt, m, (1, 2))
+    st = opt.state[W1]
+    assert float(st["exp_avg_sq"][32:48].abs().sum()) == 0.0
+    assert float(st["exp_avg_sq"][:32].abs().sum()) > 0 and float(st["exp_avg_sq"][48:].abs().sum()) > 0
+    other = opt.state[m.proj.weight]
+    assert float(other["exp_avg_sq"].abs().sum()) > 0 and int(st["step"]) == 1
+
+
+def test_stratified_metaval_batch():
+    import importlib.util, json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location("h2v2", root / "experiments/h2e1_modvec.py")
+    h2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(h2)
+    cfg = json.loads((root / "configs/h2e1v2.json").read_text())
+    D = h2.load(cfg)
+    b = h2.mv_batch(D, cfg)
+    counts = {d: int((b["dom"] == d).sum()) for d in ("arr", "bits", "graph")}
+    assert counts == {"arr": 333, "bits": 333, "graph": 333}
+    b2 = h2.mv_batch(D, cfg)
+    assert torch.equal(b["full"], b2["full"])  # fixed
