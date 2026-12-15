@@ -829,6 +829,17 @@
    ],
    "gate": "all controls before any scaling",
    "replay": "OMP_NUM_THREADS=1 .venv/bin/python -m experiments.h3e2_smoke > scratch/h3e2-replay.jsonl"
+  },
+  {
+   "id": "F002-regroup",
+   "hypothesis": "Post-hoc regrouping audit",
+   "preregistration": "research/preregistrations/F002_regroup.md",
+   "seeds": "same 1619 parses",
+   "predictions": [
+    0.9
+   ],
+   "gate": "reject any truth change or lower than unrestricted",
+   "replay": ".venv/bin/python -m experiments.f002_regroup > scratch/f002-regroup.jsonl"
   }
  ]
 }
