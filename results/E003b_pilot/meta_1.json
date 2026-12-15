@@ -1,0 +1,41 @@
+{
+ "commit": "fc34a7ed611ef3df56b36c2ba26ea54cf86d7d48",
+ "dirty": false,
+ "config": {
+  "namespace": "e003b-pilot",
+  "V": [
+   40,
+   60
+  ],
+  "rho": [
+   0.05,
+   0.15,
+   0.4,
+   1.0
+  ],
+  "modes": [
+   "shorten",
+   "split",
+   "mixed"
+  ],
+  "g": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "per_cell": 3,
+  "cms_maxtime": 60,
+  "G_applic_cover": 0.5,
+  "budget_caps": [
+   1000,
+   10000,
+   100000,
+   1e+18
+  ],
+  "bootstrap": 300,
+  "min_stratum": 5
+ },
+ "shard": "1/2",
+ "started": "2026-12-14 21:09:52"
+}

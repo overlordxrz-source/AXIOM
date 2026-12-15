@@ -615,7 +615,19 @@
    ],
    "criteria": "see document section 7",
    "status": "PREREGISTERED, not run",
-   "amendments": []
+   "amendments": [
+    {
+     "id": "A1",
+     "date": "2026-12-14",
+     "when": "after the gates and the pilot (results/E003b_pilot, namespace e003b-pilot), before any confirmatory data",
+     "changes": [
+      "Planted Pe bug replaced: 'eliminate a variable occurring twice with the same sign' is pure-literal elimination, which is SOUND, so the gate correctly did not fail (0 catches). Replaced by 'eliminate but drop the resolvent' (unsound), caught on 46/200 random CNFs. The Ps planted bug is caught on 151/288 corpus instances; 271 genuinely repaired groups exercise the repair path.",
+      "Ps detail fixed before data: a parity class is promoted only if at least one of its patterns is present as an exact clause (a class covered entirely by shorter clauses is not promoted; conservative).",
+      "G-applic coverage is defined as 1 - residual clauses / clauses after elimination.",
+      "Pilot (312 instances, 0 wrong, 0 bad certificates, 1 X2 timeout): hardness separation Spearman(h, rho) 0.73-0.86 and Spearman(h, g) -0.21 to 0.10 within (mode, V); all g levels populate bins 1e3-1e4 and 1e4-1e5. Runtime 280 s at 2 shards, so the confirmatory set (2,080 instances) is about 30 min: no change to per_cell, time limit or bins."
+     ]
+    }
+   ]
   }
  ]
 }
