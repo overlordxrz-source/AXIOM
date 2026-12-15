@@ -198,6 +198,8 @@ which is a download that needs the owner's yes.
   criterion can still fail; only *tighten* after a pilot, on the record.
 - A threshold rule read a stats field that did not exist, which silently made one branch unreachable (E003 R4
   residual fraction; caught during pilot calibration). Assert that every branch of a rule fires on pilot data.
+- A reviewer's file can be committed while still a draft (E003b: 4754d01). Wait for the agent's completion notice
+  before committing or acting on its review.
 - A planted 'bug' can be sound: eliminating a same-sign variable pair is pure-literal elimination (E003b A1). A
   negative control that never fails may be testing a correct mutation; check before blaming the gate.
 - An external solver's per-call cost (CMS: about 2.5 ms process and parse, plus 15–30 ms of per-formula

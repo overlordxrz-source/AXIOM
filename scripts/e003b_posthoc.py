@@ -31,6 +31,24 @@ for (mode, g, b), rs in sorted(H.items()):
     x1f = sum(r["cms"]["X1f"]["cpu_s"] for r in rs)
     hand[f"{mode}|{g}|{E.BIN_NAMES[b]}"] = {"n": len(rs), "CMSx_over_X1f": cx / x1f,
         "mean_saving_s": (x1f - cx) / len(rs), "X1f_median_conflicts": st.median(r["cms"]["X1f"]["conflicts"] or 0 for r in rs)}
+brng = random.Random(11)
+for key, v in hand.items():  # stratified bootstrap by (rho, V) cell, 2000 resamples; median per-instance ratio
+    mode, g, bname = key.split("|")
+    rs = H[(mode, int(g), E.BIN_NAMES.index(bname))]
+    cells = {}
+    for r in rs:
+        cells.setdefault((r["rho"], r["V"]), []).append((r["probes"]["Pse"]["cms_x"]["cpu_s"], r["cms"]["X1f"]["cpu_s"]))
+    bs = []
+    for _ in range(2000):
+        sx = sy = 0.0
+        for c in cells.values():
+            for _ in c:
+                x, y = c[brng.randrange(len(c))]
+                sx += x; sy += y
+        bs.append(sx / sy)
+    bs.sort()
+    v["CI"] = [bs[50], bs[1949]]
+    v["median_instance_ratio"] = st.median(r["probes"]["Pse"]["cms_x"]["cpu_s"] / r["cms"]["X1f"]["cpu_s"] for r in rs)
 out["handover"] = hand
 pc = sorted(r["probes"]["Pse"]["probe_s"] + r["probes"]["Pse"]["gauss_s"] + r["probes"]["Pse"]["cert_s"] for r in recs)
 po = sorted(r["probes"]["Pse"]["probe_ops"] + r["probes"]["Pse"]["gauss_ops"] for r in recs)
@@ -67,5 +85,5 @@ Path("results/E003b_posthoc").mkdir(exist_ok=True)
 Path("results/E003b_posthoc/posthoc.json").write_text(json.dumps(out, indent=1))
 print(json.dumps({"Pseg_cost": out["Pseg_cost"], "guard_branch_reached": out["guard_branch_reached"], "floor": out["cms_cpu_at_0_conflicts"], "Q2": [len(viol), tot], "Q4": q4}, indent=1))
 for k, v in hand.items():
-    if v["CMSx_over_X1f"] < 0.9:
-        print(f"{k:22s} CMSx/X1f {v['CMSx_over_X1f']:.2f} saving {1000 * v['mean_saving_s']:.1f} ms X1f med confl {v['X1f_median_conflicts']:.0f}")
+    if v["CI"][1] < 1 or v["CMSx_over_X1f"] < 0.9:
+        print(f"{k:22s} n {v['n']:3d} CMSx/X1f {v['CMSx_over_X1f']:.3f} [{v['CI'][0]:.3f}, {v['CI'][1]:.3f}] median {v['median_instance_ratio']:.2f} saving {1000 * v['mean_saving_s']:.1f} ms")

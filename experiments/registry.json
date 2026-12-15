@@ -642,7 +642,7 @@
    },
    "verdicts": {
     "applicability_boundary": "SUPPORTED for strengthening-hidden structure (shorten, mixed); NOT for split (CMS repairs it)",
-    "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s) [REVISED after REVIEW_003b: by the same-solver handover ratio the representational advantage is large (4-14x) at shorten g>=8 / mixed g=16 with h>=1e4, modest (1.2-1.4x) in 5 neighbouring strata, absent elsewhere; the 17-33 ms is CMS per-formula preprocessing, not a fixed per-call cost]",
+    "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s) [REVISED after REVIEW_003b: by the same-solver handover ratio the representational advantage is large (4-14x) at shorten g>=8 / mixed g=16 with h>=1e4, modest (1.2-1.4x) in 5 neighbouring strata, absent elsewhere; the 17-33 ms is CMS per-formula preprocessing, not a fixed per-call cost] [CORRECTED after the final REVIEW_003b (b707d11; 4754d01 was a draft): modest saving in 3 strata, not 5 (shorten g=8/16, mixed g=16 at 1e3-1e4); large effects carried by subsets of instances except shorten g=16 1e4-1e5; break-even depends on whether the probe is charged an interpreter start]",
     "guard_suffices": "NOT MET (1.257 mean, 1.05 median vs oracle); room ~0.5 ms/instance [REVISED: guard branches never fired (0/2080 reached them); no evidence for or against guards]",
     "composition": "subsumption repair (probe) + elimination repair (CMS) compose: Psx 0 conflicts on mixed"
    },
