@@ -1,0 +1,1 @@
+Review F014 proof and scope, orbit refinements, conditional variance and Fano intervention interpretation. Independently reconstruct counts (check joint partitions and complement pair indexing); replay .venv/bin/python -BWerror -m experiments.f014 in scratch, compare results/F014/run.json. Verify AX17 opening receipts. No changes to data.
