@@ -1,6 +1,6 @@
 # AX13 · Fresh graph draws improved training fit but did not rescue it
 
-Exploratory numeric result, pending independent review. [Frozen protocol](../preregistrations/AX13_dose.md) · [runner](../../experiments/ax13_dose.py) · [raw data](../../results/AX13_dose/run.json) · [log](../../results/AX13_dose/run.log) · [review packet](../reviews/PACKET_AX13_dose.md).
+Exploratory numeric result, [independently replayed](../reviews/REVIEW_AX13_dose.md). The original CPU disparity did not reproduce; no speed claim. Correction to the registration: seed 222 was new to this dose comparison, but its initialization had already been used in H3E2_orbit. [Frozen protocol](../preregistrations/AX13_dose.md) · [runner](../../experiments/ax13_dose.py) · [raw data](../../results/AX13_dose/run.json) · [log](../../results/AX13_dose/run.log) · [review packet](../reviews/PACKET_AX13_dose.md).
 
 | Seed | Second half | Whole graphs correct / 2,416 | Unique training rows / 2,416 | Update CPU s |
 |---|---|---:|---:|---:|
@@ -9,7 +9,7 @@ Exploratory numeric result, pending independent review. [Frozen protocol](../pre
 | 222 | repeat | 496 (20.53%) | 2414 (99.917%) | 23.21 |
 | 222 | fresh | 583 (24.13%) | 2416 (100.000%) | 13.08 |
 
-- **P1 (.75) miss.** Fresh gained 27.57 percentage points on development seed 221 but only 3.60 on new seed 222. Both needed ≥20.
+- **P1 (.75) miss.** Fresh gained 27.57 percentage points on development seed 221 but only 3.60 on previously used seed 222. Both needed ≥20.
 - **P2 (.55) miss.** Repeat stayed below 70% on both seeds, but neither fresh run reached 70%.
 - **P3 (.75) hit.** Each arm covered ≥99% on both seeds. Only seed 222 repeat missed any rows.
 
