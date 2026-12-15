@@ -16,11 +16,15 @@ independently. All 2,080 instances are UNSAT. Ps and Pe are sound under my own b
 adversarial cases. Every number in `summary.json` replays bit-for-bit, and my own code reproduces the headline
 numbers.
 
+The D5 mechanism (CMS repairs split groups by variable elimination) is confirmed by my elimination-off runs, which
+have negative controls.
+
 The caveats concern interpretation:
-- the "fixed per-call cost" explanation is mis-described;
-- the representational/fixed-cost boundary depends on the threshold chosen;
-- "CMS repairs split with 0 conflicts on every hard split instance" is false as worded;
-- the D5 mechanism is only partly shown (see attack point 5);
+- CMS's "fixed per-call cost" is mostly preprocessing, not process start;
+- "no break-even" depends on the probe not being charged an interpreter start;
+- the five-stratum representational boundary is a ratio-of-means effect carried by a subset of instances, and three
+  more strata show a modest saving;
+- "0 conflicts on every hard split instance" is false as worded;
 - several numbers come from uncommitted post hoc code;
 - some prose overstates.
 
@@ -203,10 +207,9 @@ instance. It is not a claim that matters.
 
 ## Attack points
 
-### 1. The fixed-cost confound. PARTIAL: the direction of the claim is right, but the mechanism is mis-described and the boundary depends on the threshold
+### 1. The fixed-cost confound. PARTIAL: the direction is right, the cost is mislabelled, and the five-stratum boundary is a property of ratios of means
 
-**(i) The "fixed per-call cost" is not process start and parse.** I ran CMS on trivial files, 20 runs each, with my
-own runner (`cms_floor.out`):
+**(i) What the "fixed cost" is.** I ran CMS on trivial files, 20 runs each, with my own runner (`cms_floor.out`):
 
 | run | median CPU |
 |---|---|
@@ -216,64 +219,88 @@ own runner (`cms_floor.out`):
 | regenerated intact V = 60 Tseitin (240 clauses, 0 conflicts), X1f | 0.0171 s |
 | the same, X1 | 0.0170 s |
 
-- Process start plus parse is therefore about 2.5 ms.
-- Almost all of the 17–33 ms "floor" is CMS's default preprocessing pipeline running on the actual formula. That is
-  instance-dependent work, not a per-call constant.
-- The report attributes the cost to "process start, parse, preprocessing pipeline", and the ledger calls it "CMS's
-  33 ms fixed per-call cost". "Fixed per-call" is the wrong label: the cost is CMS's preprocessing work on these
-  formulas.
-- Separately, today's rerun gives 17 ms where the run recorded 33 ms (median for V = 60 at 0 conflicts: 0.034 s).
-  Absolute CPU on this machine varies about 2× between sessions, plausibly from Apple performance and efficiency
-  cores. Ratios taken within a session are the safer comparison.
+- Process start plus parse is therefore about 2.5 ms, or 10–15% of the floor.
+- About 85–90% of the floor is CMS's default preprocessing pipeline running on the formula.
+- On this grid it is nearly constant: in the recorded data, the median CPU at 0 conflicts is 0.0319 s at V = 40 and
+  0.0343 s at V = 60 (`extra2.out`). So "near-constant per call on this grid" is fair.
+- But it is preprocessing work, not exec, and it would grow with formula size. The ledger's "33 ms fixed per-call
+  cost" should say "about 30 ms of CMS preprocessing per call (about 2.5 ms of it process start and parse)".
+- **Between-session variation.** In this session, absolute CPU is about 1.7–2× below the recorded run. CMS takes
+  17 ms here against a recorded 28–33 ms on the same instances, and Pseg takes 1.2 ms against a recorded 2.2 ms
+  (`cms_control.out`, `cms_handover.out`).
+- Within-session ratios are stable: Pseg/CMS-floor is about 0.07 in both sessions. I do not know the cause of the
+  shift. Performance/efficiency-core scheduling is only a guess.
 
-**(ii) Measurement asymmetry.**
-- The probe is timed in-process (`process_time_ns`), with no interpreter start.
-- `python -I -c pass` costs 0.0109 s of CPU, and importing the probe modules brings it to 0.0186 s.
-- A fully symmetric accounting (both run as fresh processes) would add about 11–19 ms to Pseg. That is still below
-  CMS's per-instance cost, but it moves the 0-conflict strata from about 0.06× to about 0.4–0.6×.
-- The report's Limitations section says the comparison is "unfair in both directions". That is fair, but the size of
-  the effect is not given.
+**(ii) Accounting convention (the asymmetry).** The probe is timed in-process (`process_time_ns`), with no
+interpreter start; CMS is charged its exec. Measured in this session:
+- `python -I -c pass` costs 0.0109 s of CPU;
+- importing the probe modules brings it to 0.0186 s;
+- Pseg costs 0.0012 s;
+- CMS on a 0-conflict V = 60 file costs 0.017 s.
 
-**(iii) My own separation: a same-solver handover ratio, in which the fixed cost cancels.** Each record has
-`probes.Pse.cms_x`. That is the same CMS binary with the same X1f flags, run on the Pse-recovered XORs (as native x
-lines) plus the residual. Its CPU divided by X1f's CPU on the original file isolates what handing over the
-representation saves inside CMS. Process start, parse and pipeline are common to both runs.
+Under two consistent conventions:
 
-| stratum | CMSx/X1f | mean saving | Pseg/(best − CMSx) | X1f median conflicts | report's class |
+| convention | Pseg/CMS in the 0-conflict strata | effect |
+|---|---|---|
+| both in-process (subtract CMS's ~2.5 ms exec and parse) | about 0.08 | the report's ratios barely move |
+| both as fresh processes | (1.2 + 11–19 ms) / 17 ms ≈ 0.7–1.2 | about parity |
+
+The report's "break-even: none; the refuting guard is cheapest in every bin including h < 1e2" therefore holds only
+under the preregistered in-process accounting for the probe. Under symmetric process accounting, the 0-conflict
+strata are about break-even. The representational strata are unaffected: CMS needs 0.1–0.6 s there.
+
+**(iii) My own separation: a same-solver handover ratio, in which the fixed cost cancels.**
+- `probes.Pse.cms_x` is the same CMS binary with the same X1f flags, run on the Pse-recovered XORs (as native x lines)
+  plus the residual.
+- I divide its CPU by X1f's CPU on the original file. Process start, parse and pipeline are common to both runs.
+- The CIs are stratified bootstraps by (ρ, V) cell, 2,000 resamples (`extra3.out`). The instance-level fractions are
+  in `extra4.out`.
+
+| stratum | n | CMSx/X1f, ratio of means [95% CI] | median per-instance ratio | share of instances where handover saves more than Pseg costs | report's class |
 |---|---|---|---|---|---|
-| all split, all g = 0, shorten g ≤ 2, mixed g ≤ 4 | 0.97–1.22 | −7 to +1 ms | > 1, as many as 29 | 0 | engineering ✔ |
-| shorten g = 4, 1e4–1e5 | 0.91 | 3.6 ms | 0.40 | 24 | engineering |
-| shorten g = 4, ≥ 1e5 | **0.71** | 15.8 ms | 0.15 | 16 | engineering ("0 conflicts") ✘ |
-| shorten g = 8, 1e3–1e4 | **0.82** | 8.1 ms | 0.21 | 1,287 | not classified ✘ |
-| shorten g = 16, 1e3–1e4 | **0.76** | 11.0 ms | 0.19 | 2,280 | not classified ✘ |
-| mixed g = 8, 1e4–1e5 | **0.85** | 6.3 ms | 0.30 | 48 | not classified |
-| mixed g = 16, 1e3–1e4 | **0.83** | 8.1 ms | 0.23 | 1,578 | not classified ✘ |
-| shorten g = 8, 1e4–1e5 | **0.20** | 148 ms | 0.018 | 2,368 | representational ✔ |
-| shorten g = 8, ≥ 1e5 | **0.25** | 124 ms | 0.025 | 2,067 | representational ✔ |
-| shorten g = 16, 1e4–1e5 | **0.09** | 395 ms | 0.008 | 29,874 | representational ✔ |
-| mixed g = 16, 1e4–1e5 | **0.22** | 124 ms | 0.022 | 2,838 | representational ✔ |
-| mixed g = 16, ≥ 1e5 | **0.07** | 219 ms | 0.012 | 11,125 | representational ✔ |
+| split g = 16, 1e4–1e5 (negative control) | 47 | 0.997 [0.981, 1.013] | 0.99 | 0.09 (noise level) | engineering ✔ |
+| intact g = 0, 1e4–1e5 | 51 | 0.993 [0.975, 1.010] | 1.00 | – | engineering ✔ |
+| shorten g = 2, 1e4–1e5 | 43 | 1.039 [1.001, 1.074] | 1.08 | – | engineering ✔ |
+| mixed g = 4, 1e4–1e5 | 49 | 1.089 [1.060, 1.114] | 1.11 | – | engineering ✔ |
+| shorten g = 4, 1e4–1e5 | 46 | 0.914 [0.78, 1.06] | 1.09 | – | engineering ✔ (CI includes 1; tail-driven) |
+| shorten g = 4, ≥ 1e5 | 22 | 0.705 [0.42, 1.10] | 1.09 | – | engineering ✔ (CI includes 1; tail-driven) |
+| mixed g = 8, 1e4–1e5 | 52 | 0.845 [0.69, 1.02] | 1.04 | – | not classified (CI includes 1) |
+| shorten g = 8, 1e3–1e4 | 65 | **0.823 [0.75, 0.90]** | 1.00 | 0.42 | not classified ✘ |
+| mixed g = 16, 1e3–1e4 | 54 | **0.830 [0.74, 0.92]** | 0.98 | 0.44 | not classified ✘ |
+| shorten g = 16, 1e3–1e4 | 41 | **0.742 [0.67, 0.82]** | 0.86 | 0.85 | not classified ✘ |
+| shorten g = 8, 1e4–1e5 | 38 | **0.197 [0.10, 0.49]** | 0.85 | 0.58 | representational ✔ |
+| shorten g = 8, ≥ 1e5 | 15 | 0.25 (point estimate only) | – | 0.53 | representational ✔ |
+| mixed g = 16, 1e4–1e5 | 42 | **0.222 [0.14, 0.46]** | 0.81 | 0.60 | representational ✔ |
+| mixed g = 16, ≥ 1e5 | 14 | **0.074 [0.03, 0.56]** | 0.45 | 0.79 | representational ✔ |
+| shorten g = 16, 1e4–1e5 | 42 | **0.090 [0.07, 0.12]** | 0.14 | 0.95 | representational ✔ |
 
-**Floor sensitivity.** I ran the report's subtraction at 0.025, 0.033 and 0.045 s, clipped at 1e-4.
-- The five representational strata are robust: 0.008–0.026 at every floor.
-- The 0-conflict strata swing from about 0.2 to more than 20 as the floor rises. The diagnostic is uninformative
-  there, which is the report's point.
-- The intermediate strata above stay at 0.10–0.43 at every floor.
+**Floor sensitivity of the report's diagnostic.** I reran it at 0.025, 0.033 and 0.045 s, clipped at 1e-4.
+- In the five strata it is robust: 0.008–0.026 at every floor.
+- In the 0-conflict strata it swings from about 0.2 to more than 20. That is the report's point: the diagnostic is
+  uninformative there.
+- The three intermediate strata whose CI excludes 1 give 0.10–0.36 at every floor.
 
 **My conclusion on attack point 1.**
-- The report's five strata are exactly those where handing over the XORs makes CMS 4–14× cheaper. The finding that
-  "elsewhere the advantage is not representational" holds where X1 already needs 0 conflicts (handover ratio about
-  1.0).
-- "Limited to shorten g ≥ 8 and mixed g = 16 at h ≥ 1e4" is a threshold choice. A further 5–6 strata show a smaller
-  but real representational saving: 15–30% inside CMS, 4–16 ms, which exceeds Pseg's 2 ms cost.
-- The report's diagnostic sentence groups everything else under "strata where CMS already needs 0 conflicts (split,
-  shorten g ≤ 4)". That is wrong for shorten g = 4 at ≥ 1e5 (X1f median 16, handover ratio 0.71) and silent on
-  shorten g = 8/16 and mixed g = 16 at 1e3–1e4, where X1f needs 1,300–2,300 median conflicts.
-- I cannot reproduce its range "0.10–0.91". For split plus shorten g ≤ 4 at 0.025 s I get 0.096–0.596; the 0.91
-  probably includes mixed g = 2 at ≥ 1e5 (0.893).
-- A more accurate statement: "a large representational advantage (4–14× inside CMS) in shorten g ≥ 8 and mixed
-  g = 16 at h ≥ 1e4; a modest one (1.2–1.4×) at shorten g ≥ 4 or mixed g ≥ 8 in some neighbouring bins; none where
-  X1 needs 0 conflicts".
+1. Where X1 already needs 0 conflicts, the handover ratio is 1.00 ± 0.02 to 1.09. The CPU advantage there is not
+   representational. **The report is right.**
+2. **Shorten g = 16 at 1e4–1e5 is uniformly representational:** median per-instance ratio 0.14, and 95% of instances
+   save more than Pseg costs.
+3. **The other four "representational" strata are heterogeneous.** The ratios of means are 0.07–0.25, but the
+   per-instance medians are 0.45–0.85. Only 53–79% of instances save more than Pseg costs. The large mean effect
+   comes from a subset of instances on which CMS loses its XOR reasoning.
+4. **Three strata outside the report's list have a modest but statistically clear saving:** shorten g = 8 and g = 16
+   at 1e3–1e4, and mixed g = 16 at 1e3–1e4. Their CIs exclude 1, at 0.67–0.92, and 42–85% of instances save more than
+   Pseg costs.
+   - Shorten g = 4 and mixed g = 8 are not supported: their CIs include 1 and the effect is tail-driven.
+5. **Better wording:** "The representational advantage grows with g and h. It is uniform at shorten g = 16,
+   1e4–1e5. Elsewhere at g ≥ 8 it affects a subset of instances: a large saving in ratio of means at h ≥ 1e4, and a
+   modest one at 1e3–1e4. It is absent where X1 needs 0 conflicts." The claim "limited to shorten g ≥ 8 and mixed
+   g = 16 at h ≥ 1e4" holds as a statement about large ratio-of-means effects, but not as a boundary.
+6. **The report's other diagnostic sentence is wrong in two ways.** It reads "0.10–0.91 in strata where CMS already
+   needs 0 conflicts (split, shorten g ≤ 4)":
+   - I cannot reproduce it. For split plus shorten g ≤ 4 at 0.025 s I get 0.096–0.596; the 0.91 probably comes from
+     mixed g = 2 at ≥ 1e5 (0.893).
+   - Shorten g = 4 at ≥ 1e5 does not need 0 conflicts (X1f median 16).
 
 **Is "conflicts only" a clean separation?** Not entirely. CMS's preprocessing (probing, BVE, distillation, XOR
 finding) does work that the conflict counter does not see. For example, the intact V = 60 instance has 0 conflicts
@@ -287,9 +314,13 @@ F itself. Dropping only the exact patterns is correct when duplicates or clauses
 - other-class clauses stay in the residual;
 - duplicates of a dropped pattern are all dropped, and each is implied by the equation.
 
-The exact > 0 rule (A1) is conservative and not needed for soundness. My hand case "class entirely by shorter
-clauses" shows that a 2-variable class can still be promoted without any exact clause of that class, through the
-other class's exact clause, and it is still sound.
+The exact > 0 rule (A1) is conservative and is not needed for soundness.
+
+**Correction to my own row-2 label.** The hand case "class entirely by shorter clauses" does not actually reach
+exact = 0: each class has one exact clause. I added genuine exact = 0 cases (`exact0.out`):
+- `(a), (¬b), (¬a∨b)`: class 0 on (a, b) is covered only by the two units. As A1 requires, it is not promoted. Class 1
+  (one exact clause plus a subsumed pattern) is promoted to a⊕b = 0. The model sets are equal.
+- Two 3-variable variants behave the same way: OK, with no unwarranted promotion.
 
 **Side note.** Clauses with a repeated literal, such as (a ∨ a ∨ b), are excluded from `present`. They therefore
 never act as subsumers. This is conservative, and none occur in E003b.
@@ -353,6 +384,17 @@ it matches its record. I then ran CMS 5.18.1 with variable elimination off (`--v
 In all 8 mixed instances, the Ps residual still contains every split group: 8 of 8 hidden, 16 auxiliary clauses, and
 no equation on their variable sets.
 
+**Negative controls for the varelim test** (`cms_control.out`). These check that `--varelim 0` does not break CMS's
+XOR route in general:
+
+| control | default | `--varelim 0` |
+|---|---|---|
+| (a) intact g = 0 at h ≥ 1e4, X1 on the original CNF (8 instances) | 0 conflicts on 8/8 | 0 on 8/8 (CPU 0.015–0.016 s) |
+| (b) shorten g = 16 at h ≥ 1e4, Pse handover file (x lines + residual, no auxiliary variables), X1f (8 instances) | 0 on 8/8 | 0 on 8/8 |
+
+Turning BVE off leaves CMS's XOR finding and Gauss intact where no auxiliary variable must be eliminated. The blow-up
+is specific to the split groups, so the test discriminates.
+
 **Conclusion: D5 and Q7 PASS on mechanism.**
 - CMS's 0-conflict repair of split groups depends on its bounded variable elimination. With elimination off, the
   same files need thousands to millions of conflicts.
@@ -374,11 +416,16 @@ no equation on their variable sets.
 - **"CryptoMiniSat repairs these by itself, with 0 conflicts on every hard split instance."** False as worded; see
   attack point 5.
 - **"Most of that is CryptoMiniSat's fixed per-call cost (process start, parse, preprocessing pipeline)"**, and the
-  ledger's "33 ms fixed per-call cost". Process start plus parse is about 2.5 ms. The rest is per-instance
-  preprocessing, and its size depends on the machine's state (17 ms today, 33 ms in the run).
+  ledger's "33 ms fixed per-call cost". Process start plus parse is about 2.5 ms. The rest, about 85–90%, is CMS
+  preprocessing. It is near-constant on this grid, but it is not exec. Its absolute size differs between sessions:
+  17 ms today against 33 ms in the run.
 - **"The representational advantage is confined to shorten g ≥ 8 and mixed g = 16 at hardness ≥ 1e4."** These are
-  the large effects, but a modest representational saving also exists in about 5 neighbouring strata (attack
-  point 1).
+  the large effects in ratio of means. But in 4 of those 5 strata the effect is carried by 53–79% of instances
+  (per-instance medians 0.45–0.85). Three more strata (shorten g = 8 and g = 16, and mixed g = 16, all at 1e3–1e4)
+  have a modest saving whose CI excludes 1 (attack point 1).
+- **"No break-even: the refuting guard is cheapest in every bin, including h < 1e2."** This holds only under the
+  preregistered in-process accounting of the probe. If both sides are charged a fresh process, the 0-conflict
+  strata are about break-even (0.7–1.2×).
 - **"…leaves the ratio at 0.10–0.91 in strata where CMS already needs 0 conflicts (split, shorten g ≤ 4)"**: not
   reproducible (I get 0.096–0.596), and shorten g = 4 at ≥ 1e5 does not need 0 conflicts.
 - **"Effects of g are reported within hardness bins" and D3 "within hardness bins ≥ 1e3".** The Q4 Spearman is
@@ -409,24 +456,25 @@ no equation on their variable sets.
 - **"Arms composed offline equal what a real pipeline would cost."** Under-justified, in two ways.
   1. The probe is never charged a process start or interpreter cost, while CMS is: about 11–19 ms against CMS's
      2.5 ms floor.
-  2. The oracle and the guard use timings that vary about 2× between sessions.
+  2. Absolute timings shift about 1.7–2× between sessions. Within-session ratios are stable.
 
-  Neither changes a sign in the representational strata. Both shrink the margins in the 0-conflict strata.
+  Neither changes a sign in the representational strata. Item 1 removes the probe's advantage in the 0-conflict
+  strata under symmetric accounting.
 
 ## Scorecard
 
 | item | verdict |
 |---|---|
 | Row 1: tests | PASS (48 passed) |
-| Row 2: Ps and Pe sound | PASS (my brute force: 0 failures in 4,000 Ps, 8,000 Pe and 8,000 Pse instances plus 22 adversarial hand cases; both planted bugs caught) |
+| Row 2: Ps and Pe sound | PASS (my brute force: 0 failures in 4,000 Ps, 8,000 Pe and 8,000 Pse instances, plus 22 adversarial hand cases and 3 exact = 0 cases; both planted bugs caught) |
 | Row 3: instances UNSAT; hidden groups imply their XOR | PASS (360/360 odd-parity instances UNSAT at small V; 5,040/5,040 local groups; 60 regenerated E003b instances match and are proved UNSAT by local implication) |
 | Row 4: analysis replay | PASS for `summary.json` (byte-identical). PARTIAL for the report: the CIs, the fixed-cost statistics, the diagnostic and the "14/30" come from uncommitted code; I recomputed them, and all but the "0.10–0.91" range agree |
 | Row 5: provenance | PASS (ff5a9dd, clean; A1 precedes the data; no code change since the pilot) |
-| Attack point 1: fixed cost | PARTIAL: direction right; "fixed per-call cost" mis-described; the boundary depends on the threshold |
+| Attack point 1: fixed cost | PARTIAL: direction right (handover ratio 1.00 where X1 needs 0 conflicts); the cost is mislabelled (exec ≈ 2.5 ms, the rest preprocessing); the five-stratum boundary is a ratio-of-means effect carried by a subset of instances, and 3 more strata show a modest saving with CI excluding 1; "no break-even" depends on the in-process accounting |
 | Attack point 2: Ps | PASS |
 | Attack point 3: Pe | PASS |
 | Attack point 4: hardness | PASS with a caveat (X2ref is not independent; the results are insensitive to it) |
-| Attack point 5: Q7 / composition | PASS on mechanism (varelim-off test); PARTIAL on wording ("every hard split instance" is false; Q7's contrast at g ≤ 8 is weak because the X1f flags alone do most of it) |
+| Attack point 5: Q7 / composition | PASS on mechanism (varelim-off test, with negative controls that stay at 0); PARTIAL on wording ("every hard split instance" is false; Q7's contrast at g ≤ 8 is weak because the X1f flags alone do most of it) |
 | Attack point 6: wording | PARTIAL (corrections listed above) |
 | Prediction score 6/9 | PASS |
 
@@ -436,21 +484,31 @@ no equation on their variable sets.
 - **D1:** 0 wrong answers; all certificates valid; Ps and Pe sound.
 - **D2:** numbers exact.
 - **D3:** the Q4 Spearman exact.
-- **D4:** the Pseg cost and the five representational strata are confirmed by an independent same-solver handover
-  ratio, 0.07–0.25.
-- **D5:** composition, with the mechanism now confirmed.
+- **D4:** the Pseg cost, and the five strata with large ratio-of-means representational effects, are confirmed by an
+  independent same-solver handover ratio (0.07–0.25).
+- **D5:** composition. The mechanism is now confirmed by elimination-off runs with negative controls.
 - **D6:** guard and oracle numbers exact.
 
 **Caveats, which should be recorded with the result:**
 
-1. **CMS's "fixed per-call cost" is mostly not fixed.** Process start plus parse is about 2.5 ms of CPU. The 17–33 ms
-   is CMS's default preprocessing on each formula, and its absolute size varies about 2× between sessions on this
-   machine. The probe is also not charged an interpreter start (about 11–19 ms). The direction of the conclusion
-   ("not representational where X1 needs 0 conflicts") holds: the handover ratio there is about 1.0.
-2. **The boundary depends on the threshold.** Large representational advantage (4–14×) is confined to shorten g ≥ 8
-   and mixed g = 16 at h ≥ 1e4. A modest one (1.2–1.4× inside CMS, more than Pseg's cost) also exists at shorten
-   g = 4 (≥ 1e5), shorten g = 8/16 (1e3–1e4), mixed g = 8 (1e4–1e5) and mixed g = 16 (1e3–1e4). The diagnostic's
-   "0.10–0.91 … where CMS already needs 0 conflicts" is not reproducible and misclassifies these strata.
+1. **CMS's per-call cost is mislabelled.** Exec plus parse is about 2.5 ms. About 85–90% of the roughly 30 ms is
+   CMS's default preprocessing.
+   - It is near-constant on this grid, but it would scale with formula size.
+   - Absolute CPU shifts about 1.7–2× between sessions, while within-session ratios are stable.
+   - The probe is not charged an interpreter start (about 11–19 ms). Under symmetric fresh-process accounting, the
+     0-conflict strata are about break-even (0.7–1.2×), so "no break-even difficulty" holds only under the
+     preregistered in-process accounting.
+   - The direction of the conclusion holds. In the 0-conflict strata the advantage is not representational: the
+     same-solver handover ratio there is 1.00 ± 0.02 to 1.09.
+2. **The representational boundary is a ratio-of-means effect, not a clean partition.**
+   - Shorten g = 16 at 1e4–1e5 is uniformly representational: per-instance median 0.14, and 95% of instances save
+     more than Pseg costs.
+   - In the other four listed strata the large mean effect is carried by 53–79% of instances (medians 0.45–0.85).
+   - Three unlisted strata (shorten g = 8 and g = 16, and mixed g = 16, all at 1e3–1e4) have a modest saving of
+     0.74–0.83 with CI excluding 1.
+   - At shorten g = 4 and mixed g = 8 the CIs include 1.
+   - The report's diagnostic sentence ("0.10–0.91 … where CMS already needs 0 conflicts") is not reproducible, and is
+     wrong for shorten g = 4 at ≥ 1e5.
 3. **"0 conflicts on every hard split instance" is false.** At split g = 16, h ≥ 1e4, 7 of 77 instances are non-zero
    (up to 15,029). The medians are 0, and ≥ 1e5 needs at most 64.
 4. **Q4/D3 are pooled across bins and V, not computed "within" bins.** The 1e3–1e4 bin alone gives 0.32
