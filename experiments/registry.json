@@ -787,6 +787,22 @@
    ],
    "gate": "Park on zero strict clean wins",
    "replay": ".venv/bin/python -m scripts.d004_cache > scratch/d004-cache.txt"
+  },
+  {
+   "id": "D005",
+   "hypothesis": "Frozen D004 rewrites transfer to 12-input trees",
+   "preregistration": "research/preregistrations/D005.md",
+   "seeds": "122800..122895 on fixed D004 tables",
+   "predictions": [
+    0.9,
+    0.8,
+    0.35,
+    0.3,
+    0.95,
+    0.95
+   ],
+   "gate": "P3 and P4 for scaling, correctness mandatory",
+   "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d005 > scratch/d005-replay.jsonl"
   }
  ]
 }
