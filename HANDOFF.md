@@ -1,6 +1,10 @@
 # AXIOM handoff — live (2026-12-15)
 
-## Resume here · F013b / AX16
+## Resume here · AX17 / AX18
+
+[F014](research/foundations/H1/F014.md) independently reviewed. Orbit-conditioned residual 1.724 shuffle SD missed ≥2. No causal inference. F015 analytical review requested. AX17 H2 and HRLR dispatched; AX18 predictions frozen and signed before analyst saw new masks. Use results/AX18/forecasts.json unchanged. Deep F010 audit downgrades novelty; independent source check requested. [Provenance](research/foundations/H1/BRIDGE_SOURCES.md) is an earlier snapshot.
+
+## Historical · F013b / AX16
 
 * [H1 index](research/foundations/H1/README.md): F012 signed cycles and F013 transitive actions recover structures modulo symmetry; generalization fails. Use corrected F013b prices, not F013 diagonal. Distinguish physical label alignment from identification. UNITY and MORPH read-only. Formal link is not H3-M evidence. F005–11 prior-art audits indexed. Deep F010 audit and bridge sources dispatched.
 * H2: AX12 has mixed signs, sensitive to intercept exclusion. [AX14](research/experiment_reports/AX14_h2.md) failed equal-probe comparison; replay confirmed. [AX16](research/experiment_reports/AX16.md) replayed: rank accounts for 37.29% of A deficit. Test abstention separately from ranking on fresh mechanisms; no E3. No transfer to neural connections established.

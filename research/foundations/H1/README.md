@@ -78,6 +78,8 @@ of one model, not evidence of unrestricted transfer.
 
 [F013](F013.md) recovers transitive symmetry actions from joint costs, fails without that promise and distinguishes formal workspace composition from empirical H3-M. Use [corrected set costs](../../../results/F013b/run.json), not the original occurrence costs. [Review](../../reviews/REVIEW_F013.md).
 
+[F014](F014.md) and [independent review](../../reviews/REVIEW_F014.md): group symmetry stratifies AX15 overlap in-sample, but cannot determine individual training correctness. The registered two-SD residual forecast failed. AX18 separately tests frozen forecasts on new initializations, not new graphs.
+
 ## Prior art and novelty boundary
 
 Read the source-level audits [F005–8](AUDIT_F005_8.md) and [F009–11](AUDIT_F009_11.md) before stating a contribution. They compare proof ingredients, not just titles. No priority claim. Established algorithms, exponential-axis entropy rates, support antichains and elementary parity constructions are not discoveries here. The narrowest candidates for further scrutiny are F010's common-policy regret argument and F007–8's reduction from outside decisions to price recovery. Distinguish deterministic retirement from a fallible backup, and having to commit to one probe from having to supply a whole policy.
