@@ -1,0 +1,1 @@
+Independently attack F015 analytical claims (ternary partial identification, storage/query lower bound with adversarial ties, repricing witness, information cost, equivalence), no computations required. Flag any overstatement or need to restrict policies. No novelty claim.
