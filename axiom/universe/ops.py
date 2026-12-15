@@ -73,6 +73,11 @@ def state_key(domain: str, state) -> str:
     return domain + ":" + "".join(map(str, canonical(domain, state)))
 
 
+def quarter_of(domain: str, state) -> int:
+    """Independent hash split into quarters (H2-E1 meta-validation reserve: quarter 3)."""
+    return hashlib.sha256(("quarter|" + state_key(domain, state)).encode()).digest()[0] % 4
+
+
 def half_of(domain: str, state) -> str:
     """Deterministic split of states into halves A/B (used to hold out e3 encodings of half-B states)."""
     h = hashlib.sha256(("half|" + state_key(domain, state)).encode()).digest()[0]
@@ -162,6 +167,7 @@ def build_splits(cfg: dict, seed: int) -> dict[str, list[dict]]:
       T_xdom  : D3, length-2 sequences (D3 never trained beyond length 1)
     Distinctness from training is enforced by construction and re-checked by tests (leakage)."""
     rng = random.Random(seed)
+    mv_reserve = bool(cfg.get("h2_metaval"))
     held = {tuple(p) for p in cfg["held_pairs"]}
     seen2 = [s for s in op_sequences(2) if s not in held]
     states = {d: all_states(d) for d in DOMAINS}
@@ -174,6 +180,8 @@ def build_splits(cfg: dict, seed: int) -> dict[str, list[dict]]:
             enc = rng.choice(encs)
             if enc == "e3" and half is None and half_of(domain, st) == "B":
                 enc = rng.choice(["e1", "e2"])  # e3 of half-B states is reserved for T_enc
+            if mv_reserve and enc == "e2" and quarter_of(domain, st) == 3 and half is None:
+                enc = "e1"  # H2-E1: e2 of quarter-3 states is reserved for meta-validation
             out.append(instance(domain, enc, st, rng.choice(seqs), rng))
         return out
 
@@ -196,4 +204,11 @@ def build_splits(cfg: dict, seed: int) -> dict[str, list[dict]]:
     S["T_comp"] = [x for d in ("arr", "bits") for x in draw(d, ["e1", "e2"], sorted(held), n // 2)]
     S["T_len3"] = [x for d in ("arr", "bits") for x in draw(d, ["e1", "e2"], op_sequences(3), n // 2)]
     S["T_xdom"] = draw("graph", ["e1", "e2"], seen2 + sorted(held), n)
+    if mv_reserve:  # e2 encodings of quarter-3 states, seen op sequences; never a test split
+        S["metaval"] = []
+        for d, seqs in (("arr", op_sequences(0) + op_sequences(1) + seen2), ("bits", op_sequences(0) + op_sequences(1) + seen2),
+                        ("graph", op_sequences(0) + op_sequences(1))):
+            pool = [s for s in states[d] if quarter_of(d, s) == 3]
+            for _ in range(cfg["n_val"] // 3):
+                S["metaval"].append(instance(d, "e2", rng.choice(pool), rng.choice(seqs), rng))
     return S
