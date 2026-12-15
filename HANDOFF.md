@@ -2,7 +2,7 @@
 
 ## Resume here · noon EST
 
-1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 65/70 terminal logs at 12:47 EST.
+1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 66/70 terminal logs at 12:51 EST.
    Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.
    Detached watcher PID 35398 writes scratch/h2e1v2_finish.log. It waits until 16:00 EST at most for runs done,
    validates all 70 identities and terminal logs, then runs the original analysis once (180 s limit).
@@ -33,7 +33,9 @@
    unforced clean trees but had zero strict wins across all comparators in either clean regime.
 9. H1 foundations is a separate standing track. Read research/foundations/H1/README.md first.
    F001 and F002 proofs reviewed for their finite models. P3 missed. Post-hoc regrouping repaired
-   all 40 fixed-parse losses through six leaves. F003 next, including unequal prices and reliabilities.
+   all 40 fixed-parse losses through six leaves. F003 independently reviewed. See
+   research/foundations/H1/F003.md for the selector separation and selector.html for the offline demo.
+   F004 next, including unequal prices and reliabilities.
 10. HRLR H3-E2 mechanical preflight reviewed (research/experiment_reports/H3E2_smoke.md).
     Training-only, no performance conclusion. Register validation sizing after capacity is free.
 11. H2 when complete: run .venv/bin/python -m scripts.h2e1v2_audit from repo root after summary.json.

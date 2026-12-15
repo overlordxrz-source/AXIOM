@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is a question worth? · AXIOM F003</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f4;color:#172f30;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1024px;margin:auto;padding:4vw 24px}header,footer,.rank{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #bdc8c1;padding-bottom:16px;font:600 13px monospace;letter-spacing:1.5px}
+h1{font:normal clamp(36px,5vw,60px)/1.06 Georgia,serif;letter-spacing:-1.4px;margin:34px 0 16px}p{max-width:75ch}
+button{background:#fffef9;font:inherit;color:inherit;border:1px solid #a8bbb2;border-radius:8px;padding:8px 13px;cursor:pointer}
+button:hover:not(:disabled){border-color:#17614f;box-shadow:0 0 0 1px #17614f}button:disabled{opacity:.65;cursor:default}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:22px 0}.cards button{padding:16px 10px;display:grid;gap:6px;justify-items:center}
+.cards b{font:36px Georgia}.cards span,small{font-size:13px}.best{background:#125947;color:white;border-color:#125947}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:18px 0;border-block:1px solid #bdc8c1}
+.stats strong{font-size:26px;display:block;font-variant-numeric:tabular-nums}.map{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin:12px 0}
+.map span{text-align:center;border-radius:5px;font:16px/36px monospace}.zero{background:#aad8cb}.one{background:#f2bf86}.gone{color:transparent;background:#e7e8e1}
+h2{font-size:17px;margin:18px 0 0}footer{border-top:1px solid #bdc8c1;padding-top:14px;margin-top:24px;font-size:14px}
+#explain{padding:14px;background:#e5eeea;border-left:3px solid #125947;max-width:none}
+@media(max-width:610px){.cards{grid-template-columns:repeat(2,1fr)}.cards button:first-child{grid-column:1/-1}.cards button{padding:8px;gap:1px}.map{grid-template-columns:repeat(8,1fr)}.stats{gap:4px;font-size:12px}.stats strong{font-size:22px}main{padding:16px}header{font-size:11px}}
+</style>
+<main>
+<header>AXIOM / H1 &nbsp;·&nbsp; F003 <button id="reset">New hidden inputs</button></header>
+<h1>What is a question worth?</h1>
+<p>Five independent fair bits are hidden. If <b>s = 0</b>, the answer is whether <b>a and b differ</b>.
+If <b>s = 1</b>, it is whether <b>c and d differ</b>. Find the answer with as few questions as possible.</p>
+<div class="rank"><h2>Choose a bit to reveal</h2><label><input type="checkbox" id="hint" checked> Show optimal costs</label></div>
+<div id="choices" class="cards"></div>
+<div aria-live="polite">
+<div class="stats"><div>Questions asked<strong id="asked"></strong></div><div>Answer entropy<strong id="entropy"></strong></div><div>Optimal remaining<strong id="remaining"></strong></div></div>
+<p id="explain"></p></div>
+<h2 id="worlds"></h2><div id="map" class="map" aria-hidden="true"></div>
+<small>Each square represents one possible input. Green 0 means equal, orange 1 means different. Gray squares have been ruled out.</small>
+<footer><span id="history"></span><button id="again">Retry same inputs</button></footer>
+<details><summary>How the numbers are calculated</summary>
+<p>For each unread bit, count one question plus the average optimal cost of the two possible replies.
+Stop when every remaining input has the same answer. The highlighted questions minimize this expectation.
+These are exact averages over equally likely completions. Your particular path may be shorter or longer.</p>
+<p>The uncertainty is binary entropy, −p log₂ p − (1−p) log₂ (1−p), where p is the proportion of remaining answers equal to one. At the start every bit gives zero immediate information about the answer. The selector s tells you which future questions matter.</p></details>
+</main>
+<script>
+const el=id=>document.getElementById(id), labels='sabcd', all=Array.from({length:32},(_,i)=>i);
+const bit=(w,i)=>(w>>i)&1;
+const y=w=>bit(w,0)?bit(w,3)^bit(w,4):bit(w,1)^bit(w,2);
+const memo=new Map();
+function solve(ws){
+  const key=ws.join(',');
+  if(memo.has(key))return memo.get(key);
+  const done=ws.every(w=>y(w)===y(ws[0])), costs=[];
+  for(let i=0;i<5;i++){
+    const a=ws.filter(w=>bit(w,i)), b=ws.filter(w=>!bit(w,i));
+    costs.push(done||!a.length||!b.length?Infinity:1+(solve(a).value+solve(b).value)/2);
+  }
+  const result={done,costs,value:done?0:Math.min(...costs)};
+  memo.set(key,result);return result;
+}
+let hidden, seen;
+function render(){
+  const ws=all.filter(w=>seen.every(i=>bit(w,i)===bit(hidden,i)));
+  const {done,costs,value}=solve(ws), p=ws.filter(y).length/ws.length;
+  const entropy=done?0:-p*Math.log2(p)-(1-p)*Math.log2(1-p);
+  const hint=el('hint').checked;
+  el('choices').replaceChildren();
+  costs.forEach((cost,i)=>{
+    const button=document.createElement('button'), known=seen.includes(i);
+    button.disabled=known||done;
+    if(!done&&hint&&cost===value)button.className='best';
+    const caption=known?'revealed':done?'unneeded':hint?cost+' expected':'reveal';
+    button.innerHTML='<span>'+['Selector','Group A','Group A','Group B','Group B'][i]+'</span><b>'+labels[i]+(known?' = '+bit(hidden,i):'')+'</b><span>'+caption+'</span>';
+    button.onclick=()=>{seen.push(i);render()}; el('choices').append(button);
+  });
+  el('asked').textContent=seen.length;
+  el('entropy').textContent=entropy.toFixed(2)+' bits';
+  el('remaining').textContent=hint||done?value:'?';
+  el('explain').textContent=done?'Answer '+y(ws[0])+'. All remaining inputs agree. You can stop.':
+    !seen.length?'Every first question leaves one bit of answer uncertainty. Which question makes the next move easier?':
+    seen.length===1&&seen[0]===0?'Answer uncertainty stayed at one bit. You now know exactly which two inputs matter.':
+    hint?'Green shows a cheapest next choice. The number includes the question itself and optimal play afterward.':'Choose another question until every remaining square agrees.';
+  el('worlds').textContent=ws.length+' of 32 possible inputs remain';
+  el('map').innerHTML=all.map(w=>'<span class="'+(!ws.includes(w)?'gone':y(w)?'one':'zero')+'">'+y(w)+'</span>').join('');
+  el('history').textContent=seen.length?seen.map(i=>labels[i]+' = '+bit(hidden,i)).join(' → '):'No bits revealed';
+}
+function start(fresh){if(fresh)hidden=Math.floor(Math.random()*32);seen=[];render()}
+el('again').onclick=()=>start(false);el('reset').onclick=()=>start(true);el('hint').onchange=render;start(true);
+</script></html>

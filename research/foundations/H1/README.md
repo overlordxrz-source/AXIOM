@@ -11,6 +11,11 @@ access and aggregation rule. Make it predict a decision in another domain. Charg
 for the correspondence. The broad conjecture is open. The earlier unrestricted H1-S remains
 rejected as stated.
 
+**Try the [five-bit demonstration](selector.html)** or read [F003](F003.md). Every first
+question has zero immediate information about the answer. Only one is optimal. All four
+forecasts held and the [independent agent review](../../reviews/REVIEW_F003.md) checked
+the proofs and both enumeration rows. This is a restriction on low-order summaries.
+
 ## Findings as of 2026-12-15
 
 | Question | Answer so far | Evidence |
@@ -29,13 +34,12 @@ computations, without formal proof-assistant verification. No priority or unrest
 
 ## Next mathematical target
 
-F003 should test whether a compact, transferable state description can predict optimal actions
+F004 should test whether a compact, transferable state description can predict optimal actions
 without an exhaustive value table. On a fresh distribution of networks with unequal edge reliabilities
-and prices, compare the best regrouped policy with the full adaptive optimum. First test a counterexample
-where two states have equal truth probability and equal optimal cost but require different next actions.
+and prices, compare the best regrouped policy with the full adaptive optimum. F003 already separates equal truth probability and equal cost from equality of the best first query.
 Seek a sufficient statistic for one restricted class, with an explicit cost for computing it. Test
 a non-series-parallel graph as a boundary control. Separate known depth-first results from new claims.
-This is a plan, with no F003 data yet.
+This is a plan, with no F004 data yet.
 
 ## Interaction with other tracks
 
