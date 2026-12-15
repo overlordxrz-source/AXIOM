@@ -1,6 +1,25 @@
 # AXIOM handoff — live (2026-12-15)
 
-## Resume here · noon EST
+## Resume here · after 17:18 EST
+
+Read [H1](research/foundations/H1/README.md), [H2](research/experiment_reports/H2E1v2.md),
+[HRLR](research/experiment_reports/H3E2_size.md) and [independent review](research/reviews/REVIEW_resume.md).
+Evidence commit d62cb22. No active H2 or HRLR workers at resumption; no new training launched.
+Do not restart earlier jobs or overwrite their results.
+
+1. H1 F003b and F004 reviewed. F005 proves the exact constant-index criterion
+   in F004's model. Next derive the AND-chain case, then test whether disjoint
+   parallel chains admit a compositional index. Kill a proposed rule at its
+   first exact counterexample. Register computations before running. No universal conclusion.
+2. HRLR sizing passed. Design review next, not training. Audit split overlap
+   before registering the scale × detachment comparison; no test tuning.
+3. H2-E1 v2 completed 70/70. Run `.venv/bin/python -m scripts.h2e1v2_audit`
+   for read-only replay. R inconclusive, M reversed under R2 only. Match
+   selection timing in H2-E2 design. Review erratum: use masked T_comp.
+4. D005 stays parked (no strict all-comparator wins). Reopen only for a
+   different workload with a strong cache comparator. Two-job limit remains.
+
+## Historical state · noon EST (superseded)
 
 1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 66/70 terminal logs at 12:51 EST.
    Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.

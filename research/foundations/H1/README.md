@@ -32,14 +32,24 @@ Independent agent reviews cover [F001](../../reviews/REVIEW_F001.md), [F002](../
 and [regrouping](../../reviews/REVIEW_F002_regroup.md). These are finite proofs and exhaustive small
 computations, without formal proof-assistant verification. No priority or unrestricted universality claim.
 
-## Next mathematical target
+## Discovery and interruption
 
-F004 should test whether a compact, transferable state description can predict optimal actions
-without an exhaustive value table. On a fresh distribution of networks with unequal edge reliabilities
-and prices, compare the best regrouped policy with the full adaptive optimum. F003 already separates equal truth probability and equal cost from equality of the best first query.
-Seek a sufficient statistic for one restricted class, with an explicit cost for computing it. Test
-a non-series-parallel graph as a boundary control. Separate known depth-first results from new claims.
-This is a plan, with no F004 data yet.
+[F003b](F003b.md) gives the exact deterministic discovery cost in the selector
+oracle model ([review](../../reviews/REVIEW_F003b.md)). Oracle calls are
+not the bit probes used to execute a known task.
+
+[F004](F004.md) and its [interactive example](backup.html) show why matching
+standalone probability, cost and order is insufficient. The threshold for testing
+an independent backup first depends on the option to interrupt. [Review](../../reviews/REVIEW_F004.md).
+
+[F005](F005.md) characterizes when that threshold reduces to a single price
+per success across all backup reliabilities. It works for independent OR,
+but already fails for a three-edge series/parallel network.
+[Independent agent review](../../reviews/REVIEW_resume.md).
+
+Next: can the criterion be decided efficiently from network structure, without
+enumerating prefixes? Start with series chains, then parallel compositions.
+Distinguish deciding that a constant exists from finding it and executing a policy.
 
 ## Interaction with other tracks
 

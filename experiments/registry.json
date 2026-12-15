@@ -875,6 +875,9 @@
   },
   {
    "id": "F003b",
+   "status": "Independently reviewed in the finite oracle model",
+   "report": "research/foundations/H1/F003b.md",
+   "review": "research/reviews/REVIEW_F003b.md",
    "hypothesis": "Exact deterministic marginal discovery depth",
    "preregistration": "research/preregistrations/F003b.md",
    "seeds": "complete families k=2,3 and tasks k=2..5",
@@ -888,6 +891,9 @@
   },
   {
    "id": "H3E2-size",
+   "status": "Reviewed, all gates pass for design review only; validation overlaps training",
+   "report": "research/experiment_reports/H3E2_size.md",
+   "review": "research/reviews/REVIEW_resume.md",
    "hypothesis": "Fixed-scale H workspace validation sizing with TP off",
    "preregistration": "research/preregistrations/H3E2_size.md",
    "seeds": "212 on data seed 0",
@@ -901,6 +907,9 @@
   },
   {
    "id": "F004",
+   "status": "Independently reviewed, five forecasts hit",
+   "report": "research/foundations/H1/F004.md",
+   "review": "research/reviews/REVIEW_F004.md",
    "hypothesis": "Context sensitivity of optimal network evaluation",
    "preregistration": "research/preregistrations/F004.md",
    "seeds": "complete 1296 weighted tasks",
@@ -913,6 +922,16 @@
    ],
    "gate": "stop on mismatch",
    "replay": ".venv/bin/python -m experiments.f004 > scratch/f004-replay.jsonl"
+  },
+  {
+   "id": "H2E1v2",
+   "status": "Retrospective index entry; reviewed R inconclusive, M reversed under R2",
+   "hypothesis": "Fixed utility-based regrowth and consolidation",
+   "preregistration": "research/preregistrations/H2E1.md",
+   "report": "research/experiment_reports/H2E1v2.md",
+   "review": "research/reviews/REVIEW_resume.md",
+   "seeds": "1..10 paired across seven arms",
+   "replay": ".venv/bin/python -m scripts.h2e1v2_audit"
   }
  ]
 }
