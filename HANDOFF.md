@@ -1,6 +1,13 @@
 # AXIOM handoff — live (2026-12-15)
 
-## Resume here · after F011
+## Resume here · F013b / AX16
+
+* [H1 index](research/foundations/H1/README.md): F012 signed cycles and F013 transitive actions recover structures modulo symmetry; generalization fails. Use corrected F013b prices, not F013 diagonal. Distinguish physical label alignment from identification. UNITY and MORPH read-only. Formal link is not H3-M evidence. F005–11 prior-art audits indexed. Deep F010 audit and bridge sources dispatched.
+* H2: AX12 has mixed signs, sensitive to intercept exclusion. AX14 contextual estimator failed equal-probe comparison. AX16 separates ranking from abstention. Both pending review; no E3. No transfer to neural connections established.
+* HRLR: AX12 no rescue removing bit gradients. AX13 dose rescue missed, replay pending. [AX15](research/experiment_reports/AX15.md) and [review](research/reviews/REVIEW_AX15.md): cross-seed correct-set overlap exceeds within-cell expectation; operation-gap forecast missed. Next isolate graph complement, rendering and output density on training rows before any architectural inference. No new factorial.
+* [Signed workflow](research/stamps/README.md): commit, sign protocol digest with both authorities and verify BEFORE outcomes. Include receipt hash; sign closing manifest. Preserve misses. See transition audit below. Two heavy slots max.
+
+## Historical · after F011
 
 See [continuity audit](research/TRANSITION_f15d7f3.md) and [H1 review](research/reviews/REVIEW_F010.md). F010–11 reviewed in restricted models. Both failed numerical forecasts retained. Do not generalize insertion equality or assume singleton challenges identify proof supports. Next: bounded joint obligations, then discovery costs. The Documents AXIOM link points into Claude scratch; verified git bundles beside it preserve committed history.
 
