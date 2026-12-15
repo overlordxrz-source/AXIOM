@@ -872,6 +872,19 @@
    ],
    "gate": "stop on failed control or mismatch",
    "replay": ".venv/bin/python -m experiments.f003 > scratch/f003-replay.jsonl"
+  },
+  {
+   "id": "F003b",
+   "hypothesis": "Exact deterministic marginal discovery depth",
+   "preregistration": "research/preregistrations/F003b.md",
+   "seeds": "complete families k=2,3 and tasks k=2..5",
+   "predictions": [
+    0.98,
+    0.98,
+    0.95
+   ],
+   "gate": "stop on mismatch",
+   "replay": ".venv/bin/python -m experiments.f003b > scratch/f003b-replay.jsonl"
   }
  ]
 }
