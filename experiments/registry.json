@@ -770,6 +770,17 @@
    ],
    "gate": "Exact oracle plus P5 scaling gate",
    "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d004 > scratch/d004-replay.jsonl"
+  },
+  {
+   "id": "D004-cache",
+   "hypothesis": "Post-hoc projection-aware cache stress test",
+   "preregistration": "research/preregistrations/D004_cache.md",
+   "seeds": "11400..11447 same data",
+   "predictions": [
+    0.95
+   ],
+   "gate": "Park on zero strict clean wins",
+   "replay": ".venv/bin/python -m scripts.d004_cache > scratch/d004-cache.txt"
   }
  ]
 }
