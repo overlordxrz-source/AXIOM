@@ -91,6 +91,44 @@ def main(cfgp):
                 r[f"swap_{split}"] = {"follows_partner": float(full_ok(pred, tgt).float().mean()),
                                       "follows_original": float(full_ok(pred, d["ans"])[~same_state].float().mean()),
                                       "no_swap_acc": float(full_ok(answer_match(model, d, model.encode(d["st"], d["st"] == PAD)), d["ans"]).float().mean())}
+            # A3 causal check 1, chain repair on 2-op items: (a) the latent after op 1 decodes to the right intermediate
+            # state; (b) the answer when op 2 acts on the transition's own latent; (c) the answer when op 2 acts on the
+            # ENCODER's latent of the true intermediate state (re-encoded in the item's own encoding).
+            for split in ("T_xdom", "T_comp"):
+                items = [x for x in raw[split] if len(x["ops"]) == 2 and x["tp_enc"] == x["enc"]]
+                if not items:
+                    continue
+                dd = H3.tensorize(items)
+                W0 = model.encode(dd["st"], dd["st"] == PAD)
+                W1 = model.step(W0, dd["ops"][:, 0])
+                mid = []
+                for x in items:
+                    dom = x["domain"]
+                    a1 = list(U.canonical(dom, U.apply_ops(dom, LOOK[x["state"]], x["ops"][:1])))
+                    mid.append(a1 + [-100] * (M.N_OUT - len(a1)))
+                mid = torch.tensor(mid)
+                Wenc = model.encode(dd["tp"], dd["tp"] == PAD)  # tokens_after_first: same encoding, true state
+                r[f"chain_{split}"] = {
+                    "n": len(items),
+                    "step1_latent_decodes_intermediate": float(full_ok(model.decode(W1).argmax(-1), mid).float().mean()),
+                    "encoder_latent_decodes_intermediate": float(full_ok(model.decode(Wenc).argmax(-1), mid).float().mean()),
+                    "answer_via_transition_chain": float(full_ok(model.decode(model.step(W1, dd["ops"][:, 1])).argmax(-1), dd["ans"]).float().mean()),
+                    "answer_via_reencoded_intermediate": float(full_ok(model.decode(model.step(Wenc, dd["ops"][:, 1])).argmax(-1), dd["ans"]).float().mean()),
+                    "latent_gap": float(((model.flat(W1) - model.flat(Wenc)).pow(2).mean() / model.flat(Wenc).var(0).mean()))}
+            # A3 causal check 2, op swap on 1-op T_iid items: give the op token o' instead of o; does the output follow o'?
+            items = [x for x in raw["T_iid"] if len(x["ops"]) == 1]
+            dd = H3.tensorize(items)
+            W0 = model.encode(dd["st"], dd["st"] == PAD)
+            ops_l = list(U.OPS)
+            sw = torch.tensor([(int(o) + 1) % 4 for o in dd["ops"][:, 0]])
+            tg = []
+            for x, o2 in zip(items, sw.tolist()):
+                dom = x["domain"]
+                a2 = list(U.canonical(dom, U.apply_op(dom, LOOK[x["state"]], ops_l[o2])))
+                tg.append(a2 + [-100] * (M.N_OUT - len(a2)))
+            pred = model.decode(model.step(W0, sw)).argmax(-1)
+            r["op_swap"] = {"follows_swapped_op": float(full_ok(pred, torch.tensor(tg)).float().mean()),
+                            "follows_original_op": float(full_ok(pred, dd["ans"]).float().mean())}
             d = D["T_iid"]
             W = model.encode(d["st"], d["st"] == PAD)
             flat = model.flat(W)
