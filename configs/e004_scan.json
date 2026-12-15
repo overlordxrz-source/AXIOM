@@ -1,0 +1,51 @@
+{
+ "namespace": "E004_scan",
+ "note": "Gate 3 size scan after gate-2 FAIL at V=40: where do CDCL routes start refusing (10 s cap)? Not confirmatory.",
+ "families": [
+  {
+   "name": "F1-shorten-g4-r0.4",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F1-split-g16-r0.05",
+   "kind": "hidden",
+   "parity": "odd",
+   "mode": "split",
+   "g": 16,
+   "rho": 0.05
+  },
+  {
+   "name": "F2-shorten-g4-r0.4",
+   "kind": "hidden",
+   "parity": "even",
+   "mode": "shorten",
+   "g": 4,
+   "rho": 0.4
+  },
+  {
+   "name": "F3-odd-g2",
+   "kind": "corrupt",
+   "parity": "odd",
+   "g": 2
+  },
+  {
+   "name": "F4-r4.26",
+   "kind": "random",
+   "ratio": 4.26
+  }
+ ],
+ "sizes": {
+  "scan": [
+   60,
+   80,
+   120,
+   160
+  ]
+ },
+ "per_cell": 3,
+ "maxtime": 10
+}

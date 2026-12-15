@@ -1,0 +1,14 @@
+instances: 135
+truth by family group: {'F1': {'UNSAT': 54}, 'F2': {'SAT': 54}, 'F3': {'SAT': 24}, 'F4': {'SAT': 2, 'UNSAT': 1}}
+(c) truth problems: 0
+(a) routes:
+  pse   answers 54/135  statuses {'UNSAT': 54, 'REFUSE': 81}  median cpu 0.0013s  PASS  by family {'F1': {'ans': 54}, 'F2': {'ref': 54}, 'F3': {'ref': 24}, 'F4': {'ref': 3}}
+  psex  answers 135/135  statuses {'UNSAT': 55, 'SAT': 80}  median cpu 0.0065s  FAIL  by family {'F1': {'ans': 54}, 'F2': {'ans': 54}, 'F3': {'ans': 24}, 'F4': {'ans': 3}}
+  e0g   answers 18/135  statuses {'UNSAT': 18, 'REFUSE': 117}  median cpu 0.0005s  PASS  by family {'F1': {'ans': 18, 'ref': 36}, 'F2': {'ref': 54}, 'F3': {'ref': 24}, 'F4': {'ref': 3}}
+  cms   answers 135/135  statuses {'UNSAT': 55, 'SAT': 80}  median cpu 0.0106s  FAIL  by family {'F1': {'ans': 54}, 'F2': {'ans': 54}, 'F3': {'ans': 24}, 'F4': {'ans': 3}}
+  kis   answers 135/135  statuses {'UNSAT': 55, 'SAT': 80}  median cpu 0.0031s  FAIL  by family {'F1': {'ans': 54}, 'F2': {'ans': 54}, 'F3': {'ans': 24}, 'F4': {'ans': 3}}
+(b) guard branches (fraction taking the first branch):
+  B1 coverage>=thr: 0.978  FAIL
+  B2 xor_shape>=0.2: 0.978  FAIL
+  B3 inner (B1 within XOR-shaped): 1.000  FAIL
+GATE 2: FAIL
