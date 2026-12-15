@@ -8,8 +8,8 @@ import resource
 
 from experiments.f002 import connected, formula, trees
 
-BLOCK = [(0,1,0),(1,2,1),(1,2,2)]
-NETWORK = BLOCK+[(0,2,3)]
+BLOCK = [(0,2,0),(2,1,1),(2,1,2)]
+NETWORK = BLOCK+[(0,1,3)]
 
 
 def decision(edges, probs, costs):
@@ -63,7 +63,7 @@ def profiles(probs,costs):
 
 
 def boundary(n):
-    edges = [(0,1,0),(1,3,1),(0,2,2),(2,3,3),(1,2,4)][:n]
+    edges = [(0,2,0),(2,1,1),(0,3,2),(3,1,3),(2,3,4)][:n]
     target = sum(1<<w for w in range(1<<n) if connected(edges,w))
     masks = [sum(1<<w for w in range(1<<n) if w>>i & 1) for i in range(n)]
     count = matches = 0
@@ -75,6 +75,10 @@ def boundary(n):
 
 
 def main():
+    for w in range(16):
+        expected = bool(w & 1 and w & 6)
+        if connected(BLOCK,w) != expected or connected(NETWORK,w) != bool(expected or w&8):
+            raise ValueError('wrong terminals')
     controls = [boundary(n) for n in (4,5)]
     if not controls[0][1] or connected(NETWORK,8)==connected(BLOCK,8):
         raise ValueError('mapping control')

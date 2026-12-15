@@ -1,0 +1,6 @@
+6db3673 first attempt: experiments/f004.py line 80, ValueError: mapping control. Exit 1.
+Zero stdout rows. connected() in f002 always tests node 0 to node 1. The caller used
+destinations 2 and 3 and put node 1 in the interior. connected(BLOCK,8) and
+connected(NETWORK,8) both returned False. connected(BLOCK,1) incorrectly returned True.
+The four-edge check happened to match 24 formulas with the wrong terminals. Discarded.
+Fix only terminal numbering and strengthen controls before rerun. No outcome rows inspected.
