@@ -1,7 +1,7 @@
 # AXIOM handoff — live (2026-12-14)
 
-This is the single live handoff, updated 2026-12-14 (third pass: E003 run and reviewed, REVIEW_003 acted on; see
-`research/reviews/`).
+This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run; REVIEW_003b launched, see
+`research/reviews/`; Program 002 planned in `research/PROGRAM_002.md`).
 
 ## 1. Read first
 
@@ -10,7 +10,10 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run and re
 3. `experiments/registry.json`: preregistrations, amendments, scoring, verdicts.
 4. `research/reviews/REVIEW_001.md`: the independent review of the above; acted on (see addenda in the reports).
 5. `research/reviews/REVIEW_002.md`: the independent review of E002 (established with caveats; acted on in the E002 addendum).
-6. `research/experiment_reports/E003.md` (partial translation under corruption, H1-R3) and `REVIEW_003.md`, if present.
+6. `research/experiment_reports/E003.md` (partial translation under corruption, H1-R3) and `REVIEW_003.md`.
+7. `research/experiment_reports/E003b.md` (hidden structure, repair probes, guards) and `REVIEW_003b.md`, if present.
+8. `research/PROGRAM_002.md`: the PI's program after E003b (E004 refusal-aware selection, E005 families, E006
+   transfer, H2-E1, H3-E1).
 
 ## 2. Status in ten lines
 
@@ -41,6 +44,14 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run and re
   - The learned keep/partial/abandon selector costs 5.0× the best static choice. 90% of that comes from one
     misrouting: it cannot foresee R3c's size-cap refusal. Elsewhere it costs 0.52× static (post hoc).
   - REVIEW_003: established with caveats. The g = 1 saving is a tail effect: the median instance ratio is about 1.
+- **E003b** (hidden structure; corruption and hardness separated by measurement; review: REVIEW_003b):
+  - Hidden-but-implied XOR structure takes CryptoMiniSat across its XOR applicability boundary (shorten:
+    Spearman 0.60).
+  - A 2 ms subsumption probe plus Gauss refutes every instance with 0 conflicts. CMS repairs split encodings
+    itself; the two repairs compose.
+  - Most of the CPU advantage is CMS's 33 ms per-call fixed cost. The representational advantage holds only where
+    CMS loses the structure.
+  - Deterministic guard: within 1.26× of the oracle.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
 - Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
   not cheaply refutable (E002b/E003): about 0.5. That any of this says something beyond hand-built libraries: low
@@ -60,6 +71,7 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run and re
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **reviewed (REVIEW_002), established with caveats**: magnitudes are budget-dependent (82% of the A0b sum is censored runs), signs robust | `results/E002/`, `research/experiment_reports/E002.md` |
 | E003: partial translation (R3c) 0.016×/0.010× direct at g = 1 (flip/xswap odd); R2/R3b 0.002–0.013× on remainder-odd; not significant at g = 2; 1.1–4× at g ≥ 4; learned selector 5.0× static; 0 wrong in 3,552 × 8 | measured; **reviewed (REVIEW_003), established with caveats**: tail effect (median instance ratio ~1, geomean 0.36–0.39); learned loss = one misrouting (R3c refuses on remainder-odd V/4) | `results/E003/`, `research/experiment_reports/E003.md` |
+| E003b: CMS X1 conflicts rise with shortened groups (Spearman 0.60 [0.55, 0.66]); Pseg refutes 2,080/2,080 with 0 conflicts; CPU 0.007–0.083× best CMS, but mostly CMS fixed cost (0.033 s); representational advantage only at shorten g ≥ 8 / mixed g = 16, h ≥ 1e4; guard 1.257× oracle; 0 wrong | measured; **review pending (REVIEW_003b)** | `results/E003b/`, `research/experiment_reports/E003b.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
@@ -137,7 +149,7 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run and re
 4b. **E002b (optional, before or after E003).** Cheap selector: sampled/early-exit features, single cost-sensitive
    classifier, new seeds, its own preregistration. Tests whether E002's negative learned-vs-static result is about the
    selector's cost or intrinsic to the library.
-4c. **E003b (next, recommended): hardness-preserving corruption.** Corrupt the XOR part so that the formula stays
+4c. ~~**E003b**~~ Done 2026-12-14 (report E003b.md; act on REVIEW_003b if not yet done). Original text kept: **hardness-preserving corruption.** Corrupt the XOR part so that the formula stays
    UNSAT and DPLL-hard. Two candidates:
    - add clauses that break a group's completeness; strengthening a formula can never make an UNSAT formula SAT;
    - re-encode g groups equivalently, in a form the recogniser does not match (for example, a one-directional
@@ -150,6 +162,15 @@ This is the single live handoff, updated 2026-12-14 (third pass: E003 run and re
 4d. **Cheap decision rule (merges E002b with O1).** A try-cheapest-first portfolio with budgets (R2 → R3c capped →
    R0), compared with the learned trees and the static rule, under C_total. Tests the meta-reasoning observation O1
    directly.
+4e. **Program 002** (`research/PROGRAM_002.md`), in order:
+   1. E004 refusal-aware selection on a distribution where guards can be wrong: SAT instances, unrecoverable
+      decoys, size caps;
+   2. E005 families (GF(2)/Z linear algebra, flows and matchings, permutation groups, modular arithmetic,
+      intervals);
+   3. E006 transfer;
+   4. H2-E1 (numpy) and H3-E1, which need PyTorch for ≤ 1M-parameter baselines; ask the owner before installing.
+
+   H2 and H3 do not wait for H1.
 5. **More families** (conservation/flows, symmetry/permutations, optimisation/assignment), so that more than one
    beneficial cross-family translation exists (e.g. bipartite matching ↔ max-flow).
 6. **Prior-art section C** (not yet searched): neural SAT/algorithm selection, analogy systems, causal
@@ -172,6 +193,11 @@ baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rs
   criterion can still fail; only *tighten* after a pilot, on the record.
 - A threshold rule read a stats field that did not exist, which silently made one branch unreachable (E003 R4
   residual fraction; caught during pilot calibration). Assert that every branch of a rule fires on pilot data.
+- A planted 'bug' can be sound: eliminating a same-sign variable pair is pure-literal elimination (E003b A1). A
+  negative control that never fails may be testing a correct mutation; check before blaming the gate.
+- An external solver's fixed per-call cost (CMS: process, parse, preprocessing, about 33 ms) can masquerade as an
+  algorithmic advantage for an in-process probe. Always report conflicts and the 0-conflict floor next to CPU
+  (E003b).
 - Pooled arithmetic means are dominated by the heaviest stratum. Always report the pooled result with the dominant
   stratum removed (E002: 0.17× pooled, 1.09× without UNSAT parity).
 
