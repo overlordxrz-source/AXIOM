@@ -1,0 +1,4 @@
+{"namespace": "H3E1_probe", "data_seed": 0,
+ "universe": {"held_pairs": [["s","r"],["t","R"],["r","t"]], "n_train": 30000, "n_val": 3000, "n_test": 3000},
+ "size": {"HRLR": {"d": 64, "K": 10, "enc_layers": 2, "ff": 128}, "Vector": {"d": 64, "D": 128, "hid": 192, "enc_layers": 2, "ff": 128}, "Plain": {"d": 64, "layers": 4, "ff": 128}},
+ "threads": 4, "batch": 128, "warmup": 500, "wd": 0.01, "tp_weight": 1.0, "probe_steps": 300}
