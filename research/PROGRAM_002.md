@@ -134,3 +134,22 @@ predict the latent of the re-encoded or transformed instance.
 **Practical constraint.** numpy is enough for H2-E1 at ≤ 50k parameters. H3-E1 with baselines at ≤ 1M parameters
 realistically needs an autodiff library: PyTorch, free, with CPU/MPS on the M-series Mac. Installing it is a
 download, and needs the owner's yes.
+
+## PI direction, 2026-12-14 (after the H3-E1 design review)
+
+- **H2 at the meta level.** The PI wants to know whether a system can learn which connections are useful, and also
+  *improve the mechanism that judges usefulness*. Eventually this extends to recursive optimisation of the pruning,
+  growth, abstraction and reasoning-selection mechanisms themselves.
+  - **Planned as H2-E2,** after H2-E1:
+    - the utility estimator, B5's scoring rule, becomes a parametrised function (for example a weighted mix of
+      ablation utility, gradient-alignment utility and magnitude);
+    - its parameters are meta-learned across episodes, each one a domain held out *from the estimator's own
+      training*;
+    - the test is whether the meta-learned rule beats the hand-set rule on domains unseen by both.
+  - **Recursion (H2-E3, later):** the same treatment for the meta-learner's own hyper-rule, with an explicit
+    compute charge per level. This links to O1 (meta-reasoning cost).
+- **Why before how.** The PI asked not to optimise HRLR into beating baselines, but to find *why* it succeeds or
+  fails, and let that set the next architectural iteration. H3-E1 A3 adds causal interventions for this. H3-E1b
+  studies the seed sensitivity and the TP-loss impairment as a separate experiment.
+- **North star (restated by the PI).** Do the mechanisms underlying efficient problem-solving, abstraction and
+  intelligence share a discoverable mathematical structure?
