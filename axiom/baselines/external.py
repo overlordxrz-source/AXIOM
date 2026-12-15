@@ -6,6 +6,8 @@ Configurations (registered before E003 data; amendment A2):
   X1   defaults (XOR discovery + Gauss–Jordan enabled; Gauss skipped for matrices with < 10 rows, auto-disable on)
   X1f  Gauss forced: --minmatrixrows 1 --autodisablegauss 0
   X2   XOR reasoning off: --xor 0 --congruence 0
+E003b: X2 with seed 1 is the hardness reference ("X2ref", never a compared arm); composed arms pass native XORs
+(``xors``) with the X1f flags.
 """
 from __future__ import annotations
 
@@ -20,14 +22,22 @@ CMS = shutil.which("cryptominisat5") or "/opt/homebrew/bin/cryptominisat5"
 CONFIGS = {"X1": [], "X1f": ["--minmatrixrows", "1", "--autodisablegauss", "0"], "X2": ["--xor", "0", "--congruence", "0"]}
 
 
-def run_cms(n: int, clauses: list[list[int]], config: str, maxtime: int = 60, seed: int = 0) -> dict:
-    """clauses as literal codes (2*i / 2*i+1). Returns status SAT/UNSAT/TIMEOUT/ERROR, model (list of bool) if SAT,
-    cpu_s (child user+sys), and counters."""
+def run_cms(n: int, clauses: list[list[int]], config: str, maxtime: int = 60, seed: int = 0,
+            xors: list[tuple[list[int], int]] | None = None) -> dict:
+    """clauses as literal codes (2*i / 2*i+1). ``xors`` (E003b): native XOR constraints [(0-based vars, rhs)],
+    written as DIMACS ``x`` lines (the XOR of the literals is true; rhs 0 negates the first literal).
+    Returns status SAT/UNSAT/TIMEOUT/ERROR, model (list of bool) if SAT, cpu_s (child user+sys), and counters."""
     fd, path = tempfile.mkstemp(suffix=".cnf")
+    xors = xors or []
     with os.fdopen(fd, "w") as f:
-        f.write(f"p cnf {n} {len(clauses)}\n")
+        f.write(f"p cnf {n} {len(clauses) + len(xors)}\n")
         for c in clauses:
             f.write(" ".join(str((l >> 1) + 1 if not (l & 1) else -((l >> 1) + 1)) for l in c) + " 0\n")
+        for vs, r in xors:
+            lits = [v + 1 for v in vs]
+            if not r:
+                lits[0] = -lits[0]
+            f.write("x" + " ".join(map(str, lits)) + " 0\n")
     before = resource.getrusage(resource.RUSAGE_CHILDREN)
     try:
         p = subprocess.run([CMS, "--verb", "1", "--maxtime", str(maxtime), "-r", str(seed), *CONFIGS[config], path],

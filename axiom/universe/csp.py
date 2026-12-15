@@ -186,3 +186,84 @@ def generate_xor_remainder(V: int, seed: int, parity: str, r: int) -> CanonicalI
     rng.shuffle(clauses)
     return CanonicalInstance("csp", "sat", {"n": n, "clauses": clauses}, seed,
                              {"dist": "xor_remainder", "V": V, "parity": parity, "r": r})
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# E003b: hidden XOR structure (UNSAT-preserving corruption) on graphs of controlled difficulty
+
+def ladder_graph(V: int) -> list[tuple[int, int]]:
+    """Circular ladder (prism) graph on V (even) vertices: cubic, treewidth <= 4."""
+    assert V % 2 == 0 and V >= 6
+    L = V // 2
+    E = [(i, (i + 1) % L) for i in range(L)] + [(L + i, L + (i + 1) % L) for i in range(L)] + \
+        [(i, L + i) for i in range(L)]
+    return [tuple(sorted(e)) for e in E]
+
+
+def rewire_graph(edges, V: int, rho: float, rng: random.Random, max_tries: int = 200000):
+    """round(rho*|E|) successful degree-preserving double-edge swaps that keep the graph simple and connected."""
+    E = list(edges)
+    S = set(E)
+    target = int(round(rho * len(E)))
+    done = tries = 0
+    while done < target and tries < max_tries:
+        tries += 1
+        i, j = rng.sample(range(len(E)), 2)
+        (a, b), (c, d) = E[i], E[j]
+        if rng.random() < 0.5:
+            c, d = d, c
+        n1, n2 = tuple(sorted((a, c))), tuple(sorted((b, d)))
+        if a == c or b == d or n1 in S or n2 in S:
+            continue
+        E2 = E[:]
+        E2[i], E2[j] = n1, n2
+        if not _connected(V, E2):
+            continue
+        S -= {E[i], E[j]}
+        S |= {n1, n2}
+        E = E2
+        done += 1
+    if done < target:
+        raise RuntimeError("rewiring did not reach its target")
+    return E
+
+
+def generate_tseitin_hidden(V: int, seed: int, rho: float, mode: str, g: int, parity: str = "odd"):
+    """Tseitin formula on a rewired ladder with g vertex groups whose XOR is hidden but still implied:
+    mode "shorten": drop the last literal of one clause of the group (strengthening; the 2-clause subsumes the
+                    removed pattern, so the formula still implies the group's XOR; UNSAT is preserved);
+    mode "split":   replace one clause (a v b v c) by (a v b v y) and (-y v c), y fresh (equisatisfiable; models
+                    projected on the original variables are identical);
+    mode "mixed":   ceil(g/2) shorten, floor(g/2) split.
+    Returns (n, clauses as DIMACS-style signed ints, meta)."""
+    assert mode in ("shorten", "split", "mixed") and 0 <= g <= V
+    rng = random.Random(seed)
+    edges = rewire_graph(ladder_graph(V), V, rho, rng)
+    charge = [rng.randint(0, 1) for _ in range(V)]
+    if (sum(charge) % 2 == 1) != (parity == "odd"):
+        charge[0] ^= 1
+    inc = {v: [] for v in range(V)}
+    for j, (a, b) in enumerate(edges):
+        inc[a].append(j + 1)
+        inc[b].append(j + 1)
+    n = len(edges)
+    hidden = rng.sample(range(V), g)
+    kinds = {}
+    for t, v in enumerate(hidden):
+        kinds[v] = mode if mode != "mixed" else ("shorten" if t < (g + 1) // 2 else "split")
+    clauses = []
+    for v in range(V):
+        grp = xor_clauses(inc[v], charge[v])
+        if v in kinds:
+            k = rng.randrange(len(grp))
+            c = grp[k]
+            if kinds[v] == "shorten":
+                grp = grp[:k] + grp[k + 1:] + [c[:-1]]
+            else:
+                n += 1
+                grp = grp[:k] + grp[k + 1:] + [c[:-1] + [n], [-n, c[-1]]]
+        clauses.extend(grp)
+    rng.shuffle(clauses)
+    meta = {"V": V, "rho": rho, "mode": mode, "g": g, "parity": parity, "hidden": sorted(kinds.items()),
+            "inc": inc, "charge": charge, "n_orig": len(edges)}
+    return n, clauses, meta
