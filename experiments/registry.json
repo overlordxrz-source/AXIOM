@@ -614,7 +614,7 @@
     }
    ],
    "criteria": "see document section 7",
-   "status": "RUN 2026-12-14 (results/E003b, commit ff5a9dd, clean); self-reported; independent review pending",
+   "status": "RUN 2026-12-14; reviewed by an independent agent (REVIEW_003b): established with caveats; acted on in the report addendum",
    "amendments": [
     {
      "id": "A1",
@@ -642,7 +642,7 @@
    },
    "verdicts": {
     "applicability_boundary": "SUPPORTED for strengthening-hidden structure (shorten, mixed); NOT for split (CMS repairs it)",
-    "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s)",
+    "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s) [REVISED after REVIEW_003b: by the same-solver handover ratio the representational advantage is large (4-14x) at shorten g>=8 / mixed g=16 with h>=1e4, modest (1.2-1.4x) in 5 neighbouring strata, absent elsewhere; the 17-33 ms is CMS per-formula preprocessing, not a fixed per-call cost]",
     "guard_suffices": "NOT MET (1.257 mean, 1.05 median vs oracle); room ~0.5 ms/instance",
     "composition": "subsumption repair (probe) + elimination repair (CMS) compose: Psx 0 conflicts on mixed"
    }

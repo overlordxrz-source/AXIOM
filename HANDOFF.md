@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-14)
 
-This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run; REVIEW_003b launched, see
+This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and reviewed, REVIEW_003b acted on; see
 `research/reviews/`; Program 002 planned in `research/PROGRAM_002.md`).
 
 ## 1. Read first
@@ -49,8 +49,9 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run; REV
     Spearman 0.60).
   - A 2 ms subsumption probe plus Gauss refutes every instance with 0 conflicts. CMS repairs split encodings
     itself; the two repairs compose.
-  - Most of the CPU advantage is CMS's 33 ms per-call fixed cost. The representational advantage holds only where
-    CMS loses the structure.
+  - Most of the CPU advantage is CMS's per-formula preprocessing (process start plus parse is only about 2.5 ms).
+    By the same-solver handover ratio, the representational advantage is large only where CMS loses the structure
+    (REVIEW_003b).
   - Deterministic guard: within 1.26× of the oracle.
 - H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
 - Honest odds: that "learning the selection pays" can be shown on a library where wrong choices are expensive and
@@ -71,7 +72,7 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run; REV
 | `results/E001/`, `results/E001b/` | original runs (incomplete per-op accounting); kept as evidence, superseded for cost ratios by `_r2` | — |
 | E002: learned selector 0.17× always-direct pooled; 1.09× without UNSAT parity; vs best static 1.10× ops / 0.975× CPU (no robust direction); (a) not met at ε=0.15 | measured; **reviewed (REVIEW_002), established with caveats**: magnitudes are budget-dependent (82% of the A0b sum is censored runs), signs robust | `results/E002/`, `research/experiment_reports/E002.md` |
 | E003: partial translation (R3c) 0.016×/0.010× direct at g = 1 (flip/xswap odd); R2/R3b 0.002–0.013× on remainder-odd; not significant at g = 2; 1.1–4× at g ≥ 4; learned selector 5.0× static; 0 wrong in 3,552 × 8 | measured; **reviewed (REVIEW_003), established with caveats**: tail effect (median instance ratio ~1, geomean 0.36–0.39); learned loss = one misrouting (R3c refuses on remainder-odd V/4) | `results/E003/`, `research/experiment_reports/E003.md` |
-| E003b: CMS X1 conflicts rise with shortened groups (Spearman 0.60 [0.55, 0.66]); Pseg refutes 2,080/2,080 with 0 conflicts; CPU 0.007–0.083× best CMS, but mostly CMS fixed cost (0.033 s); representational advantage only at shorten g ≥ 8 / mixed g = 16, h ≥ 1e4; guard 1.257× oracle; 0 wrong | measured; **review pending (REVIEW_003b)** | `results/E003b/`, `research/experiment_reports/E003b.md` |
+| E003b: CMS X1 conflicts rise with shortened groups (Spearman 0.60 [0.55, 0.66]); Pseg refutes 2,080/2,080 with 0 conflicts; CPU 0.007–0.083× best CMS, but mostly CMS fixed cost (0.033 s); representational advantage only at shorten g ≥ 8 / mixed g = 16, h ≥ 1e4; guard 1.257× oracle; 0 wrong | measured; **reviewed (REVIEW_003b), established with caveats**: representational advantage by the handover ratio is large only at shorten g ≥ 8 / mixed g = 16, h ≥ 1e4; the CMS cost is per-formula preprocessing (about 2.5 ms process + parse) | `results/E003b/`, `research/experiment_reports/E003b.md` |
 | Resolution lower bound for Tseitin | **cited, primary source NOT read** | prior-art matrix §B |
 
 ## 4. Key facts worth not rediscovering
@@ -195,9 +196,10 @@ baselines B0–B3 exist; AXIOM-007/008 until 004–006 give evidence. Read `~/rs
   residual fraction; caught during pilot calibration). Assert that every branch of a rule fires on pilot data.
 - A planted 'bug' can be sound: eliminating a same-sign variable pair is pure-literal elimination (E003b A1). A
   negative control that never fails may be testing a correct mutation; check before blaming the gate.
-- An external solver's fixed per-call cost (CMS: process, parse, preprocessing, about 33 ms) can masquerade as an
-  algorithmic advantage for an in-process probe. Always report conflicts and the 0-conflict floor next to CPU
-  (E003b).
+- An external solver's per-call cost (CMS: about 2.5 ms process and parse, plus 15–30 ms of per-formula
+  preprocessing) can masquerade as an algorithmic advantage for an in-process probe. Use a same-solver handover
+  ratio (the solver with the structure handed over, divided by the solver on the original file) and conflicts, and
+  charge the probe an interpreter start (E003b, REVIEW_003b). Absolute CPU varies about 2× between sessions.
 - Pooled arithmetic means are dominated by the heaviest stratum. Always report the pooled result with the dominant
   stratum removed (E002: 0.17× pooled, 1.09× without UNSAT parity).
 
