@@ -1,0 +1,61 @@
+{
+ "config": {
+  "experiment": "E003",
+  "universe_tag": "axiom-u0.1.0",
+  "budget_ops": 5000000,
+  "cms_maxtime": 60,
+  "cms_configs": [
+   "X1",
+   "X1f",
+   "X2"
+  ],
+  "bootstrap_reps": 2000,
+  "tree": {
+   "max_depth": 4,
+   "min_leaf": 8
+  },
+  "V": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   30,
+   34,
+   40
+  ],
+  "parities": [
+   "odd",
+   "even"
+  ],
+  "families": [
+   "flip",
+   "xswap",
+   "remainder"
+  ],
+  "R4_thresholds": {
+   "iface_max": 18,
+   "residual_frac_max": 0.6,
+   "note": "frozen from the pilot by the rule: minimise pooled arithmetic ops of R4 over pilot train+test on a grid iface_max in {0,2,...,20} x frac in {0,0.05,...,1} (amendment A2)"
+  },
+  "splits": {
+   "train": {
+    "seed_split": "e003-train",
+    "per_cell": 12,
+    "train_levels_only": true
+   },
+   "test": {
+    "seed_split": "e003-test",
+    "per_cell": 12
+   }
+  }
+ },
+ "split": "train",
+ "started": "2026-12-14T18:50:48",
+ "python": "3.12.11",
+ "commit": "b2dbb8b4347019f6c27121c865263fd6c901f0b0",
+ "dirty": false,
+ "cms": [
+  "c Using code extensively lifted via LLMs from CaDiCaL, originally by Armin Biere et al."
+ ]
+}
