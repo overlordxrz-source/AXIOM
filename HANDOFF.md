@@ -17,7 +17,26 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 
 ## 2. Status in ten lines
 
-**Newest (2026-12-15 ~04:25):**
+**Newest (2026-12-15 ~05:20):**
+- **H2-E1 v2 design review done** (`research/reviews/DESIGN_REVIEW_H2E1.md`, independent agent): *register after
+  fixes*. Its 3 blockers were implementation defects:
+  - the scoring batch was arr-only;
+  - "gradient × 0.1" consolidation is a no-op under Adam;
+  - the whole network's Adam state was reset at every regrowth.
+
+  All of them, and the major and minor findings, are fixed in **revision R1** (commit 65c3ab5, §R1 of the
+  preregistration draft). 8 unit tests pass. A full-pipeline smoke test (21 tiny runs plus analyse) ran with 0
+  errors.
+  - **Not yet registered.** A second review of the R1 diff is running (output `research/reviews/REVIEW_H2E1_R1.md`).
+  - The §8 probe is rerunning on the fixed code (`scratch/h2e1v2_probe_r1/probe.log`; val and train only). Fill §8
+    with it as "probe after R1", keeping the first probe as history.
+  - Then: commit as PREREGISTERED, tune (21 trials), and 70 runs.
+- **E004 gate-3 scan done** (`results/E004_scan/`, recorded in E004.md). The only refusal under a 10 s cap is Kissat
+  on F1-shorten at V ≥ 120 (CMS answers in 0.03 s). Redesign leaning: (b) larger train sizes plus (c) a Kissat-vs-CMS
+  family mix. Not yet chosen.
+- **Slots now:** A = H3-E1b (14 of 48 run logs at 05:05); B = the H2 v2 probe rerun.
+
+**Earlier (2026-12-15 ~04:25):**
 - **H3-E1 is reviewed** (REVIEW_H3E1, independent agent). The preregistered verdict is established with caveats.
   The report is corrected on the record (§7, inline [REVISED] tags).
   - B4 ("off-manifold drift") is **withdrawn**, and restated as: the transition fails on its own graph outputs,
