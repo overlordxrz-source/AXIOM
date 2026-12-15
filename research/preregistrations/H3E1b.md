@@ -1,0 +1,87 @@
+# H3-E1b preregistration: why the transformation-prediction loss destabilises HRLR training
+
+Status: **PREREGISTERED**. Written 2026-12-14, **before any H3-E1 confirmatory result was seen**. The only
+observation behind it is H3-E1's lr-tuning trials (val only, seed 100, 6,000 steps):
+
+| arm | lr 3e-4 | lr 1e-3 | lr 3e-3 |
+|---|---|---|---|
+| H (TP on) | val exact 0.63 | 0.42 | 0.02 |
+| H-TP (TP off) | 0.91 | **0.99** | 0.65 |
+| V (TP on) | 0.18 | 0.67 | (pending at commit) |
+
+The V row was seen **after** B7 was first drafted and **before** this file was committed. It suggests that the
+impairment is not specific to slots: B7's prior of 0.6 is now too high, and I would put it at about 0.35. The prior
+is left as drafted, and the shift is recorded here.
+
+The H3-E1 sizing probe (seed 0, lr 1e-3) had H at 0.97 at 6,000 steps. So H is seed-sensitive, and on at least one
+seed the TP loss slows or breaks in-distribution learning.
+
+This is a **separate experiment**, as the PI asked. H3-E1 is not modified.
+
+## 0. Question
+
+Why does adding transformation prediction (TP) to the slot workspace slow or destabilise learning? Each candidate
+mechanism has one intervention that should remove the impairment if, and only if, that mechanism is the cause.
+
+| id | mechanism | intervention (cell) | expected if the mechanism is the cause |
+|---|---|---|---|
+| M1 | **gradient conflict.** The TP gradient reaches the encoder and pulls it toward latents that are easy to predict, not easy to decode | C3: the TP prediction uses `encode(x).detach()`, so only the transition learns from TP | C3 behaves like H-TP |
+| M2 | **moving target.** The target is the current encoder under stop-gradient, and it moves every step | C4: the target comes from an EMA copy of encoder and slots (decay 0.99), as in BYOL/JEPA | C4 behaves like H-TP |
+| M3 | **normaliser blow-up.** The loss is divided by the batch's target variance; early, or under collapse, that is small and the loss scale explodes | C5: divide by a running (EMA 0.99, detached) estimate of the variance | C5 behaves like H-TP |
+| M4 | **plain weight.** TP is an extra objective that competes for capacity or steps | C2: λ = 0.1 | C2 behaves like H-TP, and C1 is only slower, not failing |
+
+**Controls:**
+- C0 = H-TP (λ = 0);
+- C1 = H (λ = 1, as in H3-E1);
+- C6 = V (vector latent, λ = 1) and C7 = V-TP: is the impairment specific to slots?
+
+## 1. Protocol
+
+- **Data:** OPS-1, the same config as H3-E1 (`configs/h3e1.json`), data seed 0.
+- **Learning rate:** 1e-3 for every cell. This is the lr at which H-TP succeeded and H failed in tuning, so it holds
+  lr fixed while the mechanism varies.
+- **Seeds:** 11–16, six per cell.
+- **Checkpoints:** 1,000, 2,000, 4,000 and 8,000 steps. Otherwise as in H3-E1 A2, including same-encoding TP targets.
+- **Gradient diagnostics** (C1–C5, C6), at steps 250, 500, 1,000, 2,000 and 4,000, on one batch:
+  - the cosine between ∇CE and ∇TP restricted to the encoder parameters;
+  - the norms of each;
+  - the TP loss;
+  - the target-variance denominator.
+
+## 2. Outcomes
+
+- **Failure:** val exact-match < 0.90 at 8,000 steps.
+- **Speed:** the first checkpoint with val ≥ 0.90, or "never".
+- **Also reported per cell:** val CE, and T_comp and T_len3 primary-subset accuracy at 8,000 steps (exploratory: TP
+  may help generalisation even if it slows learning).
+- **Decision rule for a mechanism:** a mechanism is **implicated** if its cell's failure count is ≤ C0's + 1, and C1's
+  failure count is ≥ C0's + 2. If C1 does not fail at least 2 more seeds than C0, the impairment did not replicate.
+  That is reported, and no mechanism is scored.
+
+## 3. Predictions (priors)
+
+| id | prediction | p |
+|---|---|---|
+| B1 | The impairment replicates: C1 fails ≥ 2 more seeds than C0 | 0.6 |
+| B2 | M1 implicated (C3) | 0.4 |
+| B3 | M2 implicated (C4) | 0.35 |
+| B4 | M3 implicated (C5) | 0.25 |
+| B5 | M4: C2 (λ = 0.1) fails no more than C0 + 1 | 0.6 |
+| B6 | In C1, the mean encoder gradient cosine (CE vs TP) over steps 250–1,000 is negative | 0.45 |
+| B7 | Slot-specific: C6 (V, λ = 1) fails no more than C7 + 1 | 0.6 |
+
+Several mechanisms can be implicated at once. The report states which, and does not pick a single story.
+
+## 4. Use of the result
+
+The intervention that removes the impairment, if any, becomes a candidate for the next HRLR iteration (H3-E2).
+
+**H3-E1's own predictions are scored as preregistered, whatever H3-E1b finds.**
+
+## 5. Cost
+
+About 48 runs × up to 8,000 steps.
+- H cells: about 6.5 min each alone, about 9 min with 2 jobs.
+- V cells: about 3.5 min.
+- **Total:** about 3 h of 2-job wall time.
+- **Order:** after the H3-E1 grid, sharing slots with H2-E1.
