@@ -1,0 +1,17 @@
+setup ns 20679000
+d001 0 {'exact': 12}
+d001 1 {'exact': 12}
+d001 2 {'abstain': 6, 'wrong': 6}
+d001 3 {'abstain': 9, 'wrong': 3}
+d001 4 {'abstain': 10, 'wrong': 2}
+d001 5 {'wrong': 6, 'abstain': 6}
+d001 ns fit/check 288801000 5481000
+d002 0 {'exact': 12}
+d002 1 {'abstain': 7, 'exact': 5}
+d002 2 {'exact': 12}
+d002 3 {'exact': 12}
+d002 4 {'exact': 12}
+d002 5 {'abstain': 12}
+d002 ns fit/check 843559000 12933000
+D001 rechecked {'exact retained': 24, 'no proposal': 31, 'rejected on prefix': 17}
+group 4 maps {(1, 4, 5, 2, 3, 6, 0): 7, (1, 2, 3, 4, 5, 6, 0): 5}
