@@ -1,0 +1,1 @@
+Independently rederive AX21 counts from archived predictions, including C decoding. Verify receipts, interpretation, support imbalance, wrong shortcut and controls. Replay .venv/bin/python -BWerror -m experiments.ax21 in fresh scratch only; no training.
