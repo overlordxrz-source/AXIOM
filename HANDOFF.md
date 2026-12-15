@@ -2,7 +2,7 @@
 
 ## Resume here · AX17 / AX18
 
-[F014](research/foundations/H1/F014.md) independently reviewed. Orbit-conditioned residual 1.724 shuffle SD missed ≥2. No causal inference. [F015](research/foundations/H1/F015.md) reviewed; compare optimal sets, not choices among ties. AX17 H2 and HRLR dispatched; AX18 predictions frozen and signed before analyst saw new masks. Use results/AX18/forecasts.json unchanged. [Deep F010 audit](research/foundations/H1/DEEP_F010.md) and [independent check](research/reviews/REVIEW_DEEP_F010.md) downgrade novelty. Check reviewer-derived block bound and k=0 exact value separately before promotion. [Provenance](research/foundations/H1/BRIDGE_SOURCES.md) is an earlier snapshot.
+[F014](research/foundations/H1/F014.md) independently reviewed. Orbit-conditioned residual 1.724 shuffle SD missed ≥2. No causal inference. [F015](research/foundations/H1/F015.md) reviewed; compare optimal sets, not choices among ties. AX17 [H2](research/experiment_reports/AX17_h2.md) missed all three two-law gates; [HRLR](research/experiment_reports/AX17_hrlr.md) fit gains replayed, confounded by cross-operation rendering reuse; AX18 predictions frozen and signed before analyst saw new masks. Use results/AX18/forecasts.json unchanged. [Deep F010 audit](research/foundations/H1/DEEP_F010.md) and [independent check](research/reviews/REVIEW_DEEP_F010.md) downgrade novelty. Check reviewer-derived block bound and k=0 exact value separately before promotion. [Provenance](research/foundations/H1/BRIDGE_SOURCES.md) is an earlier snapshot.
 
 ## Historical · F013b / AX16
 

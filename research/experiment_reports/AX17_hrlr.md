@@ -1,6 +1,6 @@
 # AX17 HRLR · Aligned graph inputs improved training fit on both seeds
 
-Development only, numeric, pending independent review. [Signed protocol](../preregistrations/AX17.md) at `edc2bdb` · [runner](../../experiments/ax17_hrlr.py) · [raw results](../../results/AX17_hrlr/run.json) · [recount](../../results/AX17_hrlr/audit.stdout) · [review packet and replay](../reviews/PACKET_AX17_hrlr.md).
+Development only, numeric, [independently replayed](../reviews/REVIEW_AX17_hrlr.md). Distinct state inputs drop from 2,346 to 604; reuse across operations is confounded. An operation-blind aligned predictor can solve at most 664 rows. The three endpoints share counts, not independent replication. [Signed protocol](../preregistrations/AX17.md) at `edc2bdb` · [runner](../../experiments/ax17_hrlr.py) · [raw results](../../results/AX17_hrlr/run.json) · [recount](../../results/AX17_hrlr/audit.stdout) · [review packet and replay](../reviews/PACKET_AX17_hrlr.md).
 
 Whole-graph exact requires all ten labels correct on a graph–operation row (2,416 rows). The other three columns count unordered same-operation complement pairs (1,208): exactly one correct, predictions binary and opposite in every slot, and both correct, respectively.
 
