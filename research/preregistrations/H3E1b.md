@@ -89,7 +89,7 @@ About 48 runs × up to 8,000 steps.
 ## Addendum N1 (2026-12-15 ~04:30, after H3-E1's confirmatory results and before any H3-E1b TP cell had run)
 
 **What was seen.** Only C0 seed 11 (λ = 0, no TP) had any H3-E1b data. H3-E1 had finished. A light scratch check
-(`scratch/h3e1_gapcheck/gap.py`) on its saved models found the following.
+(`scripts/h3e1_gapcheck.py`, output `results/H3E1/gapcheck.txt`) on its saved models found the following.
 
 - **The batch variance blows up in TP arms.** The TP denominator is the target's per-dimension variance, averaged
   over a batch that mixes all three domains.

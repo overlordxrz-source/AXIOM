@@ -1,0 +1,10 @@
+graph train items with >=1 op: 7372 of 24877
+T_xdom encodings: {'e1': 1484, 'e2': 1516, 'e3': 0} graph-train encodings: {'e1': 1359, 'e2': 1359, 'e3': 282}
+H     s1  mixed-train mse/var=0.0004 (var 7629.860) | graph-train mse/var_graph=2.369 mse/var_mixed=0.0001 (var_graph 0.3413) | T_xdom step1 mse/var_graph=3.095 mse/var_mixed=0.0001
+H     s2  mixed-train mse/var=0.0002 (var 5503.965) | graph-train mse/var_graph=2.009 mse/var_mixed=0.0001 (var_graph 0.3078) | T_xdom step1 mse/var_graph=2.949 mse/var_mixed=0.0001
+V     s1  mixed-train mse/var=0.0031 (var 385079264.000) | graph-train mse/var_graph=0.163 mse/var_mixed=0.0074 (var_graph 17592716.0000) | T_xdom step1 mse/var_graph=0.334 mse/var_mixed=0.0089
+V     s2  mixed-train mse/var=0.0000 (var 193210464.000) | graph-train mse/var_graph=2.133 mse/var_mixed=0.0000 (var_graph 12.0502) | T_xdom step1 mse/var_graph=2.758 mse/var_mixed=0.0000
+H-TP  s1  mixed-train mse/var=1.9974 (var 6.624) | graph-train mse/var_graph=4.973 mse/var_mixed=2.3130 (var_graph 3.0809) | T_xdom step1 mse/var_graph=5.509 mse/var_mixed=2.3375
+H-TP  s2  mixed-train mse/var=2.0863 (var 6.095) | graph-train mse/var_graph=4.713 mse/var_mixed=2.4206 (var_graph 3.1305) | T_xdom step1 mse/var_graph=5.892 mse/var_mixed=2.4608
+V-TP  s1  mixed-train mse/var=0.7061 (var 0.490) | graph-train mse/var_graph=1.202 mse/var_mixed=0.6786 (var_graph 0.2766) | T_xdom step1 mse/var_graph=1.574 mse/var_mixed=0.6889
+V-TP  s2  mixed-train mse/var=0.7809 (var 0.186) | graph-train mse/var_graph=0.854 mse/var_mixed=0.5151 (var_graph 0.1119) | T_xdom step1 mse/var_graph=1.056 mse/var_mixed=0.5315
