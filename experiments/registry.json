@@ -717,6 +717,22 @@
    ],
    "gate": "Stop on missing full solution, wrong count or failed controls",
    "replay": ".venv/bin/python -m experiments.d001 > scratch/d001-replay.jsonl"
+  },
+  {
+   "id": "D002",
+   "hypothesis": "Bounded expression induction beyond D001",
+   "preregistration": "research/preregistrations/D002.md",
+   "seeds": "9200..9271",
+   "predictions": [
+    0.95,
+    0.85,
+    0.75,
+    0.8,
+    0.8,
+    0.95
+   ],
+   "gate": "P1 P2 P3 P6, see protocol",
+   "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d002 > scratch/d002-replay.jsonl"
   }
  ]
 }
