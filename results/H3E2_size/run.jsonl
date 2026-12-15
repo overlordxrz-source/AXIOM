@@ -1,0 +1,5 @@
+{"seed": 212, "initial": "c4df7b8c2b34f16fe363cfe38c953ba9483947026abcafc777edbdb9e960b39d", "git": ["525b130", false], "threads": 4, "train": 30000, "val": 3000, "torch": "2.15.0"}
+{"timing_steps": 50, "projected_s": 356.6691472926759}
+{"step": 1000, "batches": "af5012d5e19ab92573cd82efb964b3772b69945b5f297bbb015274b13f18ea27", "scores": {"free": {"exact": 0.515, "ce": 0.36139441566467284}, "fixed": {"exact": 0.5766666666666667, "ce": 0.3958258890151978}}, "wall_s": 93.79536591700162}
+{"step": 2000, "batches": "8e3fb0f94e36e27f7b709177ed42334523f97ff9be6e1d131d77478d8ea983d4", "scores": {"free": {"exact": 0.96, "ce": 0.02238419785499573}, "fixed": {"exact": 0.8003333333333333, "ce": 0.2206079592704773}}, "wall_s": 184.8517877080012}
+{"step": 4000, "batches": "534d8e0ea82dcd76eb476b531d8aaf352a3e6e220766b926695a005cf02d295b", "scores": {"free": {"exact": 0.993, "ce": 0.004601982654631138}, "fixed": {"exact": 0.9913333333333333, "ce": 0.008261159086227416}}, "wall_s": 364.02211354201427}

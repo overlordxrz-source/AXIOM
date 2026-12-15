@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When should you switch? · AXIOM F004</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#193433;font:16px/1.5 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:32px 24px}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{font:600 13px monospace;letter-spacing:1.5px;border-bottom:1px solid #c9d1ca;padding-bottom:16px}
+h1{font:normal clamp(36px,5vw,60px)/1.04 Georgia,serif;letter-spacing:-1.3px;margin:30px 0 12px}p{max-width:83ch}
+.controls,.grid{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin:22px 0}.controls{padding:18px;background:#e4eee7;border-radius:14px}input{width:100%;accent-color:#14634d}output{font-weight:700}
+article{border:1px solid #ccd6ce;padding:20px;border-radius:14px;background:#fffefa}h2{margin:0;font:normal 25px Georgia}svg{width:100%;display:block;margin:8px 0}
+path{fill:none;stroke-width:3;stroke:#778b89}.hot path{stroke:#b14c1f;stroke-width:5}text{fill:#213f3c;text-anchor:middle;font-size:15px;font-weight:600}.hot text{fill:#ad4115}circle{fill:#173e38}
+.best{font-size:20px;font-weight:650;color:#a63d13}.plain{margin:0;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:5px 0;border-bottom:1px solid #e2e7df}td:first-child,th:first-child{text-align:left}.win{font-weight:bold;color:#a63d13}
+button{font:inherit;padding:8px 14px;border:1px solid #99ada2;border-radius:8px;background:white;color:inherit;cursor:pointer}
+small{color:#426260}a{color:#126450}#note{font-weight:550}footer{padding-top:14px;border-top:1px solid #d2d8d2}
+@media(max-width:720px){.grid,.controls{grid-template-columns:1fr}main{padding:16px}article{padding:16px}}
+</style>
+<main>
+<header>AXIOM / H1 &nbsp;·&nbsp; F004 <button id="reset">Reset example</button></header>
+<h1>When should you switch?</h1>
+<p>Is there an open path from left to right? Pay to inspect each link you choose. The main route needs x and at least one of y or z. The backup d works on its own. All links are independent. Each main link is open half the time.</p>
+<p>Both main networks work <b>3/8</b> of the time. Each costs <b>3.75</b> to check optimally on its own. Add the same backup to both.</p>
+<section class="controls">
+<label><span class="row">Backup inspection cost <output id="c" for="cost"></output></span><input id="cost" type="range" min="0.25" max="10" step="0.25" value="4"></label>
+<label><span class="row">Backup open probability <output id="p" for="prob"></output></span><input id="prob" type="range" min="0.125" max="0.875" step="0.125" value="0.5"></label>
+</section>
+<div class="grid" aria-live="polite"><article id="a"></article><article id="b"></article></div>
+<p id="note"></p>
+<footer><small>Numbers beside links are inspection costs. Highlighted links minimize expected cost if tested first. The calculator tries every available next question at each partial observation, stopping when all possible completions agree. It counts inspection costs only.</small>
+<p><a href="F004.md">Read the argument</a> · <a href="selector.html">Explore the five-bit example</a></p></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), names='xyzd', worlds=Array.from({length:16},(_,i)=>i);
+const truth=w=>Boolean((w&8)||((w&1)&&(w&6)));
+function solve(prices,q){
+  const costs=new Map();
+  function plan(ws){
+    const key=ws.join(',');
+    if(costs.has(key))return costs.get(key);
+    if(ws.every(w=>truth(w)===truth(ws[0])))return {v:0};
+    const forced=prices.map((price,i)=>{
+      const yes=ws.filter(w=>w&(1<<i)), no=ws.filter(w=>!(w&(1<<i)));
+      if(!yes.length||!no.length)return Infinity;
+      const prob=i===3?q:0.5;
+      return price+prob*plan(yes).v+(1-prob)*plan(no).v;
+    });
+    const v=Math.min(...forced), roots=[...names].filter((_,i)=>forced[i]===v);
+    const result={v,forced,roots};costs.set(key,result);return result;
+  }
+  return plan(worlds)
+}
+function card(id,title,prices,q){
+  const {v,forced,roots}=solve(prices,q);
+  const line=(i,path,x,y)=>'<g class="'+(forced[i]===v?'hot':'')+'"><path d="'+path+'"/><text x="'+x+'" y="'+y+'">'+names[i]+' · '+prices[i]+'</text></g>';
+  const diagram='<svg viewBox="0 0 390 184" role="img" aria-label="x in series with parallel y and z, backup d in parallel to the entire path">'+
+    line(0,'M20 83 H151',82,71)+line(1,'M151 83 Q164 36 190 36 H326 Q356 36 370 83',257,25)+
+    line(2,'M151 83 Q164 120 190 120 H326 Q356 120 370 83',257,108)+
+    line(3,'M20 83 V146 Q20 162 40 162 H350 Q370 162 370 146 V83',188,151)+
+    [20,151,370].map(x=>'<circle cx="'+x+'" cy="83" r="6"/>').join('')+'</svg>';
+  const order=Math.min(prices[3]+(1-q)*3.75,3.75+0.625*prices[3]);
+  el(id).innerHTML='<h2>'+title+'</h2>'+diagram+'<div class="best">Start with '+roots.join(' or ')+'</div><div>Expected cost <b>'+v+'</b></div>'+
+    '<table><thead><tr><th>First link</th><th>Expected total</th></tr></thead><tbody>'+forced.map((f,i)=>'<tr class="'+(f===v?'win':'')+'"><td>'+names[i]+'</td><td>'+f+'</td></tr>').join('')+'</tbody></table>'+
+    '<p class="plain">Best cost if you must finish one route first: '+order+'. Allowing a switch saves '+(order-v)+'.</p>';
+  return roots;
+}
+function update(){
+  const c=Number(el('cost').value), p=Number(el('prob').value);
+  el('c').textContent=c;el('p').textContent=(100*p)+'%';
+  const a=card('a','Network A',[1,1,9,c],p),b=card('b','Network B',[1,3,5,c],p);
+  el('note').textContent=a.some(x=>b.includes(x))?'The two networks share an optimal first choice at these settings. Try the reset example.':'The networks have no optimal first choice in common. The cost of stopping partway changes which link is worth checking first.';
+}
+el('reset').onclick=()=>{el('cost').value=4;el('prob').value=.5;update()};
+el('cost').oninput=el('prob').oninput=update;update();
+</script></html>
