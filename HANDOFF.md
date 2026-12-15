@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-14)
 
-This is the single live handoff, updated 2026-12-14 (third pass: E003 run; REVIEW_003 in progress or done, see
+This is the single live handoff, updated 2026-12-14 (third pass: E003 run and reviewed, REVIEW_003 acted on; see
 `research/reviews/`).
 
 ## 1. Read first
