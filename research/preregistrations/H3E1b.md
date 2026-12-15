@@ -85,3 +85,38 @@ About 48 runs × up to 8,000 steps.
 - V cells: about 3.5 min.
 - **Total:** about 3 h of 2-job wall time.
 - **Order:** after the H3-E1 grid, sharing slots with H2-E1.
+
+## Addendum N1 (2026-12-15 ~04:30, after H3-E1's confirmatory results and before any H3-E1b TP cell had run)
+
+**What was seen.** Only C0 seed 11 (λ = 0, no TP) had any H3-E1b data. H3-E1 had finished. A light scratch check
+(`scratch/h3e1_gapcheck/gap.py`) on its saved models found the following.
+
+- **The batch variance blows up in TP arms.** The TP denominator is the target's per-dimension variance, averaged
+  over a batch that mixes all three domains.
+
+  | arm | mixed-batch latent variance |
+  |---|---|
+  | H | about 5.5–7.6 × 10³ |
+  | V | about 1.9–3.9 × 10⁸ |
+  | H-TP | about 6 |
+  | V-TP | 0.2–0.5 |
+
+- **Within a domain, TP has not learned to predict.** For H, the within-graph variance is about 0.3. On graph
+  training items, the transition's error relative to graph's own variance is about 2.0–2.4. So the normalised TP
+  training loss of about 10⁻⁴ is reached without learning within-domain prediction.
+
+**New candidate mechanism M5, normaliser exploitation.** Inflating the between-domain spread of the latent shrinks
+the normalised TP loss without making the transition predict anything. The giant latent scale would then slow and
+destabilise CE learning. M3 as written assumed the opposite direction (a *small* denominator). These are added
+predictions only. The preregistered cells, outcomes and decision rule above are unchanged.
+
+| id | prediction (scored at H3-E1b analysis) | p |
+|---|---|---|
+| N1a | In C1, the logged `var_den` grows by ≥ 100× between step 250 and step 4,000, in ≥ 4 of 6 seeds | 0.7 |
+| N1b | C3 (TP cannot reach the encoder, so the encoder cannot inflate the spread) has ≤ C0's failures + 1. That is, M1's cell clears whatever the cause, because it also removes the exploit | 0.6 |
+| N1c | C5 (EMA normaliser) does **not** clear: its failures are ≥ C0's + 2. The running normaliser is still a mixed-batch variance, so it is still exploitable | 0.55 |
+| N1d | C6 (V, λ = 1) shows the same growth as N1a | 0.65 |
+
+**Interpretive consequence, fixed now.** If N1a and N1b hit, a C3 "pass" is not by itself evidence for M1 (gradient
+conflict). C3 removes both M1 and M5, so the two cannot be told apart in this design. A follow-up would separate
+them with a per-domain-centred or scale-fixed (LayerNorm or unit-sphere) TP.
