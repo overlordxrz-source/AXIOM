@@ -2,7 +2,10 @@
 
 ## Resume here · after F011
 
-See [continuity audit](research/TRANSITION_f15d7f3.md) and [H1 review](research/reviews/REVIEW_F010.md). F010–11 reviewed in restricted models. Both failed numerical forecasts retained. Do not generalize insertion equality or assume singleton challenges identify proof supports. Next: bounded joint obligations, then discovery costs. H2 and HRLR follow-ups delegated; check completion before launching anything. Local full-history bundle through c353bae beside the Documents AXIOM link; link itself points into Claude scratch.
+See [continuity audit](research/TRANSITION_f15d7f3.md) and [H1 review](research/reviews/REVIEW_F010.md). F010–11 reviewed in restricted models. Both failed numerical forecasts retained. Do not generalize insertion equality or assume singleton challenges identify proof supports. Next: bounded joint obligations, then discovery costs. The Documents AXIOM link points into Claude scratch; verified git bundles beside it preserve committed history.
+
+* [H2 matched forks](research/experiment_reports/H2E2_forks.md) replayed. Both gates failed. Linear proxy only; historical reversal unresolved. Next require both helpful and harmful interventions in meta-fit, fresh mechanisms, null and cost controls. No E3.
+* [HRLR training diagnostic](research/experiment_reports/H3E2_fit.md) replayed. Neither sampler fit both domains. Next register graph-only control matching balanced graph draws and clock; distinguish loss normalization from interference. No new factorial yet. Commit protocols before outcomes.
 
 ## Historical · after AX6
 

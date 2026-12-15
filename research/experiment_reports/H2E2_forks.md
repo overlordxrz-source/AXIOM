@@ -1,8 +1,8 @@
-# H2-E2 matched forks · MEASURED, exploratory, pending independent review
+# H2-E2 matched forks · MEASURED, exploratory, [independently replayed](../reviews/REVIEW_H2E2_forks.md)
 
 **Both registered gates failed.** On max, none of the single or pair deletions beat leaving the model alone on any seed, even with hindsight. On signed L1, pruning sometimes helped but random deletion also improved the mean. Do not promote, tune or proceed to E3. This linear proxy does not test B5 or explain its historical timing gap.
 
-[Freeze](../preregistrations/H2E2_forks.md) · [runner](../../experiments/h2e2_forks.py) · [raw checkpoints and results](../../results/H2E2_forks/run.json) · [review instructions](../reviews/PACKET_H2E2_forks.md). New-file preregistration, not committed or independently timestamped. No outcomes used for tuning. One fit on two laws, one design law (untouched MSE 5.59e−23), two held laws; six paired seeds each, not twelve independent laws.
+[Freeze](../preregistrations/H2E2_forks.md) · [runner](../../experiments/h2e2_forks.py) · [raw checkpoints and results](../../results/H2E2_forks/run.json) · [review instructions](../reviews/PACKET_H2E2_forks.md). Correction: protocol and evidence committed together in 65774ba. Freeze chronology and reported absence of tuning cannot be independently verified. One fit on two laws, one design law (untouched MSE 5.59e−23), two held laws; six paired seeds each, not twelve independent laws.
 
 |Score MSE after 3750 updates|Max|Signed L1|
 |---|---:|---:|
@@ -30,7 +30,7 @@ Max contradicts all three strict directions by registered mean sign; only fixed 
 
 * Both meta-fit laws are exactly representable. Best observed improvement over none across all fit arms was only 4.21e−21 or less. The estimator had effectively no positive examples of useful pruning. That is a training-support problem, not a proof that judging cannot work. On max the local rule abstained six times; the pair model abstained three times and otherwise removed the constant with a square. Fixed always dropped both squares. With no observed headroom, abstention was the best available deletion policy.
 * Signed L1 hindsight best mean gain .07823 (score-label oracle, not deployable); fixed and pair-aware each improved five of six seeds. Fixed’s immediate deletion changed loss by −.01600 on average vs −.05184 after adaptation. Resetting those same slots instead mostly erased that benefit. On max the corresponding changes were +.04535 and +.01192. The mean absolute nonadditivity of future gains was .02526 and .06718 respectively; it does not imply that the fitted interaction feature transfers.
-* Top-damage pairs were stable except signed L1 seed 204: (1,2)→(2,3), zero-based. Immediate damage at 11250 was 1.19730 vs 1.20225 and delayed deletion at 15000 was 1.21137 vs 1.21877 for those two choices. The late choice at early weights is retrospective only. This is not the loss from continuing with a deleted pair. `timing` rows are timestamps, columns early, late and fixed. No topology changes on the reference path. Generation −1 absent, 0 original, 1 reset; regrowth here relearns the same feature, not a newly sampled representation.
+* Correction: product seeds 201 and 205 also changed pairs. Among held laws, top-damage pairs were stable except signed L1 seed 204: (1,2)→(2,3), zero-based. Immediate damage at 11250 was 1.19730 vs 1.20225 and delayed deletion at 15000 was 1.21137 vs 1.21877 for those two choices. The late choice at early weights is retrospective only. This is not the loss from continuing with a deleted pair. `timing` rows are timestamps, columns early, late and fixed. No topology changes on the reference path. Generation −1 absent, 0 original, 1 reset; regrowth here relearns the same feature, not a newly sampled representation.
 
 ## Accounting and controls
 

@@ -1,6 +1,6 @@
 # H3E2_fit · balancing traded graph fit for bit fit
 
-Numeric, training only, one paired seed (221), pending independent review.
+Numeric, training only, one paired seed (221), [independently replayed](../reviews/REVIEW_H3E2_fit.md). Registration and outcomes committed together, not independently timestamped.
 [Registration](../preregistrations/H3E2_fit.md) · [raw counts and masks](../../results/H3E2_fit/run.json) · [packet](../reviews/PACKET_H3E2_fit.md)
 
 Neither sampler reached 70% whole-answer exact on both training domains.
@@ -26,4 +26,4 @@ Training rows audited; skipped graph sizes only advance surface RNG.
 No validation/test examples scored or used for tuning. Oracle and corrupted
 answers returned all and zero correct; changed allocation and short schedule
 rejected. Three unit tests passed. Run exit 0, zero warning/error lines,
-51.24 s elapsed. Packed mask recount agreed. No independent replication yet.
+51.24 s elapsed. Packed mask recount agreed. Replay is not a new seed. TP loss was disabled, not construction of training surfaces. Held-out states were enumerated but not instantiated or scored.
