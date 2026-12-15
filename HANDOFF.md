@@ -2,7 +2,7 @@
 
 ## Resume here · noon EST
 
-1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 53/70 terminal logs at noon.
+1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 56/70 terminal logs at 12:14 EST.
    Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.
    Detached watcher PID 35398 writes scratch/h2e1v2_finish.log. It waits until 16:00 EST at most for runs done,
    validates all 70 identities and terminal logs, then runs the original analysis once (180 s limit).
@@ -19,8 +19,14 @@
 
 4. D001 unknown operation pilot complete, reviewed. See research/experiment_reports/D001.md and
    research/reviews/REVIEW_D001.md. Inferred the coordinate map and coefficients in 5–9 examples on 36 tables
-   within a supplied affine family. Certification used 49. No speed comparison. Next preregister D002
-   expression search against D001 on fresh families. Keep H2 completion and review first when ready.
+   within a supplied affine family. Certification used 49. No speed comparison. D002 follows below.
+5. D002 complete, reviewed. Read research/experiment_reports/D002.md and research/reviews/REVIEW_D002.md.
+   53/72 exact vs D001 24/72. All 12 encodings of xy+x+y became multiplication. All 17 wrong D001
+   proposals disappear with a full prefix check. No speed claim. H2 completion and review first when ready.
+6. Next D003 should test net utility on fresh repeated circuits. Compare direct surface lookup, compiled
+   lookup, native arithmetic and discovered coordinates. Include a one-off task as a harmful control.
+   Charge discovery, checks, conversion and evaluation. Count reused gates and measure CPU on an idle
+   machine. Preregister before data. Stop if no plausible break-even against the strongest direct route.
 
 ## Historical context (superseded job states and work orders below)
 
