@@ -9,6 +9,7 @@ module-structured encoder FF units (axiom/h2/modvec.py). Preregistration: resear
 from __future__ import annotations
 
 import importlib.util
+import copy
 import json
 import math
 import sys
@@ -95,7 +96,7 @@ def train(cfg, D, arm, lr, seed, checkpoints, eval_sets, log=None):
         if step in checkpoints:  # finding 4: evaluate BEFORE any topology update at this step
             rec = {"step": step, "cpu_s": time.process_time() - cpu0, "train_ce_ema": ce_ema,
                    "val_ce": H3.val_ce(model, D["val"]), "nonzero": model.nonzero(),
-                   "events": {**events, "consolidated": [list(c) for c in consolidated]},
+                   "events": {**copy.deepcopy(events), "consolidated": [list(c) for c in consolidated]},  # N8
                    "acc": {k: H3.exact(model, D[k]) for k in eval_sets}}
             out.append(rec)
             if log:
@@ -192,6 +193,8 @@ def cmd_run(cfg, arm, seed):
 
 
 def ci(d):
+    if len(d) < 2:  # N9: loud but non-crashing
+        return {"n": len(d), "mean": float(np.mean(d)) if d else float("nan"), "ci": [float("nan"), float("nan")]}
     m = float(np.mean(d))
     h = H3.T975[len(d) - 1] * float(np.std(d, ddof=1)) / math.sqrt(len(d))
     return {"n": len(d), "mean": m, "ci": [m - h, m + h]}
@@ -215,7 +218,7 @@ def cmd_analyse(cfg):
     for a in arms:
         out["table"][a] = {str(st): {sp: float(np.mean([A(a, s, st, sp) for s in ok(a)])) for sp in list(TESTS) + ["metaval"]} for st in cps}
         out["cpu_s"][a] = float(np.mean([R[(a, s)]["ckpt"][last]["cpu_s"] for s in ok(a)]))
-        out["nonzero"][a] = R[(a, ok(a)[0])]["ckpt"][last]["nonzero"]
+        out["nonzero"][a] = R[(a, ok(a)[0])]["ckpt"][last]["nonzero"] if ok(a) else None  # N9
     base = ["B0", "B0L", "B1", "B2", "B3"]
     for sp in ("T_enc", "T_comp"):
         for st in cps:
@@ -246,7 +249,8 @@ def cmd_analyse(cfg):
     out["verdict"]["H2-R"] = v
     out["verdict"]["scope"] = "the fixed rule tau=0.001, P=250, top-2 consolidation at 0.1x update (finding 7)"
     mv = out["gap"][f"T_enc@{last}|vs_B0mv"]
-    out["verdict"]["attributed_to_data"] = v == "SUPPORTED" and not mv["ci"][0] > 0  # finding 9
+    S = [st for st, x in zip(cps, g) if x["ci"][0] > 0 and x["mean"] >= d]  # N1: the budgets that carried SUPPORTED
+    out["verdict"]["attributed_to_data"] = v == "SUPPORTED" and sum(out["gap"][f"T_enc@{st}|vs_B0mv"]["ci"][0] > 0 for st in S) < 2
     mech = {}
     for a, key in (("B5", "drop_marked"), ("B0", "drop_top")):
         mech[a] = {s: R[(a, s)]["final"]["mechanism"] for s in ok(a) if R[(a, s)]["final"]}
@@ -254,8 +258,22 @@ def cmd_analyse(cfg):
     ss = [s for s in mech["B5"] if s in mech["B0"]]
     hm = ci([(mech["B5"][s]["drop_marked"] - mech["B5"][s]["drop_random_mean"]) - (mech["B0"][s]["drop_top"] - mech["B0"][s]["drop_random_mean"]) for s in ss])
     out["mechanism"]["H2-M_B5_minus_B0"] = hm  # finding 8: the discriminating test
-    out["verdict"]["H2-M"] = "PASS" if hm["ci"][0] > 0 else ("REVERSED (CI below 0)" if hm["ci"][1] < 0 else "FALSIFIED WITHIN SCOPE (CI includes 0)")
+    b5 = out["mechanism"]["B5"]  # N4: four outcomes
+    if hm["ci"][0] > 0:
+        h2m = "PASS"
+    elif hm["ci"][1] < 0:
+        h2m = "REVERSED (B5 - B0 CI below 0)"
+    elif b5["ci"][0] > 0:
+        h2m = "NOT RULE-SPECIFIC (B5 targeted > random, but B5 - B0 CI includes 0)"
+    else:
+        h2m = "FALSIFIED WITHIN SCOPE (B5 targeted vs random CI includes 0)"
+    out["verdict"]["H2-M"] = h2m if p1 else "NOT COMPARED (P1 failed)"  # N7
     out["regrowth"] = {s: R[("B5", s)]["ckpt"][last]["events"]["regrown"] for s in ok("B5")}
+    hist = {}
+    for s_ in ok("B5"):
+        for mod in R[("B5", s_)]["ckpt"][last]["events"]["regrown_mods"]:
+            hist[f"{mod[0]}.{mod[1]}"] = hist.get(f"{mod[0]}.{mod[1]}", 0) + 1
+    out["regrowth_histogram"] = dict(sorted(hist.items()))  # finding 7
     T, G, Mh = out["table"], out["gap"], out["mechanism"]
     P = out["predictions"]
     P["P1"] = p1
@@ -268,6 +286,9 @@ def cmd_analyse(cfg):
     P["P7"] = Mh["B0"]["ci"][0] > 0
     P["P8"] = T["B0L"][str(last)]["T_enc"] >= T["B0"][str(last)]["T_enc"]
     P["P10"] = out["verdict"]["H2-M"] == "PASS"
+    if not p1:  # N7: comparative predictions are not scored when P1 fails
+        for k in ("P3", "P4", "P5", "P6", "P7", "P8", "P9", "P10"):
+            P[k] = "NOT COMPARED"
     p = ROOT / "results" / cfg["namespace"] / "summary.json"
     if p.exists():
         raise SystemExit(f"refusing to overwrite {p}")
