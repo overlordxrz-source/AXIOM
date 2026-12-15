@@ -76,6 +76,12 @@ of one model, not evidence of unrestricted transfer.
 
 [F012](F012.md) extends F011: all proper subtask costs can miss a joint surcharge. The complete profile on a fixed signed graph recovers the relation up to local bit swaps, not absolute label identities. [Review](../../reviews/REVIEW_F012.md). This is signed graph balance and vertex frustration in a proof-purchase model, not a priority claim.
 
+## Prior art and novelty boundary
+
+Read the source-level audits [F005–8](AUDIT_F005_8.md) and [F009–11](AUDIT_F009_11.md) before stating a contribution. They compare proof ingredients, not just titles. No priority claim. Established algorithms, exponential-axis entropy rates, support antichains and elementary parity constructions are not discoveries here. The narrowest candidates for further scrutiny are F010's common-policy regret argument and F007–8's reduction from outside decisions to price recovery. Distinguish deterministic retirement from a fallible backup, and having to commit to one probe from having to supply a whole policy.
+
+For F011 the discovery oracle matters: a membership answer, a minimum price and a named optimal proof are different observations. The audit gives a stronger two-layer bound for unrestricted membership. For F012 the signed-graph result is a mechanism example rather than a new theory of balance. Next seek a counterexample beyond relabeling with the same full joint cost profile but different reusable support structure; require shared interfaces and charge alignment.
+
 ## Interaction with other tracks
 
 D005 shows that a correct reusable rewrite may fail to beat a cache. H2 measures the cost and value
