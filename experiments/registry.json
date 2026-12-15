@@ -736,6 +736,21 @@
    ],
    "gate": "P1 P2 P3 P6, see protocol",
    "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d002 > scratch/d002-replay.jsonl"
+  },
+  {
+   "id": "D003",
+   "hypothesis": "Can compiled discovery repay its setup via reuse?",
+   "preregistration": "research/preregistrations/D003.md",
+   "seeds": "10300..10311",
+   "predictions": [
+    0.9,
+    0.95,
+    0.95,
+    0.9,
+    0.9
+   ],
+   "gate": "Stop scaling D if identical payload and greater scalar setup reads",
+   "replay": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m experiments.d003 > scratch/d003-replay.jsonl"
   }
  ]
 }
