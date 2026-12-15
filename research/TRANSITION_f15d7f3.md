@@ -1,0 +1,9 @@
+# Continuity check at f15d7f3
+
+The Documents/Codex AXIOM entry points into a Claude scratch workspace. One worktree, main only, clean on entry, no stash listed. Checked tracked inventory, history, [previous audit](TRANSITION_20261215.md), reports and [program](PROGRAM_002.md). This does not establish completeness of unsaved work. Preserve a local git bundle outside scratch.
+
+* D005: summary, raw log and review retained. Parked after no strict all-control win; any reopening must retain the cache comparator.
+* E004: failed pilot gate (e.g. psex answered all 135), scan retained. Rebalance size/families before routing. E005: OPS-1 partial only; preserve outstanding generator, surfaces, verifier and beneficial/harmful translation checks. E006: blocked by both, still needs held-family curves against scratch and generic sharing. No E005/6 result directories found.
+* H3-E1: 25 main + two ceiling run files, negative finding and review. E1b: 48 run files, review and provenance caveats. Detachment is of source, not target. Sizing overlap not a transfer result. [Orbit factorial](experiment_reports/H3E2_orbit.md) supersedes pasted plan: disjoint by weight/count, not by whole mechanism; matched updates, 34.39% training macro vs 70% gate. No confirmatory architecture conclusion.
+* H2: 70 v2 run logs. [Timing](experiment_reports/H2_timing.md) accounts descriptively for part of reversal, not cause; same-time residual interval includes zero. [E2](experiment_reports/H2E2_pilot.md) failed transfer. Future intervention value differs from deletion sensitivity. Keep E3 gated.
+* Dedicated [H1](foundations/H1/README.md): F001–F009 plus F003b present. F005's constant ratio, F006 context dependence, F007/8 representation cost and F009 discovery cost are distinct. Do not conflate proof size with proof search or root choice with policy.
