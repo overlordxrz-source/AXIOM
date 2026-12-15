@@ -713,7 +713,7 @@
     0.95
    ],
    "gate": "Stop on missing full solution, wrong count or failed controls",
-   "replay": ".venv/bin/python experiments/d001.py > scratch/d001-replay.jsonl"
+   "replay": ".venv/bin/python -m experiments.d001 > scratch/d001-replay.jsonl"
   }
  ]
 }
