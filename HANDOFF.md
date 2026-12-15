@@ -18,7 +18,14 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 ## 2. Status in ten lines
 
 **Newest (2026-12-15 ~04:25):**
-- **H3-E1 is done and scored, but NOT yet reviewed.** The report is `research/experiment_reports/H3E1.md`; an
+- **H3-E1 is reviewed** (REVIEW_H3E1, independent agent). The preregistered verdict is established with caveats.
+  The report is corrected on the record (§7, inline [REVISED] tags).
+  - B4 ("off-manifold drift") is **withdrawn**, and restated as: the transition fails on its own graph outputs,
+    which training never fed back to it.
+  - The TP blow-up is rank-1 and hits 1–2 domains per seed.
+  - The next architecture should come first with a scale-fixed latent, plus training the transition on its own
+    outputs in every domain.
+- *(earlier line, superseded)* H3-E1 is done and scored, but NOT yet reviewed. The report is `research/experiment_reports/H3E1.md`; an
   independent review is running (packet `research/reviews/PACKET_H3E1.md`, output `REVIEW_H3E1.md`).
   - Preregistered verdict: H3-R is **not supported**. Q7 and Q8 miss; 2 of 11 predictions hit.
   - Q5, Q6 and Q11 are provisional until the ceiling runs finish (`results/H3E1_ceiling/`, note C1 in the
