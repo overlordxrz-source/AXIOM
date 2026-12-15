@@ -79,6 +79,26 @@ positive control, not a contribution.
   installed 5.18.1. Status: listing found; the paper was not read. Relevant to E003 because CMS UNSAT answers with
   Gauss come without a proof unless this is enabled; E003 uses CMS X2 (no XOR) for ground truth.
 
+
+**Added 2026-12-14 (prior-art pass for H3-E1 and H2-E1; search listings and abstracts only, no full papers read):**
+
+| neighbour | what it is | relevance to HRLR / H3-E1 |
+|---|---|---|
+| Slot Attention (Locatello et al., NeurIPS 2020, arXiv:2006.15055) | iterative competitive attention that binds input features to a set of slots | HRLR's workspace slots are of this kind: not new |
+| Relation Networks (Santoro et al., NIPS 2017, arXiv:1706.01427) | a shared MLP over all object pairs, summed (order-invariant relational module) | HRLR's relation module is of this kind: not new |
+| Tensor Product Representations (Smolensky 1990; secondary sources only) | role–filler binding by outer products | the "factorised relational workspace" lineage |
+| I-JEPA (Assran et al., CVPR 2023, arXiv:2301.08243) | predicts target *representations* from context, in embedding space | HRLR's transformation-prediction loss is a JEPA-style latent prediction: not new |
+| Coconut (Hao et al. 2024) | continuous latent reasoning steps in LMs | not re-found in this pass; listed from section C of the matrix |
+| S5 group composition: Chughtai et al. 2023 (arXiv:2302.03025); Stander et al. 2023 (arXiv:2312.06581); arXiv:2410.07476 | small networks *grok* S5 composition, generalising only after long training; mechanisms disputed | **design consequence:** any S5-based generalisation comparison must sweep the training budget. An architecture might "win" only by grokking earlier |
+
+**Owner's prior work (RepoBrain, 2026-12-14):** no relational-workspace implementation. The only match is
+npl-observatory's PyTorch telemetry hooks, possibly reusable for H3-M instrumentation, though its layout is
+specific to that project. `~/rsi-harness` concerns AXIOM-008, not this.
+
+**Novelty position:** HRLR's components (slots, relation modules, latent transition prediction) are each
+established. H3-E1 tests whether their *combination*, at matched budgets, gives the generalisation H3-R predicts. No
+novelty is claimed for the architecture.
+
 ## D. Novelty position (v0.1)
 
 No novelty is claimed. On current evidence: next-concept prediction (LCM), continuous latent reasoning (Coconut,
