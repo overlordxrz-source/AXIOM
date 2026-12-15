@@ -122,3 +122,20 @@ predictions only. The preregistered cells, outcomes and decision rule above are 
 **Interpretive consequence, fixed now.** If N1a and N1b hit, a C3 "pass" is not by itself evidence for M1 (gradient
 conflict). C3 removes both M1 and M5, so the two cannot be told apart in this design. A follow-up would separate
 them with a per-domain-centred or scale-fixed (LayerNorm or unit-sphere) TP.
+
+## Note N2 (2026-12-15, after REVIEW_H3E1, before any H3-E1b analysis; no H3-E1b result has been read)
+
+REVIEW_H3E1 (Attack 3) found that N1's description of M5 is incomplete.
+
+- **The blow-up has one shape.** In every TP model checked, ≥ 99.9% of the latent variance lies along one principal
+  direction, and the blow-up hits **1–2 domains per seed**.
+- **Where it lands varies.** It is mostly between domains in H s2, V s1 and V s2, but within one domain (bits) in
+  H s1.
+
+**M5 is therefore restated as: "TP's batch-variance normaliser is inflated by a rank-1 scale blow-up of one or two
+domains' latents."**
+
+- **What does not change.** N1a–N1d are unchanged and remain the scored predictions. They concern the growth of
+  `var_den` and which cells clear, and do not depend on the between/within distinction.
+- **What does change.** The follow-up remedy "per-domain-centred TP" would not close the within-domain form. A
+  scale-fixed latent would close both forms.
