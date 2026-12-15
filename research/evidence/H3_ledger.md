@@ -3,3 +3,4 @@
 | date | form | source | claim tag | verdict | note |
 |---|---|---|---|---|---|
 | 2026-12-14 | H3-S, H3-R, H3-M | — | — | NO EVIDENCE | Dimension count recorded (dense order-n tensor infeasible beyond n ≈ 8–10; factorised forms only). Prior art (LCM, Coconut, recurrent depth, Slot Attention) shows several H3 components already exist individually. |
+| 2026-12-15 | H3-E1b training diagnostic | [report](../experiment_reports/H3E1b.md), [review](../reviews/REVIEW_H3E1b.md) | Numeric, reviewed with four dirty-tree caveats | Impairment replicated | Full prediction loss 5/6 failures vs off 0/6. Weight .1 and detachment each 0/6. Cause unresolved. No change to H3-R. |

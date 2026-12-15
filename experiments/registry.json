@@ -675,6 +675,30 @@
     "A2 (pre-run, after DESIGN_REVIEW_H3E1): primary shortcut-free subsets with heuristic floors; TP loss same-encoding only (H/V tuning ran under old masking, disclosed); Q7/Q8/Q10/Q11 scoring fixes; compute-matched H@10k vs V@20k; ceiling threshold 0.8; retrieval init control + slot-mean variant; swap test demoted"
    ],
    "design_review": "research/reviews/DESIGN_REVIEW_H3E1.md: sound with caveats; all acted on in A2"
+  },
+  {
+   "id": "H3E1b",
+   "status": "scored 2026-12-15, independent agent review with provenance caveats",
+   "preregistration": "research/preregistrations/H3E1b.md",
+   "registration_commit": "9cf0088",
+   "addendum": "c1c7f42",
+   "report": "research/experiment_reports/H3E1b.md",
+   "review": "research/reviews/REVIEW_H3E1b.md",
+   "hits": [
+    "B1",
+    "B2",
+    "B5",
+    "N1a",
+    "N1b",
+    "N1c",
+    "N1d"
+   ],
+   "misses": [
+    "B3",
+    "B4",
+    "B6",
+    "B7"
+   ]
   }
  ]
 }

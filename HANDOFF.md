@@ -1,7 +1,23 @@
-# AXIOM handoff — live (2026-12-14)
+# AXIOM handoff — live (2026-12-15)
 
-This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and reviewed, REVIEW_003b acted on; see
-`research/reviews/`; Program 002 planned in `research/PROGRAM_002.md`).
+## Resume here · noon EST
+
+1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 53/70 terminal logs at noon.
+   Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.
+   Detached watcher PID 35398 writes scratch/h2e1v2_finish.log. It waits until 16:00 EST at most for runs done,
+   validates all 70 identities and terminal logs, then runs the original analysis once (180 s limit).
+   Forecast at 52 complete, 85% clean completion. Score when done. A timeout stops only the watcher.
+   Prior art: differs from cmd_analyse by refusing incomplete grids before scoring. Synthetic complete grid
+   accepted, missing and truncated logs rejected. Check driver errors and divergence even on success.
+2. Next read research/preregistrations/H2E1.md and results/H2E1v2/summary.json when present. Report each
+   forecast and matched comparison, commit logs, request independent replay before promoting. If no summary,
+   inspect watcher output first. Never overwrite evidence. No H2 verdict yet.
+3. H3-E1b finished 10:32 EST. Read research/experiment_reports/H3E1b.md and research/reviews/REVIEW_H3E1b.md.
+   Reviewed with four dirty-tree caveats. Lower weight and detachment restored training by 8k. Cause unresolved.
+   Next test fixed scale crossed with detachment after registration. Earlier H3-R unsupported. E004 redesign open.
+   The common principle remains an open question.
+
+## Historical context (superseded job states and work orders below)
 
 ## 1. Read first
 
