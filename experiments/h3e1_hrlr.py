@@ -229,6 +229,7 @@ def chosen_lr(cfg):
 
 def cmd_run(cfg, arm, seed):
     outdir = ROOT / "results" / cfg["namespace"]
+    outdir.mkdir(parents=True, exist_ok=True)  # ceiling runs crashed without this (2026-12-15)
     f = outdir / f"run_{arm}_s{seed}.jsonl"
     if f.exists():
         raise SystemExit(f"refusing to overwrite {f}")
