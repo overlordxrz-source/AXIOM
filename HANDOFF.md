@@ -17,7 +17,33 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
 
 ## 2. Status in ten lines
 
-**Newest (2026-12-14, late; PI authorised PyTorch, Kissat and starting H2/H3):**
+**Newest (2026-12-15 ~04:25):**
+- **H3-E1 is done and scored, but NOT yet reviewed.** The report is `research/experiment_reports/H3E1.md`; an
+  independent review is running (packet `research/reviews/PACKET_H3E1.md`, output `REVIEW_H3E1.md`).
+  - Preregistered verdict: H3-R is **not supported**. Q7 and Q8 miss; 2 of 11 predictions hit.
+  - Q5, Q6 and Q11 are provisional until the ceiling runs finish (`results/H3E1_ceiling/`, note C1 in the
+    preregistration).
+  - Exploratory findings:
+    1. Iterating an op-indexed latent transition drives compositional and length generalisation. V-TP scores
+       0.99 / 0.95, against 0.00 / 0.01 for the transformer.
+    2. The TP loss is gamed: its batch-variance denominator inflates 10³–10⁸×, so it impairs learning.
+    3. Slots give no gain and lose cross-domain transfer.
+    4. The T_xdom failure is off-manifold drift (chain repair).
+- **H3-E1b** is running (48 runs, `results/H3E1b/`). Addendum N1 (the normaliser-exploitation hypothesis M5,
+  committed before any TP cell ran) is scored at its analysis.
+- **H2-E1 v1 was superseded before registration**: its token-MLP failed sizing. **v2** puts module-structured,
+  maskable encoder FF units on the V-TP substrate (`axiom/h2/modvec.py`, `experiments/h2e1_modvec.py`,
+  `configs/h2e1v2.json`, `tests/test_h2_modvec.py`). The draft preregistration is `research/preregistrations/H2E1.md`.
+  - Next: the sizing probe (queued after the E004 pilot), fill §8, design review, commit as preregistered, tune, then
+    70 runs.
+- **E004:** the gate-2 pilot is queued after the ceiling runs (`configs/e004_pilot.json`). Check it with
+  `scripts/e004_gate2.py results/E004_pilot`.
+- **Slot queue:**
+  - slot A: H3-E1b (until about 08:00);
+  - slot B: ceiling reruns (`scripts/h3e1_ceiling_after_probe.sh`), then the E004 pilot
+    (`scripts/e004_pilot_after_ceiling.sh`), then the H2 v2 probe (`scripts/h2e1v2_probe_after_pilot.sh`).
+
+**Earlier (2026-12-14, late; PI authorised PyTorch, Kissat and starting H2/H3):**
 - O4 is recorded (`research/observations/OBSERVATIONS_001.md`): existence, visibility, applicability and utility are
   four different properties.
 - PyTorch 2.15.0 (`.venv`, ml extra) and Kissat 4.0.4 (Homebrew) are installed. numpy is still 2.2.6.
@@ -85,7 +111,7 @@ This is the single live handoff, updated 2026-12-14 (fourth pass: E003b run and 
     By the same-solver handover ratio, the representational advantage is large only where CMS loses the structure
     (REVIEW_003b).
   - Deterministic guard: within 1.26× of the oracle.
-- H2 and H3: **no evidence of any kind yet.** No neural model has been trained.
+- H2 and H3: *(superseded 2026-12-15)* ~~no evidence of any kind yet~~. H3-E1 now has unreviewed confirmatory results (see Newest). H2 has none yet.
 - Honest odds:
   - Learned selection beats the best deterministic guard on a distribution where guards can be wrong (E004): about
     0.35. Learned arms have lost to static or simple rules in E002 and E003, and E003b never exercised a guard.
