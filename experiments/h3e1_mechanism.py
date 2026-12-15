@@ -60,6 +60,7 @@ def swap_test(model, d, rng):
 
 def main(cfgp):
     cfg = json.loads(Path(cfgp).read_text())
+    torch.set_grad_enabled(False)
     torch.set_num_threads(cfg["threads"])
     D = H3.load_data(cfg)
     raw = U.build_splits(cfg["universe"], cfg["data_seed"])
