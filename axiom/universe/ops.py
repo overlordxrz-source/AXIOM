@@ -133,20 +133,24 @@ def vocab() -> list[str]:
     return toks
 
 
-def instance(domain: str, enc: str, state, ops, rng: random.Random) -> dict:
+def instance(domain: str, enc: str, state, ops, rng: random.Random, mv_reserve: bool = False) -> dict:
     toks = [domain] + encode(domain, enc, state, rng) + ["|"] + list(ops)
     return {"domain": domain, "enc": enc, "state": state_key(domain, state), "ops": "".join(ops),
             "tokens": toks, "answer": canonical(domain, apply_ops(domain, state, ops)),
             # transformation-prediction target: the state after the FIRST op, re-encoded. e3 is never used for a
             # half-B state (that combination is reserved for T_enc), so the target encoding falls back to e1.
             "state_after_first": state_key(domain, apply_op(domain, state, ops[0])) if ops else None,
-            "tokens_after_first": ([domain] + encode(domain, _tp_enc(domain, enc, apply_op(domain, state, ops[0])),
+            "tokens_after_first": ([domain] + encode(domain, _tp_enc(domain, enc, apply_op(domain, state, ops[0]), mv_reserve),
                                                      apply_op(domain, state, ops[0]), rng)) if ops else None,
-            "tp_enc": _tp_enc(domain, enc, apply_op(domain, state, ops[0])) if ops else None}
+            "tp_enc": _tp_enc(domain, enc, apply_op(domain, state, ops[0]), mv_reserve) if ops else None}
 
 
-def _tp_enc(domain, enc, new_state):
-    return "e1" if enc == "e3" and half_of(domain, new_state) == "B" else enc
+def _tp_enc(domain, enc, new_state, mv_reserve=False):
+    if enc == "e3" and half_of(domain, new_state) == "B":
+        return "e1"
+    if mv_reserve and enc == "e2" and quarter_of(domain, new_state) == 3:
+        return "e1"
+    return enc
 
 
 # --------------------------------------------------------------------------------------------- splits
@@ -182,7 +186,7 @@ def build_splits(cfg: dict, seed: int) -> dict[str, list[dict]]:
                 enc = rng.choice(["e1", "e2"])  # e3 of half-B states is reserved for T_enc
             if mv_reserve and enc == "e2" and quarter_of(domain, st) == 3 and half is None:
                 enc = "e1"  # H2-E1: e2 of quarter-3 states is reserved for meta-validation
-            out.append(instance(domain, enc, st, rng.choice(seqs), rng))
+            out.append(instance(domain, enc, st, rng.choice(seqs), rng, mv_reserve))
         return out
 
     def train_like(k):
