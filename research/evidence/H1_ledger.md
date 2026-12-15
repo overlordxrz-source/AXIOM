@@ -46,3 +46,7 @@ Entries are append-only. A withdrawn entry stays, marked WITHDRAWN with the reas
 | 2026-12-15 | F003b | [proof](../foundations/H1/F003b.md), [review](../reviews/REVIEW_F003b.md) | analytic | exact minimax | Selector discovery in the stated oracle model. |
 | 2026-12-15 | F004 | [proof](../foundations/H1/F004.md), [review](../reviews/REVIEW_F004.md) | analytic + exact | threshold | One independent backup; 320/1296 strict interruption gains. |
 | 2026-12-15 | F005 | [proof](../foundations/H1/F005.md), [review](../reviews/REVIEW_resume.md) | analytic | iff criterion | Constant price per success iff a ratio-minimizing prefix extends optimally. Not universal. |
+| 2026-12-15 | F006 | [proof](../foundations/H1/F006.md), [review](../reviews/REVIEW_AX6.md) | analytic + exact | local dimension two | One independent backup; continuous encoders. |
+| 2026-12-15 | F007 | [proof](../foundations/H1/F007.md), [review](../reviews/REVIEW_F007.md) | analytic + exact | dimension n | Veto plus backup. 780 checks; timing caveat. |
+| 2026-12-15 | F008 | [proof](../foundations/H1/F008.md), [review](../reviews/REVIEW_F008.md) | analytic | approximate coding | Fair OR with sorted labels; unrestricted outside prices. |
+| 2026-12-15 | F009 | [proof](../foundations/H1/F009.md), [review](../reviews/REVIEW_F009.md) | analytic + exact | minimax discovery | One hidden price, singleton access, 14 small budgets. |

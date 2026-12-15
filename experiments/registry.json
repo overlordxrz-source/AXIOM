@@ -932,6 +932,39 @@
    "review": "research/reviews/REVIEW_resume.md",
    "seeds": "1..10 paired across seven arms",
    "replay": ".venv/bin/python -m scripts.h2e1v2_audit"
+  },
+  {
+   "id": "AX6",
+   "status": "F006 crossing and retrospective H2 timing decomposition reviewed",
+   "preregistration": "research/preregistrations/AX6.md",
+   "report": "research/foundations/H1/F006.md",
+   "timing": "research/experiment_reports/H2_timing.md",
+   "review": "research/reviews/REVIEW_AX6.md",
+   "replay": ".venv/bin/python -m experiments.ax6"
+  },
+  {
+   "id": "F007",
+   "status": "Reviewed, 780 exact checks; registration timestamp caveat",
+   "preregistration": "research/preregistrations/F007.md",
+   "report": "research/foundations/H1/F007.md",
+   "review": "research/reviews/REVIEW_F007.md",
+   "replay": ".venv/bin/python -m experiments.f007"
+  },
+  {
+   "id": "F009",
+   "status": "Reviewed, 14 small exact checks",
+   "preregistration": "research/preregistrations/F009.md",
+   "report": "research/foundations/H1/F009.md",
+   "review": "research/reviews/REVIEW_F009.md",
+   "replay": ".venv/bin/python -m experiments.f009"
+  },
+  {
+   "id": "H2E2-pilot",
+   "status": "Reviewed, transfer gate missed; deletion sensitivity passed",
+   "preregistration": "research/preregistrations/H2E2_pilot.md",
+   "report": "research/experiment_reports/H2E2_pilot.md",
+   "review": "research/reviews/REVIEW_AX6.md",
+   "replay": "python3 -B experiments/h2e2_pilot.py"
   }
  ]
 }

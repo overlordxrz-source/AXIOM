@@ -47,9 +47,28 @@ per success across all backup reliabilities. It works for independent OR,
 but already fails for a three-edge series/parallel network.
 [Independent agent review](../../reviews/REVIEW_resume.md).
 
-Next: can the criterion be decided efficiently from network structure, without
-enumerating prefixes? Start with series chains, then parallel compositions.
-Distinguish deciding that a constant exists from finding it and executing a policy.
+## What an abstraction must remember
+
+[F006](F006.md) gives a two-dimensional local obstruction, plus the known
+disjoint-chain ordering rule as a positive control. [Review](../../reviews/REVIEW_AX6.md).
+[F007](F007.md) changes only the questions the abstraction must answer:
+one backup needs one coordinate for a fair OR; adding a veto requires n
+continuous coordinates even for a first decision. [Review](../../reviews/REVIEW_F007.md).
+
+[F008](F008.md) shows how bounded regret changes that conclusion. With sorted
+labels and bounded internal prices, k continuous coordinates give worst-case
+regret of order 2^−k for k<n. External prices are unrestricted.
+[Review](../../reviews/REVIEW_F008.md). [F009](F009.md) charges for discovering
+a hidden cheap test. Equal endpoint entropy and statistical distance do not
+fix planning cost. [Review](../../reviews/REVIEW_F009.md).
+
+Working hypothesis: what transfers is the relation between allowed
+observations, residual obligations, external challenges and the price
+of learning the abstraction. Next test a bounded-price context and an
+unrelated proof-search domain. Require an explicit mapping, charge for
+finding it, and reject it if it preserves values but changes required
+actions. The current network and Boolean examples are two presentations
+of one model, not evidence of unrestricted transfer.
 
 ## Interaction with other tracks
 

@@ -1,4 +1,4 @@
-# H2-E2 pilot · 2026-12-15 · provisional, independent review pending
+# H2-E2 pilot · 2026-12-15 · [independent agent review](../reviews/REVIEW_AX6.md)
 
 **Transfer T failed; deletion mechanism M passed.** The learned judge
 identified useful modules, but fixed ablation also did. Learning a mixture
