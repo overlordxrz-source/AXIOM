@@ -1,0 +1,1 @@
+Attack research/foundations/H1/F010.md and F011.md, especially common policy reduction, powers, topology, antichain converse and cost model. Replay .venv/bin/python -m experiments.f010 and experiments.f010b without redirecting to evidence, compare results/F010 and both registrations, independently check a tiny witness. State errors and scope. No edits to evidence.
