@@ -1,0 +1,142 @@
+{
+ "H_s1": {
+  "mean_drop": {
+   "arr": 0.381,
+   "bits": 0.33,
+   "graph": 0.415
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 4,
+   "bits": 0,
+   "graph": 4
+  },
+  "corr_arr_graph": -0.203,
+  "corr_arr_bits": -0.204
+ },
+ "H_s2": {
+  "mean_drop": {
+   "arr": 0.445,
+   "bits": 0.431,
+   "graph": 0.386
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 4,
+   "bits": 4,
+   "graph": 4
+  },
+  "corr_arr_graph": 0.413,
+  "corr_arr_bits": 0.982
+ },
+ "H_s3": {
+  "mean_drop": {
+   "arr": 0.02,
+   "bits": 0.404,
+   "graph": 0.319
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 0,
+   "bits": 3,
+   "graph": 2
+  },
+  "corr_arr_graph": 0.24,
+  "corr_arr_bits": 0.991
+ },
+ "H_s4": {
+  "mean_drop": {
+   "arr": 0.001,
+   "bits": 0.369,
+   "graph": 0.264
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 0,
+   "bits": 1,
+   "graph": 2
+  },
+  "corr_arr_graph": NaN,
+  "corr_arr_bits": NaN
+ },
+ "H_s5": {
+  "mean_drop": {
+   "arr": 0.845,
+   "bits": 0.611,
+   "graph": 0.497
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 10,
+   "bits": 10,
+   "graph": 5
+  },
+  "corr_arr_graph": 0.366,
+  "corr_arr_bits": 0.752
+ },
+ "H-TP_s1": {
+  "mean_drop": {
+   "arr": 0.279,
+   "bits": 0.12,
+   "graph": 0.431
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 2,
+   "bits": 0,
+   "graph": 3
+  },
+  "corr_arr_graph": 0.089,
+  "corr_arr_bits": 0.572
+ },
+ "H-TP_s2": {
+  "mean_drop": {
+   "arr": 0.297,
+   "bits": 0.132,
+   "graph": 0.397
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 3,
+   "bits": 0,
+   "graph": 4
+  },
+  "corr_arr_graph": 0.27,
+  "corr_arr_bits": 0.401
+ },
+ "H-TP_s3": {
+  "mean_drop": {
+   "arr": 0.328,
+   "bits": 0.116,
+   "graph": 0.473
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 5,
+   "bits": 0,
+   "graph": 5
+  },
+  "corr_arr_graph": 0.396,
+  "corr_arr_bits": 0.073
+ },
+ "H-TP_s4": {
+  "mean_drop": {
+   "arr": 0.386,
+   "bits": 0.113,
+   "graph": 0.434
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 3,
+   "bits": 0,
+   "graph": 4
+  },
+  "corr_arr_graph": 0.43,
+  "corr_arr_bits": 0.095
+ },
+ "H-TP_s5": {
+  "mean_drop": {
+   "arr": 0.354,
+   "bits": 0.16,
+   "graph": 0.62
+  },
+  "n_slots_drop_ge_0.5": {
+   "arr": 4,
+   "bits": 1,
+   "graph": 8
+  },
+  "corr_arr_graph": -0.525,
+  "corr_arr_bits": 0.744
+ }
+}
