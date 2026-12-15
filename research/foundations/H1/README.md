@@ -74,6 +74,8 @@ of one model, not evidence of unrestricted transfer.
 
 [F010](F010.md): bounded prices in [1,2] make the root constant but exact complete policies need n continuous coordinates. The regret bound is not an equality. [F011](F011.md): minimal support families characterize shared Horn purchases, not proof order. The storage lower bound assumes the decoder does not already know the instance-specific free clauses. [Independent review and strict counterexamples](../../reviews/REVIEW_F010.md). Next: characterize what a bounded number of jointly required lemmas can reveal; singleton responses already fail on four labels. Separate discovery from execution.
 
+[F012](F012.md) extends F011: all proper subtask costs can miss a joint surcharge. The complete profile on a fixed signed graph recovers the relation up to local bit swaps, not absolute label identities. [Review](../../reviews/REVIEW_F012.md). This is signed graph balance and vertex frustration in a proof-purchase model, not a priority claim.
+
 ## Interaction with other tracks
 
 D005 shows that a correct reusable rewrite may fail to beat a cache. H2 measures the cost and value
