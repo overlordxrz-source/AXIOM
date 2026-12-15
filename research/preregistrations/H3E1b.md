@@ -86,7 +86,9 @@ About 48 runs × up to 8,000 steps.
 - **Total:** about 3 h of 2-job wall time.
 - **Order:** after the H3-E1 grid, sharing slots with H2-E1.
 
-## Addendum N1 (2026-12-15 ~04:30, after H3-E1's confirmatory results and before any H3-E1b TP cell had run)
+## Addendum N1 (2026-12-15 04:01, after H3-E1's confirmatory results and before any H3-E1b TP cell had run)
+
+*Correction: this heading first said "~04:30", a guess. The authoritative time is commit c1c7f42 at 04:01:24. The first C1 file (`run_C1_s11.jsonl`) was created at 04:02:52, so the order is as claimed.*
 
 **What was seen.** Only C0 seed 11 (λ = 0, no TP) had any H3-E1b data. H3-E1 had finished. A light scratch check
 (`scripts/h3e1_gapcheck.py`, output `results/H3E1/gapcheck.txt`) on its saved models found the following.
