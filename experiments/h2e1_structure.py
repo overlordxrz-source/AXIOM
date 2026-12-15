@@ -50,7 +50,7 @@ def acc(model, d, bs=1000, mod_off=None):
         ok.append(((p == ans) | (ans == -100)).all(1))
     model.train()
     ok = torch.cat(ok).numpy()
-    out = {"all": float(ok.mean())}
+    out = {"all": float(ok.mean()), "items": np.packbits(ok).tobytes().hex()}
     for dom in U.DOMAINS:
         s = d["dom"] == dom
         if s.any():
@@ -197,7 +197,11 @@ def cmd_analyse(cfg):
         R[(rows[0]["arm"], rows[0]["seed"])] = {"ckpt": {r["step"]: r for r in rows if "acc" in r},
                                                 "final": next((r for r in rows if r.get("final")), None)}
     arms = list(MM.ARMS)
-    A = lambda a, s, st, sp: R[(a, s)]["ckpt"][st]["acc"][sp]["all"]  # noqa: E731
+    PM = H3.primary_masks(cfg)  # shortcut-free primary subsets, as in H3-E1 A2 (T_enc: all items)
+
+    def A(a, s, st, sp):
+        r = R[(a, s)]["ckpt"][st]["acc"][sp]
+        return H3.item_acc(r, PM[sp]["mask"]) if sp in PM else r["all"]
     seeds = sorted({s for (_, s) in R})
     out = {"table": {}, "gap": {}, "verdict": {}, "mechanism": {}, "cpu_s": {}, "nonzero": {}}
     for a in arms:
@@ -229,6 +233,10 @@ def cmd_analyse(cfg):
         d = [m["drop_top"] - m["drop_random_mean"] for m in ms]
         mu, se = float(np.mean(d)), float(np.std(d, ddof=1) / math.sqrt(len(d)))
         out["mechanism"][a] = {"targeted_minus_random": mu, "ci": [mu - H3.T975[len(d) - 1] * se, mu + H3.T975[len(d) - 1] * se]}
+    out["primary_subsets"] = {sp: {k: v for k, v in PM[sp].items() if k != "mask"} for sp in PM}
+    out["not_tested"] = [sp for sp in ("T_enc", "T_comp") if all(out["table"][a][str(max(cfg["checkpoints"]))][sp] < PM[sp]["floor"] for a in arms)]
+    if "T_enc" in out["not_tested"]:
+        out["verdict"]["H2-R"] = "NOT TESTED (T_enc at floor for every arm)"
     p = ROOT / "results" / cfg["namespace"] / "summary.json"
     if p.exists():
         raise SystemExit(f"refusing to overwrite {p}")

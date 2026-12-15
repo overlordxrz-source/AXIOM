@@ -1,0 +1,6 @@
+{"namespace": "H2E1", "data_seed": 0,
+ "universe": {"held_pairs": [["s","r"],["t","R"],["r","t"]], "n_train": 30000, "n_val": 3000, "n_test": 3000, "h2_metaval": true},
+ "threads": 2, "batch": 128, "warmup": 500, "wd": 0.01, "probe_steps": 3000,
+ "topo_every": 250, "topo_until": 0.75, "tau": 0.001, "mv_batch": 1000, "min_effect": 0.02,
+ "lr_grid": [0.0003, 0.001, 0.003], "tune_seed": 100, "tune_steps": 6000,
+ "seeds": [1, 2, 3, 4, 5], "checkpoints": [2000, 6000, 15000]}
