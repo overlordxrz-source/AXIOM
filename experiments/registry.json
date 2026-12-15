@@ -614,7 +614,7 @@
     }
    ],
    "criteria": "see document section 7",
-   "status": "PREREGISTERED, not run",
+   "status": "RUN 2026-12-14 (results/E003b, commit ff5a9dd, clean); self-reported; independent review pending",
    "amendments": [
     {
      "id": "A1",
@@ -627,7 +627,25 @@
       "Pilot (312 instances, 0 wrong, 0 bad certificates, 1 X2 timeout): hardness separation Spearman(h, rho) 0.73-0.86 and Spearman(h, g) -0.21 to 0.10 within (mode, V); all g levels populate bins 1e3-1e4 and 1e4-1e5. Runtime 280 s at 2 shards, so the confirmatory set (2,080 instances) is about 30 min: no change to per_cell, time limit or bins."
      ]
     }
-   ]
+   ],
+   "scoring": {
+    "Q1": "HIT",
+    "Q2": "MISS (Spearman 0.65-0.81 holds; 14/30 series peak at rho=0.4)",
+    "Q3": "HIT (0.15)",
+    "Q4": "HIT (0.60 [0.55,0.66])",
+    "Q5": "HIT (mostly CMS fixed per-call cost)",
+    "Q6": "HIT",
+    "Q7": "HIT (mechanism: CMS repaired the split part itself)",
+    "Q8": "MISS (refuting guard arms skip CMS)",
+    "Q9": "MISS (1.257 vs 1.25)",
+    "score": "6/9"
+   },
+   "verdicts": {
+    "applicability_boundary": "SUPPORTED for strengthening-hidden structure (shorten, mixed); NOT for split (CMS repairs it)",
+    "repair_probes": "SUPPORTED as preregistered; representational part limited to shorten g>=8 and mixed g=16 at h>=1e4 (adj. ratio 0.008-0.023); elsewhere CMS fixed per-call cost (median 0.033 s)",
+    "guard_suffices": "NOT MET (1.257 mean, 1.05 median vs oracle); room ~0.5 ms/instance",
+    "composition": "subsumption repair (probe) + elimination repair (CMS) compose: Psx 0 conflicts on mixed"
+   }
   }
  ]
 }
