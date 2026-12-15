@@ -6,6 +6,7 @@ fail on its own. Start with `HANDOFF.md` for the live state.
 
 | file | what |
 |---|---|
+| [H1 foundations](research/foundations/H1/README.md) | mathematical conjecture, proofs, counterexamples and boundaries |
 | `HANDOFF.md` | live state, next steps, how to continue |
 | `RESEARCH_CHARTER.md` | definitions (problem tuple, routes, cost model, optimality levels), evidence rules |
 | `HYPOTHESES.md` | H1/H2/H3 in strong, restricted and falsifiable forms; independence table |

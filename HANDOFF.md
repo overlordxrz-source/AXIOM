@@ -2,7 +2,7 @@
 
 ## Resume here · noon EST
 
-1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 59/70 terminal logs at 12:26 EST.
+1. H2-E1 v2 (adaptive module regrowth) is active. Tuning finished (112cacb), 65/70 terminal logs at 12:47 EST.
    Driver PID 98386, results/H2E1v2/{driver.log,runs.log}. Leave its two slots alone. Never rerun partial logs.
    Detached watcher PID 35398 writes scratch/h2e1v2_finish.log. It waits until 16:00 EST at most for runs done,
    validates all 70 identities and terminal logs, then runs the original analysis once (180 s limit).
@@ -29,9 +29,15 @@
 7. D004 complete. Read research/experiment_reports/D004.md and research/reviews/REVIEW_D004.md.
    Exact finite rewrite recovery. 16/32 clean wins against registered baselines at 256 rounds.
    Improved post-hoc cache tied 16 and beat miner on 16. Park scaling this two-variable workload.
-8. Prioritize H2 review when ready. Next D005 should test reuse of frozen rewrites on larger unseen
-   expressions with many variables. Count distinct inputs, compare local caching and shared subexpressions,
-   include storage, dispatch and failed search. Preregister before generating test data. No D005 runs.
+8. D005 reviewed. See research/experiment_reports/D005.md. Park this scale-up. M beat B on 27/32
+   unforced clean trees but had zero strict wins across all comparators in either clean regime.
+9. H1 foundations is a separate standing track. Read research/foundations/H1/README.md first.
+   F001 and F002 proofs reviewed for their finite models. P3 missed. Post-hoc regrouping repaired
+   all 40 fixed-parse losses through six leaves. F003 next, including unequal prices and reliabilities.
+10. HRLR H3-E2 mechanical preflight reviewed (research/experiment_reports/H3E2_smoke.md).
+    Training-only, no performance conclusion. Register validation sizing after capacity is free.
+11. H2 when complete: run .venv/bin/python -m scripts.h2e1v2_audit from repo root after summary.json.
+    Independently review, check source hashes, interval signs and interpretation before promotion.
 
 ## Historical context (superseded job states and work orders below)
 

@@ -790,6 +790,9 @@
   },
   {
    "id": "D005",
+   "status": "Independent replay passed. P3 missed, scale-up parked",
+   "report": "research/experiment_reports/D005.md",
+   "review": "research/reviews/REVIEW_D005.md",
    "hypothesis": "Frozen D004 rewrites transfer to 12-input trees",
    "preregistration": "research/preregistrations/D005.md",
    "seeds": "122800..122895 on fixed D004 tables",
@@ -806,6 +809,9 @@
   },
   {
    "id": "F002",
+   "status": "Reviewed. P1 P2 hit, P3 missed",
+   "report": "research/foundations/H1/F002.md",
+   "review": "research/reviews/REVIEW_F002.md",
    "hypothesis": "Reliability and formula action transfer; depth-first stress",
    "preregistration": "research/preregistrations/F002.md",
    "seeds": "exhaustive 1..6",
@@ -819,6 +825,9 @@
   },
   {
    "id": "H3E2-smoke",
+   "status": "Reviewed mechanical checks only, P1-P3 hit",
+   "report": "research/experiment_reports/H3E2_smoke.md",
+   "review": "research/reviews/REVIEW_H3E2_smoke.md",
    "hypothesis": "Engineering preflight only",
    "preregistration": "research/preregistrations/H3E2_smoke.md",
    "seeds": "211",
@@ -832,6 +841,9 @@
   },
   {
    "id": "F002-regroup",
+   "status": "Reviewed post-hoc. All 40 repaired",
+   "report": "research/foundations/H1/F002.md",
+   "review": "research/reviews/REVIEW_F002_regroup.md",
    "hypothesis": "Post-hoc regrouping audit",
    "preregistration": "research/preregistrations/F002_regroup.md",
    "seeds": "same 1619 parses",

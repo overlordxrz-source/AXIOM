@@ -7,6 +7,11 @@ Definitions used below (problem class Π, route r = (φ, S, ψ), cost C_total, d
 
 ## H1 — Universal Optimality Hypothesis (UOH)
 
+**H1-F · foundations (added 2026-12-15).** Which invariants preserve optimal actions across
+domains, and can the correspondence be discovered cheaply? Compare the answer, the path,
+the policy and its discoverer separately. See [the parallel theory track](research/foundations/H1/README.md)
+for finite theorems and open questions. H1-S below stays closed as stated.
+
 **Strong form (H1-S).** For every sufficiently specified problem there is a representation in which its optimal
 solution is cheap to reach, and a general mechanism finds that representation.
 
