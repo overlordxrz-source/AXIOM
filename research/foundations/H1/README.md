@@ -70,6 +70,10 @@ finding it, and reject it if it preserves values but changes required
 actions. The current network and Boolean examples are two presentations
 of one model, not evidence of unrestricted transfer.
 
+## Bounded prices and proof reuse
+
+[F010](F010.md): bounded prices in [1,2] make the root constant but exact complete policies need n continuous coordinates. The regret bound is not an equality. [F011](F011.md): minimal support families characterize shared Horn purchases, not proof order. The storage lower bound assumes the decoder does not already know the instance-specific free clauses. [Independent review and strict counterexamples](../../reviews/REVIEW_F010.md). Next: characterize what a bounded number of jointly required lemmas can reveal; singleton responses already fail on four labels. Separate discovery from execution.
+
 ## Interaction with other tracks
 
 D005 shows that a correct reusable rewrite may fail to beat a cache. H2 measures the cost and value

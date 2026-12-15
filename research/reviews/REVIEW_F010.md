@@ -1,0 +1,37 @@
+# Independent agent review · F010 / F011 at e39d65d
+
+**Established as stated in the restricted models**, including both withdrawals. The deterministic maximum lower bound survives; equality does not extend even to all bounded prices. Prior art: F007/8 supply the threshold and topology technique, not the bounded whole-policy lower bound. No novelty or general transfer assessment.
+
+## F010 attacks
+
+- **PASS — root and common reduction.** Fix the shared message and challenge. After pruning, a success before e forces e next. On the all-failure path either e interrupts, hence is paid in every world (simulate the same tree on true and save the prefix on false), or the OR finishes first. In the latter case, for that very permutation of m=n+1 tests with OR cost V, old minus e-first cost is V/2 − s/2^m ≥ (2^m−1−s)/2^m > 0. This holds separately for both vectors without choosing different permutations. Thus e is uniquely optimal first, even at the endpoints. With no floor one can scale a bounded open chamber and a bounded t interval enclosing it: V is uniformly bounded there for fixed m, so the same scaling fits all separating s. A cap alone cannot force the root.
+- **PASS — powers and quantifiers.** On e=true only the failure chain continues. At fixed d slot, the remaining position weights decrease and both price vectors have the same label order. Sorting improves both. Positions h,h+1 have unconditional weights 2^−h, 2^(−h−1); swapping d right changes cost by (a_h−t)2^(−h−1). For j<i every crossed term through i favors moving right on a; for j≥i moving left through i favors b. The i term alone gives gap × 2^(−i−2). Further optimization cannot reduce the demonstrated regret. No price revelation, randomization or arbitrary label orders allowed: mixing the two optimal orders equally halves the worst expected loss in the one-label witness.
+- **PASS — topology and upper bound.** Exactness forces injectivity on the open interior; zero-padding contradicts invariance of domain below n. With r=k+1, widths 2^(i−r−2) sum to (1−2^−r)/2, leaving gaps and room for a fixed tail. Radial antipodes on the boundary differ by a full width somewhere; Borsuk–Ulam for a continuous encoder into R^k (constant for k=0) yields a collision. Width times the coefficient is 2^(−r−4)=2^(−k−5). Only the box method, not F008’s unbounded challenge, transfers. On a sorted true optimum each omitted label i costs at most one extra unit with reach ≤2^−i. Optimizing the inflated instance then restoring prices proves the upper bound even with ties.
+- **PASS — comparison model.** The worst case ranges over inputs: strictly interior labels permit all n+1 slots and each has a different optimal failure path. A binary comparison tree must distinguish them; balanced insertion suffices. Not every endpoint-containing list permits every slot, nor is this a bound on comparisons actually executed on every world, preprocessing, or unrestricted decoding.
+
+## Replay and failed forecasts
+
+**PASS — both replays.** From the repo root, `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m experiments.f010` and likewise `experiments.f010b`: both exit 0, zero errors/warnings, empty stderr, stdout byte-identical to `results/F010/registered.txt` and `revision.txt` respectively (95% replay prediction hit). Exact lines:
+
+```
+first miss in ticks (5, Fraction(11, 2), 5) (6, Fraction(11, 2), 5) 1 1/8
+root/value checks 1080 flip controls 4 pair-coordinate checks 187 misses 187
+DAG [[2, 2], [2, 3], [3, 2]] tree joint cost 3
+```
+```
+('equal', 'equal') (5,) (6,) 1 1/8 1/8 1/8
+('above', 'equal') (5, 6) (8, 9) 1 7/16 3/8 3/8
+Counter({('equal', 'equal'): 185, ('above', 'equal'): 2})
+```
+
+Git order: registration d9c18af, first log and revision registration 9d53525, revision log e39d65d. This is not independent proof of execution timing. The DP charges each probe once per compatible completion; unknown −1 is truthy in the all-zero test. Summed prices minimize summed cost because the world weights and feasible trees coincide, not because this minimizes maximum regret. The revision reuses that DP. Exit status alone does not score either forecast.
+
+- **PASS** original 95% value/root and four flips; the code checks optimal value and all roots, not every continuation. Sorted continuation follows by exchange. **FAIL** original 85% doubled-sum gate in every case, not a refutation of the max bound. **FAIL** revised >95% sum equality; **PASS** grid rank-max equality only. Both exceptions use (5,6) versus (8,9): at i=1,2 respectively the minimum sums are 7/16, 5/16 and minimum maxima 3/8, 3/16 ticks. Both coordinates straddle t, so selecting a common order incurs additional loss.
+- **PASS — independent exact tree enumeration, zero errors/warnings.** Without importing repo code I partitioned full bit strings at every unused probe until output was constant, took Cartesian products of child trees and recorded per-label world visit counts. Dotting counts with each price vector and dividing by world count gives paired costs before minimization. Among 10 reduced trees for (5) vs (6), t=11/2, s=5, minimum sum and minimum max are both 1/8 tick: either sorted choice loses zero on one input and 1/8 on the other. Equalizing inputs gave both zero; s=500 excluded e on both. Among 276 trees for each two-label challenge I got the two exceptions above.
+- **FAIL if extrapolated — strict max example.** In sixths, a=(6,7,8), b=(10,11,12), t=9, s=6, i=2. All 269400 reduced trees give minimum max 5/16 ticks, strictly above target 1/4; minimum sum 9/16 even exceeds twice target. Independent rank check: regret pairs in sixteenths of a tick are (17,0), (5,4), (1,8), (0,11). This supports the manuscript’s warning, not a defect in the inequality.
+
+## F011 attacks
+
+- **PASS — converse and composition.** Take U to contain all paid labels, every subset purchasable, free background fixed within an instance. Forward closure is monotone even with cycles. Any optimum contains S and some minimal support P; any excess outside their union contradicts unit positive costs. Conversely every minimizing union works. Equality to |S| detects sufficiency, including empty support and impossible goal (infinite cost); the half-unit alternative strictly separates. Joint sufficiency requires both supports inside the same purchase, hence minimal unions. This determines purchases, not proof traces. Restricting challenges can break recovery: on four labels the two perfect matchings {12,34} and {13,24} both give cost two on empty and all singleton challenges, but differ on 12.
+- **PASS — size and discovery.** For a fresh goal and independent paid facts, one free implication per selected middle set realizes exactly its upward closure. Free rules vary across instances and cannot be free decoder side information for the bit bound. All subfamilies require distinct messages. For m≥2 every larger set contains multiple middle sets, so deleting just one changes only that query. On the full-family transcript each omitted middle query leaves its deletion indistinguishable. This is exact deterministic membership access, not explicit-rule complexity or proof-search time.
+- **PASS — 90% crossing.** Direct supports {x,x→a} and {y,y→b} give union sizes (2,2), (2,3), (3,2) with empty, x, y respectively, independently checked with set unions (zero errors/warnings). Disallowing reuse adds one to either isolated cost. Requiring derivation equals requiring purchase here only because each fact has a unique paid source. Point-mass entropy says nothing about general learning.

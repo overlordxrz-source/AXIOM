@@ -1,6 +1,10 @@
 # AXIOM handoff — live (2026-12-15)
 
-## Resume here · after AX6
+## Resume here · after F011
+
+See [continuity audit](research/TRANSITION_f15d7f3.md) and [H1 review](research/reviews/REVIEW_F010.md). F010–11 reviewed in restricted models. Both failed numerical forecasts retained. Do not generalize insertion equality or assume singleton challenges identify proof supports. Next: bounded joint obligations, then discovery costs. H2 and HRLR follow-ups delegated; check completion before launching anything. Local full-history bundle through c353bae beside the Documents AXIOM link; link itself points into Claude scratch.
+
+## Historical · after AX6
 
 Read [transition audit](research/TRANSITION_20261215.md),
 [H1](research/foundations/H1/README.md), [H2](research/H2_next.md)
