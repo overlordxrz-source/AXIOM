@@ -187,7 +187,7 @@ def cmd_tune(cfg):
         done = {(r["arm"], r["lr"]) for r in map(json.loads, out.read_text().splitlines())}
     D = load_data(cfg)
     commit, dirty = git_state()
-    for arm in M.ARMS:
+    for arm in (sys.argv[3].split(",") if len(sys.argv) > 3 else M.ARMS):
         for lr in cfg["lr_grid"]:
             if (arm, lr) in done:
                 continue
