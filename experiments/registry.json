@@ -965,6 +965,15 @@
    "report": "research/experiment_reports/H2E2_pilot.md",
    "review": "research/reviews/REVIEW_AX6.md",
    "replay": "python3 -B experiments/h2e2_pilot.py"
+  },
+  {
+   "id": "H3E2-orbit",
+   "status": "Reviewed diagnostic only: P1 failed, P2–5 not scored",
+   "preregistration": "research/preregistrations/AX6.md",
+   "report": "research/experiment_reports/H3E2_orbit.md",
+   "review": "research/reviews/REVIEW_orbit.md",
+   "seeds": "221–223 paired, generation 214",
+   "replay": ".venv/bin/python -m scripts.orbit_score"
   }
  ]
 }

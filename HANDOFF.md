@@ -1,6 +1,31 @@
 # AXIOM handoff — live (2026-12-15)
 
-## Resume here · after 17:18 EST
+## Resume here · after AX6
+
+Read [transition audit](research/TRANSITION_20261215.md),
+[H1](research/foundations/H1/README.md), [H2](research/H2_next.md)
+and [HRLR](research/experiment_reports/H3E2_orbit.md). No jobs left
+running from this session. Earlier work orders below are historical.
+
+1. **Foundations first.** F006–F009 independently agent-reviewed in finite
+   models. F007/8 use unbounded external veto prices; attack bounded-price
+   variants first. Seek transfer to proof obligations beyond a relabeling
+   of the Boolean problem. Preserve discovery cost and exact vs approximate
+   distinctions. No universal intelligence claim.
+2. **H2.** Timing selection contributes −1.79 pp to the −6.47 pp contrast;
+   cause unresolved. Synthetic E2 learned ranking failed the transfer gate;
+   fixed ablation also passes deletion sensitivity. Next gate: checkpoint
+   forks with unchanged controls, matched clocks and future loss, not
+   recursive tuning yet. See H2_next.md for E3 stopping conditions.
+3. **HRLR.** Structural factorial finished, clean 98eb592 launch, 36/36
+   checkpoint records. Failed training gate. Replay scores with
+   `.venv/bin/python -m scripts.orbit_score`, never relaunch into evidence.
+   Register training-only balanced-vs-pooled fit checks before new budgets.
+4. **Retained backlog.** D005 parked, E004 redesign, E005 family gates,
+   E006 dependent transfer, H3-E1 unsupported and H3-E1b caveats in audit.
+   Two heavy jobs maximum, independent review before propagation.
+
+## Historical state · after 17:18 EST (superseded)
 
 Read [H1](research/foundations/H1/README.md), [H2](research/experiment_reports/H2E1v2.md),
 [HRLR](research/experiment_reports/H3E2_size.md) and [independent review](research/reviews/REVIEW_resume.md).
