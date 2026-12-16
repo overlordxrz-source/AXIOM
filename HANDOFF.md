@@ -1,6 +1,15 @@
-# AXIOM handoff — live (2026-12-15)
+# AXIOM handoff — live (2026-12-16)
 
-## Resume here · AX20 / AX21
+## Resume here · AX22 / AX23 / F010 intermediate
+
+Work is on branch `axiom/ax22-ax23-f010`; `main` stays at de61515. **This repo physically sits inside an old Claude session's scratch folder; the Documents path is a link. Deleting that session deletes it. Bundles beside the link are the only backup.**
+
+* [AX22](research/experiment_reports/AX22.md) REVIEW-PENDING: with parity-balanced batches the input-only arm fell to 11.16/7.37% equal-parity exact (AX21: 42.14/48.19). P1, P2, P4 missed, P3 hit. Do not quote AX20's B scores as undoing the recoding.
+* [AX23](research/experiment_reports/AX23.md) REVIEW-PENDING: new 8-vertex structure. HRLR 91–99%, transformer 98–100% on native and wiring; both 0% on dense parity with loss at ln 2. No HRLR advantage in any cell. P2's probe half is vacuous (untrained also 100%); wiring is distributionally the native task.
+* [F010 intermediate](research/foundations/H1/F010_INTERMEDIATE.md) REVIEW-PENDING: exact V(n,k) for k≤2, n≤k+2, (6,3); within 7/6 elsewhere. First open pairs (7,3), (7,4).
+* **Next, in order.** (1) AX24, a dose test: hold task, size, data and model fixed and vary only how many input bits each output bit depends on (1,2,3,5,9,…). AX22/23 suggest learning fails with this degree while F016's whole-output read cost stays constant. Register a threshold forecast and a degree-matched control with the same read cost before running. (2) HRLR needs a task where the plain transformer does NOT already reach 100%; native graph actions are saturated. (3) F010 at (7,3): better message or better lower bound.
+
+## Historical · AX20 / AX21
 
 [F014](research/foundations/H1/F014.md) independently reviewed. Orbit-conditioned residual 1.724 shuffle SD missed ≥2. No causal inference. [F015](research/foundations/H1/F015.md) reviewed; compare optimal sets, not choices among ties. AX17 [H2](research/experiment_reports/AX17_h2.md) missed all three two-law gates; [HRLR](research/experiment_reports/AX17_hrlr.md) fit gains replayed, confounded by cross-operation rendering reuse; [AX18](research/experiment_reports/AX18.md) verified: size helped both list forecasts but hurt both aligned forecasts; signing during apparent training, blindness unverified. [AX19](research/experiment_reports/AX19.md) independently recounted, no refit: shared list missed, fixed scramble retained high fit. AX20 failed before training (shadowed digest); corrected run in results/AX20/attempt2. [AX20 review](research/reviews/REVIEW_AX20.md) reproduced failure and retrained B/C; A recounted. P1/P3 missed; P4 not independent of accuracy. [AX21](research/experiment_reports/AX21.md) recount reviewed: parity gap confirmed; literal inversion forecast failed. Equal-weight scoring is not balanced training. [F016](research/foundations/H1/F016.md) proof reviewed: 1 vs 9 reads for one physical bit only; full output costs 10 in either encoding. [Deep F010 audit](research/foundations/H1/DEEP_F010.md) and [independent check](research/reviews/REVIEW_DEEP_F010.md) downgrade novelty. [Block bound and exact k=0 value](research/reviews/REVIEW_F010_BLOCK.md) independently proved; 0<k<n sharpness open. [Provenance](research/foundations/H1/BRIDGE_SOURCES.md) is an earlier snapshot.
 
