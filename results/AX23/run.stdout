@@ -1,0 +1,34 @@
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:52:30 2026 GMT
+Verification: OK
+Verification: OK
+Time stamp: Dec 15 23:52:30 2026 GMT
+controls passed {'H': {'macs': (1153792, 1792), 'params': 37730}, 'T': {'macs': (1153792, 1792), 'params': 36672}, 'wrong_ff64_T': (1159360, 1792)} {'train': '2e86db4d31b8e799cdc2c2cbb3b5869daaeec4f72fddade6ee5c4e07e15e17b9', 'held': 'c0cc608ddab14c2b9f4e1ce6ca84f86f541355c882f14ea75c0eb68c5cf2b778', 'swapped_rejected': True, 'train_weights': [0, 0, 0, 0, 0, 0, 2, 13, 62, 177, 372, 615, 956, 1243, 1312, 1243, 956, 615, 372, 177, 62, 13, 2, 0, 0, 0, 0, 0, 0], 'held_weights': [0, 0, 0, 0, 0, 2, 8, 12, 14, 35, 66, 76, 89, 131, 158, 131, 89, 76, 66, 35, 14, 12, 8, 2, 0, 0, 0, 0, 0]}
+2302/native/H [0.67341, 0.57231, 0.36265, 0.12793, 0.01629, 0.00525, 0.01271, 0.01377, 0.00143, 0.00199] 6.1
+2302/native/T [0.50593, 0.05163, 0.00074, 0.00018, 7e-05, 1e-05, 1e-05, 1e-05, 0.0, 0.0] 6.1
+2302/wiring/H [0.67297, 0.56373, 0.34272, 0.18268, 0.06608, 0.01778, 0.00352, 0.00617, 0.00187, 0.00086] 6.1
+2302/wiring/T [0.50919, 0.20016, 0.00037, 6e-05, 6e-05, 2e-05, 2e-05, 1e-05, 1e-05, 1e-05] 6.1
+2302/dense/H [0.69298, 0.6925, 0.69309, 0.69333, 0.69345, 0.69308, 0.69382, 0.6934, 0.69329, 0.69297] 6.1
+2302/dense/T [0.69322, 0.69327, 0.69456, 0.69322, 0.69299, 0.6929, 0.69433, 0.69305, 0.69334, 0.6933] 6.1
+2303/native/H [0.68247, 0.60268, 0.4525, 0.1086, 0.01732, 0.01302, 0.00632, 0.00045, 0.00088, 6e-05] 6.1
+2303/native/T [0.5747, 0.04191, 0.00019, 0.00752, 2e-05, 1e-05, 0.00325, 0.00054, 1e-05, 0.0] 6.1
+2303/wiring/H [0.67444, 0.59583, 0.36389, 0.14593, 0.06764, 0.04175, 0.01342, 0.01169, 0.00436, 0.00335] 6.1
+2303/wiring/T [0.5903, 0.09081, 0.02564, 0.00086, 0.00018, 6e-05, 2e-05, 1e-05, 1e-05, 0.00049] 6.1
+2303/dense/H [0.69443, 0.69397, 0.69329, 0.69384, 0.69304, 0.69399, 0.69256, 0.69516, 0.69324, 0.69328] 6.1
+2303/dense/T [0.6941, 0.69256, 0.69281, 0.69397, 0.69284, 0.69404, 0.69244, 0.69472, 0.69287, 0.69307] 6.1
+all models frozen a580d80a2b8c9e01c2732e47f0320cf70121efb6769f8841ec7aaa0d42723289
+raw linear {'native': 1.0, 'wiring': 1.0, 'dense': 0.5065569196428571}
+2302/native/H held {'exact': 0.951171875, 'bits': 0.9981689453125, 'even': 0.9482421875, 'odd': 0.9541015625, 'cycle': 0.9111328125, 'swap': 0.9912109375, 'both_correct_pairs': 0.908203125} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49466378348214285} train exact 0.94757080078125
+2302/native/T held {'exact': 1.0, 'bits': 1.0, 'even': 1.0, 'odd': 1.0, 'cycle': 1.0, 'swap': 1.0, 'both_correct_pairs': 1.0} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49679129464285715} train exact 1.0
+2302/wiring/H held {'exact': 0.90771484375, 'bits': 0.9966517857142857, 'even': 0.9072265625, 'odd': 0.908203125, 'cycle': 0.9580078125, 'swap': 0.857421875, 'both_correct_pairs': 0.822265625} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49197823660714285} train exact 0.91156005859375
+2302/wiring/T held {'exact': 1.0, 'bits': 1.0, 'even': 1.0, 'odd': 1.0, 'cycle': 1.0, 'swap': 1.0, 'both_correct_pairs': 1.0} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49169921875} train exact 1.0
+2302/dense/H held {'exact': 0.0, 'bits': 0.4987269810267857, 'even': 0.0, 'odd': 0.0, 'cycle': 0.0, 'swap': 0.0, 'both_correct_pairs': 0.0} probe {'trained': 0.5032435825892857, 'untrained': 0.5064522879464286, 'shuffled': 0.49769810267857145} train exact 0.0
+2302/dense/T held {'exact': 0.0, 'bits': 0.5030168805803571, 'even': 0.0, 'odd': 0.0, 'cycle': 0.0, 'swap': 0.0, 'both_correct_pairs': 0.0} probe {'trained': 0.5081263950892857, 'untrained': 0.5048479352678571, 'shuffled': 0.49857003348214285} train exact 0.0
+2303/native/H held {'exact': 0.99072265625, 'bits': 0.9996686662946429, 'even': 0.9931640625, 'odd': 0.98828125, 'cycle': 0.9912109375, 'swap': 0.990234375, 'both_correct_pairs': 0.9814453125} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49424525669642855} train exact 0.99163818359375
+2303/native/T held {'exact': 1.0, 'bits': 1.0, 'even': 1.0, 'odd': 1.0, 'cycle': 1.0, 'swap': 1.0, 'both_correct_pairs': 1.0} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49501255580357145} train exact 1.0
+2303/wiring/H held {'exact': 0.97119140625, 'bits': 0.9989536830357143, 'even': 0.9755859375, 'odd': 0.966796875, 'cycle': 0.990234375, 'swap': 0.9521484375, 'both_correct_pairs': 0.943359375} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49319893973214285} train exact 0.97100830078125
+2303/wiring/T held {'exact': 0.9794921875, 'bits': 0.9992501395089286, 'even': 0.9814453125, 'odd': 0.9775390625, 'cycle': 0.99609375, 'swap': 0.962890625, 'both_correct_pairs': 0.958984375} probe {'trained': 1.0, 'untrained': 1.0, 'shuffled': 0.49135044642857145} train exact 0.98193359375
+2303/dense/H held {'exact': 0.0, 'bits': 0.4999302455357143, 'even': 0.0, 'odd': 0.0, 'cycle': 0.0, 'swap': 0.0, 'both_correct_pairs': 0.0} probe {'trained': 0.5084054129464286, 'untrained': 0.5075334821428571, 'shuffled': 0.49710518973214285} train exact 0.0
+2303/dense/T held {'exact': 0.0, 'bits': 0.5020751953125, 'even': 0.0, 'odd': 0.0, 'cycle': 0.0, 'swap': 0.0, 'both_correct_pairs': 0.0} probe {'trained': 0.5076729910714286, 'untrained': 0.5092075892857143, 'shuffled': 0.5005231584821429} train exact 0.0
+{'P1': True, 'P2': True, 'P3': False, 'P4': False, 'P5': True} {'H': False, 'T': False} 94.5

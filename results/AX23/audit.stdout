@@ -1,0 +1,17 @@
+2302/native/H   held exact 1948/2048 bits 0.9982 both-correct 0.9082 complementary pairs (post-hoc) 930/1024 probe 1.000 untrained 1.000 shuffled 0.495 train exact 0.9476 last loss 0.00199
+2302/native/T   held exact 2048/2048 bits 1.0000 both-correct 1.0000 complementary pairs (post-hoc) 1024/1024 probe 1.000 untrained 1.000 shuffled 0.497 train exact 1.0000 last loss 0.0
+2302/wiring/H   held exact 1859/2048 bits 0.9967 both-correct 0.8223 complementary pairs (post-hoc) 842/1024 probe 1.000 untrained 1.000 shuffled 0.492 train exact 0.9116 last loss 0.00086
+2302/wiring/T   held exact 2048/2048 bits 1.0000 both-correct 1.0000 complementary pairs (post-hoc) 1024/1024 probe 1.000 untrained 1.000 shuffled 0.492 train exact 1.0000 last loss 1e-05
+2302/dense/H    held exact 0/2048 bits 0.4987 both-correct 0.0000 complementary pairs (post-hoc) 0/1024 probe 0.503 untrained 0.506 shuffled 0.498 train exact 0.0000 last loss 0.69297
+2302/dense/T    held exact 0/2048 bits 0.5030 both-correct 0.0000 complementary pairs (post-hoc) 0/1024 probe 0.508 untrained 0.505 shuffled 0.499 train exact 0.0000 last loss 0.6933
+2303/native/H   held exact 2029/2048 bits 0.9997 both-correct 0.9814 complementary pairs (post-hoc) 1005/1024 probe 1.000 untrained 1.000 shuffled 0.494 train exact 0.9916 last loss 6e-05
+2303/native/T   held exact 2048/2048 bits 1.0000 both-correct 1.0000 complementary pairs (post-hoc) 1024/1024 probe 1.000 untrained 1.000 shuffled 0.495 train exact 1.0000 last loss 0.0
+2303/wiring/H   held exact 1989/2048 bits 0.9990 both-correct 0.9434 complementary pairs (post-hoc) 966/1024 probe 1.000 untrained 1.000 shuffled 0.493 train exact 0.9710 last loss 0.00335
+2303/wiring/T   held exact 2006/2048 bits 0.9993 both-correct 0.9590 complementary pairs (post-hoc) 982/1024 probe 1.000 untrained 1.000 shuffled 0.491 train exact 0.9819 last loss 0.00049
+2303/dense/H    held exact 0/2048 bits 0.4999 both-correct 0.0000 complementary pairs (post-hoc) 8/1024 probe 0.508 untrained 0.508 shuffled 0.497 train exact 0.0000 last loss 0.69328
+2303/dense/T    held exact 0/2048 bits 0.5021 both-correct 0.0000 complementary pairs (post-hoc) 3/1024 probe 0.508 untrained 0.509 shuffled 0.501 train exact 0.0000 last loss 0.69307
+{'P1': True, 'P2': True, 'P3': False, 'P4': False, 'P5': True} twin rate in uniform draws 0.3358154296875
+native H-T exact pp [-4.88, -0.93]
+wiring H-T exact pp [-9.23, -0.83]
+dense H-T exact pp [0.0, 0.0]
+CPU H/T 36.5 36.5
