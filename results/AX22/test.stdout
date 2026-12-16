@@ -1,0 +1,75 @@
+{
+ "inverted": {
+  "correct": 0,
+  "discordant": 0,
+  "complementary": 1208,
+  "both": 0,
+  "invalid_labels": 0,
+  "invalid_rows": 0,
+  "both_wrong": 1208,
+  "double_errors": {
+   "eligible": 1208,
+   "invalid_excluded": 0,
+   "observed": 1208,
+   "expected": 1208.0,
+   "excess_pp": 0.0,
+   "cells": 20,
+   "singleton_cells": 4
+  }
+ },
+ "oracle": {
+  "correct": 2416,
+  "discordant": 0,
+  "complementary": 1208,
+  "both": 1208,
+  "invalid_labels": 0,
+  "invalid_rows": 0,
+  "both_wrong": 0,
+  "double_errors": {
+   "eligible": 0,
+   "invalid_excluded": 0,
+   "observed": 0,
+   "expected": 0.0,
+   "excess_pp": null,
+   "cells": 0,
+   "singleton_cells": 0
+  }
+ },
+ "invalid": {
+  "correct": 0,
+  "discordant": 0,
+  "complementary": 0,
+  "both": 0,
+  "invalid_labels": 24160,
+  "invalid_rows": 2416,
+  "both_wrong": 1208,
+  "double_errors": {
+   "eligible": 0,
+   "invalid_excluded": 1208,
+   "observed": 0,
+   "expected": 0.0,
+   "excess_pp": null,
+   "cells": 0,
+   "singleton_cells": 0
+  }
+ },
+ "synthetic": {
+  "eligible": 100,
+  "invalid_excluded": 0,
+  "observed": 100,
+  "expected": 1.0,
+  "excess_pp": 99.0,
+  "cells": 1,
+  "singleton_cells": 0
+ },
+ "cyclic": {
+  "eligible": 100,
+  "invalid_excluded": 0,
+  "observed": 0,
+  "expected": 1.0,
+  "excess_pp": -1.0,
+  "cells": 1,
+  "singleton_cells": 0
+ },
+ "unbalanced_rejected": true
+}
