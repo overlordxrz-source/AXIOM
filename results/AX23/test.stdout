@@ -1,0 +1,10 @@
+{"H": {"macs": [1153792, 1792], "params": 37730}, "T": {"macs": [1153792, 1792], "params": 36672}, "wrong_ff64_T": [1159360, 1792]}
+split ok (8192, 28) (1024, 28) weights held [0, 0, 0, 0, 0, 2, 8, 12, 14, 35, 66, 76, 89, 131, 158, 131, 89, 76, 66, 35, 14, 12, 8, 2, 0, 0, 0, 0, 0]
+{"oracle": {"exact": 1.0, "bits": 1.0, "even": 1.0, "odd": 1.0, "cycle": 1.0, "swap": 1.0, "both_correct_pairs": 1.0}, "inverted": {"exact": 0.0, "bits": 0.0, "even": 0.0, "odd": 0.0, "cycle": 0.0, "swap": 0.0, "both_correct_pairs": 0.0}, "one_side": {"exact": 0.5, "bits": 0.9821428571428571, "even": 0.5, "odd": 0.5, "cycle": 0.5, "swap": 0.5, "both_correct_pairs": 0.0}, "constant": {"exact": 0.0, "bits": 0.5, "even": 0.0, "odd": 0.0, "cycle": 0.0, "swap": 0.0, "both_correct_pairs": 0.0}}
+raw native 1.0
+H sec/step 0.00642730556622458
+eval s 1.087892625015229
+T sec/step 0.0061489819335596016
+eval s 1.2959877499961294
+ridge s 0.09117629198590294
+ridge residual 3.885780586188048e-16 accuracy 0.9671805245535714 shifted rejected
