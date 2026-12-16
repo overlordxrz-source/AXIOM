@@ -1,0 +1,378 @@
+{
+ "pairs": 36,
+ "violations": [],
+ "outside": [
+  "7,3",
+  "7,4",
+  "8,3",
+  "8,4",
+  "8,5",
+  "9,3",
+  "9,4",
+  "9,5",
+  "9,6"
+ ],
+ "max_ratio": 1.1058029453015428,
+ "detail": {
+  "2,1": {
+   "lower": "1/24",
+   "claim": "1/24",
+   "inside": true,
+   "exact_at_extremal": "1/24",
+   "grid_max": 0.04166666666666666,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "3,1": {
+   "lower": "3/64",
+   "claim": "3/64",
+   "inside": true,
+   "exact_at_extremal": "3/64",
+   "grid_max": 0.046875,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "3,2": {
+   "lower": "1/56",
+   "claim": "1/56",
+   "inside": true,
+   "exact_at_extremal": "1/56",
+   "grid_max": 0.01785714285714285,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "4,1": {
+   "lower": "7/144",
+   "claim": "7/144",
+   "inside": true,
+   "exact_at_extremal": "7/144",
+   "grid_max": 0.048611111111111105,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "4,2": {
+   "lower": "3/152",
+   "claim": "3/152",
+   "inside": true,
+   "exact_at_extremal": "3/152",
+   "grid_max": 0.019736842105263157,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "4,3": {
+   "lower": "1/120",
+   "claim": "1/120",
+   "inside": true,
+   "exact_at_extremal": "1/120",
+   "grid_max": 0.008333333333333331,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "5,1": {
+   "lower": "15/304",
+   "claim": "15/304",
+   "inside": true,
+   "exact_at_extremal": "15/304",
+   "grid_max": 0.04934210526315788,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "5,2": {
+   "lower": "7/344",
+   "claim": "7/344",
+   "inside": true,
+   "exact_at_extremal": "7/344",
+   "grid_max": 0.02034883720930232,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "5,3": {
+   "lower": "3/328",
+   "claim": "3/328",
+   "inside": true,
+   "exact_at_extremal": "3/328",
+   "grid_max": 0.009146341463414632,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "5,4": {
+   "lower": "1/248",
+   "claim": "1/248",
+   "inside": true,
+   "exact_at_extremal": "1/248",
+   "grid_max": 0.004032258064516129,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "6,1": {
+   "lower": "31/624",
+   "claim": "31/624",
+   "inside": true,
+   "exact_at_extremal": "31/624",
+   "grid_max": 0.04967948717948717,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "6,2": {
+   "lower": "15/728",
+   "claim": "15/728",
+   "inside": true,
+   "exact_at_extremal": "15/728",
+   "grid_max": 0.0206043956043956,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "6,3": {
+   "lower": "7/744",
+   "claim": "7/744",
+   "inside": true,
+   "exact_at_extremal": "7/744",
+   "grid_max": 0.009408602150537633,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "6,4": {
+   "lower": "3/680",
+   "claim": "3/680",
+   "inside": true,
+   "exact_at_extremal": "3/680",
+   "grid_max": 0.004411764705882353,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "6,5": {
+   "lower": "1/504",
+   "claim": "1/504",
+   "inside": true,
+   "exact_at_extremal": "1/504",
+   "grid_max": 0.001984126984126984,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "7,1": {
+   "lower": "63/1264",
+   "claim": "63/1264",
+   "inside": true,
+   "exact_at_extremal": "63/1264",
+   "grid_max": 0.04984177215189872,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "7,2": {
+   "lower": "31/1496",
+   "claim": "31/1496",
+   "inside": true,
+   "exact_at_extremal": "31/1496",
+   "grid_max": 0.02072192513368984,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "7,3": {
+   "lower": "15/1576",
+   "claim": "7/704",
+   "inside": false,
+   "exact_at_extremal": "7/704",
+   "grid_max": 0.009943128775418659,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0446969696969697
+  },
+  "7,4": {
+   "lower": "7/1544",
+   "claim": "3/640",
+   "inside": false,
+   "exact_at_extremal": "3/640",
+   "grid_max": 0.0046874657118055555,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0339285714285715
+  },
+  "7,5": {
+   "lower": "3/1384",
+   "claim": "3/1384",
+   "inside": true,
+   "exact_at_extremal": "3/1384",
+   "grid_max": 0.002167630057803467,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "7,6": {
+   "lower": "1/1016",
+   "claim": "1/1016",
+   "inside": true,
+   "exact_at_extremal": "1/1016",
+   "grid_max": 0.000984251968503937,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "8,1": {
+   "lower": "127/2544",
+   "claim": "127/2544",
+   "inside": true,
+   "exact_at_extremal": "127/2544",
+   "grid_max": 0.04992138364779873,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "8,2": {
+   "lower": "63/3032",
+   "claim": "63/3032",
+   "inside": true,
+   "exact_at_extremal": "63/3032",
+   "grid_max": 0.02077836411609498,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "8,3": {
+   "lower": "31/3240",
+   "claim": "15/1472",
+   "inside": false,
+   "exact_at_extremal": "15/1472",
+   "grid_max": 0.01019016430636845,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0650420757363255
+  },
+  "8,4": {
+   "lower": "15/3272",
+   "claim": "7/1408",
+   "inside": false,
+   "exact_at_extremal": "7/1408",
+   "grid_max": 0.00497155657520933,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.084469696969697
+  },
+  "8,5": {
+   "lower": "7/3144",
+   "claim": "3/1280",
+   "inside": false,
+   "exact_at_extremal": "3/1280",
+   "grid_max": 0.002343728949652778,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0526785714285714
+  },
+  "8,6": {
+   "lower": "3/2792",
+   "claim": "3/2792",
+   "inside": true,
+   "exact_at_extremal": "3/2792",
+   "grid_max": 0.0010744985673352431,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "8,7": {
+   "lower": "1/2040",
+   "claim": "1/2040",
+   "inside": true,
+   "exact_at_extremal": "1/2040",
+   "grid_max": 0.0004901960784313725,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "9,1": {
+   "lower": "255/5104",
+   "claim": "255/5104",
+   "inside": true,
+   "exact_at_extremal": "255/5104",
+   "grid_max": 0.049960815047021934,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "9,2": {
+   "lower": "127/6104",
+   "claim": "127/6104",
+   "inside": true,
+   "exact_at_extremal": "127/6104",
+   "grid_max": 0.020806028833551763,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "9,3": {
+   "lower": "63/6568",
+   "claim": "31/3008",
+   "inside": false,
+   "exact_at_extremal": "31/3008",
+   "grid_max": 0.010305797958608268,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0744258696386355
+  },
+  "9,4": {
+   "lower": "31/6728",
+   "claim": "15/2944",
+   "inside": false,
+   "exact_at_extremal": "15/2944",
+   "grid_max": 0.005095074340684225,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.1058029453015428
+  },
+  "9,5": {
+   "lower": "15/6664",
+   "claim": "7/2816",
+   "inside": false,
+   "exact_at_extremal": "7/2816",
+   "grid_max": 0.0024857743813546654,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.1043560606060605
+  },
+  "9,6": {
+   "lower": "7/6344",
+   "claim": "3/2560",
+   "inside": false,
+   "exact_at_extremal": "3/2560",
+   "grid_max": 0.0011718625217013888,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0620535714285715
+  },
+  "9,7": {
+   "lower": "3/5608",
+   "claim": "3/5608",
+   "inside": true,
+   "exact_at_extremal": "3/5608",
+   "grid_max": 0.0005349500713266761,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  },
+  "9,8": {
+   "lower": "1/4088",
+   "claim": "1/4088",
+   "inside": true,
+   "exact_at_extremal": "1/4088",
+   "grid_max": 0.0002446183953033268,
+   "ok": true,
+   "control_fails": true,
+   "ratio_to_lower": 1.0
+  }
+ }
+}
