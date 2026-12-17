@@ -1,0 +1,42 @@
+# X4b · A wheel body serves the table that matches the law it learned, and not the others; trying a mixed set for 500 steps found the match 48 times out of 48 — numeric, not yet reviewed
+
+**5 of 7 forecasts hit (Q3 and Q7 missed); the kill did not trigger.** [Signed protocol with code hashes](../preregistrations/X4b.md) · [runner and frozen scorer](../../experiments/x4b_run.py) · [score](../../results/X4b/main/score.json) · [recount from saved bodies and embeddings, 504 of 504 fits equal](../../results/X4b/audit.stdout). One-layer transformer, **not HRLR**.
+
+Three sets of eight bodies learned from a rotating wheel with the same sensors and recipe. Only the law differed. Each was then frozen and given new symbols for opaque mod-48 tables, 40% of entries known. Score: entries not given whose mirror was not given either; chance is 2.1%.
+
+|Wheel law learned|x+y|−(x+y)|x−y|
+|---|---|---|---|
+|sum, u+v|**88.3%**|13.6%|2.9%|
+|negated sum, −(u+v)|11.0%|**59.8%**|3.6%|
+|difference, u−v|8.6%|8.3%|**54.5%**|
+
+Means over eight bodies, best of three starts by validation. On every table each matching body beat every body of the other two laws, so each of the six tests gives the smallest possible p, 1/12,870.
+
+|Forecast|Result|
+|---|---|
+|Q1 (.65) matching law wins on add and neg, p ≤ .01, ≥ 20 points|hit, by 46 points or more|
+|Q2 (.45) same on sub|hit, by 51 points|
+|Q3 (.65) matching bodies ≥ .60 on both add and neg|**missed**: neg .598. A miss by .002 is a miss|
+|Q4 (.35) choice has the matching law in ≥ 90% of 48|hit, 48 of 48. I was too pessimistic|
+|Q5 (.60) mixed set within 25 points of the oracle|hit, 12.7 points (63.7% against 76.4%)|
+|Q6 (.93) nothing accepted on the isotope|hit|
+|Q7 (.75) one dominant frequency coprime to 48 gives ≥ .90 in 90% of cases|**missed**: 26 of 30. The four others scored .886, .886, .896, .899|
+
+## What it shows
+
+* **The circle alone is not what transfers.** All three sets live on the same circle and read the same sensors. Within this design the law a body learned decides which table it serves. This replaces the reviewer's four-body exploratory test of X4a with a registered one. It also repeats X4a: single starts of sum bodies on add average 48.3% here, 48.5% there, on fresh bodies and relabelings.
+* **Short trials identify the matching law.** The rule saw three mechanisms and the known entries of the table, not the law's name.
+
+## What limits it
+
+1. **Recognised is not the same as solved.** The right law was chosen every time, but the chosen fit averaged 88.6% on add, 54.5% on neg and 47.9% on sub; 26 of 48 choices ended below .9 validation, so the system's own check would not accept them (post hoc). No fit on sub reached 90%. The bottleneck is now finding what the symbols mean, not picking the mechanism.
+2. **The 48 cases are not 48 independent trials.** There are 8 sets, 3 tables and 2 relabelings shared by all sets. Post hoc, all 512 ways of combining the bodies also choose correctly; the smallest lead is .029. With one start per body it is 137 of 144; at step 250, 47 of 48.
+3. **Failure off the diagonal is forced for a body that applies its law exactly.** The finding is that learned bodies are exact enough for this to show. They are not fully exact: wrong-law fits reached 27%.
+4. **The library was tiny, clean and supplied by us**, with one matching member per table. We chose laws, tables, and the plan of reusing a body with new symbols. Nothing here is a proposal made by the system.
+5. **No saving is shown.** Choosing cost 5,578 target steps on average, against 1,830 for one fit, with source training on top. An exact solver told the class needs far fewer entries (X2b). No arm learned these tables from scratch here.
+6. One recipe and size; the number 48 enters the source stopping rule.
+
+## Post hoc leads, not results
+
+* **Rejecting a false analogy.** The best early validation was .156 to .912 for a matching body, .036 to .134 for the two wrong laws, and at most .036 on the isotope. A bar between .134 and .156 would have separated all of them, but it was read off these data and the gap is thin. Register a bar before relying on it.
+* Running all nine tries to the end gave 68.0% at 17,490 steps and picked a matching body 46 times of 48, so stopping early costs about 4 points.

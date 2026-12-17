@@ -1,0 +1,32 @@
+fits 504 mismatches with log 0
+body mean ('add', 'sum') 0.883 range 0.58 0.956
+body mean ('add', 'neg') 0.11 range 0.078 0.155
+body mean ('add', 'diff') 0.086 range 0.054 0.112
+body mean ('neg', 'sum') 0.136 range 0.089 0.173
+body mean ('neg', 'neg') 0.598 range 0.371 0.942
+body mean ('neg', 'diff') 0.083 range 0.053 0.11
+body mean ('sub', 'sum') 0.029 range 0.022 0.037
+body mean ('sub', 'neg') 0.036 range 0.026 0.053
+body mean ('sub', 'diff') 0.545 range 0.433 0.794
+add p {'neg': 7.8e-05, 'diff': 7.8e-05}
+neg p {'sum': 7.8e-05, 'diff': 7.8e-05}
+sub p {'sum': 7.8e-05, 'neg': 7.8e-05}
+registered choice: n, right, accuracy, smallest margin (48, np.float64(1.0), np.float64(0.637), 0.075)
+post hoc, all 512 cross-set combinations (3072, np.float64(1.0), np.float64(0.637), 0.029)
+post hoc, one start per body (144, np.float64(0.951), np.float64(0.369), -0.039)
+post hoc, three starts, step 250 only (48, np.float64(0.979), np.float64(0.555), -0.016)
+post hoc, one start, step 250 only (144, np.float64(0.958), np.float64(0.363), -0.029)
+single matching fits >=.9: {'add': (np.int64(18), 48), 'neg': (np.int64(8), 48), 'sub': (np.int64(0), 48)} mean {'add': np.float64(0.483), 'neg': np.float64(0.293), 'sub': np.float64(0.341)}
+wrong-law fits max 0.271 n 288
+post hoc bar: best of nine early validation, matching-law tries per table/set vs wrong-law tries vs isotope
+   matching min 0.156 median 0.518 max 0.912
+   wrong laws min 0.036 median 0.060 max 0.134
+   isotope min 0.016 median 0.028 max 0.036
+post hoc, final validation vs accuracy of choices: below .9 final val 26 of 48; corr 0.989
+post hoc, run all nine to the end: accuracy 0.680 right 46/48 {'add': np.float64(0.883), 'neg': np.float64(0.613), 'sub': np.float64(0.545)} steps 17490
+Q7 misses:
+   sum 5101 5401 0 freq 23 share 0.87 val 0.951 unm 0.886
+   neg 5202 5401 2 freq 11 share 0.68 val 0.958 unm 0.896
+   sum 5103 5401 2 freq 23 share 0.88 val 0.958 unm 0.899
+   sum 5106 5401 0 freq 23 share 0.88 val 0.951 unm 0.886
+sum/neg own fits >=.9 not meeting the frequency condition 0
