@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-16, late)
 
-## Resume here · AX24 and AX25 reviewed, X1 transfer toy reviewed
+## Resume here · X2 scored, X2b running, F010 all-pairs proof in review
 
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
@@ -8,12 +8,15 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 * [AX25](research/experiment_reports/AX25.md) **done, valid** (C/D/G replayed AX24 exactly). Decisive K1 hit robustly: leap-1 P1, matched to leap-3 D on influence, noise, low mass, clue, reads, ceiling and correlation, learned 5/5 vs D 1/5 in both models. Threshold form no price. K4 missed: Q1 (leap 1, clue 1/8) never learned by HRLR, so leap is not sufficient. Remaining uncontrolled rival: best LTF accuracy (.844 vs .8125). [Reviewed with caveats](research/reviews/REVIEW_AX25.md), wording corrected: P1/D differ in ≥10 properties besides leap; reviewer's post hoc h=390 runs (1 seed) refute best LTF as sufficient; no single property tested orders all HRLR cells. Next for this line: register all 3 NPN classes of the pool (incl. h=390) at 5 seeds, plus a leap-3 cell matched to P1 on sparsity/degree.
 * [X1](research/experiment_reports/X1.md) symbolic cross-domain transfer toy, stamped 01:57:15 GMT. 5/6 forecasts hit, X1-b (accessibility ≥5 at k=16) missed at 4.85. Exploratory (post hoc): try-then-verify beats detect-then-apply everywhere. [Reviewed with caveats](research/reviews/REVIEW_X1.md): fair baseline (random walk) gives ~300×, not 2600×; wording corrected on the record.
 * [X1c](research/experiment_reports/X1c.md) (stamped 03:29:49 GMT): prediction regime, checking = solving. 5/6 hit, C-f missed. REDUCE exact on all clean presentations in 6 queries (accessibility gap of X1 vanishes for this task); decoy transfer wrong ~1/2 (parity argument, predicted); detection optimal only for 2.4L<λ<7.2L (post hoc). [Reviewed with caveats](research/reviews/REVIEW_X1c.md), wording corrected: band is prior-dependent (4.7–59L at 10% decoys); C-c not significant (p=.47); self-test decoy assertion invalid (fix before reuse).
-* [X2](research/preregistrations/X2.md) registered and stamped (04:12:25 GMT), running in `results/X2/main` (2 processes, 96 fits, ~1 h). Gates (exploratory, `results/X2/gate`) showed a frozen Z_48 body + new tied embeddings fits all abelian groups of order 48 (~99%) but not D24 (27%) or non-associative tables; random body ~9%. Prior art (Liu 2022; Chughtai 2023) predicts this; no novelty claim. When `part0.exit`/`part1.exit` exist: commit raw, `.venv/bin/python -m experiments.x2_score results/X2/main > results/X2/main/score.json`, report, review. Do not relaunch.
-* F010 novelty: the two arXiv papers read at abstract level; no overlap ([note](research/foundations/H1/F010_INTERMEDIATE.md)).
+* [X2](research/experiment_reports/X2.md) **complete, scored 4/7, review running** (output `REVIEW_X2.md`). At 30% of the table a frozen Z_48 body re-targets to abelian groups (mean 89%), random body 16%; at 10% it fails everywhere. Found after scoring: every target arm had its optimizer reset each 250 steps, so the scratch and fine-tuning scores do not show what direct learning needs.
+* [X2b](research/preregistrations/X2b.md) **registered, stamped (04:40:00 GMT Dec 17), RUNNING** in `results/X2b/main`: `sym` first, then `net`, one process. When `net.exit` exists: commit raw, then `.venv/bin/python -m experiments.x2b_score results/X2b/main > results/X2b/main/score.json`, recount, report, review. Do not relaunch. Question: total cost with fair optimizers, against exact symbolic completion, with near misses.
+* F010: **candidate theorem V(n,k)=1/S for every 0≤k<n** ([proof](research/foundations/H1/F010_COMPLETE.md)), covers (7,3) and all other open pairs. **Unreviewed** (review running, output `REVIEW_F010_COMPLETE.md`). Attacks F010f/F010g found no violation; E3 and G4 forecasts missed. [Prior-art ledger](research/foundations/H1/F010_NOVELTY.md): novelty unconfirmed.
 * **Next, in order.**
-  1. X2 follow-up after scoring: genuine surface abstraction (B tokens with structure, e.g. binary digits), HRLR body in ALIGN arm, explicit correspondence readout. Original X2 aim: A mechanism *learned* in domain A (not supplied), a genuinely different domain B, a correspondence not supplied; baselines: transformer on B, transformer A→B fine-tune, symbolic matcher, retrieval. Measure leap and influence before and after translation (AX24/25 link).
-  2. F010 at (7,3).
-  3. Parked candidate: [C001 question discovery](research/candidates/C001_question_discovery.md) (owner, after a debate); after X1c, not before.
+  1. Act on both reviews; finish X2b.
+  2. HRLR question, per the owner's 2026-12-16 clarification: discover, activate, compose and reinforce relational mechanisms *during* reasoning, propose and reject correspondences, consolidate by reuse. X2/X2b test a transformer with a supplied hypothesis space and do not address this. Cheapest next step: a library of several learned mechanisms where the system must choose, verify, reject and reuse, with all costs charged, against a symbolic selector and a fine-tuned transformer. Domains must not all be finite binary operations.
+  3. Can a system find a re-representation that turns a high-leap problem into one with intermediate signals (AX24/25 link)?
+  4. H2, untouched since AX17/18. F010 literature listed as not searched in the ledger.
+  5. Parked: [C001](research/candidates/C001_question_discovery.md).
 
 ## Historical · AX22 / AX23 / F010 intermediate
 
