@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-17)
 
-## Resume here · X5 reviewed, corrected, closed; next: H2 ceiling test
+## Resume here · X5 closed; H2 ceiling run and scored, NOT reviewed, one reviewer running
 
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
@@ -24,7 +24,7 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
   1c. [X5](research/experiment_reports/X5.md) **7 of 8 statements true, [reviewed with caveats](research/reviews/REVIEW_X5.md), corrected, closed.** Frozen adder plus separately learned undo, places supplied by us: x+y 16/16, x−y 13/16, −(x+y) 13/16 cases; D24 and Z2×Z24 0/32, wrong relation 0/32. Review broke the general rejection claim: x+y with 8 of 2,304 entries altered was accepted by 2 of 4 bodies (.977, .990), because the gate reads validation only. "Z2×Z24 caps at 50%" in the protocol is WRONG: 75% is possible, search reached .528. About 1% wrong entries break the search. Plain deduction solves all true tables in under .05 s with no training. Open leads: a gate that uses contradictions in given entries; search that finds partial analogies; the system proposing its own relation.
   2. HRLR question, per the owner's 2026-12-16 clarification: discover, activate, compose and reinforce relational mechanisms *during* reasoning, propose and reject correspondences, consolidate by reuse. X2/X2b test a transformer with a supplied hypothesis space and do not address this. Cheapest next step: a library of several learned mechanisms where the system must choose, verify, reject and reuse, with all costs charged, against a symbolic selector and a fine-tuned transformer. Domains must not all be finite binary operations.
   3. Can a system find a re-representation that turns a high-leap problem into one with intermediate signals (AX24/25 link)?
-  4. H2: [ceiling draft](research/preregistrations/H2_ceiling_draft.md), next after X5; seconds of CPU. [H2_next](research/H2_next.md) requires fresh mechanisms, whole-mechanism holdout, and beating both a fixed rule and no change. F010 literature listed as not searched in the ledger.
+  4. H2: [ceiling test](research/experiment_reports/H2_ceiling.md) registered, run, scored, **UNREVIEWED**. Knowing the law beats the fixed probe on all 16 new laws, so the test bed has room. Judges that remember noisy evidence (no answers) beat fixed on most; at equal evidence, learning the law's shape beats a one-number rule on 4 of 4 sparse but 8 of 12 main laws (needed 9), and fails where its model cannot express the shape. Next: [packet](research/reviews/REVIEW_PACKET_H2_ceiling.md) to ONE reviewer writing `research/reviews/REVIEW_H2_ceiling.md`; then corrections, manifest, `H2_ceiling_close`, bundle. Lead: a judge that detects its own misfit. [H2_next](research/H2_next.md) still governs networks: fresh mechanisms, whole-mechanism holdout, beating both a fixed rule and no change. F010 literature listed as not searched in the ledger.
   5. Parked: [C001](research/candidates/C001_question_discovery.md).
 
 ## Historical · AX22 / AX23 / F010 intermediate
