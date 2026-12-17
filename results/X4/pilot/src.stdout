@@ -1,0 +1,27 @@
+/Users/overlord/Projects/AXIOM/experiments/x4_src.py:39: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  if log and s % log == 0: print(law, seed, s, round(float(loss), 3), competence(m, seed), flush=True)
+wd 1.0
+rotor 9001 1000 1.555 (1.0, 0.0)
+rotor 9001 2000 1.647 (0.999, 0.0)
+rotor 9001 3000 1.647 (0.998, 0.0)
+rotor 9001 4000 1.639 (1.0, 0.0)
+sec 13
+wd 1.0
+level 9001 1000 1.633 (0.998, 0.0)
+level 9001 2000 1.635 (0.994, 0.01)
+level 9001 3000 1.623 (0.969, 0.03)
+level 9001 4000 1.76 (0.977, 0.02)
+sec 13
+wd 0.1
+rotor 9001 1000 1.113 (1.0, 0.0)
+rotor 9001 2000 1.194 (1.0, 0.0)
+rotor 9001 3000 1.274 (1.0, 0.0)
+rotor 9001 4000 1.781 (0.987, 0.01)
+sec 13
+wd 0.1
+level 9001 1000 1.166 (1.0, 0.0)
+level 9001 2000 1.13 (1.0, 0.0)
+level 9001 3000 1.036 (0.997, 0.0)
+level 9001 4000 1.156 (1.0, 0.0)
+sec 13
