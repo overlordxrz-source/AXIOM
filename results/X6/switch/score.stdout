@@ -1,0 +1,19 @@
+clean      solved 10/10 | unseen [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | val min-max 1.0 1.0 | extra bits [2.0] | first found at try [2, 40, 72, 98, 185, 186, 186, 222, 434, 442] | true rows found 0.6
+D24        solved 10/10 | unseen [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | val min-max 1.0 1.0 | extra bits [54.0] | first found at try [13, 15, 71, 125, 159, 188, 254, 292, 337, 408] | true rows found 0.95
+Z2xZ24     solved 6/10 | unseen [1.0, 1.0, 1.0, 0.852, 1.0, 1.0, 0.826, 1.0, 0.847, 0.853] | val min-max 0.801 1.0 | extra bits [109.6] | first found at try [15199, 28466, 40004, 40007, 40229, 41122, 41225, 41555, 42574, 43109] | true rows found 0.71
+Dic12      solved 8/10 | unseen [1.0, 1.0, 0.738, 1.0, 1.0, 1.0, 1.0, 1.0, 0.71, 1.0] | val min-max 0.707 1.0 | extra bits [113.6, 130.3] | first found at try [5370, 7978, 25132, 26730, 28726, 32770, 40516, 40938, 41586, 41900] | true rows found 1.0
+switch     solved 10/10 | unseen [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | val min-max 1.0 1.0 | extra bits [54.0] | first found at try [42, 68, 167, 440, 605, 634, 1019, 1194, 2070, 2102] | true rows found 1.0
+D24:.1     solved 10/10 | unseen [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] | val min-max 0.873 0.925 | extra bits [54.0] | first found at try [71, 447, 494, 701, 792, 837, 1081, 1105, 2249, 6631] | true rows found 0.96
+region     solved 0/10 | unseen [0.77, 0.752, 0.748, 0.761, 0.753, 0.756, 0.746, 0.756, 0.753, 0.766] | val min-max 0.739 0.772 | extra bits [2.0] | first found at try [202, 230, 404, 610, 738, 798, 864, 1038, 1122, 2086] | true rows found 
+scattered  solved 0/10 | unseen [0.748, 0.756, 0.755, 0.749, 0.751, 0.747, 0.75, 0.751, 0.743, 0.741] | val min-max 0.71 0.798 | extra bits [2.0] | first found at try [14, 144, 234, 240, 264, 522, 652, 1296, 1592, 2160] | true rows found 
+isotope    solved 0/10 | unseen [0.013, 0.012, 0.01, 0.014, 0.014, 0.015, 0.017, 0.02, 0.013, 0.018] | val min-max 0.003 0.026 | extra bits [2.0] | first found at try [40122, 40397, 40890, 41005, 42558, 43315, 43474, 43746, 43802, 43898] | true rows found 
+random     solved 0/10 | unseen [0.012, 0.014, 0.017, 0.008, 0.012, 0.014, 0.017, 0.014, 0.017, 0.024] | val min-max 0.0 0.026 | extra bits [2.0] | first found at try [40543, 40564, 40671, 40925, 40964, 41273, 41906, 43174, 43251, 43741] | true rows found 
+S1 D24 10 need 8 HIT
+S2 Z2xZ24 6 need 8 MISS
+S3 Dic12 8 need 8 HIT
+S4 switch 10 need 8 HIT
+S5 D24:.1 10 need 8 HIT
+S6 clean solved 10 (need 9), described with nothing extra 10 HIT
+S7 floors: max validation 0.026 HIT
+S8 shorter than the true account: [] | longer (search failed): [('Z2xZ24', 6703, 450.3, 109.6, 0.852), ('Z2xZ24', 6706, 427.9, 109.6, 0.826), ('Z2xZ24', 6708, 411.2, 109.6, 0.847), ('Z2xZ24', 6709, 411.2, 109.6, 0.853), ('Dic12', 6702, 884.3, 113.6, 0.738), ('Dic12', 6708, 867.6, 113.6, 0.71)] HIT
+CPU s 1144
