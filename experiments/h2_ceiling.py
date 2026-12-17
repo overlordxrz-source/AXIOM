@@ -20,6 +20,7 @@ def new_laws(seed=8800):
         if abs(a-b) >= .3: out[f'two{len(out)}'] = [float(a)]*k+[float(b)]*(8-k)
     for i in range(3): out[f'normal{i}'] = [float(x) for x in abs(r.normal(0, .8, 8))]
     for i in range(3): out[f'exp{i}'] = [float(x) for x in r.exponential(.6, 8)]
+    for i in range(4): k = int(r.integers(1, 4)); out[f'sparse{i}'] = [float(r.uniform(.5, 1.5))]*k+[0.]*(8-k)      # a separate group: most slots empty
     return out
 
 
@@ -108,12 +109,14 @@ def check():
 
 
 def summary(R):
-    L = R['laws']; T = [k for k in L if k.startswith('two')]; O = [k for k in L if k not in T]; names = list(next(iter(L.values()))['mean'])
+    A = R['laws']; L = {k: v for k, v in A.items() if not k.startswith('sparse')}; Q = {k: v for k, v in A.items() if k not in L}; T = [k for k in L if k.startswith('two')]; O = [k for k in L if k not in T]; names = list(next(iter(L.values()))['mean'])
     share = lambda p, K: sum(L[k]['over_fixed'][p]['mean'] for k in K)/sum(L[k]['over_fixed']['told']['mean'] for k in K)
     W = {p: sum(win(L[k]['over_fixed'][p]) for k in L) for p in names}; S = {str(m): sum(win(L[k]['broad_over_scale'][str(m)]) for k in L) for m in MEM}
-    return dict(laws=len(L), wins_over_fixed=W, broad_wins_over_scale=S, share_of_told={p: dict(two=share(p, T), eight=share(p, O)) for p in ('pool', 'learned', *(f'{a}{m}' for a in ('broad', 'scale') for m in MEM))} if T else {},
+    ctl = all(v['mean']['told']['mean'] > v['mean'][c]['mean'] for v in A.values() for c in ('shuffled', 'wrong'))
+    sp = {m: dict(over_fixed=sum(win(v['over_fixed'][f'broad{m}']) for v in Q.values()), over_scale=sum(win(v['broad_over_scale'][str(m)]) for v in Q.values())) for m in MEM}
+    return dict(laws=len(L), controls_lose_everywhere=ctl, sparse_laws=len(Q), sparse_broad_wins=sp, wins_over_fixed=W, broad_wins_over_scale=S, share_of_told={p: dict(two=share(p, T), eight=share(p, O)) for p in ('pool', 'learned', *(f'{a}{m}' for a in ('broad', 'scale') for m in MEM))} if T else {},
                 mean_over_fixed={p: sum(L[k]['over_fixed'][p]['mean'] for k in L)/len(L) for p in names},
-                hits=dict(C1=W['told'] >= 9, C2=W['broad0'] >= 9, C3=W['pool'] >= 9, C4=W['broad16'] >= 9, C5=W['learned'] <= 4, C6=W['scale16'] >= 9, C7=S['16'] >= 9, C8=bool(T) and min(share('broad64', T), share('broad64', O)) >= .8))
+                hits=dict(C1=W['told'] >= 9, C2=W['broad0'] >= 9, C3=W['pool'] >= 9, C4=W['broad16'] >= 9, C5=W['learned'] <= 4, C6=W['scale16'] >= 9, C7=S['16'] >= 9, C8=bool(T) and min(share('broad64', T), share('broad64', O)) >= .8, C9=sp[16]['over_scale'] >= 3))
 
 
 if __name__ == '__main__':

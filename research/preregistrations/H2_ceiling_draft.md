@@ -1,5 +1,7 @@
 # H2 draft · Measure the ceiling before training another judge (NOT registered, nothing run)
 
+*Superseded by [the registered protocol](H2_ceiling.md).*
+
 **Question.** H2 says a system should decide what to keep by its estimated usefulness for *future* tasks, learned from experience. Across the pilot, the forks, AX14, AX16 and AX17, a learned judge never reliably beat a fixed probe that saw the same evidence. Two explanations remain: our judges were poor, or the evidence leaves nothing more to gain. More training cannot tell them apart. A ceiling can.
 
 **Prior art here.** AX14 derived the best *linear* score; AX16 split prediction from ranking; AX17 tried three training objectives and missed all three forecasts. None computed the best possible decision from the same evidence. The oracles used so far see the truth, so "oracle minus fixed" overstates what any judge could gain.
