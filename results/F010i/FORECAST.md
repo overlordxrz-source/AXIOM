@@ -1,0 +1,11 @@
+# F010i · One-world lower bound for the adaptive reader (forecast written before any code ran, 2026-12-17)
+
+**Argument (from the F010 adaptive review, attack point 1).** In a fixed world w a deterministic adaptive reader follows one path and reads some set R (|R| = K). Every world that agrees with w on R produces the same reads, so the reader's leaf is exactly the fibre F(w,R). Hence A(n,K) ≥ LB1 := sup_w min_{|R|=K} reg(F(w,R)), where reg is the worst regret over t of the best slot. For fixed j and t the cost is convex in the unread coordinates, so its maximum over the fibre (a polytope of sorted vectors in gaps) is attained at a vertex: within each gap, a prefix of the unread coordinates sits at the lower end and the rest at the upper end. Evaluating t on a finite set only lowers the bound.
+
+**Observed before forecasting (formula only):** v₀ depends only on d = n − K: 1/5, 3/13, 7/29, 15/61 = (2^d − 1)/(2^(d+2) − 3); for fixed d, B(n,K) halves as K grows by one.
+
+**Forecasts**
+* L1 (.99, control) LB1 ≤ B for every pair computed (B is an upper bound; checked by hand for (3,2), (4,2), (4,3)); and LB1 reproduces the reviewer's witnesses: 1/40 at (3,2), 1/80 at (4,3).
+* L2 (.65) With worlds whose prices lie in {0, v₀, 1}, LB1 = B for every 2 ≤ K < n ≤ 7. Then the reviewer's reader is optimal for all those pairs, and a general proof should follow the witness pattern.
+* L3 (.50) If L2 holds, the maximizing world has the form 0 = a₁ = … , a_{K−1} = a_K = v₀ (or a_K = v₀ alone), the rest 1: a pattern visible for all pairs.
+* Stop rule: if LB1 < B at some pair even on a richer price set (a grid of step 1/(4·den v₀)), the one-world argument is not enough there; record the gap, do not claim A = B.
