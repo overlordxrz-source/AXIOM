@@ -1,0 +1,595 @@
+{
+ "bodies_valid": {
+  "3101": true,
+  "3102": true,
+  "3103": true
+ },
+ "hits": {
+  "X2-a": false,
+  "X2-b": true,
+  "X2-c": true,
+  "X2-d": false,
+  "X2-e": true,
+  "X2-f": true,
+  "X2-g": false
+ },
+ "random_max": 0.17296962440013885,
+ "table": {
+  "ALIGN/Z48/0.1/3101": {
+   "held": 0.1157,
+   "val": 0.1711,
+   "accept": false,
+   "step": 500
+  },
+  "FT/Z48/0.1/3101": {
+   "held": 0.0622,
+   "val": 0.0526,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/Z48/0.3/3101": {
+   "held": 0.734,
+   "val": 0.7435,
+   "accept": false,
+   "step": 750
+  },
+  "FT/Z48/0.3/3101": {
+   "held": 0.2021,
+   "val": 0.2478,
+   "accept": false,
+   "step": 2500
+  },
+  "ALIGN/Z2xZ24/0.1/3101": {
+   "held": 0.1099,
+   "val": 0.1579,
+   "accept": false,
+   "step": 1000
+  },
+  "FT/Z2xZ24/0.1/3101": {
+   "held": 0.0665,
+   "val": 0.0789,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/Z2xZ24/0.3/3101": {
+   "held": 0.9696,
+   "val": 0.9696,
+   "accept": true,
+   "step": 1000
+  },
+  "FT/Z2xZ24/0.3/3101": {
+   "held": 0.1866,
+   "val": 0.2174,
+   "accept": false,
+   "step": 2500
+  },
+  "ALIGN/Z4xZ12/0.1/3101": {
+   "held": 0.0988,
+   "val": 0.1316,
+   "accept": false,
+   "step": 500
+  },
+  "ALIGN/Z4xZ12/0.3/3101": {
+   "held": 0.8103,
+   "val": 0.7783,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/D24/0.1/3101": {
+   "held": 0.0371,
+   "val": 0.0658,
+   "accept": false,
+   "step": 1250
+  },
+  "ALIGN/D24/0.3/3101": {
+   "held": 0.1259,
+   "val": 0.1174,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/comm_isotope/0.1/3101": {
+   "held": 0.0834,
+   "val": 0.1184,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/comm_isotope/0.3/3101": {
+   "held": 0.1971,
+   "val": 0.2304,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/isotope/0.1/3101": {
+   "held": 0.0159,
+   "val": 0.0395,
+   "accept": false,
+   "step": 500
+  },
+  "ALIGN/isotope/0.3/3101": {
+   "held": 0.0136,
+   "val": 0.0174,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/Z48/0.1/3102": {
+   "held": 0.0887,
+   "val": 0.0263,
+   "accept": false,
+   "step": 1000
+  },
+  "FT/Z48/0.1/3102": {
+   "held": 0.0294,
+   "val": 0.0263,
+   "accept": false,
+   "step": 500
+  },
+  "ALIGN/Z48/0.3/3102": {
+   "held": 1.0,
+   "val": 1.0,
+   "accept": true,
+   "step": 1000
+  },
+  "FT/Z48/0.3/3102": {
+   "held": 0.1401,
+   "val": 0.1348,
+   "accept": false,
+   "step": 1500
+  },
+  "ALIGN/Z2xZ24/0.1/3102": {
+   "held": 0.0805,
+   "val": 0.0395,
+   "accept": false,
+   "step": 2000
+  },
+  "FT/Z2xZ24/0.1/3102": {
+   "held": 0.0376,
+   "val": 0.0263,
+   "accept": false,
+   "step": 2250
+  },
+  "ALIGN/Z2xZ24/0.3/3102": {
+   "held": 0.9907,
+   "val": 0.9826,
+   "accept": true,
+   "step": 1000
+  },
+  "FT/Z2xZ24/0.3/3102": {
+   "held": 0.2046,
+   "val": 0.2261,
+   "accept": false,
+   "step": 3750
+  },
+  "ALIGN/Z4xZ12/0.1/3102": {
+   "held": 0.1278,
+   "val": 0.0789,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/Z4xZ12/0.3/3102": {
+   "held": 0.5629,
+   "val": 0.6087,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/D24/0.1/3102": {
+   "held": 0.0338,
+   "val": 0.0263,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/D24/0.3/3102": {
+   "held": 0.1376,
+   "val": 0.1261,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/comm_isotope/0.1/3102": {
+   "held": 0.0738,
+   "val": 0.0263,
+   "accept": false,
+   "step": 500
+  },
+  "ALIGN/comm_isotope/0.3/3102": {
+   "held": 0.2356,
+   "val": 0.2348,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/isotope/0.1/3102": {
+   "held": 0.0222,
+   "val": 0.0263,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/isotope/0.3/3102": {
+   "held": 0.0105,
+   "val": 0.0304,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/Z48/0.1/3103": {
+   "held": 0.0906,
+   "val": 0.1447,
+   "accept": false,
+   "step": 250
+  },
+  "FT/Z48/0.1/3103": {
+   "held": 0.0492,
+   "val": 0.0526,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/Z48/0.3/3103": {
+   "held": 0.9523,
+   "val": 0.9826,
+   "accept": true,
+   "step": 500
+  },
+  "FT/Z48/0.3/3103": {
+   "held": 0.1141,
+   "val": 0.1217,
+   "accept": false,
+   "step": 2500
+  },
+  "ALIGN/Z2xZ24/0.1/3103": {
+   "held": 0.0834,
+   "val": 0.0789,
+   "accept": false,
+   "step": 1750
+  },
+  "FT/Z2xZ24/0.1/3103": {
+   "held": 0.0545,
+   "val": 0.0921,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/Z2xZ24/0.3/3103": {
+   "held": 0.9876,
+   "val": 0.9913,
+   "accept": true,
+   "step": 1000
+  },
+  "FT/Z2xZ24/0.3/3103": {
+   "held": 0.1891,
+   "val": 0.2391,
+   "accept": false,
+   "step": 3750
+  },
+  "ALIGN/Z4xZ12/0.1/3103": {
+   "held": 0.0868,
+   "val": 0.0921,
+   "accept": false,
+   "step": 250
+  },
+  "ALIGN/Z4xZ12/0.3/3103": {
+   "held": 0.9932,
+   "val": 1.0,
+   "accept": true,
+   "step": 1000
+  },
+  "ALIGN/D24/0.1/3103": {
+   "held": 0.0468,
+   "val": 0.0526,
+   "accept": false,
+   "step": 1000
+  },
+  "ALIGN/D24/0.3/3103": {
+   "held": 0.1004,
+   "val": 0.1217,
+   "accept": false,
+   "step": 1500
+  },
+  "ALIGN/comm_isotope/0.1/3103": {
+   "held": 0.0752,
+   "val": 0.0921,
+   "accept": false,
+   "step": 2000
+  },
+  "ALIGN/comm_isotope/0.3/3103": {
+   "held": 0.1965,
+   "val": 0.2304,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/isotope/0.1/3103": {
+   "held": 0.013,
+   "val": 0.0263,
+   "accept": false,
+   "step": 750
+  },
+  "ALIGN/isotope/0.3/3103": {
+   "held": 0.0149,
+   "val": 0.0217,
+   "accept": false,
+   "step": 1000
+  },
+  "RANDOM/Z48/0.1/3101": {
+   "held": 0.0661,
+   "val": 0.0789,
+   "accept": false,
+   "step": 750
+  },
+  "SCRATCH/Z48/0.1/3101": {
+   "held": 0.0256,
+   "val": 0.0526,
+   "accept": false,
+   "step": 3000
+  },
+  "RANDOM/Z48/0.3/3101": {
+   "held": 0.15,
+   "val": 0.1609,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z48/0.3/3101": {
+   "held": 0.0099,
+   "val": 0.0435,
+   "accept": false,
+   "step": 1500
+  },
+  "RANDOM/Z2xZ24/0.1/3101": {
+   "held": 0.0651,
+   "val": 0.0789,
+   "accept": false,
+   "step": 750
+  },
+  "SCRATCH/Z2xZ24/0.1/3101": {
+   "held": 0.0092,
+   "val": 0.0263,
+   "accept": false,
+   "step": 2750
+  },
+  "RANDOM/Z2xZ24/0.3/3101": {
+   "held": 0.1562,
+   "val": 0.1783,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z2xZ24/0.3/3101": {
+   "held": 0.0099,
+   "val": 0.013,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/Z4xZ12/0.1/3101": {
+   "held": 0.0545,
+   "val": 0.0789,
+   "accept": false,
+   "step": 500
+  },
+  "RANDOM/Z4xZ12/0.3/3101": {
+   "held": 0.1593,
+   "val": 0.1565,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/D24/0.1/3101": {
+   "held": 0.0236,
+   "val": 0.0395,
+   "accept": false,
+   "step": 1250
+  },
+  "RANDOM/D24/0.3/3101": {
+   "held": 0.0564,
+   "val": 0.0522,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/comm_isotope/0.1/3101": {
+   "held": 0.0656,
+   "val": 0.0789,
+   "accept": false,
+   "step": 750
+  },
+  "RANDOM/comm_isotope/0.3/3101": {
+   "held": 0.1469,
+   "val": 0.1609,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/isotope/0.1/3101": {
+   "held": 0.0116,
+   "val": 0.0132,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/isotope/0.3/3101": {
+   "held": 0.0062,
+   "val": 0.0087,
+   "accept": false,
+   "step": 1750
+  },
+  "RANDOM/Z48/0.1/3102": {
+   "held": 0.0256,
+   "val": 0.0132,
+   "accept": false,
+   "step": 250
+  },
+  "SCRATCH/Z48/0.1/3102": {
+   "held": 0.0106,
+   "val": 0.0263,
+   "accept": false,
+   "step": 2750
+  },
+  "RANDOM/Z48/0.3/3102": {
+   "held": 0.168,
+   "val": 0.1522,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z48/0.3/3102": {
+   "held": 0.0056,
+   "val": 0.0087,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/Z2xZ24/0.1/3102": {
+   "held": 0.0227,
+   "val": 0.0132,
+   "accept": false,
+   "step": 250
+  },
+  "SCRATCH/Z2xZ24/0.1/3102": {
+   "held": 0.0072,
+   "val": 0.0132,
+   "accept": false,
+   "step": 1500
+  },
+  "RANDOM/Z2xZ24/0.3/3102": {
+   "held": 0.1717,
+   "val": 0.1609,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z2xZ24/0.3/3102": {
+   "held": 0.0112,
+   "val": 0.0217,
+   "accept": false,
+   "step": 750
+  },
+  "RANDOM/Z4xZ12/0.1/3102": {
+   "held": 0.0482,
+   "val": 0.0132,
+   "accept": false,
+   "step": 500
+  },
+  "RANDOM/Z4xZ12/0.3/3102": {
+   "held": 0.173,
+   "val": 0.1783,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/D24/0.1/3102": {
+   "held": 0.0149,
+   "val": 0.0263,
+   "accept": false,
+   "step": 500
+  },
+  "RANDOM/D24/0.3/3102": {
+   "held": 0.0515,
+   "val": 0.0304,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/comm_isotope/0.1/3102": {
+   "held": 0.0178,
+   "val": 0.0132,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/comm_isotope/0.3/3102": {
+   "held": 0.1717,
+   "val": 0.1522,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/isotope/0.1/3102": {
+   "held": 0.0072,
+   "val": 0.0,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/isotope/0.3/3102": {
+   "held": 0.0056,
+   "val": 0.0217,
+   "accept": false,
+   "step": 1750
+  },
+  "RANDOM/Z48/0.1/3103": {
+   "held": 0.0617,
+   "val": 0.0658,
+   "accept": false,
+   "step": 750
+  },
+  "SCRATCH/Z48/0.1/3103": {
+   "held": 0.0101,
+   "val": 0.0263,
+   "accept": false,
+   "step": 3250
+  },
+  "RANDOM/Z48/0.3/3103": {
+   "held": 0.1655,
+   "val": 0.1957,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z48/0.3/3103": {
+   "held": 0.013,
+   "val": 0.0261,
+   "accept": false,
+   "step": 750
+  },
+  "RANDOM/Z2xZ24/0.1/3103": {
+   "held": 0.0632,
+   "val": 0.0658,
+   "accept": false,
+   "step": 750
+  },
+  "SCRATCH/Z2xZ24/0.1/3103": {
+   "held": 0.0193,
+   "val": 0.0395,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/Z2xZ24/0.3/3103": {
+   "held": 0.1612,
+   "val": 0.1739,
+   "accept": false,
+   "step": 2000
+  },
+  "SCRATCH/Z2xZ24/0.3/3103": {
+   "held": 0.0093,
+   "val": 0.013,
+   "accept": false,
+   "step": 3000
+  },
+  "RANDOM/Z4xZ12/0.1/3103": {
+   "held": 0.0641,
+   "val": 0.0658,
+   "accept": false,
+   "step": 750
+  },
+  "RANDOM/Z4xZ12/0.3/3103": {
+   "held": 0.16,
+   "val": 0.2043,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/D24/0.1/3103": {
+   "held": 0.0227,
+   "val": 0.0132,
+   "accept": false,
+   "step": 500
+  },
+  "RANDOM/D24/0.3/3103": {
+   "held": 0.0459,
+   "val": 0.0565,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/comm_isotope/0.1/3103": {
+   "held": 0.0468,
+   "val": 0.0658,
+   "accept": false,
+   "step": 500
+  },
+  "RANDOM/comm_isotope/0.3/3103": {
+   "held": 0.1556,
+   "val": 0.1913,
+   "accept": false,
+   "step": 2000
+  },
+  "RANDOM/isotope/0.1/3103": {
+   "held": 0.0077,
+   "val": 0.0,
+   "accept": false,
+   "step": 250
+  },
+  "RANDOM/isotope/0.3/3103": {
+   "held": 0.0025,
+   "val": 0.0174,
+   "accept": false,
+   "step": 250
+  }
+ }
+}

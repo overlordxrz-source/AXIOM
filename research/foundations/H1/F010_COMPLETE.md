@@ -84,4 +84,8 @@ Deterministic, sorted, publicly labelled prices in [1,2], independent fair bits,
 
 ## Checks
 
-[F010f](../../preregistrations/F010f.md), [F010g](../../preregistrations/F010g.md), externally timestamped before each run. Outcomes are recorded below once scored.
+[F010f](../../preregistrations/F010f.md) and [F010g](../../preregistrations/F010g.md), both externally timestamped before running. Outputs: `results/F010f/`, `results/F010g/`.
+
+* E1 (.75) hit with ε=1/6, but the attack was weak: on every pair it stayed below 1/S, the known value. E2 (.97) hit. **E3 (.85) missed:** ε=.02 exceeds 1/S, ε=.4 was not seen to.
+* F010g seeds the attack at the binding level. G1 (.93) hit: ε=1/5 never exceeds 1/S. G2 (.95) hit: it reaches more than .9999 of 1/S on every pair. G3 (.97) hit: ε=0 reaches the old upper bound. **G4 (.80) missed:** ε=.3 at (7,3) does not exceed 1/S. The limit ε ≤ .2333 is what this proof uses, not a true threshold: at the binding level a_p ≥ a_k = A, which step 4 ignores.
+* These are floating-point searches. They support the theorem and do not prove it.
