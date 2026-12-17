@@ -21,7 +21,7 @@ def answer(q,rel,c,E):
     h=torch.stack([s[0][tx],s[1][ty],n.eq.expand(N*N,-1)],1)+n.pos; h=h+n.attn(h,h,h,need_weights=False)[0]; h=h+n.mlp(h); return (h[:,2]@s[2].T).argmax(1).numpy().reshape(N,N)
 bad=0; out=[]
 for r in F:
-    q,rel,dig=body(r['body'],r['source']); k=f"{r['body']}_{r['table']}_{r['target']}_{r['rel']}_{r['comp']}_{r['start']}"; T=tab(r['table'],r['target']); v,u=split(r['target'])
+    q,rel=body(r['body'],r['source']); k=f"{r['body']}_{r['table']}_{r['target']}_{r['rel']}_{r['comp']}_{r['start']}"; T=tab(r['table'],r['target']); v,u=split(r['target'])
     with torch.no_grad(): a=answer(q,rel[r['rel']],r['comp'],torch.tensor(Z[k+'_E']))==T; b=answer(q,rel[r['rel']],r['comp'],q.table(torch.tensor(Z[k+'_U'])))==T
     got=(a[v].mean(),a[u].mean(),b[v].mean(),b[u].mean()); log=(r['val'],r['unmirrored'],r['polished']['val'],r['polished']['unmirrored']); bad+=max(abs(p-q) for p,q in zip(got,log))>1e-6; out.append((r,got))
 from experiments import x5_run as XR                                      # the logged digest covers an unused random symbol table, so it can only be matched by retraining
