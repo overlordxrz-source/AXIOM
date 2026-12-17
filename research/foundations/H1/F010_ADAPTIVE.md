@@ -9,3 +9,7 @@ Model of [F010_COMPLETE](F010_COMPLETE.md) after its normal form: sorted prices 
 * D2 (.95, control) for K = 1, A_G equals the fixed reader's grid value (adaptivity cannot act on the first read).
 * D3 (.50) for (3,2), (4,2), (4,3) the optimal grid reader is *no better* than the reviewer's reader on the same grid, at the largest G computed. Then that reader is a candidate optimum.
 * D4 (.40) A_G at the largest G is within 5% of B for all three pairs.
+
+## Result ([raw](../../../results/F010h/adaptive_grid.json), exit 0; not yet independently reviewed)
+
+On every grid computed, the reviewer's reader equals the exact grid optimum A_G, and A_G ≤ B (D1, D3 hit). With one read, adaptive equals fixed (D2 hit). Largest grids: (3,2) G = 24: A_G = 19/768 (.02474) vs B = 1/40; (4,2) G = 14: 3/112 (.02679) vs B = .02885, 7% below (D4 missed); **(4,3) G = 10 and 14: A_G = 1/80 = B.** Since the grid value is a lower bound on the continuous value (a continuous strategy restricted to grid worlds and grid t is a grid strategy), and B is a proven upper bound, **A(4,3) = 1/80 exactly**, subject to review of that argument. Elsewhere the reviewer's reader is the best found and a candidate optimum.
