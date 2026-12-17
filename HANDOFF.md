@@ -2,6 +2,8 @@
 
 ## Resume here · X5 and H2 ceiling closed; next: X6 design, noticing misfit in the X5 setting (item 4a)
 
+**Owner's direction, 2026-12-17 (text in [HYPOTHESES.md](HYPOTHESES.md), H3):** HRLR connects and composes existing knowledge, mathematical tools and learned mechanisms; it does not replace mathematics. Prioritise autonomous structural discovery over beating specialised solvers. Solvers are tools and reference points, not the opponents.
+
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
 * [AX24](research/experiment_reports/AX24.md) **reviewed with caveats** ([review](research/reviews/REVIEW_AX24.md)). Established: C before E and C before D, both models, 5/5. Leap-as-cause wording withdrawn on the record: five rival properties split the cells identically.

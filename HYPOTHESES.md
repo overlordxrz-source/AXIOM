@@ -124,6 +124,10 @@ random modules of equal size.
 
 ## H3 — Hierarchical Relational Latent Reasoning (HRLR)
 
+> **Owner's direction, 2026-12-17.** HRLR is not a replacement for conventional mathematics. Investigate it as an adaptive, higher-order relational architecture that connects and composes existing knowledge, mathematical tools and learned mechanisms across domains. Prioritise autonomous structural discovery over beating specialised solvers at their own tasks.
+>
+> *How we apply it.* Exact solvers are tools the system may call and reference points for what is possible; losing to one on its own task is not a failure of HRLR. The main measurements are what structure the system found without being told, how much of the gain from *being told* it recovers, and whether found structure is reused. Fair baselines, controls, full costs and kill rules stay. This sets a goal, it is not evidence for it.
+
 **Note on scale.** The expression n^n(n^n) is read as "combinatorially large implicit capacity", not a tensor
 shape. A dimension count shows why it must stay implicit: a dense order-n tensor of side n has n^n entries:
 n = 8 gives 1.7 × 10⁷ floats (feasible), n = 16 gives 1.8 × 10¹⁹ (impossible). Factorised forms (sparse
