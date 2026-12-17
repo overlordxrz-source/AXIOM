@@ -24,3 +24,14 @@ Follows [F017](F017.md): "invariants shared *across* problems, not only across o
 **Link.** HRLR: "a mechanism learned in one domain is reusable in another" becomes, in this model, "which maps carry the optimal-choice relation". Vagalinski Conjecture: a restricted, exact sense of "transferable structures of computational optimality" across *transformations* of problems. Not a universal claim.
 
 **Prior art to check.** Optimal substructure (Bellman); state abstraction and bisimulation in MDPs (Givan, Dean and Greig 2003; Li, Walsh and Littman 2006: which abstractions preserve optimal policies); CEGAR (Clarke et al. 2000); sequential testing (Ünlüyurt 2004); options transfer (Sutton, Precup and Singh 1999). **The MDP abstraction literature is the closest; class 4 may be a known special case and must be read before any claim.**
+
+## Step 0 done: pair counts (2026-12-17; [code](../../../experiments/f018_count.py), [raw](../../../results/F018/count.json); counts only, no optimal values computed)
+
+f counted up to complement only (not up to world permutation); price vectors from {1,2,3} multiply each family. Controls pass: 2^(n−1) − 1 tests, Bell numbers 1, 2, 5, 15, 52.
+
+|n|tests|largest family|solvable problems|quotient pairs|extension pairs|module pairs|
+|---|---|---|---|---|---|---|
+|4|7|7 (all)|113,259|347,625|582,201|776,448|
+|5|15|5|12,086,865|64,076,175|51,487,110|217,210,410|
+
+All classes are well populated, quotients included, so **n = 4 can be run exhaustively** (9 s for the counts). Next: forecasts for classes 3–5, timestamped, then compute V* and A* exactly. Main question for the quotient class: when does V*_P = V*_Q (weights = class sizes)? Q's tree always works in P, so V*_P ≤ V*_Q, and the gap is what tests that split a class buy.
