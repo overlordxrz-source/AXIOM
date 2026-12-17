@@ -1,0 +1,14 @@
+body held {3401: 1.0, 3402: 1.0, 3403: 1.0, 3404: 0.913, 3405: 1.0, 3406: 1.0, 3407: 1.0, 3408: 0.998, 3409: 1.0, 3410: 1.0}
+Z48 trial rho {250: np.float64(0.585), 500: np.float64(0.889), 1000: np.float64(0.938)} finished by step 500: 4 of 36
+Z4xZ12 trial rho {250: np.float64(0.454), 500: np.float64(0.9), 1000: np.float64(0.959)} finished by step 500: 4 of 36
+trial 250 (post hoc) selected 0.916 best 0.973 average 0.764 steps 2969 min selected 0.766
+trial 500  selected 0.971 best 0.973 average 0.764 steps 4531 min selected 0.947
+trial 1000 (post hoc) selected 0.970 best 0.973 average 0.764 steps 8250 min selected 0.947
+single body steps 1694
+post hoc, library of 1 mean selected 0.770, share >=.9 0.39
+post hoc, library of 2 mean selected 0.867, share >=.9 0.59
+post hoc, library of 3 mean selected 0.914, share >=.9 0.72
+post hoc, library of 5 mean selected 0.943, share >=.9 0.86
+post hoc, library of 9 mean selected 0.970, share >=.9 1.00
+Q against body mean on Z48 0.017
+Q against body mean on Z4xZ12 0.3
