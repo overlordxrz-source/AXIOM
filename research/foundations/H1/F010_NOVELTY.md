@@ -37,3 +37,13 @@ Still to do: obtain and read the Mount–Reiter and Hurwicz–Marschak approxima
 * **Hurwicz and Marschak 2002** (Minnesota DP 314; published as Economic Theory 21, 2003, 545–572 and 783–841): the open repository refused access (HTTP 403). From abstracts only: finitely many messages, worst-case distance error, comparisons of Walrasian and direct-revelation approximations, asymptotics in dimension. Not read.
 
 Verdict unchanged: **novelty unconfirmed, no contrary result found.** Still needed: Mount–Reiter Sections II–III in full; the two 2003 Economic Theory papers; a domain expert.
+
+## Fourth pass, 2026-12-17 (search listings and abstracts only)
+
+|Source|Found|Relation|
+|---|---|---|
+|Hurwicz and Marschak, "Comparing finite mechanisms", *Economic Theory* 21(4), 783–841, 2003 (IDEAS/EconPapers abstract); companion "Finite allocation mechanisms: approximate Walrasian versus approximate Direct Revelation", ET 21(2), 545–572|Finite mechanisms compared by number of equilibrium messages; error = largest distance between continuum and approximating action; bounds on that error|Identified correctly (earlier passes used a working-paper title). Budget is a **count of discrete messages**, error is a distance; no ordered parameters, no regret, no k continuous numbers. Full text still not read.|
+|Learning-augmented search with untrusted k-bit advice (arXiv 2312.17539); binary search with point or distributional predictions (2411.16030; NeurIPS 2024)|Consistency–robustness trade-offs for search given k bits or a prediction|Discrete advice and query counts; F010 stores k **real** numbers before the challenge and pays a weighted regret. Same spirit (advice before the query), different budget and cost.|
+|Minimax-regret ordering of selection operators (arXiv 1507.08257)|Minimax-regret order is a sort by interval endpoints|k = 0 flavour only; no stored message.|
+
+Verdict unchanged: **novelty unconfirmed; no contrary result found.** Still required before a paper: full texts of Hurwicz–Marschak 2003 and Mount–Reiter Sections II–III; the advice-complexity literature for *real-valued* advice; a domain expert.
