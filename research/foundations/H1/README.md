@@ -99,7 +99,8 @@ verifier. Normalized latent vectors alone satisfy none of those conditions.
 
 ## Exact price of limited memory (2026-12-16)
 
-[F010_INTERMEDIATE](F010_INTERMEDIATE.md) gives the exact minimax excess cost with k retained
-numbers for k≤2, n≤k+2 and (6,3), and a 7/6 factor elsewhere. The message is a chain of overlapping
-neighbour sums; for k≥1 keeping any k of the prices themselves is strictly worse. Restricted model, storage only.
-[Independent agent review](../../reviews/REVIEW_F010_INTERMEDIATE.md).
+[F010_COMPLETE](F010_COMPLETE.md) gives the exact minimax excess cost V(n,k) with k retained numbers for
+**every** 0≤k<n ([review](../../reviews/REVIEW_F010_COMPLETE.md)), finishing [F010_INTERMEDIATE](F010_INTERMEDIATE.md)
+([review](../../reviews/REVIEW_F010_INTERMEDIATE.md)). The message is a chain of overlapping neighbour sums, with a
+one-fifth share of the next price where needed; for k≥1 keeping any k of the prices themselves is strictly worse.
+Restricted model, storage only. [Prior-art ledger](F010_NOVELTY.md): novelty unconfirmed.

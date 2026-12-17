@@ -1,5 +1,7 @@
 # F010 · Exact value for k ≤ 2, n ≤ k+2 and (6,3); within 7/6 otherwise
 
+> **Update 2026-12-17.** The remaining pairs, including (7,3) and (7,4), are settled in [F010_COMPLETE](F010_COMPLETE.md): V = 1/S everywhere. The lower bound here was tight; this note's message was not optimal there.
+
 **Status: proved by hand; [reviewed by an independent agent](../../reviews/REVIEW_F010_INTERMEDIATE.md), established with caveats, all acted on below.** Not formally verified. No priority claim. Model, notation and lower bound are those of [REVIEW_F010_BLOCK](../../reviews/REVIEW_F010_BLOCK.md): sorted internal prices 1 ≤ a₁ < … < aₙ ≤ 2 with public labels, a continuous message in R^k sent before the public challenge (s,t) ∈ [1,2]², exact deterministic trees, worst-case expected excess cost V(n,k). λᵢ = 2^(−i−1).
 
 ## Result
