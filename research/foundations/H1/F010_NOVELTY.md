@@ -25,4 +25,8 @@ Read through search and a fetch agent; proofs not checked by us. No priority cla
 |Min–max regret scheduling with interval processing times (Pereira 2016; 1412.4273; 2402.19259)|One schedule minimising worst regret when costs lie in intervals|A fibre of F010 is such an uncertainty set, so the k=0 problem is a special case in spirit. No retained-message trade-off found.|
 |Pandora's box and robust search (2512.21192; 2205.13114; survey)|Regret under unknown rewards or learned costs|No stored-message dimension found.|
 
-Still to do: read the Mount–Reiter and Hurwicz–Marschak approximation papers and the full texts above; ask a domain expert. Verdict unchanged: **unconfirmed, no contrary result found.**
+**Read locally 2026-12-17 (keyword search plus selected passages, not cover to cover):**
+* Segal 2007 (JET 136, 341–378): least continuous message dimension to *verify* a social choice; approximation appears as allowed waste with exact verification. The passages read contain no value for k numbers below the sufficient dimension.
+* Marschak, *Organization Structure* (2006 handbook), §2.3: finite approximations of continuum mechanisms, citing Marschak 1987 and Hurwicz–Marschak 2003a,b, 2004. They minimise **worst-case error for a given budget of finitely many messages**. This is closest in spirit to V(n,k), but the budget is discrete messages and the goals are sums or allocations. No sorted parameters, ordering regret, or raw-versus-combined comparison in the passages read.
+
+Still to do: obtain and read the Mount–Reiter and Hurwicz–Marschak approximation papers and the full texts above; ask a domain expert. Verdict unchanged: **unconfirmed, no contrary result found.**
