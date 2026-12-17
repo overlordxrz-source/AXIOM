@@ -1,0 +1,1 @@
+Copied 2026-12-17 06:31:36 EST from the reviewer's temporary folder x2brev.us4r. Reviewer's exploratory work, not the author's. Paths inside may point to the old folder. Not covered by the closing manifest of X2b, which was signed earlier.

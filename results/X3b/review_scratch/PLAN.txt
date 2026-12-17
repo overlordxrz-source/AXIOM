@@ -1,0 +1,7 @@
+Written before any run (after reading the X3b per-body table, so choices are outcome-informed).
+Restart rival: bodies 3401 (mean .744, typical) and 3408 (mean .587, weakest valid); all 8 X3b targets; nine inits: s+5 (library's own) and s+5+1000j, j=1..8.
+Rule identical: 500 steps each, highest validation so far, ties to first, finish only the pick to 2000/val>=.95. Same cap on cost as library of 9.
+Predictions: 3401 selected mean ~.88 (P(>=.93)=.35); 3408 ~.75 (P(>=.90)=.2). Library .971.
+Reading: if both >= .95 -> "library" wording dead for the gain; if both well below -> body identity matters.
+Control: init 0 must reproduce recorded curve at 250/500 exactly.
+Addendum (before running): add body 3409 (mean .732, next nearest the median), same rule, all 8 targets. Prediction: selected ~.92.

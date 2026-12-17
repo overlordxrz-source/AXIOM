@@ -1,0 +1,15 @@
+Written before any reviewer training run. Measure: accuracy on unmirrored held entries. All exploratory.
+Rivals: wheel sources with IDENTICAL sensors, init seeds (4100-4103), recipe, only compose() changed: diff w=u-v; neg w=-(u+v) (commutative, circular, same difficulty).
+Tables on Z48, relabelled with the same permutations and splits: add x+y, sub x-y, neg -(x+y).
+R1 diff on add: all 8 fits < .20 (.92).  R2 neg on add: all 8 < .20 (.90).
+R3 own table mean >= .30: diff/sub (.65), neg/neg (.70).  R4 rotor on sub and neg: all 16 < .20 (.88).
+BREAKS the law claim: diff or neg mean on add >= .24 (half of rotor). UNINFORMATIVE: rival fails own table too.
+R5 mid bodies 4300-4303 on opaque floor((x+y)/2) table: mean >= .5 (.50), rotor there < .2 (.90). If mid fails own-law table, 'mid' may be an un-alignable control.
+R6 restarts (init seeds s+5+1000j, j=1..9, select on val): 4104/4501 at least 1 of 9 >=.9 (.90), expected count 3; every success coprime (.90); 4104/4502, 4105/4501, 4106/4501 best-by-val >= .9 (.85 each).
+AMENDED before any run (after design critique):
+Validity of diff/neg bodies: competence >= .95, the registered rule; an invalid body is reported and excluded from means.
+R5 uses only even-sum cells (exact midpoints, no tie) for fitting, validation and scoring. Same forecasts.
+R6 equal-attempts control: mid 4307/4502 (mid's best cell, .355) x9 replaces 4106/4501. Forecast: best-by-val < .6 (.80), no fit >= .9 (.90).
+If own-law fits fail, the rival is UNRESOLVED, not refuted.
+ADDED after seeing rival results and 5 midtable rows: R7 untrained 4600-4603 on even-sum midpoint table: each < .30 (.80). R8 mid 4303 and 4307 on Z48/4502 with 8000 target steps instead of 2000: both unm < .6 (.85).
+ADDED before run: R9 diff and neg bodies 4100-4103 on even-sum midpoint table: both means in .30-.75 (.60), i.e. wheel bodies generally partly serve it whatever their law.

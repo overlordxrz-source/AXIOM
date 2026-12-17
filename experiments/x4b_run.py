@@ -8,7 +8,7 @@ import torch
 from torch.nn import functional as F
 from experiments import x2_groups as G, x2_run as X, x4_src as S, x4a_run as A
 from experiments.x3_run import readout
-N, K, STARTS, TS = 48, 6, 3, (5401, 5402)
+N, K, STARTS, TS = 48, 8, 3, (5401, 5402)
 LAWS = dict(sum=(5100, lambda u, v: (u+v) % 1), neg=(5200, lambda u, v: -(u+v) % 1), diff=(5300, lambda u, v: (u-v) % 1))
 OWN = dict(add='sum', neg='neg', sub='diff')                              # table -> matching law
 TARGETS = [(t, s) for t in OWN for s in TS]+[('isotope', TS[0])]
@@ -56,7 +56,7 @@ def run(folder, n=K, starts=STARTS, cap_s=5000, cap_t=2000, off=0):
                 while True:
                     m, r = body(l, seed[l], cap_s); seed[l] += 1; say(dict(r, digest=X.digest(m)))
                     if r['valid'] or cap_s < 5000: break
-                    assert seed[l] < LAWS[l][0]+16, 'too many invalid bodies'
+                    if seed[l] >= LAWS[l][0]+24: say(dict(kind='void', law=l)); np.savez_compressed(folder/'embeddings.npz', **embs); return
                 torch.save(m.state_dict(), folder/f'body_{l}_{r["seed"]}.pt')
                 for t, s in TARGETS:
                     T = table(t, s); perm = np.random.default_rng(s*10+(list(OWN).index(t) if t in OWN else 3)).permutation(N)
@@ -80,10 +80,14 @@ def score(rows):
     def choose(members, t, s): return max((D[l, i, t, s, j] for l, i in members for j in st), key=early)          # ties: first listed
     mixed = {t: [choose([(L[(k+i) % 3], i) for k in range(3)], t, s) for i in range(K) for s in TS] for t in OWN}  # listing order rotates over sets
     single = {l: {t: [choose([(l, i) for i in g], t, s) for g in ((0, 1, 2), (3, 4, 5)) for s in TS] for t in OWN} for l in L}
+    oracle = {t: [r['unmirrored'] for r in single[OWN[t]][t]] for t in OWN}; gap = float(np.mean([np.mean(v) for v in oracle.values()]))-float(np.mean([np.mean([r['unmirrored'] for r in mixed[t]]) for t in OWN]))
+    def steps(members, t, s): c = choose(members, t, s); return sum(min(D[l, i, t, s, j]['ran'], 500) for l, i in members for j in st)+max(0, c['ran']-500)
+    cost = dict(mixed=float(np.mean([steps([(l, i) for l in L], t, s) for t in OWN for i in range(K) for s in TS])), oracle=float(np.mean([steps([(OWN[t], i) for i in q], t, s) for t in OWN for q in ((0, 1, 2), (3, 4, 5)) for s in TS])), one_fit=float(np.mean([r['ran'] for r in fit if OWN.get(r['table']) == r['law']])))
+    fq = [r for r in fit if OWN.get(r['table']) == r['law'] and r['law'] != 'diff']; cop = [r for r in fq if r['share'] >= .5 and np.gcd(r['freq'], N) == 1]
     right = [r['law'] == OWN[t] for t in OWN for r in mixed[t]]; avg = lambda d: float(np.mean([np.mean([r['unmirrored'] for r in d[t]]) for t in OWN])); sl = {l: avg(single[l]) for l in L}
-    return dict(hits=dict(Q1=win['add'] and win['neg'], Q2=win['sub'], Q3=mean['add']['sum'] >= .6 and mean['neg']['neg'] >= .6, Q4=float(np.mean(right)) >= .9, Q5=avg(mixed)-max(sl.values()) >= .15,
-                          Q6=not any(r['val'] >= .9 for r in fit if r['table'] == 'isotope')), kill=not win['add'], means=mean, p=p, bodies=B, chose_matching=float(np.mean(right)),
-                chose_by_table={t: float(np.mean([r['law'] == OWN[t] for r in mixed[t]])) for t in OWN}, mixed_mean=avg(mixed), mixed_by_table={t: float(np.mean([r['unmirrored'] for r in mixed[t]])) for t in OWN}, single_law_mean=sl)
+    return dict(hits=dict(Q1=win['add'] and win['neg'], Q2=win['sub'], Q3=mean['add']['sum'] >= .6 and mean['neg']['neg'] >= .6, Q4=float(np.mean(right)) >= .9, Q5=gap <= .25,
+                          Q6=not any(r['val'] >= .9 for r in fit if r['table'] == 'isotope'), Q7=len(cop) >= 8 and float(np.mean([r['unmirrored'] >= .9 for r in cop])) >= .9), kill=not win['add'], means=mean, p=p, bodies=B, chose_matching=float(np.mean(right)),
+                chose_by_table={t: float(np.mean([r['law'] == OWN[t] for r in mixed[t]])) for t in OWN}, mixed_mean=avg(mixed), mixed_by_table={t: float(np.mean([r['unmirrored'] for r in mixed[t]])) for t in OWN}, single_law_mean=sl, oracle_minus_mixed=gap, target_steps=cost, dominant_coprime=[len(cop), sum(r['unmirrored'] >= .9 for r in cop), len(fq), sum(r['unmirrored'] >= .9 for r in fq)])
 
 
 def fake(own, off, seed=0):
@@ -92,13 +96,13 @@ def fake(own, off, seed=0):
         for i in range(K):
             for t, s in TARGETS:
                 for j in range(STARTS):
-                    u = float(np.clip((own if OWN.get(t) == l else 0 if t == 'isotope' else off)+g.normal(0, .08), 0, 1)); out.append(dict(kind='fit', law=l, body=i, i=i, table=t, target=s, start=j, val=u, unmirrored=u, curve=[[250, 0.], [500, u*.5], [2000, u]]))
+                    u = float(np.clip((own if OWN.get(t) == l else 0 if t == 'isotope' else off)+g.normal(0, .08), 0, 1)); out.append(dict(kind='fit', law=l, body=i, i=i, table=t, target=s, start=j, val=u, unmirrored=u, ran=2000, freq=5, share=.9, curve=[[250, 0.], [500, u*.5], [2000, u]]))
     return out
 
 
 def selftest():
-    r = score(fake(.8, .05)); assert all(r['hits'].values()) and not r['kill'] and r['chose_matching'] == 1
-    for k in range(10): r = score(fake(.4, .4, k)); assert r['kill'] and not r['hits']['Q4'] and not r['hits']['Q5']
+    r = score(fake(.8, .05)); assert all(v for k, v in r['hits'].items() if k != 'Q7') and not r['kill'] and r['chose_matching'] == 1 and r['target_steps']['mixed'] == 6000; assert not r['hits']['Q7'] and score(fake(1.2, .05))['hits']['Q7']
+    for k in range(10): r = score(fake(.4, .4, k)); assert r['kill'] and not r['hits']['Q4'] and not r['hits']['Q1']
     assert .1 < np.mean([score(fake(.4, .4, k))['chose_matching'] for k in range(10)]) < .6
     for t, s in TARGETS:
         T = table(t, s); assert all(len(set(q)) == N for q in T) and all(len(set(q)) == N for q in T.T); assert (T == T.T).all() == (t in ('add', 'neg'))
