@@ -1,0 +1,24 @@
+Written before any untied or fresh-seed fit. All new fits are EXPLORATORY. Score = unmirrored held accuracy, chosen start = best validation of 3.
+Argued in advance, not a forecast: the four tables add/neg/sub/isotope differ only by separate renamings of rows, columns, answers.
+ With three i.i.d. random embedding matrices and a random split, the untied fitting problem has the same distribution on all four, for ANY body.
+ So equality across tables is forced; the empirical question is the LEVEL against untrained / midpoint bodies and against D24.
+A (untied, target 5401, 3 starts, cap 2000, same recipe):
+ A1 (.70) sum bodies (4) on sub and on isotope: mean of chosen fits >= .30 on both (tied: .03 / ~0)
+ A2 (.55) sum bodies on add, untied: >= .50 (positive control; if < .30 rerun a subset with cap 6000)
+ A3 (.90) untrained bodies (2): every table mean < .10
+ A4 (.70) midpoint bodies (2): every table mean < .25
+ A5 (.93) sum bodies on D24 untied: < .15 mean (negative control: not isotopic to Z48)
+ A6 (.60) neg and diff bodies (2 each) on add and isotope untied: mean >= .30
+ Headline rule: if A1 holds and controls stay below .25, "the law decides which table" is a statement about the tied adapter.
+ If sum-on-add works but sub/isotope do not: contradicts exchangeability, look for a bug.
+B (constructive, no fitting): retrain sources deterministically, build embeddings from the source encoder at k/48.
+ B1 (.95) with three separate symbol maps a sum body answers add, neg, sub and isotope at >= .95 over the whole table.
+ B2 (.95) with the single natural map it answers only add.
+C (tied, fresh body seeds 5180/5280/5380, fresh targets 5411, 5412, registered recipe, 3 starts):
+ C1 (.80) matching body best on every table (mean of two targets)   C2 (.60) own means >= .40 on all three
+D (no training): a rule reading only the known 40% (commutes? T[x,y]=z with T[x,z]=y?) names the law on all 6 targets (.95) and on 100 fresh relabelings/splits (.95)
+E (saved fits): neg/sub scored entries mostly have a given conjugate (x,z)->y; accuracy of matching fits higher on those than on the rest by >= 5 points (.5)
+ADDED after reading the first 24 untied fits (sum on sub .29/.30, isotope .13/.35, add .08/.01; controls <= .02; fits overfit: known entries learned, others not). Chosen because of those results:
+F (untied, 70% of entries known instead of 40%, a third of it validation; target 5401; 3 starts; bodies sum 5100,5101, untrained 4600, mid 4300; tables sub, isotope, D24 for sum, sub and isotope for controls):
+ F1 (.75) sum chosen fits mean >= .80 on sub and isotope   F2 (.85) untrained and mid < .15   F3 (.9) sum on D24 < .15
+ Diagnoses whether the low untied level is shortage of data for 144 free symbols rather than the body.

@@ -2,6 +2,8 @@
 
 **Established (registered):** rotor beats midpoint and untrained bodies on two relabelled targets under one recipe. **Suggested only (reviewer's exploratory test, four bodies per rival):** it is the law and not just the circle. Wheel bodies trained on −(u+v) scored 9.8% on addition and 74.9% on their own table; those trained on u−v, 5.9% and 36.7%. The same four rotor seeds scored 74.8% on addition; all eight, 48.5%. Against all eight, p = .024 and .006. Learned bodies are not law-exact: rotor bodies scored 40–71% on a midpoint table that an exact wheel law forbids.
 
+*Update: [X4b](X4b.md) registered the law question. Matching laws win, but only because one symbol table serves both inputs and the answer.*
+
 **All five forecasts hit; the kill did not trigger.** On opaque relabelled Z_48, counting only entries that symmetry could not give away:
 
 |Body learned from|Mean of body scores (registered)|Single fits ≥ 90% (post hoc count)|On Z2×Z24|

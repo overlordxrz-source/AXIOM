@@ -1,0 +1,17 @@
+5100 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5101 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5102 retrained body equal True separate {'add': 0.999, 'neg': 0.999, 'sub': 0.999, 'isotope': 0.999} shared {'add': 0.999, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5103 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5104 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5105 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5106 retrained body equal True separate {'add': 1.0, 'neg': 1.0, 'sub': 1.0, 'isotope': 1.0} shared {'add': 1.0, 'neg': 0.042, 'sub': 0.042, 'isotope': 0.025}
+5107 retrained body equal True separate {'add': 0.983, 'neg': 0.983, 'sub': 0.983, 'isotope': 0.983} shared {'add': 0.983, 'neg': 0.041, 'sub': 0.04, 'isotope': 0.025}
+X4a max early validation, rotor bodies {'D24': 0.078, 'Z48': 0.889, 'isotope': 0.026, 'Z2xZ24': 0.463}
+add 5401 symmetric share 1.00 swap share 0.03 -> sum
+add 5402 symmetric share 1.00 swap share 0.03 -> sum
+neg 5401 symmetric share 1.00 swap share 1.00 -> neg
+neg 5402 symmetric share 1.00 swap share 1.00 -> neg
+sub 5401 symmetric share 0.03 swap share 1.00 -> diff
+sub 5402 symmetric share 0.03 swap share 1.00 -> diff
+symmetry rule right 6 of 6
+oracle over all triples 0.818
