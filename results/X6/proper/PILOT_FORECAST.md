@@ -29,3 +29,31 @@ Stop: A fails → the neural composition cannot even state D24.
 
 * **Positive control for the new code.** x−y, undo fixed on y, six starts. (a) X5's own `align` + `Composed`: free validation ≥ .9 in ≥ 1 of 6 (.75). (b) the new `Routed(fixed)` + `fit`: ≥ .9 in ≥ 1 of 6 (.60). If (a) succeeds and (b) does not, pilot 1 measured a bug, and its reading is withdrawn.
 * **Router alone, symbols fixed at their true wheel positions** (the switch is the only thing to find). D24: validation ≥ .95 in ≥ 1 of 3 (.70), and the router's undo-on-y follows the true row groups at ≥ .9 (.70). Random switch: ≥ .95 (.60) (expressible, not a floor). Z4×Z12, symbols at the finder's best account: < .95 in 3 of 3 (.90).
+
+## Pilot 2 · result ([control](pilot2_control.jsonl), [router](pilot2_router.jsonl), [diagnosis](diag.stdout))
+
+* **Positive control passed: pilot 1 was not a bug.** On x−y with undo fixed on y, X5's own code reached ≥ .9 in 3 of 6 starts (.951, .948, .945); the new code in the same 3 of 6, at matching values. (a) hit (.75), (b) hit (.60). So pilot 1's arms B, C and E failed through search or the router, not the wrapper.
+* **Router alone, true symbols given: failed everywhere** (D24 best .046, random switch .068, Z4×Z12 .094; no agreement with the rows). Forecasts: D24 miss (.70), rows miss (.70), switch miss (.60), Z4×Z12 floor hit (.90).
+* **Why (diagnosis, true symbols and true rows).** Undo at partial strength c on the true rows: accuracy .518 for c = 0 to .5, .560 at .75, .994 only at 1. Partial undo elsewhere is destructive: at strength .12 on x everywhere, .174; on the answer, .188. The router starts at .12 everywhere (.168). **Activating a learned relation is all-or-nothing in these parts**: a blend of a code and its reverse is not a meaningful state for the body, so a gradient along the gate carries no signal toward the switch.
+
+**Consequence.** In this setting, discovering where a relation acts must be a discrete trial (switch on, keep if it explains more), not a soft gate. This matches X1 (try-and-verify). Pilot 3 tests discrete trials with true symbols.
+
+## Pilot 3 · forecast before running
+Per symbol and role (as first or second input), a choice among: no undo, undo on x, on y, on the answer. An entry's places are the row symbol's choice and the column symbol's choice combined (choosing the same place twice cancels). Coordinate ascent on the 614 fit entries from "none", using the frozen network's answers with true symbols; ten random orders. Not told: groups, places, or that rows matter more than columns.
+* D24 and random switch: validation ≥ .95 and unseen ≥ .95 (.85 each). x−y: all rows (or all columns) choose y (.80). x+y: nothing chosen (.90).
+* Floors: Z4×Z12 at the finder's positions and Dic12 at its true positions (needs a shift, not in this language): validation < .95 (.85 each).
+
+## Pilot 3 · result ([raw](pilot3.jsonl))
+
+| table | validation | unseen | rows choosing undo on y | forecast |
+|---|---|---|---|---|
+| x+y | .997 | .994 | 0 | nothing chosen (.90): hit |
+| x−y | .993 | .995 | all 48 | all choose y (.80): hit |
+| D24 | .993 | .993 | 24 | ≥ .95 (.85): hit |
+| random switch | .997 | .995 | 24 | ≥ .95 (.85): hit |
+| Dic12 (needs a shift too) | .765 | .739 | 24 | floor (.85): hit |
+| Z4×Z12, finder's positions | .664 | .701 | 0 (1 on x) | floor (.85): hit |
+
+Columns never chose anything. With true symbols, discrete trials find where undo acts, with no group count or place told, and do not invent a switch where none helps (x+y, Z4×Z12). On Dic12 they find the switch half and stop at the missing shift, which is the leftover a second part would have to explain.
+
+**What remains open, and is the X6 question.** Symbols and routing together. Gradient cannot find the symbols for D24 even with the switch told (pilot 1, arm B, 0 of 3), and cannot find the routing even with the symbols told (pilot 2). The exact finder solves both jointly, but in a language of two groups I wrote after seeing D24 and with hand-coded arithmetic.
