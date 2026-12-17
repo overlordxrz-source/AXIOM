@@ -1,6 +1,6 @@
 # X2 · Independent review
 
-**Verdict: established with caveats.** The frozen outputs, the scoring and the 4-of-7 forecast result are correct. The qualitative claim holds: a trained Z_48 body lets new embeddings generalize to abelian tables at 30% of the table, far beyond what an untrained body does. The specific per-fit numbers do not survive an honest same-seed rerun. Retraining body 3101 gave a different body, and one of its fits fell from 97.0% to 43.7% held. "6 of 9", the per-table means and the accept-rule error counts are therefore one noisy draw, not stable properties.
+**Verdict: established with caveats.** The frozen outputs, the scoring and the 4-of-7 forecast result are correct. The qualitative claim holds: a trained Z_48 body lets new embeddings generalize to abelian tables at 30% of the table, far beyond what an untrained body does. The specific per-fit numbers are not reproducible from the seed alone. Retraining body 3101 gave a different body. Of four ALIGN fits rerun on it, Z48 matched closely (.734 vs .731) and the other three moved by 8 to 53 points; Z2×Z24 fell from 97.0% to 43.7% held. "6 of 9", the per-table means and the accept-rule error counts are therefore one noisy draw, not stable properties.
 
 Reviewer: fresh agent that did not produce the work. CPU only, one single-threaded training job at a time, about 25 minutes of training CPU. The X2b job was running on the same machine; its results were not read. Scratch: `/private/tmp/claude-501/s/757690537273/scratchpad/x2rev.77pT` (`rev.py`, `j1–j3.py`, `rev.jsonl`; temporary). Everything below marked *exploratory* is one seed (3101), post hoc, and not evidence for a registered forecast.
 
@@ -16,7 +16,7 @@ Reviewer: fresh agent that did not produce the work. CPU only, one single-thread
 |Sample refits, retrained body|**PARTIAL**|RANDOM exact. The three ALIGN fits differ (next table)|
 |Sample refits, committed body copied to scratch|PASS|ALIGN Z48, Z4×Z12 and D24 reproduce val, held and step exactly|
 
-Under my environment training is deterministic: two 500-step prefixes gave the same digest. The likely cause of the mismatch is the thread setting. `main()` trains the bodies before `run()` calls `torch.set_num_threads(1)`, and neither the thread count nor the torch version was recorded. I could not test that cause, because multithreaded runs were outside my constraints. The mismatch is not evidence of misreporting: the committed bodies reproduce the reported fits exactly.
+Under my environment training is deterministic: two 500-step prefixes gave the same digest. The likely cause of the mismatch is the thread setting. `main()` trains the bodies before `run()` calls `torch.set_num_threads(1)`, and neither the thread count nor the torch version was recorded. I could not test that cause, because multithreaded runs were outside my constraints. The mismatch is not evidence of misreporting: the committed body 3101 reproduces every reported fit I checked exactly. Bodies 3102 and 3103 were not checked.
 
 |Seed 3101, ALIGN, 30%|Reported (committed body)|Retrained body|
 |---|---|---|
@@ -25,7 +25,7 @@ Under my environment training is deterministic: two 500-step prefixes gave the s
 |Z4×Z12|.810, step 750, rejected|**.925**, step 1000, val .926, **accepted**|
 |D24|.126, step 1000|.209, step 250|
 
-My own loop, which uses neither `G.fit` nor `train_select`, matched the reported row on the committed body for Z2×Z24, Z48 and comm_isotope, and matched RANDOM and SCRATCH on Z48. The .437 is therefore not a harness error.
+My own loop, which uses neither `G.fit` nor `train_select`, matched the reported row on the committed body for Z48 and comm_isotope (full 2,000 steps) and for Z2×Z24 (stopped at 1,000 steps, which is the selected checkpoint), and matched RANDOM and SCRATCH on Z48. The .437 is therefore not a harness error.
 
 ## Attack points
 
@@ -36,14 +36,15 @@ My own loop, which uses neither `G.fit` nor `train_select`, matched the reported
 |ALIGN, committed body|.734 (step 750)|.719 (step 1500)|
 |ALIGN, retrained body|.731 (step 500)|.748 (step 1250)|
 |SCRATCH, 4,000 steps|.010|.016|
-|SCRATCH, 12,000 steps|not run|selected checkpoint still .016; best held anywhere on the curve .026|
+|SCRATCH, 12,000 steps (same run continued)|not run|selected checkpoint still .016; best held anywhere on the curve .026|
 |RANDOM, 2,000 steps|.150|.151|
 |RANDOM, 8,000 steps|not run|.190, flat from step 2,500|
-|FT, retrained body, 4,000 steps|.202 (reported, committed body)|.125|
 
-On this seed the reset does not explain the low baselines. This does not show what direct learning needs: one seed, one recipe, 461 fitted entries, at most 12,000 steps.
+One persistent FT run on the retrained body gave .125. It has no matching reset run (the reported .202 used the committed body), so it says nothing about the reset for FT.
 
-**2. Symmetry shortcut. PASS, and stronger than the report states for the random body (exploratory for the split).** Held accuracy at 30%, seed 3101, by the status of the mirrored entry (y,x):
+On this seed the reset does not explain the low SCRATCH and RANDOM scores. This does not show what direct learning needs: one seed, one recipe, 461 fitted entries, at most 12,000 steps.
+
+**2. Symmetry shortcut. PARTIAL (exploratory split).** Confirmed for the random body and the commutative isotope at 30%; it does not cover D24. Held accuracy at 30%, seed 3101, by the status of the mirrored entry (y,x):
 
 |Fit|Mirror in fit set (306)|Mirror in validation (160)|Mirror also held (1,112)|Diagonal (35)|
 |---|---|---|---|---|
@@ -58,8 +59,8 @@ On this seed the reset does not explain the low baselines. This does not show wh
 * The random body does nothing except copy mirrors. Its ceiling is the mirror share, 18.97%.
 * ALIGN generalizes to entries whose mirror was never fitted. For all nine abelian fits at 30%, simple arithmetic bounds accuracy on such entries below by (held − share)/(1 − share), which ranges from .456 to 1.0.
 * The comm_isotope 21% is the shortcut at this budget, as the report says.
-* D24 is **not** explained by the shortcut. ALIGN gets 18% where chance is about 2%. D24 agrees with Z2×Z24 on 54.2% of entries under the natural labels, so a partial abelian fit is possible.
-* At 50% data, the report's own gate 3 gave comm_isotope 61.4% held. I compute a mirror share of 33.5% there. So the trained body did transfer partially to a table outside the class once it had more data. The report omits this.
+* In the one D24 fit I could split (retrained body, held .209), the shortcut does **not** explain the score: 18% on unseen-mirror entries, where chance is about 2%. D24 agrees with Z2×Z24 on 54.2% of entries under the natural labels, so a partial abelian fit is possible. The registered D24 fits (.100–.138) were not split, so this is not shown for them.
+* At 50% data, the report's own exploratory gate 3 (before registration, a different body trained 6,000 steps) gave comm_isotope 61.4% held. I compute a mirror share of 33.5% there, so accuracy on entries with an unfitted mirror was at least 42%. That trained body did transfer partially to a table outside the class once it had more data. The report omits this.
 
 **3. Better control for "carries something reusable". PASS, with a narrower reading (exploratory).** ALIGN on Z48 at 30%:
 
@@ -95,7 +96,11 @@ X2-b was nearly settled in advance: the mirror share of 19–20% caps a mirror-c
 
 **5. Cost statements. PARTIAL.** "1,152 + 691" is correct arithmetic, and the comparison is properly conditional. Under that same assumption the break-even is three targets (1,152 + 3 × 691 = 3,225 against 3,456), before counting ALIGN's failures. The selected step (500–1,000) is not the compute spent; every ALIGN fit ran 2,000 steps.
 
-**6. Commit order. PASS, within limits.** Local order: gates end 23:10:27, registration 23:12:25, receipts 23:12:26, run output files created 23:12:26, first body 23:14:49, last row 23:35:44, raw commit 23:36:54 without `score.json`, report 23:40:00. Raw files are unchanged since that commit. `score.json` has the same clock second as the raw commit, so "before scoring" rests on commit content.
+**6. Overclaims. PARTIAL.** Several sentences need correction; see the table below.
+
+## Commit order against outcomes
+
+**PASS, within limits.** Local order: gates end 23:10:27, registration 23:12:25, receipts 23:12:26, run output files created 23:12:26, first body 23:14:49, last row 23:35:44, raw commit 23:36:54 without `score.json`, report 23:40:00. Raw files are unchanged since that commit. `score.json` has the same clock second as the raw commit, so "before scoring" rests on commit content.
 
 What this cannot prove:
 * The receipts cover `X2.md` only. The protocol contains no hash of the runner or scorer, so the code freeze rests on local git history, which can be rewritten and has no remote.
@@ -108,13 +113,13 @@ What this cannot prove:
 |Report text|Suggested wording|
 |---|---|
 |Title: "re-targets to other abelian groups at 30% of the table"|"…often re-targets … at 30% (6 of 9 fits ≥ 95% in this run; outcomes change when a body is retrained with the same seed)"|
-|"It never fitted a table outside the class"|"It never **generalized** well outside the class at 10% or 30%. It fitted the training entries there (100% on comm_isotope in five of six fits, 92–100% on D24). D24 is partly generalized, and at 50% data the exploratory gate reached 61% on the commutative isotope."|
+|"It never fitted a table outside the class"|"It never **generalized** well outside the class at 10% or 30%. It fitted the training entries there (100% on comm_isotope in five of six fits, 92–100% on D24). One exploratory D24 fit (retrained body) generalized partly, and at 50% data the exploratory gate reached 61% on the commutative isotope."|
 |"trained and random bodies differ by 63–82 points"|"**mean** differences are 63–82 points; single fits range from 39 to 83"|
 |"The body carries something reusable"|Keep, and add: "relative to untrained, shuffled and memorizing bodies (the last two one seed, post hoc). Whether a body that learned a different generalizing rule would also work is untested."|
-|"A symmetry shortcut explains the low scores"|"…explains the random-body and commutative-isotope scores at 30%. It does not explain D24."|
+|"A symmetry shortcut explains the low scores"|"…explains the random-body and commutative-isotope scores at 30%. It does not explain one D24 fit that was checked."|
 |"All six accepted fits had ≥ 95%"; "3 of 9 false rejections"|Add: "in this run; with body 3101 retrained, an accepted fit had 92.5% and Z2×Z24 was rejected at 43.7%"|
-|X2-f "both are near the shortcut level … empty"|Fair. More exactly: ALIGN at 10% exceeds the mirror share in all nine abelian fits, by 1 to 6 points, close to what chance on the other entries adds|
-|"Delayed generalization … may have been suppressed"|Add: "one persistent run per arm (seed 3101, Z48) did not recover it, SCRATCH up to 12,000 steps"|
+|X2-f "both are near the shortcut level … empty"|Fair. More exactly: ALIGN at 10% exceeds the mirror share in all nine abelian fits, by about 1.4 to 6.2 points|
+|"Delayed generalization … may have been suppressed"|Add: "one persistent run (seed 3101, Z48) did not recover it for SCRATCH, up to 12,000 steps; fine-tuning was not tested on a matched body"|
 
 ## Required before propagation
 
