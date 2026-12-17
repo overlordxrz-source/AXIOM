@@ -23,11 +23,13 @@ def solver(f, T, price, banned=frozenset()):
             if i in banned: continue
             a, b = S & mk, S & ~mk
             if a and b:
-                v = bin(S).count('1')*price[i]+W(a)+W(b)
+                wa, wb = W(a), W(b)
+                if wa is None or wb is None: continue
+                v = bin(S).count('1')*price[i]+wa+wb
                 if best is None or v < best: best = v
-        return best if best is not None else Q(10**9)
+        return best if best is not None else None
     def A(S):
-        return [i for i, mk in enumerate(masks) if i not in banned and S & mk and S & ~mk and bin(S).count('1')*price[i]+W(S & mk)+W(S & ~mk) == W(S)]
+        return [i for i, mk in enumerate(masks) if i not in banned and S & mk and S & ~mk and W(S & mk) is not None and W(S & ~mk) is not None and bin(S).count('1')*price[i]+W(S & mk)+W(S & ~mk) == W(S)]
     return W, A, masks
 
 def used_by_all_and_some(f, T, price):
@@ -35,7 +37,8 @@ def used_by_all_and_some(f, T, price):
     n = len(f); full = (1 << n)-1; W, A, masks = solver(f, T, price); v = W(full); core, some = [], set()
     for t in range(len(T)):
         Wb, _, _ = solver(f, T, price, frozenset([t]))
-        if Wb(full) > v: core.append((t, (Wb(full)-v)/n))      # margin in expected-cost units
+        if Wb(full) is None: core.append((t, None))              # no tree without t separates: necessary, infinite margin
+        elif Wb(full) > v: core.append((t, (Wb(full)-v)/n))      # margin in expected-cost units
     def walk(S):                                              # every test that some optimal tree uses at a reachable node
         for i in A(S):
             some.add(i); [walk(x) for x in (S & masks[i], S & ~masks[i]) if len({f[w] for w in range(n) if x >> w & 1}) > 1]
@@ -64,12 +67,13 @@ if __name__ == '__main__':
     margins = []
     for k in range(2000):
         f, T, p = instance(rng); n = len(f); v, core, some, cnt, A, masks = used_by_all_and_some(f, T, p)
-        R['instances'] += 1; R['nonunique'] += cnt > 1; R['core_empty'] += not core; R['core_tests'] += len(core); margins += [float(m) for m in core.values()]
+        R['instances'] += 1; R['nonunique'] += cnt > 1; R['core_empty'] += not core; R['core_tests'] += len(core); R['necessary_tests'] = R.get('necessary_tests', 0)+sum(m is None for m in core.values()); R['cost_core_empty'] = R.get('cost_core_empty', 0)+(not any(m is not None for m in core.values())); margins += [float(m) for m in core.values() if m is not None]
         choice, used = one_tree(f, A, masks, rng)
         for _ in range(5):
             d = [Q(rng.randint(-50, 50), 100) for _ in p]; p2 = [a+b for a, b in zip(p, d)]; delta = max(abs(x) for x in d)
             v2, core2, some2, cnt2, A2, m2 = used_by_all_and_some(f, T, p2)
             for t, mg in core.items():
+                if mg is None: continue                               # necessary tests stay core trivially; scored only for cost-core tests
                 c = mg > 2*delta*(n-1); stay = t in core2; R['core_trials'] += 1; R['core_stay'] += stay; R['cert'] += c; R['cert_and_stay'] += c and stay; R['cert_violated'] += c and not stay
             R['tree_trials'] += 1; R['tree_stay'] += tree_cost(f, masks, p2, choice) == v2
             R['tree_tests_trials'] += 1; R['tree_tests_stay'] += used <= some2
