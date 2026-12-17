@@ -23,3 +23,10 @@
 2. *Built*: with tokens placed at their true rotations, does the frozen body answer O's table at ≥ .95? (as X6 proper pilot A).
 3. Can align find O's token codes from 40% of entries in ≥ 1 of 6 tries?
 Stop if 1 or 2 fails: the learned mechanism does not hold the knowledge. If 3 fails, the search, not the knowledge, is the obstacle (X5 limit 9), and discrete experiments must take over.
+
+## Amendments after advisor review (2026-12-17, before G0)
+
+* **No double cover.** Sensors are a smooth random function of the **rotation matrix** (9 entries), never of a quaternion, so q and −q give identical readings; G0 checks this on 1,000 pairs. Otherwise the body learns the double cover and the built test fails for a representation reason.
+* **Tools counted as supplied, fixed now:** wheel arithmetic ±x±y with shifts, the X6 finder, and an exact group-completion solver ("this is a group of order n"). The solver completes O from 40% of entries without any learned knowledge, so O alone cannot show that the learned body matters. Added targets the solver refuses but a rotation prior could handle: **O with 10% wrong given entries**; **O at very sparse givens** (below the solver's forcing threshold, measured in G0); **a non-group table built from rotations** (e.g. x ∘ y = rotation x·y·x⁻¹... chosen in G0 so that it is not associative).
+* **Check-4 analogue in G0.** Read the frozen body on the 24 cube rotations and compare with exact composition. If they agree at about 99%, the honest statement is: the body holds knowledge the system was not given, equivalent to a few lines of code it was not given. That meets "already supplied" in the owner's wording, and is stated that way.
+* **Primary measure added: choosing among several learned or remembered parts with distractors present** (rotation body, wheel body, a wrong-law body, a remembered adapter), not an arm per part. X6 reuse did not test this: the memory was chosen by us.
