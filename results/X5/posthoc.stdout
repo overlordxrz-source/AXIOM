@@ -1,0 +1,15 @@
+accepted tries at right slot 59 | placement error under half a step 59 | worst error 0.324 | shifts found by table {'add': {0: 20}, 'sub': {0: 23}, 'neg': {0: 6, 32: 7, 16: 3}} | k values {7: 5, 29: 5, 25: 7, 41: 3, 5: 4, 19: 5, 11: 4, 23: 6, 37: 2, 47: 5, 1: 2, 43: 3, 31: 2, 35: 3, 17: 2, 13: 1}
+rejected tries at right slot 85 placement error under half a step 0
+any accepted at a wrong slot 0
+true cases not accepted [(('sub', 5502, 5602), 0.502), (('sub', 5504, 5602), 0.476), (('neg', 5504, 5602), 0.489), (('sub', 5506, 5602), 0.502), (('neg', 5505, 5601), 0.365), (('neg', 5507, 5601), 0.326)]
+highest polished validation below the bar, any try of any kind [0.508, 0.515, 0.518, 0.528, 0.528] | lowest accepted 0.9934853315353394
+lowest accuracy on scored entries among chosen accepted 0.9928740859031677
+accepted tries: free 0.94 snapped, no polish 0.835 polished 0.999 | snapped validation already >= .95 in 12 | free validation already >= .95 in 47 of 59
+D24 best free validation 0.267 best polished 0.186
+Z2xZ24 best free validation 0.482 best polished 0.528
+isotope best free validation 0.042 best polished 0.052
+half: free validation >= .5 in 23 of 96 by body {5500: 6, 5502: 4, 5504: 2, 5506: 2, 5501: 5, 5503: 1, 5507: 3} best free 0.788
+sub {5601: 8, 5602: 5} of 8 per target; start-level by body {5500: 4, 5501: 4, 5502: 1, 5503: 3, 5504: 2, 5505: 3, 5506: 3, 5507: 3} of 6
+neg {5601: 6, 5602: 7} of 8 per target; start-level by body {5500: 3, 5501: 2, 5502: 4, 5503: 2, 5504: 1, 5505: 1, 5506: 2, 5507: 1} of 6
+COSTS source steps, eight bodies 16500 + controls 4000 | relation steps 48000 | search steps 1878500 + controls 96000 | polish steps 480000 + controls 24000 | seconds [11957, 11974]
+per true case: search 17135.416666666668 polish 4500 | per accepted true case, all tries on all 48 24726

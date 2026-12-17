@@ -1,0 +1,15 @@
+fits 1008 mismatches with log 0 | retrained bodies that differ from log or saved weights 0 of 12
+back add: cells 16, accepted 16, accepted and exact 14, accepted with right slot 16, best polished validation 1.000, mean polished accuracy 1.000
+back sub: cells 16, accepted 13, accepted and exact 10, accepted with right slot 13, best polished validation 1.000, mean polished accuracy 0.897
+back neg: cells 16, accepted 13, accepted and exact 11, accepted with right slot 13, best polished validation 1.000, mean polished accuracy 0.874
+back D24: cells 16, accepted 0, accepted and exact 0, accepted with right slot 0, best polished validation 0.186, mean polished accuracy 0.078
+back Z2xZ24: cells 16, accepted 0, accepted and exact 0, accepted with right slot 0, best polished validation 0.528, mean polished accuracy 0.354
+back isotope: cells 16, accepted 0, accepted and exact 0, accepted with right slot 0, best polished validation 0.052, mean polished accuracy 0.018
+half sub: cells 16, accepted 0, accepted and exact 0, accepted with right slot 0, best polished validation 0.062, mean polished accuracy 0.030
+half neg: cells 16, accepted 0, accepted and exact 0, accepted with right slot 0, best polished validation 0.055, mean polished accuracy 0.029
+control untrained 24 best free validation 0.150, best polished 0.033
+control mid 24 best free validation 0.215, best polished 0.049
+sub free: undo 0.850 half 0.433 p 7.8e-05
+neg free: undo 0.809 half 0.408 p 0.00031
+post hoc, per start at the right slot: accepted {'add': '20 of 48', 'sub': '23 of 48', 'neg': '16 of 48'}
+post hoc, polished to >= .95 by free validation band: {'0.00-0.30': '0 of 54', '0.30-0.50': '0 of 31', '0.50-0.70': '0 of 0', '0.70-0.90': '0 of 0', '0.90-1.01': '59 of 59'}
