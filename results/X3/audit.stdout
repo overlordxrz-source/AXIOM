@@ -1,0 +1,10 @@
+invalid {3305: 0.525, 3309: 0.977, 3314: 0.845, 3315: 0.967, 3318: 0.99} fits from them {3305: [0.119, 0.11], 3309: [0.886, 0.298], 3314: [0.748, 0.443], 3315: [0.572, 0.484], 3318: [0.456, 0.696]}
+registered, valid bodies 19 Q~Z48 0.174  Q~Z4xZ12 0.593  N~mean -0.396  Z48~Z4xZ12 0.240
+  post hoc two-sided permutation p: Q~Z4xZ12 0.0083, N~mean 0.0956
+  mean held Z48 0.700 sd 0.216; Z4xZ12 0.656 sd 0.277; accepted (val>=.9) 7, 6; min held among accepted 0.868
+post hoc, all 24 24 Q~Z48 0.200  Q~Z4xZ12 0.450  N~mean -0.428  Z48~Z4xZ12 0.288
+  mean held Z48 0.670 sd 0.235; Z4xZ12 0.604 sd 0.281; accepted (val>=.9) 7, 6; min held among accepted 0.868
+post hoc trial Z48 250 rho(val, final held) 0.747 19
+post hoc trial Z48 500 rho(val, final held) 0.921 18
+post hoc trial Z4xZ12 250 rho(val, final held) 0.672 19
+post hoc trial Z4xZ12 500 rho(val, final held) 0.935 19
