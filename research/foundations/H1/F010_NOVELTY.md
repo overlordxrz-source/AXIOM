@@ -15,3 +15,14 @@ Read through search and a fetch agent; proofs not checked by us. No priority cla
 **Possibly original, still to be checked:** an exact worst-case value for every (n,k) in a **nonlinear, order-constrained** decision problem (regret of a scheduling choice), attained by overlapping neighbour sums plus a small share of the next price.
 
 **Not searched:** Pandora's-box and search-ordering literature with compressed priors; sketching for ranking and scheduling; robust or minimax scheduling with partial information; widths of order simplices; parametric and online optimization with limited advice. Required before any paper claim.
+
+## Second search, 2026-12-17 (search summaries only; nothing read in full)
+
+|Area|Found|Relation|
+|---|---|---|
+|Message-space dimension: Hurwicz; Mount and Reiter 1974, 1977; Segal 2007; "Finite approximations of mechanisms whose message spaces are continua" (Hurwicz–Marschak line)|Least dimension of a *continuous* message sufficient to reach a goal, with a regularity condition against "smuggling" many numbers into one|**Closest classical ancestor of the question.** No approximate-loss value for ordered parameters surfaced. **Must be read before any paper.**|
+|Urysohn / Alexandrov widths (e.g. 2009.04558, 1510.07221)|Smallest fibre size of continuous maps into k-dimensional complexes; exact for balls|F010 is a width with a task-specific fibre cost in place of diameter. Exact simplex values were not found.|
+|Min–max regret scheduling with interval processing times (Pereira 2016; 1412.4273; 2402.19259)|One schedule minimising worst regret when costs lie in intervals|A fibre of F010 is such an uncertainty set, so the k=0 problem is a special case in spirit. No retained-message trade-off found.|
+|Pandora's box and robust search (2512.21192; 2205.13114; survey)|Regret under unknown rewards or learned costs|No stored-message dimension found.|
+
+Still to do: read the Mount–Reiter and Hurwicz–Marschak approximation papers and the full texts above; ask a domain expert. Verdict unchanged: **unconfirmed, no contrary result found.**
