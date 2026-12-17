@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-17)
 
-## Resume here · X3, X3b, F010_RELATIONAL reviewed and corrected; X2b review next; X4 stage 0 not yet registered
+## Resume here · X4a (rotating object to arithmetic) RUNNING; X2b in review
 
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
@@ -15,12 +15,12 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 * F010: **theorem V(n,k)=1/S for every 0≤k<n, [reviewed with caveats](research/reviews/REVIEW_F010_COMPLETE.md), corrected** ([proof](research/foundations/H1/F010_COMPLETE.md)), covers (7,3) and all other open pairs. Attacks F010f/F010g found no violation; E3 and G4 forecasts missed. [Prior-art ledger](research/foundations/H1/F010_NOVELTY.md): novelty unconfirmed.
 * [F010_RELATIONAL](research/foundations/H1/F010_RELATIONAL.md) **reviewed with caveats, corrected:** gain below 7/3 over raw prices at *fixed* positions. Adaptive reading reverses the "beats one extra number" claim. Open: optimal adaptive value; what branching buys relational messages.
 * [X4 draft](research/preregistrations/X4_draft.md): library of learned mechanisms; stage 0 is a physics-to-arithmetic gate. Not registered, nothing run. Amended after X3/X3b: several bodies and equal restarts per arm, Z2×Z24 as a separate forecast, no frequency readout.
-* **Process slips (2026-12-17).** Two reviewers ran beside X2b, so three heavy jobs ran at once, against the two-job rule. Timings of X2b are unreliable; results are not affected by load. From now on one reviewer at a time, in a free slot. The X3 lead (body 3101 weakest, fewest full-order frequencies) holds for Z48 only: on Z4×Z12 the weakest was 3102, which has three full-order frequencies.
+* **Process slips (2026-12-17).** Three heavy jobs ran at once beside X2b, against the two-job rule; its timings are unreliable. A comment appended mid-line disabled the optimizer in an X4 source pilot; caught because every law scored chance (kept as `src2_VOID_untrained.stdout`). An unquoted `--include=*.md` makes zsh abort the search, so its silence means nothing.
 * Reviewing X3: bodies were not saved; the reviewer should retrain one and match its digest. X3b measures how much variation is stable between bodies.
 * Reading X2b: body early stopping and validity use the same held half of Z48; B8's near1 half is nearly guaranteed (only about a third of samples see an altered entry).
 * **Next, in order.**
   1. Review X2b ([packet](research/reviews/PACKET_X2b.md)), correct, sign its closing manifest. X3, X3b, F010h are closed.
-  1b. Finalise, register and run X4 stage 0.
+  1b. [X4a](research/preregistrations/X4a.md) registered, stamped, **running** in `results/X4a/main` (about 90 min). When `exit` exists: commit raw, `.venv/bin/python -m experiments.x4a_run score results/X4a/main > results/X4a/main/score.json`, recount, report, review. Do not relaunch. If P1 misses, do not start the library stage on this source.
   2. HRLR question, per the owner's 2026-12-16 clarification: discover, activate, compose and reinforce relational mechanisms *during* reasoning, propose and reject correspondences, consolidate by reuse. X2/X2b test a transformer with a supplied hypothesis space and do not address this. Cheapest next step: a library of several learned mechanisms where the system must choose, verify, reject and reuse, with all costs charged, against a symbolic selector and a fine-tuned transformer. Domains must not all be finite binary operations.
   3. Can a system find a re-representation that turns a high-leap problem into one with intermediate signals (AX24/25 link)?
   4. H2, untouched since AX17/18. [H2_next](research/H2_next.md) requires fresh mechanisms, whole-mechanism holdout, and beating both a fixed rule and no change. F010 literature listed as not searched in the ledger.
