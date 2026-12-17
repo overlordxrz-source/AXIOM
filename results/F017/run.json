@@ -1,0 +1,22 @@
+{
+ "instances": 2000,
+ "nonunique": 954,
+ "core_empty": 47,
+ "core_tests": 4298,
+ "cert": 56,
+ "cert_violated": 0,
+ "core_stay": 10076,
+ "core_trials": 10500,
+ "cert_and_stay": 56,
+ "tree_stay": 6498,
+ "tree_trials": 10000,
+ "tree_tests_stay": 8344,
+ "tree_tests_trials": 10000,
+ "necessary_tests": 2198,
+ "cost_core_empty": 554,
+ "margin_quartiles": [
+  0.3333333333333333,
+  0.6666666666666666,
+  1.0
+ ]
+}
