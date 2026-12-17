@@ -4,10 +4,15 @@
 
 Work is on branch `axiom/ax22-ax23-f010`; `main` stays at de61515. **This repo physically sits inside an old Claude session's scratch folder; the Documents path is a link. Deleting that session deletes it. Bundles beside the link are the only backup.**
 
-* [AX22](research/experiment_reports/AX22.md) REVIEW-PENDING: with parity-balanced batches the input-only arm fell to 11.16/7.37% equal-parity exact (AX21: 42.14/48.19). P1, P2, P4 missed, P3 hit. Do not quote AX20's B scores as undoing the recoding.
-* [AX23](research/experiment_reports/AX23.md) REVIEW-PENDING: new 8-vertex structure. HRLR 91–99%, transformer 98–100% on native and wiring; both 0% on dense parity with loss at ln 2. No HRLR advantage in any cell. P2's probe half is vacuous (untrained also 100%); wiring is distributionally the native task.
-* [F010 intermediate](research/foundations/H1/F010_INTERMEDIATE.md) REVIEW-PENDING: exact V(n,k) for k≤2, n≤k+2, (6,3); within 7/6 elsewhere. First open pairs (7,3), (7,4).
-* **Next, in order.** (1) AX24, a dose test: hold task, size, data and model fixed and vary only how many input bits each output bit depends on (1,2,3,5,9,…). AX22/23 suggest learning fails with this degree while F016's whole-output read cost stays constant. Register a threshold forecast and a degree-matched control with the same read cost before running. (2) HRLR needs a task where the plain transformer does NOT already reach 100%; native graph actions are saturated. (3) F010 at (7,3): better message or better lower bound.
+* [AX22](research/experiment_reports/AX22.md), [reviewed](research/reviews/REVIEW_AX22_AX23.md) with caveats: with parity-balanced batches the input-only arm fell to 11.16/7.37% equal-parity exact (AX21: 42.14/48.19). P1, P2, P4 missed, P3 hit. Cause NOT isolated: balancing also removed a −0.695 single-bit correlation.
+* [AX23](research/experiment_reports/AX23.md), same review, with caveats: both models learn one fixed rewiring and apply it to a held structural class; both 0% on dense parity. No HRLR advantage, and **no ranking**: rounding alone moved the endpoint 10 pp (H) and 4 pp (T). Wiring is a dependent replicate of native. Not structural reasoning.
+* [F010 intermediate](research/foundations/H1/F010_INTERMEDIATE.md), [reviewed](research/reviews/REVIEW_F010_INTERMEDIATE.md), caveats acted on: exact V(n,k) for k≤2, n≤k+2, (6,3); within 7/6 elsewhere. Open from (7,3), (7,4).
+* **Next, in order.**
+  1. AX24, a dependency-dose test. Fix task, size, data and model; vary only how many input bits each output bit depends on. REQUIRED: a support with no weight shortcut (on AX22's, "invert if presented weight is 3–7" scores 98% balanced), single-bit correlations equal across doses, equal whole-output read cost, and more than two seeds with an error scale that includes rounding. Register a threshold forecast.
+  2. HRLR needs a task the plain transformer does not already solve at about 100%, where the rule depends on the graph.
+  3. F010 at (7,3): better message or better lower bound.
+  4. F010 novelty: read arXiv 2412.06468 and 2610.33781 (found by title only).
+* Trap: archive the source and output of every preflight before editing the runner; AX23's first preflight was overwritten.
 
 ## Historical · AX20 / AX21
 

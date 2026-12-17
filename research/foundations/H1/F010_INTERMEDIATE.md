@@ -1,6 +1,6 @@
-# F010 · Exact value for most intermediate information budgets
+# F010 · Exact value for k ≤ 2, n ≤ k+2 and (6,3); within 7/6 otherwise
 
-**Status: proof by hand, checked numerically, independent review pending.** No priority claim. Model, notation and lower bound are those of [REVIEW_F010_BLOCK](../../reviews/REVIEW_F010_BLOCK.md): sorted internal prices 1 ≤ a₁ < … < aₙ ≤ 2 with public labels, a continuous message in R^k sent before the public challenge (s,t) ∈ [1,2]², exact deterministic trees, worst-case expected excess cost V(n,k). λᵢ = 2^(−i−1).
+**Status: proved by hand; [reviewed by an independent agent](../../reviews/REVIEW_F010_INTERMEDIATE.md), established with caveats, all acted on below.** Not formally verified. No priority claim. Model, notation and lower bound are those of [REVIEW_F010_BLOCK](../../reviews/REVIEW_F010_BLOCK.md): sorted internal prices 1 ≤ a₁ < … < aₙ ≤ 2 with public labels, a continuous message in R^k sent before the public challenge (s,t) ∈ [1,2]², exact deterministic trees, worst-case expected excess cost V(n,k). λᵢ = 2^(−i−1).
 
 ## Result
 
@@ -62,7 +62,7 @@ If the first bracket is positive this is increasing in c, its slope being D*(8 +
 
     D*[ 3/2 + (3/(2M))(1/W − 1/W′) ].
 
-With q = n−k ≥ 2 and r = 2^(−q), 1/W = M/(2(1−r)) and 1/W′ = M/(1−2r), so 1/W′ − 1/W ≥ M/(2(1−r)) ≥ M/2. The bracket is ≤ 3/4. If the first bracket is zero, the expression is ≤ (1 − D/W′)/(2M), which is ≤ D exactly when D ≥ 1/(2M+1/W′). That is the second term of the claimed maximum.
+With q = n−k ≥ 2 and r = 2^(−q), 1/W = M/(2(1−r)) and 1/W′ = M/(1−2r), so 1/W′ − 1/W = M/(2(1−r)(1−2r)) > M/2. The bracket is ≤ 3/4. If the first bracket is zero, the expression is ≤ (1 − D/W′)/(2M), which is ≤ D exactly when D ≥ 1/(2M+1/W′). That is the second term of the claimed maximum.
 
 *(G_j), j ≥ p+1 (so q ≥ 3).* Here 1/T_j > 2M and 1/W ≤ 4M/7, so B − t_j ≤ D*(M+1/W) − 2MD < 0. The rest is at most Q_{j+1}(1 − D/T_j), which is ≤ D if D ≥ 1/(1/Q_{j+1}+1/T_j). It suffices that 1/Q_{j+1} + 1/T_j ≥ 2M + 1/W′.
  * j = p+1: Q = 3/(4M). If q = 3, 1/T_j = 4M and the sum 16M/3 exceeds 2M + 4M/3. If q ≥ 4, the sum exceeds 10M/3 and 1/W′ ≤ 8M/7.
@@ -72,8 +72,11 @@ With q = n−k ≥ 2 and r = 2^(−q), 1/W = M/(2(1−r)) and 1/W′ = M/(1−2r
 
 ## What it means, and what it does not
 
-* The best summary is not a subset of the prices. It is a chain of **overlapping neighbour sums**, which makes each remaining uncertainty fall in its own separate interval, so one later question can hit at most one of them.
-* In the settled region nothing about the tail is worth sending. Outside it the tail's own ignorance cost 1/(2M+1/W′) exceeds 1/S, so *this* message is suboptimal or the lower bound is loose. Which one is open.
+* This optimal message is a chain of **overlapping neighbour sums**. It makes the uncertainty in each of the first k+1 prices fall in its own interval, and a later question can hit at most one of these. The ignored later prices still overlap and are handled by steps 3–5.
+* **For k ≥ 1 no message that depends on only k of the prices is optimal** (reviewer's proof). It misses some index m ≤ k+1. Put earlier prices near 1, later ones near 2, a_m near 1 or near 2, and t = 3/2. One of the two worlds loses at least λ_m/2 ≥ 1/(2M), up to arbitrarily small slack. This exceeds both 1/S, since S − 2M = M − 8 + 1/W > 0, and 1/(2M+1/W′). Optimal messages are not unique (Q2).
+* In the settled region nothing about prices after the (k+1)-th is needed to reach the minimax value.
+* This message's own worst regret is **exactly** the claimed maximum (reviewer's proof): as all heads tend to 1 their segment collapses, leaving the reviewed zero-information problem on the later prices, with first weight 1/(2M) and total W′, whose value is 1/(2M+1/W′). So outside the settled region this message is suboptimal, or the lower bound is loose, or both. Which holds is open.
+* The settled cases are 27 of the 36 pairs with k ≥ 1, n ≤ 9, but a vanishing fraction as n grows. The 7/6 factor is the limiting ratio of these two bounds.
 * Deterministic, sorted, known labels, fair independent bits, prices in [1,2], continuous encoders. Storage only: no cost of discovering prices. No statement about learning, networks or the broader conjecture.
 * Related continuous-measurement work (arXiv 2412.06468, 2610.33781) was found by title only and has not been read. Novelty unassessed.
 
@@ -83,8 +86,10 @@ Local registrations, committed before each run, **not externally timestamped**: 
 
 * Q1 (.97) hit: exact rationals, n=1…6, k=n−1. Same-sign and unweighted kernels exceed the bound for every n ≥ 2. Constant message gives 3/20, full storage 0.
 * Q2 (.35) hit: a linear search at (3,1) found 3/64 before the formula was known; several different weights reach it, so the optimal message is not unique.
-* R1 (.96) hit, but its bound U = 1/(1/W′+2/(3λ_p)) was loose: the message met 1/S on all four pairs. Superseded by the theorem above. Swapped weights 3a₁+5a₂ exceed 3/64.
+* R1 (.96) hit, but its bound U = 1/(1/W′+2/(3λ_p)) was loose on three of the four pairs (it equals 3/64 at (3,1)): the message met 1/S on all four. Superseded by the theorem above. Swapped weights 3a₁+5a₂ exceed 3/64.
 * R2 (.40) hit at (4,1): best 0.048535 on a t grid. It lies *below* 7/144 = 0.048611 only because the grid misses the worst t; the lower bound is proved.
 * Z1 (.95) hit: 36/36 pairs with n ≤ 9, 0 violations, exact value at the extremal level equals the claim, boundary at (7,3),(7,4) as predicted. The 1%-tightened control fails on all 36.
+
+**Withdrawn wording (2026-12-16, after review).** The first version was titled "most intermediate information budgets", said one later question can hit at most one remaining uncertainty (false for the ignored prices when n ≥ k+2), and asserted the two statements now proved above without proof.
 
 Source: `experiments/f010{c,d,e}.py`, outputs `results/F010{c,d,e}/`.

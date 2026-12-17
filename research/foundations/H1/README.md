@@ -96,3 +96,10 @@ D005 shows that a correct reusable rewrite may fail to beat a cache. H2 measures
 of changing the representation learner. HRLR may supply candidate abstract states. To invoke F002,
 audit action alignment, immediate costs and class transition variation, plus an independent truth
 verifier. Normalized latent vectors alone satisfy none of those conditions.
+
+## Exact price of limited memory (2026-12-16)
+
+[F010_INTERMEDIATE](F010_INTERMEDIATE.md) gives the exact minimax excess cost with k retained
+numbers for k≤2, n≤k+2 and (6,3), and a 7/6 factor elsewhere. The message is a chain of overlapping
+neighbour sums; for k≥1 keeping any k of the prices themselves is strictly worse. Restricted model, storage only.
+[Independent agent review](../../reviews/REVIEW_F010_INTERMEDIATE.md).
