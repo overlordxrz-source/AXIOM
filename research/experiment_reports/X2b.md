@@ -30,7 +30,7 @@ Since ALIGN never met the reliability criterion, **the registered break-even cos
 * **On these domains the learned body is not needed**, neither to recognise the class nor to complete the table. An exact solver that is *told* the class does both with about an eighth of the examples or less. The network was told one member, Z_48, and had to generalise to the class. Whether that difference is worth its price depends on having domains where nobody can write the class down. These are not such domains.
 * **Simple probes recognise false analogies.** At 230 entries a non-commuting pair exposed D24 and the isotope, and a non-associating triple exposed both isotopes, 100 of 100 each.
 * **The exact solver is brittle.** With one altered 2×2 square (0.17% of entries) it refused everything in 74% of trials at 691 entries, where a useful approximate answer exists. Exact refutation and useful prediction are different goals, as X1 found. The learned body did not handle near48 well either (32–51%).
-* All accepted ALIGN fits had ≥ 88% held accuracy; no target outside the class was accepted (0 of 9 at 40%).
+* The four accepted ALIGN fits had 87.1–96.5% held accuracy, so one accepted fit was below 90%; no target outside the class was accepted (0 of 9 at 40%).
 
 ## Limits
 
