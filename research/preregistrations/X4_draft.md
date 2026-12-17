@@ -17,6 +17,13 @@ Target: relabelled Z_48 at 30% and 40%, new token embeddings, body frozen.
 |Untrained body|floor, the mirror share|
 |Same rotor body on D24 and a random Latin square|false analogies|
 
+**Amendments after X2b, X3 and X3b (2026-12-17).**
+* *Several bodies per arm, not one.* X3's valid bodies ranged from 34% to 98% on Z48. Each arm needs about five bodies, and every arm gets the same number of trials by the same 500-step rule.
+* *Restart control.* One rotor body with as many embedding restarts as the library has bodies, at equal steps. Without it a gain from many attempts looks like a gain from many mechanisms.
+* *Add Z2×Z24 with its own forecast.* A rotor is one circle, which can represent every cyclic group but not Z2×Z24. If the rotor body serves Z48 and fails Z2×Z24, what moved is the circle; if it serves both, it is something more general.
+* *No frequency readout.* X3 killed it; selection is by trial only.
+* *Report the exact solver beside every arm.* On these targets it is expected to be far cheaper (X2b). The gate is about whether a mechanism crosses domains, not about beating it.
+
 Kill: if the rotor body is no better than the wrong-law body on Z_48, there is no cross-domain transfer to build on and Stage 1 does not start.
 
 ## Stage 1: the library (register only if Stage 0 passes)
