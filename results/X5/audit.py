@@ -13,7 +13,7 @@ made={}
 def body(b,src):
     if b not in made:
         q=S.Source(S.MID if src=='mid' else S.ROTOR,b); q.load_state_dict(torch.load(f'{D}/source_{b}.pt')); [p.requires_grad_(False) for p in q.parameters()]
-        made[b]=(q,{n:P.relation(q,n,'mlp',b)[0] for n in ('back','half')},X.digest(q.net))
+        made[b]=(q,{n:P.relation(q,n,'mlp',b)[0] for n in ('back','half')})
     return made[b]
 def answer(q,rel,c,E):
     n=q.net; s=[E,E,E]
@@ -24,7 +24,11 @@ for r in F:
     q,rel,dig=body(r['body'],r['source']); k=f"{r['body']}_{r['table']}_{r['target']}_{r['rel']}_{r['comp']}_{r['start']}"; T=tab(r['table'],r['target']); v,u=split(r['target'])
     with torch.no_grad(): a=answer(q,rel[r['rel']],r['comp'],torch.tensor(Z[k+'_E']))==T; b=answer(q,rel[r['rel']],r['comp'],q.table(torch.tensor(Z[k+'_U'])))==T
     got=(a[v].mean(),a[u].mean(),b[v].mean(),b[u].mean()); log=(r['val'],r['unmirrored'],r['polished']['val'],r['polished']['unmirrored']); bad+=max(abs(p-q) for p,q in zip(got,log))>1e-6; out.append((r,got))
-dg={r['body']:r['digest'] for r in R if r['kind']=='body'}; print('fits',len(F),'mismatches with log',bad,'| body digests that differ',sum(made[b][2]!=dg[b] for b in made),'of',len(made))
+from experiments import x5_run as XR                                      # the logged digest covers an unused random symbol table, so it can only be matched by retraining
+dif=0
+for r in R:
+    if r['kind']=='body' and r['body'] in made: q,m,_,o=XR.make(r['body'],5000 if len(sh)>1 else 20,r['source']); dif+=o['digest']!=r['digest'] or not all(torch.equal(a,b) for a,b in zip(q.net.body_parameters(),made[r['body']][0].net.body_parameters()))
+print('fits',len(F),'mismatches with log',bad,'| retrained bodies that differ from log or saved weights',dif,'of',len(made))
 if len(sh)<2: sys.exit()
 cells={}
 for r,g in out:
