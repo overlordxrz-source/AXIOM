@@ -1,0 +1,117 @@
+{
+ "pairs": {
+  "Z2xZ24->Z2xZ24": {
+   "n": 11,
+   "wins": 11,
+   "share": 1.0,
+   "median_ratio": 0.07677165354330709,
+   "ties": 0
+  },
+  "Dic12->Dic12": {
+   "n": 18,
+   "wins": 17,
+   "share": 0.9444444444444444,
+   "median_ratio": 0.03044387182731218,
+   "ties": 0
+  },
+  "D24->D24": {
+   "n": 20,
+   "wins": 12,
+   "share": 0.6,
+   "median_ratio": 0.6172127059548962,
+   "ties": 8
+  },
+  "D24->switch": {
+   "n": 20,
+   "wins": 11,
+   "share": 0.55,
+   "median_ratio": 0.7829345585799145,
+   "ties": 8
+  },
+  "D24->Dic12": {
+   "n": 20,
+   "wins": 2,
+   "share": 0.1,
+   "median_ratio": 1.0,
+   "ties": 12
+  },
+  "Z2xZ24->Dic12": {
+   "n": 11,
+   "wins": 2,
+   "share": 0.18181818181818182,
+   "median_ratio": 1.0,
+   "ties": 6
+  },
+  "Dic12->D24": {
+   "n": 18,
+   "wins": 0,
+   "share": 0.0,
+   "median_ratio": 1.0,
+   "ties": 18
+  },
+  "D24->clean": {
+   "n": 20,
+   "wins": 4,
+   "share": 0.2,
+   "median_ratio": 1.0,
+   "ties": 13
+  },
+  "Z2xZ24->clean": {
+   "n": 11,
+   "wins": 0,
+   "share": 0.0,
+   "median_ratio": 1.0,
+   "ties": 8
+  },
+  "composed->Dic12": {
+   "n": 11,
+   "wins": 4,
+   "share": 0.36363636363636365,
+   "median_ratio": 1.3884944302439333,
+   "ties": 0
+  }
+ },
+ "sources_solved": {
+  "D24": 20,
+  "Z2xZ24": 11,
+  "Dic12": 18
+ },
+ "medians": {
+  "none D24": 168.5,
+  "none switch": 421.0,
+  "none Z2xZ24": 43557.5,
+  "none Dic12": 32862.0,
+  "none clean": 101.0,
+  "random memory D24": 511.0,
+  "random memory switch": 1286.0,
+  "random memory Z2xZ24": 37176.5,
+  "random memory Dic12": 29647.0,
+  "random memory clean": 203.5
+ },
+ "breakeven": {
+  "Z2xZ24": {
+   "source": 42094.0,
+   "memory": 626.0,
+   "none": 43557.5,
+   "k_le_2": true
+  },
+  "Dic12": {
+   "source": 25932.0,
+   "memory": 741.0,
+   "none": 32862.0,
+   "k_le_2": true
+  }
+ },
+ "forecasts": {
+  "Q1": true,
+  "Q2": true,
+  "Q3": false,
+  "Q4": true,
+  "Q5": false,
+  "Q6": true,
+  "Q7": true,
+  "Q8": true
+ },
+ "brier": 0.10656250000000002,
+ "cpu_s": 1474.0177260000005
+}
