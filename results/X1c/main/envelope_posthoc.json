@@ -1,0 +1,69 @@
+{
+ "totals": {
+  "DIRECT": {
+   "queries": 983040,
+   "wrong": 0
+  },
+  "TRY": {
+   "queries": 3360,
+   "wrong": 100
+  },
+  "REDUCE": {
+   "queries": 1624,
+   "wrong": 59
+  },
+  "DET-WALK-8": {
+   "queries": 206639,
+   "wrong": 39
+  },
+  "DET-WALK-32": {
+   "queries": 499537,
+   "wrong": 18
+  },
+  "DET-FRESH-8": {
+   "queries": 264492,
+   "wrong": 32
+  },
+  "DET-FRESH-32": {
+   "queries": 567414,
+   "wrong": 14
+  }
+ },
+ "envelope": [
+  {
+   "from_lam": 0.0,
+   "from_lam_over_L": 0.0,
+   "route": "REDUCE",
+   "queries": 1624,
+   "wrong": 59
+  },
+  {
+   "from_lam": 9735.851851851852,
+   "from_lam_over_L": 2.3769169560185186,
+   "route": "DET-FRESH-8",
+   "queries": 264492,
+   "wrong": 32
+  },
+  {
+   "from_lam": 16788.928571428572,
+   "from_lam_over_L": 4.098859514508929,
+   "route": "DET-WALK-32",
+   "queries": 499537,
+   "wrong": 18
+  },
+  {
+   "from_lam": 16969.25,
+   "from_lam_over_L": 4.14288330078125,
+   "route": "DET-FRESH-32",
+   "queries": 567414,
+   "wrong": 14
+  },
+  {
+   "from_lam": 29687.571428571428,
+   "from_lam_over_L": 7.247942243303571,
+   "route": "DIRECT",
+   "queries": 983040,
+   "wrong": 0
+  }
+ ]
+}
