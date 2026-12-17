@@ -1,0 +1,5 @@
+(3, 2) adaptive worst on grid 1/40 <= bound 1/40 True | fixed worst on grid 1/32 U 1/32
+(4, 2) adaptive worst on grid 7/256 <= bound 3/104 True | fixed worst on grid 7/192 U 3/80
+(4, 3) adaptive worst on grid 3/256 <= bound 1/80 True | fixed worst on grid 1/64 U 1/64
+(5, 3) adaptive worst on grid 7/512 <= bound 3/208 True | fixed worst on grid 9/512 U 3/160
+violations 0 | pairs where k+1 adaptive reads fail to beat V(n,k), k<=24: 0

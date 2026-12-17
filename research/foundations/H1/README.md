@@ -103,4 +103,4 @@ verifier. Normalized latent vectors alone satisfy none of those conditions.
 **every** 0≤k<n ([review](../../reviews/REVIEW_F010_COMPLETE.md)), finishing [F010_INTERMEDIATE](F010_INTERMEDIATE.md)
 ([review](../../reviews/REVIEW_F010_INTERMEDIATE.md)). The message is a chain of overlapping neighbour sums, with a
 one-fifth share of the next price where needed; for k≥1 keeping any k of the prices themselves is strictly worse.
-Restricted model, storage only. [F010_RELATIONAL](F010_RELATIONAL.md) (unreviewed): the gain over storing raw prices is exactly computed, below 7/3, and for k≥3 with n−k≥3 (except (6,3)) k relational numbers beat k+1 raw prices. [Prior-art ledger](F010_NOVELTY.md): novelty unconfirmed.
+Restricted model, storage only. [F010_RELATIONAL](F010_RELATIONAL.md) (reviewed with caveats): the gain over raw prices stored at positions *fixed in advance* is exactly computed and below 7/3. If the reader may choose the next price from those already read, k+1 raw prices always beat k continuous relational numbers. [Prior-art ledger](F010_NOVELTY.md): novelty unconfirmed.
