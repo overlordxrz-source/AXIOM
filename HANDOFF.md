@@ -2,7 +2,7 @@
 
 ## Resume here · AX22 / AX23 / F010 intermediate
 
-Work is on branch `axiom/ax22-ax23-f010`; `main` stays at de61515. **This repo physically sits inside an old Claude session's scratch folder; the Documents path is a link. Deleting that session deletes it. Bundles beside the link are the only backup.**
+Work is on branch `axiom/ax22-ax23-f010`; `main` stays at de61515. **Moved 2026-12-16: the live repo is `~/Projects/AXIOM`.** The Documents/Codex path is a link to it. The old copy in a Claude scratch folder is stale (marked MOVED.md); do not work there. There is no git remote; full-history bundles sit beside the Documents link. Paths in archived logs still show the old location, on purpose.
 
 * [AX22](research/experiment_reports/AX22.md), [reviewed](research/reviews/REVIEW_AX22_AX23.md) with caveats: with parity-balanced batches the input-only arm fell to 11.16/7.37% equal-parity exact (AX21: 42.14/48.19). P1, P2, P4 missed, P3 hit. Cause NOT isolated: balancing also removed a −0.695 single-bit correlation.
 * [AX23](research/experiment_reports/AX23.md), same review, with caveats: both models learn one fixed rewiring and apply it to a held structural class; both 0% on dense parity. No HRLR advantage, and **no ranking**: rounding alone moved the endpoint 10 pp (H) and 4 pp (T). Wiring is a dependent replicate of native. Not structural reasoning.
