@@ -1,0 +1,31 @@
+{"phase": "A", "step": 500, "loss": 0.00018882870790548623, "train": 1.0, "test": 0.4244791567325592}
+{"phase": "A", "step": 1000, "loss": 8.55160465107474e-07, "train": 1.0, "test": 0.6519097089767456}
+{"phase": "A", "step": 1500, "loss": 7.109095179202995e-08, "train": 1.0, "test": 0.9574652910232544}
+{"phase": "A", "step": 2000, "loss": 6.871090363347321e-08, "train": 1.0, "test": 0.9982638955116272}
+{"phase": "A", "step": 2500, "loss": 0.00037571461871266365, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 3000, "loss": 0.00010504177771508694, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 3500, "loss": 6.565820740433992e-07, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 4000, "loss": 6.860742018943711e-08, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 4500, "loss": 0.003730761120095849, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 5000, "loss": 1.648261422815267e-05, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 5500, "loss": 1.77468677975412e-07, "train": 1.0, "test": 1.0}
+{"phase": "A", "step": 6000, "loss": 0.00040048841037787497, "train": 1.0, "test": 0.9982638955116272}
+{"phase": "A_done", "sec": 312.5710828304291, "final": [6000, 0.0004, 1.0, 0.9982638955116272]}
+{"phase": "align", "body": "trained", "step": 500, "loss": 0.04337868094444275, "train": 1.0, "test": 0.9982638955116272}
+{"phase": "align", "body": "trained", "step": 1000, "loss": 6.745355494786054e-05, "train": 1.0, "test": 1.0}
+{"phase": "align", "body": "trained", "step": 1500, "loss": 2.8788204531338124e-07, "train": 1.0, "test": 1.0}
+{"phase": "align", "body": "trained", "step": 2000, "loss": 1.8316008265628625e-08, "train": 1.0, "test": 1.0}
+{"phase": "align", "body": "trained", "step": 2500, "loss": 3.932250525195968e-09, "train": 1.0, "test": 0.9930555820465088}
+{"phase": "align", "body": "trained", "step": 3000, "loss": 6.1053366806618214e-09, "train": 1.0, "test": 0.9756944179534912}
+{"phase": "align", "body": "trained", "step": 3500, "loss": 4.346171422753287e-09, "train": 1.0, "test": 0.9522569179534912}
+{"phase": "align", "body": "trained", "step": 4000, "loss": 4.760092764399815e-09, "train": 1.0, "test": 0.9236111044883728}
+{"phase": "align_done", "body": "trained", "sec": 166.02981090545654, "final": [4000, 0.0, 1.0, 0.9236111044883728], "match": {"bijective": false, "homomorphism_fraction": 0.4518229166666667}}
+{"phase": "align", "body": "random", "step": 500, "loss": 3.4275474548339844, "train": 0.1467013955116272, "test": 0.0}
+{"phase": "align", "body": "random", "step": 1000, "loss": 3.139927387237549, "train": 0.2838541567325592, "test": 0.0}
+{"phase": "align", "body": "random", "step": 1500, "loss": 2.865665912628174, "train": 0.4244791567325592, "test": 0.0}
+{"phase": "align", "body": "random", "step": 2000, "loss": 2.491724967956543, "train": 0.4947916567325592, "test": 0.010416666977107525}
+{"phase": "align", "body": "random", "step": 2500, "loss": 2.021308660507202, "train": 0.5659722089767456, "test": 0.0598958320915699}
+{"phase": "align", "body": "random", "step": 3000, "loss": 1.536323070526123, "train": 0.6710069179534912, "test": 0.1623263955116272}
+{"phase": "align", "body": "random", "step": 3500, "loss": 1.1016063690185547, "train": 0.8038194179534912, "test": 0.28125}
+{"phase": "align", "body": "random", "step": 4000, "loss": 0.7271333336830139, "train": 0.9227430820465088, "test": 0.4019097089767456}
+{"phase": "align_done", "body": "random", "sec": 170.2487690448761, "final": [4000, 0.72713, 0.9227430820465088, 0.4019097089767456], "match": null}

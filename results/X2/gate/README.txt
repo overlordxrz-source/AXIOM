@@ -1,0 +1,1 @@
+Exploratory gates for X2, run before registration (one seed, not evidence). gate1: body timing and positive/random controls; gate2: near-miss abelian groups fit at 98-99.7%; gate3: class boundary (abelian fit, non-abelian/non-associative do not). Model files A_z48.pt are local and gitignored.
