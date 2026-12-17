@@ -48,17 +48,30 @@ def posterior(d, law, log=False):
     return mean, (Z if log else np.log(Z))+c[..., 0].sum(1)-np.log(factorial(8)/prod(map(factorial, n)))
 
 
-def mixture(d, laws):
-    P = [posterior(d, l) for l in laws]; w = np.array([p[1] for p in P]); w = np.exp(w-w.max(0)); w /= w.sum(0); return sum(a[:, None]*p[0] for a, p in zip(w, P))
+MEM = (0, 1, 4, 16, 64)
+
+
+def mixture(d, laws, mem=(0,)):
+    """Law unknown, uniform over `laws`. With memory m the judge also used the evidence (z, u, sigma) of the m previous episodes of the same law, never any truth. Episodes wrap around."""
+    P = [posterior(d, l) for l in laws]; ev = np.array([p[1] for p in P]); out = []
+    for m in mem:
+        w = sum(np.roll(ev, k, 1) for k in range(m+1)); w = np.exp(w-w.max(0)); w /= w.sum(0); out.append(sum(a[:, None]*p[0] for a, p in zip(w, P)))
+    return out
+
+
+def scale_only(d, m):
+    """Same memory as broad{m}, but learns one number: mean squared signal, estimated by the average of z*u over the episode and the m before it. Then Gaussian shrinkage."""
+    e = (d['z']*d['u']).mean(1); t = np.maximum(sum(np.roll(e, k) for k in range(m+1))/(m+1), 0)[:, None]; return t/(t+d['sigma']**2/2)*(d['z']+d['u'])/2
 
 
 def scores(d, law, broad=True):
     z, u = d['z'], d['u']; g = lambda m: z**2-2*z*m; i = np.arange(len(z)); sh = i.copy()
     for s in np.unique(d['sigma']): k = np.flatnonzero(d['sigma'][:, 0] == s); sh[k] = np.roll(k, 1)                                         # shuffled second look, noise scale kept
     X = np.stack([np.ones_like(z), z**2, np.broadcast_to(d['sigma']**2, z.shape), z*u], -1)
-    S = dict(fixed=g(u), agree=-z*u, learned=X@np.array(COEF), told=g(posterior(d, law)[0]), pool=g(mixture(d, POOL)), shuffled=g(posterior(dict(d, u=u[sh]), law)[0]),
+    S = dict(fixed=g(u), agree=-z*u, learned=X@np.array(COEF), told=g(posterior(d, law)[0]), pool=g(mixture(d, POOL)[0]), shuffled=g(posterior(dict(d, u=u[sh]), law)[0]),
              wrong=g(posterior(d, [1.5-x for x in law])[0]), first_look=g(one_look(d, law)), oracle=d['truth'])
-    if broad: S['broad'] = g(mixture(d, BROAD))
+    S.update({f'scale{m}': g(scale_only(d, m)) for m in MEM})
+    if broad: S.update({f'broad{m}': g(x) for m, x in zip(MEM, mixture(d, BROAD, MEM))})
     return S
 
 
@@ -67,11 +80,14 @@ def one_look(d, law):
     return posterior(dict(z=d['z'], u=d['z'], sigma=d['sigma']*2**.5), law)[0]
 
 
+def win(x): return x['mean'] >= .01 and x['lower'] > 0
+
+
 def evaluate(d, law, broad=True):
     S = scores(d, law, broad); i = np.arange(len(d['z'])); V = {}; pred = {}
     for k, s in S.items(): a = choose(s); V[k] = np.where(a < 0, 0., d['truth'][i, a]); pred[k] = np.where(a < 0, 0., s[i, a])
     return dict(law=law, mean={k: stats(v) for k, v in V.items()}, acts={k: int((choose(s) >= 0).sum()) for k, s in S.items()},
-                over_fixed={k: stats(v-V['fixed']) for k, v in V.items()}, over_agree={k: stats(v-V['agree']) for k, v in V.items()}, promised_minus_got={k: stats(pred[k]-V[k]) for k in ('told', 'pool', *(['broad'] if broad else []))})
+                over_fixed={k: stats(v-V['fixed']) for k, v in V.items()}, over_agree={k: stats(v-V['agree']) for k, v in V.items()}, broad_over_scale={m: stats(V[f'broad{m}']-V[f'scale{m}']) for m in MEM} if broad else {}, promised_minus_got={k: stats(pred[k]-V[k]) for k in ('told', 'pool', *([f'broad{m}' for m in MEM] if broad else []))})
 
 
 def check():
@@ -86,13 +102,23 @@ def check():
     q = evaluate(d, LAWS['heldB'], False); assert all(abs(q['mean'][k]['mean']-q['mean']['oracle']['mean']) < 1e-3 for k in ('told', 'fixed')) , q['mean']
     # the broad judge on its own population: laws drawn from BROAD. Must be calibrated and beat everything that is not told the law.
     rows = [generate(int(x), BROAD[i]) for x, i in zip(range(97000, 97400), r.integers(len(BROAD), size=400))]; d = {k: np.concatenate([x[k][:20] for x in rows]) for k in rows[0]}
-    t = evaluate(d, LAWS['fit4']); print('own population: broad over fixed, agree', t['over_fixed']['broad'], t['over_agree']['broad'], 'promised minus got', t['promised_minus_got']['broad'])
-    assert abs(t['promised_minus_got']['broad']['mean']) < 4*t['promised_minus_got']['broad']['se'] and t['over_fixed']['broad']['lower'] > 0 and t['over_agree']['broad']['lower'] > 0
+    t = evaluate(d, LAWS['fit4']); print('own population: broad over fixed, agree', t['over_fixed']['broad0'], t['over_agree']['broad0'], 'promised minus got', t['promised_minus_got']['broad0'])
+    assert abs(t['promised_minus_got']['broad0']['mean']) < 4*t['promised_minus_got']['broad0']['se'] and t['over_fixed']['broad0']['lower'] > 0 and t['over_agree']['broad0']['lower'] > 0
     print('checks passed')
+
+
+def summary(R):
+    L = R['laws']; T = [k for k in L if k.startswith('two')]; O = [k for k in L if k not in T]; names = list(next(iter(L.values()))['mean'])
+    share = lambda p, K: sum(L[k]['over_fixed'][p]['mean'] for k in K)/sum(L[k]['over_fixed']['told']['mean'] for k in K)
+    W = {p: sum(win(L[k]['over_fixed'][p]) for k in L) for p in names}; S = {str(m): sum(win(L[k]['broad_over_scale'][str(m)]) for k in L) for m in MEM}
+    return dict(laws=len(L), wins_over_fixed=W, broad_wins_over_scale=S, share_of_told={p: dict(two=share(p, T), eight=share(p, O)) for p in ('pool', 'learned', *(f'{a}{m}' for a in ('broad', 'scale') for m in MEM))} if T else {},
+                mean_over_fixed={p: sum(L[k]['over_fixed'][p]['mean'] for k in L)/len(L) for p in names},
+                hits=dict(C1=W['told'] >= 9, C2=W['broad0'] >= 9, C3=W['pool'] >= 9, C4=W['broad16'] >= 9, C5=W['learned'] <= 4, C6=W['scale16'] >= 9, C7=S['16'] >= 9, C8=bool(T) and min(share('broad64', T), share('broad64', O)) >= .8))
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'check': check()
+    elif sys.argv[1] == 'score': print(json.dumps(summary(json.loads(Path(sys.argv[2]).read_text())), indent=1))
     else:
         laws, s0 = (OLD, 8700) if sys.argv[1] == 'pilot' else (new_laws(), 8801); t0 = time.time(); out = {}
         for i, (k, l) in enumerate(laws.items()): out[k] = evaluate(generate(s0+i, l), l)
