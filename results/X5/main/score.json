@@ -1,0 +1,63 @@
+{
+ "n": {
+  "bodies": 8,
+  "true": 48,
+  "false": 32,
+  "hidden": 16,
+  "wrong": 32,
+  "control": 48
+ },
+ "hits": {
+  "H1": true,
+  "H1add": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true,
+  "H6": false,
+  "H7": true
+ },
+ "kill_composition": false,
+ "kill_rejection": false,
+ "solved": {
+  "add": 1.0,
+  "sub": 0.8125,
+  "neg": 0.8125
+ },
+ "accepted": {
+  "true": 42,
+  "false": 0,
+  "hidden": 0,
+  "wrong": 0,
+  "control": 0
+ },
+ "bodies_with_false_accept": [],
+ "free_gate_accepts": {
+  "true": 37,
+  "false": 0,
+  "wrong": 0
+ },
+ "best_false": {
+  "D24": 0.1856677532196045,
+  "Z2xZ24": 0.5276873111724854,
+  "isotope": 0.05211726203560829
+ },
+ "best_control": 0.048859935253858566,
+ "best_wrong": 0.061889249831438065,
+ "wrong_free_val_half": 0.23958333333333334,
+ "free_means": {
+  "sub": {
+   "back": 0.8504668343812227,
+   "half": 0.43276934418827295
+  },
+  "neg": {
+   "back": 0.8088943278416991,
+   "half": 0.4082287042401731
+  }
+ },
+ "p": {
+  "sub": 7.77000777000777e-05,
+  "neg": 0.0003108003108003108
+ },
+ "steps_per_choice": 21635.416666666668
+}
