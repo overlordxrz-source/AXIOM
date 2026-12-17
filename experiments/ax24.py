@@ -15,7 +15,7 @@ from axiom.hrlr import models as M
 from experiments.ax23 import macs
 from experiments.h3e2_fit import check, digest, h as H3, sha
 
-V, E, K, D, BATCH, EVERY = 6, 15, 16, 32, 64, 250
+V, E, K, D, BATCH, EVERY = 6, 15, 16, 32, 64, 100
 EDGES = list(combinations(range(V), 2))
 OPS = [[(i+1) % V for i in range(V)], [1, 0]+list(range(2, V))]
 PERM = np.array([[EDGES.index(tuple(sorted((g[i], g[j])))) for i, j in EDGES] for g in OPS])   # edge e goes to PERM[op,e]
@@ -223,7 +223,7 @@ def preflight():
             check(len(np.unique(x @ pw)) == 2**E and np.array_equal(encode(x, c, wire), cube), 'bijection')
             check(np.array_equal(x[:, wire[0]], cube[:, wire[0]]), 'plain half')
             if s == SEEDS[0]:
-                m = ((1-2.*cube).T @ (1-2.*x[:, wire[1]]))/2**E if False else np.einsum('ni,nj->ij', 1-2.*cube, 1-2.*x[:, wire[1]])/2**E
+                m = np.einsum('ni,nj->ij', 1-2.*cube, 1-2.*x[:, wire[1]])/2**E
                 out['cube_single_bit_max_correlation'][c] = float(abs(m).max())
     x = encode(cube, 'X', None)
     check(len(np.unique(x @ pw)) == 2**E, 'random bijection')

@@ -1,0 +1,135 @@
+{
+ "budget": {
+  "H": {
+   "macs": [
+    579712,
+    960
+   ],
+   "params": 36898
+  },
+  "T": {
+   "macs": [
+    579584,
+    960
+   ],
+   "params": 36191
+  },
+  "relative_gap": 0.00022084805653710247
+ },
+ "structure": {
+  "I": {
+   "depends": 1,
+   "first_order": 1,
+   "first_coefficient": 1.0,
+   "leap": 1,
+   "reads": 1,
+   "ceiling_missing_one": 0.5
+  },
+  "A": {
+   "depends": 3,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 3,
+   "ceiling_missing_one": 0.75
+  },
+  "C": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.875
+  },
+  "D": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 3,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "G": {
+   "depends": 5,
+   "first_order": 3,
+   "first_coefficient": 0.5,
+   "leap": 3,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "E": {
+   "depends": 3,
+   "first_order": 3,
+   "first_coefficient": 1.0,
+   "leap": 3,
+   "reads": 3,
+   "ceiling_missing_one": 0.5
+  },
+  "F": {
+   "depends": 5,
+   "first_order": 5,
+   "first_coefficient": 1.0,
+   "leap": 5,
+   "reads": 5,
+   "ceiling_missing_one": 0.5
+  }
+ },
+ "spectra": {
+  "I": {
+   "a": 1.0
+  },
+  "A": {
+   "a": 0.5,
+   "ab": 0.5,
+   "ac": 0.5,
+   "abc": -0.5
+  },
+  "C": {
+   "a": 0.5,
+   "ab": 0.5,
+   "ac": 0.25,
+   "abc": -0.25,
+   "ad": 0.25,
+   "abd": -0.25,
+   "ae": 0.25,
+   "abe": -0.25,
+   "acde": -0.25,
+   "abcde": 0.25
+  },
+  "D": {
+   "a": 0.5,
+   "ab": 0.5,
+   "acde": 0.5,
+   "abcde": -0.5
+  },
+  "G": {
+   "abc": 0.5,
+   "abcd": 0.5,
+   "abce": 0.5,
+   "abcde": -0.5
+  },
+  "E": {
+   "abc": 1.0
+  },
+  "F": {
+   "abcde": 1.0
+  }
+ },
+ "cube_single_bit_max_correlation": {
+  "I": 1.0,
+  "A": 0.5,
+  "C": 0.5,
+  "D": 0.5,
+  "G": 0.0,
+  "E": 0.0,
+  "F": 0.0
+ },
+ "copy_baseline_C": {
+  "mixed": 0.749359130859375,
+  "plain": 1.0,
+  "exact": 0.392822265625
+ }
+}
+runs per architecture 51
+H ms per step 4.703015089035034
+T ms per step 6.62680983543396
