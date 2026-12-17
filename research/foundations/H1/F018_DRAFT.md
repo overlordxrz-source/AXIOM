@@ -1,21 +1,26 @@
-# F018 draft (NOT registered, nothing run) · Optimal structure shared across different problems
+# F018 draft, revision 2 (NOT registered, nothing run) · Which maps between problems carry optimal structure?
 
-Follows [F017](F017.md): "invariants shared *across* problems, not only across one problem's optimal trees" (owner's direction, 2026-12-17). Same model as F015/F017: n worlds, uniform prior, binary truth f, binary tests with positive prices, reduced trees, cost = expected total price. A *promise* S is the set of worlds still possible at a node; A*(S) is the set of tests minimising expected cost from S.
+Follows [F017](F017.md): "invariants shared *across* problems, not only across one problem's optimal trees" (owner's direction, 2026-12-17). Revision 1 (commit db907f7) framed this as problems sharing a module. **Advisor review, 2026-12-17:** that is Bellman's principle plus statistics. Two problems agreeing on a module are the same problem there, so the only real claim was a control. Revision 1 also stated Fact 1 on test *names*, which is false when different tests restrict to the same partition. Revision 1 is kept in git history; this revision replaces it.
 
-**Fact 1 (locality; Bellman's principle, no novelty).** V*(S) and A*(S) depend only on f, the tests and their prices restricted to S. So if problems P and Q agree on a *module* M (same worlds, truth and priced tests restricted to M), then A*_P(S) = A*_Q(S) and V*_P(S) = V*_Q(S) for every S ⊆ M. In this model the optimal-choice relation is an exactly transferable invariant on shared promises. To check: the uniform prior conditioned on S is the same in both problems, and Q may have extra tests that are constant on M.
+**Model (F015/F017).** A problem P = (worlds W, uniform prior, binary truth f, tests with positive prices). A test is identified with the partition it induces. For a promise S, A*_P(S) is the set of **partitions of S** induced by cost-minimising tests (tests modulo restriction to S), and V*_P(S) is the optimal expected cost.
 
-**What is not trivial, and is the question.**
-1. *Reach.* Exact sharing is useless unless optimal reasoning in both problems actually arrives at promises inside M. Define the reuse rate R(P, M) as the probability, over worlds in M under the uniform prior, that every optimal tree of P passes through a promise S ⊆ M with |S| ≥ 2 before determination. How large is R for random hosts, and what predicts it (relative size of M, how well a cheap test separates M from the rest, the price of that test)?
-2. *Approximate modules.* If Q agrees with P on M except for ε changes (one truth value flipped, or prices perturbed by δ), how far does A* on promises inside M move? F017's margin certificate gives a sufficient condition; the question is how conservative it is here.
-3. *Composition.* For a disjoint union of problems with a cheap test that routes between them (P ⊕ Q), is Opt(P ⊕ Q) exactly "route, then Opt(P) or Opt(Q)"? It is not always: an expensive test useful in both parts may be worth asking before routing. Count how often it fails, and what the failure shares.
+**Question.** For a map φ from problem P to problem Q, how much of the optimal-choice relation transfers? Measure at the set level (F017's lesson): the fraction of promises S, reachable by some optimal tree of Q, whose A* corresponds to A* at the matching promise of P. A cross-problem invariant in this model is then a *class of maps that preserves Opt*, exactly or within a certified margin.
 
-**Forecasts (to be timestamped before any code runs; n = 6–8, exact rationals, random instances as in F017).**
-* H1 (.99, control) Fact 1 holds on every instance pair built with a shared module. A violation is a bug.
-* H2 (.60) For random hosts with |M| = n/2, the mean reuse rate R is below .5: optimal reasoning usually splits M before isolating it, so most exactly-shared structure is never reached as a unit.
-* H3 (.55) R increases with the existence of a single test whose partition equals {M, rest}, and is ≥ .8 when that test is the cheapest.
-* H4 (.50) In P ⊕ Q with the routing test at the median price, "route first" is optimal in ≥ 70% of instances. In the failures, the first test asked is useful in both parts (it splits both P and Q).
-* Negative control: host pairs with *no* shared module (independently drawn). Shared A* on promises of equal size occurs only at the chance rate expected from equal truth and price patterns.
+**Map classes, cheapest first.**
+1. *Relabeling of worlds and tests; scaling all prices by c > 0.* Opt corresponds exactly. Positive control.
+2. *Module embedding.* Q restricted to M ⊆ W equals P. A* agrees on every promise inside M. Control (revision 1's Fact 1, stated on partitions).
+3. *Order-preserving nonlinear price transform* p ↦ g(p). Not exact in general; measure the surviving fraction of A*.
+4. *Quotient (abstraction).* Q merges worlds of P that share f; a test of Q is defined only if it is constant on merged classes; P may have extra tests that split classes. This is the owner's C001 ("abstractions that preserve answers to a specified family of questions"). It links F010 (what must be retained), F015 (decision sufficiency) and CEGAR-style refinement. Questions: when does an optimal tree of Q lift to an optimal tree of P? When the lift fails, is it always because some test of P that splits a merged class is cheaper than the route through Q, i.e. a single distinguishing question?
+5. *Extension.* P adds tests to Q. Which A* entries survive, and does the surviving set equal "entries whose margin exceeds the new test's best advantage"?
 
-**Link.** For HRLR, this is the mathematical form of "a sub-solution learned in one problem is reusable in another". Reuse is exact when the module is shared and is *reached*. The open quantity is reach, not equality. For the Vagalinski Conjecture, it is one candidate for a "transferable structure of computational optimality" in a precise, restricted sense. It is not a universal claim.
+**Cheapest decisive step first (before any forecast).** Enumerate exhaustively at n = 4 and n = 5 (all truth functions up to symmetry, all test families from a small pool, prices from {1, 2, 3}, exact rationals). Count, for each map class, how many problem pairs exist and how many have non-trivial reachable promises (f non-constant on them). If class 4 gives too few non-trivial pairs at n ≤ 5, move to random n = 6–8. Only then write forecasts.
 
-**Prior art to check before any claim:** optimal substructure and dynamic programming (standard); options and subgoals in hierarchical reinforcement learning (Sutton, Precup and Singh 1999) and transfer of options; decision-tree and test-sequencing literature (Garey 1972; Hyafil–Rivest; sequential testing, Ünlüyurt 2004 survey); module reuse in program synthesis (DreamCoder).
+**Fixes carried from review.**
+* Reach is defined only on promises where f is non-constant (otherwise the tree has stopped). Report "every optimal tree" and "some optimal tree" separately, because ties are near 48% (F017).
+* Report tie-free instances (generic prices) separately from integer-price instances.
+* Revision 1's H3 ("reach is high when a cheap test splits {M, rest}") is close to a tautology: it is a control, not a forecast.
+* Composition P ⊕ Q needs a stated test semantics on the union before it is used.
+
+**Link.** HRLR: "a mechanism learned in one domain is reusable in another" becomes, in this model, "which maps carry the optimal-choice relation". Vagalinski Conjecture: a restricted, exact sense of "transferable structures of computational optimality" across *transformations* of problems. Not a universal claim.
+
+**Prior art to check.** Optimal substructure (Bellman); state abstraction and bisimulation in MDPs (Givan, Dean and Greig 2003; Li, Walsh and Littman 2006: which abstractions preserve optimal policies); CEGAR (Clarke et al. 2000); sequential testing (Ünlüyurt 2004); options transfer (Sutton, Precup and Singh 1999). **The MDP abstraction literature is the closest; class 4 may be a known special case and must be read before any claim.**
