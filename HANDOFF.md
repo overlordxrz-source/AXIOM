@@ -9,10 +9,10 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 * [X1](research/experiment_reports/X1.md) symbolic cross-domain transfer toy, stamped 01:57:15 GMT. 5/6 forecasts hit, X1-b (accessibility ≥5 at k=16) missed at 4.85. Exploratory (post hoc): try-then-verify beats detect-then-apply everywhere. [Reviewed with caveats](research/reviews/REVIEW_X1.md): fair baseline (random walk) gives ~300×, not 2600×; wording corrected on the record.
 * F010 novelty: the two arXiv papers read at abstract level; no overlap ([note](research/foundations/H1/F010_INTERMEDIATE.md)).
 * **Next, in order.**
-  2. X1c: register the regime X1 did not test: prediction tasks where verifying an answer costs about as much as solving (e.g. state after a long action sequence). Forecast: detection pays only when verification cost exceeds detector cost. Register try-then-verify as a route.
-  3. X2: learned version. A mechanism *learned* in domain A (not supplied), a genuinely different domain B, a correspondence not supplied; baselines: transformer on B, transformer A→B fine-tune, symbolic matcher, retrieval. Measure leap and influence before and after translation (AX24/25 link).
-  4. F010 at (7,3).
-  5. Parked candidate: [C001 question discovery](research/candidates/C001_question_discovery.md) (owner, after a debate); after X1c, not before.
+  1. X1c: register the regime X1 did not test: prediction tasks where verifying an answer costs about as much as solving (e.g. state after a long action sequence). Forecast: detection pays only when verification cost exceeds detector cost. Register try-then-verify as a route.
+  2. X2: learned version. A mechanism *learned* in domain A (not supplied), a genuinely different domain B, a correspondence not supplied; baselines: transformer on B, transformer A→B fine-tune, symbolic matcher, retrieval. Measure leap and influence before and after translation (AX24/25 link).
+  3. F010 at (7,3).
+  4. Parked candidate: [C001 question discovery](research/candidates/C001_question_discovery.md) (owner, after a debate); after X1c, not before.
 
 ## Historical · AX22 / AX23 / F010 intermediate
 
