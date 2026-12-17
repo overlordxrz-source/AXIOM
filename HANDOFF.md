@@ -5,14 +5,15 @@
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
 * [AX24](research/experiment_reports/AX24.md) **reviewed with caveats** ([review](research/reviews/REVIEW_AX24.md)). Established: C before E and C before D, both models, 5/5. Leap-as-cause wording withdrawn on the record: five rival properties split the cells identically.
-* [AX25](research/preregistrations/AX25.md) registered and stamped (01:51:54 GMT): leap vs influence vs threshold form. Decisive pair P1 vs D, matched on influence, noise sensitivity, order-≤2 mass, first clue, missing-one ceiling, single-bit correlation; differs in leap. Runs in `results/AX25` (H and T, 50 each, launched ~01:53 GMT). If `H.exit`/`T.exit` exist and are 0: commit raw, then `.venv/bin/python -m experiments.ax25_score results/AX25 > results/AX25/score.json`, check validity gate (C/D/G must replay AX24 exactly), report, review. If not finished, do not relaunch.
-* [X1](research/experiment_reports/X1.md) symbolic cross-domain transfer toy, stamped 01:57:15 GMT. 5/6 forecasts hit, X1-b (accessibility ≥5 at k=16) missed at 4.85. Exploratory (post hoc): try-then-verify beats detect-then-apply everywhere. Review packet `research/reviews/PACKET_X1.md`; independent review dispatched (output `research/reviews/REVIEW_X1.md`).
+* [AX25](research/experiment_reports/AX25.md) **done, valid** (C/D/G replayed AX24 exactly). Decisive K1 hit robustly: leap-1 P1, matched to leap-3 D on influence, noise, low mass, clue, reads, ceiling and correlation, learned 5/5 vs D 1/5 in both models. Threshold form no price. K4 missed: Q1 (leap 1, clue 1/8) never learned by HRLR, so leap is not sufficient. Remaining uncontrolled rival: best LTF accuracy (.844 vs .8125). Independent review dispatched → `research/reviews/REVIEW_AX25.md`; act on it before propagating.
+* [X1](research/experiment_reports/X1.md) symbolic cross-domain transfer toy, stamped 01:57:15 GMT. 5/6 forecasts hit, X1-b (accessibility ≥5 at k=16) missed at 4.85. Exploratory (post hoc): try-then-verify beats detect-then-apply everywhere. [Reviewed with caveats](research/reviews/REVIEW_X1.md): fair baseline (random walk) gives ~300×, not 2600×; wording corrected on the record.
 * F010 novelty: the two arXiv papers read at abstract level; no overlap ([note](research/foundations/H1/F010_INTERMEDIATE.md)).
 * **Next, in order.**
-  1. Finish AX25 scoring and review.
+  1. Act on the AX25 review.
   2. X1c: register the regime X1 did not test: prediction tasks where verifying an answer costs about as much as solving (e.g. state after a long action sequence). Forecast: detection pays only when verification cost exceeds detector cost. Register try-then-verify as a route.
   3. X2: learned version. A mechanism *learned* in domain A (not supplied), a genuinely different domain B, a correspondence not supplied; baselines: transformer on B, transformer A→B fine-tune, symbolic matcher, retrieval. Measure leap and influence before and after translation (AX24/25 link).
   4. F010 at (7,3).
+  5. Parked candidate: [C001 question discovery](research/candidates/C001_question_discovery.md) (owner, after a debate); after X1c, not before.
 
 ## Historical · AX22 / AX23 / F010 intermediate
 
