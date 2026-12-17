@@ -12,5 +12,6 @@ Please check, with your own code:
 5. Is 48 of 48 as strong as it sounds? Independence, shared relabelings, margin, listing order, a trivial rule that would choose as well.
 6. Attack the post hoc leads, especially the rejection bar.
 7. Is anything important missing from the limits?
+8. Are the three laws and the isotope isotopic, and is off-diagonal failure forced by the tied embeddings? If cheap, fit a saved sum body to sub (and the isotope) with separate embeddings for the two inputs and the output, beside an untrained-body control, and say what that does to the headline.
 
 Rules: modify no existing file; no state-changing git; no network; at most one heavy process, threads set to 1; scratch only in a fresh `mktemp -d`; write exactly one file, `research/reviews/REVIEW_X4b.md`, with a verdict per claim (established / established with caveats / not established / refuted), and list your raw scratch files.

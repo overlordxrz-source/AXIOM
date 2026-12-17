@@ -30,3 +30,6 @@ Q7 misses:
    sum 5103 5401 2 freq 23 share 0.88 val 0.958 unm 0.899
    sum 5106 5401 0 freq 23 share 0.88 val 0.951 unm 0.886
 sum/neg own fits >=.9 not meeting the frequency condition 0
+source steps by law {'sum': 16000, 'neg': 17000, 'diff': 18500} mean per three-law set 6438
+wall seconds: whole run 5972 bodies (log gap before each body line, includes competence check) 209
+isotopic to Z48: {'add': True, 'neg': True, 'sub': True, 'isotope': True} control D24: False

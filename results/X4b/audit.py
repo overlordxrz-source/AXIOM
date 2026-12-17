@@ -43,3 +43,14 @@ mx=[max(((l,i,t,s,j) for l in L for j in range(3)),key=ev) for t in OWN for i in
 full=[max(((l,i,t,s,j) for l in L for j in range(3)),key=lambda k:V[k]['val']) for t in OWN for i in range(8) for s in TS]; print('post hoc, run all nine to the end: accuracy %.3f right %d/48'%(np.mean([U[k] for k in full]),sum(k[0]==OWN[k[2]] for k in full)),{t:round(np.mean([U[k] for k in full if k[2]==t]),3) for t in OWN},'steps %.0f'%np.mean([sum(V[l,i,t,s,j]['ran'] for l in L for j in range(3)) for t in OWN for i in range(8) for s in TS]))
 q=[r for r in F if OWN.get(r['table'])==r['law'] and r['law']!='diff']; print('Q7 misses:'); [print('  ',r['law'],r['body'],r['target'],r['start'],'freq',r['freq'],'share %.2f val %.3f unm %.3f'%(r['share'],r['val'],r['unmirrored'])) for r in q if r['share']>=.5 and np.gcd(r['freq'],N)==1 and r['unmirrored']<.9]
 print('sum/neg own fits >=.9 not meeting the frequency condition',sum(r['unmirrored']>=.9 for r in q if not(r['share']>=.5 and np.gcd(r['freq'],N)==1)))
+A=RAW['isotope']; rows=lambda T:len({tuple((T[i]-T[0])%N) for i in range(N)}); print('source steps by law',{l:sum(r['ran'] for r in R if r['kind']=='body' and r['law']==l) for l in L},'mean per three-law set %.0f'%(sum(r['ran'] for r in R if r['kind']=='body')/8))
+ts=[r['t'] for r in R]; print('wall seconds: whole run',ts[-1],'bodies (log gap before each body line, includes competence check)',sum(R[n]['t']-R[n-1]['t'] for n in range(1,len(R)) if R[n]['kind']=='body'))
+def isotopic(T):
+    """Principal isotope of T at (0,0): relabel rows by T[x,0], columns by T[0,y]. T is isotopic to Z_48 iff this loop is a cyclic group."""
+    r=np.argsort(T[:,0]); c=np.argsort(T[0]); P=T[np.ix_(r,c)]; e=T[0,0]; ass=all((P[P[a]]==P[a][P]).all() for a in range(N))
+    def order(g):
+        k,v=1,g
+        while v!=e: v=P[v,g]; k+=1
+        return k
+    return bool(ass) and max(order(g) for g in range(N))==N if ass else False
+print('isotopic to Z48:',{t:isotopic(T) for t,T in RAW.items()},'control D24:',isotopic(X.tables(5401)['D24']) if 'D24' in X.tables(5401) else 'absent')
