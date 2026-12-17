@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-16, late)
 
-## Resume here · X2 and F010 all-pairs theorem reviewed, X2b running
+## Resume here · X2 and F010 all-pairs theorem reviewed, X2b and X3 running
 
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
@@ -10,6 +10,7 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 * [X1c](research/experiment_reports/X1c.md) (stamped 03:29:49 GMT): prediction regime, checking = solving. 5/6 hit, C-f missed. REDUCE exact on all clean presentations in 6 queries (accessibility gap of X1 vanishes for this task); decoy transfer wrong ~1/2 (parity argument, predicted); detection optimal only for 2.4L<λ<7.2L (post hoc). [Reviewed with caveats](research/reviews/REVIEW_X1c.md), wording corrected: band is prior-dependent (4.7–59L at 10% decoys); C-c not significant (p=.47); self-test decoy assertion invalid (fix before reuse).
 * [X2](research/experiment_reports/X2.md) **complete, scored 4/7, [reviewed with caveats](research/reviews/REVIEW_X2.md), corrected.** Same-seed retraining of a body changed one fit from 97% to 44%, so the numbers are one noisy draw; three bodies are too few. Always set threads to 1 before training bodies (X2b does) and save predictions. At 30% of the table a frozen Z_48 body re-targets to abelian groups (mean 89%), random body 16%; at 10% it fails everywhere. Found after scoring: every target arm had its optimizer reset each 250 steps, so the scratch and fine-tuning scores do not show what direct learning needs.
 * [X2b](research/preregistrations/X2b.md) **registered, stamped (04:40:00 GMT Dec 17), RUNNING** in `results/X2b/main`: `sym` first, then `net`, one process. When `net.exit` exists: commit raw, then `.venv/bin/python -m experiments.x2b_score results/X2b/main > results/X2b/main/score.json`, recount, report, review. Do not relaunch. Question: total cost with fair optimizers, against exact symbolic completion, with near misses.
+* [X3](research/preregistrations/X3.md) **registered, stamped (05:16:18 GMT Dec 17), RUNNING** in `results/X3/main`: 24 bodies, is transfer predicted by a frequency readout taken before any target training? When `exit` exists: commit raw, then `.venv/bin/python -m experiments.x3_run score results/X3/main > results/X3/main/score.json`, report, review. Do not relaunch. Saved predictions are from the final step, held scores from the selected checkpoint.
 * F010: **theorem V(n,k)=1/S for every 0≤k<n, [reviewed with caveats](research/reviews/REVIEW_F010_COMPLETE.md), corrected** ([proof](research/foundations/H1/F010_COMPLETE.md)), covers (7,3) and all other open pairs. Attacks F010f/F010g found no violation; E3 and G4 forecasts missed. [Prior-art ledger](research/foundations/H1/F010_NOVELTY.md): novelty unconfirmed.
 * **Next, in order.**
   1. Finish X2b. Then explain body-to-body variation. Untested idea: a body learns only a few Fourier frequencies, and the orders of those frequencies decide which groups it can represent; if so, applicability could be read from the body before any target training.
