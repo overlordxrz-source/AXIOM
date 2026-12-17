@@ -1,0 +1,12 @@
+ALIGN 0.15 entries 345 held>=.9: 0 of 9 mean 0.149 accepted 0 mean steps 2000 mean example-steps 0.46M
+ALIGN 0.2 entries 460 held>=.9: 0 of 9 mean 0.266 accepted 0 mean steps 2000 mean example-steps 0.61M
+ALIGN 0.25 entries 576 held>=.9: 0 of 9 mean 0.357 accepted 0 mean steps 2000 mean example-steps 0.77M
+ALIGN 0.3 entries 691 held>=.9: 0 of 9 mean 0.560 accepted 0 mean steps 2000 mean example-steps 0.92M
+ALIGN 0.4 entries 921 held>=.9: 3 of 9 mean 0.829 accepted 4 mean steps 1666 mean example-steps 1.02M
+SCRATCH 0.4 entries 921 held>=.9: 0 of 9 mean 0.037 accepted 0 mean steps 10000 mean example-steps 6.14M
+SCRATCH 0.55 entries 1267 held>=.9: 7 of 9 mean 0.798 accepted 7 mean steps 6916 mean example-steps 5.84M
+SCRATCH 0.7 entries 1612 held>=.9: 9 of 9 mean 0.969 accepted 9 mean steps 2694 mean example-steps 2.90M
+ALIGN accepted fits, held: [0.871, 0.965, 0.96, 0.905]
+ALIGN by body at .4: {3201: np.float64(0.822), 3202: np.float64(0.943), 3203: np.float64(0.722)} body steps {3201: 2750, 3202: 4000, 3203: 1750}
+smallest entries with >=95/100 complete {'Z48': 120, 'Z2xZ24': 120, 'Z4xZ12': 120}
+mean cpu seconds for one trial, both solvers and probes: 0.67
