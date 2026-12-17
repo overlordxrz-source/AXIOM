@@ -16,3 +16,5 @@ Not expressible as far as I know, kept as floors: isotope, random.
 * S8 (.80) the correct account is the shortest found wherever the table is solved (its true length, computed separately, is never beaten by a wrong account).
 
 **Stop.** S1 and S4 both solved in < 5 of 10: switch discovery is not shown even with an exact tool, and no network version is built.
+
+**Note before the count.** The code ran once on practice seeds 6690–6692 and was not changed afterwards. Practice: clean, D24, Dic12, random switch and D24 with 10% wrong entries solved 3 of 3 (Dic12 once at .986, under the .99 bar); Z2×Z24 2 of 3; isotope and random at floor. Forecasts stay as written. `rows_match` is descriptive only: the same table can have an equivalent account with the switch on the columns.
