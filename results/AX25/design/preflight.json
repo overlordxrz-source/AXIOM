@@ -1,0 +1,95 @@
+{
+ "budget": {
+  "H": {
+   "macs": [
+    579712,
+    960
+   ],
+   "params": 36898
+  },
+  "T": {
+   "macs": [
+    579584,
+    960
+   ],
+   "params": 36191
+  },
+  "relative_gap": 0.00022084805653710247
+ },
+ "structure": {
+  "C": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.875
+  },
+  "D": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 3,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "G": {
+   "depends": 5,
+   "first_order": 3,
+   "first_coefficient": 0.5,
+   "leap": 3,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "P1": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "P2": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.75
+  },
+  "Q1": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.125,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.6875
+  },
+  "R1": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 4,
+   "ceiling_missing_one": 0.875
+  },
+  "R2": {
+   "depends": 5,
+   "first_order": 1,
+   "first_coefficient": 0.5,
+   "leap": 1,
+   "reads": 5,
+   "ceiling_missing_one": 0.875
+  }
+ },
+ "cube_single_bit_max_correlation": {
+  "C": 0.5,
+  "D": 0.5,
+  "G": 0.0,
+  "P1": 0.5,
+  "P2": 0.5,
+  "Q1": 0.125,
+  "R1": 0.5,
+  "R2": 0.5
+ }
+}
