@@ -21,6 +21,11 @@ Stop: A fails → the neural composition cannot even state D24.
 | D no router, undo on y | < .60 in 3 (.90) | .062 | yes |
 | E router on x−y | ≥ .95 in ≥ 1 (.60) | .072 | no |
 
-**Reading.** The frozen parts can *state* D24, so the composition exists inside them. Learning the 48 symbols by gradient failed in every arm, including the told switch. So the obstacle here is X5's known one (limit 9: search unreliable; X5 single tries succeeded 33–48% at the right place, with snapping to wheel positions). Three starts per arm is small: 0 of 3 at a one-in-three success rate happens about 30% of the time by chance. E is not the same set-up as X5's fixed place, because the router starts with a little *undo* at every place.
+**Reading (hypothesis until the control below is run; advisor: no positive control for the new code).** The frozen parts can *state* D24, so the composition exists inside them. Learning the 48 symbols by gradient failed in every arm, including the told switch. So the obstacle here is X5's known one (limit 9: search unreliable; X5 single tries succeeded 33–48% at the right place, with snapping to wheel positions). Three starts per arm is small: 0 of 3 at a one-in-three success rate happens about 30% of the time by chance. E is not the same set-up as X5's fixed place, because the router starts with a little *undo* at every place.
 
 **Consequence.** Tuning gradient search is not the HRLR question (owner: do not optimise training accuracy unless it tests the mechanisms). The exact finder already solves the symbol problem. That points to a hybrid design that connects a discrete tool with learned mechanisms, recorded in the design note.
+
+## Pilot 2 · forecast before running (same body and relabelling)
+
+* **Positive control for the new code.** x−y, undo fixed on y, six starts. (a) X5's own `align` + `Composed`: free validation ≥ .9 in ≥ 1 of 6 (.75). (b) the new `Routed(fixed)` + `fit`: ≥ .9 in ≥ 1 of 6 (.60). If (a) succeeds and (b) does not, pilot 1 measured a bug, and its reading is withdrawn.
+* **Router alone, symbols fixed at their true wheel positions** (the switch is the only thing to find). D24: validation ≥ .95 in ≥ 1 of 3 (.70), and the router's undo-on-y follows the true row groups at ≥ .9 (.70). Random switch: ≥ .95 (.60) (expressible, not a floor). Z4×Z12, symbols at the finder's best account: < .95 in 3 of 3 (.90).
