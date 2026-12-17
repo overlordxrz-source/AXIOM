@@ -1,0 +1,12 @@
+exp 0 1.5 29 broad loses clearly 10 median diff -0.0034848447009474866 grid loses clearly 0
+exp 1.5 2 14 broad loses clearly 5 median diff 0.01686525073740347 grid loses clearly 0
+exp 2 9 17 broad loses clearly 15 median diff -0.7779958946077861 grid loses clearly 9
+nor 0 1.5 44 broad loses clearly 6 median diff 0.010317563501428694 grid loses clearly 0
+nor 1.5 2 13 broad loses clearly 10 median diff -0.05159466958759816 grid loses clearly 0
+nor 2 9 3 broad loses clearly 3 median diff -0.5925801148275172 grid loses clearly 0
+exp2 7 max 3.83 mine vs repo broad max diff 5.9e-08 broad-scale repo -12.841 mine -12.841 stored -12.841
+exp0 14 max 3.32 mine vs repo broad max diff 6.0e-08 broad-scale repo -7.303 mine -7.303 stored -7.303
+exp2 18 max 2.85 mine vs repo broad max diff 6.0e-08 broad-scale repo -1.884 mine -1.884 stored -1.884
+normal2 16 max 2.56 mine vs repo broad max diff 6.0e-08 broad-scale repo -0.726 mine -0.726 stored -0.726
+exp2 17 max 2.32 mine vs repo broad max diff 5.9e-08 broad-scale repo -0.238 mine -0.238 stored -0.238
+normal1 13 max 1.40 mine vs repo broad max diff 5.8e-08 broad-scale repo 0.006 mine 0.006 stored 0.006
