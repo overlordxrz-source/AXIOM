@@ -10,3 +10,17 @@
 * E. Router on x−y (true, no switch): validation ≥ .95 in ≥ 1 of 3, router nearly constant (.60).
 
 Stop: A fails → the neural composition cannot even state D24.
+
+## Result (body 5500, relabelling 6690, 3 starts per arm; [raw](pilot.jsonl), exit 0, 1,239 s)
+
+| arm | forecast | best validation of 3 | hit? |
+|---|---|---|---|
+| A built: true symbols, true switch | ≥ .95 (.85) | .994 of all 2,304 entries | yes |
+| B switch told, symbols learned | ≥ .95 in ≥ 1 (.55) | .254 (fit .72: memorised, not found) | no |
+| C router, nothing told | ≥ .95 in ≥ 1 (.30) | .081; router follows the rows at .50–.65 | no |
+| D no router, undo on y | < .60 in 3 (.90) | .062 | yes |
+| E router on x−y | ≥ .95 in ≥ 1 (.60) | .072 | no |
+
+**Reading.** The frozen parts can *state* D24, so the composition exists inside them. Learning the 48 symbols by gradient failed in every arm, including the told switch. So the obstacle here is X5's known one (limit 9: search unreliable; X5 single tries succeeded 33–48% at the right place, with snapping to wheel positions). Three starts per arm is small: 0 of 3 at a one-in-three success rate happens about 30% of the time by chance. E is not the same set-up as X5's fixed place, because the router starts with a little *undo* at every place.
+
+**Consequence.** Tuning gradient search is not the HRLR question (owner: do not optimise training accuracy unless it tests the mechanisms). The exact finder already solves the symbol problem. That points to a hybrid design that connects a discrete tool with learned mechanisms, recorded in the design note.
