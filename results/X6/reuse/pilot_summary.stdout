@@ -1,0 +1,21 @@
+sources solved {'D24': '10/10', 'Z2xZ24': '7/10', 'Dic12': '10/10'}
+D24      memory from D24                n=10 solved 10 median tries    176  tries [63, 78, 134, 136, 150, 203, 254, 334, 403, 438]  CPU s 0.6
+D24      memory from Dic12              n=10 solved 10 median tries    476  tries [63, 203, 259, 403, 461, 491, 671, 1043, 1095, 2597]  CPU s 1.4
+D24      none                           n=10 solved 10 median tries    440  tries [96, 146, 157, 228, 258, 622, 632, 896, 986, 1862]  CPU s 1.3
+D24      random memory                  n=10 solved 10 median tries    476  tries [63, 203, 259, 403, 461, 491, 671, 1043, 1095, 1888]  CPU s 1.5
+Dic12    composed from D24 op + Z2xZ24 shift n= 7 solved  6 median tries  40830  tries [4894, 40001, 40421, 40830, 40845, 42729, 44000]  CPU s 52.5
+Dic12    memory from D24                n=10 solved 10 median tries  33792  tries [1334, 11385, 13569, 16993, 26501, 41084, 41104, 41549, 41804, 42719]  CPU s 65.7
+Dic12    memory from Dic12              n=10 solved 10 median tries   1682  tries [78, 270, 334, 1298, 1630, 1734, 1900, 2140, 2934, 4198]  CPU s 4.6
+Dic12    memory from Z2xZ24             n= 7 solved  7 median tries  10004  tries [1002, 1402, 5092, 10004, 11385, 26501, 40660]  CPU s 16.9
+Dic12    none                           n=10 solved  8 median tries  29656  tries [757, 1567, 8505, 11429, 19311, 40001, 40133, 40701, 44000, 44000]  CPU s 50.9
+Dic12    random memory                  n=10 solved  9 median tries  33253  tries [11385, 13569, 16989, 16993, 26501, 40006, 40058, 40660, 41549, 44000]  CPU s 79.4
+Z2xZ24   memory from Z2xZ24             n= 7 solved  7 median tries   2036  tries [518, 606, 1238, 2036, 2500, 3100, 4308]  CPU s 4.0
+Z2xZ24   none                           n=10 solved  4 median tries  44000  tries [32480, 40009, 40203, 41303, 44000, 44000, 44000, 44000, 44000, 44000]  CPU s 94.5
+Z2xZ24   random memory                  n=10 solved  8 median tries  38157  tries [5072, 7700, 11932, 33606, 36308, 40007, 42558, 43925, 44000, 44000]  CPU s 83.6
+clean    memory from D24                n=10 solved 10 median tries    222  tries [3, 69, 104, 178, 195, 249, 317, 340, 481, 1280]  CPU s 0.7
+clean    memory from Z2xZ24             n= 7 solved  7 median tries    317  tries [3, 195, 221, 317, 481, 577, 1405]  CPU s 0.7
+clean    none                           n=10 solved 10 median tries    121  tries [19, 69, 74, 105, 113, 129, 245, 341, 744, 1039]  CPU s 0.7
+clean    random memory                  n=10 solved 10 median tries    261  tries [3, 69, 195, 221, 249, 273, 317, 340, 481, 1405]  CPU s 0.9
+switch   memory from D24                n=10 solved 10 median tries    368  tries [56, 133, 218, 231, 276, 460, 521, 665, 804, 972]  CPU s 1.1
+switch   none                           n=10 solved 10 median tries    924  tries [151, 392, 721, 783, 856, 993, 1131, 1261, 1330, 1670]  CPU s 2.4
+switch   random memory                  n=10 solved 10 median tries    761  tries [133, 231, 297, 521, 665, 857, 903, 1385, 1551, 3303]  CPU s 3.5
