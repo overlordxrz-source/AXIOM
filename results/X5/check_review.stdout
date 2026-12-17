@@ -1,0 +1,31 @@
+1 Z2xZ24 map one-to-one True cells right 0.75 | right by (i,i') block [[1.0, 1.0], [1.0, 0.0]]
+   Z2xZ24 5601 isotopic to a group True validation through 8 bodies [0.73, 0.723, 0.723, 0.73, 0.73, 0.72, 0.73, 0.726]
+   Z2xZ24 5602 isotopic to a group True validation through 8 bodies [0.759, 0.752, 0.739, 0.752, 0.762, 0.739, 0.762, 0.759]
+   D24 5601 isotopic to a group True 
+   D24 5602 isotopic to a group True 
+2 altered cells 8 Latin True isotopic to a group: altered False clean control True | altered cells in fit 2 validation 0
+  accepted add 5500 2 validation 1.0 logged 1.0 | agrees with all given entries 1.0 misses 0 | altered given cells answered as given [True, True]
+  accepted add 5501 0 validation 1.0 logged 1.0 | agrees with all given entries 1.0 misses 0 | altered given cells answered as given [True, True]
+  accepted add 5501 2 validation 1.0 logged 1.0 | agrees with all given entries 1.0 misses 0 | altered given cells answered as given [True, True]
+  accepted add~2 5501 0 validation 0.977 logged 0.977 | agrees with all given entries 0.9837 misses 15 | altered given cells answered as given [False, False]
+  accepted add 5504 0 validation 1.0 logged 1.0 | agrees with all given entries 1.0 misses 0 | altered given cells answered as given [True, True]
+  accepted add 5504 2 validation 1.0 logged 1.0 | agrees with all given entries 1.0 misses 0 | altered given cells answered as given [True, True]
+  accepted add~2 5504 0 validation 0.99 logged 0.99 | agrees with all given entries 0.9913 misses 8 | altered given cells answered as given [False, False]
+  accepted add~2 5504 2 validation 0.967 logged 0.967 | agrees with all given entries 0.9848 misses 14 | altered given cells answered as given [False, False]
+3 true cases accepted [registered rule, also no given entry contradicted] {'add': [16, 16], 'sub': [13, 11], 'neg': [13, 11]} | given entries contradicted in the 59 accepted tries [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2]
+4 sub {'undo': 0.85, 'half': 0.433, 'none': 0.036} paired sign-flip p 0.00390625
+4 neg {'undo': 0.809, 'half': 0.408, 'none': 0.136} paired sign-flip p 0.00390625
+5 add 5601 {'add': 1.0, 'sub': None, 'neg': None} 0.03s
+5 add 5602 {'add': 1.0, 'sub': None, 'neg': None} 0.03s
+5 sub 5601 {'add': None, 'sub': 1.0, 'neg': None} 0.02s
+5 sub 5602 {'add': None, 'sub': 1.0, 'neg': None} 0.03s
+5 neg 5601 {'add': None, 'sub': None, 'neg': 1.0} 0.02s
+5 neg 5602 {'add': None, 'sub': None, 'neg': 1.0} 0.01s
+5 D24 5601 {'add': None, 'sub': None, 'neg': None} 0.03s
+5 D24 5602 {'add': None, 'sub': None, 'neg': None} 0.03s
+5 Z2xZ24 5601 {'add': None, 'sub': None, 'neg': None} 0.04s
+5 Z2xZ24 5602 {'add': None, 'sub': None, 'neg': None} 0.04s
+5 isotope 5601 {'add': None, 'sub': None, 'neg': None} 0.03s
+5 isotope 5602 {'add': None, 'sub': None, 'neg': None} 0.03s
+5 near miss, 8 cells 7701 {'add': None, 'sub': None, 'neg': None} 0.04s
+5 its clean table 7701 {'add': 1.0, 'sub': None, 'neg': None} 0.03s

@@ -1,0 +1,16 @@
+36 tries, seconds 420.4
+('add', 7701, 5500) ACCEPT chosen val 1.000 scored 1.000 place none agrees with unaltered law 1.0 says unaltered on altered cells None tries [(0.1, 0.134), (0.2, 0.28), (0.95, 1.0)]
+('add~2', 7701, 5500) reject chosen val 0.928 scored 0.937 place none agrees with unaltered law 0.9418 says unaltered on altered cells 0.5 tries [(0.12, 0.117), (0.2, 0.287), (0.78, 0.928)]
+('add~5', 7701, 5500) reject chosen val 0.932 scored 0.915 place none agrees with unaltered law 0.9366 says unaltered on altered cells 0.8 tries [(0.13, 0.117), (0.21, 0.257), (0.37, 0.932)]
+('add', 7701, 5501) ACCEPT chosen val 1.000 scored 1.000 place none agrees with unaltered law 1.0 says unaltered on altered cells None tries [(0.96, 1.0), (0.44, 0.472), (0.95, 1.0)]
+('add~2', 7701, 5501) ACCEPT chosen val 0.977 scored 0.957 place none agrees with unaltered law 0.974 says unaltered on altered cells 0.5 tries [(0.66, 0.977), (0.43, 0.476), (0.47, 0.511)]
+('add~5', 7701, 5501) reject chosen val 0.847 scored 0.838 place none agrees with unaltered law 0.8672 says unaltered on altered cells 0.6 tries [(0.41, 0.847), (0.41, 0.469), (0.46, 0.469)]
+('add', 7701, 5504) ACCEPT chosen val 1.000 scored 1.000 place none agrees with unaltered law 1.0 says unaltered on altered cells None tries [(0.97, 1.0), (0.32, 0.306), (0.96, 1.0)]
+('add~2', 7701, 5504) ACCEPT chosen val 0.990 scored 0.976 place none agrees with unaltered law 0.9878 says unaltered on altered cells 0.875 tries [(0.72, 0.99), (0.29, 0.339), (0.68, 0.967)]
+('add~5', 7701, 5504) reject chosen val 0.873 scored 0.893 place none agrees with unaltered law 0.9006 says unaltered on altered cells 0.65 tries [(0.41, 0.873), (0.27, 0.345), (0.45, 0.495)]
+('add', 7701, 5506) reject chosen val 0.326 scored 0.312 place none agrees with unaltered law 0.3346 says unaltered on altered cells None tries [(0.18, 0.189), (0.1, 0.114), (0.29, 0.326)]
+('add~2', 7701, 5506) reject chosen val 0.329 scored 0.275 place none agrees with unaltered law 0.3307 says unaltered on altered cells 0.0 tries [(0.21, 0.218), (0.1, 0.101), (0.3, 0.329)]
+('add~5', 7701, 5506) reject chosen val 0.459 scored 0.443 place none agrees with unaltered law 0.4714 says unaltered on altered cells 0.5 tries [(0.46, 0.459), (0.12, 0.101), (0.27, 0.342)]
+fresh x-y 7701 0 of 0 tries 0
+fresh x-y 7702 0 of 0 tries 0
+strict correspondence in accepted fresh x-y 0 of 0 | tries rescued from free validation <.5: 0 | polished values between .53 and .99: [0.847, 0.873, 0.928, 0.932, 0.967, 0.977]

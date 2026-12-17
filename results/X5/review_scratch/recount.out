@@ -1,0 +1,42 @@
+recount 960 48 mismatch 59 max diff 0.0035971234813868547
+bodies [(5500, 'rotor', 0.994, 2000, True, {'back': '4.7e-06', 'half': '3.5e-06'}), (5502, 'rotor', 0.99, 2000, True, {'back': '3.4e-06', 'half': '4.3e-06'}), (5504, 'rotor', 1.0, 2000, True, {'back': '1.1e-05', 'half': '4.6e-06'}), (5506, 'rotor', 1.0, 2000, True, {'back': '3e-06', 'half': '5.7e-06'}), (5520, 'untrained', 0.022, 0, False, {'back': '0.00028', 'half': '0.00038'}), (5530, 'mid', 0.993, 2000, True, {'back': '9.5e-06', 'half': '0.014'}), (5501, 'rotor', 0.991, 2000, True, {'back': '9.6e-06', 'half': '5.9e-06'}), (5503, 'rotor', 0.993, 2000, True, {'back': '4.1e-06', 'half': '3.5e-06'}), (5505, 'rotor', 0.98, 2000, True, {'back': '4.2e-06', 'half': '5.1e-06'}), (5507, 'rotor', 0.996, 2500, True, {'back': '2.9e-06', 'half': '5.8e-06'}), (5521, 'untrained', 0.018, 0, False, {'back': '0.00017', 'half': '0.00043'}), (5531, 'mid', 0.999, 2000, True, {'back': '4.7e-06', 'half': '0.011'})]
+('back', 'D24') 16 acc 0 best val 0.186 solved 0
+('back', 'Z2xZ24') 16 acc 0 best val 0.528 solved 0
+('back', 'add') 16 acc 16 best val 1.000 solved 16
+('back', 'isotope') 16 acc 0 best val 0.052 solved 0
+('back', 'neg') 16 acc 13 best val 1.000 solved 13
+('back', 'sub') 16 acc 13 best val 1.000 solved 13
+('half', 'neg') 16 acc 0 best val 0.055 solved 0
+('half', 'sub') 16 acc 0 best val 0.062 solved 0
+strict hom+bijection: accepted 59 of 59 | rejected 0 of 85 | accepted under a random wrong renaming 0
+offsets Counter({('sub', 0): 23, ('add', 0): 20, ('neg', 32): 7, ('neg', 0): 6, ('neg', 16): 3}) max err 0.324 mean of max 0.177 gcd ok True
+rejected, polished val (sorted) [0.53, 0.51, 0.51, 0.5, 0.5, 0.5, 0.5, 0.5, 0.49, 0.49, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48, 0.47, 0.47, 0.45, 0.36, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35, 0.34, 0.34, 0.34, 0.33, 0.33, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.31]
+free max/mean val, polished max by table,place,rel
+  add back none 0.984 0.576 1.000
+  add back y 0.792 0.373 0.075
+  add back z 0.834 0.372 0.062
+  sub back none 0.081 0.039 0.059
+  sub back y 0.987 0.599 1.000
+  sub back z 0.098 0.040 0.065
+  sub half y 0.687 0.288 0.062
+  neg back none 0.332 0.168 0.046
+  neg back y 0.218 0.075 0.052
+  neg back z 0.993 0.485 1.000
+  neg half z 0.788 0.348 0.055
+  D24 back none 0.267 0.092 0.186
+  D24 back y 0.104 0.051 0.098
+  D24 back z 0.121 0.058 0.068
+  Z2xZ24 back none 0.482 0.237 0.528
+  Z2xZ24 back y 0.433 0.164 0.065
+  Z2xZ24 back z 0.433 0.219 0.068
+  isotope back none 0.029 0.019 0.052
+  isotope back y 0.042 0.018 0.052
+  isotope back z 0.036 0.021 0.046
+sub undo 0.850 half 0.433 none 0.036 unpaired p 7.77e-05 (1/12870=7.77e-05) paired sign-flip p 0.0039 undo [0.94 0.93 0.69 0.93 0.69 0.95 0.7  0.98] half [0.56 0.56 0.41 0.26 0.31 0.27 0.53 0.55]
+  by target free undo {5601: 8, 5602: 5} free acceptance {5601: 8, 5602: 4}
+neg undo 0.809 half 0.408 none 0.136 unpaired p 0.000311 (1/12870=7.77e-05) paired sign-flip p 0.0039 undo [0.94 0.95 0.94 0.93 0.63 0.55 0.97 0.56] half [0.56 0.33 0.56 0.47 0.2  0.28 0.54 0.32]
+  by target free undo {5601: 6, 5602: 7} free acceptance {5601: 4, 5602: 5}
+Brier 0.042725
+steps search 1878500 96000 t [11957, 11974]
+gap 0.5276873111724854 0.9934853315353394
+min acc 0.9928740859031677 exact 35 all 2304 exact 32

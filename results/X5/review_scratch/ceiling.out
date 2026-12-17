@@ -1,0 +1,13 @@
+built map f(i,j)=2i+j. exact circle agreement: Z2xZ24 {'none': np.float64(0.75), 'y': np.float64(0.0625), 'z': np.float64(0.020833333333333332)} D24 {'none': np.float64(0.5208333333333334), 'y': np.float64(0.5208333333333334), 'z': np.float64(0.020833333333333332)}
+D24 reflected map {'none': np.float64(0.5208333333333334), 'y': np.float64(0.0625), 'z': np.float64(0.020833333333333332)}
+Z2xZ24 none start 0.750 anneal from start 0.750 from random 0.377
+D24 none start 0.521 anneal from start 0.521 from random 0.211
+D24 y start 0.521 anneal from start 0.521 from random 0.196
+half on sub start 0.042 anneal from start 0.099 from random 0.106
+half on neg start 0.042 anneal from start 0.109 from random 0.093
+none on sub start 0.042 anneal from start 0.122 from random 0.124
+positive control: undo on sub, from 6 swaps start 0.446 anneal from start 1.000 from random 0.498
+real bodies, built symbols Z2xZ24 5601 (validation, scored) by body [(np.float64(0.73), np.float64(0.738)), (np.float64(0.723), np.float64(0.738)), (np.float64(0.723), np.float64(0.73)), (np.float64(0.73), np.float64(0.741)), (np.float64(0.73), np.float64(0.742)), (np.float64(0.72), np.float64(0.724)), (np.float64(0.73), np.float64(0.742)), (np.float64(0.726), np.float64(0.738))]
+real bodies, built symbols Z2xZ24 5602 (validation, scored) by body [(np.float64(0.759), np.float64(0.753)), (np.float64(0.752), np.float64(0.752)), (np.float64(0.739), np.float64(0.749)), (np.float64(0.752), np.float64(0.751)), (np.float64(0.762), np.float64(0.758)), (np.float64(0.739), np.float64(0.743)), (np.float64(0.762), np.float64(0.758)), (np.float64(0.759), np.float64(0.753))]
+real bodies, built symbols D24 5601 (validation, scored) by body [(np.float64(0.505), np.float64(0.529)), (np.float64(0.498), np.float64(0.529)), (np.float64(0.498), np.float64(0.529)), (np.float64(0.498), np.float64(0.529)), (np.float64(0.505), np.float64(0.534)), (np.float64(0.489), np.float64(0.524)), (np.float64(0.505), np.float64(0.534)), (np.float64(0.505), np.float64(0.534))]
+real bodies, built symbols D24 5602 (validation, scored) by body [(np.float64(0.515), np.float64(0.52)), (np.float64(0.518), np.float64(0.522)), (np.float64(0.518), np.float64(0.516)), (np.float64(0.518), np.float64(0.518)), (np.float64(0.521), np.float64(0.523)), (np.float64(0.515), np.float64(0.51)), (np.float64(0.521), np.float64(0.523)), (np.float64(0.521), np.float64(0.52))]
