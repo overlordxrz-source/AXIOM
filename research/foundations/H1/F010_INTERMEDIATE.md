@@ -79,6 +79,7 @@ With q = n−k ≥ 2 and r = 2^(−q), 1/W = M/(2(1−r)) and 1/W′ = M/(1−2r
 * The settled cases are 27 of the 36 pairs with k ≥ 1, n ≤ 9, but a vanishing fraction as n grows. The 7/6 factor is the limiting ratio of these two bounds.
 * Deterministic, sorted, known labels, fair independent bits, prices in [1,2], continuous encoders. Storage only: no cost of discovering prices. No statement about learning, networks or the broader conjecture.
 * Related continuous-measurement work (arXiv 2412.06468, 2610.33781) was found by title only and has not been read. Novelty unassessed.
+  * **Update 2026-12-16, abstracts read (not full papers):** 2412.06468 (Krieg, Novak, Ullrich) shows ⌈log2 m⌉+1 adaptive continuous measurements recover vectors in R^m; 2610.33781 (Ullrich) proves a matching Borsuk–Ulam lower bound ⌈log2(m+1)⌉. Both concern real vectors and continuous functionals; neither abstract mentions Boolean inputs, missing coordinates, one-way messages or head-tail schemes. On abstracts, they do not overlap F010's object. Full texts unread; novelty still unconfirmed against the broader literature.
 
 ## Checks and forecast ledger
 
