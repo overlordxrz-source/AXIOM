@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-17)
 
-## Resume here · X4a (rotating object to arithmetic) RUNNING; X2, X2b, X3, X3b, F010 reviewed and closed
+## Resume here · X4a positive (5/5 hit), in review; next: does the LAW transfer, or only circular states?
 
 Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 
@@ -19,8 +19,8 @@ Branch `axiom/ax22-ax23-f010`, live repo `~/Projects/AXIOM`, no remote.
 * Reviewing X3: bodies were not saved; the reviewer should retrain one and match its digest. X3b measures how much variation is stable between bodies.
 * Reading X2b: body early stopping and validity use the same held half of Z48; B8's near1 half is nearly guaranteed (only about a third of samples see an altered entry).
 * **Next, in order.**
-  1. Score, report and review X4a (below).
-  1b. [X4a](research/preregistrations/X4a.md) registered, stamped, **running** in `results/X4a/main` (about 90 min). When `exit` exists: commit raw, `.venv/bin/python -m experiments.x4a_run score results/X4a/main > results/X4a/main/score.json`, recount, report, review. Do not relaunch. If P1 misses, do not start the library stage on this source.
+  1. [X4a](research/experiment_reports/X4a.md) **done, 5/5 hit, unreviewed** (reviewer running, started 05:55 EST; do not edit the report or commit its review until it hands back). Wheel-trained bodies: 48.5% on unmirrored Z48 entries, 7 of 16 fits ≥ 90%; midpoint 7.8%, untrained 0%. Post hoc: all 7 successes place the symbols on one circle at a frequency coprime to 48; all 9 failures have a main frequency sharing a factor. Partly necessary (a shared factor makes symbols collide); the informative part is that no coprime fit failed.
+  1b. Next, after the review: register X4b on fresh seeds. Wheel bodies trained on the SUM and on the DIFFERENCE of two turns, each tested on addition and subtraction tables (double dissociation), with equal restarts per body and the coprime-frequency forecast. This answers the main rival: circular states rather than the law. Then close X4a with a manifest.
   2. HRLR question, per the owner's 2026-12-16 clarification: discover, activate, compose and reinforce relational mechanisms *during* reasoning, propose and reject correspondences, consolidate by reuse. X2/X2b test a transformer with a supplied hypothesis space and do not address this. Cheapest next step: a library of several learned mechanisms where the system must choose, verify, reject and reuse, with all costs charged, against a symbolic selector and a fine-tuned transformer. Domains must not all be finite binary operations.
   3. Can a system find a re-representation that turns a high-leap problem into one with intermediate signals (AX24/25 link)?
   4. H2, untouched since AX17/18. [H2_next](research/H2_next.md) requires fresh mechanisms, whole-mechanism holdout, and beating both a fixed rule and no change. F010 literature listed as not searched in the ledger.
