@@ -76,3 +76,24 @@ observation that the exact (a)/(c) boundary moves with the resolution of the dom
 **Consequence: the planned next step is WITHDRAWN.** Testing whether the (a)/(b)/(c) shares are an invariant across
 Boolean formulas and shortest paths would measure the definition, not the domains. The shares are not stable
 under refining a single domain.
+
+## After independent review (2026-12-18, [REVIEW_F021](../../research/reviews/REVIEW_F021.md)): established with caveats
+The replay matches in all 16 cells. The reviewer's own exact implementation matches in 8 cells. For K = 2 the tree
+check is complete (two levels): the graded skip is forced, and adding that one skip closes the whole gap.
+Corrections:
+- **Depends on the t grid.** The headline numbers ("63–100%", threshold "near 1/4") hold for **t restricted to
+  midpoints**. With grid points included in t (`experiments/f021_fullt_check.py`, author's own check, output in
+  `fullt_check.stdout`):
+  - the g = 8 shares fall to about .50–.58 (reviewer), .50 in the author's cells;
+  - the threshold falls to about 1/8 (3/16 at g = 16, reviewer);
+  - (3,2,4) and (4,3,4) then have gaps, with remainder 0. **Both D1 misses are artefacts of the midpoint choice.**
+  - What survives either way: remainder 0 on coarse grids, positive on fine grids, and a threshold that stays
+    positive as the grid refines. So the shares still change with resolution.
+- **C1, K = 3:** skipping x1 never closes the gap there. The act is "after reading x1, skip x2 when x3 is small",
+  the same act moved to the tail.
+- **C2:** in K = 2 cells, "skip x3 when its range is ≤ 5/8" closes the gap equally well. Calling the act "graded
+  predictability" depends on the order of the list; it is an interpretation, not a result.
+- **C3:** in (3,2,8) the skip is forced only at x2 = 1/8; at 2/8 either read is optimal.
+- **Citation pointer:** research/foundations/H1/F010_NOVELTY.md does **not** list adaptive submodularity or Howard
+  (1966). Both are cited from memory and were not read this session. The VOI framing is still recorded as known,
+  but unverified as cited.
