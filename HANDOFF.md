@@ -1,11 +1,11 @@
 # AXIOM handoff — live (2026-12-17)
 
-## Resume here · F010: A(n,K)=B(n,K) for K=2,3, all n (REVIEWED); K>=4 open; F018 done (review running)
+## Resume here · F010: A(n,K)=B(n,K) for K=2,3, all n (REVIEWED); K>=4 open; F018 reviewed: K4 withdrawn
 
 **State at 2026-12-18 ~00:45 GMT (latest).**
 * **F010, [theorem for K = 2, 3](research/foundations/H1/F010_ADAPTIVE_K23.md), [reviewed with caveats](research/reviews/REVIEW_F010_K23.md):** A(n,K) = B(n,K) = 2^−(K+1)(1−x)/(4−3x), x = 2^−(n−K), for every n. The lower bound uses a one-world witness (0, v₀ × (K−1), 1 × (n−K)); the upper bound is the earlier reviewer's reader, now checked for general n. It rests on the two-sided no-information value (REVIEW_F010_BLOCK). Forecasts: [F010i](results/F010i/FORECAST.md), 2/4 hit, Brier .244.
 * **K ≥ 4 is open, and different:** the witness fails (zero gaps are free). At (5,4) the full grid game beats the reviewer's reader on G = 5 and 10; one-world exact 1/168 (reviewer). Bracket **1/168 ≤ A(5,4) ≤ 1/160**. Next mathematics: is there a continuous reader below 1/160 at (5,4), e.g. one that spends the prefix reads adaptively? Commit eb25e86's message "≤93.75% of B" is false (corrected in the note).
-* **[F018](research/experiment_reports/F018.md) done** (stamped 00:09:24 GMT, n = 4 exhaustive, 4/5 hit, Brier .201). Controls are exact; p ↦ p² keeps the root choice 70.6% vs 37.4% chance (K2 missed); quotients lift 73.9%; 80.9% of failures are repaired by one class-splitting question (the CEGAR pattern). **Independent review running → research/reviews/REVIEW_F018.md.** Then: n = 5–6 sampled, with a K4 baseline; read the MDP abstraction/bisimulation literature.
+* **[F018](research/experiment_reports/F018.md) [reviewed](research/reviews/REVIEW_F018.md): not established as stated, corrected.** A defect in the stamped `nsplit` (it accepted dearer tests inducing an optimal partition) made K4 look like a hit. The corrected count is 31.0% one-question repairs, not 80.9%: **K4 missed, Brier .181, 3/5**. The CEGAR reading is withdrawn. What stands: exact controls; p ↦ p² keeps the root choice 70.6% vs 37.4%; quotients lift 73.9%. Reviewer's exploratory lead: splitting one class and re-quotienting recovers the cost in 92.4% of failures, but mostly by undoing the abstraction (only 17.3% still drop a test). Next for F018, if pursued: register the refinement question properly (which class split keeps the abstraction smallest), n = 5 sampled, and read the MDP abstraction/bisimulation literature first. **Process lesson: test the minimisation helper against brute-force enumeration of optimal trees before stamping.**
 
 
 **State at 2026-12-17 ~23:40 GMT (latest).**
