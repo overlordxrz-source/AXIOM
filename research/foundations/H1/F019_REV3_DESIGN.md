@@ -171,3 +171,9 @@ The narrower P_impl ("without irrelevance, certification skips explain the gap")
 instances at n=4, K=2, one checked with separate code. See [F020 reading](../../../results/F020/READING.md). The
 surviving content is the F020 decomposition itself (predictability, irrelevance, and an order-switching remainder),
 not a predictor.
+
+### WITHDRAWN (2026-12-18): "mechanism shares as a cross-domain invariant"
+F021 shows that the F020 shares (exact predictability, irrelevance, remainder) change with the resolution of one
+domain (discretised F010: remainder 0 at g ≤ 4, .63–.93 at g = 8). So comparing shares across domains would measure
+the definition. The value-of-information framing is known (Howard 1966; adaptive submodularity). The Vagalinski line
+now has no live predictor. Next: bring the owner in (analogy-bridge) rather than design F022 alone.

@@ -37,13 +37,14 @@ coordinate (a).
 Brier .267; 3 of 5.
 
 ## What it means
-1. **The same mechanism is classified differently at different resolutions.** At g = 8 the optimal reader is F010's
-   own. For (3,2,8): read x2; if x2 ≤ 2/8, skip x1 (its range is *small*, not zero) and read x3; otherwise read x1.
+1. **The same mechanism is classified differently at different resolutions.** In (3,2,8) the optimal reader is
+   F010's own: read x2; if x2 ≤ 2/8, skip x1 (its range is *small*, not zero) and read x3; otherwise read x1.
    - On a coarse grid (g ≤ 4) the small ranges are zero, the skip is an exact (a) skip, and the remainder is 0.
    - On a fine grid the same act becomes a value-dependent choice, so it counts as remainder (c) (63–100%).
    - **So the F020 shares are not invariant under refining the domain.** They cannot serve as a cross-domain
      invariant as defined.
-2. **This answers the "one deeper structure?" question for graded domains, as a hypothesis.** Exact predictability
+2. **The "one deeper structure" reading. This is known framing, not our hypothesis** (see the advisor check
+   below). Exact predictability
    and exact irrelevance are the *zero-value boundary* of one continuous mechanism: an observation changes the
    value of information of the remaining reads, and the reader re-ranks them. The F020 types are where a value hits
    exactly zero. "Strategy switching" is the general case. F021 shows the boundary moving with resolution; it does
@@ -54,3 +55,24 @@ Brier .267; 3 of 5.
    this vocabulary.
 
 **Scope.** Discretised model only (n ≤ 5, g ≤ 8, t restricted to midpoints), worst case. Not reviewed.
+
+## Checks added after the advisor's review (same day, before independent review)
+`experiments/f021_trees.py` prints the first two levels of an optimal tree (`trees.txt`).
+- **Coarse cells (4,2,4) and (5,2,4), remainder 0:** read x2. x1 is skipped (x3 read instead) **only at x2 = 0**,
+  where x1 is exactly determined. Everywhere else x1 is read.
+- **Fine cells (5,2,8) and (4,2,16):** read x2, then skip x1 whenever x2 ≤ 2/8 (respectively ≤ 4/16), and read x1
+  otherwise. The threshold stays near 1/4 in value as the grid refines. The exactly-determined case (x2 = 0) is a
+  shrinking part of it, so the remainder is dominated by the same skip.
+- Only two levels were printed. Other changes of order deeper in the tree are not excluded.
+- **Resolution curve for (4,2):** remainder share 0, 0, .625, .667 at g = 2, 4, 8, 16 (`run_g16.jsonl`; 4,845
+  inputs; A = 13/512, N = 19/512).
+
+**Prior art for item 2.** Re-ranking the remaining reads by their value of information, with exact predictability
+and exact irrelevance as the cases where that value is zero, is standard decision theory: Howard's value of
+information (1966), and in sequential form the adaptive-submodularity and adaptivity-gap literature already listed in
+research/foundations/H1/F010_NOVELTY.md. Recorded as **known framing**. What F021 adds is only the small
+observation that the exact (a)/(c) boundary moves with the resolution of the domain.
+
+**Consequence: the planned next step is WITHDRAWN.** Testing whether the (a)/(b)/(c) shares are an invariant across
+Boolean formulas and shortest paths would measure the definition, not the domains. The shares are not stable
+under refining a single domain.
