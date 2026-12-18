@@ -1,0 +1,47 @@
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:54:2: error: linarith failed to find a contradiction
+m : ℕ
+hm : 1 ≤ m
+ht : 2 ≤ 2 ^ m
+a✝ : 2 ^ m - 1 < 1 / 7 * (2 * (3 * 2 ^ m - 2))
+⊢ False
+failed
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:118:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:122:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:125:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:142:41: error: Application type mismatch: The argument
+  hU
+has type
+  1 / 7 ≤ U m
+but is expected to have type
+  1 / 8 ≤ U m
+in the application
+  mul_le_mul h1 hU
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:290:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:292:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:293:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:296:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/private/tmp/claude-501/s/597973797229/scratchpad/NegC.lean:296:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
