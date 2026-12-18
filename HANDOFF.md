@@ -1,5 +1,28 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~18:00 GMT (latest): F020, three sources of adaptive advantage; predictor P withdrawn
+
+* **F020 ([prereg](research/preregistrations/F020.md) stamped 17:49:13 GMT, [reading](results/F020/READING.md)),
+  6/8 forecasts true, Brier .119. Independent review RUNNING** (writes research/reviews/REVIEW_F020.md).
+  * Request (owner's agent): distinguish *predictable*, *irrelevant*, and *changes the optimal strategy*, using the
+    three-bit conditional-selection problem as a control. We read that problem as the multiplexer, and said so.
+  * **Predictability and irrelevance are distinct.** There are pure instances of each (n=3: 48 and 504; n=4:
+    672 and 2,394). Their union, "the target no longer needs coordinate k given the history", is the factoring
+    condition **by definition**.
+  * **Strategy switching is a separate residual.** It is the gap that no fixed-priority reader with skips
+    recovers: 0 at n=3 (two-bit sub-problems are symmetric, so the three-bit control cannot show it), and 9.3% of
+    the total gap at n=4, K=2, Bayes. One example was checked with separate code: the read order changes with no
+    skip.
+  * Correction on the record: prereg trap 1 ("WC remainder automatically 0") holds only node by node; at n=4 a
+    single list fails.
+* **Vagalinski predictor P: WITHDRAWN in both forms** (multiplexer; P_impl falsified by 40 instances), recorded in
+  F019_REV3_DESIGN.md.
+  * What survives is the decomposition, not a predictor.
+  * Next: a discretised F010 decomposition. Hypothesis: F010's value-dependence is pure type (a), since only ranges
+    change, but the parity reader's order flip is a type (c) component.
+  * Then ask whether shares of (a)/(b)/(c) are an invariant across domains that are not by construction (Boolean
+    formula evaluation; shortest paths with probes).
+
 ## Resume here · 2026-12-18 (latest): X7 G2+G3 reviewed; sparse-givens target CLOSED; F010 Cor 2.8 in review
 
 * **[REVIEW_X7_G2_G3](research/reviews/REVIEW_X7_G2_G3.md), all corrections applied (commit 3578ab7).**
