@@ -29,3 +29,9 @@
 * **Rashomon sets of decision trees** (arXiv 2610.04385): sets of near-optimal trees used for robustness. They are near-optimal *predictive* trees, not optimal information-acquisition strategies, but the "set, not member" stance is shared. Cite it.
 * **Exact optima jump at ties; tolerance restores continuity** (arXiv 2606.18830, LPs): this predicts the F017 member-level instability from tie-breaking alone. It supports W2, the forecast that the gap vanishes when ties are rare.
 Consequence for registration: claim no novelty for the certificate or for "sets are more stable". The test is whether the *size* of the set-minus-member gap tracks the tie rate across two structurally different domains.
+
+## Design flaw found before registration (advisor, 2026-12-18); redesign required
+* Perturbing the weights moves the continuous thresholds off any fixed grid. The grid game would then create ties that are grid artefacts, which are exactly the contamination being measured.
+* The sharper question, which prior-art pass 1 already points to: **is the set-minus-member gap explained entirely by the tie rate?** If it is, F017's effect is the classical discontinuity of exact optima at ties. So make the tie rate the independent variable and dial it within each domain.
+* "Genuinely different domains": F010 and F015 are both sequential information acquisition. A cheap, exact and structurally different third domain is shortest paths with small integer weights. "Edges on every shortest path" against "one tie-broken shortest path" is directly comparable, and the weight range sets the tie rate.
+* Next: rewrite the design around tie rate (F015 trees and shortest paths first; F010 only on grids containing the thresholds), write forecasts, stamp them, then run.
