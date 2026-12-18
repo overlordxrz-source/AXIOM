@@ -35,3 +35,8 @@
 6. **Independent recomputation:** decide one .04 instance that G2 timed out on by your OWN method (for example
    enumerate the groups of order 24 you can construct, or extend the told counter to other groups), and report
    whether it is unique as a group.
+
+**Author's note added before launch:** attack point 3 was confirmed by the author. The direction "untold unique ⇒
+told unique" is forced, so 32 of the 36 agreements are by construction, and the G3 reading is corrected (commit
+6509fa8). Check the correction, and check whether the remaining 4 "multiple" agreements are also forced (they should
+not be).
