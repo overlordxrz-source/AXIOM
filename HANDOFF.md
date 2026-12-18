@@ -1,5 +1,35 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 (latest): X7 G2+G3 reviewed; sparse-givens target CLOSED; F010 Cor 2.8 in review
+
+* **[REVIEW_X7_G2_G3](research/reviews/REVIEW_X7_G2_G3.md), all corrections applied (commit 3578ab7).**
+  * G2: established with caveats. G3's numbers: established.
+  * The joint claim was not established as argued, but the **reviewer's own 15-group classification solver** settles
+    it. All 15 groups of order 24 are built and checked; the author confirmed there are no invariant ties.
+    Kept as `experiments/x7_groups24.py` and `x7_classify_decide.py`.
+  * Result: at f ≥ .04, told and untold have **identical solution sets** (0/90 non-O fits). The 10 open timeout
+    instances are all unique as a group, and decided in ≤ 1.3 s.
+  * So "which group" adds no information at f ≥ .04, and its speed credit is about 1 s against classification
+    (≥ 240 s only against z3).
+  * **The learned-recognition target on sparse O givens is closed.** Information is added only at f ≤ .03 (1 counted
+    instance).
+  * 20% wrong repair: the failure is predicted by sample size (2.2e-5), so it is not evidence the problem is hard.
+    MaxSMT must come first.
+  * The z3 timeout of 240 s was a shared budget across both solves; this is now disclosed.
+* **HRLR reframing (proposal, not registered).** In X7 the winning move was a **composition of tools**: classify the
+  structure (15-group search), then solve with the structure fixed. The owner's HRLR question fits better as: can a
+  system **discover** such compositions (recognise, then constrain, then solve) from experience in one domain, and
+  **reuse** them in a genuinely different domain (for example, recognise a matroid, then use greedy; recognise a
+  bipartite graph, then use matching), measured against being told which composition to use? Before designing:
+  run prior-art-guard on X6 (composition of pieces) and on the AX24/AX25 lines; count, before building, what a
+  hand-written planner over the available solvers already gets.
+* **F010 Corollary 2.8: independent review RUNNING** (writes research/reviews/REVIEW_F010_COR28.md; packet
+  PACKET_F010_COR28.md).
+* **Vagalinski:** predictor P is fixed (bottom of [F019_REV3_DESIGN](research/foundations/H1/F019_REV3_DESIGN.md)):
+  the certification-only adaptive value should equal the adaptive value. Next: write out exactly that the parity
+  reader is certification-only, then the second domain (monotone threshold classification), after an
+  exact-reduction check.
+
 ## Resume here · 2026-12-18 ~05:00 GMT (latest): X7 G2 + G3 scored, in review
 
 * **X7 G2 ([reading](results/X7/g2/READING.md)), 7/9 true, Brier .077.**
