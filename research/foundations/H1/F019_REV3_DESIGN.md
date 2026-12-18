@@ -111,3 +111,32 @@ function classes. Any registration must (1) read 2504.15547's related-work secti
   - any characterisation of the gap by how observations certify or imply one another.
 - So the candidate's difference stands, within what was read: an exact minimax gap on order-constrained inputs,
   predicted by an observation-implication structure.
+
+## Gate step 1: the predictor, fixed on F010 before any second domain (2026-12-18, not registered)
+
+**What F010 shows** (manuscript, Corollary 2.8): A/N → 9/13. The prefix reader alone gets B/N → 3/4. The rest
+(3/52) comes from **certification by order**: reading a₂ and finding it small bounds a₁ ∈ [0, a₂], so a₁'s read is
+saved and spent further down the list.
+
+**Contrast case, to read before relying on it (UNVERIFIED, from memory):** for integrating *monotone* functions
+from n evaluations (an order-constrained input class with a *linear* target), adaptive evaluation is known not to
+beat the best fixed design (attributed to Kiefer 1957; Novak's survey of adaption covers it). If that holds, order
+constraints alone do not create an adaptivity gap, and the F010 gap needs the **decision structure** (a later query
+t, and position-dependent weights).
+
+**Candidate predictor P (stated before testing any second domain).** Let the *certification-only adaptive value*
+C be the best value of a reader whose only adaptive act is to **skip an item whose relevant range is already
+certified by order relations with items read so far**, and spend the saved read on the next item of the fixed
+prefix order. Prediction: **C = A**, i.e. all of the adaptivity gap is captured by pairwise order-certification
+skips.
+- F010 check, to be done exactly: is the parity reader a certification-only reader in this sense? It reads a₂
+  first, and on a small a₂ skips a₁. If yes, P holds on F010 by the existing theorem. If it needs other adaptive
+  acts, P is already false.
+- **Second domain:** a problem with order-implications between observations, a decision made after a later query,
+  an exact solver, and where C and A can both be computed. A natural first candidate is **monotone threshold
+  classification**: points on a line, a monotone 0/1 label, K label queries, then a classification query, with a
+  minimax misclassification weight. It must be checked first that this is not an exact reduction of F010, which would
+  be excluded by construction.
+- **Kill rule:** if C < A in the second domain by more than numerical noise (exact arithmetic: any gap), P is false
+  as a cross-domain predictor. If C = A there **and** the monotone-integration contrast is confirmed (C = A = N),
+  P is a candidate structure. Record either outcome.
