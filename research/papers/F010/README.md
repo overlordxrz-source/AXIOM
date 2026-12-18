@@ -21,3 +21,10 @@
 
 ## Formal verification status (2026-12-18)
 Lean 4 + Mathlib ([formal/F010/SCOPE.md](../../../formal/F010/SCOPE.md)): the Theorem 5.2 case split, fact (iii) and the validity of w* are machine-checked over ℚ for all 2 ≤ K < n, *given* Lemma 3.3; the run formula and the upper bound are not formalised. The algebra of Lemma 4.5 is checked in cleared-denominator integer form in core Lean (F010Algebra.lean). Appendix C of the manuscript states the same boundary. The PDF was recompiled after this addition; the log shows no undefined references or citations.
+
+## Added 2026-12-18: Corollary 2.8, the value of adaptivity
+Suggested by an AI assistant (ChatGPT) that read the draft, and verified here. With nonadaptive readers (one fixed read set), N(n,K) = 2^{-K}U(n−K), attained only by the read set {1..K}. A/N > 9/13 for every 2 ≤ K < n, and A/N → 9/13 as K and n−K grow, so adaptive reading reduces the minimax regret by less than 4/13 ≈ 30.8%, a bound that is approached but never reached. The prefix reader alone gets 1/4. The proof uses only Lemma 3.3.
+
+Exact check: [experiments/f010_nonadaptive_check.py](../../../experiments/f010_nonadaptive_check.py), [results/F010_nonadaptive](../../../results/F010_nonadaptive/) (176 + 2,223 checks, 0 failures). It compares against the manuscript reviewer's direct evaluator of Definition 2.2, which does not use the run formula; for n ≤ 6 that covers every read set, with inputs on a grid. A wrong-formula negative control fails, as it should.
+
+Scope: the grid check shows that the worst case is reached and that no grid input exceeds it. The upper side over *all* inputs rests on Lemma 3.3. **Not yet independently reviewed.**

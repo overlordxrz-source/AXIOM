@@ -110,6 +110,16 @@ For every $2\le K<n$ the prefix reader has regret exactly $B(n,K)$. Hence it is 
 \]
 \end{proposition}
 
+A reader is \emph{nonadaptive} if its read set $S$ is the same for every input. Let $N(n,K)$ be the least regret of a nonadaptive reader of budget $K$.
+
+\begin{corollary}[The value of adaptivity]\label{cor:nonadaptive}
+For $1\le K<n$, $N(n,K)=2^{-K}U(n-K)$, attained exactly by the read set $\{1,\dots,K\}$. For $2\le K<n$, with $M=2^K$ and $e$ as in \eqref{eq:Fclosed},
+\[
+\frac{A(n,K)}{N(n,K)}=\frac{6M(3-2x)}{26M-e-(20M-e)x}>\frac{9}{13},\qquad \lim_{K\to\infty,\ n-K\to\infty}\frac{A(n,K)}{N(n,K)}=\frac{9}{13}.
+\]
+So adaptive reading lowers the minimax regret by less than $4/13\approx30.8\%$, and this bound is approached. Of that reduction, the prefix reader already obtains $1-\lim B/N=1/4$.
+\end{corollary}
+
 \begin{remark}[Scope]\label{rem:scope}
 (i) Readers are deterministic and the regret is worst-case; randomised readers and average-case regret are not treated. (ii) The weights are $\lambda_i=2^{-(i+1)}$ throughout (Appendix~\ref{app:origin} explains their origin). The method uses only the run formula and the value $U(m)$, but the closed form depends on the weights. (iii) Ties are allowed. If one requires $a_1<\dots<a_n$, the value is unchanged: for strictly increasing $a$ the strict information set is dense in the closed one and $c$ is continuous, so $\rho$ is unchanged; $\rho(S,\cdot)$ is continuous by Lemma~\ref{lem:runs}, hence $\mathrm{OW}_K(w_\varepsilon)\to F$ along strictly increasing $w_\varepsilon\to w^*$. (iv) Readers that read fewer than $K$ values are covered, since an extra read never increases $\rho$ (it splits or shortens a run, $\mathrm{hi}-\mathrm{lo}$ and $2^{-i}$ do not increase, see Lemma~\ref{lem:runs}, and $U$ is increasing).
 \end{remark}
@@ -312,6 +322,10 @@ since both pairs have the same $x$.
 \emph{Comparison.} $B=F$ iff $J_{K-3}=0$ iff $K\le3$. Further, $B/F=1+8J_{K-3}B$ with $J_{K-3}<2^{K-2}/3$, and $(1-x)/(4-3x)\le\frac14$ is decreasing in $x$. So $8J_{K-3}B<\frac{2^{K+1}}{3}\cdot\frac{1-x}{2^{K+1}(4-3x)}\le\frac1{12}$. As $K\to\infty$ and $x\to0$, $3J_{K-3}/2^{K-2}\to1$ and $(1-x)/(4-3x)\to\frac14$, so $B/F\to13/12$.
 \end{proof}
 
+\begin{proof}[Proof of Corollary~\ref{cor:nonadaptive}]
+A nonadaptive reader with read set $S$ has regret $\sup_a\rho(S,a)$. By Lemma~\ref{lem:runs} this is the maximum, over the unread runs $\{i+1,\dots,i+m\}$ of $S$, of $2^{-i}U(m)$: we have $\mathrm{hi}-\mathrm{lo}\le1$, and equality holds for the input that is $0$ up to index $i$ and $1$ from index $i+m+1$ on. For $S=\{1,\dots,K\}$ the only run is $\{K+1,\dots,n\}$, so the value is $2^{-K}U(n-K)$. Any other $S$ with $|S|=K$ leaves some $r\le K$ unread. The run containing $r$ has $i\le K-1$ and $m\ge1$, so it costs at least $2^{-(K-1)}U(1)=2^{-K}/4$. This exceeds $2^{-K}U(n-K)$, because $U<\frac16$. For the ratio, $1/N=2M(3-2x)/(1-x)$ by $U(n-K)=(1-x)/(2(3-2x))$, which together with \eqref{eq:Fclosed} gives the displayed formula. Then $13\cdot6M(3-2x)-9(26M-e-(20M-e)x)=24Mx+9e(1-x)>0$, and the limit is $18/26$. Finally, $B/N=2M(3-2x)(1-x)/(2^{K+1}(4-3x)(1-x))=(3-2x)/(4-3x)\to\frac34$.
+\end{proof}
+
 \section{Discussion and open questions}
 \begin{enumerate}
 \item \emph{Randomised readers.} Lemma~\ref{lem:oneworld} is a deterministic argument. A randomised reader faces a distribution over read sets, and the value may be smaller.
@@ -335,6 +349,7 @@ All computations use exact rational arithmetic. None is needed for the proofs; t
 \begin{itemize}
 \item The results were obtained in an AI-assisted research project. The upper and lower bounds were each checked by an independent AI reviewer with no shared context. Both accepted the proofs with caveats, and every requested correction was made, with the replaced wording kept on record. This manuscript itself was then reviewed the same way (established with caveats; the reviewer's own evaluator, written from Definition~\ref{def:reader} alone, reproduced $A(5,4)=1/168$ and $A(6,4)=3/440$), and its corrections are applied. \textbf{No human mathematician has checked this manuscript.} Formal verification is partial. In Lean~4 with Mathlib, the case split of Theorem~\ref{thm:lower}, Lemma~\ref{lem:facts}(iii) and the validity of $w^*$ are machine-checked over $\mathbb{Q}$ for all $2\le K<n$, \emph{given} Lemma~\ref{lem:runs}; the run formula (Lemmas~\ref{lem:noinfo} and~\ref{lem:runs}) and the upper bound are not formalised. Separately, the algebraic identities of Section~\ref{sec:upper} (Lemma~\ref{lem:algebra}) are checked in cleared-denominator integer form in core Lean.
 \item This manuscript restates the proofs in one place. Lemma~\ref{lem:R2} at $K=2$ (the base case via $U$) and the lower half of Proposition~\ref{prop:prefix} are presented here in a form not separately reviewed before.
+\item Corollary~\ref{cor:nonadaptive} and the $4/13$ comparison were suggested by an AI assistant (ChatGPT, OpenAI) that read a draft of this manuscript. It also reproduced the lower bounds on 94 read sets by direct evaluation, without the run formula. We verified the corollary independently: the proof above, and an exact check for $n\le6$ against a direct evaluator of Definition~\ref{def:reader} (every read set, inputs on a grid).
 \item Novelty is unconfirmed. Full texts read: \cite{HdL,KNU24,KNUcont,NovakWozLetter} and the MST-with-uncertainty paper of Erlebach et al. Not obtained or not read (cited only through the sources above): \cite{Feder,KhannaTan,Kahan,Novak95,Novak95b,GalMicchelli,Bakhvalov,TraubWoz,ErlebachHoffmannSurvey}, and the Traub--Wasilkowski--Wo\'zniakowski survey.
 \item Points a referee should attack first: Lemma~\ref{lem:runs} (reduction to independent runs, including boundary thresholds and degenerate runs); Step 2 of Lemma~\ref{lem:noinfo} (supremum attained over open threshold intervals); the composition and the $v=1$ edge case in Lemmas~\ref{lem:R1} and~\ref{lem:R2}; exhaustiveness of the case split in Theorem~\ref{thm:lower}; and the modelling choices in Remark~\ref{rem:scope}.
 \end{itemize}
