@@ -40,3 +40,38 @@ pairwise symmetric differences, but with no further structure.
 - A cross-domain invariant would be a **sign or ordering of that excess that holds in all three domains and is
   not predicted by the null**. The gate: compute the null first. If it already predicts the observed connectivity
   within noise, stop: everything is tie geometry.
+
+## Verdict 2026-12-18: rev 3 PARKED
+
+**The test that decided it.** Name one outcome of rev 3 that would bear on the question as the repo records it
+(BRIDGE_SOURCES: *whether radically different problems share a mathematical structure that determines the most
+efficient way to reason*). I could not.
+- "The connectivity excess over a tie-geometry null has the same sign in three domains" is one statistic computed
+  three times. It is not a structure the problems share.
+- The null itself ("same distribution of pairwise symmetric differences") is a constrained-sampling problem with
+  its own risk of being wrong.
+
+F017 (an identity), F019 rev 2 (a known mechanism; its D2 sign was forced) and this rev 3 are the same kind of
+design: statistics of Opt within one random-weight instance. Each time, the instance generator explained the result.
+That line is closed for the conjecture. The exploratory connectivity count stays on file as a measured fact.
+
+## Candidate for the next Vagalinski design: the value of adaptivity as a cross-domain structure (not registered)
+
+F010 now has an exact **adaptivity gap**: A/N → 9/13 (Corollary 2.8 of the manuscript), with an explicit mechanism,
+*certification by order* (reading a₂ certifies a₁ to within a₂/8).
+- **Question.** In a radically different "acquire information, then decide" problem, is the minimax gain of adaptive
+  over fixed acquisition set by the same kind of mechanism: implication between observations, where one observation
+  certifies another? Is the gap predicted by an implication or certification structure that can be computed without
+  solving the problem?
+- **Excluded by construction.** An exact cost-preserving reduction from F010 would force the answer. The content
+  must be a predictor that is computed from the problem's *observation-implication structure alone* and that
+  forecasts the exact gap in a domain where nobody imposed it.
+- **Domain constraint (found 2026-12-18).** F015/F017 test trees minimise the expected test price to certainty, not
+  the worst-case decision error under a read budget. So they are not the same objective, and a budgeted variant
+  would have to be built. Before any design, read the **adaptivity-gap** literature: stochastic knapsack
+  (Dean–Goemans–Vondrák), stochastic probing (Gupta–Nagarajan–Singla), and adaption in information-based
+  complexity (already partly read for F010). All of it is UNVERIFIED from memory and must be read in full. The
+  concept is established. What would be new is a *structural predictor of the gap that transfers across domains*.
+- **Gate before registering.** Write the predictor down. Compute it and the exact gap on F010 (where both are known)
+  and on one other domain with an exact solver. Continue only if the predictor is fixed before the second domain is
+  solved.
