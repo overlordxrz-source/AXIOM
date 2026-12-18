@@ -164,3 +164,10 @@ skips.
   - shortest paths with edge-weight probes, where certification means a probed lower bound rules out a route.
   Either may still make P automatic. The by-construction test (write the general argument for why P would hold
   automatically, and look for where it breaks) comes **before** any forecast.
+
+### WITHDRAWN (2026-12-18): predictor P, both forms
+P as a universal account is falsified by the multiplexer (decided in the F020 preregistration before computing).
+The narrower P_impl ("without irrelevance, certification skips explain the gap") is falsified by F020 R2: 40 BY
+instances at n=4, K=2, one checked with separate code. See [F020 reading](../../../results/F020/READING.md). The
+surviving content is the F020 decomposition itself (predictability, irrelevance, and an order-switching remainder),
+not a predictor.
