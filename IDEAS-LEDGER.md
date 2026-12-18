@@ -44,7 +44,7 @@ Tests:
 - (c) After (a): from g = 4 and 8 alone, predict the g = 16 and 32 thresholds and values. Untested.
 - (d) Needs a second domain with an independent continuum limit. Untested.
 
-Outcome: untested (F022 running).
+Outcome: reading (a) **passed its first test on F010, not reviewed** ([F022 reading](results/F022/READING.md)): the discrete optimum's cutoff converges to the continuum value (full grid: ⌊c·g⌋/g exactly in 10/10 cells). Not yet a result. It validates the zoom procedure for reading (d), which needs a second domain. Readings (b), (c), (d) untested.
 
 ### My own answers to the same questions (asked to try both versions)
 1. What survived refinement in F021 was the "enough is known, move on" cutoff, not the mechanism shares.

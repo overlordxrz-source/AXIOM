@@ -1,5 +1,25 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~21:30 GMT (latest): owner's idea I-1 (zoom); F022 passed, not reviewed
+
+* **Owner answered the four stripped questions** ([IDEAS-LEDGER I-1](IDEAS-LEDGER.md), verbatim):
+  * "zoom fine into a circle … looks like a stretched parabola";
+  * "explore areas at the zoom level in correlation to their distance … simulate a fake one … see how well it
+    matches";
+  * Q3 is "how HRLR works"; Q4 is related to Q1.
+  * Four readings are recorded: (a) scaling limit; (b) structure function; (c) analysis by synthesis; (d)
+    universality (mine).
+* **F022 ([prereg](research/preregistrations/F022.md) stamped 21:09:13 GMT, [reading](results/F022/READING.md)),
+  5/6, Brier .226, NOT reviewed.**
+  * The discretised F010 cutoff converges to the continuum threshold c = 8y/(1+8y): 3/13 for (4,2), 1/5 for (3,2).
+  * On the full t grid θ(g) = ⌊c·g⌋/g exactly in all 10 cells (post hoc).
+  * This validates a zoom procedure. It is not universality.
+* **Next (Vagalinski):** reading (d). Pick a second refinable domain whose continuum limit nobody has computed. Track
+  its cutoff and convergence rule under refinement, and compare with F010's: is there a shared rate, or a shared
+  rounding law? Exclude domains that reduce to F010. Get a review of F022 with that step.
+* HRLR's second domain is still the owner's choice (symmetric SAT recommended). The owner says Q3's answer is "how
+  HRLR works": link the zoom idea to HRLR's cross-scale relations when designing.
+
 ## Resume here · 2026-12-18 ~19:15 GMT (latest): F021 done; Vagalinski needs the owner; HRLR gate written
 
 * **F021 ([prereg](research/preregistrations/F021.md) stamped 18:40:00 GMT, [reading](results/F021/READING.md)),
