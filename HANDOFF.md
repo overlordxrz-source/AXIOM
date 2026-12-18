@@ -3,16 +3,15 @@
 ## Resume here · 2026-12-18 ~18:00 GMT (latest): F020, three sources of adaptive advantage; predictor P withdrawn
 
 * **F020 ([prereg](research/preregistrations/F020.md) stamped 17:49:13 GMT, [reading](results/F020/READING.md)),
-  6/8 forecasts true, Brier .119. Independent review RUNNING** (writes research/reviews/REVIEW_F020.md).
+  6/8 forecasts true, Brier .119. Reviewed: established with caveats; corrections applied** ([review](research/reviews/REVIEW_F020.md)).
   * Request (owner's agent): distinguish *predictable*, *irrelevant*, and *changes the optimal strategy*, using the
     three-bit conditional-selection problem as a control. We read that problem as the multiplexer, and said so.
   * **Predictability and irrelevance are distinct.** There are pure instances of each (n=3: 48 and 504; n=4:
     672 and 2,394). Their union, "the target no longer needs coordinate k given the history", is the factoring
     condition **by definition**.
   * **Strategy switching is a separate residual.** It is the gap that no fixed-priority reader with skips
-    recovers: 0 at n=3 (two-bit sub-problems are symmetric, so the three-bit control cannot show it), and 9.3% of
-    the total gap at n=4, K=2, Bayes. One example was checked with separate code: the read order changes with no
-    skip.
+    recovers: 0 at n=3 (two-bit sub-problems are symmetric, so the three-bit control cannot show it), and **2–3% of the gap at n=4 after review** (9.3% was
+    mostly an artefact of forced skipping). Genuine witness: mask 30390, f 245, K=2 (the original example was withdrawn).
   * Correction on the record: prereg trap 1 ("WC remainder automatically 0") holds only node by node; at n=4 a
     single list fails.
 * **Vagalinski predictor P: WITHDRAWN in both forms** (multiplexer; P_impl falsified by 40 instances), recorded in
