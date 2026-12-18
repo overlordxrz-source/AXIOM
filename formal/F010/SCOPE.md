@@ -16,7 +16,7 @@ Check: `cd formal/F010/lean && lake env lean F010/LowerBound.lean` (exit 0; outp
 * Negative controls (results/F010_lean/T1_neg*.out): claiming the tight run costs 1.01·F, a wrong F(6,4)=3/441, and a stronger U(m) ≥ 1/7 each fail (exit 1).
 * **Boundary (not formalised):** Lemma 3.3 itself (that the regret of a read set equals the maximum run cost) and Lemma 3.4, i.e. tier T2, and the whole upper bound (T3). So the Lean result is: *given the run formula*, A(n,K) ≥ F(n,K) for all 2 ≤ K < n.
 
-**Tiers (T1 done; the rest remain)**
+**Tiers (T1 done; T2 and T3 PARKED 2026-12-18: the owner set F010 as secondary, and T2 alone is estimated at 1–2 weeks. Do T0′ only if a slot is idle.)**
 |tier|content|needs|honest effort|
 |---|---|---|---|
 |T0′|rational statements from the integer forms (field_simp / div_le_div_iff)|Mathlib|hours|

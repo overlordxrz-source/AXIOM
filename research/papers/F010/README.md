@@ -28,3 +28,5 @@ Suggested by an AI assistant (ChatGPT) that read the draft, and verified here. W
 Exact check: [experiments/f010_nonadaptive_check.py](../../../experiments/f010_nonadaptive_check.py), [results/F010_nonadaptive](../../../results/F010_nonadaptive/) (176 + 2,223 checks, 0 failures). It compares against the manuscript reviewer's direct evaluator of Definition 2.2, which does not use the run formula; for n ≤ 6 that covers every read set, with inputs on a grid. A wrong-formula negative control fails, as it should.
 
 Scope: the grid check shows that the worst case is reached and that no grid input exceeds it. The upper side over *all* inputs rests on Lemma 3.3. **Not yet independently reviewed.**
+
+**Numbering note (2026-12-18).** Inserting Corollary 2.8 shifted the theorem counter. Remark [Scope] is now **2.9**; references to "Remark 2.8" in REVIEW_F010_PAPER, in this README's withdrawn-wording list and in HANDOFF mean Remark 2.9 of the current PDF. The review file is not edited. Appendix C now says "reports" for ChatGPT's 94-read-set reproduction, which we have not seen, and says the corollary is not yet separately reviewed.
