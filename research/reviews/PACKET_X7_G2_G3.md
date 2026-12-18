@@ -40,3 +40,5 @@
 told unique" is forced, so 32 of the 36 agreements are by construction, and the G3 reading is corrected (commit
 6509fa8). Check the correction, and check whether the remaining 4 "multiple" agreements are also forced (they should
 not be).
+
+**After review (2026-12-18):** Claim 3 is not established as argued. Its conclusion for f ≥ .04 is established by the reviewer's own classification computation (identical solution sets, 0/90 non-O fits); see REVIEW_X7_G2_G3 and the G3 reading.

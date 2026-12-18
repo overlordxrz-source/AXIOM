@@ -18,7 +18,7 @@ tables, possibly of other groups, fit the givens, so no tool can complete "a gro
 ## (b) Repair (sample-and-complete), O at 40% givens
 |wrong|recovered|wrong accepted|failed|median samples|
 |---|---|---|---|---|
-|10%|10/10|0|0|121|
+|10%|10/10|0|0|107.5 (corrected from 121, review correction 6)|
 |20%|0/10|0|**10/10**|1,500 (budget)|
 
 ## Forecasts, scored as worded
@@ -30,11 +30,11 @@ tables, possibly of other groups, fit the givens, so no tool can complete "a gro
 |S4 f=.05 unique ≥ 5/10|.35|4/10|no|
 |S5 f=.04 timeout ≥ 5/10|.60|10/10|yes|
 |S6 at .075, #unique − #deduction-complete ≥ 2|.55|10 − 8 = 2|yes (at the bar)|
-|R1 10% wrong recovered ≥ 18/20|.90|10/10 (see deviation 1)|yes, on the proportion|
+|R1 10% wrong recovered ≥ 18/20|.90|10/10 (see deviation 1)|~~yes, on the proportion~~ **not scorable as worded** (review correction 6)|
 |R2 20% wrong recovered ≥ 10/20|.10|0/10|no (as expected)|
 |R3 no accepted wrong table|.93|0|yes|
 
-Brier .077. 7 of 9 statements true.
+~~Brier .077. 7 of 9 statements true.~~ Brier .085 without R1 (6 of 8 true); .077 with R1 counted on the proportion.
 
 ## Deviations and disclosures
 1. **Repair draws: the protocol says 20 per wrong level, but the code ran 10** (the shared `draws` variable). R1
@@ -59,3 +59,15 @@ Brier .077. 7 of 9 statements true.
   within 1,500 samples), because clean subsets become too rare. That is a candidate X7 target, but only after a
   stronger repair baseline (z3 with soft givens, MaxSMT) has been tried.
 * See [X7 G3](../g3/READING.md) for the told ceiling on the same givens.
+
+## After independent review (2026-12-18, [REVIEW_X7_G2_G3](../../../research/reviews/REVIEW_X7_G2_G3.md)): established with caveats
+- **Undisclosed design detail (correction 5):** the 240 s timeout is a **shared budget across both z3 solves**
+  (find a table, then block it and solve again), not 240 s each. The contention concern was tested: z3 run
+  completely alone still times out on .04 instances (2/2). So the timeouts come from the budget, not the load.
+- **Terminology (correction 3):** ".06–.075" is z3's *decision* threshold. The actual uniqueness rates equal G3's
+  told rates (see the G3 reading's review section), and the reviewer's classification solver decides every
+  instance in ≤ 1.3 s.
+- **Repair at 20% (correction 8):** P(a 43-cell sample is clean) = 0.8^43 ≈ 2.2e-5, so 0/10 is what sample size
+  alone predicts. **It is no evidence that the problem is hard.** Run MaxSMT before calling it a target.
+- Optional hardening (correction 9) is not applied yet: `solve()` should classify the second solve only as sat,
+  unsat or timeout/error.
