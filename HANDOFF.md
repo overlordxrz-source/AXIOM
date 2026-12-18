@@ -1,5 +1,23 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~04:30 GMT (latest): owner's steer, "F010 secondary; north stars Vagalinski + HRLR"
+
+* **F010 Corollary 2.8 (value of adaptivity), added:**
+  * Claim: N(n,K) = 2^{-K}U(n−K) for nonadaptive readers, attained only by the read set {1..K}. A/N > 9/13 always and tends to 9/13, so adaptivity cuts regret by less than 4/13; the prefix reader alone gets 1/4 of it, and adaptivity beyond it adds 3/52.
+  * Suggested by ChatGPT, which read the draft. Its own 94-set check is "reported" only; we haven't seen it.
+  * Verified by proof and by an exact check against the reviewer's direct evaluator: 176 + 2,223 checks, 0 failures (results/F010_nonadaptive).
+  * **Not yet separately reviewed:** queue a short review after G2's.
+  * The PDF is recompiled. Numbering shifted: Remark [Scope] is now 2.9.
+  * Lean T2/T3 are **parked**.
+  * Related work to read before submission: the adaptivity-gap literature (F010_NOVELTY, seventh pass).
+* **Vagalinski:**
+  * F019 rev 3 is **parked**. No outcome of it would bear on the conjecture; it is the third within-instance Opt-statistics design, and each one was explained by the instance generator.
+  * Next candidate ([F019_REV3_DESIGN](research/foundations/H1/F019_REV3_DESIGN.md), bottom): **a structural predictor of the adaptivity gap that transfers across domains** (certification by implication, as in F010).
+  * Prior art read (2504.15547): adaptivity gaps are a stochastic theory organised by objective class. It has no worst-case, order-constrained or implication-based predictors.
+  * Gate before registering: fix the predictor on F010, then forecast the exact gap in a second domain with an exact solver.
+* **HRLR next (advisor):** after G2, measure the **"told" ceiling**: on the same givens, z3 plus the constraint that the table is isomorphic to O. Then any learned component (for example a rotation prior proposing the group or embedding, checked by z3) is scored at equal compute as (learned − untold)/(told − untold).
+* **X7 G2 is still running** (results/X7/g2). Keep concurrent jobs light: z3's timeout is wall-clock. List concurrent activity in the reading.
+
 ## Resume here · 2026-12-18 ~03:45 GMT: F010 corrected + compiled + Lean T1; F019 reviewed; X7 G2 running
 
 Owner said yes (2026-12-18) to the Mathlib and LaTeX downloads; both are done. Sharing the manuscript with a human reviewer is **still the owner's call**, and nothing has left the machine.
