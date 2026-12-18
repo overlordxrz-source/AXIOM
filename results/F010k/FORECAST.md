@@ -36,3 +36,13 @@ Brier (.0009 + .0009 + .0225 + .16 + .36 + .25)/6 = .132.
 * P1 (.80) OW(w*, K) = F(n,K) for every 2 ≤ K < n ≤ 16, with w* the explicit world above. If true, A(n,K) = F(n,K) on that range, given the reviewed U(m,0) value and Claim 2 of F010j.
 * P2 (.95, negative control) scaling w* by 1 ± 1/100, or moving its last tied coordinate up to 1, lowers OW below F at every pair tested.
 * Stop rule: any pair where OW(w*) < F stays open (F remains an upper bound); no closed form is claimed beyond the pairs verified.
+
+## F010k-2 scoring
+* P1 (.80) hit: OW(w*) = F at all 105 pairs 2 ≤ K < n ≤ 16. **Correction (same day, advisor):** the forecast's clause "A(n,K) = F(n,K) on that range" was overclaimed for n = 15, 16, because the D table stopped at n = 14; the upper side there is covered by the induction proof in the note, or by the check below.
+* P2 (.95) **miss**: scaling w* by 1 ± 1/100 lowered OW below F at 55/55 pairs, but moving the last tied price to 1 left OW = F at 45/45 (never above F). No rescue claimed.
+Brier (.04 + .9025)/2 = .471.
+
+## F010k-3 forecast (checks before the note; before running)
+* Q1 (.97) D(n,K) = F(n,K) for n = 15, 16 (all 2 ≤ K < n).
+* Q2 (.90) The F010i vertex evaluator `lb1`, which does not use the run formula, gives exactly F on w* at (6,4), (7,4), (7,5), (8,6), with t on the targeted set {w_i + q(w_j − w_i): q = k/120}.
+* Q3 (.97) Finer-grid check of F010j Claim 2, replacing the interrupted reader_den21 run (committed empty, interrupted at the account switch): the read-a₂-first reader's exact leaf regret, maximised over all sorted worlds on the 1/21 and 1/42 grids, is ≤ 1/168, and equals 1/168 on both (the witness lies on both grids). Positive control: the published reader reaches exactly 1/160 on the 1/10 and 1/20 grids. A value above 1/168 refutes Claim 2.
