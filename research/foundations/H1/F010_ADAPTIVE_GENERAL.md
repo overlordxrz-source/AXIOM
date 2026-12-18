@@ -1,4 +1,4 @@
-# F010 · Adaptive reader: A(n,K) ≤ F(n,K), 1/F = 1/B + 8·J_{K−3}, for every 2 ≤ K < n; equality for K = n − 1 (n ≥ 3) and for all n ≤ 16 ([reviewed with caveats](../../reviews/REVIEW_F010_GENERAL.md)); equality for all n in an [addendum](F010_ADAPTIVE_LOWER.md), not yet reviewed
+# F010 · The optimal adaptive reader: A(n,K) = F(n,K), 1/F = 1/B + 8·J_{K−3}, for every 2 ≤ K < n ([upper bound](../../reviews/REVIEW_F010_GENERAL.md) and [lower bound](../../reviews/REVIEW_F010_LOWER.md) each reviewed with caveats)
 
 Model: [F010_ADAPTIVE_K23](F010_ADAPTIVE_K23.md). Sorted prices 0 ≤ a₁ ≤ … ≤ aₙ ≤ 1, weights λᵢ = 2^(−i−1). A deterministic reader reads K prices one at a time, each index chosen from the values already read. After a challenge t, the decoder picks a slot j and pays Σ_{i≤j} λᵢ(aᵢ − t)⁺ + Σ_{i>j} λᵢ(t − aᵢ)⁺. A(n,K) is the least worst-case regret. B(n,K) = 2^(−(K+1))(1 − x)/(4 − 3x), x = 2^(−(n−K)), is the published reader's regret. It is optimal for K = 2, 3 ([reviewed](../../reviews/REVIEW_F010_K23.md)) and not optimal at (5,4) ([F010j](F010_ADAPTIVE_K4.md)). Forecasts and scoring: [F010k](../../../results/F010k/FORECAST.md).
 
@@ -14,9 +14,9 @@ F = B at K = 2, 3, and F < B from K = 4.
 * **Theorem 1 (upper bound, every 2 ≤ K < n).** A(n,K) ≤ F(n,K), achieved by the *parity reader* below at every K [corrected after review: "attained"; and the induction now starts at K = 2 so that the parity reader, not the published one, carries the bound at K = 3].
 * **Theorem 2 (K = n − 1, every n ≥ 3)** [corrected after review: "every n ≥ 2"; n = 2 is K = 1, outside Theorem 1, and J_{−2} is undefined; A(2,1) = U(2,1) = 1/16 holds separately, by reading a₁]. A(n, n−1) = F(n, n−1) = 3/(8(2^(n+1) − 1)) for odd n and 3/(8(2^(n+1) − 2)) for even n: 1/40, 1/80, 1/168, 1/336, 1/680, …
 * **Computation 3 (exact rationals).** A(n,K) = F(n,K) for every 2 ≤ K < n ≤ 16 (105 pairs). The lower bound comes from one explicit world per pair, evaluated exactly; the upper bound is Theorem 1.
-* **Conjecture 4.** A(n,K) = F(n,K) for all 2 ≤ K < n. The open half is A(n,K) ≥ F(n,K) for n > 16, K ≤ n − 2; OW(w*) ≥ F is one sufficient route [corrected after review: the two were conflated]. A proof by that route for every n is in the [addendum](F010_ADAPTIVE_LOWER.md), not yet reviewed.
+* **Theorem 4 (formerly Conjecture 4; proved in the [addendum](F010_ADAPTIVE_LOWER.md), [reviewed with caveats](../../reviews/REVIEW_F010_LOWER.md)).** A(n,K) = F(n,K) for all 2 ≤ K < n, via OW(w*) ≥ F for every n. Computation 3 is now corroboration (and the reviewers' independent evaluators extend it to all 105 pairs with 17 ≤ n ≤ 22).
 
-So the published reader is optimal exactly for K ≤ 3. Above that, the optimal regret improves by at least 8·J_{K−3} in 1/A, independent of n, and by exactly that much wherever the lower bound is known. The ratio F/B = (24 − 18x)/(26 − 20x) + O(2^(−K)) tends to 12/13 as K and n − K grow, so the gain over the published reader is at most about 1/13 [corrected after review].
+So the published reader is optimal exactly for K ≤ 3. Above that, the optimal regret improves by exactly 8·J_{K−3} in 1/A, independent of n [updated after Theorem 4; before, "at least … and by exactly that much wherever the lower bound is known"]. The ratio F/B = (24 − 18x)/(26 − 20x) + O(2^(−K)) tends to 12/13 as K and n − K grow, so the gain over the published reader is at most about 1/13 [corrected after review].
 
 ## The parity reader
 * **K odd:** read a₁. Then run the (n − 1, K − 1) reader on a₂,…,aₙ rescaled to [a₁, 1].
@@ -47,7 +47,7 @@ At K = 2 this is the published reader (c = v₀); at K = 3 it differs from it on
 * **Finer-grid check of F010j's reader** (replaces reader_den21.jsonl, which was committed empty when the run was interrupted at the account switch): the exact leaf regret of the read-a₂-first reader, maximised over every sorted world on the 1/21 grid (65,780 worlds) and the 1/42 grid (1,533,939), is exactly 1/168 and never above. Positive control: the published reader reaches exactly 1/160 on the 1/10 and 1/20 grids. This search uses the run formula; it is a falsification attempt on Claim 2, not a proof.
 
 ## What it means, and what it does not
-* Within F010's model (normal form, deterministic readers, worst-case regret), the value of adaptive reading is now known in closed form for every budget, up to the open lower half of Conjecture 4 beyond n = 16.
+* Within F010's model (normal form, deterministic readers, worst-case regret), the value of adaptive reading is now known in closed form for every budget and every n [updated after Theorem 4; before, "up to the open lower half of Conjecture 4 beyond n = 16"].
 * **Mechanism.** In ordered data, one read value bounds others ("certifies" means only this): a small a₂ bounds a₁. The optimal reader spends its first read where certification pays, and the pattern alternates with the budget's parity. This is a priced, exact instance of "what is worth reading depends on what was just read".
 * **Not shown:** randomised readers; average-case regret; other weight sequences (all results use λᵢ = 2^(−i−1)); and the novelty of any of this ([ledger](F010_NOVELTY.md): novelty unconfirmed; A000975 is a new search key).
 
@@ -56,3 +56,4 @@ At K = 2 this is the published reader (c = v₀); at K = 3 it differs from it on
 * "Theorem 2 (K = n − 1, every n ≥ 2)"; "attained by the parity reader"; "Base K = 2, 3: A ≤ B = F (published reader)"; "At K = 2 and 3 this is the published reader".
 * "the optimal regret improves by a constant 8·J_{K−3} in 1/A"; "The relative gain F/B … approaches 12/13".
 * "Only the lower half is open: OW(w*) ≥ F for n > 16"; "It is ≤ the F010j recursion everywhere"; "The fast run formula agrees with F010i's vertex evaluator on 60 random worlds".
+* After the addendum's review (2026-12-18): title "Adaptive reader: A(n,K) ≤ F(n,K), … equality for all n in an addendum, not yet reviewed"; "**Conjecture 4.** … A proof by that route for every n is in the addendum, not yet reviewed."

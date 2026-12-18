@@ -56,3 +56,4 @@ Brier (.0009 + .81 + .0009)/3 = .271.
 ## Corrections after review (2026-12-18)
 * M5's registered scope was 4 ≤ K ≤ n − 2, n ≤ 9: 10/10 pairs exact (the 20/20 quoted above also counts K = 2, 3).
 * Brier for F010k with M4 excluded (seen in a smoke run first): (.0009 + .0009 + .0225 + .36 + .25)/5 = .127, beside .132 with M4.
+* Annotation (REVIEW_F010_LOWER, no rescoring): P2's "last tie to 1" arm could never have succeeded. Raising a_n only raises run costs, and OW ≤ A ≤ F caps it. P2 stays scored as a miss, as registered.
