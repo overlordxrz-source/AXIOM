@@ -1,5 +1,21 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~22:00 GMT (latest): F023 shortest paths; review of F022+F023 RUNNING
+
+* **[F023 reading](results/F023/READING.md), not reviewed.**
+  * The registered 3 × 3 lattice model was flawed (no adaptive gain). Two amendments were stamped (21:19:53,
+    21:21:18).
+  * **Independent edge weights with worst-case regret give zero adaptive gain:** 3 graphs, K = 2 and 3, every g.
+    This is probably known (static robustness under rectangular uncertainty; unchecked).
+  * A gain appears with a fixed total weight (bridge graph: A/N .667, .833, exploratory .846 at g = 16), but not with
+    order along routes.
+  * **Live lead for Vagalinski:** which couplings between observations create adaptive value. F010 order: yes.
+    Route order: no. Conservation: yes. Next, find one principle that predicts these three, then forecast a fourth
+    before computing it.
+* **Review of F022 and F023 RUNNING** (research/reviews/REVIEW_F022_F023.md; packet PACKET_F022_F023.md). When it
+  returns: commit it, apply corrections, update IDEAS-LEDGER I-1.
+* HRLR's second domain is still the owner's choice.
+
 ## Resume here · 2026-12-18 ~21:30 GMT (latest): owner's idea I-1 (zoom); F022 passed, not reviewed
 
 * **Owner answered the four stripped questions** ([IDEAS-LEDGER I-1](IDEAS-LEDGER.md), verbatim):
