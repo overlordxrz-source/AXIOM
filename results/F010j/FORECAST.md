@@ -8,3 +8,9 @@ Plan: read out the grid-optimal policy at G = 10 (first index; then index as a f
 * J2 (.35) A continuous reader built from the G = 10 policy has estimated regret < 1/160 (searched sup).
 * J3 (.50) If J2 holds, a reader whose estimated regret ≤ 1/168 · 1.02 exists among those tried (i.e. near the one-world bound).
 * Stop rule: if no reader built in this session estimates below 1/160, record the bracket as open and do not claim either direction.
+
+## Scoring (2026-12-18)
+* J1 (.70) hit: the grid-optimal first read is a₂ (G = 5 and G = 10).
+* J2 (.35) hit: the read-a₂-first reader has regret ≤ 1/168 < 1/160, by proof ([note](../../research/foundations/H1/F010_ADAPTIVE_K4.md)), and its search estimate is 1/168.
+* J3 (.50) hit: it equals the one-world lower bound 1/168, so A(5,4) = 1/168.
+Brier (.09 + .4225 + .25)/3 = .254. Not yet reviewed.
