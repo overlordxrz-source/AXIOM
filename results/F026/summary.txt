@@ -1,0 +1,5 @@
+('F010', 'full', 4) | b* = 9 | b=1: gap 1.00 gain 0.222 A=M 1.00; b=2: gap 1.00 gain 0.222 A=M 1.00; b=3: gap 0.90 gain 0.095 A=M 1.00; b=5: gap 0.50 gain 0.031 A=M 0.17; b=9: gap 0.20 gain 0.011 A=M 0.80
+('F010', 'full', 5) | b* = 5 | b=1: gap 1.00 gain 0.300 A=M 1.00; b=2: gap 1.00 gain 0.300 A=M 1.00; b=3: gap 1.00 gain 0.191 A=M 1.00; b=5: gap 0.00 gain 0.000 A=M -; b=9: gap 0.00 gain 0.000 A=M 0.00
+('F010', 'mid', 4) | b* = 9 | b=1: gap 1.00 gain 0.444 A=M 1.00; b=2: gap 1.00 gain 0.222 A=M 1.00; b=3: gap 0.95 gain 0.148 A=M 0.55; b=5: gap 0.50 gain 0.031 A=M 0.17; b=9: gap 0.20 gain 0.022 A=M 0.60
+('SP', 'CAP', '') | b* = 5 | b=1: gap 1.00 gain 0.375 A=M 1.00; b=2: gap 1.00 gain 0.250 A=M 1.00; b=3: gap 1.00 gain 0.375 A=M 1.00; b=5: gap 0.00 gain 0.000 A=M -; b=9: gap 0.00 gain 0.000 A=M -
+('SP', 'SUM', '') | b* = 2 | b=1: gap 1.00 gain 0.167 A=M 0.00; b=2: gap 0.00 gain 0.000 A=M 0.00; b=3: gap 0.45 gain 0.056 A=M 0.54; b=5: gap 0.70 gain 0.091 A=M 0.00; b=9: gap 0.40 gain 0.029 A=M 0.00

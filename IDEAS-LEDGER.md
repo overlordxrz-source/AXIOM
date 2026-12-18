@@ -57,3 +57,11 @@ Outcome: reading (a) **passed its first test on F010, not reviewed** ([F022 read
 A saddle (one hardest input beats every fixed plan) explains all observed zero-gain cases. Breaking it is necessary
 but not sufficient: the blind test was 2 of 4 (PAIR missed). See [F024 reading](results/F024/READING.md). Outcome for
 I-1 overall: **opened a direction** (zoom procedure, coupling question). No cross-domain invariant yet.
+
+### I-1 readings (b) + (c) tested (2026-12-19; not reviewed): F025 (full-shuffle fake) and F026 (local-shuffle sweep)
+- **(c) the fake as null model.** It removed a candidate: "A = M" in F010 is mostly carried by its observation
+  geometry (F025).
+- **(b) + (c) local shuffles.** These locate where the gain lives. In F010 and CAP it lives in coarse structure
+  (fine shuffles change nothing); in SUM it is fragile. A shared carrying scale across domains is closed (W6 missed).
+- **New post hoc hypothesis H-robust** (A = M goes with robustness to fine scrambling) awaits a blind test.
+- Outcome: **opened a direction**; nothing established.
