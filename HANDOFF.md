@@ -1,5 +1,31 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~05:00 GMT (latest): X7 G2 + G3 scored, in review
+
+* **X7 G2 ([reading](results/X7/g2/READING.md)), 7/9 true, Brier .077.**
+  * z3 decides group-uniqueness of the O completion at f ≈ .06–.075; deduction at about .075–.10; z3 is undecided
+    below .05 (240 s limit).
+  * Sample-and-complete repair recovers 10% wrong entries (10/10) and fails at 20% (0/10). That is a candidate
+    target, but a MaxSMT repair baseline comes first.
+  * Deviations disclosed: repair used 10 draws, not 20; x7_smt.py was appended mid-run (solve() byte-identical).
+* **X7 G3 ([reading](results/X7/g3/READING.md)), the told ceiling: an exact count of labellings under "isomorphic to O".**
+  2/5 true, Brier .331 (overconfident).
+  * The told threshold is about .04–.05 (10/20 and 16/20 unique on a fresh seed).
+  * **Self-corrected before review:** the claim "told = untold wherever z3 decided (36/36)" is forced by logic for
+    32 of the 36. Only 4 instances (untold multiple → told multiple) carry content.
+  * Whether "which group" gives *information* or only *speed* is **open on the timeout instances**. Next: decide
+    them without a time limit.
+  * Deviation: the told_table helper stalled; it was fixed, and the deterministic rerun matches the aborted run's
+    records (kept in g3_aborted_v1).
+* **Review of G2 + G3 RUNNING** (writes research/reviews/REVIEW_X7_G2_G3.md; packet research/reviews/PACKET_X7_G2_G3.md).
+  When it returns: commit it, apply its corrections, then queue the short review of F010 Corollary 2.8.
+* **HRLR next, after the review:**
+  1. Decide the G2 timeout instances with no time limit, one at a time, as a detached job. That settles
+     information versus compute.
+  2. If information: design the learned gate on the band f ≈ .04–.06, scored as (learned − untold)/(told − untold).
+     If compute only: score it in time-to-correct-answer.
+  3. MaxSMT repair at 20% wrong.
+
 ## Resume here · 2026-12-18 ~04:30 GMT (latest): owner's steer, "F010 secondary; north stars Vagalinski + HRLR"
 
 * **F010 Corollary 2.8 (value of adaptivity), added:**
