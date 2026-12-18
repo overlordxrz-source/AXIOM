@@ -1,0 +1,358 @@
+% Draft manuscript, 2026-12-18. Not submitted, not posted. Status: see Appendix C.
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\pos}[1]{(#1)^{+}}
+\newcommand{\Simp}{\Delta_n}
+\newcommand{\reg}{\operatorname{reg}}
+
+\title[Adaptive reading of sorted weighted data]{What $K$ adaptive reads of sorted data are worth:\\ an exact minimax value for weighted threshold insertion}
+\author{DRAFT --- author list to be settled by the project owner}
+\date{18 December 2026 (draft)}
+
+\begin{document}
+
+\begin{abstract}
+Let $0\le a_1\le\dots\le a_n\le 1$ be unknown, with position weights $\lambda_i=2^{-(i+1)}$. A deterministic reader learns $K$ of the values exactly, choosing each index from the values already seen. Then a threshold $t\in[0,1]$ is revealed and the reader must insert $t$ into the sorted list, paying the weighted misplacement $\sum_{i\le j}\lambda_i(a_i-t)^+ + \sum_{i>j}\lambda_i(t-a_i)^+$ for the chosen slot $j$. We determine the minimax value $A(n,K)$ exactly for every $2\le K<n$:
+\[
+\frac{1}{A(n,K)} \;=\; \frac{2^{K+1}(4-3x)}{1-x} \;+\; 8\,J_{K-3}, \qquad x=2^{-(n-K)},
+\]
+where $J_k=\lfloor 2^{k+1}/3\rfloor$ ($J_{-1}=0$) is the sequence $0,1,2,5,10,21,\dots$ (OEIS A000975). The first term is the exact value of the natural reader that reads the cheapest prices first. That reader is optimal exactly when $K\le 3$. From $K=4$ on, an optimal reader reads $a_2$ before $a_1$ at even budgets, because a small $a_2$ already pins $a_1$ down, and the gain is a constant, independent of $n$, in $1/A$. The relative gain never exceeds $1/12$ in $1/A$, and this bound is approached as $K$ and $n-K$ grow. The upper bound comes from an explicit recursive reader. The lower bound comes from one explicit input on which every set of $K$ reads leaves an unread stretch costing at least $A(n,K)$. Both rest on an exact formula for the regret of a fixed set of known values.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The problem}
+A list of $n$ items is sorted by unknown prices $a_1\le\dots\le a_n$ in $[0,1]$. Item $i$ carries the weight $\lambda_i=2^{-(i+1)}$, so early items matter more. Later a query price $t$ arrives, and we must say where $t$ belongs: choose a slot $j\in\{0,\dots,n\}$, meaning "$t$ goes after item $j$". Each item placed on the wrong side of $t$ is charged its weight times its distance from $t$. With full information the cost is zero. With no information the best worst-case cost is a known constant $U(n)$ (Lemma~\ref{lem:noinfo}). Here we may first look at $K$ prices, one at a time, and choose each next index from what we have seen. How much is that worth, and which prices should we read?
+
+\subsection{Main result}
+Theorem~\ref{thm:main} gives the exact minimax value $A(n,K)$ for every $2\le K<n$, with an explicit optimal reader and an explicit worst-case input. Three features may be of interest.
+\begin{enumerate}
+\item \emph{An exact adaptive value on a non-symmetric convex class with a nonlinear target.} In information-based complexity, adaptive information gains at most a factor of two over non-adaptive information when one approximates a linear operator on a convex, balanced (centrally symmetric) class with linear information (Bakhvalov~\cite{Bakhvalov}; Gal and Micchelli~\cite{GalMicchelli}; Traub and Wo\'zniakowski~\cite{TraubWoz}; see also~\cite{NovakWozLetter}). Here the input class, the order simplex, is convex but not balanced, and the target is a piecewise-linear decision cost, not a linear operator. So the classical theorem does not apply. Known results on adaption for non-symmetric convex sets (Novak~\cite{Novak95,Novak95b}; Krieg, Novak and Ullrich~\cite{KNU24}) bound rates and constants for linear problems. They neither apply to nor predict an exact constant like ours.
+\item \emph{Certification by order.} The optimal reader differs from "read the cheapest prices first" in a way that has a one-line explanation. In sorted data a read value bounds its neighbours. Reading $a_2$ and finding it small certifies $a_1$ to within $a_2/8$ of regret, so $a_1$ need not be read (Section~\ref{sec:upper}). Which read comes first alternates with the parity of the budget.
+\item \emph{Where A000975 comes from.} The worst-case input is a scaled chain $8A\cdot(J_0,J_1,\dots,J_K,J_K,\dots,J_K)$. Skipping any single chain value $a_k$ then costs $\lambda_k(a_{k+1}-a_{k-1})/2$. Equalising these costs with halving weights forces $a_{k+1}-a_{k-1}\propto 2^{k}$, whose solution is the sequence of alternating binary digits $1010\dots_2=J_k$ (Section~\ref{sec:lower}).
+\end{enumerate}
+
+\subsection{Relation to other work}
+The closest literature we found is computing with explorable uncertainty (Kahan~\cite{Kahan}; Feder et al.~\cite{Feder}; Khanna and Tan~\cite{KhannaTan}; Erlebach and Hoffmann~\cite{ErlebachHoffmannSurvey}; Halld\'orsson and de~Lima~\cite{HdL}). There, values are known to lie in intervals and can be queried exactly. The measure is the number of queries needed to certify an answer, relative to an offline optimum. Halld\'orsson and de~Lima mention, as an alternative they do not study, the variant that fixes the number of queries and optimises the solution cost. Our problem is of that budgeted kind, with a continuous cost, sorted inputs and a decision made after a later query. We have not found it, or the formula above, in that literature or in information-based complexity. We make no priority claim: novelty is unconfirmed (Appendix~\ref{app:status}).
+
+\subsection{Organisation}
+Section~\ref{sec:model} fixes the model and states the results. Section~\ref{sec:prelim} proves the exact regret of a set of known values (the run formula, Lemma~\ref{lem:runs}), which both bounds use. Section~\ref{sec:upper} gives the optimal reader, Section~\ref{sec:lower} the matching lower bound, and Section~\ref{sec:cor} the corollaries. Appendix~\ref{app:origin} explains where the weights come from, Appendix~\ref{app:computation} lists computational checks, and Appendix~\ref{app:status} records the verification status.
+
+\section{Model and results}\label{sec:model}
+
+\begin{definition}[Instances and cost]
+For $n\ge 1$ let $\Simp=\{a\in\mathbb{R}^n: 0\le a_1\le\dots\le a_n\le 1\}$ and $\lambda_i=2^{-(i+1)}$. For a slot $j\in\{0,1,\dots,n\}$ and a threshold $t\in[0,1]$ put
+\[
+c_a(j,t)=\sum_{i\le j}\lambda_i\pos{a_i-t}+\sum_{i>j}\lambda_i\pos{t-a_i}.
+\]
+Taking $j=\#\{i:a_i<t\}$ gives $c_a(j,t)=0$. So $c_a$ is also the regret against full information.
+\end{definition}
+
+\begin{definition}[Readers, decoders, value]\label{def:reader}
+A \emph{reader of budget $K$} ($0\le K\le n$) is a deterministic adaptive query rule. It reads a fixed index $i_1$. After reading $a_{i_1},\dots,a_{i_r}$ it reads $i_{r+1}=\varphi_r(a_{i_1},\dots,a_{i_r})\notin\{i_1,\dots,i_r\}$, where $\varphi_r$ is an arbitrary function (no measurability or continuity is assumed). It stops after $K$ reads. On input $a$ it reads the set $S(a)$ and learns $a_{S(a)}$. Its \emph{information set} is
+\[
+I(a)=\{a'\in\Simp:\ a'_i=a_i\ \text{for all } i\in S(a)\}.
+\]
+After $t$ is revealed, a decoder chooses a slot from the values read and $t$. The best decoder gives the reader $R$ the regret
+\[
+\reg(R)=\sup_{a\in\Simp}\ \sup_{t\in[0,1]}\ \min_{0\le j\le n}\ \sup_{a'\in I(a)} c_{a'}(j,t),
+\]
+and $A(n,K)=\inf_R \reg(R)$ over readers of budget $K$.
+\end{definition}
+
+\begin{remark}[Information sets]\label{rem:fibre}
+If $a'\in I(a)$, then the reader performs the same reads on $a'$ as on $a$: by induction on $r$, the first $r$ indices and values agree, so $\varphi_r$ returns the same next index. So $I(a)$ is exactly the set of inputs that the reader cannot distinguish from $a$. Since $S(a')=S(a)$ on $I(a)$, the information sets partition $\Simp$.
+\end{remark}
+
+For a set $S\subseteq[n]$ and $a\in\Simp$ write
+\[
+\rho(S,a)=\sup_{t\in[0,1]}\ \min_{j}\ \sup\{c_{a'}(j,t): a'\in\Simp,\ a'_S=a_S\}.
+\]
+Then $\reg(R)=\sup_a \rho(S(a),a)$.
+
+\begin{definition}[The constants]
+Let $J_k=\lfloor 2^{k+1}/3\rfloor$ for $k\ge 0$ and $J_{-1}=0$, so $J=0,1,2,5,10,21,42,85,\dots$ (OEIS A000975). Equivalently $J_k=(2^{k+1}-r_k)/3$ with $r_k=1$ for odd $k$ and $r_k=2$ for even $k$, which also holds at $k=-1$. Hence $J_{2k}=2J_{2k-1}$ and $J_{2k+1}=2J_{2k}+1$ for $k\ge 0$. For $2\le K<n$ put $x=2^{-(n-K)}\in(0,\tfrac12]$ and
+\[
+B(n,K)=\frac{1-x}{2^{K+1}(4-3x)},\qquad \frac{1}{F(n,K)}=\frac{1}{B(n,K)}+8J_{K-3}.
+\]
+With $M=2^K$ and $e=8$ for even $K$, $e=16$ for odd $K$,
+\begin{equation}\label{eq:Fclosed}
+F(n,K)=\frac{3(1-x)}{26M-e-(20M-e)x}.
+\end{equation}
+\end{definition}
+
+\begin{theorem}[Main theorem]\label{thm:main}
+For every $2\le K<n$, $A(n,K)=F(n,K)$. The infimum is attained by the parity reader of Section~\ref{sec:upper}.
+\end{theorem}
+
+\begin{corollary}[One price unread]\label{cor:nm1}
+For $n\ge 3$, $A(n,n-1)=\dfrac{3}{8(2^{n+1}-1)}$ for odd $n$ and $\dfrac{3}{8(2^{n+1}-2)}$ for even $n$: $1/40,\,1/80,\,1/168,\,1/336,\,1/680,\dots$
+\end{corollary}
+
+The \emph{prefix reader} reads $a_1,\dots,a_{K-2}$ in order, rescaling the problem each time, and then plays the optimal two-read strategy on what remains (Definition~\ref{def:prefix}).
+
+\begin{proposition}[The prefix reader]\label{prop:prefix}
+For every $2\le K<n$ the prefix reader has regret exactly $B(n,K)$. Hence it is optimal if and only if $K\le 3$, and for all $2\le K<n$
+\[
+\frac{12}{13}<\frac{A(n,K)}{B(n,K)}\le 1,\qquad \lim_{K\to\infty,\ n-K\to\infty}\frac{A(n,K)}{B(n,K)}=\frac{12}{13}.
+\]
+\end{proposition}
+
+\begin{remark}[Scope]\label{rem:scope}
+(i) Readers are deterministic and the regret is worst-case; randomised readers and average-case regret are not treated. (ii) The weights are $\lambda_i=2^{-(i+1)}$ throughout (Appendix~\ref{app:origin} explains their origin). The method uses only the run formula and the value $U(m)$, but the closed form depends on the weights. (iii) Ties are allowed. If one requires $a_1<\dots<a_n$, every cost below is continuous in $a$. So the lower bound holds as a supremum over strictly increasing inputs near the tied worst case, and $A(n,K)$ is unchanged. (iv) Readers that read fewer than $K$ values are covered, since an extra read never increases $\rho$ (it splits or shortens a run, see Lemma~\ref{lem:runs}, and $U$ is increasing).
+\end{remark}
+
+\section{The regret of a set of known values}\label{sec:prelim}
+
+\begin{lemma}[Scaling]\label{lem:scale}
+Fix indices $i+1,\dots,i+m$, an interval $[\ell,h]$ with $\ell<h$, and replace the weights $\lambda_1,\dots,\lambda_m$ by $\mu\lambda_1,\dots,\mu\lambda_m$. The affine maps $b\mapsto(b-\ell)/(h-\ell)$ and $t\mapsto(t-\ell)/(h-\ell)$ multiply every cost by $\mu(h-\ell)$, and they map $(\ell,h)$ onto $(0,1)$.
+\end{lemma}
+\begin{proof}
+Each term $\mu\lambda_k\pos{b_k-t}$ or $\mu\lambda_k\pos{t-b_k}$ is positively homogeneous of degree one in the differences.
+\end{proof}
+
+\begin{lemma}[No information]\label{lem:noinfo}
+Let $m\ge 1$, $P_j=\sum_{i\le j}\lambda_i$, $W=P_m=(1-2^{-m})/2$ and $T_j=W-P_j$. Let $u(t)=\min_{0\le j\le m}\sup_{a\in\Delta_m}c_a(j,t)$. Then $\sup_{t\in(0,1)}u(t)=\sup_{t\in[0,1]}u(t)=U(m)$, where
+\[
+U(m)=\frac{1}{4+1/W}=\frac{2^m-1}{2(3\cdot 2^m-2)}\qquad(U(1)=\tfrac18,\ U(2)=\tfrac{3}{20},\ \dots\uparrow\tfrac16).
+\]
+Moreover, for every $D<U(m)$ there is a nonempty open interval of $t$ inside $(0,1)$ on which $u(t)>D$. Set $U(0)=0$.
+\end{lemma}
+\begin{proof}
+\emph{Step 1: $\sup_{a\in\Delta_m}c_a(j,t)=\max(P_j(1-t),\,T_jt)$.} The input $a=(1,\dots,1)$ gives $P_j(1-t)$, and $a=(0,\dots,0)$ gives $T_jt$. Conversely, if some $i\le j$ has $a_i>t$, then every $i'>j$ has $a_{i'}\ge a_i>t$. So the second sum vanishes and the first is at most $P_j(1-t)$. Otherwise the first sum vanishes and the second is at most $T_jt$.
+
+\emph{Step 2: covering.} For $D\ge 0$, slot $j$ achieves cost at most $D$ exactly on $C_j=[1-D/P_j,\ D/T_j]\cap[0,1]$. Here we read $1-D/P_0=-\infty$ and $D/T_m=+\infty$. Both endpoints are nondecreasing in $j$. We claim that $\bigcup_jC_j\supseteq[0,1]$ if and only if
+\begin{equation}\label{eq:bridge}
+1-D/P_{j+1}\le D/T_j\qquad (0\le j<m).
+\end{equation}
+Suppose \eqref{eq:bridge} holds and $t\in[0,1]$. Let $j^*$ be the largest $j$ with $1-D/P_j\le t$ ($j=0$ qualifies). If $j^*=m$ then $t\in C_m$. Otherwise $t<1-D/P_{j^*+1}\le D/T_{j^*}$, so $t\in C_{j^*}$. Now suppose \eqref{eq:bridge} fails at some $j$. Then the open interval $G=(D/T_j,\,1-D/P_{j+1})$ is nonempty and lies in $(0,1)$. Every slot $\le j$ has right endpoint $\le D/T_j$, and every slot $\ge j+1$ has left endpoint $\ge 1-D/P_{j+1}$. So $u>D$ on $G$.
+
+\emph{Step 3: the value.} By Step 2, $u\le D$ everywhere if and only if $D\ge D^*:=\max_{0\le j<m}(1/T_j+1/P_{j+1})^{-1}$. If $D<D^*$, then $u>D$ on a nonempty open subinterval of $(0,1)$. Hence both suprema equal $D^*$. For $j=0$ the term is $(1/W+1/\lambda_1)^{-1}=1/(4+1/W)$. For $j\ge 1$, $T_j\le\sum_{i=2}^m\lambda_i<\tfrac14=\lambda_1$ and $P_{j+1}\le W$, so $1/T_j+1/P_{j+1}>4+1/W$. Thus $D^*=1/(4+1/W)$, and substituting $W=(1-2^{-m})/2$ gives the closed form. It increases in $m$ toward $1/6$.
+\end{proof}
+
+\begin{lemma}[Run formula]\label{lem:runs}
+Let $S\subseteq[n]$ and $a\in\Simp$. Decompose $[n]\setminus S$ into maximal runs of consecutive indices $\{i+1,\dots,i+m\}$ ($m\ge 1$, $i\in S\cup\{0\}$, $i+m+1\in S\cup\{n+1\}$). Put $\mathrm{lo}=a_i$ and $\mathrm{hi}=a_{i+m+1}$, with $a_0:=0$ and $a_{n+1}:=1$. Then
+\[
+\rho(S,a)=\max_{\text{runs}}\ 2^{-i}\,(\mathrm{hi}-\mathrm{lo})\,U(m),
+\]
+and $\rho(S,a)=0$ if $S=[n]$.
+\end{lemma}
+\begin{proof}
+Let $I=\{a'\in\Simp:a'_S=a_S\}$. The only order constraints linking a run to the rest are $\mathrm{lo}\le a'_{i+1}$ and $a'_{i+m}\le\mathrm{hi}$, because different runs are separated by fixed values. So $I$ is the product, over runs, of the sorted sets $\{\mathrm{lo}\le b_1\le\dots\le b_m\le\mathrm{hi}\}$. The open intervals $(\mathrm{lo},\mathrm{hi})$ of different runs are disjoint. Fix $t\in[0,1]$.
+
+\emph{Case A: $t$ lies in no open run interval.} Let $L$ be the set of indices $k$ with $a'_k\le t$ for every $a'\in I$. It is a prefix of $[n]$, by sortedness. If $k\notin L$ and $k\in S$, then $a_k>t$. If $k\notin L$ lies in a run, then $\mathrm{hi}\le t$ is impossible, since it would put $k$ in $L$. So $\mathrm{lo}\ge t$, because $t\notin(\mathrm{lo},\mathrm{hi})$, and hence $a'_k\ge t$. With $j=|L|$ every term of $c_{a'}(j,t)$ vanishes for every $a'\in I$.
+
+\emph{Case B: $t\in(\mathrm{lo},\mathrm{hi})$ for a run $\{i+1,\dots,i+m\}$.} For $a'\in I$, indices $k\le i$ have $a'_k\le\mathrm{lo}<t$, and indices $k\ge i+m+1$ have $a'_k\ge\mathrm{hi}>t$. Let $c^{\rm run}_b(j',t)$, $0\le j'\le m$, denote the cost of the run alone, with weights $\lambda_{i+1},\dots,\lambda_{i+m}=2^{-i}\lambda_1,\dots,2^{-i}\lambda_m$ and $b=a'_{i+1..i+m}$. For $i\le j\le i+m$, all terms outside the run vanish, so $c_{a'}(j,t)=c^{\rm run}_b(j-i,t)$. For $j<i$ the run is charged as at $j'=0$, plus nonnegative terms for $k\in(j,i]$. For $j>i+m$ it is charged as at $j'=m$, plus nonnegative terms. Since $I$ is a product, $\min_j\sup_{a'\in I}c_{a'}(j,t)=\min_{j'}\sup_b c^{\rm run}_b(j',t)$. This is the no-information function of the run. By Lemmas~\ref{lem:scale} and~\ref{lem:noinfo}, its supremum over $t\in(\mathrm{lo},\mathrm{hi})$ is $2^{-i}(\mathrm{hi}-\mathrm{lo})U(m)$. Runs with $\mathrm{lo}=\mathrm{hi}$ have no Case~B thresholds and contribute $0$.
+
+Taking the supremum over $t$ proves the formula.
+\end{proof}
+
+\begin{lemma}[One-input lower bound]\label{lem:oneworld}
+For every $w\in\Simp$ and $0\le K\le n$,
+\[
+A(n,K)\ \ge\ \mathrm{OW}_K(w):=\min_{|S|=K}\rho(S,w).
+\]
+\end{lemma}
+\begin{proof}
+For any reader $R$, $\reg(R)\ge\rho(S(w),w)\ge\mathrm{OW}_K(w)$.
+\end{proof}
+
+\section{The upper bound: the parity reader}\label{sec:upper}
+
+Readers can be composed. Suppose $a_p=v$ is known and $v<1$. ``Run a reader $R'$ on coordinates $p+1,\dots,n$ rescaled to $[v,1]$'' means: feed $R'$ the values $b_k=(a_{p+k}-v)/(1-v)$, and when $R'$ asks for $b_k$, read $a_{p+k}$. If $v=1$, every later value equals $1$, and we read arbitrary further indices; all later runs then have $\mathrm{hi}=\mathrm{lo}$ and cost $0$.
+
+\begin{lemma}[Read $a_1$ first]\label{lem:R1}
+Let $1\le K\le n$ and let $R'$ be a reader of budget $K-1$ on $\Delta_{n-1}$. The reader that reads $a_1=v$ and then runs $R'$ on $a_2,\dots,a_n$ rescaled to $[v,1]$ has regret at most $\reg(R')/2$.
+\end{lemma}
+\begin{proof}
+The read set is $S=\{1\}\cup(1+S')$, where $S'$ is the set $R'$ reads on $b$. A run $\{i'+1,\dots,i'+m\}$ of $S'$, with end values $\mathrm{lo}',\mathrm{hi}'$ in $b$-coordinates (and $0,1$ at the ends), is the run $\{i'+2,\dots,i'+m+1\}$ of $S$. Its ends are $v+(1-v)\mathrm{lo}'$ and $v+(1-v)\mathrm{hi}'$; the $b$-end $0$ corresponds to $a_1=v$ and the $b$-end $1$ to $1$. Index $1$ is read, so there are no other runs. By Lemma~\ref{lem:runs}, $\rho(S,a)=\frac{1-v}{2}\rho'(S',b)\le\reg(R')/2$.
+\end{proof}
+
+\begin{lemma}[Read $a_2$ first]\label{lem:R2}
+Let $2\le K\le n-1$, $c\in[0,1]$, $R_x$ a reader of budget $K-1$ and $R_y$ a reader of budget $K-2$, both on $\Delta_{n-2}$. Consider the reader that reads $a_2=v$. If $v<c$, it runs $R_x$ on $a_3,\dots,a_n$ rescaled to $[v,1]$. Otherwise it reads $a_1$ and then runs $R_y$ on the same rescaled tail. Its regret is at most
+\[
+\max\Big(\frac c8,\ \frac{\reg(R_x)}{4},\ (1-c)\frac{\reg(R_y)}{4}\Big).
+\]
+\end{lemma}
+\begin{proof}
+If $a_1$ is unread, $\{1\}$ is a run with $i=0$, $\mathrm{lo}=0$, $\mathrm{hi}=v$, $m=1$, costing $vU(1)=v/8$. Every other run lies in the tail. As in Lemma~\ref{lem:R1}, a tail run costs $2^{-2}(1-v)$ times the corresponding run of the rescaled problem. So the leaf regret is at most $\max(v/8,(1-v)\reg(R_x)/4)\le\max(c/8,\reg(R_x)/4)$ if $v<c$, and at most $(1-v)\reg(R_y)/4\le(1-c)\reg(R_y)/4$ if $v\ge c$.
+\end{proof}
+
+\begin{definition}[Parity reader]\label{def:parity}
+Define numbers $g(n,K)$ for $0\le K\le n$ by $g(n,0)=U(n)$, $g(n,n)=0$, and for $0<K<n$:
+\[
+g(n,K)=\begin{cases} g(n-1,K-1)/2, & K \text{ odd},\\[2pt] \max\!\big(\tfrac{y}{1+8y},\ g(n-2,K-1)/4\big),\ \ y=g(n-2,K-2)/4, & K\text{ even}.\end{cases}
+\]
+The \emph{parity reader} $P_{n,K}$ reads nothing if $K=0$ and everything if $K=n$. For odd $0<K<n$ it is the reader of Lemma~\ref{lem:R1} with $R'=P_{n-1,K-1}$. For even $0<K<n$ it is the reader of Lemma~\ref{lem:R2} with $R_x=P_{n-2,K-1}$, $R_y=P_{n-2,K-2}$ and $c=8y/(1+8y)$.
+\end{definition}
+
+\begin{proposition}\label{prop:g}
+$\reg(P_{n,K})\le g(n,K)$ for all $0\le K\le n$.
+\end{proposition}
+\begin{proof}
+By induction on $n$. For $K=0$ the only run is $[n]$ with $\mathrm{lo}=0$, $\mathrm{hi}=1$, $i=0$, so the regret is $U(n)$. For $K=n$ it is $0$. For odd $K$ use Lemma~\ref{lem:R1}. For even $K$ use Lemma~\ref{lem:R2}: with $c=8y/(1+8y)$ we have $c/8=(1-c)y=y/(1+8y)$.
+\end{proof}
+
+\begin{lemma}[Algebra]\label{lem:algebra}
+Let $M=2^K$ and $x=2^{-(n-K)}$, so $1/B(n,K)=2M(4-3x)/(1-x)$.
+\begin{enumerate}
+\item[(a)] For odd $K\ge 3$: $F(n-1,K-1)/2=F(n,K)$.
+\item[(b)] For even $K\ge 4$: with $Y_0=F(n-2,K-2)/4$, $Y_0/(1+8Y_0)=F(n,K)$.
+\item[(c)] For even $K\ge 4$ and $n\ge K+1$: $F(n-2,K-1)\le 4F(n,K)$, where $F(K-1,K-1):=0$.
+\item[(d)] For $K=2$: $y=U(n-2)/4$ gives $y/(1+8y)=B(n,2)=F(n,2)$, and $U(n-3)/8\le F(n,2)$ (with $U(0)=0$).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The pairs $(n-1,K-1)$ and $(n-2,K-2)$ have the same $x$ as $(n,K)$. So $1/B(n-1,K-1)=\tfrac12\cdot 1/B(n,K)$ and $1/B(n-2,K-2)=\tfrac14\cdot1/B(n,K)$.
+
+(a) $2/F(n-1,K-1)=1/B(n,K)+16J_{K-4}=1/B(n,K)+8J_{K-3}$, since $K-3$ is even and $J_{2k}=2J_{2k-1}$ (at $K=3$: $J_0=2J_{-1}=0$).
+
+(b) $1/Y_0+8=1/B(n,K)+32J_{K-5}+8=1/B(n,K)+8J_{K-3}$, since $K-3=2k+1$ is odd and $J_{2k+1}=2J_{2k}+1=4J_{2k-1}+1$.
+
+(c) The pair $(n-2,K-1)$ has $M/2$ and $2x$, and odd $K-1$. By \eqref{eq:Fclosed},
+\[
+4F(n,K)-F(n-2,K-1)=\frac{12(1-x)}{D_1}-\frac{3(1-2x)}{D_2}=\frac{3Q(x)}{D_1D_2},
+\]
+where $D_1=26M-8-(20M-8)x$ and $D_2=13M-16-(20M-32)x$ are positive for $x\le\frac12$, and
+\[
+Q(x)=(26M-56)-(60M-168)x+(40M-112)x^2 .
+\]
+The leading coefficient is positive and the vertex is at $x=3/4$. So on $(0,\frac12]$, $Q$ is smallest at $x=\frac12$, where $Q=6M>0$. (At $n=K+1$ the left side $F(K-1,K-1)$ is $0$ by convention, and the closed form also gives $0$ at $2x=1$.)
+
+(d) Here $x=2^{-(n-2)}$ and $U(n-2)=(1-x)/(6-4x)$. Then $1+8y=(8-6x)/(6-4x)$ and $y/(1+8y)=(1-x)/(8(4-3x))=B(n,2)$. Also $U(n-3)/8=(1-2x)/(8(6-8x))$. The inequality $(1-2x)(4-3x)\le(1-x)(6-8x)$ is equivalent to $2-3x+2x^2\ge 0$, which holds for all real $x$.
+\end{proof}
+
+\begin{theorem}[Upper bound]\label{thm:upper}
+$A(n,K)\le\reg(P_{n,K})\le g(n,K)\le F(n,K)$ for all $2\le K<n$.
+\end{theorem}
+\begin{proof}
+By Proposition~\ref{prop:g} it suffices to show $g(n,K)\le F(n,K)$, by induction on $K$ for all $n$. Note that $y\mapsto y/(1+8y)$ is increasing.
+
+\emph{$K=2$.} $g(n,2)=\max(y/(1+8y),g(n-2,1)/4)$ with $y=U(n-2)/4$. Here $g(n-2,1)=g(n-3,0)/2=U(n-3)/2$ (or $0$ at $n=3$). Apply Lemma~\ref{lem:algebra}(d).
+
+\emph{Odd $K\ge3$.} $g(n,K)=g(n-1,K-1)/2\le F(n-1,K-1)/2=F(n,K)$ by Lemma~\ref{lem:algebra}(a).
+
+\emph{Even $K\ge4$.} Here $y=g(n-2,K-2)/4\le Y_0$, so $y/(1+8y)\le F(n,K)$ by Lemma~\ref{lem:algebra}(b). Also $g(n-2,K-1)\le F(n-2,K-1)$, by induction if $K-1<n-2$, and because $g(n-2,n-2)=0$ if $K=n-1$. So $g(n-2,K-1)/4\le F(n,K)$ by Lemma~\ref{lem:algebra}(c).
+\end{proof}
+
+\begin{remark}
+At $K=2$ the parity reader reads $a_2$ and then $a_1$ or $a_3$, with threshold $c=8B(n,2)$. At $K=3$ it reads $a_1$ and then plays the $K=2$ reader on the rescaled tail. From $K=4$ on it reads $a_2$ first at every even budget.
+\end{remark}
+
+\section{The lower bound}\label{sec:lower}
+
+Fix $2\le K<n$, let $F=F(n,K)$, $s=8F$, and define the input
+\[
+w^*_k=s\,J_{\min(k-1,K)}\quad(k=1,\dots,n),\qquad w^*_0:=0=sJ_{-1}.
+\]
+So coordinates $1,\dots,K+1$ (the \emph{chain}) carry $s(J_0,\dots,J_K)$ and coordinates $K+2,\dots,n$ repeat $sJ_K$.
+
+\begin{lemma}[Facts]\label{lem:facts}
+(i) $J_k-J_{k-2}=2^{k-1}$ for $k\ge1$. (ii) $3(J_a-J_b)\ge 2^{a+1}-2^{b+1}-1$ for $a,b\ge-1$. (iii) $1/s=J_{K-1}+2^{K-3}/U(n-K)$. (iv) $w^*\in\Simp$.
+\end{lemma}
+\begin{proof}
+(i) and (ii) follow from $J_k=(2^{k+1}-r_k)/3$ with $r_k\in\{1,2\}$ and $r_k=r_{k-2}$. (iii) With $x=2^{-(n-K)}$, $1/U(n-K)=(6-4x)/(1-x)$. Hence $1/(8B)-2^{K-3}/U(n-K)=2^{K-2}\frac{(4-3x)-(3-2x)}{1-x}=2^{K-2}$. So $1/s=1/(8B)+J_{K-3}=2^{K-2}+J_{K-3}+2^{K-3}/U=J_{K-1}+2^{K-3}/U$ by (i). (iv) $J$ is nondecreasing. Since $U<1/6$, (iii) gives $1/s>J_{K-1}+3\cdot 2^{K-2}\ge J_K$, because $J_K-J_{K-1}\le(2^K+1)/3\le 3\cdot 2^{K-2}$.
+\end{proof}
+
+\begin{theorem}[Lower bound]\label{thm:lower}
+$\mathrm{OW}_K(w^*)\ge F$. Hence $A(n,K)\ge F(n,K)$.
+\end{theorem}
+\begin{proof}
+Fix $S$ with $|S|=K$. By Lemma~\ref{lem:runs} it suffices to find one run whose cost, divided by $s$, is at least $1/8$. A run $\{i+1,\dots,i+m\}$ with end values $\mathrm{lo},\mathrm{hi}$ has cost over $s$ equal to $(\mathrm{hi}-\mathrm{lo})s^{-1}2^{-i}U(m)$. The chain has $K+1$ coordinates, so $u\ge 1$ of them are unread, and exactly $u-1$ reads fall in the tail $K+2,\dots,n$.
+
+\emph{Case 1: some unread run lies inside the chain and its right neighbour is a read chain coordinate,} i.e.\ $i+m+1\le K+1$. Then $\mathrm{lo}=sJ_{i-1}$ and $\mathrm{hi}=sJ_{i+m}$, and the cost over $s$ is $(J_{i+m}-J_{i-1})2^{-i}U(m)$. For $m=1$ this is $2^i\cdot2^{-i}\cdot\frac18=\frac18$ by (i). For $m\ge2$, (ii) gives $(J_{i+m}-J_{i-1})2^{-i}\ge(2^{m+1}-1-2^{-i})/3\ge(2^{m+1}-2)/3\ge 2$. Since $U(m)\ge U(2)=\frac{3}{20}$, the cost over $s$ is at least $\frac{3}{10}>\frac18$.
+
+\emph{Case 2: otherwise.} Then every unread chain coordinate $e\le K$ has $e+1$ unread: if $e+1$ were read, the run ending at $e$ would fall under Case~1. So the unread chain coordinates are the block $K+2-u,\dots,K+1$, and every chain coordinate before the block is read.
+\begin{itemize}
+\item $u=1$: there are no tail reads, so the run is $\{K+1,\dots,n\}$ with $i=K$, $\mathrm{lo}=sJ_{K-1}$, $\mathrm{hi}=1$, $m=n-K$. Its cost over $s$ is $(1/s-J_{K-1})2^{-K}U(n-K)=\frac18$ by (iii).
+\item $u\ge2$: there is a tail read. The run starts at $K+2-u$, so $i=K+1-u$, and it ends just before the first read tail coordinate. So $\mathrm{lo}=sJ_{i-1}$, $\mathrm{hi}=sJ_K$ and $m\ge u$. For $u=2$, $(J_K-J_{K-2})2^{-(K-1)}=1$ by (i), so the cost over $s$ is $U(m)\ge\frac3{20}>\frac18$. For $u\ge3$, (ii) gives $(J_K-J_{i-1})2^{-i}\ge(2^{u}-1-2^{-i})/3\ge 2$, so the cost over $s$ is $\ge\frac3{10}$.
+\end{itemize}
+In every case some run costs at least $s/8=F$. Lemma~\ref{lem:oneworld} gives $A(n,K)\ge F$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Combine Theorems~\ref{thm:upper} and~\ref{thm:lower}.
+\end{proof}
+
+\begin{remark}[What binds]\label{rem:binds}
+The proof shows that a read set reaches exactly $F$ on $w^*$ only through runs of length one inside the chain, or through the run $\{K+1,\dots,n\}$ when $u=1$. Equivalently, the binding read sets are those that leave no two adjacent chain coordinates unread. Their number is $\sum_{u}\binom{K+2-u}{u}\binom{n-K-1}{u-1}$ (checked by enumeration for $n\le 13$, Appendix~\ref{app:computation}). The tail values of $w^*$ are not pinned: raising them cannot lower $\mathrm{OW}_K$, since it only lengthens runs, and $\mathrm{OW}_K\le A=F$.
+\end{remark}
+
+\section{Proofs of the corollaries}\label{sec:cor}
+
+\begin{proof}[Proof of Corollary~\ref{cor:nm1}]
+Put $K=n-1$, $x=\frac12$ and $M=2^{n-1}$ in \eqref{eq:Fclosed}: $F=3/(32M-e)=3/(8\cdot2^{n+1}-e)$, with $e=8$ for odd $n$ (even $K$) and $e=16$ for even $n$.
+\end{proof}
+
+\begin{definition}[Prefix reader]\label{def:prefix}
+For $2\le K<n$ let $\mathrm{Pre}_{n,K}$ apply Lemma~\ref{lem:R1} $K-2$ times (reading $a_1,\dots,a_{K-2}$) and then run $P_{n-K+2,2}$ on the rescaled tail.
+\end{definition}
+
+\begin{proof}[Proof of Proposition~\ref{prop:prefix}]
+\emph{Upper bound.} By Lemma~\ref{lem:R1} applied $K-2$ times and Theorem~\ref{thm:upper},
+\[
+\reg(\mathrm{Pre}_{n,K})\le 2^{-(K-2)}F(n-K+2,2)=2^{-(K-2)}B(n-K+2,2)=B(n,K),
+\]
+since both pairs have the same $x$.
+
+\emph{Lower bound.} On inputs with $a_1=\dots=a_{K-2}=0$, every rescaling is the identity. The reader reads $1,\dots,K-2$ and then plays $P_{n-K+2,2}$ on $b=(a_{K-1},\dots,a_n)$. By Lemma~\ref{lem:runs}, every leaf regret is $2^{-(K-2)}$ times the corresponding leaf regret of $P_{n-K+2,2}$ on $b$: all runs lie in the tail, with the same end values and indices shifted by $K-2$. Hence $\reg(\mathrm{Pre}_{n,K})\ge2^{-(K-2)}A(n-K+2,2)=2^{-(K-2)}F(n-K+2,2)=B(n,K)$, by Theorem~\ref{thm:main} at $K=2$.
+
+\emph{Comparison.} $B=F$ iff $J_{K-3}=0$ iff $K\le3$. Further, $B/F=1+8J_{K-3}B$ with $J_{K-3}<2^{K-2}/3$, and $(1-x)/(4-3x)\le\frac14$ is decreasing in $x$. So $8J_{K-3}B<\frac{2^{K+1}}{3}\cdot\frac{1-x}{2^{K+1}(4-3x)}\le\frac1{12}$. As $K\to\infty$ and $x\to0$, $3J_{K-3}/2^{K-2}\to1$ and $(1-x)/(4-3x)\to\frac14$, so $B/F\to13/12$.
+\end{proof}
+
+\section{Discussion and open questions}
+\begin{enumerate}
+\item \emph{Randomised readers.} Lemma~\ref{lem:oneworld} is a deterministic argument. A randomised reader faces a distribution over read sets, and the value may be smaller.
+\item \emph{Other weights.} The run formula holds for any positive weights, with $U(m)$ replaced by the corresponding no-information value. The covering argument in Lemma~\ref{lem:noinfo} needs only $T_j<\lambda_1$ for $j\ge1$ to locate the maximum. Is there a closed form for geometric weights $q^{i}$ with other ratios $q$, and does the parity structure survive?
+\item \emph{Continuous messages.} Appendix~\ref{app:origin}'s original question concerns $k$ real numbers computed continuously from all prices before $t$ is known; its exact value is $1/V(n,k)=3\cdot2^{k+2}-8+2^{k+1}/(1-2^{-(n-k)})$ (an internal result, independently reviewed, not part of this paper). What adaptive branching adds to continuous messages is open.
+\end{enumerate}
+
+\appendix
+\section{Origin of the problem}\label{app:origin}
+The problem arose as the normal form of a probe-ordering question. An agent stores information about $n$ internal test prices, sorted by known labels, before a public price $t$ is announced; it must then decide where in its probe order to insert a test of price $t$. In that model (a fixed probability structure in which the $i$-th internal test carries weight $2^{-(i+1)}$), every optimal common policy reduces to one insertion rank $j$, and moving the inserted test past the $i$-th internal test changes the expected cost by $\lambda_i(a_i-t)$. Summing these changes gives the weighted misplacement $c_a(j,t)$. That reduction is a separate, independently reviewed internal result. The present paper treats the reduced problem as primary, and none of its proofs uses the reduction. The weights are therefore an instance choice inherited from that model, not a feature forced by the mathematics here.
+
+\section{Computational corroboration}\label{app:computation}
+All computations use exact rational arithmetic. None is needed for the proofs; they check them.
+\begin{itemize}
+\item \texttt{experiments/f010\_paper\_check.py} (exit 0; 10{,}790 checks; under one second). It covers: $U(m)$ by the covering formula against the closed form for $m\le40$; \eqref{eq:Fclosed} for $n\le60$; facts (i)--(iii); Lemma~\ref{lem:algebra} symbolically (sympy), including $Q$ and its value at $\frac12$; $g(n,K)=F(n,K)$ exactly for all $2\le K<n\le40$; $\reg(\mathrm{Pre})=B$ by the recursion; $B/F<13/12$; $\mathrm{OW}_K(w^*)=F$ by enumerating all $K$-sets with the run formula for $n\le 13$; and the binding sets and their count. Negative controls, all of which fail as they must: a wrong gain $8J_{K-2}$; $w^*$ scaled by $1\pm\frac1{100}$; the threshold $c$ moved by $10\%$.
+\item Independent evaluators, written by two reviewers who did not share the author's code, reproduced $\mathrm{OW}_K(w^*)=F$ at all $105$ pairs $2\le K<n\le16$ and at all $105$ pairs $17\le n\le 22$ (8{,}257{,}407 read sets). One of them evaluates leaf regrets directly at fibre vertices, without the run formula.
+\item An exact grid game (inputs on the grid $\{0,1/G,\dots,1\}$, minimax over information states) gives lower bounds that agree with $A$ at $(3,2)$, $(4,2)$ and $(4,3)$ on grids containing the thresholds. The read-$a_2$-first reader's exact leaf regret, maximised over all $1{,}533{,}939$ sorted inputs on the $1/42$ grid at $(5,4)$, is exactly $1/168=A(5,4)$.
+\end{itemize}
+
+\section{Provenance and verification status}\label{app:status}
+\begin{itemize}
+\item The results were obtained in an AI-assisted research project. The upper and lower bounds were each checked by an independent AI reviewer with no shared context. Both accepted the proofs with caveats, and every requested correction was made, with the replaced wording kept on record. \textbf{No human mathematician has checked this manuscript.} No part is formally verified (a Lean formalisation is scoped in a separate note).
+\item This manuscript restates the proofs in one place. Lemma~\ref{lem:R2} at $K=2$ (the base case via $U$) and the lower half of Proposition~\ref{prop:prefix} are presented here in a form not separately reviewed before.
+\item Novelty is unconfirmed. Full texts read: \cite{HdL,KNU24,KNUcont,NovakWozLetter} and the MST-with-uncertainty paper of Erlebach et al. Not obtained or not read: \cite{Feder,KhannaTan,Kahan,Novak95b,GalMicchelli}, and the Traub--Wasilkowski--Wo\'zniakowski survey.
+\item Points a referee should attack first: Lemma~\ref{lem:runs} (reduction to independent runs, including boundary thresholds and degenerate runs); Step 2 of Lemma~\ref{lem:noinfo} (supremum attained over open threshold intervals); the composition and the $v=1$ edge case in Lemmas~\ref{lem:R1} and~\ref{lem:R2}; exhaustiveness of the case split in Theorem~\ref{thm:lower}; and the modelling choices in Remark~\ref{rem:scope}.
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{Bakhvalov} N.~S. Bakhvalov, On the optimality of linear methods for operator approximation in convex classes of functions, \emph{USSR Comput.\ Math.\ Math.\ Phys.} 11 (1971), 244--249.
+\bibitem{GalMicchelli} S.~Gal and C.~A. Micchelli, Optimal sequential and non-sequential procedures for evaluating a functional, \emph{Appl.\ Anal.} 10 (1980), 105--120.
+\bibitem{TraubWoz} J.~F. Traub and H.~Wo\'zniakowski, \emph{A General Theory of Optimal Algorithms}, Academic Press, 1980.
+\bibitem{NovakWozLetter} E.~Novak and H.~Wo\'zniakowski, Open letter on ``Adaptivity and computational complexity in the numerical solution of ODEs'', arXiv:0904.4441.
+\bibitem{Novak95} E.~Novak, Optimal recovery and $n$-widths for convex classes of functions, \emph{J.\ Approx.\ Theory} 80 (1995), 390--408.
+\bibitem{Novak95b} E.~Novak, The adaption problem for nonsymmetric convex sets, \emph{J.\ Approx.\ Theory} 82 (1995), 123--134.
+\bibitem{KNU24} D.~Krieg, E.~Novak and M.~Ullrich, On the power of adaption and randomization, arXiv:2406.07108 (v2, 2025).
+\bibitem{KNUcont} D.~Krieg, E.~Novak and M.~Ullrich, How many continuous measurements are needed to learn a vector?, arXiv:2412.06468.
+\bibitem{Kahan} S.~Kahan, A model for data in motion, \emph{Proc.\ STOC} 1991, 265--277.
+\bibitem{Feder} T.~Feder, R.~Motwani, R.~Panigrahy, C.~Olston and J.~Widom, Computing the median with uncertainty, \emph{SIAM J.\ Comput.} 32 (2003), 538--547.
+\bibitem{KhannaTan} S.~Khanna and W.-C. Tan, On computing functions with uncertainty, \emph{Proc.\ PODS} 2001, 171--182.
+\bibitem{ErlebachHoffmannSurvey} T.~Erlebach and M.~Hoffmann, Query-competitive algorithms for computing with uncertainty, \emph{Bull.\ EATCS} 116 (2015), 22--39.
+\bibitem{HdL} M.~M. Halld\'orsson and M.~S. de~Lima, Query-competitive sorting with uncertainty, \emph{Theoret.\ Comput.\ Sci.} 867 (2021), 50--67.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,8 @@
+even-step numerator / Q = 3/2 ; denominator = (10*M*x - 13*M - 4*x + 4)*(20*M*x - 13*M - 32*x + 16)
+K=2 base: B(n,2) - U(n-3)/8 = (2*x**2 - 3*x + 2)/(16*(3*x - 4)*(4*x - 3))
+largest B/F for n<=40: 1191134014123/1099508482048
+negative control fails as it should: wrong gain 8J_{K-2}
+negative control fails as it should: w* scaled by 99/100
+negative control fails as it should: w* scaled by 101/100
+negative control fails as it should: threshold c * 1.1
+checks run: 10790; failures: 0
