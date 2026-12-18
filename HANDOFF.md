@@ -1,6 +1,12 @@
 # AXIOM handoff — live (2026-12-17)
 
-## Resume here · X6 reuse CLOSED; X7 G0 stopped on its rule; F010 A(4,3)=1/80 REVIEWED; F018 draft (rev 2, counts done)
+## Resume here · F010: A(n,K)=B(n,K) for K=2,3, all n (REVIEWED); K>=4 open; F018 done (review running)
+
+**State at 2026-12-18 ~00:45 GMT (latest).**
+* **F010, [theorem for K = 2, 3](research/foundations/H1/F010_ADAPTIVE_K23.md), [reviewed with caveats](research/reviews/REVIEW_F010_K23.md):** A(n,K) = B(n,K) = 2^−(K+1)(1−x)/(4−3x), x = 2^−(n−K), for every n. The lower bound uses a one-world witness (0, v₀ × (K−1), 1 × (n−K)); the upper bound is the earlier reviewer's reader, now checked for general n. It rests on the two-sided no-information value (REVIEW_F010_BLOCK). Forecasts: [F010i](results/F010i/FORECAST.md), 2/4 hit, Brier .244.
+* **K ≥ 4 is open, and different:** the witness fails (zero gaps are free). At (5,4) the full grid game beats the reviewer's reader on G = 5 and 10; one-world exact 1/168 (reviewer). Bracket **1/168 ≤ A(5,4) ≤ 1/160**. Next mathematics: is there a continuous reader below 1/160 at (5,4), e.g. one that spends the prefix reads adaptively? Commit eb25e86's message "≤93.75% of B" is false (corrected in the note).
+* **[F018](research/experiment_reports/F018.md) done** (stamped 00:09:24 GMT, n = 4 exhaustive, 4/5 hit, Brier .201). Controls are exact; p ↦ p² keeps the root choice 70.6% vs 37.4% chance (K2 missed); quotients lift 73.9%; 80.9% of failures are repaired by one class-splitting question (the CEGAR pattern). **Independent review running → research/reviews/REVIEW_F018.md.** Then: n = 5–6 sampled, with a K4 baseline; read the MDP abstraction/bisimulation literature.
+
 
 **State at 2026-12-17 ~23:40 GMT (latest).**
 * **X6 reuse closed.** [Reviewed with caveats](research/reviews/REVIEW_X6_reuse.md), [report corrected](research/experiment_reports/X6_reuse.md) (withdrawn wording verbatim). Positive claim stands: the exact whole pattern of a hard table, on a new relabelling, against a junk pattern, gives 11/11 wins at .077 and 17/18 at .030. Search with near-answer guidance, not learning. The negative on pieces is confounded by construction: no Z2×Z24 shift (2 × odd) can equal Dic12's 24, and no two correct pieces were composed. That is the open test (C2). Manifest stamped 23:33:49 GMT (research/stamps/X6_reuse_close), bundle AXIOM-d8f47a2.bundle beside the Documents link, verified.
