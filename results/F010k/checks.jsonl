@@ -1,0 +1,9 @@
+{"check": "Q1 D = F at n=15,16", "mismatches": []}
+{"check": "Q2 lb1 on w*", "n": 6, "K": 4, "lb1": "3/440", "F": "3/440", "equal": true, "n_t": 1169, "sec": 16}
+{"check": "Q2 lb1 on w*", "n": 7, "K": 4, "lb1": "671/94464", "F": "7/984", "equal": false, "n_t": 1246, "sec": 81}
+{"check": "Q2 lb1 on w*", "n": 7, "K": 5, "lb1": "3/880", "F": "3/880", "equal": true, "n_t": 1671, "sec": 42}
+{"check": "Q2 lb1 on w*", "n": 8, "K": 6, "lb1": "3/1784", "F": "3/1784", "equal": true, "n_t": 2278, "sec": 90}
+{"check": "Q3 exact leaf regret over grid worlds", "reader": "new (read a2 first, c=1/21)", "den": 21, "worlds": 65780, "max": "1/168", "target": "1/168", "above_target": false, "equal": true, "argmax": ["0", "1/21", "1/21", "5/21", "5/21"], "sec": 2}
+{"check": "Q3 exact leaf regret over grid worlds", "reader": "new (read a2 first, c=1/21)", "den": 42, "worlds": 1533939, "max": "1/168", "target": "1/168", "above_target": false, "equal": true, "argmax": ["0", "1/21", "1/21", "5/21", "5/21"], "sec": 47}
+{"check": "Q3 exact leaf regret over grid worlds", "reader": "published", "den": 10, "worlds": 3003, "max": "1/160", "target": "1/160", "above_target": false, "equal": true, "argmax": ["0", "0", "0", "1/5", "1/5"], "sec": 0}
+{"check": "Q3 exact leaf regret over grid worlds", "reader": "published", "den": 20, "worlds": 53130, "max": "1/160", "target": "1/160", "above_target": false, "equal": true, "argmax": ["0", "0", "0", "1/5", "1/5"], "sec": 1}

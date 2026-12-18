@@ -46,3 +46,9 @@ Brier (.04 + .9025)/2 = .471.
 * Q1 (.97) D(n,K) = F(n,K) for n = 15, 16 (all 2 ≤ K < n).
 * Q2 (.90) The F010i vertex evaluator `lb1`, which does not use the run formula, gives exactly F on w* at (6,4), (7,4), (7,5), (8,6), with t on the targeted set {w_i + q(w_j − w_i): q = k/120}.
 * Q3 (.97) Finer-grid check of F010j Claim 2, replacing the interrupted reader_den21 run (committed empty, interrupted at the account switch): the read-a₂-first reader's exact leaf regret, maximised over all sorted worlds on the 1/21 and 1/42 grids, is ≤ 1/168, and equals 1/168 on both (the witness lies on both grids). Positive control: the published reader reaches exactly 1/160 on the 1/10 and 1/20 grids. A value above 1/168 refutes Claim 2.
+
+## F010k-3 scoring
+* Q1 (.97) hit: D = F at n = 15, 16, all K (no mismatch).
+* Q2 (.90) **miss** as worded: lb1 = F at (6,4), (7,5), (8,6), but 671/94464 < F at (7,4) on the k/120 t set. Cause found after the run: the worst t of a 3-run is at 4/11 of its gap. Post hoc, with the no-information worst points added, lb1 = 7/984 = F.
+* Q3 (.97) hit: read-a₂-first reader's exact leaf regret max = 1/168 on 1/21 and 1/42 grids; published reader exactly 1/160 on 1/10 and 1/20.
+Brier (.0009 + .81 + .0009)/3 = .271.
