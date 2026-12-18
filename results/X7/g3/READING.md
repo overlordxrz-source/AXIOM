@@ -37,12 +37,17 @@ completes 0, 0, 0, 0 and 2. Every "unique" reconstruction equals T. "None" never
 Brier .331. 2 of 5 true. Overconfident: the practice probe gave 5/5 at .05, and the counted rate is 16/20.
 
 ## Reading
-* **Being told "it is O" added no information wherever z3 decided.** In all 36 paired instances where z3 gave a
-  verdict, told and untold agree (32 unique, 4 multiple; unique-as-group ⇔ unique-as-O), and no instance
-  is unique as O but multiple as a group. The told advantage appears **only where z3 timed out** (.04: 7/10
-  told-unique; .05: 3 more). There it is a **computational** advantage: under a second against more than 240 s.
+* ~~**Being told "it is O" added no information wherever z3 decided.** In all 36 paired instances where z3 gave a verdict, told and untold agree (32 unique, 4 multiple; unique-as-group ⇔ unique-as-O), and no instance is unique as O but multiple as a group.~~
+  **Corrected by the author before review (2026-12-18), because the 36/36 agreement is mostly forced by logic:**
+  - If the completion is unique as a group, it is unique as O, because the true table T is itself an O-table.
+    So the 32 unique agreements hold **by construction**.
+  - The only cell that is not forced is "multiple as a group". There, told could have been unique, if the other
+    group tables were of non-O groups. It happened in **4 of 4** such instances (two each at .05 and .06): every time,
+    the alternatives included another copy of O. That is the whole empirical content, and n = 4 is tiny.
+  - The told advantage is real where z3 timed out (.04: 7/10 told-unique; .05: 3 more). Whether it is information or
+    only compute there is **unknown** until those instances are decided without a time limit.
 * **Consequence for X7 and HRLR.** On sparse givens, "which group it is" is a speed-up, not missing information, at
-  least on these instances. A learned component that recognises O can therefore earn credit only as compute saved,
+  least on these instances. If the timeout instances behave like the 4 decided multiple ones, a learned component that recognises O earns credit only as compute saved (not yet shown, n = 4),
   at equal correctness. The metric (learned − untold)/(told − untold) must be scored in time-to-correct-answer, not
   in accuracy with unlimited compute.
 * **The told threshold is about .05, in a band from .04 to .05:** 10/20 at .04 and 16/20 at .05, on a fresh
