@@ -16,11 +16,11 @@ Check: `cd formal/F010/lean && lake env lean F010/LowerBound.lean` (exit 0; outp
 * Negative controls (results/F010_lean/T1_neg*.out): claiming the tight run costs 1.01·F, a wrong F(6,4)=3/441, and a stronger U(m) ≥ 1/7 each fail (exit 1).
 * **Boundary (not formalised):** Lemma 3.3 itself (that the regret of a read set equals the maximum run cost) and Lemma 3.4, i.e. tier T2, and the whole upper bound (T3). So the Lean result is: *given the run formula*, A(n,K) ≥ F(n,K) for all 2 ≤ K < n.
 
-**Tiers that remain**
+**Tiers (T1 done; the rest remain)**
 |tier|content|needs|honest effort|
 |---|---|---|---|
 |T0′|rational statements from the integer forms (field_simp / div_le_div_iff)|Mathlib|hours|
-|T1|lower-bound case split over Finset (Fin n): every K-set leaves a run costing ≥ F, with the run formula as an axiom|Mathlib Finset/Rat; could be done in core with effort|2–4 days|
+|~~T1~~|**DONE 2026-12-18** (see above): the Theorem 5.2 case split, fact (iii) and the validity of w* are machine-checked over ℚ for all 2 ≤ K < n, *given* Lemma 3.3; the run formula and the upper bound are not formalised|–|–|
 |T2|Lemma 3.2 (no-information value, covering argument) and Lemma 3.3 (run formula: information sets are products of sorted boxes; sup/min/sup over ℝ)|Mathlib (ℝ, sSup, Finset.min')|1–2 weeks|
 |T3|the adaptive-reader model (readers as decision trees over arbitrary functions), Remark 2.3, composition lemmas 4.1–4.2, Theorem 2.5 end to end|Mathlib|2–4 weeks|
 

@@ -17,3 +17,7 @@
 * §7(2): "The run formula holds for any positive weights, with $U(m)$ replaced by the corresponding no-information value."
 * §7(3): the exact formula of the internal V(n,k) result (removed: unpublished, not proved here).
 * Definition 2.4 (R4): eq. (1) was stated without its one-line derivation (added).
+
+
+## Formal verification status (2026-12-18)
+Lean 4 + Mathlib ([formal/F010/SCOPE.md](../../../formal/F010/SCOPE.md)): the Theorem 5.2 case split, fact (iii) and the validity of w* are machine-checked over ℚ for all 2 ≤ K < n, *given* Lemma 3.3; the run formula and the upper bound are not formalised. The algebra of Lemma 4.5 is checked in cleared-denominator integer form in core Lean (F010Algebra.lean). Appendix C of the manuscript states the same boundary. The PDF was recompiled after this addition; the log shows no undefined references or citations.
