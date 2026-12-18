@@ -3,3 +3,17 @@
 * `adaptive_reading.tex`: self-contained manuscript of A(n,K) = F(n,K) for all 2 ≤ K < n, with every proof inlined (run formula, no-information value, parity reader, lower bound, prefix-reader corollary). amsart, standard packages. **Not compiled:** tectonic is installed, but it has no local package cache, so compiling needs a download (owner's yes).
 * Check script: `experiments/f010_paper_check.py`, output `results/F010_paper/` (exit 0, 10,790 checks, four negative controls fail as they should); forecast `results/F010_paper/FORECAST.md` (P1–P4 hit).
 * Status: the proofs restate the two reviewed notes (F010_ADAPTIVE_GENERAL, F010_ADAPTIVE_LOWER). New in this form, so not reviewed before: the K = 2 base step via U, and the lower half of the prefix-reader proposition. **No human has checked it.** An independent review of the manuscript itself is the next step (REVIEW_F010_PAPER.md).
+
+## Review and corrections (2026-12-18)
+[REVIEW_F010_PAPER](../../reviews/REVIEW_F010_PAPER.md): **established with caveats**, no mathematical gap. The reviewer's own evaluator, built from Definition 2.2 without the run formula, gives 1/168 at (5,4) and 3/440 at (6,4) exactly, and the minimum equals F at 12 pairs up to n = 7. All required corrections R1–R5 and optional O1–O6 are applied. The PDF is now compiled (`adaptive_reading.pdf`). The script check is strengthened (O6: the quadratic ratio must be a *positive* constant, and both denominator factors are checked negative); results/F010_paper/check_v2.stdout has 10,799 checks, 0 failures. The first output (check.stdout) is kept.
+
+**Replaced wording (verbatim, withdrawn):**
+* Abstract (R1, **false as worded**: reading a₁,…,a_K gives 1/32 > 1/40 at (3,2)): "The first term is the exact value of the natural reader that reads the cheapest prices first. That reader is optimal exactly when $K\le 3$. From $K=4$ on, an optimal reader reads $a_2$ before $a_1$ at even budgets, … The relative gain never exceeds $1/12$ in $1/A$, …"
+* §1.2(2): "The optimal reader differs from "read the cheapest prices first" …"
+* §1.2(1) (R2, specific claims attributed to unread papers): "adaptive information gains at most a factor of two … (Bakhvalov; Gal and Micchelli; Traub and Woźniakowski; see also …)"; "Known results on adaption for non-symmetric convex sets (Novak; Krieg, Novak and Ullrich) bound rates and constants for linear problems. They neither apply to nor predict an exact constant like ours."
+* §1.2(3): "The worst-case input is a scaled chain"
+* Remark 2.8(iii) (R5, missing step): "If one requires $a_1<\dots<a_n$, every cost below is continuous in $a$. So the lower bound holds as a supremum …"
+* Remark 5.3 (R3, overclaim and wrong mechanism): "The proof shows that a read set reaches exactly $F$ … Equivalently, the binding read sets are …"; "raising them cannot lower $\mathrm{OW}_K$, since it only lengthens runs".
+* §7(2): "The run formula holds for any positive weights, with $U(m)$ replaced by the corresponding no-information value."
+* §7(3): the exact formula of the internal V(n,k) result (removed: unpublished, not proved here).
+* Definition 2.4 (R4): eq. (1) was stated without its one-line derivation (added).

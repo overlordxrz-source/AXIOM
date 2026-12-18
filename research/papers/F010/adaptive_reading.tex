@@ -26,7 +26,7 @@ Let $0\le a_1\le\dots\le a_n\le 1$ be unknown, with position weights $\lambda_i=
 \[
 \frac{1}{A(n,K)} \;=\; \frac{2^{K+1}(4-3x)}{1-x} \;+\; 8\,J_{K-3}, \qquad x=2^{-(n-K)},
 \]
-where $J_k=\lfloor 2^{k+1}/3\rfloor$ ($J_{-1}=0$) is the sequence $0,1,2,5,10,21,\dots$ (OEIS A000975). The first term is the exact value of the natural reader that reads the cheapest prices first. That reader is optimal exactly when $K\le 3$. From $K=4$ on, an optimal reader reads $a_2$ before $a_1$ at even budgets, because a small $a_2$ already pins $a_1$ down, and the gain is a constant, independent of $n$, in $1/A$. The relative gain never exceeds $1/12$ in $1/A$, and this bound is approached as $K$ and $n-K$ grow. The upper bound comes from an explicit recursive reader. The lower bound comes from one explicit input on which every set of $K$ reads leaves an unread stretch costing at least $A(n,K)$. Both rest on an exact formula for the regret of a fixed set of known values.
+where $J_k=\lfloor 2^{k+1}/3\rfloor$ ($J_{-1}=0$) is the sequence $0,1,2,5,10,21,\dots$ (OEIS A000975). The first term is the exact value of the \emph{prefix reader}, which reads $a_1,\dots,a_{K-2}$ and then plays the optimal two-read strategy; it is optimal exactly when $K\le 3$. From $K=4$ on, an optimal reader instead starts with $a_2$ at every even budget, because a small $a_2$ already pins $a_1$ down, and the gain is a constant, independent of $n$, in $1/A$. The relative gain satisfies $(1/A-1/B)/(1/B)<1/12$, and this bound is approached as $K$ and $n-K$ grow. The upper bound comes from an explicit recursive reader. The lower bound comes from one explicit input on which every set of $K$ reads leaves an unread stretch costing at least $A(n,K)$. Both rest on an exact formula for the regret of a fixed set of known values.
 \end{abstract}
 
 \maketitle
@@ -34,14 +34,14 @@ where $J_k=\lfloor 2^{k+1}/3\rfloor$ ($J_{-1}=0$) is the sequence $0,1,2,5,10,21
 \section{Introduction}
 
 \subsection{The problem}
-A list of $n$ items is sorted by unknown prices $a_1\le\dots\le a_n$ in $[0,1]$. Item $i$ carries the weight $\lambda_i=2^{-(i+1)}$, so early items matter more. Later a query price $t$ arrives, and we must say where $t$ belongs: choose a slot $j\in\{0,\dots,n\}$, meaning "$t$ goes after item $j$". Each item placed on the wrong side of $t$ is charged its weight times its distance from $t$. With full information the cost is zero. With no information the best worst-case cost is a known constant $U(n)$ (Lemma~\ref{lem:noinfo}). Here we may first look at $K$ prices, one at a time, and choose each next index from what we have seen. How much is that worth, and which prices should we read?
+A list of $n$ items is sorted by unknown prices $a_1\le\dots\le a_n$ in $[0,1]$. Item $i$ carries the weight $\lambda_i=2^{-(i+1)}$, so early items matter more. Later a query price $t$ arrives, and we must say where $t$ belongs: choose a slot $j\in\{0,\dots,n\}$, meaning ``$t$ goes after item $j$''. Each item placed on the wrong side of $t$ is charged its weight times its distance from $t$. With full information the cost is zero. With no information the best worst-case cost is a known constant $U(n)$ (Lemma~\ref{lem:noinfo}). Here we may first look at $K$ prices, one at a time, and choose each next index from what we have seen. How much is that worth, and which prices should we read?
 
 \subsection{Main result}
 Theorem~\ref{thm:main} gives the exact minimax value $A(n,K)$ for every $2\le K<n$, with an explicit optimal reader and an explicit worst-case input. Three features may be of interest.
 \begin{enumerate}
-\item \emph{An exact adaptive value on a non-symmetric convex class with a nonlinear target.} In information-based complexity, adaptive information gains at most a factor of two over non-adaptive information when one approximates a linear operator on a convex, balanced (centrally symmetric) class with linear information (Bakhvalov~\cite{Bakhvalov}; Gal and Micchelli~\cite{GalMicchelli}; Traub and Wo\'zniakowski~\cite{TraubWoz}; see also~\cite{NovakWozLetter}). Here the input class, the order simplex, is convex but not balanced, and the target is a piecewise-linear decision cost, not a linear operator. So the classical theorem does not apply. Known results on adaption for non-symmetric convex sets (Novak~\cite{Novak95,Novak95b}; Krieg, Novak and Ullrich~\cite{KNU24}) bound rates and constants for linear problems. They neither apply to nor predict an exact constant like ours.
-\item \emph{Certification by order.} The optimal reader differs from "read the cheapest prices first" in a way that has a one-line explanation. In sorted data a read value bounds its neighbours. Reading $a_2$ and finding it small certifies $a_1$ to within $a_2/8$ of regret, so $a_1$ need not be read (Section~\ref{sec:upper}). Which read comes first alternates with the parity of the budget.
-\item \emph{Where A000975 comes from.} The worst-case input is a scaled chain $8A\cdot(J_0,J_1,\dots,J_K,J_K,\dots,J_K)$. Skipping any single chain value $a_k$ then costs $\lambda_k(a_{k+1}-a_{k-1})/2$. Equalising these costs with halving weights forces $a_{k+1}-a_{k-1}\propto 2^{k}$, whose solution is the sequence of alternating binary digits $1010\dots_2=J_k$ (Section~\ref{sec:lower}).
+\item \emph{An exact adaptive value on a non-symmetric convex class with a nonlinear target.} In information-based complexity, adaptive information gains at most a constant factor over non-adaptive information when one approximates a linear operator on a convex, balanced (centrally symmetric) class with linear information; this classical result goes back to Bakhvalov~\cite{Bakhvalov}, Gal and Micchelli~\cite{GalMicchelli} and Traub and Wo\'zniakowski~\cite{TraubWoz}, as surveyed in~\cite{KNU24} and~\cite{NovakWozLetter} (we have read the latter two, not the originals). Here the input class, the order simplex, is convex but not balanced, and the target is a piecewise-linear decision cost, not a linear operator. So the classical theorem does not apply. Known results on adaption for non-symmetric convex sets, as surveyed in~\cite{KNU24} (which cites Novak~\cite{Novak95,Novak95b} for them), bound rates and constants for linear problems; we are not aware that they apply to or predict an exact constant like ours.
+\item \emph{Certification by order.} The optimal reader differs from the prefix reader, which reads $a_1$ first, in a way that has a one-line explanation. In sorted data a read value bounds its neighbours. Reading $a_2$ and finding it small certifies $a_1$ to within $a_2/8$ of regret, so $a_1$ need not be read (Section~\ref{sec:upper}). Which read comes first alternates with the parity of the budget.
+\item \emph{Where A000975 comes from.} A worst-case input is the scaled chain $8A\cdot(J_0,J_1,\dots,J_K,J_K,\dots,J_K)$. Skipping any single chain value $a_k$ then costs $\lambda_k(a_{k+1}-a_{k-1})/2$. Equalising these costs with halving weights forces $a_{k+1}-a_{k-1}\propto 2^{k}$, whose solution is the sequence of alternating binary digits ($J_k=1010\ldots$ in binary) (Section~\ref{sec:lower}).
 \end{enumerate}
 
 \subsection{Relation to other work}
@@ -87,7 +87,7 @@ Let $J_k=\lfloor 2^{k+1}/3\rfloor$ for $k\ge 0$ and $J_{-1}=0$, so $J=0,1,2,5,10
 \[
 B(n,K)=\frac{1-x}{2^{K+1}(4-3x)},\qquad \frac{1}{F(n,K)}=\frac{1}{B(n,K)}+8J_{K-3}.
 \]
-With $M=2^K$ and $e=8$ for even $K$, $e=16$ for odd $K$,
+With $M=2^K$ and $e=8$ for even $K$, $e=16$ for odd $K$ (indeed $J_{K-3}=(M/4-r_{K-3})/3$ and $e=8r_{K-3}$, so $1/F=[6M(4-3x)+(2M-e)(1-x)]/(3(1-x))$),
 \begin{equation}\label{eq:Fclosed}
 F(n,K)=\frac{3(1-x)}{26M-e-(20M-e)x}.
 \end{equation}
@@ -111,7 +111,7 @@ For every $2\le K<n$ the prefix reader has regret exactly $B(n,K)$. Hence it is 
 \end{proposition}
 
 \begin{remark}[Scope]\label{rem:scope}
-(i) Readers are deterministic and the regret is worst-case; randomised readers and average-case regret are not treated. (ii) The weights are $\lambda_i=2^{-(i+1)}$ throughout (Appendix~\ref{app:origin} explains their origin). The method uses only the run formula and the value $U(m)$, but the closed form depends on the weights. (iii) Ties are allowed. If one requires $a_1<\dots<a_n$, every cost below is continuous in $a$. So the lower bound holds as a supremum over strictly increasing inputs near the tied worst case, and $A(n,K)$ is unchanged. (iv) Readers that read fewer than $K$ values are covered, since an extra read never increases $\rho$ (it splits or shortens a run, see Lemma~\ref{lem:runs}, and $U$ is increasing).
+(i) Readers are deterministic and the regret is worst-case; randomised readers and average-case regret are not treated. (ii) The weights are $\lambda_i=2^{-(i+1)}$ throughout (Appendix~\ref{app:origin} explains their origin). The method uses only the run formula and the value $U(m)$, but the closed form depends on the weights. (iii) Ties are allowed. If one requires $a_1<\dots<a_n$, the value is unchanged: for strictly increasing $a$ the strict information set is dense in the closed one and $c$ is continuous, so $\rho$ is unchanged; $\rho(S,\cdot)$ is continuous by Lemma~\ref{lem:runs}, hence $\mathrm{OW}_K(w_\varepsilon)\to F$ along strictly increasing $w_\varepsilon\to w^*$. (iv) Readers that read fewer than $K$ values are covered, since an extra read never increases $\rho$ (it splits or shortens a run, $\mathrm{hi}-\mathrm{lo}$ and $2^{-i}$ do not increase, see Lemma~\ref{lem:runs}, and $U$ is increasing).
 \end{remark}
 
 \section{The regret of a set of known values}\label{sec:prelim}
@@ -287,7 +287,7 @@ Combine Theorems~\ref{thm:upper} and~\ref{thm:lower}.
 \end{proof}
 
 \begin{remark}[What binds]\label{rem:binds}
-The proof shows that a read set reaches exactly $F$ on $w^*$ only through runs of length one inside the chain, or through the run $\{K+1,\dots,n\}$ when $u=1$. Equivalently, the binding read sets are those that leave no two adjacent chain coordinates unread. Their number is $\sum_{u}\binom{K+2-u}{u}\binom{n-K-1}{u-1}$ (checked by enumeration for $n\le 13$, Appendix~\ref{app:computation}). The tail values of $w^*$ are not pinned: raising them cannot lower $\mathrm{OW}_K$, since it only lengthens runs, and $\mathrm{OW}_K\le A=F$.
+In the proof, the exhibited run costs exactly $F$ only for runs of length one inside the chain, or for the run $\{K+1,\dots,n\}$ when $u=1$. One can check (and enumeration for $n\le 13$ confirms) that the binding read sets are those that leave no two adjacent chain coordinates unread. Their number is $\sum_{u}\binom{K+2-u}{u}\binom{n-K-1}{u-1}$ (checked by enumeration for $n\le 13$, Appendix~\ref{app:computation}). The tail values of $w^*$ are not pinned: raising them (keeping the input sorted and $\le1$) cannot lower $\mathrm{OW}_K$, because the run exhibited in each case of the proof has its lower end at a chain value and its upper end at $1$ or at a tail value; and $\mathrm{OW}_K\le A=F$.
 \end{remark}
 
 \section{Proofs of the corollaries}\label{sec:cor}
@@ -315,8 +315,8 @@ since both pairs have the same $x$.
 \section{Discussion and open questions}
 \begin{enumerate}
 \item \emph{Randomised readers.} Lemma~\ref{lem:oneworld} is a deterministic argument. A randomised reader faces a distribution over read sets, and the value may be smaller.
-\item \emph{Other weights.} The run formula holds for any positive weights, with $U(m)$ replaced by the corresponding no-information value. The covering argument in Lemma~\ref{lem:noinfo} needs only $T_j<\lambda_1$ for $j\ge1$ to locate the maximum. Is there a closed form for geometric weights $q^{i}$ with other ratios $q$, and does the parity structure survive?
-\item \emph{Continuous messages.} Appendix~\ref{app:origin}'s original question concerns $k$ real numbers computed continuously from all prices before $t$ is known; its exact value is $1/V(n,k)=3\cdot2^{k+2}-8+2^{k+1}/(1-2^{-(n-k)})$ (an internal result, independently reviewed, not part of this paper). What adaptive branching adds to continuous messages is open.
+\item \emph{Other weights.} The run formula holds for any positive weights, with $2^{-i}U(m)$ replaced by the no-information value of the run's own weight block (which then depends on $i$ as well as $m$; the factorisation $2^{-i}U(m)$ is special to geometric weights). The covering argument in Lemma~\ref{lem:noinfo} needs only $T_j<\lambda_1$ for $j\ge1$ to locate the maximum. Is there a closed form for geometric weights $q^{i}$ with other ratios $q$, and does the parity structure survive?
+\item \emph{Continuous messages.} Appendix~\ref{app:origin}'s original question concerns $k$ real numbers computed continuously from all prices before $t$ is known; an internal, unpublished result (not proved here) gives its exact value. What adaptive branching adds to continuous messages is open.
 \end{enumerate}
 
 \appendix
@@ -335,7 +335,7 @@ All computations use exact rational arithmetic. None is needed for the proofs; t
 \begin{itemize}
 \item The results were obtained in an AI-assisted research project. The upper and lower bounds were each checked by an independent AI reviewer with no shared context. Both accepted the proofs with caveats, and every requested correction was made, with the replaced wording kept on record. \textbf{No human mathematician has checked this manuscript.} No part is formally verified (a Lean formalisation is scoped in a separate note).
 \item This manuscript restates the proofs in one place. Lemma~\ref{lem:R2} at $K=2$ (the base case via $U$) and the lower half of Proposition~\ref{prop:prefix} are presented here in a form not separately reviewed before.
-\item Novelty is unconfirmed. Full texts read: \cite{HdL,KNU24,KNUcont,NovakWozLetter} and the MST-with-uncertainty paper of Erlebach et al. Not obtained or not read: \cite{Feder,KhannaTan,Kahan,Novak95b,GalMicchelli}, and the Traub--Wasilkowski--Wo\'zniakowski survey.
+\item Novelty is unconfirmed. Full texts read: \cite{HdL,KNU24,KNUcont,NovakWozLetter} and the MST-with-uncertainty paper of Erlebach et al. Not obtained or not read (cited only through the sources above): \cite{Feder,KhannaTan,Kahan,Novak95,Novak95b,GalMicchelli,Bakhvalov,TraubWoz,ErlebachHoffmannSurvey}, and the Traub--Wasilkowski--Wo\'zniakowski survey.
 \item Points a referee should attack first: Lemma~\ref{lem:runs} (reduction to independent runs, including boundary thresholds and degenerate runs); Step 2 of Lemma~\ref{lem:noinfo} (supremum attained over open threshold intervals); the composition and the $v=1$ edge case in Lemmas~\ref{lem:R1} and~\ref{lem:R2}; exhaustiveness of the case split in Theorem~\ref{thm:lower}; and the modelling choices in Remark~\ref{rem:scope}.
 \end{itemize}
 

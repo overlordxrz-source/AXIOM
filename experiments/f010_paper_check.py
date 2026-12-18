@@ -116,7 +116,12 @@ nnum, nden = sp.fraction(num)
 Q = (26 * M - 56) - (60 * M - 168) * x + (40 * M - 112) * x ** 2
 ratio = sp.simplify(nnum / Q)
 print("even-step numerator / Q =", ratio, "; denominator =", sp.factor(nden))
-check("sym even step quadratic", ratio.free_symbols == set() or sp.simplify(ratio).is_number)
+check("sym even step quadratic: ratio is a positive constant", ratio.is_number and ratio > 0)
+f1, f2 = [fa for fa, _ in sp.factor_list(nden)[1]]
+for xv in (sp.Rational(1, 128), sp.Rational(1, 4), sp.Rational(1, 2)):
+    for Mv in (16, 64, 2 ** 20):
+        check(f"denominator factors negative at M={Mv}, x={xv}",
+              f1.subs({M: Mv, x: xv}) < 0 and f2.subs({M: Mv, x: xv}) < 0)
 check("quadratic vertex at 3/4", sp.simplify((60 * M - 168) / (2 * (40 * M - 112)) - sp.Rational(3, 4)) == 0)
 check("quadratic at x=1/2 is 6M", sp.expand(Q.subs(x, sp.Rational(1, 2)) - 6 * M) == 0)
 # exact spot-check of the inequality itself for M = 16..2^20, x on a grid in (0,1/2]
