@@ -50,5 +50,5 @@ In every case the regret is at least B, so A(n,K) ≥ B. ∎ (The witnesses have
 
 * The same witness fails: zeros in the prefix give gaps of length 0, so a reader skips them for free. Worlds in {0, v₀, 1}ⁿ give a bound of 0 at K ≥ 4 (forecast L2 missed).
 * At (5,4), richer worlds give one-world bounds of 7/1280 (grid 1/10) and 3/512 (grid 1/20 and the dyadic world (0, 1/16, 1/8, 1/4, 1/2)), against B = 1/160. That is at most 93.75% of B.
-* The full grid game at (5,4), G = 5, gives A_G = 3/640, below the reviewer's reader on the same grid (1/160). This is only a lower bound on A. It does not show that a better continuous reader exists. G = 10 is running.
+* The full grid game at (5,4), G = 5, gives A_G = 3/640, below the reviewer's reader on the same grid (1/160). At G = 10 it gives A_G = 7/1280, again below the reviewer's reader on the same grid (1/160). **Forecast L4 (.55, A_G = B) missed.** These are lower bounds on A, so they do not show that a better continuous reader exists. Bracket: 3/512 ≤ A(5,4) ≤ 1/160.
 * Open: is A(n,K) = B(n,K) for K ≥ 4? If not, adaptivity beyond the reviewer's reader (spending reads on the prefix adaptively) has value.

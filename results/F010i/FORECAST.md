@@ -12,3 +12,11 @@
 
 ## Added before the (5,4) game run (after seeing L2's partial miss; exploratory, not counted)
 * L4 (.55) The full grid game at (5,4), G = 5 and G = 10 (both contain v₀ = 1/5), gives A_G = B(5,4) = 1/160. Then the one-world bound is merely weak at K ≥ 4 (the adversary needs several worlds). If A_G < 1/160 on both grids, that is only a lower bound, so it does NOT show a better reader exists. A better reader would have to be exhibited on the continuum.
+
+## Scoring (2026-12-17)
+* L1 hit (every LB1 ≤ B; witnesses reproduced).
+* L2 **missed**: equality for K = 2, 3 (all n ≤ 7, extended to 8), but LB1 = 0 at K ≥ 4 on {0, v₀, 1}.
+* L3 hit for K = 2, 3: maximizing world (0, v₀ × (K−1), 1 × (n−K)).
+* Stop rule fired at K ≥ 4: on richer grids, (5,4) gives 7/1280 (1/10) and 3/512 (1/20 and dyadic) < 1/160. Gap recorded; A = B not claimed for K ≥ 4.
+* L4 **missed**: full game at (5,4) gives 3/640 (G = 5) and 7/1280 (G = 10), both below the reviewer's reader on the same grids.
+Brier over L1–L4 (.99 hit, .65 miss, .50 hit, .55 miss) = (.0001 + .4225 + .25 + .3025)/4 = .244.
