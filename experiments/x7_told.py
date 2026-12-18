@@ -60,7 +60,7 @@ def extend_hom(O, e, gens, imgs):
     return phi
 
 
-def count_sigma(G, O, cap):
+def count_sigma(G, O, cap, first=None):
     """Number of labellings sigma consistent with the givens G (-1 = unknown), up to cap."""
     n = len(O)
     cells = [(int(x), int(y), int(G[x, y])) for x, y in np.argwhere(G >= 0)]
@@ -117,6 +117,8 @@ def count_sigma(G, O, cap):
             i += 1
         if i == n:
             count[0] += 1
+            if first is not None and not first:
+                first.append(list(sigma))
             return
         l = order[i]
         for v in range(n):
@@ -146,33 +148,13 @@ def told_status(G, O, aut=None):
 
 
 def told_table(G, O):
-    """One table consistent with the givens under 'isomorphic to O' (None if none): first sigma found."""
-    n = len(O)
-    found = []
+    """One table consistent with the givens under 'isomorphic to O' (None if none). Uses count_sigma's
+    propagating search (v2, 2026-12-18: v1 searched without propagation and stalled; see X7 G3 reading)."""
     import numpy as _np
-    # reuse count_sigma's search by a cap of 1 and capture sigma via a wrapper
-    cells = [(int(x), int(y), int(G[x, y])) for x, y in _np.argwhere(G >= 0)]
-    sigma = [-1] * n; used = [False] * n
-    def ok():
-        return all(O[sigma[x]][sigma[y]] == sigma[z] for x, y, z in cells
-                   if sigma[x] >= 0 and sigma[y] >= 0 and sigma[z] >= 0)
-    order = sorted(range(n), key=lambda l: -sum(l in c for c in cells))
-    def rec(i):
-        if found:
-            return
-        if i == n:
-            found.append(list(sigma)); return
-        l = order[i]
-        for v in range(n):
-            if not used[v]:
-                sigma[l] = v; used[v] = True
-                if ok():
-                    rec(i + 1)
-                sigma[l] = -1; used[v] = False
-                if found:
-                    return
-    rec(0)
-    if not found:
+    n = len(O)
+    first = []
+    count_sigma(G, O, cap=1, first=first)
+    if not first:
         return None
-    s = found[0]; inv = {v: k for k, v in enumerate(s)}
+    s = first[0]; inv = {v: k for k, v in enumerate(s)}
     return _np.array([[inv[O[s[x]][s[y]]] for y in range(n)] for x in range(n)])
