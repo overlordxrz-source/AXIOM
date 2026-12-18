@@ -1,0 +1,26 @@
+# F027 reading: blind test of H-robust (prereg stamped 23:57:26 GMT; NOT reviewed)
+
+|cell (A = M)|real relative gain|b = 2: gap rate, mean gain|predicted|outcome|
+|---|---|---|---|---|
+|G2 CAP34 g=6|.500|1.00, .250|robust|**miss** (gain halved)|
+|G2 CAP34 g=8|.333|1.00, .333|robust|hit|
+|F010 (4,3,8) full|.250|0.00, 0|robust|**miss** (gain destroyed)|
+|F010 (5,3,8) mid|.444|1.00, .111|robust|**miss**|
+|all four robust (p .25)|–|–|–|**miss**|
+Brier .26; 1 of 5.
+
+**H-robust is WITHDRAWN.** Reaching the one-input bound does not make a gain robust to fine shuffles. The F026
+pattern was a coincidence of 5 cells. The blind test worked as designed: a pattern found after the fact did not
+survive new cases. The contrast direction (A > M ⇒ fragile) was never testable, because no new gap cell had A > M.
+
+**State of the Vagalinski line after F020–F027.** Every candidate cross-domain property tested this session is
+withdrawn, generic, or shown to hold by construction:
+- the mechanism shares (resolution-dependent);
+- the zoom limits (no comparable gap in shortest paths with independent weights);
+- the saddle (necessary only, and standard);
+- A = M (carried by observation geometry);
+- the shared carrying scale (W6 missed);
+- H-robust (blind 1/4).
+
+What remains true and reusable: a validated zoom procedure, a null-model method (local shuffles), the saddle
+explanation of zero-gain cases, and the exact computational tools.
