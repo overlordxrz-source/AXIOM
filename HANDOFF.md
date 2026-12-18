@@ -12,8 +12,11 @@
   * **Live lead for Vagalinski:** which couplings between observations create adaptive value. F010 order: yes.
     Route order: no. Conservation: yes. Next, find one principle that predicts these three, then forecast a fourth
     before computing it.
-* **Review of F022 and F023 RUNNING** (research/reviews/REVIEW_F022_F023.md; packet PACKET_F022_F023.md). When it
-  returns: commit it, apply corrections, update IDEAS-LEDGER I-1.
+* **F022 and F023 reviewed: both established with caveats; corrections applied** (commit 80a1634).
+  * F022's rounding law is withdrawn.
+  * F023's "no gain with independent weights" holds only for the computed cells: there is no general proof, and the
+    random search had no positive control.
+  * F023's design-flaw diagnosis and its 11/13 remark are withdrawn.
 * HRLR's second domain is still the owner's choice.
 
 ## Resume here · 2026-12-18 ~21:30 GMT (latest): owner's idea I-1 (zoom); F022 passed, not reviewed
