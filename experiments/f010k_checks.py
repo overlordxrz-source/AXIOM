@@ -6,7 +6,25 @@ from itertools import combinations_with_replacement as cwr
 from experiments.f010k_dc import D, runs
 from experiments.f010k_family import F, wstar
 from experiments.f010i_oneworld import lb1
-from experiments.f010j_reader import new_reader, reviewer, run_reader
+from experiments.f010j_reader import run_reader
+
+
+def new_reader(known, c=Q(1, 21)):     # F010j's reader with exact thresholds (its file compares Fractions with the float 1/5)
+    if not known: return 1
+    a2 = known[1]
+    if a2 < c:
+        for i in (2, 3, 4):
+            if i not in known: return i
+    if 0 not in known: return 0
+    if 3 not in known: return 3
+    rel = (known[3] - a2) / (1 - a2) if a2 < 1 else Q(1)
+    return 2 if rel >= Q(1, 5) else 4
+
+
+def reviewer(known, v0=Q(1, 5)):
+    for i in (0, 1, 3):
+        if i not in known: return i
+    return 2 if known[3] >= v0 else 4
 from experiments.f010_adaptive import U
 
 
@@ -24,7 +42,7 @@ if __name__ == '__main__':
         t0 = time.time(); w = wstar(n, K); pts = (Q(0),) + w + (Q(1),)
         ts = sorted({a + Q(k, 120) * (b - a) for a in pts for b in pts if b > a for k in range(121)})
         v = lb1(w, K, ts, Q); say(check='Q2 lb1 on w*', n=n, K=K, lb1=str(v), F=str(F(n, K)), equal=v == F(n, K), n_t=len(ts), sec=round(time.time() - t0))
-    for name, ch, dens, target in (('new (read a2 first, c=1/21)', lambda k: new_reader(k, Q(1, 21)), (21, 42), Q(1, 168)), ('published', reviewer, (10, 20), Q(1, 160))):
+    for name, ch, dens, target in (('new (read a2 first, c=1/21)', new_reader, (21, 42), Q(1, 168)), ('published', reviewer, (10, 20), Q(1, 160))):
         for den in dens:
             t0 = time.time(); best, arg, cnt = Q(-1), None, 0
             for w in cwr(range(den + 1), 5):
