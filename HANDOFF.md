@@ -1,5 +1,19 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-19 ~00:00 GMT (latest): F024 saddle test; Vagalinski framings exhausted for now
+
+* **[F024 reading](results/F024/READING.md), not reviewed.**
+  * M ≤ A ≤ N, and a saddle (M = N) forbids gain. This explains every zero-gain case (16/16 shortest-path cells).
+  * Breaking the saddle is necessary, not sufficient: the blind test was 2/4 (PAIR coupling: no saddle, no gain;
+    the decision-tree versus certificate gap). The predictor is withdrawn as a sufficient criterion.
+  * F010 has A = M (the one-input bound is tight) in all 20 discrete cells; CAP does too, PAIR does not. Open
+    question: does "A = M" mark a class of problems?
+* **Vagalinski: three framings tested, no non-constructed invariant** (mechanism shares, zoom limits, saddle). Do
+  not continue with toy variants by default. Options for the owner: (i) the "A = M" class question; (ii) the
+  owner's readings (b) structure function and (c) simulate-and-compare, untested; (iii) pause Vagalinski for HRLR.
+  Review of F024 not done yet; it is needed before citing.
+* HRLR's second domain is still the owner's choice (symmetric SAT recommended).
+
 ## Resume here · 2026-12-18 ~22:00 GMT (latest): F023 shortest paths; review of F022+F023 RUNNING
 
 * **[F023 reading](results/F023/READING.md), not reviewed.**

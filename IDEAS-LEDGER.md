@@ -52,3 +52,8 @@ Outcome: reading (a) **passed its first test on F010, not reviewed** ([F022 read
 3. Problems whose zoom limits coincide (the universality reading, d).
 4. A trick transfers when the two problems share the coarse structure the trick uses. This converges with the
    owner's answer 4.
+
+### I-1 follow-up (2026-12-18): the "which couplings create value" lead → F024 saddle test (not reviewed)
+A saddle (one hardest input beats every fixed plan) explains all observed zero-gain cases. Breaking it is necessary
+but not sufficient: the blind test was 2 of 4 (PAIR missed). See [F024 reading](results/F024/READING.md). Outcome for
+I-1 overall: **opened a direction** (zoom procedure, coupling question). No cross-domain invariant yet.

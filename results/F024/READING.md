@@ -1,0 +1,56 @@
+# F024 reading: does a saddle point predict where adaptive reasoning pays? (NOT reviewed)
+
+Prereg stamped 23:37:29 GMT. Blind predictions stamped 23:38:47 GMT, after computing M and N only. Code:
+`experiments/f024_saddle.py`, `f024_blind.py`. Summary in `summary.txt`.
+
+M (hardest single input met with its best fixed set) ≤ A (adaptive) ≤ N (best fixed set). M = N forbids a gain
+(proved; standard min–max).
+
+## Main run
+|family|cells|sandwich violations|no-gain cells with a saddle|no-saddle cells with a gain|gap cells with A = M|
+|---|---|---|---|---|---|
+|S: shortest paths, G1 and G2 × BOX/ORD/SUM|18|0|16/16|2/2|1/2 (G2 SUM g=8: M 4/8 < A 5/8 < N 6/8)|
+|F: discretised F010, 20 cells|20|0|2/2|18/18|**18/18** (A = M in all 20)|
+|B: Boolean, worst case, 10,560 instances|10,560|0|8,190/8,874|1,686/2,370 (71%)|1,686/1,686 (automatic for 0/1 loss)|
+
+## Blind step (new couplings on G2, predictions fixed from M and N alone)
+|coupling|g|M|A|N|prediction|outcome|
+|---|---|---|---|---|---|---|
+|PAIR (a1 = b2)|4, 8|2, 5|**4, 8**|4, 8|gain|**miss, miss** (no gain although no saddle)|
+|CAP (route totals ≤ g)|4, 8|2, 5|**2, 5**|4, 8|gain|hit, hit (and A = M)|
+|CROSS, NEAR|4, 8|–|= N|–|forced no gain|not predictions|
+
+## Forecasts, scored as worded
+|#|p|outcome|
+|---|---|---|
+|V1 sandwich, and saddle ⇒ no gain|.99|yes|
+|V2 S: every no-gain cell has a saddle|.65|yes (16/16)|
+|V3 S: G2 SUM has no saddle and A = M|.50|**no** (A > M at g = 8)|
+|V4 F: A = M in every cell|.65|yes (20/20)|
+|V5 B: A = M fails somewhere|.90|yes (684 instances)|
+|V6 a missing saddle gives a gain in ≥ 90% of such cells|.55|**no** (71% overall, driven by B)|
+Main Brier .135, 4/6. Blind: PAIR 2 misses, CAP 2 hits, "A = M in all four" missed. Brier .304, 2/5.
+
+## What it means
+1. **A saddle explains every "no gain" case we have seen.** Independent weights and route-order coupling (F023)
+   leave a saddle: one hardest input beats every fixed plan, so adapting cannot help. In plain words: if one
+   situation is worst whatever you plan to check, checking cleverly is useless. This is standard min–max, applied
+   here as an explanation of F023's zero-gain cells. Proved direction plus 16/16 observed. It is **not a general
+   proof** that box uncertainty always gives a saddle.
+2. **Breaking the saddle is necessary but not sufficient.**
+   - The blind test failed on PAIR: no saddle, yet no gain. Each input has a cheap "certificate" (the best plan for
+     that input) that no adaptive reader can find in time.
+   - This is the decision-tree-depth versus certificate-complexity gap known in query complexity.
+   - So M and N alone do not predict a gain. **The predictor is withdrawn as a sufficient criterion** after one
+     blind test.
+3. **F010 is special in one exact way:** its adaptive value equals the one-input bound (A = M) in all 20 discrete
+   cells, as in the continuum theorem. CAP also has A = M; PAIR and G2+SUM at g = 8 do not. Whether "A = M" marks a
+   class of problems (certificates findable on the fly) is an open question. It is not a claim.
+
+**State of the Vagalinski line.** Three framings are now tested and none gives a non-constructed cross-domain
+invariant:
+- the mechanism shares (F020/F021: resolution-dependent);
+- the zoom limits (F022/F023: no comparable gap in the second domain);
+- the saddle (F024: necessary only, which is known).
+
+The one positive, reusable fact is item 3's question. **Do not continue with toy variants by default.**
