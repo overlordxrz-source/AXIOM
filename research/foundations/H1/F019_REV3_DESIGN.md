@@ -92,3 +92,22 @@ is already a theorem-level programme in the stochastic setting, so it cannot be 
 F010's exact 9/13 lives, and **mechanism-level predictors** such as certification by implication, as opposed to
 function classes. Any registration must (1) read 2504.15547's related-work section and 1608.00673 in full, and
 (2) state the claimed difference from this literature in one sentence before forecasts are fixed.
+
+**Read 2026-12-18:** Li–Liu–Zhang, arXiv 2504.15547v2: abstract, §1 (definitions, Theorems 1.1–1.4, Table 1), and
+§1.1 *Other related work* read verbatim. The fetch was truncated after §1.3.1; the bibliography was not seen.
+- **The cited gaps are all for stochastic probing with independent items, organised by objective class or
+  constraint type:**
+  - coverage: constant;
+  - monotone submodular: ≤ 3, and 2 for multi-value probing;
+  - matroid-constrained submodular: exactly e/(e−1);
+  - XOS of width W: O(log W);
+  - symmetric norms: O(log n);
+  - p-supermodular norms: O(p);
+  - general monotone norms: O(log² n), new in this paper;
+  - lower bounds up to 2^{Ω(√n)} for some monotone objectives.
+- **Not found there:**
+  - a worst-case or adversarial-input setting;
+  - order-constrained inputs, or a decision made after a later query;
+  - any characterisation of the gap by how observations certify or imply one another.
+- So the candidate's difference stands, within what was read: an exact minimax gap on order-constrained inputs,
+  predicted by an observation-implication structure.
