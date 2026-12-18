@@ -140,3 +140,27 @@ skips.
 - **Kill rule:** if C < A in the second domain by more than numerical noise (exact arithmetic: any gap), P is false
   as a cross-domain predictor. If C = A there **and** the monotone-integration contrast is confirmed (C = A = N),
   P is a candidate structure. Record either outcome.
+
+### F010 check of predictor P (2026-12-18), with a definition refinement disclosed before any second domain
+- **The parity reader (manuscript Def. 4.3, Lemmas 4.1–4.2) is not certification-only in the literal sense above**
+  ("skip, then take the next item of a *fixed* prefix order"). After a skip of a₁ the budget parity flips, and so does
+  which tail item is read next. The read *order* is a fixed function of the state (offset, remaining budget), but the
+  state depends on earlier skips.
+- **Refined definition (made after looking at F010, before any second domain).** A reader is *certification-only*
+  if, at every state, its next candidate item j(state) is a function of the state alone, and its **only**
+  value-dependent act is: skip j when j's feasible range (given the order constraints and the values read so far) is
+  at most τ(state) times the current scale; otherwise read j.
+  - Under this definition the parity reader is certification-only. K odd: read the first tail item (τ = 0). K even:
+    read the second tail item, then skip the first if its range [lo, a₂] is narrower than c·scale.
+  - So **P holds on F010 by Theorem 2.5**.
+- **Risk found: P may be automatic in one-dimensional order domains.** In monotone threshold classification, the
+  optimal adaptive strategy is binary search. That is also certification skipping: a label read at the midpoint
+  certifies a whole side. So a second domain built on a total order would probably confirm P **by construction**.
+  The first candidate (monotone threshold classification) is therefore **withdrawn**.
+- **Requirement for the second domain:** implications between observations that do **not** come from a total
+  order, and a value-dependent choice that is not obviously a skip. Candidates to examine (count before building):
+  - short-circuit evaluation of Boolean formulas (AND/OR trees) under a read budget with a weighted error cost,
+    where certification means that one leaf fixes a subtree;
+  - shortest paths with edge-weight probes, where certification means a probed lower bound rules out a route.
+  Either may still make P automatic. The by-construction test (write the general argument for why P would hold
+  automatically, and look for where it breaks) comes **before** any forecast.
