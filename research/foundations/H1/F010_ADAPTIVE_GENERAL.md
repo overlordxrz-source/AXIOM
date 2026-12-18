@@ -21,7 +21,7 @@ So the published reader is optimal exactly for K ≤ 3. Above that, the optimal 
 ## The parity reader
 * **K odd:** read a₁. Then run the (n − 1, K − 1) reader on a₂,…,aₙ rescaled to [a₁, 1].
 * **K even:** read a₂. If a₂ < c = 8F(n,K), skip a₁ and run the (n − 2, K − 1) reader on a₃,…,aₙ rescaled to [a₂, 1]. Otherwise read a₁, then run the (n − 2, K − 2) reader on the rescaled tail.
-At K = 2 this is the published reader (c = v₀); at K = 3 it differs from it only by rescaling the threshold to the tail [corrected after review: "At K = 2 and 3 this is the published reader"]. From K = 4 they differ: the published reader always reads a₁ first, while at even budgets the parity reader reads a₂ first and reads a₁ only if a₂ ≥ c. A small a₂ pins a₁ to within a₂/8 of regret, so a₁ is skipped.
+At K = 2 this is the published reader (c = v₀); at K = 3 it differs from it only by rescaling the threshold to the tail [corrected after review: "At K = 2 and 3 this is the published reader"]. From K = 4 they differ in which price is read first [wording made consistent with the K = 3 correction]: the published reader always reads a₁ first, while at even budgets the parity reader reads a₂ first and reads a₁ only if a₂ ≥ c. A small a₂ pins a₁ to within a₂/8 of regret, so a₁ is skipped.
 
 ## Proof of Theorem 1
 **Separation at a read price** (F010j, stated there for r = 2; for r = 1 the prefix is empty). Once a_r = v is known, every challenge t < v is served by a slot j < r, and the cost then depends only on a₁,…,a_{r−1} ∈ [0, v] (original weights). Every t ≥ v is served by a slot j ≥ r, and the cost then depends only on the tail on [v, 1], whose weights are divided by 2^r. Leaf regret is the larger of the two. Hence:
