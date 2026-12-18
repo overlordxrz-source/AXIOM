@@ -1,6 +1,33 @@
-# AXIOM handoff — live (2026-12-18 ~03:10 GMT, third account session)
+# AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · session 2026-12-18 (third account): F010 manuscript + Lean T0, F019 rev 2 run, X7 G1 run
+## Resume here · 2026-12-18 ~03:45 GMT: F010 corrected + compiled + Lean T1; F019 reviewed; X7 G2 running
+
+Owner said yes (2026-12-18) to the Mathlib and LaTeX downloads; both are done. Sharing the manuscript with a human reviewer is **still the owner's call**, and nothing has left the machine.
+* **F010 manuscript:** [reviewed](research/reviews/REVIEW_F010_PAPER.md), **established with caveats**, no mathematical gap. The reviewer's own evaluator from Definition 2.2 gives 1/168 and 3/440, and the minimum equals F at 12 pairs up to n = 7. All corrections R1–R5 and O1–O6 are applied (commit 74d45e1). R1: the abstract's "cheapest prices first" sentence was false; the reader with value B is the prefix reader. Withdrawn wording is kept verbatim in [README](research/papers/F010/README.md). **PDF compiled:** research/papers/F010/adaptive_reading.pdf (tectonic; two cosmetic overfull lines). The script's sign check is strengthened: 10,799 checks, 0 failures.
+* **Lean T1 done** ([SCOPE](formal/F010/SCOPE.md), `formal/F010/lean/F010/LowerBound.lean`, Lean v4.38.0-rc1 + Mathlib, a Lake project with the Mathlib revision pinned):
+  * Proved for every 2 ≤ K < n and every read set of size K: there is an unread run with cost on w* ≥ F, where F is defined exactly as in Definition 2.4. This is the whole case split of Theorem 5.2.
+  * Also proved: fact (iii) over ℚ; w* is a valid input.
+  * Controls: F(3,2), F(5,4), F(6,4); the bound is tight; scaling by 1.01 or 0.99 breaks it.
+  * Standard axioms only. 3 negative controls fail.
+  * **Boundary:** the run formula (Lemma 3.3) is not formalised (T2), nor is the upper bound (T3).
+  * Build: `cd formal/F010/lean && lake env lean F010/LowerBound.lean`. The `.lake` folder (several GB) is git-ignored; recreate it with `lake exe cache get`.
+* **Novelty ledger:** the Novak 1995 JAT 82 fetch was refused (403), so it is recorded as unread. Novelty is still unconfirmed.
+* **F019 rev 2:** [reviewed](research/reviews/REVIEW_F019.md), **established with caveats**. Corrections are in the [report](research/experiment_reports/F019.md) and in a separate [amendments file](research/preregistrations/F019_AMENDMENTS.md); the stamped preregistration stays byte-identical. Key caveats:
+  * In the lattice-path domain (D2) the sign is nearly forced by the model, so V2 tested magnitude only. The real direction test is in test trees (D1), at about 2 se.
+  * The effect lives in the non-flat instances, post hoc: D1 −.100 (se .028), D2 −.086 (se .011).
+  * V1 is uninformative.
+  * Price perturbation is now closed as a source of evidence for set-level structure in optimal trajectories.
+* **X7 G2 (HRLR), protocol stamped 03:38:41 GMT, counted run RUNNING** (detached; writes results/X7/g2/run.jsonl, then `exit`; worst case about 3.5 h).
+  * Protocol: [X7_G2](research/preregistrations/X7_G2.md).
+  * (a) Uniqueness of the O completion by z3, using `experiments/x7_smt.py` (function encoding with all ground associativity equations; solve, block the model, solve again), at givens of .04–.10, 10 draws each, compared with G1 deduction on the same givens.
+  * (b) Sample-and-complete repair at 40% givens with 10% or 20% wrong.
+  * Forecasts S1–S6 and R1–R3 are fixed.
+  * Disclosed: backtracking search on G1's rules failed (node cap, no tables found), so z3 replaced it.
+  * **When `results/X7/g2/exit` exists:** score the forecasts as worded, write results/X7/g2/READING.md, commit, and queue an independent review.
+
+**Do next, in order.** (1) Score X7 G2 and review it. (2) F010: Lean T2 (the run formula, over ℝ or ℚ, as a sup/min/sup statement) or T0′ for the upper-bound algebra; read Gal–Micchelli if an open copy turns up; the owner decides about a human reviewer. (3) F019 next design: does the core of the optimal set transfer through a formal reduction between domains? Register it with a "holds by construction?" column, and check first that the sign is not forced by the model (the D2 lesson). (4) X7 gate design based on G2: target only the regions where both baselines fail.
+
+## Earlier this session · 2026-12-18 (third account): F010 manuscript + Lean T0, F019 rev 2 run, X7 G1 run
 
 * **F010 manuscript** [research/papers/F010/adaptive_reading.tex](research/papers/F010/adaptive_reading.tex) (amsart; self-contained, all proofs inlined: run formula, no-information value, parity reader, lower bound, prefix-reader proposition; scope, provenance, attack points). **Not compiled**: tectonic has no local cache, so compiling needs a download (owner's yes). Check script [f010_paper_check.py](experiments/f010_paper_check.py): 10,790 exact checks pass, and 4 negative controls fail as required (forecast P1–P4 hit, [results/F010_paper](results/F010_paper/)). **Independent review of the manuscript: see the REVIEW_F010_PAPER line below** (packet research/reviews/PACKET_F010_PAPER.md). New in this form and not reviewed before: the K = 2 base step via U, and the lower half of the prefix-reader proposition (regret exactly B). No human has checked any of it.
 * **F010 prior art, sixth pass** ([ledger](research/foundations/H1/F010_NOVELTY.md)): full texts read of Halldórsson–de Lima (query-competitive sorting), Erlebach et al. (MST with uncertainty), Krieg–Novak–Ullrich ×2 (adaption, continuous measurements) and the Novak–Woźniakowski adaption letter. None has the budgeted minimax-error problem. The classical "adaption does not help" theorem needs a linear operator on a balanced class, and both hypotheses fail here. Unread, and most relevant: Novak 1995 (JAT 82, non-symmetric convex sets), Gal–Micchelli 1980, Feder et al. 2003, Khanna–Tan 2001. **Novelty unconfirmed.**
