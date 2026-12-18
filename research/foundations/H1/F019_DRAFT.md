@@ -22,3 +22,10 @@
 **Prior art to read before registering.** Sensitivity and robustness of optimal policies (MDP perturbation analysis); stability of optimal decision trees; the F010 grid-artefact review (REVIEW_F010_ADAPTIVE). Search the repo (F017, F018, REVIEW_F017) for any earlier "second domain" test. None was found on 2026-12-18 (grep for "second domain", "across domains", "F019").
 
 **Cost.** Grid games at n ≤ 5, G ≤ 10 take seconds to minutes each, so a few hundred instances is about one hour of one process.
+
+## Prior-art pass 1 (2026-12-18, from search abstracts only; the papers are not read yet)
+* **Tolerances / stability regions in discrete optimisation** (e.g. arXiv 1309.4242): the largest cost change under which an optimal solution stays optimal. F017's margin certificate is this idea, applied to properties shared by all optima. So the *certificate* is classical. The open part is the empirical comparison of set-level and member-level stability across domains.
+* **Sensitivity analysis of decision trees** (Kamiński, Jakubczyk and Szufel, CEJOR 26 (2018), PMC5767274): stability of the expected-value-optimal strategy under probability perturbations, and multiple optimal strategies as a nuisance. Closest in spirit to F017's "set" view. Read it in full before registering.
+* **Rashomon sets of decision trees** (arXiv 2610.04385): sets of near-optimal trees used for robustness. They are near-optimal *predictive* trees, not optimal information-acquisition strategies, but the "set, not member" stance is shared. Cite it.
+* **Exact optima jump at ties; tolerance restores continuity** (arXiv 2606.18830, LPs): this predicts the F017 member-level instability from tie-breaking alone. It supports W2, the forecast that the gap vanishes when ties are rare.
+Consequence for registration: claim no novelty for the certificate or for "sets are more stable". The test is whether the *size* of the set-minus-member gap tracks the tie rate across two structurally different domains.
