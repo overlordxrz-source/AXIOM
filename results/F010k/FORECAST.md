@@ -52,3 +52,7 @@ Brier (.04 + .9025)/2 = .471.
 * Q2 (.90) **miss** as worded: lb1 = F at (6,4), (7,5), (8,6), but 671/94464 < F at (7,4) on the k/120 t set. Cause found after the run: the worst t of a 3-run is at 4/11 of its gap. Post hoc, with the no-information worst points added, lb1 = 7/984 = F.
 * Q3 (.97) hit: read-a₂-first reader's exact leaf regret max = 1/168 on 1/21 and 1/42 grids; published reader exactly 1/160 on 1/10 and 1/20.
 Brier (.0009 + .81 + .0009)/3 = .271.
+
+## Corrections after review (2026-12-18)
+* M5's registered scope was 4 ≤ K ≤ n − 2, n ≤ 9: 10/10 pairs exact (the 20/20 quoted above also counts K = 2, 3).
+* Brier for F010k with M4 excluded (seen in a smoke run first): (.0009 + .0009 + .0225 + .36 + .25)/5 = .127, beside .132 with M4.

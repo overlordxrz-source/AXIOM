@@ -1,4 +1,4 @@
-# F010 · At four or more reads, the published adaptive reader is not optimal: A(5,4) = 1/168 < 1/160 (not yet reviewed)
+# F010 · At four or more reads, the published adaptive reader is not optimal: A(5,4) = 1/168 < 1/160 ([reviewed with caveats](../../reviews/REVIEW_F010_GENERAL.md) together with its generalisation)
 
 Model: [F010_ADAPTIVE_K23](F010_ADAPTIVE_K23.md) (sorted prices in [0,1], λᵢ = 2^(−i−1), deterministic adaptive reader of K prices, slot decoder after challenge t, worst-case regret; normal form (B) of F010_COMPLETE). Forecast before code: [F010j](../../../results/F010j/FORECAST.md). **Status: author's derivation and computations; not independently reviewed.**
 
@@ -25,8 +25,8 @@ With the reviewed values for K ≤ 3, this beats B(n,K) at every 4 ≤ K < n ≤
 
 ## Checks
 * **Negative control** ([raw](../../../results/F010j/control_K23.txt)): for K = 2, 3, n ≤ 12, the recursion never beats B (the reviewed optimum). The minimum ratio is exactly 1.
-* **Positive control** ([raw](../../../results/F010j/reader_den10.jsonl)): a brute-force estimate of the published reader's regret (worlds on a 1/10 grid plus adversarial worlds, t on a 1/420 grid) gives exactly 1/160 = B.
-* **The new reader's estimate:** 1/168 on the same search, worst at w = (0, 1, 2, 5, 10)/21, with nothing higher found. A finer world grid (1/21) is in results/F010j/reader_den21.jsonl. Searches give lower estimates only; Claim 2's proof is the upper bound.
+* **Positive control** ([raw](../../../results/F010j/reader_den10.jsonl)): a brute-force estimate of the published reader's regret (worlds on a 1/10 grid plus adversarial worlds, t on a 1/420 grid) gives 1/160 (float estimate [corrected 2026-12-18]; exact on the 1/10 and 1/20 grids in [checks.jsonl](../../../results/F010k/checks.jsonl)) = B.
+* **The new reader's estimate:** 1/168 on the same search, worst at w = (0, 1, 2, 5, 10)/21, with nothing higher found. A finer world grid (1/21) is in results/F010j/reader_den21.jsonl [corrected 2026-12-18: that file is empty, its run was interrupted at the account switch; the exact finer-grid check is in [checks.jsonl](../../../results/F010k/checks.jsonl): max leaf regret exactly 1/168 on the 1/21 and 1/42 grids]. Searches give lower estimates only; Claim 2's proof is the upper bound.
 * **Where the idea came from:** the exact grid-optimal policy at G = 5 and G = 10 reads a₂ first and skips a₁ when a₂ is small ([policy](../../../results/F010j/policy_5_4_10.json); its value is checked against the committed solver).
 
 ## What this means
