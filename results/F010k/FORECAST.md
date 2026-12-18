@@ -18,3 +18,5 @@ D is an upper bound on A (a specific family of readers). It contains the publish
 * M5 (.40) For 4 ≤ K ≤ n − 2, n ≤ 9: a one-world world built from D's own thresholds (or found by search) reaches D(n,K) exactly for at least half the pairs.
 * M6 (.50) For some pair with K ≥ 4, the best first read is neither a₁ nor a₂.
 * Stop rule: if M1 or M2 fails, stop and find the error before reading anything else from the run.
+
+**Smoke runs before the counted run (disclosed):** the composed "threshold world" fails at (5,4) (OW 1/336, not 1/168: tied prices let a reader skip one), so it is only a starting point; a search was added ([f010k_search.py](../../experiments/f010k_search.py): exact-LP alternating ascent, every bound recomputed exactly). Smoke runs showed D(n,n−1) = equaliser for n ≤ 14 (M4) and D(6,4) = OW = 3/440 before the counted run; M4 is therefore scored as a check of a forecast made before code, not a blind test.
