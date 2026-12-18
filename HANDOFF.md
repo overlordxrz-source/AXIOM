@@ -61,7 +61,7 @@
 * **F010 Corollary 2.8 (value of adaptivity), added:**
   * Claim: N(n,K) = 2^{-K}U(n−K) for nonadaptive readers, attained only by the read set {1..K}. A/N > 9/13 always and tends to 9/13, so adaptivity cuts regret by less than 4/13; the prefix reader alone gets 1/4 of it, and adaptivity beyond it adds 3/52.
   * Suggested by ChatGPT, which read the draft. Its own 94-set check is "reported" only; we haven't seen it.
-  * Verified by proof and by an exact check against the reviewer's direct evaluator: 176 + 2,223 checks, 0 failures (results/F010_nonadaptive).
+  * Verified by proof and by an exact check against the reviewer's direct evaluator: 176 checks + 2,223 closed-form checks (the latter replayable since the review from experiments/f010_nonadaptive_ratio_check.py) (results/F010_nonadaptive).
   * **Not yet separately reviewed:** queue a short review after G2's.
   * The PDF is recompiled. Numbering shifted: Remark [Scope] is now 2.9.
   * Lean T2/T3 are **parked**.
