@@ -1,5 +1,22 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-18 ~19:15 GMT (latest): F021 done; Vagalinski needs the owner; HRLR gate written
+
+* **F021 ([prereg](research/preregistrations/F021.md) stamped 18:40:00 GMT, [reading](results/F021/READING.md)),
+  3/5, Brier .267. Independent review RUNNING** (research/reviews/REVIEW_F021.md).
+  * On a discretised F010, the F020 split depends on resolution. The remainder is 0 at grid ≤ 4 and .63–.93 at
+    grid 8 ((4,2) gives 0, 0, .625, .667 at g = 2, 4, 8, 16).
+  * The reason: the same act ("skip x1 when x2 ≤ ~1/4") is an exact skip on coarse grids and a threshold skip on
+    fine ones (optimal trees checked).
+  * Only type (a) occurs in F010. The value-of-information framing is known (Howard; adaptive submodularity).
+  * **"Shares as a cross-domain invariant" is WITHDRAWN.**
+* **Vagalinski: no live predictor.** P is withdrawn in both forms, and the shares are not invariant. An analogy-bridge
+  packet went to the owner (in chat, 2026-12-18). Wait for their reading; record their ideas in IDEAS-LEDGER.md,
+  verbatim with readings. Do not design F022 alone.
+* **HRLR: [design note](research/foundations/H3/HRLR_COMPOSITION_NOTE.md).** Discovering and reusing compositions
+  (recognise → constrain → solve) across domains. The count-before-build gate is written. The domain-2 choice is
+  open; the recommendation is symmetric SAT, but first check it is not a disguised copy of group tables.
+
 ## Resume here · 2026-12-18 ~18:00 GMT (latest): F020, three sources of adaptive advantage; predictor P withdrawn
 
 * **F020 ([prereg](research/preregistrations/F020.md) stamped 17:49:13 GMT, [reading](results/F020/READING.md)),
