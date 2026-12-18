@@ -1,0 +1,13 @@
+('F010', 'mid', 4, 2, 8) real A,M,N (10, 10, 18) rho 1.0 | fakes: M<N 5 / 20 A=M 3 mean rho 0.775 p90 1.0 gap(A<N) 4
+('F010', 'mid', 5, 2, 8) real A,M,N (21, 21, 36) rho 1.0 | fakes: M<N 1 / 20 A=M 0 mean rho 0.0 p90 0.0 gap(A<N) 0
+('F010', 'mid', 4, 3, 8) real A,M,N (5, 5, 7) rho 1.0 | fakes: M<N 13 / 20 A=M 11 mean rho 0.925 p90 1.0 gap(A<N) 13
+('F010', 'mid', 5, 3, 8) real A,M,N (10, 10, 18) rho 1.0 | fakes: M<N 12 / 20 A=M 12 mean rho 1.0 p90 1.0 gap(A<N) 12
+('F010', 'full', 4, 2, 8) real A,M,N (14, 14, 18) rho 1.0 | fakes: M<N 5 / 20 A=M 4 mean rho 0.8 p90 1.0 gap(A<N) 4
+('F010', 'full', 5, 2, 8) real A,M,N (28, 28, 40) rho 1.0 | fakes: M<N 1 / 20 A=M 0 mean rho 0.0 p90 0.0 gap(A<N) 0
+('F010', 'full', 4, 3, 8) real A,M,N (6, 6, 8) rho 1.0 | fakes: M<N 15 / 20 A=M 13 mean rho 0.9 p90 1.0 gap(A<N) 14
+('F010', 'full', 5, 3, 8) real A,M,N (14, 14, 18) rho 1.0 | fakes: M<N 12 / 20 A=M 12 mean rho 1.0 p90 1.0 gap(A<N) 12
+('SP', 'CAP', '', 2, 4) real A,M,N (2, 2, 4) rho 1.0 | fakes: M<N 0 / 20 A=M 0 mean rho None p90 None gap(A<N) 0
+('SP', 'CAP', '', 2, 8) real A,M,N (5, 5, 8) rho 1.0 | fakes: M<N 0 / 20 A=M 0 mean rho None p90 None gap(A<N) 0
+('SP', 'SUM', '', 2, 4) real A,M,N (2, 2, 3) rho 1.0 | fakes: M<N 19 / 20 A=M 1 mean rho 0.079 p90 0.0 gap(A<N) 2
+('SP', 'SUM', '', 2, 8) real A,M,N (5, 4, 6) rho 0.5 | fakes: M<N 20 / 20 A=M 0 mean rho 0.2 p90 0.5 gap(A<N) 8
+POOLED fakes: M<N 103 / 240 ; A=M among them 56 ; mean rho 0.611 ; R4 cells passing 10 / 12
