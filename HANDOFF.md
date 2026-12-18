@@ -2,7 +2,7 @@
 
 ## Resume here · F010: A(n,K)=B(n,K) for K=2,3, all n (REVIEWED); K>=4 open; F018 reviewed: K4 withdrawn
 
-**Account switch, 2026-12-18 ~01:10 GMT.** The previous agent (Claude Opus 5.5) stopped at the owner's account switch. Nothing is running, the tree is clean, and the bundle AXIOM-95655da.bundle beside the Documents link is verified. Every result below is committed with its review.
+**Account switch, 2026-12-18 ~01:10 GMT.** The previous agent (Claude Opus 5.5) stopped at the owner's account switch. Nothing is running, the tree is clean, and the bundle AXIOM-ed90d70.bundle beside the Documents link is verified (it holds everything up to this note). Every result below is committed with its review.
 
 **Owner's standing brief (latest, 2026-12-17):** treat the repo and this file as authoritative. Keep the Vagalinski Conjecture central to the mathematics track, independently of neural performance. Advance F017 toward invariants across *different* problems. For HRLR: reusable learned mechanisms, dynamic relationship discovery, composition and reinforcement across domains; solvers are tools, not competitors. Keep preregistration, controls, independent reviews, full cost accounting, ≤ 2 heavy jobs, negative results.
 
