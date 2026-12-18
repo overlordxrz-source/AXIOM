@@ -9,7 +9,7 @@ Every table returned is independently checked: Latin, associative, agrees with t
 import sys, json, time
 import numpy as np
 sys.path.insert(0, 'scratch/review_x7_g2g3')
-from own_groups24 import all_groups24, identity, is_group
+from x7_groups24 import all_groups24, identity, is_group
 
 
 def tables_for(H, cells, n, limit, found, stats, max_nodes=None):
