@@ -1,0 +1,23 @@
+S: cells 18; sandwich violations 0; saddle-with-gain 0; no-gain cells 16, of which saddle 16; no-saddle cells 2, of which gain 2; gap cells 2, of which A=M 1; A=M overall 17/18
+F: cells 20; sandwich violations 0; saddle-with-gain 0; no-gain cells 2, of which saddle 2; no-saddle cells 18, of which gain 18; gap cells 18, of which A=M 18; A=M overall 20/20
+   mid 3 2 4 M 3 A 3 N 3
+   mid 3 2 8 M 5 A 5 N 7
+   mid 4 2 4 M 6 A 6 N 9
+   mid 4 2 8 M 10 A 10 N 18
+   mid 4 3 4 M 3 A 3 N 3
+   mid 4 3 8 M 5 A 5 N 7
+   mid 5 2 4 M 12 A 12 N 20
+   mid 5 3 4 M 6 A 6 N 9
+   mid 5 2 8 M 21 A 21 N 36
+   mid 5 3 8 M 10 A 10 N 18
+   full 3 2 4 M 3 A 3 N 4
+   full 3 2 8 M 6 A 6 N 8
+   full 4 2 4 M 6 A 6 N 9
+   full 4 2 8 M 14 A 14 N 18
+   full 4 3 4 M 3 A 3 N 4
+   full 4 3 8 M 6 A 6 N 8
+   full 5 2 4 M 14 A 14 N 20
+   full 5 3 4 M 6 A 6 N 9
+   full 5 2 8 M 28 A 28 N 40
+   full 5 3 8 M 14 A 14 N 18
+B: cells 10560; sandwich violations 0; saddle-with-gain 0; no-gain cells 8874, of which saddle 8190; no-saddle cells 2370, of which gain 1686; gap cells 1686, of which A=M 1686; A=M overall 9876/10560
