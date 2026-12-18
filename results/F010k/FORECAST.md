@@ -20,3 +20,19 @@ D is an upper bound on A (a specific family of readers). It contains the publish
 * Stop rule: if M1 or M2 fails, stop and find the error before reading anything else from the run.
 
 **Smoke runs before the counted run (disclosed):** the composed "threshold world" fails at (5,4) (OW 1/336, not 1/168: tied prices let a reader skip one), so it is only a starting point; a search was added ([f010k_search.py](../../experiments/f010k_search.py): exact-LP alternating ascent, every bound recomputed exactly). Smoke runs showed D(n,n−1) = equaliser for n ≤ 14 (M4) and D(6,4) = OW = 3/440 before the counted run; M4 is therefore scored as a check of a forecast made before code, not a blind test.
+
+## Scoring (2026-12-18, author; not yet reviewed)
+* M1 (.97) hit: D = U(n,1) at K = 1 and D = B at K = 2, 3 for all n ≤ 14 (no violation).
+* M2 (.97) hit: D ≤ the F010j recursion at every 4 ≤ K < n ≤ 10.
+* M3 (.85) hit: D(6,5) = 1/336 (first read a₁, then the (5,4) reader; reading a₃ first ties).
+* M4 (.60) hit (seen in a smoke run first, see above): D(n, n−1) = 1/Σ_{m ≤ n, m ≡ n} 2^(m+2) for n ≤ 14.
+* M5 (.40) hit: the ascent found one-world worlds with OW = D exactly at all 20 pairs 2 ≤ K ≤ n − 2, 5 ≤ n ≤ 9. The composed threshold world reached D at none (disclosed weakness).
+* M6 (.50) miss: the best first read is always a₁ (K odd) or a₂ (K even); later first reads at best tie.
+Brier (.0009 + .0009 + .0225 + .16 + .36 + .25)/6 = .132.
+
+**Pattern seen after scoring (exploratory).** All 78 values of D for 2 ≤ K < n ≤ 14 equal F(n,K) = 3(1 − x)/(26·2^K − e − (20·2^K − e)x), x = 2^(−(n−K)), e = 8 for even K and 16 for odd K. F = B at K = 2, 3. Every world the search found is w_i = 8F·J_{i−1} for i ≤ K + 1 and 8F·J_K after, with J = 0, 1, 2, 5, 10, 21, 42, 85, … (J_k = 2J_{k−1} + [k odd]).
+
+## F010k-2 forecast (before running the explicit family beyond n = 9)
+* P1 (.80) OW(w*, K) = F(n,K) for every 2 ≤ K < n ≤ 16, with w* the explicit world above. If true, A(n,K) = F(n,K) on that range, given the reviewed U(m,0) value and Claim 2 of F010j.
+* P2 (.95, negative control) scaling w* by 1 ± 1/100, or moving its last tied coordinate up to 1, lowers OW below F at every pair tested.
+* Stop rule: any pair where OW(w*) < F stays open (F remains an upper bound); no closed form is claimed beyond the pairs verified.
