@@ -44,7 +44,7 @@ Tests:
 - (c) After (a): from g = 4 and 8 alone, predict the g = 16 and 32 thresholds and values. Untested.
 - (d) Needs a second domain with an independent continuum limit. Untested.
 
-Outcome: reading (a) **passed its first test on F010, not reviewed** ([F022 reading](results/F022/READING.md)): the discrete optimum's cutoff converges to the continuum value (full grid: ⌊c·g⌋/g exactly in 10/10 cells). Not yet a result. It validates the zoom procedure for reading (d), which needs a second domain. Readings (b), (c), (d) untested.
+Outcome: reading (a) **passed its first test on F010, not reviewed** ([F022 reading](results/F022/READING.md)): the discrete optimum's cutoff converges to the continuum value (full grid: ⌊c·g⌋/g exactly in 10/10 cells). Not yet a result. It validates the zoom procedure for reading (d), which needs a second domain. Readings (b) and (c) untested. Reading (d), first try (F023, not reviewed): shortest paths with independent weights show no adaptive gain at all, so the zoom comparison had nothing to compare. A gain appears only with a conservation coupling. The live lead is which couplings create adaptive value ([F023 reading](results/F023/READING.md)).
 
 ### My own answers to the same questions (asked to try both versions)
 1. What survived refinement in F021 was the "enough is known, move on" cutoff, not the mechanism shares.
