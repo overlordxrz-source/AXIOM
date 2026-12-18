@@ -1,0 +1,12 @@
+K=2 BY: instances 20000, gap 5004; {'both a/a2 and b separately': 1462, 'explained b only': 2394, 'remainder>0': 476, 'explained a/a2 only': 672}; remainder>0: 476; remainder share of total gap 482/5184; P_impl counterexamples (no b, a/a2 short): 40
+   first P_impl counterexample: {"A": 1, "N": 2, "V_a": 2, "V_aa": 2, "V_b": 2, "V_all": 2, "rem": 1, "has_b": false, "i": 118, "mask": 39652, "fm": 105, "K": 2, "loss": "BY", "size": 8}
+   first remainder>0: {"A": 3, "N": 4, "V_a": 4, "V_aa": 4, "V_b": 4, "V_all": 4, "rem": 1, "has_b": true, "i": 83, "mask": 44797, "fm": 3230, "K": 2, "loss": "BY", "size": 12}
+K=2 WC: instances 20000, gap 2939; {'both a/a2 and b separately': 1131, 'explained b only': 1272, 'remainder>0': 183, 'explained a/a2 only': 353}; remainder>0: 183; remainder share of total gap 183/2939; P_impl counterexamples (no b, a/a2 short): 25
+   first P_impl counterexample: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": false, "i": 774, "mask": 5796, "fm": 52, "K": 2, "loss": "WC", "size": 6}
+   first remainder>0: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": true, "i": 93, "mask": 10454, "fm": 97, "K": 2, "loss": "WC", "size": 7}
+K=3 BY: instances 20000, gap 5144; {'both a/a2 and b separately': 3058, 'explained b only': 1367, 'explained a/a2 only': 493, 'remainder>0': 124, 'only combined rule': 102}; remainder>0: 124; remainder share of total gap 124/5436; P_impl counterexamples (no b, a/a2 short): 6
+   first P_impl counterexample: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": false, "i": 118, "mask": 39652, "fm": 105, "K": 3, "loss": "BY", "size": 8}
+   first remainder>0: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": false, "i": 118, "mask": 39652, "fm": 105, "K": 3, "loss": "BY", "size": 8}
+K=3 WC: instances 20000, gap 4800; {'both a/a2 and b separately': 2888, 'explained b only': 1262, 'explained a/a2 only': 444, 'remainder>0': 104, 'only combined rule': 102}; remainder>0: 104; remainder share of total gap 104/4800; P_impl counterexamples (no b, a/a2 short): 5
+   first P_impl counterexample: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": false, "i": 118, "mask": 39652, "fm": 105, "K": 3, "loss": "WC", "size": 8}
+   first remainder>0: {"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 1, "has_b": false, "i": 118, "mask": 39652, "fm": 105, "K": 3, "loss": "WC", "size": 8}

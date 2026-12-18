@@ -1,0 +1,6 @@
+{"A": 0, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 0, "V_all": 0, "rem": 0, "has_b": true, "tag": "multiplexer", "loss": "WC", "size": 8}
+{"A": 0, "N": 2, "V_a": 2, "V_aa": 2, "V_b": 0, "V_all": 0, "rem": 0, "has_b": true, "tag": "multiplexer", "loss": "BY", "size": 8}
+{"A": 1, "N": 1, "V_a": 1, "V_aa": 1, "V_b": 1, "V_all": 1, "rem": 0, "has_b": false, "tag": "parity", "loss": "WC", "size": 8}
+{"A": 4, "N": 4, "V_a": 4, "V_aa": 4, "V_b": 4, "V_all": 4, "rem": 0, "has_b": false, "tag": "parity", "loss": "BY", "size": 8}
+{"tag": "classifier", "root": [null, null, null], "s=1": ["b", null], "s=0": [null, "b"]}
+{"tag": "classifier_order", "after_x2=0_x1": "a"}
