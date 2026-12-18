@@ -75,3 +75,20 @@ F010 now has an exact **adaptivity gap**: A/N → 9/13 (Corollary 2.8 of the man
 - **Gate before registering.** Write the predictor down. Compute it and the exact gap on F010 (where both are known)
   and on one other domain with an exact solver. Continue only if the predictor is fixed before the second domain is
   solved.
+
+### Prior-art check on the candidate (2026-12-18, search results only; nothing read in full yet)
+The adaptivity gap is an established theory in **stochastic probing** (expected value, independent random items),
+and its known bounds are already **organised by the structure of the objective**:
+- constant for submodular objectives (Gupta, Nagarajan, Singla et al., arXiv 1608.00673);
+- at most 2 for monotone submodular multi-value probing (Bradac, Singla, Zuzic, arXiv 1902.01461);
+- logarithmic for XOS objectives of small width;
+- O(log² n) for monotone norms (Li, Liu, Zhang, arXiv 2504.15547);
+- Ω̃(log² n) lower bound under downward-closed constraints (arXiv 2604.00437);
+- the original definition is for stochastic knapsack (Dean, Goemans, Vondrák, FOCS 2004).
+
+**Consequence for the candidate.** "A structural class determines the value of adaptive reasoning, across problems"
+is already a theorem-level programme in the stochastic setting, so it cannot be claimed as new. What these results
+(as summarised) do not cover is the **worst-case (minimax) setting with order-constrained inputs**, which is where
+F010's exact 9/13 lives, and **mechanism-level predictors** such as certification by implication, as opposed to
+function classes. Any registration must (1) read 2504.15547's related-work section and 1608.00673 in full, and
+(2) state the claimed difference from this literature in one sentence before forecasts are fixed.
