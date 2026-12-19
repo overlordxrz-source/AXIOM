@@ -1,0 +1,13 @@
+dyadic 300 continuous DP values and complete first-action sets match
+thirds 136 continuous DP values and complete first-action sets match
+uneven 136 continuous DP values and complete first-action sets match
+Two objectives, n=4 K=2: gamma = 65/63
+135 shared-reader ratios and first-action sets match the joint DP
+n=6 K=4 hard grid: (Fraction(0, 1), Fraction(3, 55), Fraction(6, 55), Fraction(3, 11), Fraction(6, 11), Fraction(1, 1)) forced-first losses on grid: (Fraction(3, 440), Fraction(3, 440), Fraction(3, 440), Fraction(3, 440), Fraction(1, 88), Fraction(3, 220))
+10 direct finite games with continuous thresholds match the optimal value
+33 excluded openings challenged on their own hard grids, all strictly worse
+160 two-batch random transcript checks against direct leaf cost
+Outside the decay condition: equal weights at n=6 K=2 give only openings 3 and 4
+6568 fixed multi-query openings agree with vertex covers and direct games
+49 topologically ordered posets, 704 one-unknown weighted finite games matched
+97069 smaller batches agree in the paired chain examples, m=2 through 7

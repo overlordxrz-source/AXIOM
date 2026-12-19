@@ -1,0 +1,192 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.85in,top=.94in,bottom=.92in,headheight=15pt,headsep=17pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{172B3E}
+\definecolor{accent}{HTML}{006B63}
+\definecolor{paper}{HTML}{ECF6F3}
+\definecolor{muted}{HTML}{486178}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Which optimal moves transfer? An exploratory note for AXIOM},pdfauthor={ChatGPT for Dimitar Vagalinski}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.6pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{accent}AXIOM \quad / \quad FOUNDATIONS}
+\fancyhead[R]{\small\sffamily\color{muted}F010 \enspace$\cdot$\enspace Exploratory proof note}
+\fancyfoot[L]{\small\sffamily\color{muted}18 December 2026 \quad / \quad Independent review pending}
+\fancyfoot[R]{\small\sffamily\bfseries\color{accent}\thepage\quad / \quad 7}
+\renewcommand{\headrulewidth}{.35pt}
+\newcommand{\pagehead}[2]{{\sffamily\bfseries\color{accent}\small #1\par}\vspace{1pt}{\sffamily\bfseries\color{ink}\LARGE #2\par}\vspace{2pt}}
+\newcommand{\topic}[1]{\par\vspace{3pt}{\large\sffamily\bfseries\color{accent}#1\par}\nopagebreak}
+\newcommand{\tagline}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\I}{\mathrm{I}}
+\newcommand{\R}{\mathrm{R}}
+\newcommand{\reg}{\operatorname{reg}}
+\newcommand{\pos}[1]{(#1)_+}
+\begin{document}
+\color{ink}
+\pagehead{01 \quad THE MAIN CLAIM}{Which optimal moves transfer?}
+\textit{ChatGPT for Dimitar Vagalinski. This note extends the supplied F010 draft. The arguments and computational checks await independent review. No formal verification or claim of novelty.}
+
+\tagline{\textbf{Proposition 1.} For positive weights satisfying $\lambda_{i+1}\le\lambda_i/2$, the set of all optimal first queries in weighted threshold insertion is
+\[
+P=\{K,K-2,K-4,\ldots\}\cap\{1,\ldots,K\}.
+\]
+One optimal policy reads \emph{all} of $P$ in any order before looking at the values. One decision then fixes every remaining query. The same opening set works for weighted reconstruction.}
+
+\topic{What the reader learns}
+Take $0\le a_1\le\cdots\le a_n\le1$ and $1\le K<n$. A deterministic reader makes $K$ exact queries. The adversary then reveals $t\in[0,1]$. The reader chooses a slot $j\in\{0,\ldots,n\}$ to minimize the worst possible loss over all completions of the observations,
+\[
+c_a(j,t)=\sum_{i\le j}\lambda_i\pos{a_i-t}+\sum_{i>j}\lambda_i\pos{t-a_i}.
+\]
+Write $A$ for the minimum over readers of the worst loss over inputs and thresholds. A query is an optimal opening if \emph{some} optimal reader starts there. The result concerns the possible first moves, without claiming that every optimal policy follows this construction.
+
+\topic{The key reduction}
+For a nonempty consecutive block $I$ let $C(I)$ be its loss with no observations and unit range. Write $P_r$ and $S_r$ for prefix and suffix weight sums in $I$, \emph{both including} $r$. Then
+\[
+ C(I)=\max_{r\in I}\left(P_r^{-1}+S_r^{-1}\right)^{-1},\qquad C(\varnothing)=0.
+\]
+At fixed $t$, a slot has worst loss equal to the larger of the left weight times $1-t$ and the right weight times $t$. Sortedness prevents both kinds of error occurring together. The all-zero and all-one completions attain the two bounds. To guarantee loss $D$, the intervals of thresholds handled by consecutive slots must overlap. At the boundary across $r$ this is exactly $1-D/P_r\le D/S_r$. This proves the formula for arbitrary positive weights.
+
+For a transcript, each maximal unread block lies between known values $\ell,h$, using endpoints 0 and 1. Its loss is $(h-\ell)C(I)$. The overall loss is the \textbf{maximum} of these quantities. A given threshold lies inside at most one open block range. This is the argument of F010, \S3, with the weights left general.
+
+\newpage
+\pagehead{02 \quad CONSTRUCTION}{Two batches and one decision}
+Compress the last $n-K$ positions into a terminal symbol $T=K+1$. Querying $T$ means reading just $a_{K+1}$. Form the path $1,2,\ldots,K,T$ with weights
+\[
+ b_i=2/\lambda_i\quad(i\le K),\qquad b_T=1/C([K+1,n]).
+\]
+Let $J$ contain $T,K-1,K-3,\ldots$ down to the positive indices. Thus its complement is $P$. Put $L=\sum_{i\in J\setminus\{T\}} b_i$ and $W=b_T+L$. The proposed value is $A=1/W$.
+
+\topic{Why the compressed suffix works}
+If a block starts with weight $u$, its total weight $s$ is at most $2u$. The crossing at the first index attains $C=us/(u+s)$. Every later crossing has prefix at most $s$ and suffix at most $u$. Consequently $u/2\le C\le 2u/3$. With $u=\lambda_{K+1}$ we get
+\[
+ b_T\le 2/u,\qquad L\le (2/u)\sum_{j\ge1}4^{-j}=2/(3u),\qquad
+ r=C([K+2,n])\le u/3.
+\]
+In particular $Wr\le8/9$. Once the first tail price is read, whatever remains of the tail is safe even if it still spans the full unit interval. Also $b_T\ge3/(2u)>b_K$, so the path weights are strictly increasing.
+
+\topic{The actual policy}
+Read $P$ first. For every remaining candidate define its now-known width
+\[
+ \Delta_i=a_{i+1}-a_{i-1}\quad(i\in J\setminus\{T\}),\qquad
+ \Delta_T=1-a_K,\qquad a_0=0.
+\]
+These widths sum to 1. At least one $i\in J$ has $\Delta_i/b_i\le1/W$, by the weighted average. Omit any such $i$ and read the other candidates. This uses exactly $K$ queries. If $T$ is omitted the only loss is $\Delta_T/b_T$. Otherwise the loss is at most $\max(\Delta_i/b_i,r)$. Both give the desired upper bound. The omission certifies a bound on loss even when the missing price cannot be determined.
+
+\tagline{\textbf{Example from the original weights.} With $n=6$, $K=4$, read prices 2 and 4. The three widths are $a_2$, $a_4-a_2$, and $1-a_4$. Compare them to $3/55$, $12/55$, and $40/55$, respectively. The thresholds sum to 1, so some width is at most its threshold. Skip its candidate among $1,3,5$ and read the other two. Price 6 can stay unread in every case. Worst loss is $3/440$.}
+
+\newpage
+\pagehead{03 \quad CONVERSE}{Why every other opening costs more}
+\topic{A single hard transcript construction}
+Let $D_i$ be the maximum weight of a set of nonadjacent positions among the first $i$ nodes of the path. The standard recurrence is
+\[
+ D_{-1}=D_0=0,\qquad D_i=\max(D_{i-1},D_{i-2}+b_i).
+\]
+With strictly increasing positive weights, the last node must occur in every maximizing set. Otherwise add it, or replace its predecessor with it. Repeat on the remaining prefix. The unique optimum is $J$ and $D_{K+1}=W$.
+
+Give any deterministic reader the profile $x_i=D_{i-1}/W$ for $1\le i\le K$, with $x_0=0$ and $x_i=1$ for $i>K$. It is sorted. For every $i\le K$,
+\[
+ x_{i+1}-x_{i-1}\ge b_i/W,\qquad 1-x_K\ge b_T/W .
+\]
+The first inequality at $K$ uses $D_K\le W$. If any of the first $K$ prices is missing, even revealing all the other prices for free leaves that singleton with loss at least $1/W$. If all first $K$ prices are read, the unread tail costs at least $1/W$. This lower bound uses indistinguishable completions of the transcript. It does not assert that the reader errs on the particular profile supplied.
+
+\topic{Exclude a first move without choosing a tie-break}
+Force the reader to start at rank $p$. In the \emph{profile construction only}, zero the weight of node $\min(p,T)$ and recompute $D$ with final value $W'$. That singleton cannot be missing, or, if $p>K$, the whole tail cannot be missing. Hence the same proof on the remaining possible omissions gives loss at least $1/W'$. Original loss coefficients stay unchanged.
+
+If the zeroed node belongs to $J$, uniqueness of the maximum implies $W'<W$, ruling out that opening. All other openings are attained by page 2. This proves Proposition 1.
+
+\topic{How the original formula reappears}
+For $\lambda_i=2^{-i-1}$ and $d=n-K$, the inverse value simplifies to
+\[
+ W=2^K/U(d)+8\lfloor 2^K/3\rfloor,\qquad
+ U(d)=\frac{2^d-1}{2(3\cdot 2^d-2)}.
+\]
+Using $\lfloor2^K/3\rfloor=2^{K-2}+\lfloor2^{K-2}/3\rfloor$ for $K\ge2$ recovers the supplied manuscript's Theorem 2.5. The alternating indices explain the binary pattern. The two-batch policy is an alternative to its recursive construction.
+
+\newpage
+\pagehead{04 \quad WHAT TRANSFERS}{Same openings, incompatible continuations}
+\textbf{Task I} is threshold insertion. In \textbf{task R}, estimate the entire sorted vector after the reads and incur $\max_i\lambda_i|\hat a_i-a_i|$. A block of unit width now costs $C_\R(I)=\max_{i\in I}\lambda_i/2$, by using midpoints and considering both endpoint completions. Keep the weight condition on page 1.
+
+Pages 2--3 apply to both tasks. Their singleton costs coincide and their terminal weights obey $b_{T,\I}\le b_{T,\R}=2/\lambda_{K+1}$. Write $W_h=L+b_{T,h}$ for $h\in\{\I,\R\}$. Each task has optimum $1/W_h$ and \emph{exactly} the opening set $P$.
+
+\tagline{\textbf{A conflict after just one observation.} For the original weights with $n=4$, $K=2$, both tasks must start at 2. Suppose $a_2=11/50$. Insertion has optimum $3/104$. Reading 1 would leave a tail costing $(39/50)(3/80)>3/104$, so it must read in the tail. Reconstruction has optimum $1/40$. Skipping 1 would cost $(11/50)/8>1/40$, so it must read 1. The same observation forces disjoint second choices.}
+
+\topic{An exact price for committing too early}
+Now reveal the task only after the last query, with a separate optimal decoder for each. Let $\reg_h(\pi)$ be the worst loss of the same query policy $\pi$ under task $h$. Then the least possible worst relative factor is
+\[
+ \boxed{\quad\Gamma=\inf_\pi \max_h W_h\reg_h(\pi)
+ =\left[1-L(1/W_\I-1/W_\R)\right]^{-1}.\quad}
+\]
+Indeed the joint block coefficient is $\max_h W_h C_h(I)$ since both maxima commute. The new inverse singleton costs are $b_i/W_\R$, and the inverse terminal cost is $b_{T,\I}/W_\I$ since $b/(L+b)$ increases with $b$. They are still strictly increasing. Their sum over $J$ is $L/W_\R+b_{T,\I}/W_\I\le1$. The normalized residual tail after querying $T$ costs at most $8/9$ for either task. Thus the same two-batch and hard-profile arguments apply. In the example $\Gamma=65/63$, about a $3.17\%$ relative penalty.
+
+\topic{How the 30.77\% limit depends on the weights}
+The best fully fixed reader queries $1,\ldots,K$, for loss $N=C([K+1,n])$. Missing an earlier $i$ costs at least $\lambda_i/2$ in the worst case by placing its neighbours at opposite endpoints. For $\lambda_i=cq^{i-1}$, $0<q\le1/2$, write $u=\lambda_{K+1}$. Then $N/u=(1-q^d)/(2-q-q^d)$ and $Lu=2\sum_{j=1}^{\lfloor K/2\rfloor}q^{2j}$. The reduction $1-A/N=LN/(1+LN)$ tends to $2q^2/(2-q+q^3)$ as both $K,d$ grow. This gives $4/13$ at $q=1/2$. The corresponding limit of $\Gamma$ is $52/49$ for that choice of $q$.
+
+\newpage
+\pagehead{05 \quad A MORE GENERAL SET OF TIES}{One unread value on a partial order}
+Take a finite partially ordered set $V$ of $n\ge2$ elements. Its labels $a_v\in[0,1]$ respect the order. Allow arbitrary positive weights and $K=n-1$. Three different tasks have the same leaf cost when only $i$ is missing and its feasible interval is $[\ell_i,h_i]$,
+\[
+ \frac{\lambda_i}{2}(h_i-\ell_i)=\frac{\Delta_i}{b_i},\qquad b_i=2/\lambda_i.
+\]
+For weighted reconstruction and absolute error in estimating $\sum_i\lambda_i a_i$, take a midpoint. For threshold insertion choose a downward-closed set of items below $t$, with the same weighted distance penalty for each error. Classify known items correctly and use the midpoint to decide the missing item. This is feasible by monotonicity. The adversary uses the midpoint threshold and the opposite endpoint to attain the bound.
+
+\topic{A common solution and every possible opening}
+Define $i\prec_2 j$ if some $z$ lies strictly between $i$ and $j$ in the original order. This relation is transitive. Let $W$ be the maximum sum of the $b_i$ over chains in $\prec_2$. Then the value is $1/W$. The optimal first actions are the complement of the intersection of \emph{all} maximum-weight chains.
+
+\textbf{Upper bound.} Choose a maximizing chain. Query everything outside it. All immediate predecessors and successors of its members are now known, so their feasible intervals are determined. Consecutive chain members have a queried separator, hence their intervals have disjoint interiors and their widths sum to at most 1. Omit a member with $\Delta_i/b_i\le1/W$ and query the rest.
+
+\textbf{Lower bound.} Set $a_v$ equal to the maximum weight of a $\prec_2$-chain strictly below $v$ in the original order, divided by $W$. Empty chains count as zero. This is monotone. For any $i$, let $\ell_i$ be the largest predecessor label, or zero if absent. A chain of weight $W\ell_i$ below a maximizing predecessor can be extended by $i$ because that predecessor separates the last member from $i$. Use the empty chain if needed. The extended chain lies below every successor and weighs at most $W$. Thus $h_i\ge\ell_i+b_i/W$, even if $h_i=1$ for lack of successors.
+
+For a forced opening $p$, restrict the maximizing chain to avoid $p$ but keep $p$ as a possible separator. In the lower profile assign it zero weight. These give the same restricted maximum and matching bounds. This proves the opening claim, including ties.
+
+\tagline{\textbf{Boundary.} Leave two unread. Take $a\le b$ and $c$ unrelated, with weights $1,1,1/2$. With one read, insertion prefers $c$ (loss $2/3$ versus $3/4$). Sum estimation prefers $a$ or $b$ (loss $3/4$ versus 1). For insertion the two independent unknowns can both span $[0,1]$ at $t=1/2$ after reading $a=0$ or $b=1$. The common strategy has a sharp limit.}
+\newpage
+\pagehead{06 \quad THE BRIDGE}{Which moves can we safely combine?}
+A set $Y$ of at most $n-1$ queries is a \textbf{fixed opening batch} when the reader commits to all of $Y$ before seeing any prices. It may then adapt fully. Continue with the one-unread problem on page 5. For a graph $G$ on $V$, a vertex cover is a set containing at least one endpoint of every edge.
+
+\tagline{\textbf{Proposition 2.} Join two vertices whenever they are incomparable in $\prec_2$. Give vertex $i$ cost $b_i=2/\lambda_i$. A batch $Y$ preserves the optimum exactly when $Y$ lies inside \emph{some one} minimum-cost vertex cover of $G$. All members of the batch must be compatible with that same cover.}
+
+\topic{Why that condition is exact}
+Write $W_Y$ for the maximum weight of a $\prec_2$-chain avoiding $Y$. The reader can start with $Y$, then query the rest of the complement of such a chain and use the omission rule on page 5. This gives loss at most $1/W_Y$. For the matching lower bound, give \emph{every} member of $Y$ zero weight in the hard-profile construction. All keep their original place in the order and their actual loss coefficients. Since the missing item must be outside $Y$, the lower bound is $1/W_Y$ as well. In particular, joint safety means $W_Y=W$.
+
+Independent vertex sets in $G$ are precisely chains under $\prec_2$. Their complements are vertex covers. With total vertex cost $B$ and minimum cover cost $\tau_Y$ among covers containing $Y$, we have $W_Y=B-\tau_Y$. Thus a solution to a weighted covering problem produces an optimal opening batch for a sequential information problem. The whole family of optimal covers determines all such batches.
+
+\topic{A four-price test for the value of links}
+With four totally ordered prices, all $\lambda_i=1$ and $K=3$, the graph is the path $1$--$2$--$3$--$4$. Its minimum covers are $\{1,3\},\{2,3\},\{2,4\}$. Every single query is a legal optimal opening. Positions 2 and 3 each occur in two of the three minimum covers.
+\[
+\begin{array}{c|c|c|c}
+ \text{First batch }Y & \text{Possible omissions}& W_Y &\text{Optimal loss}\\\hline
+ \{1,3\}&2,4 & 4 & 1/4\\
+ \{1,2\}&3,4 & 2 & 1/2
+\end{array}
+\]
+These are advance commitments. A reader may still choose 2 after seeing the value of 1.
+
+\topic{A conflict invisible at every smaller size}
+For any $m\ge 2$ take $m$ mutually unrelated chains of three unit-weight items each. Every set of fewer than $m$ queries leaves one chain intact, so $W_Y=4$. In problem A, fix a batch $Y$ of one bottom element from each chain. Now $W_Y=2$, doubling loss from $1/4$ to $1/2$. In problem B, swap the bottom and middle labels in just one chain. The same labelled $Y$ now leaves a pair of endpoints intact, so $W_Y=4$. Both problems agree on the optimal loss of \emph{every} smaller batch and disagree here.
+
+\tagline{\textbf{Implication.} A table of small-batch losses alone can miss a joint conflict. A compact graph and a surviving-chain test suffice. The map here is hand-derived and direct computation is cheap. Automatic discovery and net savings remain open.}
+
+\newpage
+\pagehead{07 \quad REPRODUCTION}{A second calculation for arbitrary weights}
+For the sorted-list problems on page 1 or 4, let $D_I(k)$ be the maximum interval width on which $k$ reads suffice to ensure loss at most 1. Allow arbitrary widths by scaling. It is the reciprocal of the optimal unit-width loss. Use $D_I(-1)=0$, $D_I(k)=+\infty$ when $k\ge |I|$, and $D_I(0)=1/C(I)$ for nonempty $I$. For $1\le k<|I|$ the proposed recurrence is
+\[
+ D_I(k)=\max_{p\in I}\min_{0\le j\le k}
+ \left[D_{I_{<p}}(j-1)+D_{I_{>p}}(k-j-1)\right].
+\]
+All maximizing $p$ are optimal openings. The recurrence uses $O(n^3 K^2)$ arithmetic operations with precomputed block costs. This counts rational operations, ignoring bit lengths.
+
+\topic{Why the inner minimum appears}
+Querying $p$ splits a width $H$ into independent widths $h$ and $H-h$. To guarantee loss at most 1 in both children, the required worst-case read counts add. Concatenating optimal policies suffices. Conversely, if a current child needs $m>0$ more reads, for any query in it some answer leaves at least $m-1$ reads necessary, by the integer definition of minimal worst-case cost. The other child is unchanged. This adversary works for every interleaving and always retains consistent completions.
+
+The remaining $k-1$ reads fail precisely if the two counts sum to at least $k$. That means the left count is at least $j$ and the right at least $k-j$ for some $j$. For $0<j<k$ this requires $h>D_L(j-1)$ and $H-h>D_R(k-j-1)$. Such a split exists exactly when $H$ exceeds their sum. If $j=0$ or $k$, one condition is vacuous and the adversary can give the entire width to the other side. Equality is safe, completing the induction.
+
+\topic{What was checked}
+Run \texttt{python3 check\_axiom.py} with Python 3.10 or later and assertions enabled. The script uses rational arithmetic and no external packages.
+\begin{itemize}\setlength\itemsep{0pt}\setlength\parskip{0pt}
+\item 572 insertion and reconstruction cases across three weight families, including 300 original-weight pairs through $n=26$. Also 135 joint-objective cases.
+\item A second finite minimax search using a continuous final threshold and direct leaf costs. Ten small games agree. All 33 excluded openings fail on tailored grids. Another 160 sample transcripts check the policy.
+\item 704 weighted one-unknown games over 49 labelled partial orders through size 4, including 6,568 multi-query batches. These use the common leaf formula. Equal weights outside Proposition 1 give only openings 3 and 4 at $n=6,K=2$.
+\end{itemize}
+{\small\textbf{Scope and sources.} The code and this note share an author. All checks are exploratory. This work builds on \textit{What K adaptive reads of sorted data are worth}, supplied draft of 18 Dec 2026, \S\S2--5. Background on \href{https://www.cs.cornell.edu/courses/cs4820/2025sp/notes/05-WIS.pdf}{weighted independent sets on paths} and \href{https://arxiv.org/abs/1004.0105}{direct sums for decision trees}. No outside result is assumed for the reductions.}
+\end{document}

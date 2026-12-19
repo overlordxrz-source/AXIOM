@@ -1,0 +1,6 @@
+m=2 A: value 1/4  batch Y=(0, 3): game 1/2 Astra 1/2
+m=2 B: value 1/4  batch Y=(0, 3): game 1/4 Astra 1/4
+m=2: smaller batches equal in A and B: 6, differ: 0; distinct (A,B) values: [('1/4', '1/4')]  [0s]
+m=3 A: value 1/4  batch Y=(0, 3, 6): game 1/2 Astra 1/2
+m=3 B: value 1/4  batch Y=(0, 3, 6): game 1/4 Astra 1/4
+m=3: smaller batches equal in A and B: 45, differ: 0; distinct (A,B) values: [('1/4', '1/4')]  [560s]
