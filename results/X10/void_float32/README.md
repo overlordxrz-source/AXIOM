@@ -1,0 +1,2 @@
+# VOID: do not cite
+These six equal-compute memory runs fitted 4,096 features in 32-bit arithmetic. The solve was inaccurate (relative residual about 2e-3 against 1e-14 in 64-bit) and the stored scorers were only 88 to 90% accurate on their own training format, against 94.5% for the small registered memory and 97% when fitted correctly. The comparison unfairly favoured the network. Found because the "large" memory scored below the small one. Replaced by the runs one folder up.

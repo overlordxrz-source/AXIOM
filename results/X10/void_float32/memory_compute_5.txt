@@ -1,0 +1,14 @@
+seed 5: fit 292 s cpu, scorer accuracy 0.8956, answers 786M; network {'labels': 19876824, 's': 1271, 'train_acc': 0.8358, 'steps': 16000}
+max difference of the replayed raw arm from the stored one 3.768502381262806e-06
+  ('familiar', 'familiar', 4): large memory 67.2  stored memory 67.6  network+raw 72.9  network - large +5.6
+  ('familiar', 'familiar', 16): large memory 78.7  stored memory 80.8  network+raw 83.1  network - large +4.4
+  ('familiar', 'familiar', 64): large memory 89.1  stored memory 90.9  network+raw 89.2  network - large +0.2
+  ('familiar', 'unfamiliar', 4): large memory 66.1  stored memory 64.9  network+raw 67.4  network - large +1.3
+  ('familiar', 'unfamiliar', 16): large memory 73.0  stored memory 74.2  network+raw 75.8  network - large +2.8
+  ('familiar', 'unfamiliar', 64): large memory 76.5  stored memory 77.2  network+raw 84.4  network - large +7.8
+  ('unfamiliar', 'familiar', 4): large memory 73.3  stored memory 73.4  network+raw 74.6  network - large +1.3
+  ('unfamiliar', 'familiar', 16): large memory 80.8  stored memory 81.7  network+raw 82.2  network - large +1.5
+  ('unfamiliar', 'familiar', 64): large memory 81.6  stored memory 82.8  network+raw 87.7  network - large +6.1
+  ('unfamiliar', 'unfamiliar', 4): large memory 62.7  stored memory 63.2  network+raw 64.0  network - large +1.3
+  ('unfamiliar', 'unfamiliar', 16): large memory 73.0  stored memory 72.5  network+raw 74.4  network - large +1.4
+  ('unfamiliar', 'unfamiliar', 64): large memory 76.1  stored memory 76.5  network+raw 84.1  network - large +8.0
