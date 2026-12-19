@@ -1,0 +1,15 @@
+T7 size cap 10 | programs tried 77065 evals 77096 [13s] per size {6: 16, 7: 24, 8: 1768, 9: 4904, 10: 70353}
+   exact on all 200 test instances: {'prog': "('gpack', ('argsort', ('sub', 0, ('attr', 'nxui'))), ('le', ('attr', 'igpy'), ('col', ('attr', 'igpy'))), ('attr', 'igpy'))", 'size': 10, 'evals': 77096}
+   accepted on 5 validation instances but wrong on test: 0 []
+H3 size cap 10 | programs tried 35784 evals 35891 [5s] per size {6: 16, 7: 24, 8: 1768, 9: 4904, 10: 29072}
+   exact on all 200 test instances: {'prog': "('gpack', ('argsort', ('attr', 'flwd')), ('mul', ('attr', 'flwd'), ('le', ('attr', 'surg'), ('col', ('attr', 'surg')))), ('attr', 'surg'))", 'size': 10, 'evals': 35891}
+   accepted on 5 validation instances but wrong on test: 0 []
+H6 size cap 10 | programs tried 163768 evals 164135 [26s] per size {6: 16, 7: 24, 8: 1768, 9: 4904, 10: 157056}
+   exact on all 200 test instances: None
+   accepted on 5 validation instances but wrong on test: 0 []
+T5 size cap 11 | programs tried 826816 evals 826950 [130s] per size {6: 16, 7: 24, 8: 1768, 9: 4904, 10: 157056, 11: 663048}
+   exact on all 200 test instances: None
+   accepted on 5 validation instances but wrong on test: 0 []
+H4 size cap 8 | programs tried 131252 evals 150838 [96s] per size {2: 2, 4: 56, 5: 46, 6: 2384, 7: 5472, 8: 123292}
+   exact on all 60 test instances: None
+   accepted on 5 validation instances but wrong on test: 1539 [(4, 43, 52, "('argsort', ('div', ('attr', 'fiif'), ('attr', 'lfff')))"), (6, 43, 222, "('argsort', ('add', ('div', ('attr', 'fiif'), ('attr', 'lfff')), 0))"), (6, 43, 227, "('argsort', ('add', ('div', ('attr', 'fiif'), ('attr', 'lfff')), 1))"), (6, 43, 475, "('argsort', ('sub', 0, ('div', ('attr', 'lfff'), ('attr', 'fiif'))))")]

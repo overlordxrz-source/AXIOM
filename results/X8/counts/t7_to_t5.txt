@@ -1,0 +1,15 @@
+T7->T5 library none (0 bound): cumulative Subset programs 5:0 6:16 7:40 8:2.41e+03 9:8.66e+03 10:2.89e+05 11:1.38e+06 12:3.24e+07 13:1.92e+08
+T7->T5 library all 5 schemas of T7 (10 bound): cumulative Subset programs 5:306 6:7.49e+03 7:6.95e+04 8:1.37e+06 9:1.55e+07 10:2.77e+08 11:3.55e+09 12:6.02e+10 13:8.33e+11
+    schema ('gpack', ('argsort', ('sub', 0, ('hole', 0))), ('le', ('hole', 1), ('col', ('hole', 1))), ('hole', 1))
+    schema ('argsort', ('sub', 0, ('hole', 0)))
+    schema ('sub', 0, ('hole', 0))
+    schema ('le', ('hole', 0), ('col', ('hole', 0)))
+    schema ('col', ('hole', 0))
+T5->T7 library none (0 bound): cumulative Subset programs 5:0 6:16 7:40 8:2.41e+03 9:8.66e+03 10:2.89e+05 11:1.38e+06 12:3.24e+07 13:1.92e+08
+T5->T7 library all 6 schemas of T5 (12 bound): cumulative Subset programs 5:370 6:9.43e+03 7:8.91e+04 8:1.81e+06 9:2.19e+07 10:4.08e+08 11:5.68e+09 12:1.02e+11 13:1.54e+12
+    schema ('gpack', ('argsort', ('hole', 0)), ('mul', ('le', ('hole', 1), ('col', ('hole', 1))), ('lt', ('col', ('hole', 1)), ('hole', 0))), 1)
+    schema ('argsort', ('hole', 0))
+    schema ('mul', ('le', ('hole', 0), ('col', ('hole', 0))), ('lt', ('col', ('hole', 0)), ('hole', 1)))
+    schema ('le', ('hole', 0), ('col', ('hole', 0)))
+    schema ('col', ('hole', 0))
+    schema ('lt', ('col', ('hole', 0)), ('hole', 1))

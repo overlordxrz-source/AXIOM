@@ -65,7 +65,7 @@ Run on the frozen DSL and the frozen held-out families. Forecasts are in the scr
 **Forecast scores.** H1 hit; H2 hit; H3 expressible hit; "H3 solved by a training rule" split (yes for S-train, no for DSL programs); H4 both hits; H5 both missed (no program ≤ 6 passes even at 5%); H6 both hits.
 
 **Library reach** (upper bounds on every registered library arm; [script](../../experiments/x8/count_library_reach.py)):
-- Plain search finds T1, T2, T3, T4 and T6, but **not T5 or T7** (reference sizes 13 and 10).
+- Plain search finds T1, T2, T3, T4 and T6, but **not T5 or T7** (reference sizes 13 and 10). *[Withdrawn for T7: true only up to size 7. See Correction 3.]*
 - Library G1 holds the schemas of every subterm of every found program: 8 fragments, which share almost nothing beyond argsort(·).
 - With G1, H3 is not reached at size ≤ 7 (12,510 evaluations).
 - H3 is reached, exact on 30/30 test instances, **only with G2**, which adds T5's and T7's reference fragments as if they had been found. Its key fragment is le(d, col d).
@@ -75,7 +75,7 @@ Run on the frozen DSL and the frozen held-out families. Forecasts are in the scr
 1. Addendum 2 §2 classified H3 as a disguised copy because the S-train specialist greedy_add solves it (2000/2000 confirmed here). X8_DESIGN's registered criterion asks instead whether a *training program* solves the family after renaming, and none of the DSL training programs does. H3 is therefore a disguised copy for the S-train arm only. For DSL arms it is a recombination, as originally labelled. Both readings will be reported; the stamped addendum stays unchanged.
 2. Try-and-verify on 5 validation instances (n = 7), as used by S-train and the X8 engine, **accepts a false rule** on the NP-hard negative control H6 in 6 of 20 draws. Any X8 or F028 "exact" acceptance on 5 instances is therefore provisional until rechecked on a larger test set. The gate's DSL survivors were rechecked on 30 test instances.
 
-**Gate verdict.**
+**Gate verdict. — WITHDRAWN 2026-12-19 (see "Correction 3" below). The text is kept as written. It mistook a size cap of 7 for unreachability.**
 - In the frozen design, H1 and H2 cannot be expressed, H5 and H6 are controls, and H3 is reachable only if T5/T7 fragments are supplied, which no arm can obtain because plain search never finds T5 or T7. H4 is expressible only at size ≥ 12–18 (see below).
 - So **no registered library arm can win any held-out family**. The registered primary contrast (L-rel vs L-norel, summed over the expressible held-out families that are reached) has no data, and the held-out part of X8 is decided negative by counting.
 - Following the design's own count-before-build step and the rule "do not build a tool until a count says it can win", the full arm suite is **not built** for the frozen design. This is a negative result about the testbed, not about the hypothesis.
@@ -85,3 +85,40 @@ Run on the frozen DSL and the frozen held-out families. Forecasts are in the scr
   - (iii) 5-instance acceptance is unsound.
 
   X9 is designed to fix these three.
+
+## Correction 3 (2026-12-19, after the session resumed): the gate verdict above is withdrawn
+**What was wrong.** `count_library_reach.py` searched to size 7 only. T7's known rule has size 10, H3's 10 and T5's 13, so "not found" said nothing about reach. Counting first ([count_sizes.txt](counts/count_sizes.txt)) shows only about 289,000 subset programs up to size 10, close to the engine's default budget of 200,000 evaluations. The search was then rerun without the cap ([deep_search.py](../../experiments/x8/deep_search.py), [deep_search.txt](counts/deep_search.txt)). It uses an enumerator checked to give the same sequence as the frozen one, and 200 fresh test instances per family:
+
+|family|plain search, no library|exact on 200 fresh instances|
+|---|---|---|
+|T7|**found at size 10, 77,096 evaluations, 13 s**|200/200|
+|H3|**found at size 10, 35,891 evaluations, 5 s**|200/200|
+|T5|not found up to size 11 (826,950 evaluations, every program tried); reference size 13|–|
+|H6 (NP-hard control)|nothing accepted up to size 10 (164,135 evaluations)|–|
+
+**What this changes.**
+- "Plain search never finds T7" is false. A library arm can therefore learn T7's fragments honestly, including le(d, col d), the fragment the told library G2 needed for H3.
+- "No registered library arm can win any held-out family" is false as argued, and so is the decision not to build the arms. X8 is run as registered.
+- "H1 and H2 cannot be expressed" is too strong for H2. H1 is inexpressible by type. For H2, no exact program of size ≤ 6 exists and none is known. Whether a larger one exists is **open**. (`listsched` can realise any room assignment through a suitable load vector, so the question is whether the DSL can compute that vector.)
+
+**What still stands.** Structural cause (ii), no program-valued holes, stands: T7 and H3 share a packing skeleton with a different key, and the library cannot store "pack in some order". Cause (iii), five-instance acceptance, stands for S-train on H6.
+
+**Three separate questions, answered separately.**
+
+|family|representable in the DSL?|reachable by plain search?|learned by any arm?|
+|---|---|---|---|
+|T5|yes (size 13)|not up to size 11|not yet run|
+|T7|yes (size 10)|yes, 77,096 evaluations|not yet run|
+|H1|no (type missing)|no|no|
+|H2|open|not up to size 6|not yet run|
+|H3|yes (size 10)|yes, 35,891 evaluations|not yet run|
+|H4|yes (size 12, proved below)|not up to size 7; sizes 8–12 not exhausted|not yet run|
+|H5, H6|an exact program would put an NP-hard problem in P|none found up to size 6 (H5) and 10 (H6)|not yet run|
+
+**H4, the size-12 key is correct (proof).** The key is [p₂ ≤ p₁]/p₂ − [p₁ < p₂]/p₁, sorted ascending.
+- Jobs with p₁ < p₂ get −1/p₁ < 0, so they come first, in increasing p₁.
+- All other jobs get 1/p₂ > 0, so they come last, in decreasing p₂.
+- That is Johnson's rule. Ties p₁ = p₂ may go in either group, and p ≥ 1 makes the division safe. Hence it is optimal by Johnson (1954).
+
+The check agrees: 2000/2000 ([johnson_keys.txt](counts/johnson_keys.txt)), with sorting by p₁ alone failing on 1,103/2000. Size 12 is not claimed to be the shortest, because sizes 9–11 were not searched.
+- The near miss 1/p₂ − 1/p₁ has size **8**. The output file's label "size7" is a typo, left in place. It is optimal on 1921/2000. At that rate 8 random instances would all pass about 72% of the time (0.9605⁸ = 0.725). It is now known development data and cannot serve as a blind test.
