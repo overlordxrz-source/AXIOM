@@ -1,0 +1,55 @@
+specialists_full: 5 instances at each n in (6, 7, 8); MILP (HiGHS, tl=60s) optimum must be proven; tolerance 0.0001
+
+== H1 sol_type=fractions (15 instances, optima [-95.333, -55.846, -78.409, -168.231, -112.444, -178.207, -92.261, -117.143, -158.652, -119.2, -123.31, -114.6, -160.737, -148.231, -179.261])
+  exact rule frac_greedy('v', 'w') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('frac_greedy', 'w', 'v') is worse than optimum (or infeasible) on 15/15 -> PASS
+  try-and-verify recognise_full: accepted ('frac_greedy', 'ijlv', 'nhvh') = ('frac_greedy', 'v', 'w') after 1/2 candidates, 15 executions; textbook exact rule with correct binding = True
+
+== H2 sol_type=machines (15 instances, optima [3.0, 3.0, 3.0, 4.0, 2.0, 3.0, 3.0, 3.0, 2.0, 3.0, 5.0, 3.0, 4.0, 3.0, 3.0])
+  exact rule sweep('a', 'b') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('sweep', 'b', 'a') is worse than optimum (or infeasible) on 15/15 -> PASS
+  try-and-verify recognise_full: accepted ('sweep', 'jzny', 'sely') = ('sweep', 'a', 'b') after 4/4 candidates, 18 executions; textbook exact rule with correct binding = True
+
+== H3 sol_type=subset (15 instances, optima [2.0, 2.0, 1.0, 1.0, 2.0, 1.0, 5.0, 1.0, 2.0, 1.0, 2.0, 0.0, 1.0, 1.0, 2.0])
+  exact rule moore('p', 'd') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('moore', 'd', 'p') is worse than optimum (or infeasible) on 15/15 -> PASS
+  try-and-verify recognise_full: accepted ('greedy_add', 'flwd', 0) = ('greedy_add', 'p', 0) after 3/12 candidates, 17 executions; textbook exact rule with correct binding = False
+
+== H4 sol_type=perm (15 instances, optima [102.0, 78.0, 119.0, 117.0, 140.0, 108.0, 120.0, 116.0, 128.0, 118.0, 137.0, 134.0, 146.0, 123.0, 162.0])
+  exact rule johnson('p1', 'p2') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('johnson', 'p2', 'p1') is worse than optimum (or infeasible) on 15/15 -> PASS
+  try-and-verify recognise_full: accepted ('johnson', 'fiif', 'lfff') = ('johnson', 'p1', 'p2') after 10/12 candidates, 24 executions; textbook exact rule with correct binding = True
+
+== H5 sol_type=perm (15 instances, optima [31.0, 55.0, 104.0, 3.0, 28.0, 70.0, 43.0, 97.0, 50.0, 8.0, 203.0, 6.0, 63.0, 16.0, 101.0])
+  exact rule tard_dp('p', 'd') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('tard_dp', 'd', 'p') is worse than optimum (or infeasible) on 11/15 -> PASS
+  heuristic sort('d', 0): optimal on 5/15, relative gap mean 0.1870 max 0.5567 (gap = (cost - opt)/|opt|; not required to be 0)
+  try-and-verify recognise_full: accepted ('tard_dp', 'cfai', 'ehgm') = ('tard_dp', 'p', 'd') after 12/12 candidates, 28 executions; textbook exact rule with correct binding = True
+
+== H6 sol_type=subset (15 instances, optima [-65.0, -96.0, -132.0, -83.0, -100.0, -151.0, -146.0, -155.0, -161.0, -174.0, -157.0, -82.0, -227.0, -62.0, -148.0])
+  exact rule knap_dp('v', 'w') (correct binding) == MILP optimum: n=6: 5/5, n=7: 5/5, n=8: 5/5 -> PASS
+  negative control: same rule with roles swapped ('knap_dp', 'w', 'v') is worse than optimum (or infeasible) on 15/15 -> PASS
+  heuristic knap_ratio('v', 'w'): optimal on 11/15, relative gap mean 0.0100 max 0.0645 (gap = (cost - opt)/|opt|; not required to be 0)
+  try-and-verify recognise_full: accepted ('knap_dp', 'ebjf', 'hrny') = ('knap_dp', 'v', 'w') after 10/12 candidates, 26 executions; textbook exact rule with correct binding = True
+
+== H3 finding: the S-train rule greedy_add(p, ascending) (= add jobs in SPT order while the on-time set stays feasible)
+  worse than Moore-Hodgson on 0/2000 random H3 instances (n in 5, 8, 12, 20, 40; 400 each)
+
+== scaling smoke test: exact rules at n=200 (1 instance each; cost must be finite); tard_dp must not be offered when n > DP_MAX_N
+  H1: rule frac_greedy cost=-4420.24 time=0.000s; 1 rule kinds offered -> ok
+  H2: rule sweep cost=40 time=0.001s; 2 rule kinds offered -> ok
+  H3: rule moore cost=2 time=0.000s; 5 rule kinds offered -> ok
+  H4: rule johnson cost=3200 time=0.000s; 3 rule kinds offered -> ok
+  H5: rule sort cost=12659 time=0.000s; 3 rule kinds offered -> ok
+  H6: rule knap_dp cost=-4786 time=0.004s; 5 rule kinds offered -> ok
+
+== regression: recognise_full on training families T1-T7 gives the same result as specialists.recognise (n=6, 3 instances)
+  T1: S-train (('sort', 'emji', 0), 1, 3) | full (('sort', 'emji', 0), 1, 3) -> same
+  T2: S-train (('ratio', 'jxpc', 'iehi', 1), 6, 8) | full (('ratio', 'jxpc', 'iehi', 1), 6, 8) -> same
+  T3: S-train (('sort', 'tjsi', 0), 3, 5) | full (('sort', 'tjsi', 0), 3, 5) -> same
+  T4: S-train (('line', 'igme'), 1, 3) | full (('line', 'igme'), 1, 3) -> same
+  T5: S-train (('interval', 'bdkm', 'nrib'), 2, 4) | full (('interval', 'bdkm', 'nrib'), 2, 4) -> same
+  T6: S-train (('rr', 'vabq'), 1, 3) | full (('rr', 'vabq'), 1, 3) -> same
+  T7: S-train (('greedy_add', 'nxui', 1), 6, 8) | full (('greedy_add', 'nxui', 1), 6, 8) -> same
+
+OVERALL: PASS
