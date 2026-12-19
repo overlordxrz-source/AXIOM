@@ -19,16 +19,15 @@
     labels, 16 seeds). About half of that is a weak baseline. The gain is gone by 256 labels.
   * It does not beat the best hand-made features by more than noise, saves no labels at 95%, and never pays back.
   * "Diversity beats volume at 16 labels" is **withdrawn**. At 64 labels it holds (+2.4 ± 0.7, 15/16 seeds).
-* **X9-R2, amortised inference (scored; review RUNNING → `research/reviews/REVIEW_X9_R2.md`).**
-  [Reading](results/X9/READING.md), section X9-R2 · [packet](research/reviews/PACKET_X9_R2.md).
-  * A network trained on 16,384 rules answers an unfamiliar rule of the same grammar in one pass: 87.3 at 16 labels,
-    against 85.2 for logarithms, 88.2 for the 12 features, 89.4 for a vote among the same stored rules and 94.0
-    for the full search.
-  * On Johnson, outside its grammar: 80.3 against 86.8 for logarithms. 4 of 9 forecasts; Brier .208.
-  * It is a cheaper, less accurate copy of stored rules, not evidence of seeing a new kind of problem better.
-* **X9-R2c, complementary knowledge (post hoc; run done, NOT scored).** Raw `results/X9/complement_*.npz`. Score with
-  `experiments/x9/complement.py score` only after the R2 review is read. First check that the retrained networks
-  reproduce R2 (87.3 at 16 labels, unfamiliar rules).
+* **X9-R2, amortised inference: reviewed, negative result stands.** [Reading](results/X9/READING.md) ·
+  [review](research/reviews/REVIEW_X9_R2.md).
+  * At 16 labels on unfamiliar rules of its own grammar: 87.3, against 85.2 for logarithms, 88.2 for 12 features,
+    94.0 for the full search. On Johnson 80.3 against 86.8 for logarithms.
+  * A vote among the same stored rules is better at 1,024 and 16,384 rules and worse at 64. The network underfits its
+    own training rules (about 84 against 93), so "more experience barely helped" says little about experience.
+  * Payback (E7) is **undecided**: our timer left out part of the search. Our re-timing is withdrawn.
+* **X9-R2c, complementary knowledge (post hoc, not reviewed): none usable.** Adding the network to the combined
+  baselines gains +0.02 points at 16 labels; the positive control gains +4.9. A flexible combiner gives +0.11.
 * **X10, structure × surface representation (REGISTERED, stamped 09:35:41 GMT; RUNNING).**
   [Protocol](research/preregistrations/X10.md). Blind rules and formats; 5 of 10 blind rules were near copies of
   grammar rules and do not count as unfamiliar. Primary seeds 0–5 write `results/X10/run_*.npz`. Then: commit raw →
@@ -40,7 +39,7 @@
 * **Astra's F010 note:** the proof review is done (established with caveats). The novelty search is done:
   unconfirmed but unchallenged. Manuscript additions wait for the owner's decision.
 * **Next:**
-  1. Apply the R2 review, with an own check of its main findings.
+  1. Finish X10 (steps above). Lesson from R2: check whether the network fits its own training rules.
   2. X10 (above) is the first step of this: decisive H3-See test across different instance formats: families written blind from an external catalogue, all
      stored rules removed, untrained/kernel/penalty choices tuned on training families, a retrieval arm, and a "new
      view beside raw inputs" arm. Name the scored arm in each forecast.

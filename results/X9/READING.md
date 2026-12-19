@@ -84,3 +84,21 @@ Pair accuracy, 3 seeds, 120 unfamiliar rules per seed. Training rules that agree
 **Limits.** "Unfamiliar" means a new rule from the same grammar, not a new kind of problem. One network shape, one training length (12,000 steps), 3 seeds; a larger network or longer training was not tried, so the plateau may come from the network or the budget. The smoke test was read before the run. A scoring leak found in it (constant rules counted as always right) was fixed first.
 
 **For H3-See.** A network can learn to turn a few answered comparisons into answers in one pass, without fitting or search. On new rules from its own grammar it was about 2 points better than logarithms and no better than 12 hand-made features; on Johnson it was clearly worse than logarithms. By the standard used for R0 and R1 it is **not** "directly accessible": at 2 to 4 labels it is level with the 12 features. With 64 rules it did better than a vote among them; with 1,024 or more it did worse. Scrambled or undiverse experience was not tried here. This is not evidence of seeing a new kind of problem better.
+
+## X9-R2c: does the network know things the stronger baselines do not? ([code](../../experiments/x9/complement.py), [scores](score_complement.txt), [flexible combiner](complement_gate.txt); POST HOC, not independently reviewed)
+**Answer: almost nothing that can be used.** R2's verdict is unchanged. R2's weights were not saved, so the largest network was retrained with the same seeds and code and asked fresh questions. It scores 87.1 at 16 labels on unfamiliar rules (R2: 87.3), and every single answer was kept.
+
+|unfamiliar rules, 16 labels, 3 seeds|value|
+|---|---|
+|the stored-rule vote's errors that the network gets right|34.8%|
+|the same, for an untrained network (guessing)|about half|
+|logarithms + 12 features + stored-rule vote, combined|89.66|
+|adding the network to that combination|**+0.02** (+0.01, +0.09, −0.06)|
+|adding an untrained network (negative control)|−0.01|
+|adding the full search (positive control)|**+4.88**|
+
+- The gain is between −0.10 and +0.11 in every cell: four kinds of problem, at 4, 16 and 64 labels. The positive control works on unfamiliar rules at every label count. It does not help on Johnson, Weitzman and rework at 4 labels or on Weitzman at 16, so the null is weakest there.
+- **A flexible combiner that can learn when to trust the network** (boosted trees, cross-fitted, unfamiliar rules) gives +0.11 (+0.02, +0.23, +0.10) at 16 labels and +0.08 at 64. The sign is positive in all seeds and the size is of no practical use. The full search adds +5.2 and +6.0.
+- **The share of rescued errors is not evidence.** A network that guesses rescues about half of any method's errors. The trained one rescues *fewer*, because its errors overlap with the baselines'.
+- **Forecasts:** 1 of 4 (C4); C1 missed narrowly (34.8 against 35), C2 and C3 missed. Brier .169.
+- **Scope:** this one network, which underfits its own training rules. It does not show that learned representations in general carry no complementary knowledge.
