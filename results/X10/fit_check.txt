@@ -1,0 +1,29 @@
+(1) familiar rules, familiar formats: accuracy
+  answers             raw          many4      many4+raw           few4         told_x       mem_many  mem_many_told
+        4            72.9           75.9           75.4           76.3           76.2           70.7           74.1
+       16            82.6           85.1           84.9           85.7           85.8           82.7           89.7
+       64            89.0           90.7           90.8           91.4           91.8           91.7           96.0
+(2) familiar rules, familiar formats, 16 answers, by kind (one value per seed that drew the kind)
+  warp     n=6  best raw           87.5  gain  +0.3 [0.6, 0.1, 0.3, 0.4, 0.0, 0.4]  headroom  +0.1
+  decay    n=5  best pca_expert    79.8  gain  +4.0 [4.6, 4.8, 3.0, 3.6, 4.0]  headroom  +5.7
+  linmix   n=3  best kernel_wide   83.9  gain  +0.4 [-0.5, 1.2, 0.7]  headroom  +0.1
+  quad     n=3  best raw           80.2  gain  +2.9 [2.4, 3.4, 3.0]  headroom  +5.5
+  tanhnet  n=2  best pca_expert    82.4  gain  +0.2 [0.2, 0.1]  headroom  +1.5
+  bump     n=2  best raw           82.0  gain  +2.1 [1.5, 2.7]  headroom  +3.4
+  therm    n=2  best raw           86.3  gain  +0.2 [-0.2, 0.6]  headroom  +1.3
+  prod     n=1  best raw           83.0  gain  +0.1 [0.1]  headroom  +0.2
+  all kinds                best raw          gain  +2.27 +- 1.06 (12/12)   headroom +3.16
+  without decay            best raw          gain  +1.07 +- 0.52 (12/12)   headroom +1.62
+  without decay and quad   best raw          gain  +0.65 +- 0.35 (11/11)   headroom +0.82
+(2) unfamiliar rules, familiar formats, 16 answers, by kind (one value per seed that drew the kind)
+  warp     n=6  best kernel_wide   82.6  gain  -0.5 [0.0, 0.0, -1.3, -1.4, -0.3, -0.2]  headroom  +0.3
+  decay    n=5  best pca_expert    78.6  gain  +2.2 [2.2, 1.6, 3.1, 0.9, 3.2]  headroom  +3.6
+  linmix   n=3  best kernel_wide   83.4  gain  -0.8 [-1.2, -0.3, -0.8]  headroom  +0.0
+  quad     n=3  best kernel_wide   80.4  gain  +2.8 [0.8, 4.1, 3.5]  headroom  +2.1
+  tanhnet  n=2  best kernel_wide   81.9  gain  -0.1 [-0.3, 0.0]  headroom  +1.6
+  bump     n=2  best pca_expert    80.3  gain  +0.7 [1.5, -0.1]  headroom  +2.3
+  therm    n=2  best pca_expert    82.6  gain  -0.2 [0.5, -0.9]  headroom  +0.7
+  prod     n=1  best kernel_wide   82.6  gain  -0.3 [-0.3]  headroom  -2.4
+  all kinds                best kernel_wide  gain  +1.47 +- 1.19 (9/12)   headroom +2.26
+  without decay            best kernel_wide  gain  +0.37 +- 0.77 (7/12)   headroom +0.91
+  without decay and quad   best kernel_wide  gain  -0.19 +- 0.47 (5/11)   headroom +0.53

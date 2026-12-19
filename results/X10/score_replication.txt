@@ -1,0 +1,390 @@
+seed 6 few = ['quad', 'decay'] {'few1': {'labels': 4959816, 's': 298, 'train_acc': 0.8429, 'steps': 4000}, 'many1': {'labels': 4959816, 's': 315, 'train_acc': 0.8364, 'steps': 4000}, 'few4': {'labels': 19867392, 's': 1233, 'train_acc': 0.8439, 'steps': 16000}, 'many4': {'labels': 19867392, 's': 1218, 'train_acc': 0.8395, 'steps': 16000}, 'memory': {'s': 16, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9434, 'mem_many': 0.946}}}
+seed 7 few = ['prod', 'decay'] {'few1': {'labels': 4974624, 's': 299, 'train_acc': 0.84, 'steps': 4000}, 'many1': {'labels': 4974624, 's': 316, 'train_acc': 0.8322, 'steps': 4000}, 'few4': {'labels': 19871712, 's': 1237, 'train_acc': 0.8352, 'steps': 16000}, 'many4': {'labels': 19871712, 's': 1221, 'train_acc': 0.8307, 'steps': 16000}, 'memory': {'s': 16, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9466, 'mem_many': 0.9462}}}
+seed 8 few = ['warp', 'linmix'] {'few1': {'labels': 4912392, 's': 300, 'train_acc': 0.8445, 'steps': 4000}, 'many1': {'labels': 4912392, 's': 314, 'train_acc': 0.8335, 'steps': 4000}, 'few4': {'labels': 19729560, 's': 1241, 'train_acc': 0.8517, 'steps': 16000}, 'many4': {'labels': 19729560, 's': 1217, 'train_acc': 0.8452, 'steps': 16000}, 'memory': {'s': 16, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9589, 'mem_many': 0.9477}}}
+seed 9 few = ['therm', 'bump'] {'few1': {'labels': 4977552, 's': 301, 'train_acc': 0.8434, 'steps': 4000}, 'many1': {'labels': 4977552, 's': 316, 'train_acc': 0.8361, 'steps': 4000}, 'few4': {'labels': 19887480, 's': 1243, 'train_acc': 0.8499, 'steps': 16000}, 'many4': {'labels': 19887480, 's': 1221, 'train_acc': 0.8452, 'steps': 16000}, 'memory': {'s': 16, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.938, 'mem_many': 0.9477}}}
+seed 10 few = ['therm', 'warp'] {'few1': {'labels': 4992984, 's': 303, 'train_acc': 0.8409, 'steps': 4000}, 'many1': {'labels': 4992984, 's': 316, 'train_acc': 0.8332, 'steps': 4000}, 'few4': {'labels': 19846656, 's': 1250, 'train_acc': 0.8436, 'steps': 16000}, 'many4': {'labels': 19846656, 's': 1218, 'train_acc': 0.8396, 'steps': 16000}, 'memory': {'s': 15, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9448, 'mem_many': 0.9464}}}
+seed 11 few = ['warp', 'decay'] {'few1': {'labels': 4927968, 's': 303, 'train_acc': 0.8354, 'steps': 4000}, 'many1': {'labels': 4927968, 's': 315, 'train_acc': 0.8275, 'steps': 4000}, 'few4': {'labels': 19807464, 's': 1253, 'train_acc': 0.841, 'steps': 16000}, 'many4': {'labels': 19807464, 's': 1220, 'train_acc': 0.8369, 'steps': 16000}, 'memory': {'s': 15, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9423, 'mem_many': 0.9401}}}
+blind rules, best agreement with any grammar rule: {'atc': 0.9027, 'mitten_lags': 0.898, 'pandora': 0.9553, 'improvement_per_cost': 0.9713, 'patch_rate': 0.9513, 'weibull_hazard': 0.9, 'real_option': 0.9573, 'scarcest_factor': 0.9227, 'meld': 0.9473, 'search_effort': 0.9227}
+
+##### accuracy, 4 answers (structure/format)
+                  fam/fam   fam/mid   fam/unf   mid/fam   mid/mid   mid/unf   unf/fam   unf/mid   unf/unf   nea/fam   nea/mid   nea/unf   
+raw                  73.1      73.4      69.0      73.3      73.2      69.1      70.1      70.2      64.9      76.1      75.5      70.3   
+kernel               70.2      70.3      67.9      70.0      69.9      68.0      68.6      69.2      64.8      72.4      72.0      69.5   
+kernel_wide          72.7      72.9      69.0      72.8      72.5      69.0      69.8      70.6      65.1      75.6      74.7      70.5   
+pca_expert           74.0      74.2      67.4      74.0      74.4      67.8      69.8      70.4      63.5      76.8      76.3      69.1   
+untrained            70.5      70.2      66.2      70.5      69.9      66.7      68.0      68.2      64.0      72.0      71.2      67.8   
+untrained+raw        72.7      72.5      68.3      72.7      72.1      68.6      69.8      70.2      65.2      75.0      74.0      70.0   
+few1                 76.1      74.5      67.3      76.1      75.0      67.1      72.3      70.8      63.2      78.9      76.9      68.4   
+few1+raw             75.8      75.0      68.7      75.9      75.4      68.7      71.9      71.6      64.5      78.6      77.4      70.3   
+many1                75.6      74.3      68.1      75.8      75.0      68.1      71.9      71.1      64.1      78.4      77.3      69.9   
+many1+raw            75.3      74.9      68.9      75.7      75.2      69.1      71.6      71.4      64.7      78.4      77.3      70.7   
+few4                 76.3      74.8      67.7      76.1      75.3      67.6      72.7      71.5      64.3      78.9      77.1      68.7   
+few4+raw             75.9      75.3      69.0      75.9      75.6      68.9      72.2      72.0      64.9      78.7      77.3      70.1   
+many4                76.3      74.6      68.1      76.1      75.3      68.3      72.3      71.6      63.9      78.7      77.5      69.9   
+many4+raw            75.8      75.0      69.0      75.8      75.4      69.0      71.9      71.8      64.8      78.6      77.5      70.6   
+many4_wrongctx       73.2      72.1      68.0      72.8      72.8      67.0      70.4      70.5      63.6      76.0      74.6      68.5   
+told_x               76.2      76.4      77.0      76.9      77.2      77.4      72.1      72.5      71.5      79.4      79.6      80.8   
+many4_wrongans       56.7      55.2      53.4      55.4      57.2      53.2      55.2      54.9      53.4      55.3      56.4      54.4   
+mem_few              71.6      71.4      65.3      71.5      71.6      65.8      70.3      70.8      62.7      74.2      74.0      67.7   
+mem_few_told         74.1      72.7      64.5      74.7      73.2      65.2      69.8      68.9      60.8      76.0      74.7      64.8   
+mem_many             70.7      70.7      66.8      70.7      70.3      67.4      69.4      70.2      63.9      73.3      72.7      68.7   
+mem_many_told        74.4      72.5      64.4      74.1      72.5      64.2      69.6      67.4      60.7      75.6      74.0      65.5   
+
+##### accuracy, 16 answers (structure/format)
+                  fam/fam   fam/mid   fam/unf   mid/fam   mid/mid   mid/unf   unf/fam   unf/mid   unf/unf   nea/fam   nea/mid   nea/unf   
+raw                  83.1      83.5      76.8      82.8      82.6      77.9      79.3      78.1      73.8      87.0      86.4      79.8   
+kernel               79.5      80.2      76.6      79.3      79.4      76.7      79.3      78.1      74.3      82.5      82.7      78.5   
+kernel_wide          82.3      83.1      77.3      81.8      82.1      77.8      80.0      78.9      74.5      86.1      85.5      80.1   
+pca_expert           82.6      82.7      73.8      82.5      82.7      74.4      80.1      78.6      71.0      86.2      85.6      76.4   
+untrained            79.6      79.7      75.0      79.2      79.2      75.1      78.3      77.4      72.1      82.7      82.1      76.7   
+untrained+raw        82.0      82.2      77.2      81.4      81.8      77.6      80.0      78.9      74.0      85.2      84.8      79.5   
+few1                 86.0      84.3      75.2      85.0      83.7      74.9      82.0      79.7      72.0      89.6      87.3      76.7   
+few1+raw             85.7      85.4      76.9      84.8      84.5      77.7      81.7      80.3      73.8      89.4      88.3      79.4   
+many1                85.1      84.5      76.1      84.5      83.6      76.6      81.9      79.7      73.2      89.1      87.3      78.6   
+many1+raw            85.1      85.2      77.0      84.3      84.2      77.7      81.3      79.9      73.9      89.0      88.0      79.5   
+few4                 86.3      84.6      76.1      85.1      84.0      75.9      82.5      80.4      72.6      89.6      87.7      77.2   
+few4+raw             86.0      85.6      77.4      84.9      84.6      77.6      81.9      80.6      73.9      89.5      88.4      79.3   
+many4                85.7      84.9      76.5      84.9      84.2      76.9      82.2      80.4      73.4      89.4      87.8      78.3   
+many4+raw            85.5      85.3      77.3      84.8      84.5      77.9      81.7      80.3      74.1      89.2      88.1      79.4   
+many4_wrongctx       82.9      82.7      76.3      82.4      82.1      76.1      80.6      79.0      72.7      86.6      85.9      77.6   
+told_x               86.3      86.6      86.0      85.8      86.2      86.2      82.6      81.6      81.6      90.3      89.9      89.9   
+many4_wrongans       52.9      54.2      52.7      54.2      54.8      52.1      51.8      51.0      52.1      56.5      52.8      54.5   
+mem_few              84.6      81.9      73.9      82.3      81.1      74.2      80.3      78.6      72.0      85.4      83.6      76.1   
+mem_few_told         89.8      82.0      69.4      84.2      80.8      70.1      80.0      75.1      66.5      86.6      83.0      71.4   
+mem_many             83.3      82.2      75.9      81.9      81.6      76.0      80.1      79.1      73.5      85.5      84.4      77.7   
+mem_many_told        89.7      81.1      69.8      84.0      80.2      70.4      79.6      75.2      67.7      86.3      82.6      71.9   
+
+##### accuracy, 64 answers (structure/format)
+                  fam/fam   fam/mid   fam/unf   mid/fam   mid/mid   mid/unf   unf/fam   unf/mid   unf/unf   nea/fam   nea/mid   nea/unf   
+raw                  89.5      89.5      85.1      88.8      88.8      84.8      84.9      84.3      82.5      92.3      92.0      88.7   
+kernel               88.5      88.2      85.8      87.1      87.3      85.3      87.2      86.9      84.3      90.4      90.4      88.5   
+kernel_wide          90.3      90.1      86.6      89.1      89.0      86.0      87.7      87.4      84.4      92.4      92.2      89.7   
+pca_expert           88.6      88.1      81.0      87.4      87.4      80.1      86.3      85.7      78.2      90.4      90.5      83.3   
+untrained            88.2      87.9      84.2      87.1      87.1      83.8      86.5      86.3      82.5      90.2      90.1      87.1   
+untrained+raw        89.8      89.6      86.1      88.6      88.7      85.8      87.3      86.8      84.2      91.8      91.8      89.4   
+few1                 91.8      90.6      84.0      90.0      89.3      83.5      88.3      87.7      81.6      93.9      92.8      86.6   
+few1+raw             91.9      91.4      86.1      90.2      90.1      85.6      88.2      88.0      83.5      94.1      93.6      89.2   
+many1                90.9      90.4      84.7      89.5      89.1      84.6      87.6      87.1      82.8      93.1      92.6      88.2   
+many1+raw            91.1      91.0      86.0      89.8      89.6      85.6      87.6      87.2      83.6      93.4      93.1      89.4   
+few4                 92.1      91.0      84.4      90.4      89.8      84.2      88.9      88.4      81.9      94.2      93.3      87.6   
+few4+raw             92.1      91.6      86.1      90.4      90.3      85.7      88.6      88.4      83.7      94.2      93.7      89.4   
+many4                91.5      90.9      85.2      90.2      89.6      84.8      88.2      87.8      83.4      93.6      93.2      88.5   
+many4+raw            91.5      91.2      86.1      90.2      90.0      85.6      88.1      87.9      83.9      93.8      93.5      89.4   
+many4_wrongctx       90.5      89.8      85.2      89.1      88.7      84.7      87.6      87.1      83.2      92.5      92.2      88.4   
+told_x               92.6      92.4      92.4      91.2      91.0      91.2      89.6      90.0      90.2      94.7      94.7      94.6   
+many4_wrongans       51.9      51.7      51.0      51.0      50.0      52.0      51.8      48.4      50.0      51.7      51.9      51.6   
+mem_few              92.6      84.3      76.8      86.6      82.9      77.1      83.5      81.6      75.5      87.5      85.5      78.8   
+mem_few_told         95.6      85.1      73.1      88.4      84.2      73.6      84.4      80.3      70.8      89.2      85.8      75.1   
+mem_many             92.0      85.0      78.4      86.2      83.8      78.1      83.4      82.8      76.5      87.4      86.5      80.7   
+mem_many_told        95.6      84.8      73.1      88.4      83.5      73.6      84.4      80.0      71.4      89.3      85.4      75.2   
+
+##### gains, 4 answers
+ familiar structure, familiar format (best conventional: pca_expert)   <- PRIMARY CELL
+  network - best conventional                          +1.73 +- 1.57  seeds>0: 6/6  [4.5 2.1 0.7 1.  0.4 1.6]
+  network - memory, equal experience                   +5.12 +- 1.99  seeds>0: 6/6  [6.8 6.5 3.4 2.6 7.  4.4]
+  network - memory, told                               +1.38 +- 1.17  seeds>0: 5/6  [ 1.8  1.6  2.3 -0.8  1.8  1.6]
+  many - few kinds, fixed compute (4N steps)           -0.13 +- 0.16  seeds>0: 1/6  [-0.2 -0.1  0.1 -0.1 -0.2 -0.4]
+  many - few kinds, fixed compute (N steps)            -0.42 +- 0.45  seeds>0: 0/6  [-1.3 -0.3 -0.1 -0.2 -0.4 -0.3]
+  many - few kinds, fixed exposure (4N vs N)           +0.01 +- 0.14  seeds>0: 3/6  [-0.1  0.2  0.1 -0.1 -0.1  0. ]
+  right - wrong format context (phi alone)             +3.09 +- 2.53  seeds>0: 6/6  [7.1 4.5 0.2 2.7 1.8 2.2]
+  untrained+raw - raw                                  -0.36 +- 0.82  seeds>0: 1/6  [-0.6  1.2 -0.5 -0.7 -1.  -0.6]
+ familiar structure, middle format (best conventional: pca_expert)
+  network - best conventional                          +0.80 +- 0.97  seeds>0: 4/6  [ 2.2  1.4  1.1  0.1  0.  -0. ]
+  network - memory, equal experience                   +4.25 +- 0.81  seeds>0: 6/6  [3.9 4.2 3.6 4.7 3.6 5.6]
+  network - memory, told                               +2.49 +- 2.53  seeds>0: 5/6  [ 1.3 -0.8  3.   2.7  6.6  2.2]
+  many - few kinds, fixed compute (4N steps)           -0.35 +- 0.66  seeds>0: 1/6  [-0.3 -1.2 -0.2 -0.1  0.6 -0.9]
+  many - few kinds, fixed compute (N steps)            -0.13 +- 0.48  seeds>0: 2/6  [ 0.5 -0.7 -0.2  0.2 -0.1 -0.5]
+  many - few kinds, fixed exposure (4N vs N)           -0.07 +- 0.46  seeds>0: 4/6  [ 0.3 -0.8  0.   0.   0.4 -0.3]
+  right - wrong format context (phi alone)             +2.46 +- 1.70  seeds>0: 6/6  [4.1 2.5 0.2 3.3 0.8 3.9]
+  untrained+raw - raw                                  -0.98 +- 0.48  seeds>0: 0/6  [-0.6 -1.1 -0.5 -1.7 -1.3 -0.8]
+ familiar structure, unfamiliar format (best conventional: raw)   <- PRIMARY CELL
+  network - best conventional                          -0.03 +- 0.27  seeds>0: 3/6  [ 0.2  0.2 -0.   0.1 -0.4 -0.3]
+  network - memory, equal experience                   +2.17 +- 0.91  seeds>0: 6/6  [1.8 3.2 1.6 3.3 1.8 1.3]
+  network - memory, told                               +4.54 +- 1.47  seeds>0: 6/6  [5.  4.4 6.1 5.9 2.6 3.3]
+  many - few kinds, fixed compute (4N steps)           +0.01 +- 0.46  seeds>0: 3/6  [ 0.   0.5 -0.8  0.3 -0.  -0. ]
+  many - few kinds, fixed compute (N steps)            +0.15 +- 0.22  seeds>0: 5/6  [ 0.4  0.  -0.1  0.4  0.   0.2]
+  many - few kinds, fixed exposure (4N vs N)           +0.23 +- 0.38  seeds>0: 3/6  [ 0.2  0.6 -0.   0.7 -0.  -0.1]
+  right - wrong format context (phi alone)             +0.09 +- 0.78  seeds>0: 3/6  [ 0.8 -0.   0.9  0.3 -1.  -0.5]
+  untrained+raw - raw                                  -0.65 +- 0.52  seeds>0: 1/6  [-1.   0.  -0.3 -1.4 -0.5 -0.7]
+ middle structure, familiar format (best conventional: pca_expert)
+  network - best conventional                          +1.80 +- 2.56  seeds>0: 4/6  [ 6.3  2.1  1.  -0.2 -0.4  2.1]
+  network - memory, equal experience                   +5.12 +- 2.06  seeds>0: 6/6  [6.5 7.9 2.4 3.8 5.4 4.6]
+  network - memory, told                               +1.72 +- 1.49  seeds>0: 5/6  [ 1.3  0.9  2.6 -0.3  3.7  2.2]
+  many - few kinds, fixed compute (4N steps)           -0.11 +- 0.25  seeds>0: 2/6  [-0.4 -0.1  0.  -0.4 -0.   0.2]
+  many - few kinds, fixed compute (N steps)            -0.20 +- 0.37  seeds>0: 2/6  [-0.8 -0.5  0.2 -0.1  0.1 -0.1]
+  many - few kinds, fixed exposure (4N vs N)           -0.06 +- 0.26  seeds>0: 4/6  [-0.5 -0.2  0.1  0.1  0.1  0.1]
+  right - wrong format context (phi alone)             +3.27 +- 3.61  seeds>0: 5/6  [ 5.8  8.6 -0.2  1.5  0.3  3.6]
+  untrained+raw - raw                                  -0.55 +- 0.60  seeds>0: 1/6  [-1.4 -0.8 -0.4 -0.1 -0.8  0.2]
+ middle structure, middle format (best conventional: pca_expert)
+  network - best conventional                          +1.01 +- 1.54  seeds>0: 5/6  [ 2.8  1.9  0.6 -1.5  0.7  1.5]
+  network - memory, equal experience                   +5.11 +- 2.09  seeds>0: 6/6  [4.3 9.  3.3 4.6 5.3 4.3]
+  network - memory, told                               +2.87 +- 3.28  seeds>0: 5/6  [ 2.5  2.5  2.8 -1.   8.6  1.9]
+  many - few kinds, fixed compute (4N steps)           -0.18 +- 0.40  seeds>0: 2/6  [-0.2 -0.  -0.2  0.2  0.  -0.9]
+  many - few kinds, fixed compute (N steps)            -0.25 +- 0.36  seeds>0: 1/6  [-0.4 -0.2 -0.4  0.4 -0.2 -0.6]
+  many - few kinds, fixed exposure (4N vs N)           -0.01 +- 0.44  seeds>0: 3/6  [ 0.3  0.4 -0.   0.1 -0.  -0.8]
+  right - wrong format context (phi alone)             +2.59 +- 2.07  seeds>0: 6/6  [2.7 5.  0.2 3.4 0.3 3.9]
+  untrained+raw - raw                                  -1.04 +- 0.45  seeds>0: 0/6  [-1.1 -1.4 -0.2 -1.2 -1.1 -1.3]
+ middle structure, unfamiliar format (best conventional: raw)
+  network - best conventional                          -0.19 +- 0.36  seeds>0: 2/6  [ 0.2  0.2 -0.6 -0.3 -0.2 -0.5]
+  network - memory, equal experience                   +1.57 +- 0.86  seeds>0: 6/6  [1.  2.7 0.4 1.3 1.9 2.1]
+  network - memory, told                               +4.77 +- 1.50  seeds>0: 6/6  [2.5 3.6 5.4 5.9 5.3 5.9]
+  many - few kinds, fixed compute (4N steps)           +0.07 +- 0.46  seeds>0: 3/6  [ 0.6  0.3 -0.4 -0.  -0.4  0.4]
+  many - few kinds, fixed compute (N steps)            +0.35 +- 0.23  seeds>0: 6/6  [0.4 0.5 0.  0.1 0.3 0.6]
+  many - few kinds, fixed exposure (4N vs N)           +0.22 +- 0.48  seeds>0: 5/6  [ 0.1  0.7 -0.4  0.   0.   0.8]
+  right - wrong format context (phi alone)             +1.26 +- 0.67  seeds>0: 6/6  [0.9 1.8 0.4 0.9 1.5 2. ]
+  untrained+raw - raw                                  -0.57 +- 0.51  seeds>0: 0/6  [-0.4 -0.4 -0.8 -0.2 -0.2 -1.5]
+ unfamiliar structure, familiar format (best conventional: raw)   <- PRIMARY CELL
+  network - best conventional                          +1.80 +- 1.63  seeds>0: 6/6  [4.4 1.7 0.8 0.2 0.9 2.7]
+  network - memory, equal experience                   +2.48 +- 1.92  seeds>0: 5/6  [ 4.1  2.6  1.6 -0.7  3.1  4.3]
+  network - memory, told                               +2.34 +- 1.44  seeds>0: 5/6  [ 3.6  2.8  1.7 -0.2  3.2  2.8]
+  many - few kinds, fixed compute (4N steps)           -0.30 +- 0.40  seeds>0: 1/6  [-0.2 -1.  -0.1 -0.4  0.  -0. ]
+  many - few kinds, fixed compute (N steps)            -0.36 +- 0.46  seeds>0: 2/6  [-0.9 -0.5  0.3  0.  -0.7 -0.4]
+  many - few kinds, fixed exposure (4N vs N)           -0.04 +- 0.31  seeds>0: 3/6  [-0.2 -0.4  0.2 -0.2  0.1  0.3]
+  right - wrong format context (phi alone)             +1.85 +- 1.53  seeds>0: 6/6  [4.7 1.  1.3 0.7 1.8 1.6]
+  untrained+raw - raw                                  -0.31 +- 0.64  seeds>0: 3/6  [ 0.4 -1.   0.2 -0.5 -1.   0. ]
+ unfamiliar structure, middle format (best conventional: kernel_wide)
+  network - best conventional                          +1.25 +- 1.85  seeds>0: 4/6  [ 2.8  3.6 -0.7  0.8 -0.6  1.6]
+  network - memory, equal experience                   +1.61 +- 1.32  seeds>0: 5/6  [ 2.2  3.6 -0.1  1.8  0.8  1.3]
+  network - memory, told                               +4.41 +- 1.11  seeds>0: 6/6  [4.8 3.6 2.8 5.  5.7 4.7]
+  many - few kinds, fixed compute (4N steps)           -0.19 +- 0.89  seeds>0: 3/6  [-1.4  0.3  0.4  0.8 -0.3 -1. ]
+  many - few kinds, fixed compute (N steps)            -0.19 +- 0.64  seeds>0: 1/6  [-0.9 -0.3 -0.2  0.9 -0.2 -0.5]
+  many - few kinds, fixed exposure (4N vs N)           +0.19 +- 0.60  seeds>0: 3/6  [-0.3  0.5  0.5  1.  -0.1 -0.5]
+  right - wrong format context (phi alone)             +1.15 +- 0.97  seeds>0: 5/6  [ 1.9  2.4  1.3  1.2 -0.   0.3]
+  untrained+raw - raw                                  +0.08 +- 0.65  seeds>0: 3/6  [ 1.2  0.2  0.2 -0.4 -0.4 -0.3]
+ unfamiliar structure, unfamiliar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          -0.30 +- 0.29  seeds>0: 1/6  [ 0.  -0.3 -0.1 -0.3 -0.7 -0.5]
+  network - memory, equal experience                   +0.85 +- 1.24  seeds>0: 5/6  [ 2.   0.1 -0.9  2.2  0.5  1.2]
+  network - memory, told                               +4.04 +- 1.26  seeds>0: 6/6  [5.  5.1 3.8 3.1 2.2 5. ]
+  many - few kinds, fixed compute (4N steps)           -0.14 +- 1.05  seeds>0: 2/6  [ 1.6 -1.3 -0.  -0.8 -0.5  0. ]
+  many - few kinds, fixed compute (N steps)            +0.23 +- 1.05  seeds>0: 2/6  [ 1.8  0.   1.1 -0.9 -0.4 -0.2]
+  many - few kinds, fixed exposure (4N vs N)           +0.29 +- 1.19  seeds>0: 3/6  [ 2.  -0.6  1.3 -0.9 -0.1  0. ]
+  right - wrong format context (phi alone)             +0.30 +- 1.61  seeds>0: 4/6  [ 0.1 -1.1  1.3  0.9 -1.7  2.3]
+  untrained+raw - raw                                  +0.34 +- 1.42  seeds>0: 3/6  [-1.4  1.1  2.   0.   1.3 -1. ]
+
+##### gains, 16 answers
+ familiar structure, familiar format (best conventional: raw)   <- PRIMARY CELL
+  network - best conventional                          +2.40 +- 1.76  seeds>0: 6/6  [4.5 3.7 1.3 1.3 0.3 3.3]
+  network - memory, equal experience                   +2.28 +- 0.68  seeds>0: 6/6  [1.6 2.6 2.5 2.2 3.2 1.6]
+  network - memory, told                               -4.15 +- 1.50  seeds>0: 0/6  [-5.4 -3.8 -2.7 -6.4 -3.2 -3.3]
+  many - few kinds, fixed compute (4N steps)           -0.46 +- 0.30  seeds>0: 0/6  [-0.7 -0.6 -0.8 -0.3 -0.3 -0. ]
+  many - few kinds, fixed compute (N steps)            -0.63 +- 0.42  seeds>0: 0/6  [-1.2 -1.  -0.7 -0.4 -0.2 -0.3]
+  many - few kinds, fixed exposure (4N vs N)           -0.16 +- 0.32  seeds>0: 2/6  [-0.2 -0.6  0.2 -0.3 -0.1  0. ]
+  right - wrong format context (phi alone)             +2.79 +- 1.68  seeds>0: 6/6  [5.4 4.  1.3 2.1 1.5 2.3]
+  untrained+raw - raw                                  -1.16 +- 0.76  seeds>0: 0/6  [-1.8 -1.7  0.  -0.7 -1.  -1.8]
+ familiar structure, middle format (best conventional: raw)
+  network - best conventional                          +1.81 +- 1.76  seeds>0: 5/6  [ 3.   3.2  0.6  0.9 -0.5  3.6]
+  network - memory, equal experience                   +3.10 +- 1.61  seeds>0: 6/6  [1.3 1.5 3.  4.3 5.2 3.3]
+  network - memory, told                               +4.22 +- 3.30  seeds>0: 6/6  [5.1 0.6 4.2 3.  9.8 2.5]
+  many - few kinds, fixed compute (4N steps)           -0.27 +- 0.42  seeds>0: 2/6  [-0.5 -1.   0.1 -0.1 -0.2  0. ]
+  many - few kinds, fixed compute (N steps)            -0.27 +- 0.47  seeds>0: 2/6  [-0.4 -1.   0.2  0.2 -0.1 -0.5]
+  many - few kinds, fixed exposure (4N vs N)           -0.13 +- 0.30  seeds>0: 2/6  [-0.4 -0.4  0.3 -0.   0.  -0.1]
+  right - wrong format context (phi alone)             +2.20 +- 1.66  seeds>0: 5/6  [ 3.3  3.7  0.9  2.  -0.2  3.6]
+  untrained+raw - raw                                  -1.30 +- 0.73  seeds>0: 0/6  [-1.8 -1.3 -0.  -1.6 -1.1 -2. ]
+ familiar structure, unfamiliar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          -0.05 +- 0.59  seeds>0: 2/6  [-0.8  0.8 -0.3 -0.1 -0.2  0.3]
+  network - memory, equal experience                   +1.37 +- 0.81  seeds>0: 6/6  [0.2 1.2 1.3 2.1 2.3 1.1]
+  network - memory, told                               +7.47 +- 0.99  seeds>0: 6/6  [7.  7.  7.5 9.3 6.7 7.4]
+  many - few kinds, fixed compute (4N steps)           -0.11 +- 0.28  seeds>0: 2/6  [-0.2  0.1 -0.3 -0.3 -0.4  0.3]
+  many - few kinds, fixed compute (N steps)            +0.10 +- 0.55  seeds>0: 4/6  [ 0.5  0.4 -0.9  0.5  0.1  0. ]
+  many - few kinds, fixed exposure (4N vs N)           +0.35 +- 0.35  seeds>0: 5/6  [ 0.4  0.9  0.1  0.2 -0.   0.5]
+  right - wrong format context (phi alone)             +0.23 +- 0.63  seeds>0: 3/6  [ 0.3 -0.1  0.7 -0.1 -0.5  1.1]
+  untrained+raw - raw                                  +0.36 +- 0.46  seeds>0: 5/6  [ 0.   1.   0.6  0.   0.6 -0.1]
+ middle structure, familiar format (best conventional: raw)
+  network - best conventional                          +1.95 +- 1.66  seeds>0: 5/6  [ 3.8  3.6  0.6  1.3 -0.   2.5]
+  network - memory, equal experience                   +2.83 +- 0.83  seeds>0: 6/6  [3.3 3.7 2.5 1.9 3.6 2. ]
+  network - memory, told                               +0.78 +- 2.10  seeds>0: 4/6  [-1.8  1.8  1.6 -1.6  3.2  1.4]
+  many - few kinds, fixed compute (4N steps)           -0.10 +- 0.19  seeds>0: 2/6  [ 0.1 -0.   0.  -0.1 -0.3 -0.3]
+  many - few kinds, fixed compute (N steps)            -0.50 +- 0.45  seeds>0: 1/6  [-1.2 -0.5  0.  -0.2 -0.6 -0.4]
+  many - few kinds, fixed exposure (4N vs N)           -0.04 +- 0.15  seeds>0: 2/6  [-0.1  0.1 -0.1  0.2 -0.1 -0.2]
+  right - wrong format context (phi alone)             +2.49 +- 2.06  seeds>0: 6/6  [5.  4.8 0.6 1.3 0.9 2.4]
+  untrained+raw - raw                                  -1.37 +- 1.40  seeds>0: 1/6  [-1.8 -2.8  0.2 -0.  -0.9 -2.8]
+ middle structure, middle format (best conventional: pca_expert)
+  network - best conventional                          +1.82 +- 1.41  seeds>0: 6/6  [4.5 1.6 0.9 1.  1.2 1.7]
+  network - memory, equal experience                   +2.93 +- 1.03  seeds>0: 6/6  [2.1 3.6 2.2 3.2 4.5 2.1]
+  network - memory, told                               +4.39 +- 3.54  seeds>0: 5/6  [ 4.7  3.   5.2 -0.2 10.   3.5]
+  many - few kinds, fixed compute (4N steps)           -0.02 +- 0.27  seeds>0: 3/6  [-0.4 -0.2  0.1  0.2 -0.1  0.3]
+  many - few kinds, fixed compute (N steps)            -0.33 +- 0.34  seeds>0: 1/6  [-0.7 -0.8 -0.2 -0.1  0.1 -0.4]
+  many - few kinds, fixed exposure (4N vs N)           +0.04 +- 0.21  seeds>0: 4/6  [-0.2 -0.2  0.2  0.2  0.1  0.1]
+  right - wrong format context (phi alone)             +2.04 +- 1.67  seeds>0: 6/6  [3.9 2.9 0.3 1.7 0.1 3.4]
+  untrained+raw - raw                                  -0.85 +- 0.92  seeds>0: 1/6  [-1.2 -2.4  0.1 -0.2 -0.6 -0.8]
+ middle structure, unfamiliar format (best conventional: raw)
+  network - best conventional                          +0.06 +- 0.44  seeds>0: 4/6  [ 0.5  0.3 -0.5 -0.3  0.4  0. ]
+  network - memory, equal experience                   +1.97 +- 0.91  seeds>0: 6/6  [1.2 2.4 0.6 2.6 2.3 2.7]
+  network - memory, told                               +7.55 +- 0.70  seeds>0: 6/6  [6.6 7.5 8.1 8.1 8.  6.9]
+  many - few kinds, fixed compute (4N steps)           +0.29 +- 0.32  seeds>0: 5/6  [ 0.6  0.5 -0.1  0.6  0.   0.1]
+  many - few kinds, fixed compute (N steps)            +0.03 +- 0.21  seeds>0: 4/6  [ 0.3 -0.1  0.2  0.  -0.2  0. ]
+  many - few kinds, fixed exposure (4N vs N)           +0.24 +- 0.18  seeds>0: 6/6  [0.4 0.3 0.  0.3 0.3 0. ]
+  right - wrong format context (phi alone)             +0.89 +- 0.73  seeds>0: 6/6  [0.5 0.5 0.2 1.  2.1 1.1]
+  untrained+raw - raw                                  -0.27 +- 0.57  seeds>0: 2/6  [ 0.2  0.2 -0.5 -1.2 -0.2 -0.1]
+ unfamiliar structure, familiar format (best conventional: pca_expert)   <- PRIMARY CELL
+  network - best conventional                          +1.55 +- 2.99  seeds>0: 4/6  [ 7.1  1.1 -0.1  0.2 -0.6  1.5]
+  network - memory, equal experience                   +1.63 +- 1.57  seeds>0: 6/6  [4.3 0.  0.6 1.4 1.9 1.5]
+  network - memory, told                               +2.05 +- 1.69  seeds>0: 5/6  [ 4.5  2.5  2.8 -0.1  1.9  0.8]
+  many - few kinds, fixed compute (4N steps)           -0.21 +- 0.46  seeds>0: 1/6  [-0.4 -0.1 -0.6 -0.  -0.5  0.5]
+  many - few kinds, fixed compute (N steps)            -0.39 +- 0.37  seeds>0: 0/6  [-0.9 -0.6 -0.  -0.2 -0.5 -0.1]
+  many - few kinds, fixed exposure (4N vs N)           +0.00 +- 0.34  seeds>0: 3/6  [ 0.  -0.4  0.1 -0.1 -0.2  0.5]
+  right - wrong format context (phi alone)             +1.64 +- 1.65  seeds>0: 6/6  [3.  1.5 0.1 0.3 0.9 4. ]
+  untrained+raw - raw                                  +0.63 +- 1.47  seeds>0: 3/6  [-0.5  0.7  3.4 -0.   0.3 -0.1]
+ unfamiliar structure, middle format (best conventional: kernel_wide)
+  network - best conventional                          +1.40 +- 2.35  seeds>0: 4/6  [ 4.8  3.2 -0.5  0.4 -1.1  1.5]
+  network - memory, equal experience                   +1.24 +- 1.38  seeds>0: 5/6  [ 3.   2.  -0.7  1.3  0.1  1.7]
+  network - memory, told                               +5.10 +- 1.90  seeds>0: 6/6  [7.7 4.6 2.8 3.9 6.7 5. ]
+  many - few kinds, fixed compute (4N steps)           -0.32 +- 0.69  seeds>0: 1/6  [-1.3 -0.1 -0.2 -0.1  0.6 -0.8]
+  many - few kinds, fixed compute (N steps)            -0.43 +- 0.67  seeds>0: 1/6  [-1.7 -0.1  0.2 -0.3 -0.3 -0.4]
+  many - few kinds, fixed exposure (4N vs N)           -0.01 +- 0.29  seeds>0: 3/6  [-0.5  0.2  0.3  0.   0.1 -0. ]
+  right - wrong format context (phi alone)             +1.40 +- 1.10  seeds>0: 6/6  [2.8 2.3 0.8 0.5 0.2 1.7]
+  untrained+raw - raw                                  +0.83 +- 0.57  seeds>0: 5/6  [0.  1.3 1.5 0.8 0.7 0.6]
+ unfamiliar structure, unfamiliar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          -0.46 +- 0.66  seeds>0: 1/6  [-0.3 -0.5  0.6 -0.4 -0.7 -1.4]
+  network - memory, equal experience                   +0.56 +- 0.42  seeds>0: 6/6  [0.1 1.1 0.9 0.3 0.4 0.5]
+  network - memory, told                               +6.36 +- 1.80  seeds>0: 6/6  [5.2 8.1 6.4 3.8 6.4 8.3]
+  many - few kinds, fixed compute (4N steps)           +0.14 +- 0.54  seeds>0: 5/6  [ 0.2  0.2  0.8  0.  -0.7  0.3]
+  many - few kinds, fixed compute (N steps)            +0.07 +- 0.49  seeds>0: 3/6  [ 0.7  0.2  0.4 -0.1 -0.1 -0.7]
+  many - few kinds, fixed exposure (4N vs N)           +0.22 +- 0.73  seeds>0: 4/6  [-0.1  0.6  1.4  0.1 -0.7  0. ]
+  right - wrong format context (phi alone)             +0.71 +- 1.41  seeds>0: 4/6  [-0.5  1.2  0.6 -0.4  0.1  3.1]
+  untrained+raw - raw                                  +0.14 +- 0.66  seeds>0: 2/6  [-0.1 -0.2 -0.5  0.6 -0.1  1.2]
+
+##### gains, 64 answers
+ familiar structure, familiar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          +1.21 +- 1.32  seeds>0: 5/6  [ 2.8  2.3  0.   0.2 -0.   1.9]
+  network - memory, equal experience                   -0.49 +- 1.00  seeds>0: 2/6  [-1.7 -0.8  0.4  0.6 -0.  -1.4]
+  network - memory, told                               -4.11 +- 0.99  seeds>0: 0/6  [-4.1 -4.5 -2.7 -3.8 -5.6 -3.9]
+  many - few kinds, fixed compute (4N steps)           -0.56 +- 0.44  seeds>0: 0/6  [-1.4 -0.6 -0.2 -0.5 -0.3 -0.5]
+  many - few kinds, fixed compute (N steps)            -0.83 +- 0.67  seeds>0: 0/6  [-1.9 -1.2 -0.7 -0.2 -0.3 -0.7]
+  many - few kinds, fixed exposure (4N vs N)           -0.39 +- 0.27  seeds>0: 0/6  [-0.9 -0.4 -0.4 -0.4 -0.1 -0.2]
+  right - wrong format context (phi alone)             +0.99 +- 0.57  seeds>0: 6/6  [1.6 1.7 0.3 0.6 0.6 1.1]
+  untrained+raw - raw                                  +0.28 +- 0.96  seeds>0: 4/6  [ 0.6 -0.7  1.7 -0.7  0.1  0.7]
+ familiar structure, middle format (best conventional: kernel_wide)
+  network - best conventional                          +1.07 +- 1.21  seeds>0: 5/6  [ 2.4  1.4  0.   0.4 -0.2  2.4]
+  network - memory, equal experience                   +6.14 +- 3.06  seeds>0: 6/6  [6.9 2.5 7.1 9.9 7.6 2.7]
+  network - memory, told                               +6.41 +- 3.05  seeds>0: 6/6  [ 9.7  2.8  6.3  5.5 10.   4.1]
+  many - few kinds, fixed compute (4N steps)           -0.46 +- 0.42  seeds>0: 1/6  [-0.9 -0.7  0.1 -0.2 -0.3 -0.8]
+  many - few kinds, fixed compute (N steps)            -0.47 +- 0.44  seeds>0: 1/6  [-0.8 -1.1 -0.3  0.1 -0.2 -0.6]
+  many - few kinds, fixed exposure (4N vs N)           -0.27 +- 0.23  seeds>0: 1/6  [-0.4 -0.6 -0.3  0.  -0.1 -0.3]
+  right - wrong format context (phi alone)             +1.14 +- 0.79  seeds>0: 6/6  [1.8 1.5 0.2 1.  0.3 2. ]
+  untrained+raw - raw                                  +0.11 +- 0.78  seeds>0: 3/6  [ 0.3  0.9  1.  -0.8 -0.2 -0.5]
+ familiar structure, unfamiliar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          -0.47 +- 0.58  seeds>0: 0/6  [-0.1 -0.1 -1.5 -0.2 -0.7 -0.3]
+  network - memory, equal experience                   +7.69 +- 0.92  seeds>0: 6/6  [7.6 7.9 7.3 8.7 8.4 6.2]
+  network - memory, told                              +12.97 +- 1.62  seeds>0: 6/6  [13.4 12.3 13.8 14.9 13.  10.4]
+  many - few kinds, fixed compute (4N steps)           -0.03 +- 0.31  seeds>0: 2/6  [ 0.2 -0.2 -0.3  0.4 -0.3 -0.1]
+  many - few kinds, fixed compute (N steps)            -0.07 +- 0.46  seeds>0: 2/6  [ 0.3  0.6 -0.7 -0.2 -0.3 -0.1]
+  many - few kinds, fixed exposure (4N vs N)           +0.02 +- 0.45  seeds>0: 2/6  [ 0.6  0.5 -0.4 -0.2 -0.3 -0.1]
+  right - wrong format context (phi alone)             +0.05 +- 0.46  seeds>0: 4/6  [ 0.3 -0.3 -0.6  0.5  0.   0.3]
+  untrained+raw - raw                                  +0.99 +- 0.22  seeds>0: 6/6  [0.8 0.9 1.3 0.8 1.  1.1]
+ middle structure, familiar format (best conventional: kernel_wide)
+  network - best conventional                          +1.08 +- 1.36  seeds>0: 5/6  [ 2.3  2.7 -0.5  0.2  0.2  1.7]
+  network - memory, equal experience                   +4.02 +- 1.64  seeds>0: 6/6  [2.8 3.4 5.  4.1 6.6 2.3]
+  network - memory, told                               +1.78 +- 2.56  seeds>0: 4/6  [-2.   3.3  2.9 -0.3  4.4  2.4]
+  many - few kinds, fixed compute (4N steps)           -0.20 +- 0.24  seeds>0: 1/6  [ 0.2 -0.4 -0.1 -0.4 -0.2 -0.3]
+  many - few kinds, fixed compute (N steps)            -0.43 +- 0.25  seeds>0: 0/6  [-0.5 -0.9 -0.4 -0.2 -0.3 -0.3]
+  many - few kinds, fixed exposure (4N vs N)           -0.02 +- 0.23  seeds>0: 3/6  [ 0.4 -0.3  0.  -0.2 -0.2  0.1]
+  right - wrong format context (phi alone)             +1.09 +- 0.93  seeds>0: 5/6  [ 1.6  2.5 -0.1  0.9  0.5  1.1]
+  untrained+raw - raw                                  -0.20 +- 0.76  seeds>0: 1/6  [-0.  -1.   1.1 -0.6 -0.6 -0.1]
+ middle structure, middle format (best conventional: kernel_wide)
+  network - best conventional                          +1.07 +- 1.25  seeds>0: 4/6  [ 1.6  2.8 -0.2  0.5 -0.   1.8]
+  network - memory, equal experience                   +6.21 +- 2.48  seeds>0: 6/6  [4.5 4.6 6.6 8.2 9.7 3.7]
+  network - memory, told                               +6.53 +- 3.52  seeds>0: 6/6  [ 6.5  4.6  7.   3.3 12.8  4.9]
+  many - few kinds, fixed compute (4N steps)           -0.21 +- 0.20  seeds>0: 1/6  [-0.4 -0.4  0.1 -0.1 -0.2 -0.3]
+  many - few kinds, fixed compute (N steps)            -0.53 +- 0.44  seeds>0: 0/6  [-0.9 -1.2 -0.2 -0.5 -0.1 -0.4]
+  many - few kinds, fixed exposure (4N vs N)           -0.08 +- 0.21  seeds>0: 3/6  [-0.2 -0.4  0.1  0.  -0.1  0.1]
+  right - wrong format context (phi alone)             +0.94 +- 0.83  seeds>0: 5/6  [ 1.7  1.8  0.6  0.8 -0.3  1.1]
+  untrained+raw - raw                                  -0.09 +- 1.11  seeds>0: 1/6  [-0.1 -1.3  1.9 -0.4 -0.3 -0.2]
+ middle structure, unfamiliar format (best conventional: kernel_wide)
+  network - best conventional                          -0.40 +- 0.36  seeds>0: 0/6  [-0.3 -0.1 -0.8 -0.2 -0.8 -0.2]
+  network - memory, equal experience                   +7.51 +- 1.17  seeds>0: 6/6  [5.5 8.3 8.2 7.2 7.2 8.5]
+  network - memory, told                              +12.03 +- 1.08  seeds>0: 6/6  [10.5 12.1 12.4 13.7 11.7 11.9]
+  many - few kinds, fixed compute (4N steps)           -0.08 +- 0.44  seeds>0: 3/6  [ 0.2  0.2  0.1 -0.1 -0.9 -0. ]
+  many - few kinds, fixed compute (N steps)            -0.04 +- 0.34  seeds>0: 4/6  [ 0.1  0.4 -0.5  0.1 -0.4  0. ]
+  many - few kinds, fixed exposure (4N vs N)           -0.01 +- 0.48  seeds>0: 4/6  [ 0.2  0.4  0.1  0.2 -0.9 -0.1]
+  right - wrong format context (phi alone)             +0.07 +- 0.33  seeds>0: 3/6  [-0.   0.4 -0.2  0.   0.4 -0.3]
+  untrained+raw - raw                                  +1.03 +- 0.47  seeds>0: 6/6  [1.4 0.3 0.7 1.1 1.5 1.1]
+ unfamiliar structure, familiar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          +0.37 +- 1.75  seeds>0: 3/6  [ 1.6  2.2 -0.9 -1.2 -1.3  1.8]
+  network - memory, equal experience                   +4.71 +- 1.04  seeds>0: 6/6  [6.3 5.  4.1 5.1 3.5 4.1]
+  network - memory, told                               +3.68 +- 1.93  seeds>0: 6/6  [4.7 5.8 4.3 1.2 1.6 4.5]
+  many - few kinds, fixed compute (4N steps)           -0.54 +- 0.24  seeds>0: 0/6  [-0.6 -0.6 -0.1 -0.6 -0.8 -0.5]
+  many - few kinds, fixed compute (N steps)            -0.56 +- 0.63  seeds>0: 1/6  [-1.3 -0.8  0.4 -0.2 -0.5 -1. ]
+  many - few kinds, fixed exposure (4N vs N)           -0.09 +- 0.32  seeds>0: 2/6  [-0.4 -0.2  0.3  0.2 -0.3 -0.2]
+  right - wrong format context (phi alone)             +0.65 +- 0.90  seeds>0: 4/6  [ 0.3  2.  -0.2 -0.1  0.5  1.4]
+  untrained+raw - raw                                  +2.47 +- 1.84  seeds>0: 6/6  [0.8 0.4 5.1 1.9 3.3 3.4]
+ unfamiliar structure, middle format (best conventional: kernel_wide)
+  network - best conventional                          +0.50 +- 1.99  seeds>0: 3/6  [ 2.5  1.5 -1.1 -0.8 -1.6  2.6]
+  network - memory, equal experience                   +5.07 +- 1.67  seeds>0: 6/6  [7.8 4.9 3.  5.5 4.2 5. ]
+  network - memory, told                               +7.91 +- 2.38  seeds>0: 6/6  [11.3  7.6  6.7  4.5  8.4  8.9]
+  many - few kinds, fixed compute (4N steps)           -0.58 +- 0.52  seeds>0: 1/6  [-1.1 -1.   0.3 -0.7 -0.6 -0.4]
+  many - few kinds, fixed compute (N steps)            -0.74 +- 0.78  seeds>0: 1/6  [-1.7 -1.2 -0.2 -0.1  0.1 -1.2]
+  many - few kinds, fixed exposure (4N vs N)           -0.12 +- 0.57  seeds>0: 4/6  [-0.7 -0.9  0.5  0.   0.2  0.2]
+  right - wrong format context (phi alone)             +0.69 +- 0.65  seeds>0: 5/6  [ 1.3  1.3  0.1  0.6 -0.2  1. ]
+  untrained+raw - raw                                  +2.52 +- 1.87  seeds>0: 5/6  [-0.2  1.4  5.1  2.6  3.2  2.9]
+ unfamiliar structure, unfamiliar format (best conventional: kernel_wide)   <- PRIMARY CELL
+  network - best conventional                          -0.54 +- 0.54  seeds>0: 0/6  [-0.  -0.3 -0.  -0.7 -1.4 -0.8]
+  network - memory, equal experience                   +7.39 +- 1.30  seeds>0: 6/6  [8.4 8.6 7.8 6.4 7.7 5.4]
+  network - memory, told                              +12.54 +- 1.48  seeds>0: 6/6  [14.1 14.2 12.8 10.6 11.6 11.9]
+  many - few kinds, fixed compute (4N steps)           +0.23 +- 0.52  seeds>0: 5/6  [ 0.6  0.3  0.9  0.  -0.5  0. ]
+  many - few kinds, fixed compute (N steps)            +0.12 +- 0.39  seeds>0: 3/6  [ 0.8 -0.1  0.1 -0.2  0.  -0. ]
+  many - few kinds, fixed exposure (4N vs N)           +0.39 +- 0.94  seeds>0: 3/6  [ 1.3  0.5  1.6 -0.3 -0.3 -0.5]
+  right - wrong format context (phi alone)             +0.23 +- 0.44  seeds>0: 4/6  [ 0.9 -0.4 -0.   0.1  0.3  0.5]
+  untrained+raw - raw                                  +1.65 +- 0.94  seeds>0: 6/6  [0.8 1.7 3.3 1.9 1.  1.2]
+
+##### complementary knowledge: gain from adding an arm to the fusion raw + kernel_wide + pca_expert + mem_many (weights cross-fitted over rules within the cell)
+ familiar/familiar, 4 answers: base 73.9; of the best conventional arm's errors the network gets 25% right (untrained 30%)
+  adding many4                                         +1.82 +- 2.14  seeds>0: 5/6  [ 5.3  3.1 -0.2  1.   0.3  1.4]
+  adding untrained                                     -0.01 +- 0.11  seeds>0: 3/6  [-0.2  0.1  0.   0.1 -0.  -0. ]
+  adding mem_many_told                                 +1.13 +- 1.07  seeds>0: 5/6  [ 2.5  1.4 -0.   2.   0.5  0.4]
+  adding told_x                                        +1.71 +- 1.95  seeds>0: 5/6  [ 5.1  2.1 -0.2  1.5  0.4  1.4]
+ familiar/unfamiliar, 4 answers: base 68.9; of the best conventional arm's errors the network gets 14% right (untrained 21%)
+  adding many4                                         +0.07 +- 0.18  seeds>0: 4/6  [ 0.2  0.2 -0.   0.1 -0.2  0.1]
+  adding untrained                                     -0.18 +- 0.46  seeds>0: 3/6  [ 0.1 -1.  -0.2 -0.1  0.   0.1]
+  adding mem_many_told                                 -0.06 +- 0.19  seeds>0: 3/6  [-0.   0.   0.  -0.1  0.1 -0.4]
+  adding told_x                                        +7.58 +- 2.76  seeds>0: 6/6  [ 4.9 10.5  8.2  8.9  9.1  3.8]
+ unfamiliar/familiar, 4 answers: base 69.8; of the best conventional arm's errors the network gets 22% right (untrained 21%)
+  adding many4                                         +1.39 +- 1.53  seeds>0: 5/6  [ 3.6  1.1  0.  -0.1  2.7  1.1]
+  adding untrained                                     -0.45 +- 0.71  seeds>0: 2/6  [-1.   0.2 -0.1  0.  -0.2 -1.5]
+  adding mem_many_told                                 +0.30 +- 0.26  seeds>0: 5/6  [ 0.   0.4 -0.   0.5  0.3  0.5]
+  adding told_x                                        +1.33 +- 1.43  seeds>0: 5/6  [ 3.9  1.5 -0.1  0.5  1.2  1. ]
+ unfamiliar/unfamiliar, 4 answers: base 64.5; of the best conventional arm's errors the network gets 13% right (untrained 21%)
+  adding many4                                         -0.21 +- 0.41  seeds>0: 1/6  [-0.7 -0.  -0.2 -0.6 -0.1  0.3]
+  adding untrained                                     -0.00 +- 0.36  seeds>0: 2/6  [-0.1  0.6 -0.1 -0.2 -0.4  0.2]
+  adding mem_many_told                                 -0.19 +- 0.21  seeds>0: 1/6  [-0.  -0.4 -0.2 -0.4 -0.1  0.1]
+  adding told_x                                        +5.81 +- 1.25  seeds>0: 6/6  [7.1 6.3 3.9 5.6 5.2 6.8]
+ familiar/familiar, 16 answers: base 84.3; of the best conventional arm's errors the network gets 33% right (untrained 27%)
+  adding many4                                         +1.11 +- 0.77  seeds>0: 6/6  [1.6 1.9 0.4 1.7 0.1 1. ]
+  adding untrained                                     -0.04 +- 0.02  seeds>0: 0/6  [-0.1 -0.  -0.1  0.  -0.  -0. ]
+  adding mem_many_told                                 +5.08 +- 2.19  seeds>0: 6/6  [7.1 5.5 3.4 8.  3.1 3.5]
+  adding told_x                                        +1.57 +- 0.87  seeds>0: 6/6  [2.4 2.5 0.3 1.7 1.  1.6]
+ familiar/unfamiliar, 16 answers: base 77.4; of the best conventional arm's errors the network gets 18% right (untrained 23%)
+  adding many4                                         -0.04 +- 0.07  seeds>0: 2/6  [-0.   0.  -0.1 -0.  -0.1  0. ]
+  adding untrained                                     -0.06 +- 0.18  seeds>0: 3/6  [-0.1  0.   0.  -0.1  0.1 -0.4]
+  adding mem_many_told                                 +0.06 +- 0.06  seeds>0: 4/6  [ 0.1 -0.   0.1  0.1  0.1 -0. ]
+  adding told_x                                        +8.05 +- 2.11  seeds>0: 6/6  [ 5.3  8.4  8.5  9.4 10.5  6. ]
+ unfamiliar/familiar, 16 answers: base 80.8; of the best conventional arm's errors the network gets 32% right (untrained 35%)
+  adding many4                                         +0.88 +- 1.27  seeds>0: 4/6  [ 2.8  0.5 -0.1 -0.2  0.3  1.9]
+  adding untrained                                     -0.21 +- 0.21  seeds>0: 1/6  [-0.5  0.  -0.2 -0.  -0.4 -0.1]
+  adding mem_many_told                                 +0.39 +- 0.36  seeds>0: 6/6  [0.1 0.4 0.2 0.3 0.3 1.1]
+  adding told_x                                        +1.25 +- 1.58  seeds>0: 5/6  [ 3.9  0.5 -0.2  0.5  0.7  2.1]
+ unfamiliar/unfamiliar, 16 answers: base 74.5; of the best conventional arm's errors the network gets 17% right (untrained 21%)
+  adding many4                                         -0.00 +- 0.25  seeds>0: 2/6  [-0.  -0.3  0.4 -0.2  0.1 -0. ]
+  adding untrained                                     -0.03 +- 0.13  seeds>0: 3/6  [-0.1 -0.2  0.   0.   0.1  0. ]
+  adding mem_many_told                                 +0.08 +- 0.31  seeds>0: 3/6  [ 0.5 -0.3 -0.   0.3 -0.2  0.2]
+  adding told_x                                        +6.50 +- 1.05  seeds>0: 6/6  [5.6 6.7 7.8 5.4 7.4 6. ]
+ familiar/familiar, 64 answers: base 92.5; of the best conventional arm's errors the network gets 34% right (untrained 25%)
+  adding many4                                         +0.05 +- 0.20  seeds>0: 3/6  [ 0.4 -0.   0.  -0.   0.1 -0.1]
+  adding untrained                                     -0.01 +- 0.02  seeds>0: 2/6  [-0. -0.  0. -0. -0.  0.]
+  adding mem_many_told                                 +2.83 +- 0.79  seeds>0: 6/6  [2.8 3.  1.9 3.1 4.  2.2]
+  adding told_x                                        +0.42 +- 0.39  seeds>0: 5/6  [ 0.7  0.5  0.3  0.9 -0.1  0.1]
+ familiar/unfamiliar, 64 answers: base 86.1; of the best conventional arm's errors the network gets 20% right (untrained 25%)
+  adding many4                                         +0.02 +- 0.10  seeds>0: 4/6  [ 0.1  0.2 -0.1  0.  -0.1  0. ]
+  adding untrained                                     -0.01 +- 0.15  seeds>0: 1/6  [-0.2 -0.  -0.  -0.  -0.1  0.3]
+  adding mem_many_told                                 -0.09 +- 0.08  seeds>0: 1/6  [-0.1 -0.1  0.  -0.1 -0.  -0.2]
+  adding told_x                                        +5.92 +- 0.72  seeds>0: 6/6  [6.7 6.  5.9 6.6 5.4 4.9]
+ unfamiliar/familiar, 64 answers: base 87.6; of the best conventional arm's errors the network gets 28% right (untrained 25%)
+  adding many4                                         +0.52 +- 0.66  seeds>0: 4/6  [ 1.   1.  -0.3  0.3 -0.2  1.2]
+  adding untrained                                     +0.11 +- 0.14  seeds>0: 5/6  [ 0.   0.2 -0.1  0.3  0.   0.2]
+  adding mem_many_told                                 +0.28 +- 0.30  seeds>0: 5/6  [ 0.4 -0.1  0.   0.3  0.7  0.3]
+  adding told_x                                        +1.22 +- 0.64  seeds>0: 6/6  [1.7 0.9 0.3 1.3 1.1 2. ]
+ unfamiliar/unfamiliar, 64 answers: base 83.7; of the best conventional arm's errors the network gets 21% right (untrained 25%)
+  adding many4                                         +0.11 +- 0.16  seeds>0: 4/6  [ 0.4  0.1 -0.1 -0.   0.1  0.2]
+  adding untrained                                     +0.02 +- 0.12  seeds>0: 3/6  [-0.  -0.  -0.1  0.2  0.1  0. ]
+  adding mem_many_told                                 -0.06 +- 0.17  seeds>0: 1/6  [ 0.3 -0.2 -0.1 -0.1 -0.1 -0.1]
+  adding told_x                                        +5.65 +- 0.54  seeds>0: 6/6  [4.7 5.8 6.  5.5 6.1 5.8]

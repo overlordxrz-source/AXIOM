@@ -1,0 +1,23 @@
+by blind format (familiar and unfamiliar structure together; control: best single conventional arm for that format)
+  ringdown             best kernel        76.8  gain -2.59 +- 0.59 (0/6)  headroom  +8.2
+  spot_image           best kernel_wide   83.0  gain +0.12 +- 0.73 (3/6)  headroom  +1.6
+  epidemic_counts      best kernel_wide   67.6  gain +0.00 +- 1.24 (3/6)  headroom +18.1
+  leaf_outline         best raw           75.2  gain +0.38 +- 1.84 (4/6)  headroom  +9.2
+  impedance_sweep      best kernel_wide   78.9  gain +0.36 +- 1.18 (3/6)  headroom  +5.4
+  contact_distances    best raw           80.5  gain -0.29 +- 0.41 (2/6)  headroom  +3.3
+  neuron_rates         best kernel_wide   76.5  gain -0.28 +- 0.46 (1/6)  headroom  +7.6
+  ledger_digits        best pca_expert    76.6  gain -3.08 +- 2.42 (0/6)  headroom  +7.8
+by unfamiliar rule, familiar formats (control: kernel_wide)
+  atc                  gain +2.51 +- 3.59 (3/6)
+  mitten_lags          gain +1.33 +- 2.44 (3/6)
+  weibull_hazard       gain +1.71 +- 2.44 (5/6)
+  scarcest_factor      gain +0.55 +- 1.90 (3/6)
+  search_effort        gain +2.22 +- 3.71 (4/6)
+by familiar format kind (familiar structure; control: raw)
+  quad       gain [3.0]  headroom [3.7]
+  decay      gain [6.1, 7.2, 6.2]  headroom [8.2, 9.5, 8.3]
+  prod       gain [0.1]  headroom [0.2]
+  warp       gain [0.4, 0.0, 0.4]  headroom [-0.0, 0.2, -0.3]
+  linmix     gain [2.1]  headroom [0.9]
+  therm      gain [-0.2, 0.6]  headroom [0.5, 2.1]
+  bump       gain [2.7]  headroom [4.1]
