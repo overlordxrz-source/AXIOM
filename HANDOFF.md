@@ -28,13 +28,17 @@
   * Payback (E7) is **undecided**: our timer left out part of the search. Our re-timing is withdrawn.
 * **X9-R2c, complementary knowledge (post hoc, not reviewed): none usable.** Adding the network to the combined
   baselines gains +0.02 points at 16 labels; the positive control gains +4.9. A flexible combiner gives +0.11.
-* **X10, structure × surface representation (registered, stamped 09:35:41 GMT): primary seeds scored; stop rule
-  fired.** [Reading](results/X10/READING.md) · [protocol](research/preregistrations/X10.md).
-  * Gain of the learned representation over the best conventional arm, 16 answers: familiar/familiar +2.1 ± 1.9;
-    new surface −0.1 ± 0.3; new structure +1.3 ± 1.5; both new −0.1 ± 0.2. Told x would gain 7 to 9 on new surfaces.
+* **X10, structure × surface representation (registered, stamped 09:35:41 GMT): 6 primary + 6 replication seeds scored;
+  stop rule fired; independent review RUNNING** (`research/reviews/PACKET_X10.md` → `REVIEW_X10.md`).
+  [Reading](results/X10/READING.md) · [protocol](research/preregistrations/X10.md).
+  * Gain over the best conventional arm, 16 answers, primary / replication: familiar/familiar +2.1 / +2.4; new surface
+    −0.1 / −0.1; new structure +1.3 / +1.6 (**bar met, then missed**, 4 of 6 seeds); both new −0.1 / −0.5.
+    Told x would gain 7 to 9 on new surfaces.
+  * Post hoc: the gain sits in two kinds of surface that hide the item (decay, quad). The network learned its training
+    surfaces almost as well as being told x, so the zero on new surfaces is not a training failure.
   * More kinds of surface did not help, at fixed compute or fixed exposure. Complementary gain only on known surfaces.
-  * **RUNNING:** replication seeds 6–11 → `results/X10/run_*.npz`. Then commit raw, score with `--replication`, add to
-    the reading, independent review. Do not tune on the blind sets.
+  * Next: read the review, do own check, correct the reading, close manifest + stamp `X10_close`, bundle. Do not tune on
+    the blind sets.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
   [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
