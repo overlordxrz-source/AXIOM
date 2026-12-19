@@ -52,4 +52,35 @@ The readout-weighted arms with fewer than 32 families consist of the stored rule
 |pays back its acquisition cost|**no** (no labels saved at 95%)|
 |becomes "directly accessible"|**no** (at 2–4 labels it is level with raw attributes or logs)|
 
-**A likely reason, not tested.** One fixed description of *items* has to serve every family. The more varied the families, the more it must become a general-purpose basis, which is what hand-made features already are. What could become directly accessible is a representation of the *problem*: a few observations place it in a learned space of problems, and that position changes how its items are described. That is the next design (X9-R2), tested with the same controls.
+**A likely reason, not tested.** One fixed description of *items* has to serve every family. The more varied the families, the more it must become a general-purpose basis, which is what hand-made features already are. What could become directly accessible is a representation of the *problem*: a few observations place it in a learned space of problems, and that position changes how its items are described. That is the next design (X9-R2), tested with the same controls. *(Run since: see X9-R2 below. It did not bear out this hope.)*
+
+## X9-R2: can experience compile a search into one look? ([code](../../experiments/x9/amortise.py), [scores](score_amort.txt); NOT yet independently reviewed)
+**Answer: partly, and only for problems of the kind it trained on.** A network was trained on up to 16,384 ranking rules. Given a few answered comparisons from a new rule, it answers new questions in one forward pass: no fitting, no search, no stored rules. On unfamiliar rules from the same grammar it beat logarithms slightly. On Johnson's rule, which the grammar cannot express, it lost clearly. It never matched the search it was meant to replace.
+
+Pair accuracy, 3 seeds, 120 unfamiliar rules per seed. Training rules that agree with a test rule, Johnson, Weitzman or rework on about 95% of pairs or more were removed.
+
+|arm|unfamiliar rules: 4 / 16 / 64 labels|Johnson: 4 / 16 / 64|
+|---|---|---|
+|**network, 16,384 rules**|78.7 / **87.3** / 90.4|72.6 / **80.3** / 82.6|
+|network, 1,024 rules|78.2 / 87.1 / 90.6|73.2 / 80.6 / 82.4|
+|network, 64 rules|78.1 / 86.4 / 89.6|73.8 / 80.2 / 82.1|
+|vote among the same 16,384 stored rules|78.9 / 89.4 / 92.2|76.0 / 88.4 / 92.7|
+|vote among all 90,150 rules (knows the grammar; ceiling)|79.9 / 94.0 / 99.7|75.9 / 88.1 / 94.1|
+|logarithms + fixed learner|77.0 / 85.2 / 88.7|79.9 / 86.8 / 89.4|
+|12 hand-made features + fixed learner|78.8 / 88.2 / 93.8|73.9 / 82.8 / 88.7|
+|network given another problem's evidence (control)|50.2 / 50.8 / 51.7|50.7 / 50.0 / 49.6|
+|untrained network; constant key (controls)|47.6–48.0; 50.2|51.1–51.6; 49.5|
+
+- **Against logarithms at 16 labels: +2.1** (seeds +2.1, +2.8, +1.3). It meets the 2-point bar narrowly, and one seed falls below it. **Against the 12 features: −1.0**, negative in all three seeds.
+- **More experience barely helped.** 64 → 1,024 → 16,384 rules: 86.4 → 87.1 → 87.3. One seed of three goes the wrong way between 64 and 16,384.
+- **Remembering the rules beat compiling them.** A vote among the same stored rules is 2.1 points better at 16 labels on unfamiliar rules and 8.1 better on Johnson.
+- **Outside its training kind it is worse than no experience:** −6.5 against logarithms on Johnson, negative in all seeds at every label count from 4 up that was checked.
+- **It really reads the evidence.** With another problem's evidence it falls to chance.
+
+**Forecasts:** 4 of 9 came true (E1, E2, E8, E9); E3, E4, E5, E6 and E7 missed. Brier .208. The stop rule (E1 misses) did not fire, but E1 should not be read as more than it is: it names logarithms only, and the 12 features did better.
+
+**Cost.** About 50 million training labels per network. E7 (pays back within 20,000 problems) missed at 65,794 problems. Those times were taken on a heavily loaded machine, so they were measured again afterwards ([output](retime_amort.txt), post hoc): 20,441 to 26,461 problems in three tries, so it still misses, narrowly. This is not a like-for-like payback, because the network is 6.7 points less accurate than the search at 16 labels.
+
+**Limits.** "Unfamiliar" means a new rule from the same grammar, not a new kind of problem. One network shape, one training length (12,000 steps), 3 seeds; a larger network or longer training was not tried, so the plateau may come from the network or the budget. The smoke test was read before the run. A scoring leak found in it (constant rules counted as always right) was fixed first.
+
+**For H3-See.** Experience was compiled into something directly readable: the answer comes in about a millisecond without any search. But it was a cheaper, less accurate copy of what stored rules already give, tied to the grammar it was trained on. It is not evidence of seeing a new kind of problem better.
