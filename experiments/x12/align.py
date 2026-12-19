@@ -21,10 +21,11 @@ def ridge(F, Y, G, l): m = Y.mean(0); K = F @ F.T; return m + G @ F.T @ np.linal
 def loo(F, Y, l): """leave-one-out error, intercept = mean of the others approximated through the hat matrix"""; n = len(F); K = F @ F.T; J = np.ones((n, n)) / n; Hh = J + (K - J @ K) @ np.linalg.inv(K + l * np.eye(n)) @ (np.eye(n) - J); r = Y - Hh @ Y; return float(((r / np.clip(1 - np.diag(Hh), .05, None)[:, None]) ** 2).mean())
 def shot(bases, feats, kx, kf, kb):
     """few-correspondence fitter shared by all arms. bases: name -> zero-example estimates for the questions; kb: the same at the k examples; feats/kf: features. Options: a base turned by the symmetry that best fits
-    the examples (tie: as given), plus a ridge correction of its residual (leave-one-out penalty, including 'no correction'); or a ridge fit from scratch. Best leave-one-out error wins."""
+    the examples, plus a ridge correction of its residual (leave-one-out penalty, including 'no correction'); or a ridge fit from scratch. Best leave-one-out error wins.
+    The base as given counts as likely as the 47 turned versions together (Gaussian error, variance .03), so one noisy example cannot throw a good guess away."""
     best, k = None, len(kx); c0 = kx.mean(0)
     for n, b in bases.items():
-        e = [np.abs(act(h, kb[n]) - kx).mean() + (1e-6 if i else 0) for i, h in enumerate(H)]; h = H[int(np.argmin(e))]; z, r = act(h, b), kx - act(h, kb[n]); s = float((r ** 2).mean()); best = min(best or (9e9, 0, 0), (s * (1 + 2 / k), n, z), key=lambda t: t[0])
+        e = [((act(h, kb[n]) - kx) ** 2).sum() / .06 + (np.log(47) if i else 0) for i, h in enumerate(H)]; h = H[int(np.argmin(e))]; z, r = act(h, b), kx - act(h, kb[n]); s = float((r ** 2).mean()); best = min(best or (9e9, 0, 0), (s * (1 + 2 / k), n, z), key=lambda t: t[0])
         if k >= 4:
             for m in feats:
                 for l in LG: s = loo(kf[m], r, l); best = min(best, (s, n + '+' + m, z + ridge(kf[m], r, feats[m], l)), key=lambda t: t[0]) if s < best[0] else best
