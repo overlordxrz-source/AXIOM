@@ -1,0 +1,10 @@
+T1 found True prog ('argsort', ('attr', 'emji')) evals 5 cands 1 0.0s
+T1 NEGATIVE (impossible optima): found False
+T2 found True prog ('argsort', ('div', ('attr', 'iehi'), ('attr', 'jxpc'))) evals 40 cands 36 0.0s
+T2 NEGATIVE (impossible optima): found False
+T3 found True prog ('argsort', ('attr', 'tjsi')) evals 6 cands 2 0.0s
+T3 NEGATIVE (impossible optima): found False
+T4 found True prog ('argsort', ('row', ('attr', 'igme'), ('argmax', ('rowsum', ('attr', 'igme'))))) evals 194 cands 178 0.0s
+T4 NEGATIVE (impossible optima): found False
+T6 found True prog ('listsched', ('argsort', ('attr', 'vabq')), ('attr', 'vabq')) evals 5 cands 1 0.0s
+T6 NEGATIVE (impossible optima): found False
