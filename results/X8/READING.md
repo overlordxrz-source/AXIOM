@@ -49,3 +49,39 @@ L-rel and L-norel (addendum 2) differ only in the order of candidates within one
 - Total: 250 evaluations, of which at most 172 (69%) can be saved, almost all on the two composed rules (T2, T4).
 - So the contrast has power only on families whose rule is a composition several nodes deep. The absolute stakes are tens to low hundreds of evaluations per family.
 - Held-out ceilings are counted at the expressibility gate, before any arm runs.
+
+## Expressibility gate and library-reach count (2026-12-19; count before build, before any arm code exists)
+Run on the frozen DSL and the frozen held-out families. Forecasts are in the script header ([gate_expressibility.py](../../experiments/x8/gate_expressibility.py); output [gate_expressibility.txt](gate_expressibility.txt); follow-up [gate_followup.txt](gate_followup.txt); reach count [counts/library_reach.txt](counts/library_reach.txt)).
+
+|family|expressible in the frozen DSL?|plain search ≤ size 6|textbook program in the DSL|solved by a training rule after renaming?|
+|---|---|---|---|---|
+|H1 fractional knapsack|**no**: the solution type 'fractions' is not a DSL type|n/a|none|n/a|
+|H2 interval partitioning|**no** exact program ≤ 6 (228 programs); listsched assigns by load and ignores overlaps|0 exact, 0 near|none|no|
+|H3 1‖ΣU_j|yes, size 10: gpack(argsort(p), mul(le(d, col d), p), d), exact 35/35|0 of 16|size 10|DSL training programs: **none**; S-train greedy_add(p, asc): yes (equals Moore–Hodgson on 2000/2000)|
+|H4 F2‖C_max|yes, size 18 (Johnson by key −1/p₁ or +1/p₂), exact 35/35|0 exact, 36 near (≤ 5%) of 2,488|size 18|no|
+|H5 1‖ΣT_j (negative control)|no exact program ≤ 6|0 exact, **0 near**|none|no|
+|H6 0-1 knapsack (negative control)|no exact program ≤ 6|0 exact, 0 near|none|S-train accepted greedy_add on **6/20** validation draws; that rule is exact on only **21/30** test instances|
+
+**Forecast scores.** H1 hit; H2 hit; H3 expressible hit; "H3 solved by a training rule" split (yes for S-train, no for DSL programs); H4 both hits; H5 both missed (no program ≤ 6 passes even at 5%); H6 both hits.
+
+**Library reach** (upper bounds on every registered library arm; [script](../../experiments/x8/count_library_reach.py)):
+- Plain search finds T1, T2, T3, T4 and T6, but **not T5 or T7** (reference sizes 13 and 10).
+- Library G1 holds the schemas of every subterm of every found program: 8 fragments, which share almost nothing beyond argsort(·).
+- With G1, H3 is not reached at size ≤ 7 (12,510 evaluations).
+- H3 is reached, exact on 30/30 test instances, **only with G2**, which adds T5's and T7's reference fragments as if they had been found. Its key fragment is le(d, col d).
+- H4: see the line in the count file (filled in below).
+
+**Corrections on the record.**
+1. Addendum 2 §2 classified H3 as a disguised copy because the S-train specialist greedy_add solves it (2000/2000 confirmed here). X8_DESIGN's registered criterion asks instead whether a *training program* solves the family after renaming, and none of the DSL training programs does. H3 is therefore a disguised copy for the S-train arm only. For DSL arms it is a recombination, as originally labelled. Both readings will be reported; the stamped addendum stays unchanged.
+2. Try-and-verify on 5 validation instances (n = 7), as used by S-train and the X8 engine, **accepts a false rule** on the NP-hard negative control H6 in 6 of 20 draws. Any X8 or F028 "exact" acceptance on 5 instances is therefore provisional until rechecked on a larger test set. The gate's DSL survivors were rechecked on 30 test instances.
+
+**Gate verdict.**
+- In the frozen design, H1 and H2 cannot be expressed, H5 and H6 are controls, and H3 is reachable only if T5/T7 fragments are supplied, which no arm can obtain because plain search never finds T5 or T7. H4 is expressible only at size ≥ 12–18 (see below).
+- So **no registered library arm can win any held-out family**. The registered primary contrast (L-rel vs L-norel, summed over the expressible held-out families that are reached) has no data, and the held-out part of X8 is decided negative by counting.
+- Following the design's own count-before-build step and the rule "do not build a tool until a count says it can win", the full arm suite is **not built** for the frozen design. This is a negative result about the testbed, not about the hypothesis.
+- **Three structural causes:**
+  - (i) held-out families were written blind to the DSL, so most are inexpressible or far out of reach;
+  - (ii) library fragments are closed subterms with attribute holes only, never program-valued holes, so they cannot carry "sort by some key" or "pack in some order";
+  - (iii) 5-instance acceptance is unsound.
+
+  X9 is designed to fix these three.

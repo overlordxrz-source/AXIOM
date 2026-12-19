@@ -1,0 +1,14 @@
+T1 plain search: found ('argsort', ('attr', 'emji')) evals 5
+T2 plain search: found ('argsort', ('div', ('attr', 'iehi'), ('attr', 'jxpc'))) evals 41
+T3 plain search: found ('argsort', ('attr', 'tjsi')) evals 6
+T4 plain search: found ('argsort', ('row', ('attr', 'igme'), ('argmax', ('rowsum', ('attr', 'igme'))))) evals 182
+T5 plain search: NOT found evals 40
+T6 plain search: found ('listsched', ('argsort', ('attr', 'vabq')), ('attr', 'vabq')) evals 5
+T7 plain search: NOT found evals 40
+library sizes: G1 8 G2 16
+H3 library none (0 bound fragments): found False evals 40 candidates 40 size reached 7 [0s]
+H3 library G1 (8 bound fragments): found False evals 12510 candidates 12416 size reached 7 [1s]
+H3 library G2 (24 bound fragments): found True evals 20179 candidates 19488 size reached 7 [62s] prog ('gpack', ('lib', ('argsort', ('attr', 'flwd'))), ('mul', ('attr', 'flwd'), ('lib', ('le', ('attr', 'surg'), ('col', ('attr', 'surg'))))), ('attr', 'surg')) test exact 30/30
+H4 library none (0 bound fragments): found False evals 9859 candidates 7960 size reached 7 [0s]
+H4 library G1 (8 bound fragments): found False evals 49780 candidates 37380 size reached 7 [2s]
+H4 library G2 (24 bound fragments): found False evals 300000 candidates 227157 size reached 7 [81s]
