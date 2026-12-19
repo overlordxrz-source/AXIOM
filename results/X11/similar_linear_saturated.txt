@@ -1,0 +1,16 @@
+linmix             itself 1.00 | nearest quad 1.00, warp 1.00, bump 1.00
+warp               itself 1.00 | nearest bump 1.00, quad 0.99, therm 0.99
+bump               itself 1.00 | nearest therm 0.99, warp 0.96, tanhnet 0.94
+therm              itself 0.99 | nearest bump 1.00, warp 0.98, tanhnet 0.95
+prod               itself 1.00 | nearest quad 0.99, tanhnet 0.98, ledger_digits 0.98
+tanhnet            itself 0.98 | nearest spot_image 0.97, contact_distances 0.96, quad 0.94
+decay              itself 1.00 | nearest prod 1.00, quad 1.00, tanhnet 0.99
+quad               itself 1.00 | nearest prod 0.97, tanhnet 0.95, contact_distances 0.94
+ringdown           itself 1.00 | nearest neuron_rates 0.95, spot_image 0.92, bump 0.78
+spot_image         itself 0.99 | nearest tanhnet 0.98, contact_distances 0.97, quad 0.93
+epidemic_counts    itself 0.99 | nearest tanhnet 0.93, contact_distances 0.91, spot_image 0.89
+leaf_outline       itself 1.00 | nearest contact_distances 1.00, quad 0.99, tanhnet 0.99
+impedance_sweep    itself 1.00 | nearest tanhnet 0.98, prod 0.97, quad 0.97
+contact_distances  itself 0.98 | nearest tanhnet 0.98, quad 0.96, spot_image 0.95
+neuron_rates       itself 0.98 | nearest spot_image 0.91, tanhnet 0.90, contact_distances 0.88
+ledger_digits      itself 0.35 | nearest contact_distances 0.33, prod 0.33, spot_image 0.32
