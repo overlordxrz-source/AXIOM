@@ -1,0 +1,272 @@
+Checks for blind.py.  Usage: check_blind.py [instances=36] [only=name,name].  Thresholds fixed before run 1:
+ R1 recover : every instance, every attribute: R2 >= 0.97 on 2000 fresh x, decoder fitted on 20000 examples
+              (local-linear 24-nearest-neighbour; if it misses, a torch MLP on the same data gets a try).
+ R1b no twins: 60 fresh x per instance; from the 8 most similar readings whose x is > 0.15 away, damped Gauss-Newton
+              searches the cube for a twin still > 0.15 away (largest coordinate).  Best twin's rms reading gap must be
+              >= 0.02 channel sd for every x tried (0 = exact ambiguity).  Added after pilot 1, before its first use.
+ R2 not easy: affine ridge on 16 examples (best penalty chosen ON THE TEST SET, i.e. in its favour; mean of 8
+              draws): mean-over-attributes unexplained variance >= 0.02 AND >= 5x the decoder's, in >= 90% of instances.
+ R3 sane    : finite, |reading|<1e4, no constant channel (sd > 1e-3 x median channel sd and > 1e-6),
+              make+100 items < 3 ms (median of 60), same seed -> same output, repeat/subset/single/reversed
+              batches agree to 1e-9 relative, input not modified.
+ R4 roles   : f.roles is a permutation; all six occur over 60 seeds; and forcing the identity permutation with the
+              same constants reproduces f through x[:, roles].
+ R5 varied  : typical gap between two instances with the same roles at the same x, in units of the channel sd
+              pooled over the pair: median over pairs >= 0.3.
+Also reported, no threshold: decoder R2 with 1% (of channel sd) noise; affine R2 on 20000 examples; collisions
+(fraction of fresh x whose nearest reading among the 20000 belongs to an x more than 0.15 away, and the max gap).
+
+
+== kepler_orbit   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9993 0.9992 0.9992 | median 0.9998 0.9999 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.129 | R1b closest twin: worst 0.053 sd, median 0.092 sd
+   R2 affine-16 R2 median u,v,w: 0.9077 0.9318 0.9350 | mean-attr median 0.916 range 0.802..0.970 | by role 0.9061 0.9839 0.8596 | harder in 100%
+      affine on 20000: mean-attr median 0.985
+   R3 max|r| 14.51 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.42 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.01, 0.87)
+   PASS
+
+== camera_pose   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9998 0.9997 0.9999 | median 0.9999 0.9999 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.114 | R1b closest twin: worst 0.115 sd, median 0.177 sd
+   R2 affine-16 R2 median u,v,w: 0.8841 0.9040 0.8941 | mean-attr median 0.890 range 0.768..0.950 | by role 0.8529 0.8433 0.9526 | harder in 100%
+      affine on 20000: mean-attr median 0.983
+   R3 max|r| 277.5 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.12 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.24, 2.26)
+   PASS
+
+== task_network   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 0.9986 1.0000 0.9944 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9965 0.9999 0.9827 | median 1.0000 1.0000 1.0000
+      collisions>0.15: worst 0.0140 mean 0.00067 | largest gap 0.379 | R1b closest twin: worst 0.000 sd, median 0.193 sd
+   R2 affine-16 R2 median u,v,w: 0.9514 0.9481 0.9482 | mean-attr median 0.945 range 0.859..0.977 | by role 0.9413 0.9393 0.9464 | harder in 100%
+      affine on 20000: mean-attr median 0.991
+   R3 max|r| 69.05 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 1.06 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.04, 2.16)
+   FAIL ['R1b']
+
+== energy_levels   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.070 | R1b closest twin: worst 0.201 sd, median 0.263 sd
+   R2 affine-16 R2 median u,v,w: 0.9226 0.9148 0.9340 | mean-attr median 0.903 range 0.701..0.983 | by role 0.8834 0.9066 0.9031 | harder in 97%
+      affine on 20000: mean-attr median 0.984
+   R3 max|r| 128.9 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.23 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (2.07, 1.4)
+   PASS
+
+== flow_network   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 0.9996 0.9996 0.9996 | median 0.9999 0.9999 0.9999 | by MLP: 0
+      with 1% noise: worst 0.9976 0.9978 0.9985 | median 0.9993 0.9993 0.9993
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.138 | R1b closest twin: worst 0.044 sd, median 0.075 sd
+   R2 affine-16 R2 median u,v,w: 0.9425 0.9427 0.9443 | mean-attr median 0.941 range 0.892..0.964 | by role 0.9435 0.9385 0.9338 | harder in 100%
+      affine on 20000: mean-attr median 0.966
+   R3 max|r| 23.07 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.4 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (2.24, 1.74)
+   PASS
+
+== vernier_dials   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 0.9723 0.9768 0.9706 | median 0.9941 0.9926 0.9951 | by MLP: 9
+      with 1% noise: worst 0.8661 0.9323 0.8384 | median 0.9930 0.9898 0.9926
+      collisions>0.15: worst 0.0495 mean 0.02893 | largest gap 0.889 | R1b closest twin: worst 0.200 sd, median 0.347 sd
+   R2 affine-16 R2 median u,v,w: -0.0391 -0.0324 -0.0331 | mean-attr median -0.027 range -0.070..0.015 | by role -0.0251 -0.0308 -0.0300 | harder in 100%
+      affine on 20000: mean-attr median 0.306
+   R3 max|r| 360 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.09 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (2.49, 1.35)
+   PASS
+
+== fringe_pattern   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.072 | R1b closest twin: worst 0.201 sd, median 0.382 sd
+   R2 affine-16 R2 median u,v,w: 0.5407 0.5225 0.5226 | mean-attr median 0.509 range 0.131..0.851 | by role 0.6331 0.6075 0.2552 | harder in 100%
+      affine on 20000: mean-attr median 0.957
+   R3 max|r| 470.8 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.12 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (1.79, 1.48)
+   PASS
+
+== flood_levels   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9983 0.9973 0.9981 | median 0.9999 0.9998 0.9998
+      collisions>0.15: worst 0.0010 mean 0.00003 | largest gap 0.164 | R1b closest twin: worst 0.027 sd, median 0.046 sd
+   R2 affine-16 R2 median u,v,w: 0.9653 0.9580 0.9411 | mean-attr median 0.924 range 0.884..0.950 | by role 0.9991 0.9541 0.8076 | harder in 100%
+      affine on 20000: mean-attr median 0.946
+   R3 max|r| 604.6 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.06 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (1.49, 0.79)
+   PASS
+
+== market_shares   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9969 0.9936 0.9979 | median 0.9999 0.9999 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.086 | R1b closest twin: worst 0.010 sd, median 0.111 sd
+   R2 affine-16 R2 median u,v,w: 0.9427 0.9415 0.9311 | mean-attr median 0.937 range 0.796..0.983 | by role 0.9285 0.9274 0.9302 | harder in 97%
+      affine on 20000: mean-attr median 0.992
+   R3 max|r| 99.29 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.08 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (1.68, 1.48)
+   FAIL ['R1b']
+
+== bouncing_ball   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9985 0.9983 0.9991 | median 0.9999 0.9998 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.149 | R1b closest twin: worst 0.020 sd, median 0.057 sd
+   R2 affine-16 R2 median u,v,w: 0.8682 0.8697 0.8611 | mean-attr median 0.786 range 0.643..0.953 | by role 0.9556 0.8452 0.5969 | harder in 100%
+      affine on 20000: mean-attr median 0.985
+   R3 max|r| 368.6 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.49 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (1.79, 0.73)
+   PASS
+
+== bragg_angles   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 0.9999 0.9999 0.9999 | median 0.9999 0.9999 0.9999 | by MLP: 0
+      with 1% noise: worst 0.9994 0.9996 0.9995 | median 0.9998 0.9998 0.9997
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.124 | R1b closest twin: worst 0.082 sd, median 0.100 sd
+   R2 affine-16 R2 median u,v,w: 0.9478 0.9491 0.9545 | mean-attr median 0.952 range 0.916..0.976 | by role 0.9363 0.9372 0.9806 | harder in 100%
+      affine on 20000: mean-attr median 0.990
+   R3 max|r| 113.1 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.42 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (2.56, 1.71)
+   PASS
+
+== merged_clocks   (36/36 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9999 0.9999 0.9999 | median 1.0000 1.0000 1.0000
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.080 | R1b closest twin: worst 0.152 sd, median 0.194 sd
+   R2 affine-16 R2 median u,v,w: 0.9638 0.9719 0.9694 | mean-attr median 0.965 range 0.931..0.983 | by role 0.9882 0.9587 0.9391 | harder in 89%
+      affine on 20000: mean-attr median 1.000
+   R3 max|r| 96.59 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.13 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (8.93, 1.16)
+   FAIL ['R2']
+
+#### NEGATIVE CONTROLS (3 instances each; must be REJECTED for the stated reason) ####
+
+== control: drops v   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 -0.0036 1.0000 | median 1.0000 -0.0020 1.0000 | by MLP: 3
+      with 1% noise: worst 0.9999 -3.6080 1.0000 | median 1.0000 -3.3237 1.0000
+      collisions>0.15: worst 0.7100 mean 0.69517 | largest gap 0.873 | R1b closest twin: worst 0.000 sd, median 0.000 sd
+   R2 affine-16 R2 median u,v,w: 0.8739 -0.2496 0.9707 | mean-attr median 0.527 range 0.524..0.589 | by role 0.8991 -0.2267 0.9686 | harder in 0%
+      affine on 20000: mean-attr median 0.658
+   R3 max|r| 239.8 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.12 ms
+   R4 role orders seen, mismatches: (6, 35) | R5 gap between instances median, min: (3.9, 2.91)
+   FAIL ['R1', 'R1b', 'R2', 'R4']
+   -> CONTROL DID NOT BEHAVE (wanted {'R1b', 'R1'})
+
+== control: folds u to |u-0.5|   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: -0.0105 1.0000 1.0000 | median -0.0016 1.0000 1.0000 | by MLP: 3
+      with 1% noise: worst -1.3525 0.9999 0.9999 | median -1.3494 1.0000 1.0000
+      collisions>0.15: worst 0.4260 mean 0.41733 | largest gap 0.898 | R1b closest twin: worst 0.000 sd, median 0.000 sd
+   R2 affine-16 R2 median u,v,w: -0.1801 0.7774 0.9379 | mean-attr median 0.512 range 0.462..0.557 | by role 0.1457 0.8055 0.5800 | harder in 0%
+      affine on 20000: mean-attr median 0.658
+   R3 max|r| 241.9 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.13 ms
+   R4 role orders seen, mismatches: (6, 35) | R5 gap between instances median, min: (3.71, 2.45)
+   FAIL ['R1', 'R1b', 'R2', 'R4']
+   -> CONTROL DID NOT BEHAVE (wanted {'R1b', 'R1'})
+
+== control: batch-centred output   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 0.9996 0.9997 0.9999 | median 0.9999 0.9998 0.9999 | by MLP: 0
+      with 1% noise: worst 0.9995 0.9994 0.9997 | median 0.9996 0.9998 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.073 | R1b closest twin: worst 0.097 sd, median 0.145 sd
+   R2 affine-16 R2 median u,v,w: 0.8821 0.8682 0.9509 | mean-attr median 0.909 range 0.875..0.935 | by role 0.8803 0.8766 0.9621 | harder in 100%
+      affine on 20000: mean-attr median 0.983
+   R3 max|r| 241.6 const 0 batch dev 7.1e-01 (bit-identical in 0%) time 0.15 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (1.34, 0.95)
+   FAIL ['R3:batch/determinism']
+   -> rejected for the intended reason (wanted {'R3:batch/determinism'})
+
+== control: hidden randomness   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9999 0.9999 0.9999 | median 0.9999 1.0000 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.076 | R1b closest twin: worst 0.125 sd, median 0.167 sd
+   R2 affine-16 R2 median u,v,w: 0.8817 0.8674 0.9506 | mean-attr median 0.909 range 0.876..0.935 | by role 0.8804 0.8777 0.9620 | harder in 100%
+      affine on 20000: mean-attr median 0.983
+   R3 max|r| 241.9 const 0 batch dev 9.6e-05 (bit-identical in 0%) time 0.15 ms
+   R4 role orders seen, mismatches: (6, 60) | R5 gap between instances median, min: (3.24, 2.26)
+   FAIL ['R3:batch/determinism', 'R4']
+   -> rejected for the intended reason (wanted {'R3:batch/determinism', 'R4'})
+
+== control: constant channel   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9999 0.9999 0.9999 | median 0.9999 1.0000 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.092 | R1b closest twin: worst 0.130 sd, median 0.180 sd
+   R2 affine-16 R2 median u,v,w: 0.8727 0.8552 0.9489 | mean-attr median 0.902 range 0.876..0.939 | by role 0.8795 0.8731 0.9646 | harder in 100%
+      affine on 20000: mean-attr median 0.982
+   R3 max|r| 241.9 const 1 batch dev 0.0e+00 (bit-identical in 100%) time 0.12 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.19, 2.16)
+   FAIL ['R3:constant']
+   -> rejected for the intended reason (wanted {'R3:constant'})
+/opt/homebrew/lib/python3.14/site-packages/numpy/_core/numeric.py:2376: RuntimeWarning: One of rtol or atol is not valid, atol: nan, rtol: 1e-09
+  res = all(isclose(a, b, rtol=rtol, atol=atol, equal_nan=equal_nan))
+
+== control: NaN readings   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: nan nan nan | median nan nan nan | by MLP: 0
+      with 1% noise: worst nan nan nan | median nan nan nan
+      collisions>0.15: worst nan mean nan | largest gap nan | R1b closest twin: worst nan sd, median nan sd
+   R2 affine-16 R2 median u,v,w: nan nan nan | mean-attr median nan range nan..nan | by role nan nan nan | harder in 0%
+      affine on 20000: mean-attr median nan
+   R3 max|r| 241.9 const 24 batch dev 0.0e+00 (bit-identical in 0%) time 0.13 ms
+   R4 role orders seen, mismatches: (6, 60) | R5 gap between instances median, min: (nan, nan)
+   FAIL ['R1', 'R1b', 'R2', 'R3:constant', 'R3:finite/scale', 'R4', 'R5']
+   -> rejected for the intended reason (wanted R3:finite/scale among them)
+
+== control: too easy: linear   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.049 | R1b closest twin: worst 0.286 sd, median 0.295 sd
+   R2 affine-16 R2 median u,v,w: 1.0000 1.0000 1.0000 | mean-attr median 1.000 range 1.000..1.000 | by role 1.0000 1.0000 1.0000 | harder in 0%
+      affine on 20000: mean-attr median 1.000
+   R3 max|r| 4.245 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.01 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.1, 2.64)
+   FAIL ['R2']
+   -> rejected for the intended reason (wanted {'R2'})
+
+== control: same constants every time   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 1.0000 0.9999 0.9999 | median 1.0000 0.9999 1.0000
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.056 | R1b closest twin: worst 0.212 sd, median 0.222 sd
+   R2 affine-16 R2 median u,v,w: 0.9394 0.9284 0.9803 | mean-attr median 0.947 range 0.935..0.948 | by role 0.9315 0.9166 0.9822 | harder in 100%
+      affine on 20000: mean-attr median 0.986
+   R3 max|r| 207.4 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.13 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (0.0, 0.0)
+   FAIL ['R5']
+   -> rejected for the intended reason (wanted {'R5'})
+
+== control: wrong roles label   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9999 0.9999 0.9999 | median 0.9999 1.0000 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.076 | R1b closest twin: worst 0.143 sd, median 0.189 sd
+   R2 affine-16 R2 median u,v,w: 0.8817 0.8675 0.9506 | mean-attr median 0.909 range 0.876..0.935 | by role 0.9620 0.8804 0.8778 | harder in 100%
+      affine on 20000: mean-attr median 0.983
+   R3 max|r| 241.9 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 0.12 ms
+   R4 role orders seen, mismatches: (6, 60) | R5 gap between instances median, min: (3.24, 2.26)
+   FAIL ['R4']
+   -> rejected for the intended reason (wanted {'R4'})
+
+== control: slow   (3/3 instances ran)
+   R1 decoder R2  worst instance u,v,w: 1.0000 1.0000 1.0000 | median 1.0000 1.0000 1.0000 | by MLP: 0
+      with 1% noise: worst 0.9999 0.9999 0.9999 | median 0.9999 1.0000 0.9999
+      collisions>0.15: worst 0.0000 mean 0.00000 | largest gap 0.076 | R1b closest twin: worst 0.143 sd, median 0.189 sd
+   R2 affine-16 R2 median u,v,w: 0.8817 0.8675 0.9506 | mean-attr median 0.909 range 0.876..0.935 | by role 0.8804 0.8778 0.9620 | harder in 100%
+      affine on 20000: mean-attr median 0.983
+   R3 max|r| 241.9 const 0 batch dev 0.0e+00 (bit-identical in 100%) time 5.18 ms
+   R4 role orders seen, mismatches: (6, 0) | R5 gap between instances median, min: (3.24, 2.26)
+   FAIL ['R3:slow']
+   -> rejected for the intended reason (wanted {'R3:slow'})
+
+== control: crashes
+   every instance crashed: RuntimeError('deliberate')
+   FAIL ['ERROR']
+   -> rejected for the intended reason (wanted {'ERROR'})
+
+#### TOTAL families passed 9/12 at 36 instances | controls rejected as intended 9/11 | crashes in families 0 (control crashes 3)
+   kepler_orbit     PASS
+   camera_pose      PASS
+   task_network     FAIL ['R1b']
+   energy_levels    PASS
+   flow_network     PASS
+   vernier_dials    PASS
+   fringe_pattern   PASS
+   flood_levels     PASS
+   market_shares    FAIL ['R1b']
+   bouncing_ball    PASS
+   bragg_angles     PASS
+   merged_clocks    FAIL ['R2']
+#### OVERALL FAIL   (590 s)
