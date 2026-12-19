@@ -1,6 +1,40 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-19 ~05:10 GMT (latest): X8 built to the gate (DSL + held-out frozen blind); Astra note reviewed
+## Resume here · 2026-12-19 ~07:35 GMT (latest): X8 closed (links not supported); X9 split into search gain and representation gain
+
+* **X8 is run, reviewed and closed.** [Reading](results/X8/RUN_READING.md) ·
+  [review](research/reviews/REVIEW_X8_RUN.md) · [stamped run protocol](research/preregistrations/X8_RUN.md) ·
+  close manifest stamped 07:31:44 GMT.
+  * Primary: links beat the same fragments without links in 3 of 5 orders (4 needed), and every rule accepted there
+    was wrong. **Not supported.**
+  * Stored fragments made search dearer in training and lost T7, because extra leaves widen the search. The
+    1.5–1.7× ratio is truncated by the budget, and its T5 part is an artifact.
+  * A random library found an exact Johnson key of size 10 (proved, confirmed by the reviewer).
+  * Faults: L-rel's derived-from relation linked every pair of fragments, so that relation was not tested. L-cooc
+    ranks all nodes, not fragments only. Several registered measures were not reported.
+  * The earlier gate verdict ("held-out unreachable") is **withdrawn**: a size cap was mistaken for unreachability.
+* **X9 pilots R0 and R1** (exploratory, reviewed): [reading](results/X9/READING.md) ·
+  [review](research/reviews/REVIEW_X9_PILOTS.md).
+  * A representation frozen after 7 families beats a default untrained one on new families (+4.7 ± 0.9 at 16
+    labels, 16 seeds). About half of that is a weak baseline. The gain is gone by 256 labels.
+  * It does not beat the best hand-made features by more than noise, saves no labels at 95%, and never pays back.
+  * "Diversity beats volume at 16 labels" is **withdrawn**. At 64 labels it holds (+2.4 ± 0.7, 15/16 seeds).
+* **X9-R2 (RUNNING when this was written):** amortised inference, `experiments/x9/amortise.py`, seeds 0–2, output in
+  `results/X9/amortise_*.jsonl`. Forecasts E1–E9 are in the file header and the scorer (`score_amort.py`) was
+  committed before outcomes. Commit the raw files first, then score, then write the reading.
+* `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
+  representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
+  [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
+* **Astra's F010 note:** the proof review is done (established with caveats). The novelty search is done:
+  unconfirmed but unchallenged. Manuscript additions wait for the owner's decision.
+* **Next:**
+  1. Score R2 and get it reviewed.
+  2. Decisive H3-See test across different instance formats: families written blind from an external catalogue, all
+     stored rules removed, untrained/kernel/penalty choices tuned on training families, a retrieval arm, and a "new
+     view beside raw inputs" arm. Name the scored arm in each forecast.
+  3. Before any rule enters memory, search for a counterexample. X8 accepted wrong rules on 5 instances.
+
+## Resume here · 2026-12-19 ~05:10 GMT: X8 built to the gate (DSL + held-out frozen blind); Astra note reviewed
 
 * **X8 state** (all frozen and stamped, nothing run on held-out yet):
   * [Addendum 1](research/preregistrations/X8_ADDENDUM.md): S-train/S-full specialist baselines, R-feat, L-rel vs
