@@ -74,7 +74,7 @@ Pair accuracy, 3 seeds, 120 unfamiliar rules per seed. Training rules that agree
 - **Against logarithms at 16 labels: +2.1** (seeds +2.1, +2.8, +1.3). It meets the 2-point bar narrowly, and one seed falls below it. **Against the 12 features: −1.0**, negative in all three seeds.
 - **More experience barely helped.** 64 → 1,024 → 16,384 rules: 86.4 → 87.1 → 87.3. One seed of three goes the wrong way between 64 and 16,384.
 - **Remembering the rules beat compiling them.** A vote among the same stored rules is 2.1 points better at 16 labels on unfamiliar rules and 8.1 better on Johnson.
-- **Outside its training kind it is worse than no experience:** −6.5 against logarithms on Johnson, negative in all seeds at every label count from 4 up that was checked.
+- **On Johnson, outside its grammar, it loses to plain logarithms:** −6.5 at 16 labels, and negative in all three seeds at every label count. On Weitzman and rework it is also below logarithms at 16 labels (87.9 against 89.9, and 87.7 against 88.1).
 - **It really reads the evidence.** With another problem's evidence it falls to chance.
 
 **Forecasts:** 4 of 9 came true (E1, E2, E8, E9); E3, E4, E5, E6 and E7 missed. Brier .208. The stop rule (E1 misses) did not fire, but E1 should not be read as more than it is: it names logarithms only, and the 12 features did better.

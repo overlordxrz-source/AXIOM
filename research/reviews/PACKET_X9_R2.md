@@ -6,6 +6,6 @@ Claims to attack:
 2. No leak: question and evidence order, constant rules, near-copies of test rules or of Johnson/Weitzman/rework in the training pool (including role swaps and reversed sign).
 3. Fairness: is the network handicapped (size, steps, input form) or are the votes or hand-made arms favoured? Would a cheap change reverse E1, or the "stored rules beat the network" claim?
 4. "More experience barely helped": real, or a training-budget artifact?
-5. "Outside its training kind it is worse than no experience."
+5. "On Johnson, outside its grammar, it loses to plain logarithms", and the Weitzman and rework figures.
 6. Cost: is 20,441 to 26,461 problems a fair restatement of E7, and is the not-like-for-like warning enough?
 7. Does the H3-See paragraph claim more than was shown?
