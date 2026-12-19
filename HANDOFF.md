@@ -1,10 +1,10 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-19 ~07:35 GMT (latest): X8 closed (links not supported); X9 split into search gain and representation gain
+## Resume here · 2026-12-19 ~08:45 GMT (latest): X8 closed (links not supported); X9 split into search gain and representation gain
 
 * **X8 is run, reviewed and closed.** [Reading](results/X8/RUN_READING.md) ·
   [review](research/reviews/REVIEW_X8_RUN.md) · [stamped run protocol](research/preregistrations/X8_RUN.md) ·
-  close manifest stamped 07:31:44 GMT.
+  close manifests stamped 07:31:44 and 07:34:21 GMT (the second covers the current files).
   * Primary: links beat the same fragments without links in 3 of 5 orders (4 needed), and every rule accepted there
     was wrong. **Not supported.**
   * Stored fragments made search dearer in training and lost T7, because extra leaves widen the search. The
@@ -19,16 +19,20 @@
     labels, 16 seeds). About half of that is a weak baseline. The gain is gone by 256 labels.
   * It does not beat the best hand-made features by more than noise, saves no labels at 95%, and never pays back.
   * "Diversity beats volume at 16 labels" is **withdrawn**. At 64 labels it holds (+2.4 ± 0.7, 15/16 seeds).
-* **X9-R2 (RUNNING when this was written):** amortised inference, `experiments/x9/amortise.py`, seeds 0–2, output in
-  `results/X9/amortise_*.jsonl`. Forecasts E1–E9 are in the file header and the scorer (`score_amort.py`) was
-  committed before outcomes. Commit the raw files first, then score, then write the reading.
+* **X9-R2, amortised inference (scored; review RUNNING → `research/reviews/REVIEW_X9_R2.md`).**
+  [Reading](results/X9/READING.md), section X9-R2 · [packet](research/reviews/PACKET_X9_R2.md).
+  * A network trained on 16,384 rules answers an unfamiliar rule of the same grammar in one pass: 87.3 at 16 labels,
+    against 85.2 for logarithms, 88.2 for the 12 features, 89.4 for a vote among the same stored rules and 94.0
+    for the full search.
+  * On Johnson, outside its grammar: 80.3 against 86.8 for logarithms. 4 of 9 forecasts; Brier .208.
+  * It is a cheaper, less accurate copy of stored rules, not evidence of seeing a new kind of problem better.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
   [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
 * **Astra's F010 note:** the proof review is done (established with caveats). The novelty search is done:
   unconfirmed but unchallenged. Manuscript additions wait for the owner's decision.
 * **Next:**
-  1. Score R2 and get it reviewed.
+  1. Apply the R2 review, with an own check of its main findings.
   2. Decisive H3-See test across different instance formats: families written blind from an external catalogue, all
      stored rules removed, untrained/kernel/penalty choices tuned on training families, a retrieval arm, and a "new
      view beside raw inputs" arm. Name the scored arm in each forecast.
