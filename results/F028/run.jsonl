@@ -1,0 +1,31 @@
+{"cell": "S_F", "n": 4, "size": 495, "A_K2_tree": 14, "M": 14, "first_read": 1}
+{"cell": "T3", "n": 5, "size": 1287, "A_K2_tree": 28, "M": 28, "first_read": 1}
+{"cell": "T1", "n": 5, "size": 18225, "A_K2_tree": 5, "M": 5, "first_read": 1}
+{"cell": "T2", "n": 5, "size": 7056, "A_K2_tree": 4, "M": 4, "first_read": 1}
+{"cell": "S_C", "n": 5, "size": 18225, "A_K2_tree": 5, "M": 5, "first_read": 1}
+{"cell": "S_S", "n": 5, "size": 3951, "A_K2_tree": 5, "M": 4, "first_read": 1}
+{"cell": "D1", "n": 5, "size": 6561, "A_K2_tree": 8, "M": 5, "first_read": 0}
+{"cell": "D2", "n": 5, "size": 6561, "A_K2_tree": 8, "M": 5, "first_read": 0}
+{"cell": "D3", "n": 5, "size": 3951, "A_K2_tree": 5, "M": 4, "first_read": 1}
+{"kind": "null", "target": "T1", "trees": 5000, "certified": 1, "optimal": 1}
+{"kind": "null", "target": "T2", "trees": 5000, "certified": 2, "optimal": 2}
+{"kind": "null", "target": "T3", "trees": 5000, "certified": 0, "optimal": 0}
+{"kind": "null", "target": "D1", "trees": 5000, "certified": 0, "optimal": 5000}
+{"kind": "null", "target": "D2", "trees": 5000, "certified": 0, "optimal": 5000}
+{"kind": "null", "target": "D3", "trees": 5000, "certified": 0, "optimal": 0}
+{"kind": "transfer", "source": "S_F", "target": "T1", "maps": 240, "distinct": 120, "certified": 0, "optimal": 0, "worse_than_A": 240, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 4556250, "exact_rows": 182250, "ratio": 25.0}
+{"kind": "transfer", "source": "S_F", "target": "T2", "maps": 240, "distinct": 120, "certified": 4, "optimal": 4, "worse_than_A": 236, "witness_hits": 0, "E_tries": 48.2, "cost_rows": 995929, "exact_rows": 70560, "ratio": 14.115}
+{"kind": "transfer", "source": "S_C", "target": "T3", "maps": 240, "distinct": 120, "certified": 0, "optimal": 0, "worse_than_A": 240, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 321750, "exact_rows": 12870, "ratio": 25.0}
+{"kind": "transfer", "source": "S_C", "target": "T2", "maps": 240, "distinct": 120, "certified": 8, "optimal": 8, "worse_than_A": 232, "witness_hits": 8, "E_tries": 26.78, "cost_rows": 469854, "exact_rows": 70560, "ratio": 6.659}
+{"kind": "transfer", "source": "S_F", "target": "T3", "maps": 240, "distinct": 120, "certified": 2, "optimal": 2, "worse_than_A": 238, "witness_hits": 2, "E_tries": 80.33, "cost_rows": 134285, "exact_rows": 12870, "ratio": 10.434}
+{"kind": "transfer", "source": "S_S", "target": "T1", "maps": 240, "distinct": 120, "certified": 0, "optimal": 0, "worse_than_A": 240, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 4556250, "exact_rows": 182250, "ratio": 25.0}
+{"kind": "transfer", "source": "S_S", "target": "T2", "maps": 240, "distinct": 120, "certified": 4, "optimal": 4, "worse_than_A": 236, "witness_hits": 0, "E_tries": 48.2, "cost_rows": 995929, "exact_rows": 70560, "ratio": 14.115}
+{"kind": "transfer", "source": "S_F", "target": "D1", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_F", "target": "D2", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_F", "target": "D3", "maps": 240, "distinct": 120, "certified": 0, "optimal": 4, "worse_than_A": 236, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 987750, "exact_rows": 39510, "ratio": 25.0}
+{"kind": "transfer", "source": "S_C", "target": "D1", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_C", "target": "D2", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_C", "target": "D3", "maps": 240, "distinct": 120, "certified": 0, "optimal": 0, "worse_than_A": 240, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 987750, "exact_rows": 39510, "ratio": 25.0}
+{"kind": "transfer", "source": "S_S", "target": "D1", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_S", "target": "D2", "maps": 240, "distinct": 120, "certified": 0, "optimal": 240, "worse_than_A": 0, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 1640250, "exact_rows": 65610, "ratio": 25.0}
+{"kind": "transfer", "source": "S_S", "target": "D3", "maps": 240, "distinct": 120, "certified": 0, "optimal": 4, "worse_than_A": 236, "witness_hits": 0, "E_tries": 241.0, "cost_rows": 987750, "exact_rows": 39510, "ratio": 25.0}
