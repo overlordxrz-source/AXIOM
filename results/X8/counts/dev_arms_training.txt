@@ -1,0 +1,43 @@
+T1 task 18.2 s
+ plain {'found': True, 'evals': 35, 'false': 0, 'size': 2} 0.0
+  norel 0 {'found': True, 'evals': 35, 'false': 0, 'size': 2, 'scored': 0, 'capped': False} 0.0 s
+  rel 0 {'found': True, 'evals': 35, 'false': 0, 'size': 2, 'scored': 1, 'capped': False} 0.0 s
+  cooc 0 {'found': True, 'evals': 35, 'false': 0, 'size': 2, 'scored': 1, 'capped': False} 0.0 s
+  rand 0 {'found': True, 'evals': 35, 'false': 0, 'size': 2, 'scored': 1, 'capped': False} 0.0 s
+T2 task 12.8 s
+ plain {'found': True, 'evals': 70, 'false': 0, 'size': 4} 0.0
+  norel 2 {'found': True, 'evals': 72, 'false': 0, 'size': 4, 'scored': 0, 'capped': False} 0.0 s
+  rel 2 {'found': True, 'evals': 72, 'false': 0, 'size': 4, 'scored': 60, 'capped': False} 0.0 s
+  cooc 2 {'found': True, 'evals': 48, 'false': 0, 'size': 4, 'scored': 60, 'capped': False} 0.0 s
+  rand 2 {'found': True, 'evals': 72, 'false': 0, 'size': 4, 'scored': 60, 'capped': False} 0.0 s
+T7 task 0.5 s
+ plain {'found': True, 'evals': 77220, 'false': 0, 'size': 10} 11.5
+  norel 6 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 0, 'capped': False} 36.5 s
+  rel 6 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 14.0 s
+  cooc 6 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 8.0 s
+  rand 6 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 8.9 s
+T3 task 2.0 s
+ plain {'found': True, 'evals': 36, 'false': 0, 'size': 2} 0.0
+  norel 6 {'found': True, 'evals': 36, 'false': 0, 'size': 1, 'scored': 0, 'capped': False} 0.0 s
+  rel 6 {'found': True, 'evals': 36, 'false': 0, 'size': 1, 'scored': 4, 'capped': False} 0.0 s
+  cooc 6 {'found': True, 'evals': 36, 'false': 0, 'size': 1, 'scored': 4, 'capped': False} 0.0 s
+  rand 6 {'found': True, 'evals': 38, 'false': 0, 'size': 1, 'scored': 4, 'capped': False} 0.0 s
+T4 task 5.6 s
+ plain {'found': True, 'evals': 224, 'false': 0, 'size': 6} 0.0
+  norel 0 {'found': True, 'evals': 224, 'false': 0, 'size': 6, 'scored': 0, 'capped': False} 0.0 s
+  rel 0 {'found': True, 'evals': 230, 'false': 0, 'size': 6, 'scored': 224, 'capped': False} 0.0 s
+  cooc 0 {'found': True, 'evals': 110, 'false': 0, 'size': 6, 'scored': 224, 'capped': False} 0.0 s
+  rand 0 {'found': True, 'evals': 198, 'false': 0, 'size': 6, 'scored': 224, 'capped': False} 0.0 s
+T6 task 0.7 s
+ plain {'found': True, 'evals': 35, 'false': 0, 'size': 4} 0.0
+  norel 1 {'found': True, 'evals': 35, 'false': 0, 'size': 3, 'scored': 0, 'capped': False} 0.0 s
+  rel 1 {'found': True, 'evals': 35, 'false': 0, 'size': 3, 'scored': 1, 'capped': False} 0.0 s
+  cooc 1 {'found': True, 'evals': 35, 'false': 0, 'size': 3, 'scored': 1, 'capped': False} 0.0 s
+  rand 1 {'found': True, 'evals': 35, 'false': 0, 'size': 3, 'scored': 1, 'capped': False} 0.0 s
+T5 task 0.1 s
+ plain {'found': False, 'evals': 163776, 'false': 0, 'size': 0} 35.8
+  norel 8 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 0, 'capped': False} 45.6 s
+  rel 8 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 56.8 s
+  cooc 8 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 48.5 s
+  rand 8 {'found': False, 'evals': 200000, 'false': 0, 'size': 9, 'scored': 1498080, 'capped': False} 27.8 s
+done
