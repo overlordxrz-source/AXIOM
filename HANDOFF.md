@@ -1,5 +1,26 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-19 ~05:00 GMT (latest): F028 reviewed; X8 longitudinal design stamped, nothing built
+
+* **F028 reviewed: established with caveats** ([review](research/reviews/REVIEW_F028.md)).
+  * Corrections appended: cost 2.4–13× dearer (not 6.7–25×), Q3 still negative; witness 18/18; cross-domain
+    closure rests on the post hoc threshold null.
+  * Post hoc near-optimal check: parity only at a 50% tolerance.
+* **X8 gates** ([reading](results/X8/READING.md)):
+  * HiGHS gets assignment, matching and 2-SAT for free.
+  * But big-M or MTZ natural formulations (weighted completion time, TSP on a hidden line) hit its time limits
+    from n ≈ 12–20, while hidden rules certify instantly.
+  * Bottleneck row withdrawn (bug).
+* **[X8 design](research/preregistrations/X8_DESIGN.md), stamped before any DSL primitive:** longitudinal; 7
+  training families, 6 held-out (incl. 2 negative controls); 6 arms (HiGHS, canonical cache, nearest-neighbour
+  transfer, accumulating library, random library, told); one-time and per-use costs split; exact and near-optimal
+  scored apart.
+* **Next:**
+  1. Write the DSL and families. Run the disguised-copy check.
+  2. Count-before-build: can the library arm beat cache + HiGHS within a runnable stream?
+  3. Write the run prereg with forecasts, then run.
+  4. Prior-art check of Stitch, LILO and SATzilla.
+
 ## Resume here · 2026-12-19 ~03:45 GMT (latest): F028, H1-F attacked directly; review RUNNING
 
 * **[F028](results/F028/READING.md) (not reviewed):** transfer of K = 2 reading policies across domains, with all
