@@ -71,9 +71,13 @@ def train(seed, pool, steps, B=64, Q=48):
         ids = pool[torch.tensor(rng.integers(len(pool), size=B))]; c = int(round(2 ** rng.uniform(1, 6))); w, l = evidence(ids, rng, c); qw, ql = evidence(ids, rng, Q)
         s = net(w, l, torch.cat([qw, ql], 1)); loss = torch.nn.functional.softplus(-(s[:, :Q] - s[:, Q:])).mean(); opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step(); sch.step(); lab += B * (c + Q)
     net.eval(); return net, lab, time.time() - t
+def _job(seed, pool, steps): torch.set_num_threads(1); n, lab, sec = train(seed, pool, steps); return n.state_dict(), lab, sec
 def main(seed, out, steps):
     test, tr, ok = universe(seed); okk = torch.cat([ok, ok]); NQ = 400; frng = np.random.default_rng([seed, 24]); nets = {'untrained': (Net().eval(), 0, 0.)}; pools = {}
-    for K in (64, 1024, 16384): pools[K] = tr[:K]; nets[f'amort{K}'] = train(seed, tr[:K], steps); print('seed', seed, 'K', K, len(tr), [round(x, 1) for x in nets[f'amort{K}'][1:]], flush=True)
+    for K in (64, 1024, 16384): pools[K] = tr[:K]
+    import multiprocessing as mp      # pool sizes trained in parallel; same seeds and code as one after another
+    with mp.get_context('spawn').Pool(3) as po: R = po.starmap(_job, [(seed, tr[:K], steps) for K in pools])
+    for K, (sd, lab, sec) in zip(pools, R): net = Net(); net.load_state_dict(sd); nets[f'amort{K}'] = (net.eval(), lab, sec); print('seed', seed, 'K', K, len(tr), lab, round(sec), flush=True)
     out.write(json.dumps(dict(seed=seed, kind='acq', pool=len(tr), cost={k: dict(labels=v[1], s=round(v[2], 1)) for k, v in nets.items()})) + '\n'); rng = np.random.default_rng([seed, 23]); std = {}
     for k in ('logs', 'expert'):
         f = getattr(P, k); U = f(P.draw(np.random.default_rng(0), 2000)); mu, sd = U.mean(0), U.std(0) + 1e-9; std[k] = (lambda f, mu, sd: lambda x: (f(x) - mu) / sd)(f, mu, sd)
