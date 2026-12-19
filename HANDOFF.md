@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-19 ~13:50 GMT (latest): X10 closed, negative on new surfaces; X8 closed; X9 pilots reviewed
+## Resume here · 2026-12-19 ~13:35 GMT (latest): X10 closed, negative on new surfaces; X8 closed; X9 pilots reviewed
 
 * **X8 is run, reviewed and closed.** [Reading](results/X8/RUN_READING.md) ·
   [review](research/reviews/REVIEW_X8_RUN.md) · [stamped run protocol](research/preregistrations/X8_RUN.md) ·
@@ -43,6 +43,9 @@
     answers and loses by 6 at 64 answers on familiar problems. A first version of that comparison is void
     (`results/X10/void_float32/`: 32-bit solve).
   * Complementary gain: about +1.1 on familiar problems (both seed sets), nothing on new surfaces.
+  * Close manifest (87 files, raw data included) stamped 13:34:10 GMT, `research/stamps/X10_close`.
+  * Backup in two parts, to save disk space: the full `AXIOM-4f175a9.bundle`, then `AXIOM-<hash>-since-4f175a9.bundle`.
+    A restore needs both.
   * **The eight blind surfaces and ten blind rules are spent.** A later claim of transfer needs new ones.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
