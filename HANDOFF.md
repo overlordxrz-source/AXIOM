@@ -26,6 +26,14 @@
     for the full search.
   * On Johnson, outside its grammar: 80.3 against 86.8 for logarithms. 4 of 9 forecasts; Brier .208.
   * It is a cheaper, less accurate copy of stored rules, not evidence of seeing a new kind of problem better.
+* **X9-R2c, complementary knowledge (post hoc; run done, NOT scored).** Raw `results/X9/complement_*.npz`. Score with
+  `experiments/x9/complement.py score` only after the R2 review is read. First check that the retrained networks
+  reproduce R2 (87.3 at 16 labels, unfamiliar rules).
+* **X10, structure × surface representation (REGISTERED, stamped 09:35:41 GMT; RUNNING).**
+  [Protocol](research/preregistrations/X10.md). Blind rules and formats; 5 of 10 blind rules were near copies of
+  grammar rules and do not count as unfamiliar. Primary seeds 0–5 write `results/X10/run_*.npz`. Then: commit raw →
+  `experiments/x10/score_x10.py results/X10/run_[0-5].npz` → run seeds 6–11 (same command) → score with
+  `--replication` → reading → independent review. Do not tune on the blind sets.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
   [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
@@ -33,7 +41,7 @@
   unconfirmed but unchallenged. Manuscript additions wait for the owner's decision.
 * **Next:**
   1. Apply the R2 review, with an own check of its main findings.
-  2. Decisive H3-See test across different instance formats: families written blind from an external catalogue, all
+  2. X10 (above) is the first step of this: decisive H3-See test across different instance formats: families written blind from an external catalogue, all
      stored rules removed, untrained/kernel/penalty choices tuned on training families, a retrieval arm, and a "new
      view beside raw inputs" arm. Name the scored arm in each forecast.
   3. Before any rule enters memory, search for a counterexample. X8 accepted wrong rules on 5 instances.
