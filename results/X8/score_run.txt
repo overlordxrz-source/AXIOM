@@ -1,0 +1,164 @@
+curricula {0: ['T6', 'T2', 'T1', 'T3', 'T5', 'T4', 'T7'], 1: ['T6', 'T7', 'T5', 'T3', 'T4', 'T2', 'T1'], 2: ['T6', 'T7', 'T5', 'T1', 'T2', 'T3', 'T4'], 3: ['T5', 'T6', 'T1', 'T2', 'T3', 'T7', 'T4'], 4: ['T1', 'T6', 'T5', 'T3', 'T4', 'T2', 'T7']}
+
+== TRAINING: evaluations in curriculum order (x = not found within budget)
+plain     order 0 T6:35 T2:70 T1:35 T3:36 T5:x163901 T4:288 T7:77099 | cumulative 241464
+plain     order 1 T6:35 T7:77099 T5:x164294 T3:36 T4:212 T2:70 T1:35 | cumulative 241781
+plain     order 2 T6:35 T7:77227 T5:x163772 T1:35 T2:70 T3:36 T4:239 | cumulative 241414
+plain     order 3 T5:x163800 T6:35 T1:35 T2:70 T3:36 T7:77169 T4:249 | cumulative 241394
+plain     order 4 T1:35 T6:35 T5:x163778 T3:36 T4:272 T2:70 T7:77107 | cumulative 241333
+L-norel   order 0 T6:35 T2:72 T1:35 T3:36 T5:x200000 T4:288 T7:x200000 | cumulative 400466
+L-norel   order 1 T6:35 T7:x200000 T5:x200000 T3:36 T4:212 T2:72 T1:35 | cumulative 400390
+L-norel   order 2 T6:35 T7:x200000 T5:x200000 T1:35 T2:72 T3:36 T4:239 | cumulative 400417
+L-norel   order 3 T5:x163800 T6:35 T1:35 T2:72 T3:36 T7:x200000 T4:249 | cumulative 364227
+L-norel   order 4 T1:35 T6:35 T5:x200000 T3:36 T4:272 T2:72 T7:x200000 | cumulative 400450
+L-rel     order 0 T6:35 T2:72 T1:35 T3:36 T5:x200000 T4:302 T7:x200000 | cumulative 400480
+L-rel     order 1 T6:35 T7:x200000 T5:x200000 T3:36 T4:212 T2:72 T1:35 | cumulative 400390
+L-rel     order 2 T6:35 T7:x200000 T5:x200000 T1:35 T2:72 T3:36 T4:247 | cumulative 400425
+L-rel     order 3 T5:x163800 T6:35 T1:35 T2:72 T3:36 T7:x200000 T4:259 | cumulative 364237
+L-rel     order 4 T1:35 T6:35 T5:x200000 T3:36 T4:272 T2:72 T7:x200000 | cumulative 400450
+L-cooc    order 0 T6:35 T2:48 T1:35 T3:36 T5:x200000 T4:144 T7:x200000 | cumulative 400298
+L-cooc    order 1 T6:35 T7:122415 T5:x200000 T3:36 T4:108 T2:58 T1:35 | cumulative 322687
+L-cooc    order 2 T6:35 T7:x200000 T5:x200000 T1:35 T2:48 T3:36 T4:123 | cumulative 400277
+L-cooc    order 3 T5:x163800 T6:35 T1:35 T2:48 T3:36 T7:x200000 T4:125 | cumulative 364079
+L-cooc    order 4 T1:35 T6:35 T5:x200000 T3:36 T4:118 T2:48 T7:x200000 | cumulative 400272
+L-rand    order 0 T6:35 T2:72 T1:35 T3:38 T5:x200000 T4:269 T7:x200000 | cumulative 400449
+L-rand    order 1 T6:35 T7:x200000 T5:x200000 T3:36 T4:212 T2:72 T1:35 | cumulative 400390
+L-rand    order 2 T6:35 T7:x200000 T5:x200000 T1:35 T2:72 T3:36 T4:247 | cumulative 400425
+L-rand    order 3 T5:x163800 T6:35 T1:35 T2:72 T3:36 T7:x200000 T4:218 | cumulative 364196
+L-rand    order 4 T1:35 T6:35 T5:x200000 T3:36 T4:272 T2:72 T7:x200000 | cumulative 400450
+L-random  order 0 T6:35 T2:72 T1:35 T3:36 T5:x200000 T4:617 T7:x200000 | cumulative 400795
+L-random  order 1 T6:35 T7:x200000 T5:x200000 T3:36 T4:212 T2:84 T1:35 | cumulative 400402
+L-random  order 2 T6:35 T7:x200000 T5:x200000 T1:35 T2:72 T3:36 T4:487 | cumulative 400665
+L-random  order 3 T5:x163800 T6:35 T1:35 T2:72 T3:36 T7:x200000 T4:249 | cumulative 364227
+L-random  order 4 T1:35 T6:35 T5:x200000 T3:36 T4:272 T2:84 T7:x200000 | cumulative 400462
+NN        order 0 T6:x0 T2:x0 T1:x0 T3:38 T5:x0 T4:x0 T7:x0 | cumulative 241466
+NN        order 1 T6:x0 T7:x0 T5:x600 T3:x0 T4:x0 T2:70 T1:x0 | cumulative 242381
+NN        order 2 T6:x0 T7:x0 T5:x600 T1:x0 T2:70 T3:38 T4:x0 | cumulative 242016
+NN        order 3 T5:x0 T6:x0 T1:x0 T2:70 T3:38 T7:x0 T4:x0 | cumulative 241396
+NN        order 4 T1:x0 T6:x0 T5:x0 T3:36 T4:x0 T2:70 T7:x0 | cumulative 241333
+L-flat    order 0 T6:x0 T2:x0 T1:x0 T3:38 T5:x0 T4:x0 T7:x0 | cumulative 241466
+L-flat    order 1 T6:x0 T7:x0 T5:x600 T3:x0 T4:x0 T2:70 T1:35 | cumulative 242381
+L-flat    order 2 T6:x0 T7:x0 T5:x600 T1:x0 T2:70 T3:38 T4:x0 | cumulative 242016
+L-flat    order 3 T5:x0 T6:x0 T1:x0 T2:70 T3:38 T7:x0 T4:x0 | cumulative 241396
+L-flat    order 4 T1:x0 T6:x0 T5:x0 T3:36 T4:x0 T2:70 T7:x0 | cumulative 241333
+cache     order 0 T6:x0 T2:x0 T1:x0 T3:x2 T5:x0 T4:x0 T7:x0 | cumulative 241466
+cache     order 1 T6:x0 T7:x0 T5:x2 T3:x0 T4:x0 T2:x2 T1:x0 | cumulative 241785
+cache     order 2 T6:x0 T7:x0 T5:x2 T1:x0 T2:x0 T3:x2 T4:x0 | cumulative 241418
+cache     order 3 T5:x0 T6:x0 T1:x0 T2:x0 T3:x2 T7:x0 T4:x0 | cumulative 241396
+cache     order 4 T1:x0 T6:x0 T5:x0 T3:x0 T4:x0 T2:x2 T7:x0 | cumulative 241335
+S-train   order 0 T6:35 T2:40 T1:35 T3:37 T5:36 T4:35 T7:40 | cumulative 258
+S-train   order 1 T6:35 T7:40 T5:36 T3:37 T4:35 T2:40 T1:35 | cumulative 258
+S-train   order 2 T6:35 T7:42 T5:36 T1:35 T2:40 T3:37 T4:35 | cumulative 260
+S-train   order 3 T5:36 T6:35 T1:35 T2:40 T3:37 T7:41 T4:35 | cumulative 259
+S-train   order 4 T1:35 T6:35 T5:36 T3:37 T4:35 T2:40 T7:40 | cumulative 258
+R-feat    order 0 T6:x0 T2:x0 T1:x0 T3:x4 T5:x0 T4:x0 T7:x2 | cumulative 6
+R-feat    order 1 T6:x0 T7:x0 T5:35 T3:x0 T4:x0 T2:x4 T1:x0 | cumulative 39
+R-feat    order 2 T6:x0 T7:x0 T5:35 T1:x0 T2:x4 T3:x4 T4:x0 | cumulative 43
+R-feat    order 3 T5:x0 T6:x0 T1:x0 T2:x4 T3:x4 T7:x2 T4:x0 | cumulative 10
+R-feat    order 4 T1:x0 T6:x0 T5:x0 T3:37 T4:x0 T2:x4 T7:x2 | cumulative 43
+S-full    order 0 T6:35 T2:40 T1:35 T3:37 T5:36 T4:35 T7:40 | cumulative 258
+S-full    order 1 T6:35 T7:40 T5:36 T3:37 T4:35 T2:40 T1:35 | cumulative 258
+S-full    order 2 T6:35 T7:42 T5:36 T1:35 T2:40 T3:37 T4:35 | cumulative 260
+S-full    order 3 T5:36 T6:35 T1:35 T2:40 T3:37 T7:41 T4:35 | cumulative 259
+S-full    order 4 T1:35 T6:35 T5:36 T3:37 T4:35 T2:40 T7:40 | cumulative 258
+
+== HELD OUT (order: ck4 / ck7)
+H1 plain     - / - | - / - | - / - | - / - | - / -
+H1 L-norel   - / - | - / - | - / - | - / - | - / -
+H1 L-rel     - / - | - / - | - / - | - / - | - / -
+H1 L-cooc    - / - | - / - | - / - | - / - | - / -
+H1 L-rand    - / - | - / - | - / - | - / - | - / -
+H1 L-random  - / - | - / - | - / - | - / - | - / -
+H1 NN        - / - | - / - | - / - | - / - | - / -
+H1 L-flat    - / - | - / - | - / - | - / - | - / -
+H1 cache     - / - | - / - | - / - | - / - | - / -
+H1 S-train   x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0
+H1 R-feat    x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0
+H1 S-full    x3 / x3 | x6 / x6 | x2 / x2 | x4 / x4 | x6 / x6
+H2 plain     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 L-norel   x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 L-rel     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 L-cooc    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 L-rand    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 L-random  x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H2 NN        x228 / x228 | x228 / x228 | x228 / x228 | x228 / x228 | x228 / x228
+H2 L-flat    x228 / x228 | x228 / x228 | x228 / x228 | x228 / x228 | x228 / x228
+H2 cache     x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0 | x0 / x0
+H2 S-train   x2 / x2 | x2 / x2 | x2 / x2 | x2 / x2 | x2 / x2
+H2 R-feat    x2 / x2 | x2 / x2 | x2 / x2 | x2 / x2 | x2 / x2
+H2 S-full    38 / 38 | 38 / 38 | 38 / 38 | 38 / 38 | 38 / 38
+H3 plain     35985 / 35985 | 36285 / 36285 | 35993 / 35993 | 35889 / 35889 | 36075 / 36075
+H3 L-norel   x200000 / x200000 | 36635 / x200000 | 36320 / x200000 | x200000 / x200000 | 36403 / x200000
+H3 L-rel     x200000 / x200000 | 40575 / x200000 | 40222 / x200000 | x200000 / x200000 | 40295 / x200000
+H3 L-cooc    79901 / 80791 | 1067 / 2113 | 10674 / 82039 | 83163 / 81263 | 10645 / 80983
+H3 L-rand    x200000 / x200000 | 40575 / x200000 | 40222 / x200000 | x200000 / x200000 | 36403 / x200000
+H3 L-random  x200000 / x200000 | 36635 / x200000 | 36320 / x200000 | x200000 / x200000 | 36403 / x200000
+H3 NN        x0 / x600 | x651 / x651 | x649 / x649 | x0 / x600 | x0 / x600
+H3 L-flat    x0 / x600 | x651 / x651 | x649 / x649 | x0 / x600 | x0 / x600
+H3 cache     x0 / x2 | x2 / x2 | x2 / x2 | x0 / x2 | x0 / x2
+H3 S-train   37 / 37 | 37 / 37 | 38 / 38 | 37 / 37 | 37 / 37
+H3 R-feat    x0 / x2 | x2 / x2 | x3 / x3 | x2 / x2 | x2 / x2
+H3 S-full    37 / 37 | 37 / 37 | 38 / 38 | 37 / 37 | 37 / 37
+H4 plain     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H4 L-norel   x200000 / x200000 | x200001 / x200000 | x200001 / x200000 | x200000 / x200000 | x200000 / x200000
+H4 L-rel     x200000 / x200000 | x200001 / 67954 | x200001 / x200000 | 141065 / 134889 | x200000 / 63947
+H4 L-cooc    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | 107120 / 101285 | x200000 / 104892
+H4 L-rand    x200001 / x200000 | x200001 / x200000 | x200001 / x200000 | x200007 / x200000 | x200000 / x200000
+H4 L-random  x200001 / x200000 | x200001 / x200000 | x200001 / x200000 | 73628 / 127968 | x200000 / x200000
+H4 NN        x357 / x357 | x65 / x469 | x74 / x401 | x608 / x608 | x84 / x468
+H4 L-flat    x357 / x357 | x65 / x469 | x74 / x401 | x608 / x608 | x84 / x468
+H4 cache     x6 / x6 | x2 / x11 | x0 / x8 | x15 / x17 | x4 / x10
+H4 S-train   x11 / x11 | x22 / x22 | x15 / x15 | x34 / x34 | x18 / x18
+H4 R-feat    x6 / x6 | x4 / x18 | x5 / x10 | x30 / x30 | x6 / x12
+H4 S-full    47 / 47 | 58 / 58 | 51 / 51 | 70 / 70 | 54 / 54
+H5 plain     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200001 / x200001
+H5 L-norel   x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200002 / x200000
+H5 L-rel     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200002 / x200000
+H5 L-cooc    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H5 L-rand    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200002 / x200000
+H5 L-random  x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200002 / x200000
+H5 NN        x68 / x68 | x58 / x58 | x58 / x58 | x286 / x58 | x78 / x78
+H5 L-flat    x315 / x315 | x58 / x287 | x58 / x286 | x286 / x286 | x78 / x344
+H5 cache     x5 / x5 | x2 / x4 | x0 / x4 | x2 / x4 | x4 / x6
+H5 S-train   x9 / x9 | x8 / x8 | x8 / x8 | x8 / x8 | x10 / x10
+H5 R-feat    x5 / x5 | x4 / x4 | x4 / x4 | x4 / x4 | x6 / x6
+H5 S-full    49 / 49 | 46 / 46 | 46 / 46 | 46 / 46 | 48 / 48
+H6 plain     x163887 / x163887 | x163941 / x163941 | x164353 / x164353 | x164144 / x164144 | x163801 / x163801
+H6 L-norel   x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H6 L-rel     x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H6 L-cooc    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H6 L-rand    x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H6 L-random  x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000 | x200000 / x200000
+H6 NN        x0 / x600 | x600 / x600 | x600 / x600 | x0 / x600 | x0 / x600
+H6 L-flat    x0 / x600 | x600 / x600 | x600 / x600 | x0 / x600 | x0 / x600
+H6 cache     x0 / x2 | x2 / x2 | x2 / x2 | x0 / x2 | x0 / x2
+H6 S-train   x13 / x13 | x11 / x11 | x7 / x7 | x9 / x9 | x9 / x9
+H6 R-feat    x0 / x11 | x9 / x9 | x5 / x5 | x2 / x7 | x2 / x7
+H6 S-full    51 / 51 | 49 / 49 | 45 / 45 | 47 / 47 | 47 / 47
+
+== audits below 100%, false accepts, capped levels
+AUDIT (1, 'train', 1, 'T7', 'L-cooc') 277/300 ['gpack', ['argsort', ['sub', ['attr', 'igpy'], ['attr', 'nxui']]], ['le', ['attr', 'igpy'], ['col', ['attr', 'igpy']]], ['attr', 'igpy']]
+AUDIT (1, 'held', 7, 'H4', 'L-rel') 284/300 ['argsort', ['div', ['div', ['sub', 1, ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']], ['attr', 'lfff']]]
+AUDIT (3, 'held', 4, 'H4', 'L-rel') 295/300 ['argsort', ['div', ['sub', ['lt', 1, ['div', ['attr', 'fiif'], ['attr', 'lfff']]], ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']]]
+AUDIT (3, 'held', 4, 'H4', 'L-cooc') 295/300 ['argsort', ['div', ['sub', ['lt', ['attr', 'lfff'], ['attr', 'fiif']], ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']]]
+AUDIT (3, 'held', 7, 'H4', 'L-rel') 295/300 ['argsort', ['div', ['sub', ['lt', 1, ['div', ['attr', 'fiif'], ['attr', 'lfff']]], ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']]]
+AUDIT (3, 'held', 7, 'H4', 'L-cooc') 295/300 ['argsort', ['div', ['sub', ['lt', ['attr', 'lfff'], ['attr', 'fiif']], ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']]]
+AUDIT (4, 'held', 7, 'H4', 'L-rel') 282/300 ['argsort', ['div', ['div', ['sub', 1, ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']], ['attr', 'lfff']]]
+AUDIT (4, 'held', 7, 'H4', 'L-cooc') 296/300 ['argsort', ['div', ['div', ['sub', ['div', ['attr', 'fiif'], ['attr', 'lfff']], ['div', ['attr', 'lfff'], ['attr', 'fiif']]], ['attr', 'lfff']], ['attr', 'fiif']]]
+false accepts {'T4:plain': 9, 'T4:L-norel': 9, 'T4:L-rel': 10, 'T4:L-cooc': 4, 'T4:L-rand': 9, 'T4:L-random': 18, 'T7:L-cooc': 1, 'H3:L-norel': 12, 'H3:L-rel': 24, 'H3:L-cooc': 12, 'H3:L-rand': 26, 'H4:plain': 7080, 'H4:L-norel': 30948, 'H4:L-rel': 16559, 'H4:L-cooc': 15141, 'H4:L-rand': 29398, 'H4:L-random': 3826, 'H4:NN': 79, 'H4:L-flat': 79, 'H4:cache': 3, 'H4:S-train': 8, 'H4:R-feat': 6, 'H4:S-full': 8, 'H6:S-train': 4, 'H6:R-feat': 3, 'H6:S-full': 4}
+capped []
+
+== FORECASTS
+F1 no DSL arm finds H4 -> False (p=0.95)
+F2 no DSL arm finds H2/H5/H6 -> True (p=0.97)
+F3 plain finds H3 5/5 -> True (p=0.9)
+F4 L-norel finds H3 ck7 >=3/5 -> False (p=0.25)
+F5 L-rel < L-norel on H3 ck7 >=4/5 -> False (p=0.2)
+F6 S-train H3 <100 evals 5/5 -> True (p=0.95)
+F7 L-norel cumulative > plain >=4/5 -> True (p=0.8)
+F8 L-rel cumulative < L-norel >=4/5 -> False (p=0.3)
+F9 T2 before T7 -> T7 not found by L-norel (orders [0, 3, 4]) -> True (p=0.85)
+F10 no memory arm solves a held-out family S-train does not -> False (p=0.93)
+F11 some accepted program fails its audit -> True (p=0.1)
+Brier 0.259
+primary contrast (H4) orders with L-rel < L-norel: 3 of 5
