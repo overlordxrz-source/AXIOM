@@ -128,6 +128,15 @@ random modules of equal size.
 >
 > *How we apply it.* Exact solvers are tools the system may call and reference points for what is possible; losing to one on its own task is not a failure of HRLR. The main measurements are what structure the system found without being told, how much of the gain from *being told* it recovers, and whether found structure is reused. Fair baselines, controls, full costs and kill rules stay. This sets a goal, it is not evidence for it.
 
+> **Owner's direction, 2026-12-19 (representation, not only retrieval).** "Selective memory retrieval is only one component. Accumulated knowledge should also reshape the internal representation through which future problems are perceived. An intelligent system may solve an unfamiliar problem immediately because previous knowledge has changed how it represents that problem, even without explicitly retrieving the relevant memories. [...] For future experiments, distinguish improvements in searching existing representations from improvements in the representations themselves. Measure both, including acquisition costs, generalization and correctness. Ultimately, I want a system that learns how to see problems differently as a consequence of everything it has learned before."
+
+**Two separate clauses (added 2026-12-19; a testable reading of that direction, not evidence for it).**
+- **H3-Search.** With the representation fixed, experience lowers the search needed on unfamiliar families. X8 tests a form of this.
+- **H3-See.** With the solver fixed and **all stored memories removed**, a representation shaped by experience lowers the evidence or computation needed on unfamiliar families, and the gain grows with the number of *different* families experienced.
+  - It must beat an untrained representation of the same shape, one trained on scrambled experience, one trained on equally much but undiverse experience, and the best hand-made representation available to a practitioner.
+  - Acquisition cost is charged, and exactness is reported apart from average accuracy.
+- Either clause can hold without the other. X8's result bears on H3-Search only.
+
 **Note on scale.** The expression n^n(n^n) is read as "combinatorially large implicit capacity", not a tensor
 shape. A dimension count shows why it must stay implicit: a dense order-n tensor of side n has n^n entries:
 n = 8 gives 1.7 × 10⁷ floats (feasible), n = 16 gives 1.8 × 10¹⁹ (impossible). Factorised forms (sparse
