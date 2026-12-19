@@ -1,0 +1,4 @@
+('raw', 'kernel', 'kernel_wide', 'pca_expert') familiar equal weight 1.28 {'tanhnet': 0.16, 'linmix': 0.43, 'decay': 3.98, 'warp': 0.32, 'quad': 2.91, 'bump': 2.1, 'prod': 0.14, 'therm': 0.19}
+('raw', 'kernel', 'kernel_wide', 'pca_expert') unfamiliar equal weight 0.44 {'tanhnet': -0.34, 'linmix': -0.78, 'decay': 2.22, 'warp': -0.54, 'quad': 2.78, 'bump': 0.69, 'prod': -0.28, 'therm': -0.21}
+('raw', 'kernel_wide', 'pca_expert') familiar equal weight 1.28 {'tanhnet': 0.16, 'linmix': 0.43, 'decay': 3.98, 'warp': 0.32, 'quad': 2.91, 'bump': 2.1, 'prod': 0.14, 'therm': 0.19}
+('raw', 'kernel_wide', 'pca_expert') unfamiliar equal weight 0.47 {'tanhnet': -0.14, 'linmix': -0.78, 'decay': 2.22, 'warp': -0.54, 'quad': 2.78, 'bump': 0.69, 'prod': -0.28, 'therm': -0.21}

@@ -16,7 +16,7 @@
 
 ± is a 95% interval over seeds. Counts are seeds with a positive sign. Told x is a strong reference, not a ceiling.
 
-**What "familiar surface" means here.** In each seed these cells hold 4 trained instances of each of only 2 of the 8 kinds, drawn at random, so that the 2-kind and the 8-kind networks had both met them. The size of the gain therefore depends on the draw. Decay curves, the kind with most to gain, were drawn in 5 of 12 seeds. Weighting the 8 kinds equally gives roughly +1.3 (familiar rules) and +0.5 (unfamiliar rules); several kinds have only 1 to 3 seeds.
+**What "familiar surface" means here.** In each seed these cells hold 4 trained instances of each of only 2 of the 8 kinds, drawn at random, so that the 2-kind and the 8-kind networks had both met them. The size of the gain therefore depends on the draw. Decay curves, the kind with most to gain, were drawn in 5 of 12 seeds. Weighting the 8 kinds equally gives roughly +1.3 (familiar rules) and +0.4 (unfamiliar rules) ([output](equal_kinds.txt)); several kinds have only 1 to 3 seeds.
 
 ## Replication (seeds 6–11, same code, raw files committed before scoring)
 |structure / surface|primary|**replication**|12 seeds pooled (post hoc)|
@@ -67,7 +67,7 @@ Neither forecast of a 1-point benefit came true; the registered arm has raw read
 ## Against memory, at equal exposure and at equal compute
 The registered run matched **exposure**: the same rule and surface pairs, with about 5 times as many answers for memory. The network wins at 16 answers in every corner (table at the top).
 
-**Equal compute was added afterwards** (post hoc, seeds 0–5, the scored questions replayed exactly, [code](../../experiments/x10/memory_compute.py), [output](memory_compute_summary.txt)). Memory was enlarged until fitting took 490 to 506 s of processor time, against about 390 s for the network alone. That gave it about 215 times the network's answers, and stored scorers that are 98% accurate. Network + raw minus large memory:
+**Equal compute was added afterwards** (post hoc, seeds 0–5, the scored questions replayed exactly, [code](../../experiments/x10/memory_compute.py), [output](memory_compute_summary.txt)). Memory was enlarged until fitting took 490 to 506 s of processor time, run two at a time. Training the same network, also two at a time, took 541 and 542 s of wall-clock time (positive-control runs). So compute is matched to about 10%, slightly in the network's favour. That gave it about 215 times the network's answers, and stored scorers that are 98% accurate. Network + raw minus large memory:
 
 |structure / surface|4 answers|16 answers|64 answers|
 |---|---|---|---|
