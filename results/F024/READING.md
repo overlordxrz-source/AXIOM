@@ -54,3 +54,12 @@ invariant:
 - the saddle (F024: necessary only, which is known).
 
 The one positive, reusable fact is item 3's question. **Do not continue with toy variants by default.**
+
+## Correction (2026-12-19, author's own check before review returned; `experiments/f024_extend_check.py`, `extend_check.jsonl`)
+**"A saddle explains every zero-gain case" is FALSE as worded.** It held only in the computed cells (K = 2,
+g ∈ {2,4,8}). Beyond them:
+- G1 with independent weights at K = 2 and odd g (3, 5, 7) has no gain and no saddle (M < A = N).
+- G2 with independent weights at K = 3 (g = 2, 3, 4) has no gain and no saddle.
+So a missing saddle neither forces a gain (blind PAIR) nor accompanies every gain-free case. Only the proved direction
+survives (a saddle forbids gain). Also found: **route-order coupling gives a gain on G1 at K = 3** (g = 2 and 4).
+F023's "route order gives no gain" holds only at K = 2 (corrected in the F023 reading).

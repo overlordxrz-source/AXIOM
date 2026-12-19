@@ -1,5 +1,27 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-19 ~00:30 GMT (latest): F025–F027 done; scope correction; review of F024–F027 RUNNING
+
+* **Scope correction (important).** F020–F027 tested my proxy, "when does adaptive reading beat fixed reading?"
+  (F019_REV3_DESIGN). The conjecture's own statement (HYPOTHESES.md H1-F) asks: *which invariants preserve optimal
+  actions across domains, and can the correspondence be discovered cheaply?* Comparing answer, path, policy and
+  discoverer separately (F001 §1). "Framings exhausted" applies to the proxy only, **not to the conjecture**.
+  * The closest result to H1-F proper is F022: the zoom map carries discretised optimal policies to the continuum
+    policy (cutoff settles near c). That is an invariant-preserving correspondence within one domain.
+  * Next step toward H1-F: a cross-domain map that carries optimal policies, found cheaply. Make it theorem-shaped,
+    not another toy sweep.
+* **[F025](results/F025/READING.md):** full-shuffle fakes collapse to saddles. A = M in F010 is mostly carried by its
+  observation geometry.
+* **[F026](results/F026/READING.md):** the local-shuffle sweep locates the gain in coarse structure for F010 and CAP.
+  The shared carrying scale is closed.
+* **[F027](results/F027/READING.md):** H-robust (my post hoc pattern) withdrawn by its blind test (1/4).
+* **F024 correction:** "a saddle explains every zero-gain case" is false beyond the computed cells (odd g, K = 3).
+  Route order gives a gain at K = 3 (corrects F023).
+* **Review of F024–F027 RUNNING** (REVIEW_F024_F027.md). When it returns: commit it, apply corrections.
+* **HRLR:** domain chosen under the owner's delegation ([note](research/foundations/H3/HRLR_DOMAIN_CHOICE.md)):
+  symmetric SAT, with the disguised-copy criterion written down. The paper count says the gate fails trivially with a
+  small hand-written library. Design question: make the composition space large and expensive per try.
+
 ## Resume here · 2026-12-19 ~00:00 GMT (latest): F024 saddle test; Vagalinski framings exhausted for now
 
 * **[F024 reading](results/F024/READING.md), not reviewed.**

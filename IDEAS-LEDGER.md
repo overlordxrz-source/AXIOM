@@ -65,3 +65,7 @@ I-1 overall: **opened a direction** (zoom procedure, coupling question). No cros
   (fine shuffles change nothing); in SUM it is fragile. A shared carrying scale across domains is closed (W6 missed).
 - **New post hoc hypothesis H-robust** (A = M goes with robustness to fine scrambling) awaits a blind test.
 - Outcome: **opened a direction**; nothing established.
+
+**Ledger note (2026-12-19).** H-robust (F026/F027, withdrawn) was my post hoc pattern, not the owner's idea. Its
+withdrawal does not count against I-1. What I-1's readings actually produced: (a) a validated zoom procedure; (c) a
+null model that removed a candidate; (b) + (c) a way to locate where a gain lives.

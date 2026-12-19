@@ -13,11 +13,14 @@ Brier .26; 1 of 5.
 pattern was a coincidence of 5 cells. The blind test worked as designed: a pattern found after the fact did not
 survive new cases. The contrast direction (A > M ⇒ fragile) was never testable, because no new gap cell had A > M.
 
-**State of the Vagalinski line after F020–F027.** Every candidate cross-domain property tested this session is
-withdrawn, generic, or shown to hold by construction:
+**State of the *adaptivity-gap reformulation* after F020–F027** (scope correction: this is my proxy from
+F019_REV3_DESIGN, "when does adaptive reading beat fixed reading?". It is **not** the conjecture's own question.
+H1-F asks which invariants preserve optimal actions across domains, and whether the correspondence can be discovered
+cheaply.) Every candidate property of the proxy tested this session is withdrawn, generic, or shown to hold by
+construction:
 - the mechanism shares (resolution-dependent);
 - the zoom limits (no comparable gap in shortest paths with independent weights);
-- the saddle (necessary only, and standard);
+- the saddle (necessary only, standard, and its "explains every zero-gain case" is false beyond the computed cells);
 - A = M (carried by observation geometry);
 - the shared carrying scale (W6 missed);
 - H-robust (blind 1/4).

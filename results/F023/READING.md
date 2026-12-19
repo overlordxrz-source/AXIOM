@@ -75,3 +75,6 @@ a2 ≥ 7/8 (both optimal in between). That is two cutoffs and a three-band polic
   - About 6,500 random small instances (reviewer) showed no gain, but that search had no positive control.
 - **U4** Brier is .213 as scored; .263 if U4 is scored against F023's switch metric applied to F010.
 - Withdrawn: the "design flaw" diagnosis, the 11/13 remark, and the one-versus-two cutoff comparison (see above).
+
+**Correction (2026-12-19, from F024's extension check):** "order along each route gives no gain" holds at **K = 2
+only**. With K = 3, route order gives a gain on G1 (A < N at g = 2 and 4; `results/F024/extend_check.jsonl`).
