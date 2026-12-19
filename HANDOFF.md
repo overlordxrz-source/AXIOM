@@ -1,5 +1,20 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-19 ~03:45 GMT (latest): F028, H1-F attacked directly; review RUNNING
+
+* **[F028](results/F028/READING.md) (not reviewed):** transfer of K = 2 reading policies across domains, with all
+  costs counted.
+  * Q1: across domains, no source-specific structure. Certification happens only at the rate of generic threshold
+    policies (post hoc null; the registered uniform null was too weak, as C4's miss exposed).
+  * Q2: try-and-verify works, with 27–80 expected tries.
+  * Q3: **negative at K = 2**. Transfer is 6.7–25 times dearer than the exact solve, as the pre-run count predicted:
+    certifying through M needs the same table as the exact solve.
+* **Where H1-F could still win:** where certifying is much cheaper than solving (the one-input witness worked for
+  10/18 certified policies), and where the source narrows the policy space beyond generic regularities, with tries
+  fewer than C(n,K). That means larger K and n, or a domain with a cheap checker. Prior art: MDP homomorphisms
+  (Ravindran & Barto), MASTER (Taylor, Kuhlmann & Stone 2008), in-repo X1/X1c/X2b/X6.
+* Review of F028 RUNNING → research/reviews/REVIEW_F028.md. When it returns, commit it and apply corrections.
+
 ## Resume here · 2026-12-19 ~00:30 GMT (latest): F025–F027 done; scope correction; review of F024–F027 RUNNING
 
 * **Scope correction (important).** F020–F027 tested my proxy, "when does adaptive reading beat fixed reading?"
