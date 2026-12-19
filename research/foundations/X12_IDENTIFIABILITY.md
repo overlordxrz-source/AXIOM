@@ -26,8 +26,13 @@ answer in both cases and is right in exactly one. ∎
 *Scope:* g' is only shown to be one-to-one and measurable. It is not claimed to be smooth or natural-looking. That is the point: only a preference for
 natural-looking surfaces can tell them apart.
 
-**A few examples do not remove this by themselves.** Given k correspondence examples (x_i, g(x_i)), or k answered comparisons, change τ to the identity on those
-finitely many points. That is a set of probability zero, so g' still agrees with every example and still reverses almost every new question.
+**A few examples do not remove this by themselves.** Given k correspondence examples (x_i, g(x_i)), or k answered comparisons, change τ at those
+finitely many points only: let it fix each x_i, and send the point that used to map to x_i to the old value τ(x_i) (if that clashes with another example, follow the chain; finitely many
+points are touched). τ stays one-to-one and is altered on a set of probability zero, so g' still agrees with every example and still reverses almost every new question.
+
+**Exactly what is ruled out.** No method can be better than chance on *both* g and g'. So no method has a guaranteed accuracy above 1/2 over all one-to-one surfaces. This is a proof, under the stated assumptions.
+**What is not ruled out.** A method may be nearly perfect on the surfaces that actually occur, if its preferences match them. Whether g' ever occurs, or looks natural, is not settled by the proof.
+More information (an answer, a correspondence, a smoothness assumption, control over which items are shown) changes the setting, and the limit then has to be worked out again.
 
 **What this means.** Success without examples is never "reading the truth off the data". It always uses an assumption that some surfaces are more
 natural than others (smooth, simple, or like the ones met before). A learned prior over surfaces is exactly what training on many
