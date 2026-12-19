@@ -1,0 +1,15 @@
+seed 7 few1 {'labels': 4974624, 's': 299, 'train_acc': 0.84, 'steps': 4000}
+seed 7 many1 {'labels': 4974624, 's': 316, 'train_acc': 0.8322, 'steps': 4000}
+seed 7 few4 {'labels': 19871712, 's': 1237, 'train_acc': 0.8352, 'steps': 16000}
+seed 7 many4 {'labels': 19871712, 's': 1221, 'train_acc': 0.8307, 'steps': 16000}
+{'s': 16, 'labels': 98304000, 'scorer_acc': {'mem_few': 0.9466, 'mem_many': 0.9462}}
+seed 7 familiar familiar
+seed 7 familiar middle
+seed 7 familiar unfamiliar
+seed 7 middle familiar
+seed 7 middle middle
+seed 7 middle unfamiliar
+seed 7 unfamiliar familiar
+seed 7 unfamiliar middle
+seed 7 unfamiliar unfamiliar
+seed 7 done
