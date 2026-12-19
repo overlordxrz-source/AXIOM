@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-19 ~08:45 GMT (latest): X8 closed (links not supported); X9 split into search gain and representation gain
+## Resume here · 2026-12-19 ~13:50 GMT (latest): X10 closed, negative on new surfaces; X8 closed; X9 pilots reviewed
 
 * **X8 is run, reviewed and closed.** [Reading](results/X8/RUN_READING.md) ·
   [review](research/reviews/REVIEW_X8_RUN.md) · [stamped run protocol](research/preregistrations/X8_RUN.md) ·
@@ -28,28 +28,34 @@
   * Payback (E7) is **undecided**: our timer left out part of the search. Our re-timing is withdrawn.
 * **X9-R2c, complementary knowledge (post hoc, not reviewed): none usable.** Adding the network to the combined
   baselines gains +0.02 points at 16 labels; the positive control gains +4.9. A flexible combiner gives +0.11.
-* **X10, structure × surface representation (registered, stamped 09:35:41 GMT): 6 primary + 6 replication seeds scored;
-  stop rule fired; independent review RUNNING** (`research/reviews/PACKET_X10.md` → `REVIEW_X10.md`).
-  [Reading](results/X10/READING.md) · [protocol](research/preregistrations/X10.md).
+* **X10, structure × surface representation (registered, stamped 09:35:41 GMT): run, replicated, reviewed and closed.
+  NEGATIVE on new surfaces; the stop rule fired.** [Reading](results/X10/READING.md) ·
+  [review](research/reviews/REVIEW_X10.md) · [protocol](research/preregistrations/X10.md).
   * Gain over the best conventional arm, 16 answers, primary / replication: familiar/familiar +2.1 / +2.4; new surface
     −0.1 / −0.1; new structure +1.3 / +1.6 (**bar met, then missed**, 4 of 6 seeds); both new −0.1 / −0.5.
-    Told x would gain 7 to 9 on new surfaces.
-  * Post hoc: the gain sits in two kinds of surface that hide the item (decay, quad). The network learned its training
-    surfaces almost as well as being told x, so the zero on new surfaces is not a training failure.
-  * More kinds of surface did not help, at fixed compute or fixed exposure. Complementary gain only on known surfaces.
-  * Next: read the review, do own check, correct the reading, close manifest + stamp `X10_close`, bundle. Do not tune on
-    the blind sets.
+    Told x gains 7 to 9 on new surfaces.
+  * The zero is a failure to transfer, not a test fault: trained on the blind kinds instead, the same network gains 3 to
+    5 points there (4 seeds in all, two of them by the reviewer).
+  * What was learned is mostly the 16 trained instances per kind. On a new instance the help survives for decay and bump
+    and is gone for random quadratics.
+  * More kinds improved the description alone by about 1 point on new surfaces, not beyond raw.
+  * Memory: the network wins at 16 answers at equal exposure. At equal compute (post hoc, unreviewed) it leads at few
+    answers and loses by 6 at 64 answers on familiar problems. A first version of that comparison is void
+    (`results/X10/void_float32/`: 32-bit solve).
+  * Complementary gain: about +1.1 on familiar problems (both seed sets), nothing on new surfaces.
+  * **The eight blind surfaces and ten blind rules are spent.** A later claim of transfer needs new ones.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
   [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
 * **Astra's F010 note:** the proof review is done (established with caveats). The novelty search is done:
   unconfirmed but unchallenged. Manuscript additions wait for the owner's decision.
-* **Next:**
-  1. Finish X10 (steps above). Lesson from R2: check whether the network fits its own training rules.
-  2. X10 (above) is the first step of this: decisive H3-See test across different instance formats: families written blind from an external catalogue, all
-     stored rules removed, untrained/kernel/penalty choices tuned on training families, a retrieval arm, and a "new
-     view beside raw inputs" arm. Name the scored arm in each forecast.
-  3. Before any rule enters memory, search for a counterexample. X8 accepted wrong rules on 5 instances.
+* **Next (proposal, not registered, not run): X11, leave-one-kind-out.** Are eight kinds of surface just too few? Hold out
+  one *training* kind, train on 1, 3, 5 or 7 others, and measure the gain on the held-out kind, rotating the kind.
+  * Use a fresh instance at every draw (X10 showed that fixed instances get memorised), and hold the number of steps fixed.
+  * Include a network that met the held-out kind as a positive control. Name the scored arm and the stop result first.
+  * If the curve is flat, more kinds is a dead end. If it rises, its slope says how many kinds a new registered test needs.
+  * Then: families that are not all "rank by a hidden key". Before any rule enters memory, search for a counterexample
+    (X8 accepted wrong rules on 5 instances).
 
 ## Resume here · 2026-12-19 ~05:10 GMT: X8 built to the gate (DSL + held-out frozen blind); Astra note reviewed
 
