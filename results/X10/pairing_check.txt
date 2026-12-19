@@ -1,0 +1,13 @@
+(a) unfamiliar formats, 16 answers, familiar + unfamiliar rules
+  ringdown           raw  72.5  best kernel       76.0  phi alone  72.8  phi+raw - raw  +0.57 +- 0.80 (7/12)  phi+raw - best  -2.91 +- 0.76 (0/12)  told_x - best  +8.8
+  spot_image         raw  81.9  best kernel_wide  82.1  phi alone  81.7  phi+raw - raw  +0.51 +- 0.34 (9/12)  phi+raw - best  +0.27 +- 0.43 (8/12)  told_x - best  +2.5
+  epidemic_counts    raw  67.3  best kernel_wide  68.1  phi alone  67.9  phi+raw - raw  +1.09 +- 0.66 (9/12)  phi+raw - best  +0.24 +- 0.79 (6/12)  told_x - best +16.4
+  leaf_outline       raw  76.0  best raw          76.0  phi alone  74.2  phi+raw - raw  -0.34 +- 1.17 (6/12)  phi+raw - best  -0.34 +- 1.17 (6/12)  told_x - best  +8.7
+  impedance_sweep    raw  77.8  best pca_expert   78.9  phi alone  79.2  phi+raw - raw  +1.30 +- 0.60 (12/12)  phi+raw - best  +0.26 +- 0.85 (6/12)  told_x - best  +5.5
+  contact_distances  raw  80.4  best raw          80.4  phi alone  79.5  phi+raw - raw  -0.20 +- 0.29 (5/12)  phi+raw - best  -0.20 +- 0.29 (5/12)  told_x - best  +3.5
+  neuron_rates       raw  76.5  best kernel_wide  76.8  phi alone  76.2  phi+raw - raw  +0.03 +- 0.23 (5/12)  phi+raw - best  -0.29 +- 0.33 (3/12)  told_x - best  +7.4
+  ledger_digits      raw  74.6  best pca_expert   77.9  phi alone  71.0  phi+raw - raw  -1.06 +- 0.47 (0/12)  phi+raw - best  -4.28 +- 1.55 (0/12)  told_x - best  +6.9
+(b) familiar rules, 16 answers
+  familiar    best raw         gain  +2.27 +- 1.06 (12/12)  told x gains  +3.16 +- 1.16 (12/12)  share 0.72  phi alone 85.1  told x 85.8
+  middle      best raw         gain  +1.48 +- 0.98 (9/12)  told x gains  +3.43 +- 1.13 (12/12)  share 0.43  phi alone 83.8  told x 86.1
+  unfamiliar  best kernel_wide gain  +0.04 +- 0.33 (5/12)  told x gains  +8.81 +- 0.67 (12/12)  share 0.00  phi alone 76.1  told x 85.7
