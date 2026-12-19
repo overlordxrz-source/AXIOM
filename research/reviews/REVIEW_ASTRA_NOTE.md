@@ -52,3 +52,40 @@ The opening-set characterisation, the two-batch reader and the safe-batch / vert
   - **Equal weights (outside the decay condition), n = 6, K = 2.** The openings are exactly {3, 4} at g = 8 and g = 12, as the note states (row 8, item 5: **confirmed**). P = {2} is *not* optimal there (10 vs 8). This is the negative control showing the decay hypothesis is needed.
 - **Consistency with recorded readings.** F021 describes its K = 3 optimal reader as "after reading x1, skip x2 when x3 is small". That is the two-batch reader with P = {1, 3}. No F020/F021 reading conflicts with the confirmed two-batch claim, so none needs correcting.
 - **Still open (row 8):** Γ = 65/63, the limits 4/13 and 52/49, the reconstruction optimum 1/40 and the boundary example. These are replay only.
+
+## Addendum 2 (2026-12-19): Astra's stronger page-6 construction, and the page-4 claims
+
+### The new construction
+For m ≥ 3, A has m−1 branches h < b_i < s_i < t_i sharing a hub h, with λ_h = 1/2 (so b_h = 4) and λ = 1 elsewhere. B is A plus the single relation b₁ < s₂. The setting is the one-unread game.
+
+**Computation** ([page6_v2_m3.txt](../../results/ASTRA_REVIEW/page6_v2_m3.txt), [page6_v2_m4.txt](../../results/ASTRA_REVIEW/page6_v2_m4.txt)). I used a new interval-state solver, [poset_game2.py](../../experiments/astra_review/poset_game2.py), checked against the earlier brute-force solver on 8 cases (control), at grid g = 12. The results:
+- **m = 3 (n = 7).** A and B are connected and not isomorphic. The full game value is 1/6 in both. All 28 smaller batches give exactly 1/4 if h is in the batch (7 of them) and 1/6 if it is not (21), identically in A and B. The batch {h, t₁, b₂} loses 1/2 in A and 1/4 in B. Of the 35 batches of size 3, **only that one** differs.
+- **m = 4 (n = 10).** Connected, not isomorphic, value 1/6 in both, and the batch {h, t₁, b₂, b₃} loses 1/2 in A and 1/4 in B. I stopped the smaller-batch sweep because it was too slow for this solver, so the m = 4 smaller-batch claim is not checked computationally.
+
+**Proof for every m ≥ 3** (via Prop. 2, which is confirmed above). The heaviest ≺₂-chains are {h, s_i} and {h, t_i}, of weight 6, so W = 6.
+- A batch without h must contain every s_i and t_i to destroy them: 2(m−1) > m items. So every smaller batch without h keeps W_Y = 6, a loss of 1/6.
+- With h in the batch, the remaining chains are {b_i, t_i} of weight 4, and in B also {b₁, t₂} (b₁ < s₂ < t₂). Removing all of these takes h plus one item from each of the m−1 branches. So every smaller batch with h keeps W_Y = 4, a loss of 1/4, in both problems.
+- A and B differ exactly on the batches {h, t₁, b₂, x₃, …, x_{m−1}} with x_i ∈ {b_i, t_i}: 2^(m−3) batches, all of size m. The m = 3 count of 1 matches.
+
+**Verdict: correct, and it answers my first two objections.** The posets are connected and not isomorphic, and the smaller-batch table is no longer constant. What it shows precisely: the batch-loss function 1/W_Y has an interaction of order m. Every table of batches smaller than m is the same in A and B, yet the order separates them at size m.
+
+**What it does not show.** The smaller-batch table depends on a single bit, whether h is in the batch, so it still carries almost no information. The separation is between a table of small-batch losses and the structure itself, which is visible and costs one longest-chain computation. It is not between learned relational memory and a flat memory. It is a good unit test for high-order interactions. It is not evidence for X8's relational-memory hypothesis.
+
+### Page 4 (two objectives)
+All checks are independent of Astra's formulas ([page4_checks.txt](../../results/ASTRA_REVIEW/page4_checks.txt), [page4_gamma_exact.txt](../../results/ASTRA_REVIEW/page4_gamma_exact.txt), [page4_limits.txt](../../results/ASTRA_REVIEW/page4_limits.txt)).
+- **Optimum of task R = 1/40, single opening 2 for both tasks.**
+  - Discretised exact minimax at g = 10, 20, 30: A_R = 1/40 exactly, and the opening sets are {2} for both I and R.
+  - The continuum computation (below) gives 1/40, attained at a₂ = 1/5.
+  - **Confirmed.**
+- **The one-observation conflict at a₂ = 11/50.** For insertion I used the repo's F010k recursion D, which predates the note. Reading 1 then costs 117/4000 > 3/104, and reading in the tail costs 11/400 ≤ 3/104. For reconstruction, skipping 1 costs 11/400 > 1/40, and reading 1 costs 39/1600 ≤ 1/40. **Confirmed.**
+- **Γ = 65/63.**
+  - Exact continuum computation, n = 4, K = 2. Insertion loss of a transcript comes from F010's block formula (repo). Reconstruction loss = max_i λ_i·range_i/2.
+  - Losses are convex in the second read's value, so only its endpoints matter. The worst first value is found exactly by enumerating every breakpoint of the piecewise-linear functions.
+  - Controls: the same machinery returns 3/104 and 1/40.
+  - Joint: **Γ = 65/63 exactly**, attained at opening 2 with a₂ = 13/63, inside the conflict window (1/5, 3/13). The other openings give 13/10, 5/2 and 13/5. **Confirmed.**
+  - Discretised Γ_g came out as 1 at g = 10, 20, 30. That is not a contradiction: the conflict window contains no grid point at those g. It is recorded as a limit of grid tests.
+- **The limit 4/13 at q = 1/2.** The repo's proven F(n,K) gives 1 − F/N = 0.289575, 0.306581, 0.307688, 0.307692, 0.307692 at K = d = 4, 8, 16, 24, 32. **Confirmed numerically.** The repo's F010 manuscript already states this 30.77% limit, so this part was not new.
+- **General q and Γ → 52/49.** I checked symbolically that the limit of LN/(1+LN) equals 2q²/(2−q+q³) (4/13 at q = 1/2), and that Astra's Γ formula tends to 52/49 at q = 1/2. The first-crossing claim and the N/u formula hold exactly for q ∈ {1/2, 1/3, 1/5} and d ≤ 12. **The algebra is confirmed.** The Γ formula itself is verified computationally only at n = 4, K = 2.
+- **Boundary example (page 5):** brute force at g = 12 reproduces it exactly. Insertion: reading c gives 2/3, reading a or b gives 3/4. Sum estimation: reading a or b gives 3/4, reading c gives 1. **Confirmed.**
+
+**Status of the whole note after both addenda.** Every numbered claim I could test is confirmed within the scope stated. The m = 4 smaller-batch sweep of the new construction is covered by the proof, not by computation. The independent proof review for the manuscript (Prop. 1 and the two-batch reader) is running separately ([packet](PACKET_PROP1_TWOBATCH.md)).

@@ -1,0 +1,16 @@
+task I (control, expect 3/104):
+  opening 1 value 3/80
+  opening 2 value 3/104
+  opening 3 value 1/16
+  opening 4 value 3/40
+task R (control, expect 1/40):
+  opening 1 value 1/32
+  opening 2 value 1/40
+  opening 3 value 1/16
+  opening 4 value 1/16
+joint Gamma (claim 65/63):
+  opening 1 value 13/10
+  opening 2 value 65/63
+  opening 3 value 5/2
+  opening 4 value 13/5
+RESULT {'A_I': '3/104', 'A_R': '1/40', 'Gamma': '65/63', 'matches': (True, True, True)}

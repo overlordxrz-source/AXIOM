@@ -1,0 +1,9 @@
+{"g": 10, "A_I": "1/40", "A_R": "1/40", "forced_I": [24, 16, 40, 48], "forced_R": [20, 16, 40, 40], "open_I": [2], "open_R": [2], "Gamma_g": "1", "continuum_claims": {"A_I": "3/104", "A_R": "1/40", "Gamma": "65/63"}}
+{"g": 20, "A_I": "9/320", "A_R": "1/40", "forced_I": [48, 36, 80, 96], "forced_R": [40, 32, 80, 80], "open_I": [2], "open_R": [2], "Gamma_g": "1", "continuum_claims": {"A_I": "3/104", "A_R": "1/40", "Gamma": "65/63"}}
+{"g": 30, "A_I": "9/320", "A_R": "1/40", "forced_I": [72, 54, 120, 144], "forced_R": [60, 48, 120, 120], "open_I": [2], "open_R": [2], "Gamma_g": "1", "continuum_claims": {"A_I": "3/104", "A_R": "1/40", "Gamma": "65/63"}}
+{"v": "11/50", "insertion": {"read1": "117/4000", "read_tail": "11/400", "opt": "3/104", "read1_exceeds_opt": true, "tail_within": true}, "reconstruction": {"read1": "39/1600", "read3": "11/400", "read4": "11/400", "opt": "1/40", "skip1_exceeds": true, "read1_within": true}}
+R opening-2 continuum value (grid 1/1000 on a_2): 1/40 at a_2 = 1/5
+{"boundary_read": "a", "insertion": "3/4", "sum_estimation": "3/4"}
+{"boundary_read": "b", "insertion": "3/4", "sum_estimation": "3/4"}
+{"boundary_read": "c", "insertion": "2/3", "sum_estimation": "1"}
+claims: insertion read c 2/3 vs a,b 3/4; sum read a,b 3/4 vs c 1

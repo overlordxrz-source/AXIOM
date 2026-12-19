@@ -1,0 +1,10 @@
+K=4 d=4: 1 - F/N = 0.289575   (4/13 = 0.307692)
+K=8 d=8: 1 - F/N = 0.306581   (4/13 = 0.307692)
+K=16 d=16: 1 - F/N = 0.307688   (4/13 = 0.307692)
+K=24 d=24: 1 - F/N = 0.307692   (4/13 = 0.307692)
+K=32 d=32: 1 - F/N = 0.307692   (4/13 = 0.307692)
+limit 1-A/N = 2*q**2/(q**3 - q + 2)  equals 2q^2/(2-q+q^3): True  at q=1/2: 4/13
+Gamma limit at q=1/2: 52/49
+first crossing attains C and N/u formula holds, q=1/2, d<=12: True
+first crossing attains C and N/u formula holds, q=1/3, d<=12: True
+first crossing attains C and N/u formula holds, q=1/5, d<=12: True

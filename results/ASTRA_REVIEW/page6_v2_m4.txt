@@ -1,0 +1,6 @@
+control: poset_game2 == poset_game on 8 cases
+m=4 n=10: connected A True B True; isomorphic(A,B) False
+  full game value A 1/6 B 1/6
+  batch (0, 3, 4, 7): A 1/2  B 1/4  [985s]
+STOPPED by the author after the size-m batch line (CPU-time limit; the smaller-batch sweep at n=10 would take hours with this solver). The m=4 smaller-batch claim is NOT checked here.
+exit 143

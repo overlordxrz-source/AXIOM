@@ -1,0 +1,16 @@
+task I:
+  opening 1 value 3/80 at v = 0 (2 breakpoints)
+  opening 2 value 3/104 at v = 3/13 (5 breakpoints)
+  opening 3 value 1/16 at v = 1 (5 breakpoints)
+  opening 4 value 3/40 at v = 1 (2 breakpoints)
+task R:
+  opening 1 value 1/32 at v = 0 (2 breakpoints)
+  opening 2 value 1/40 at v = 1/5 (4 breakpoints)
+  opening 3 value 1/16 at v = 1 (4 breakpoints)
+  opening 4 value 1/16 at v = 1 (2 breakpoints)
+joint:
+  opening 1 value 13/10 at v = 0 (2 breakpoints)
+  opening 2 value 65/63 at v = 13/63 (10 breakpoints)
+  opening 3 value 5/2 at v = 1 (10 breakpoints)
+  opening 4 value 13/5 at v = 1 (2 breakpoints)
+RESULT exact {'A_I': '3/104', 'A_R': '1/40', 'Gamma': '65/63', 'matches': (True, True, True)}
