@@ -1,11 +1,11 @@
-# X8 run: did accumulated knowledge make discovery cheaper? (registered; independent review pending)
+# X8 run: did accumulated knowledge make discovery cheaper? (registered; [independently reviewed](../../research/reviews/REVIEW_X8_RUN.md), corrections applied 2026-12-19)
 
 Protocol [X8_RUN.md](../../research/preregistrations/X8_RUN.md), stamped 06:00:16 GMT 2026-12-19, before any library or transfer arm touched a held-out family. [Scores](score_run.txt), [re-test of accepted H4 rules](posthoc_h4.txt), raw data in `run/`.
 
 ## Answer
 **No. In this form, memory made discovery dearer, and the links between fragments added nothing.**
-1. **The links (registered primary contrast, H4): not supported.** L-rel used fewer evaluations than L-norel in 3 of 5 orders, and 4 were needed. All three of those rules are also **wrong**. They passed 35 small instances and fail 1.8–4.6% of larger ones. Counting correct rules, L-rel scores 0 of 5, the same as L-norel.
-2. **Remembering raised the cost of later discovery.** Adding what was learned to the search cost 1.5–1.7 times as many evaluations over training, in 5 of 5 orders, and lost one family that the memoryless search solves.
+1. **The links (registered primary contrast, H4): not supported.** L-rel used fewer evaluations than L-norel in 3 of 5 orders, and 4 were needed. All three of those rules are also **wrong**. They passed 35 small instances and fail 1.8–4.6% of larger ones. Counting correct rules, L-rel scores 0 of 5, the same as L-norel. At checkpoint 4 L-rel is lower in 1 of 5 orders, again with a wrong rule. The three rules at checkpoint 7 are two distinct rules.
+2. **Remembering raised the cost of later discovery.** Adding what was learned to the search cost 1.5–1.7 times as many evaluations over training, in 5 of 5 orders, and lost one family that the memoryless search solves. The gap comes from two families. T7 is a real loss. T5 (about 36,000 evaluations in 4 of 5 orders) is an artifact: no arm solves it, and plain search runs out of programs at about 163,800 while the library arms run to the 200,000 budget. On the other five families the costs are nearly equal.
 3. **The specialist rules that a practitioner already knows win by three orders of magnitude** on training, about 258 evaluations against 241,000, and they solve H3 in 37.
 
 ## Training: cumulative evaluations over 7 families
@@ -21,6 +21,8 @@ Protocol [X8_RUN.md](../../research/preregistrations/X8_RUN.md), stamped 06:00:1
 
 - Numbers for failed searches are capped at 200,000, so the true gap is larger.
 - **The mechanism.** Every stored fragment becomes one more choice at every position. T7 needs a program of size 10. Knowing only `sort by one attribute` (from T6) was already enough to push T7 beyond 200,000 evaluations, against 77,000 without it. This is the known depth-against-breadth trade ([prior art](../../research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md)), measured here with all search costs charged. It is not a new phenomenon.
+- Programs whose expanded form was already tried are charged again (2.6–7% of L-norel's T7 candidates, 21–46% of L-rel's). This is not the cause: with duplicates free, L-norel still misses T7. It does change one cell: L-cooc would find T7 in order 2 at 174,105.
+- **Without a budget (reviewer, order 1 only), T7 costs 77,099 with no memory, 408,324 with fragments, and 673,612 with fragments and links.**
 
 ## Held out
 |family|no memory|L-norel|L-rel|L-cooc|random fragments|textbook (S-train / S-full)|
@@ -32,8 +34,8 @@ Protocol [X8_RUN.md](../../research/preregistrations/X8_RUN.md), stamped 06:00:1
 |**H4 Johnson (primary)**, correct rules after 7 families|0/5|0/5|0/5 (3 wrong)|0/5 (2 wrong)|**1/5 correct**|no / yes|
 |H5, H6 (NP-hard controls)|0/5|0/5|0/5|0/5|0/5|no / yes|
 
-- **More experience was worse.** H3 was found by the fragment libraries in 3 of 5 orders after four families, and in none after seven.
-- **Simple frequency beat the relations.** Ranking by how often a piece occurred (L-cooc) kept H3 reachable in 10 of 10 tests. Once (order 1) it took 1,067 evaluations against 36,285. Summed over orders it still cost more than no memory: 185,450 against 180,227 after four families, 327,189 after seven.
+- **Libraries holding T2's fragments did not find H3.** At four families that is orders 0 and 3; at seven it is every order. Amount and content of experience are not separated. *(Corrected: this first read "more experience was worse".)*
+- **A unigram model over all program nodes beat the relations on H3.** L-cooc as coded ranks primitives and attributes as well as fragments, which addendum 2 did not register. It kept H3 reachable in 10 of 10 tests. Once (order 1) it took 1,067 evaluations against 36,285, using a fragment taken from the wrong T7 rule accepted in that order. Summed over orders it still cost more than no memory: 185,450 against 180,227 after four families, 327,189 after seven.
 - **A random library found Johnson's rule. The learned ones did not.**
   - In order 3 random fragments led to the key `p₁ + (1/[p₁ ≤ p₂])/p₂`, of size 10. It is exact on 20,000 of 20,000 fresh instances.
   - Proof: for p₁ ≤ p₂ the key is p₁ + 1/p₂, which sorts by p₁ with harmless ties. For p₁ > p₂ the DSL's protected 1/0 = 10¹⁸ makes it about 10¹⁸/p₂, so those jobs come last, in decreasing p₂. That is Johnson's rule, for positive integers of this size. It leans on the DSL's division convention.
@@ -62,7 +64,10 @@ The three misses were all held with high confidence, which is why the Brier scor
 
 ## Faults and limits
 - **Verification was too weak.** 35 instances with n ≤ 7 accepted rules that are wrong on 1–8% of larger cases. Any future design needs a counterexample search or a proof step before a rule enters memory.
-- **S-full shows no solution for H1**, although its ratio rule is exact there. Probable cause: my Task rounds solver optima to integers, which is right for the integer-valued families and wrong for fractional knapsack. H1's S-full and S-train rows are **invalid**. No DSL arm ran on H1, so nothing else is affected.
+- **S-full shows no solution for H1**, although its ratio rule is exact there. Probable cause: my Task rounds solver optima to integers, which is right for the integer-valued families and wrong for fractional knapsack. H1's S-full row is **invalid** (the rule passes 35/35 against unrounded optima). The S-train row is valid: it has no rule for this solution type. No DSL arm ran on H1, so nothing else is affected.
+- **L-rel's derived-from relation was defective.** `diff()` counts replacing a whole fragment as one edit, so all 56 of 56 fragment pairs were linked ([own check](controls/check_diff_bug.txt)). In the orders the reviewer re-ran, a strict definition changed no verdict. The registered derived-from relation was therefore not tested.
+- **Not reported, though registered:** near-optimal scores, cumulative cost over N instances and break-even, search cost per candidate against library size, and maintenance charged to L-rel (tiny: at most 92 operations).
+- NN, L-flat and cache store the plain arm's solutions, so they know T7's rule when the libraries do not. The stamped protocol contains no code hash, and the hash list omits `fast_enum.py` and `engine.py`.
 - Budget and size cap are choices. "Not found" means not within 200,000 evaluations at size ≤ 10.
 - Seven training families share little structure: even a told prior moves T5 only 6.6 times closer ([count](../X9/count_prior.txt)). X8 therefore tests this library design on a thin curriculum. **It does not refute H3-Search in general, and it says nothing about H3-See.**
 - Five orders share the same families, so they are not five independent replications.

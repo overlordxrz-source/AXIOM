@@ -112,8 +112,8 @@ Run on the frozen DSL and the frozen held-out families. Forecasts are in the scr
 |H1|no (type missing)|no|no|
 |H2|open|not up to size 6|not yet run|
 |H3|yes (size 10)|yes, 35,891 evaluations|not yet run|
-|H4|yes (size 12, proved below)|not up to size 7; sizes 8–12 not exhausted|not yet run|
-|H5, H6|an exact program would put an NP-hard problem in P|none found up to size 6 (H5) and 10 (H6)|not yet run|
+|H4|yes (size 10, found in the run; relies on the DSL's 1/0 = 10¹⁸. Size 12 proved below)|not up to size 8; larger sizes not exhausted|see RUN_READING|
+|H5, H6|an exact program would put an NP-hard problem in P, for unbounded inputs|none found up to size 6 (H5) and 10 (H6)|not yet run|
 
 **H4, the size-12 key is correct (proof).** The key is [p₂ ≤ p₁]/p₂ − [p₁ < p₂]/p₁, sorted ascending.
 - Jobs with p₁ < p₂ get −1/p₁ < 0, so they come first, in increasing p₁.
