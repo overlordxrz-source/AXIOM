@@ -43,3 +43,12 @@ The construction is correct, and its proof is two lines. Any batch of fewer than
 ## Credit
 
 The opening-set characterisation, the two-batch reader and the safe-batch / vertex-cover equivalence are Astra's. Those parts of the note survive this review as stated, within the scope of the table above. The m-chain example is correct, but this review recommends rewording how it is read.
+
+## Addendum, same day: scope corrections and further checks
+
+- **Rows 3–4: what a discrete check shows.** A grid restricts the adversary, so a discrete game value is at most the continuous one. Getting exactly 1/W_Y on grids that contain the hard profile therefore confirms the **lower-bound** half for the continuous game. For the **upper bound** it shows only consistency; that half rests on the note's short proof, which I read and found sound. Falsification pass at a doubled grid (n = 4, the 40 posets of the same seed): value 40/40, forced openings 160/160, batches 240/240 ([page5_random_posets_fine.txt](../../results/ASTRA_REVIEW/page5_random_posets_fine.txt)). Rows 1b and 2 are discrete in the same way, and the same caveat applies.
+- **Row 1, other weights** ([openings_weights.txt](../../results/ASTRA_REVIEW/openings_weights.txt), [openings_weights_fine.txt](../../results/ASTRA_REVIEW/openings_weights_fine.txt)):
+  - **Ratio 1/3 (inside the decay condition).** At g = 8, cells (4,3), (5,3) and (6,5) showed extra tied openings (2; and 2, 4). Refining the grid removes them: at (4,3), opening 2 loses 15 vs 14 at g = 16, 23 vs 21 at g = 24 and 26 vs 24 at g = 27; at (5,3), g = 16, 51 vs 48. In every refined cell the openings are exactly P, so the extra ties were artifacts of the coarse grid. Cell (6,5) was not refined, because it is too heavy for this solver. The other 4 cells equal P already at g = 8.
+  - **Equal weights (outside the decay condition), n = 6, K = 2.** The openings are exactly {3, 4} at g = 8 and g = 12, as the note states (row 8, item 5: **confirmed**). P = {2} is *not* optimal there (10 vs 8). This is the negative control showing the decay hypothesis is needed.
+- **Consistency with recorded readings.** F021 describes its K = 3 optimal reader as "after reading x1, skip x2 when x3 is small". That is the two-batch reader with P = {1, 3}. No F020/F021 reading conflicts with the confirmed two-batch claim, so none needs correcting.
+- **Still open (row 8):** Γ = 65/63, the limits 4/13 and 52/49, the reconstruction optimum 1/40 and the boundary example. These are replay only.
