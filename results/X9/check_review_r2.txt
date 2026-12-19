@@ -1,0 +1,8 @@
+weitzman best agreement with a grammar form 1.0
+rework best agreement with a grammar form 1.0
+seed 0 test rules with a renamed copy in training 81 of 120 | closest same-order neighbour, max 0.9633 | distinct orderings among 16,384: 6106
+seed 1 test rules with a renamed copy in training 99 of 120 | closest same-order neighbour, max 0.9615 | distinct orderings among 16,384: 6193
+seed 2 test rules with a renamed copy in training 73 of 120 | closest same-order neighbour, max 0.96 | distinct orderings among 16,384: 6338
+network - vote over the same 64 rules: [np.float64(3.67), np.float64(2.93), np.float64(1.2)]
+network - vote over the same 1024 rules: [np.float64(-0.57), np.float64(-1.67), np.float64(-1.98)]
+network - vote over the same 16384 rules: [np.float64(-1.44), np.float64(-1.98), np.float64(-2.91)]
