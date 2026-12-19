@@ -11,7 +11,7 @@ INF = float('inf')
 def _names(rng, k):
     out = set()
     while len(out) < k: out.add(''.join(rng.choice(list(string.ascii_lowercase), 4)))
-    return list(out)
+    return sorted(out)   # FIX (found by the blind DSL designer): list(set) order depended on PYTHONHASHSEED
 
 
 def _wrap(canon, rng, sol_type, n, m=1, fam=''):

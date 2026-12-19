@@ -1,0 +1,43 @@
+PASS T1 reference type
+PASS T1 subterm types inferred without inst = with inst
+PASS T1 #subterms == size
+PASS T1 reference feasible
+PASS T2 reference type
+PASS T2 subterm types inferred without inst = with inst
+PASS T2 #subterms == size
+PASS T2 reference feasible
+PASS T3 reference type
+PASS T3 subterm types inferred without inst = with inst
+PASS T3 #subterms == size
+PASS T3 reference feasible
+PASS T4 reference type
+PASS T4 subterm types inferred without inst = with inst
+PASS T4 #subterms == size
+PASS T4 reference feasible
+PASS T5 reference type
+PASS T5 subterm types inferred without inst = with inst
+PASS T5 #subterms == size
+PASS T5 reference feasible
+PASS T6 reference type
+PASS T6 subterm types inferred without inst = with inst
+PASS T6 #subterms == size
+PASS T6 reference feasible
+PASS T7 reference type
+PASS T7 subterm types inferred without inst = with inst
+PASS T7 #subterms == size
+PASS T7 reference feasible
+PASS enumeration in nondecreasing size
+PASS T5 reference found at size 5 with library leaf: [('gpack', ('argsort', ('attr', 'bdkm')), ('lib', ('mul', ('le', ('attr', 'nrib'), ('col', ('attr', 'nrib'))), ('lt', ('col', ('attr', 'nrib')), ('attr', 'bdkm')))), 1)]
+PASS all enumerated programs are Subset-typed
+PASS foreign fragment skipped
+PASS solution-typed fragment is a size-1 program
+PASS ill-typed rejected: ('argsort', ('col', ('attr', 'nrib')))
+PASS ill-typed rejected: ('gpack', ('argsort', ('attr', 'nrib')), ('attr', 'nrib'), 1)
+PASS ill-typed rejected: ('argsort', ('attr', 'zzzz'))
+PASS run rejects a Perm program on a subset instance
+PASS row index out of range raises
+PASS T2: 2488 programs ran without _c, 0 raised
+PASS T4: 224 programs ran without _c, 0 raised
+PASS T6: 47 programs ran without _c, 0 raised
+PASS T7: 16 programs ran without _c, 0 raised
+ERRORS 0

@@ -1,0 +1,9 @@
+T4_rowzero size 7 matched 15 / 15 ops ['argmax', 'argsort', 'row'] within MINIMAL_SET: True
+T5_coverage_by_difference size 13 matched 15 / 15 ops ['argsort', 'col', 'gpack', 'le', 'sub'] within MINIMAL_SET: True
+REFERENCE T1 ops ['argsort'] within MINIMAL_SET: True
+REFERENCE T2 ops ['argsort', 'div'] within MINIMAL_SET: True
+REFERENCE T3 ops ['argsort'] within MINIMAL_SET: True
+REFERENCE T4 ops ['argmax', 'argsort', 'row', 'rowsum'] within MINIMAL_SET: True
+REFERENCE T5 ops ['argsort', 'col', 'gpack', 'le', 'lt', 'mul'] within MINIMAL_SET: False
+REFERENCE T6 ops ['argsort', 'listsched'] within MINIMAL_SET: True
+REFERENCE T7 ops ['argsort', 'col', 'gpack', 'le', 'sub'] within MINIMAL_SET: True
