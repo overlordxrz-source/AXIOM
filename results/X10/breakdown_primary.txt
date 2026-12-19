@@ -1,0 +1,22 @@
+by blind format (familiar and unfamiliar structure together; control: best single conventional arm for that format)
+  ringdown             best kernel        75.2  gain -3.22 +- 1.70 (0/6)  headroom  +9.5
+  spot_image           best kernel_wide   81.2  gain +0.43 +- 0.70 (5/6)  headroom  +3.4
+  epidemic_counts      best kernel        68.9  gain +0.34 +- 1.25 (4/6)  headroom +14.7
+  leaf_outline         best raw           76.7  gain -1.05 +- 1.85 (2/6)  headroom  +8.1
+  impedance_sweep      best pca_expert    79.0  gain +0.09 +- 1.04 (2/6)  headroom  +5.5
+  contact_distances    best raw           80.3  gain -0.11 +- 0.56 (3/6)  headroom  +3.6
+  neuron_rates         best kernel_wide   77.1  gain -0.29 +- 0.67 (2/6)  headroom  +7.2
+  ledger_digits        best pca_expert    79.1  gain -5.48 +- 2.19 (0/6)  headroom  +5.9
+by unfamiliar rule, familiar formats (control: kernel_wide)
+  atc                  gain +2.17 +- 3.08 (5/6)
+  mitten_lags          gain +0.62 +- 2.33 (4/6)
+  weibull_hazard       gain +1.86 +- 1.87 (6/6)
+  scarcest_factor      gain +0.70 +- 1.02 (4/6)
+  search_effort        gain +1.05 +- 1.96 (5/6)
+by familiar format kind (familiar structure; control: raw)
+  tanhnet    gain [np.float64(0.5), np.float64(1.7)]  headroom [np.float64(3.4), np.float64(1.5)]
+  linmix     gain [np.float64(0.5), np.float64(-0.3)]  headroom [np.float64(1.6), np.float64(-1.4)]
+  decay      gain [np.float64(7.1), np.float64(8.0)]  headroom [np.float64(8.7), np.float64(8.6)]
+  warp       gain [np.float64(0.6), np.float64(0.1), np.float64(0.3)]  headroom [np.float64(1.1), np.float64(-0.4), np.float64(-0.1)]
+  quad       gain [np.float64(2.4), np.float64(3.4)]  headroom [np.float64(6.1), np.float64(6.6)]
+  bump       gain [np.float64(1.5)]  headroom [np.float64(2.8)]

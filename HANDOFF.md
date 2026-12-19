@@ -28,11 +28,13 @@
   * Payback (E7) is **undecided**: our timer left out part of the search. Our re-timing is withdrawn.
 * **X9-R2c, complementary knowledge (post hoc, not reviewed): none usable.** Adding the network to the combined
   baselines gains +0.02 points at 16 labels; the positive control gains +4.9. A flexible combiner gives +0.11.
-* **X10, structure × surface representation (REGISTERED, stamped 09:35:41 GMT; RUNNING).**
-  [Protocol](research/preregistrations/X10.md). Blind rules and formats; 5 of 10 blind rules were near copies of
-  grammar rules and do not count as unfamiliar. Primary seeds 0–5 write `results/X10/run_*.npz`. Then: commit raw →
-  `experiments/x10/score_x10.py results/X10/run_[0-5].npz` → run seeds 6–11 (same command) → score with
-  `--replication` → reading → independent review. Do not tune on the blind sets.
+* **X10, structure × surface representation (registered, stamped 09:35:41 GMT): primary seeds scored; stop rule
+  fired.** [Reading](results/X10/READING.md) · [protocol](research/preregistrations/X10.md).
+  * Gain of the learned representation over the best conventional arm, 16 answers: familiar/familiar +2.1 ± 1.9;
+    new surface −0.1 ± 0.3; new structure +1.3 ± 1.5; both new −0.1 ± 0.2. Told x would gain 7 to 9 on new surfaces.
+  * More kinds of surface did not help, at fixed compute or fixed exposure. Complementary gain only on known surfaces.
+  * **RUNNING:** replication seeds 6–11 → `results/X10/run_*.npz`. Then commit raw, score with `--replication`, add to
+    the reading, independent review. Do not tune on the blind sets.
 * `HYPOTHESES.md` now has **H3-Search** (memory makes search cheaper) and **H3-See** (experience changes the
   representation). [X9 draft](research/preregistrations/X9_DRAFT.md) is not registered.
   [Prior art](research/prior_art/X9_HIGHER_ORDER_LIBRARIES.md).
