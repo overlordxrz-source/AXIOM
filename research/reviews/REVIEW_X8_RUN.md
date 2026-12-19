@@ -91,7 +91,7 @@ So on T7 the links made search 1.65 times dearer than the same fragments without
 
 **Own check in floating point.** Over all pairs in 1..29, 1..200 and 1..1000, every Johnson class lies strictly below the next: 0 violations for both keys. Brute force over all sequences, n <= 6: both optimal on 3,000/3,000. The near miss 1/p2 - 1/p1 fails on 109, so the test can fail.
 
-**Range.** The random key is exact only while p1 is small against the gap 1e18/p2^2. With p1 and p2 of similar size it is safe to about 1e6, and I found violations at 1e8. "Positive integers of this size" is therefore the right wording.
+**Range.** The random key is exact only while p1 is small against the gap 1e18/p2^2. It passed my tests at 1e5 and fails at 1e8. By the bound, it is safe while max p^3 is below about 1e18. "Positive integers of this size" is therefore the right wording.
 
 ## 5. Fidelity of the arms (arms.py, run_arms.py, read line by line)
 **Bug: `derived-from` links everything to everything.** `diff()` returns 1 whenever two fragments differ at the root operator, so replacing a whole tree counts as "one edit". After all training, **56 of 56** ordered fragment pairs are "one edit apart" in every order, 50 of them with different root operators. Addendum 1 defines the relation as "obtained from another by one edit". In L-rel it is a uniform smear at half weight and carries no information.
@@ -105,7 +105,7 @@ So on T7 the links made search 1.65 times dearer than the same fragments without
 
 The accepted rules are the same wrong ones in orders 1, 3 and 4.
 
-On T7, H3 (checkpoint 4), H4 (checkpoint 4) and T4 in order 1, the counts do not change at all. The bug does not produce the negative result in these cells, but the registered "relations" were only half tested.
+In order 1, H3 at checkpoint 4 (40,575) and T4 (212) are identical. T7 and H4 at checkpoint 4 hit the budget in both versions, so they say nothing. The bug does not produce the negative result in these cells, but the registered "relations" were only half tested.
 
 **Departures not declared in X8_RUN.md or RUN_READING.md**
 - L-cooc ranks primitives too (section 3).
@@ -144,8 +144,8 @@ Confirmed from raw data: both tables; S-train 258-260; 8 of 11 forecasts; Brier 
 2. **RUN_READING, mechanism, append:** "Programs whose expanded form was already tried are charged again (2.6-7% of L-norel's T7 candidates, 21-46% of L-rel's). This is not the cause: with duplicates free, L-norel still misses T7. It does change one cell: L-cooc would find T7 in order 2 at 174,105. Without a budget, in order 1, T7 costs 408,324 for L-norel and 673,612 for L-rel, against 77,099 with no memory."
 3. **RUN_READING, faults, add:** "L-rel's derived-from relation was defective: `diff()` counts replacing a whole fragment as one edit, so all 56 of 56 fragment pairs were linked. A strict definition changes H4 at checkpoint 7 by at most 1,128 evaluations and no verdict. The registered derived-from relation was therefore not tested."
 4. **RUN_READING, replace "Simple frequency beat the relations. Ranking by how often a piece occurred (L-cooc)" with:** "A unigram model over all program nodes beat the relations on H3. L-cooc as coded ranks primitives and attributes as well as fragments, which addendum 2 did not register. Ranking by fragment counts alone finds H3 in 1 of 5 orders at checkpoint 7 (post hoc test by the reviewer)."
-5. **RUN_READING, after "1,067 evaluations against 36,285", add:** "using a fragment taken from the wrong T7 rule accepted in that order".
-6. **RUN_READING, replace "More experience was worse." with:** "Under L-norel and L-rel, libraries holding T2's fragments did not find H3 (L-cooc's did). At four families that is orders 0 and 3; at seven it is every order. Amount and content of experience are not separated."
+5. **RUN_READING, after "1,067 evaluations against 36,285", add:** "using a fragment taken from the wrong T7 rule accepted in that order; the same fragment belongs to the exact T7 rule".
+6. **RUN_READING, replace "More experience was worse." with:** "Under L-norel, L-rel and L-rand, libraries holding T2's fragments did not find H3 (L-cooc's did). At four families that is orders 0 and 3; at seven it is every order. Amount and content of experience are not separated."
 7. **RUN_READING, H1, replace "H1's S-full and S-train rows are invalid" with:** "H1's S-full row is invalid (the rule passes 35/35 against unrounded optima). The S-train row is valid: it has no rule for this solution type."
 8. **RUN_READING, answer 1, add:** "At checkpoint 4 L-rel is lower in 1 of 5 orders, again with a wrong rule. The three rules at checkpoint 7 are two distinct rules."
 9. **RUN_READING, limits, add:** "Not reported, though registered: near-optimal scores, cumulative cost over N instances and break-even, search cost per candidate against library size, and maintenance charged to L-rel."
@@ -156,7 +156,7 @@ Confirmed from raw data: both tables; S-train 258-260; 8 of 11 forecasts; Brier 
 An unfinished draft of this file was committed by another session in 92b5529, and corrections were taken from it into RUN_READING.md and READING.md. This version supersedes it. These differences matter:
 - The draft had two unfilled placeholder tables (sections 3 and 5).
 - The draft said the strict-link change is "at most about 130 evaluations". The right figure is 1,128 (order 3).
-- The draft's wording for correction 6 omitted "Under L-norel and L-rel". As now written in RUN_READING it is **false for L-cooc**, which holds T2's fragments and finds H3 in every order.
+- The draft's wording for correction 6 omitted "Under L-norel, L-rel and L-rand". As now written in RUN_READING it is **false for L-cooc**, which holds T2's fragments and finds H3 in every order.
 - RUN_READING now says maintenance is "at most 92 operations". That is the held-out snapshot value; the cumulative L-rel value logged in training reaches 195.
 - The fragments-only test of L-cooc (1 of 5) was not in the draft, so correction 4 is incomplete in RUN_READING.
 
