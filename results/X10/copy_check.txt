@@ -1,0 +1,31 @@
+rule atc                                0.8830
+rule mitten_lags                        0.9042
+rule pandora                            0.9667
+rule improvement_per_cost               0.9723
+rule patch_rate                         0.9542
+rule weibull_hazard                     0.8940
+rule real_option                        0.9660
+rule scarcest_factor                    0.9182
+rule meld                               0.9510
+rule search_effort                      0.9115
+rule CONTROL smith u/v (in grammar)     1.0000
+rule johnson (reference)                0.9568
+
+format, best stored decoder after affine refit (mean of 4 new instances), its kind, affine on raw readings
+CONTROL same instance   0.998
+trained kind, new instance  linmix              0.737  ['warp', 'bump', 'warp', 'tanhnet']  affine 1.000
+trained kind, new instance  warp                0.711  ['tanhnet', 'therm', 'quad', 'warp']  affine 1.000
+trained kind, new instance  bump                0.991  ['bump', 'bump', 'bump', 'bump']  affine 1.000
+trained kind, new instance  therm               0.632  ['quad', 'warp', 'prod', 'warp']  affine 0.997
+trained kind, new instance  prod                0.715  ['prod', 'prod', 'prod', 'quad']  affine 0.993
+trained kind, new instance  tanhnet             0.750  ['quad', 'prod', 'decay', 'decay']  affine 0.998
+trained kind, new instance  decay               0.960  ['decay', 'decay', 'decay', 'decay']  affine 0.966
+trained kind, new instance  quad                0.473  ['linmix', 'tanhnet', 'quad', 'prod']  affine 1.000
+BLIND                       ringdown            0.452  ['bump', 'prod', 'prod', 'prod']  affine -3.694
+BLIND                       spot_image          0.641  ['prod', 'prod', 'prod', 'prod']  affine 0.983
+BLIND                       epidemic_counts     0.399  ['quad', 'linmix', 'linmix', 'linmix']  affine 0.771
+BLIND                       leaf_outline        0.554  ['quad', 'linmix', 'warp', 'quad']  affine 0.938
+BLIND                       impedance_sweep     0.732  ['prod', 'prod', 'prod', 'prod']  affine 0.102
+BLIND                       contact_distances   0.643  ['prod', 'linmix', 'prod', 'bump']  affine 0.992
+BLIND                       neuron_rates        0.499  ['warp', 'quad', 'quad', 'therm']  affine 0.918
+BLIND                       ledger_digits       0.342  ['warp', 'tanhnet', 'quad', 'prod']  affine 0.995

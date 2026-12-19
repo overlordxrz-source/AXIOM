@@ -1,0 +1,77 @@
+blind.py sha256 75529fb1951da5b861f6a230ea29d9ebb4351ee80e863a720c2b0df808edcd98  numpy 2.4.4
+
+FORMATS
+   -> exactly 8 formats: PASS
+ringdown             worst R2 0.9935 (knn/knn/knn/knn/knn/knn)  median affine R2 0.298  mixed channels 0.96  least attr effect 0.345  max|y| 3  role orders 4  strongest attribute u/v/w
+   -> ringdown: PASS
+spot_image           worst R2 0.9980 (knn/knn/knn/knn/knn/knn)  median affine R2 0.792  mixed channels 1.00  least attr effect 0.265  max|y| 225  role orders 4  strongest attribute u/w
+   -> spot_image: PASS
+epidemic_counts      worst R2 0.9811 (quad/quad/quad/quad/quad/knn)  median affine R2 0.585  mixed channels 1.00  least attr effect 0.640  max|y| 816  role orders 4  strongest attribute u/v/w
+   -> epidemic_counts: PASS
+leaf_outline         worst R2 0.9892 (knn/knn/knn/knn/knn/knn)  median affine R2 0.858  mixed channels 1.00  least attr effect 0.045  max|y| 40  role orders 5  strongest attribute u/v/w
+   -> leaf_outline: PASS
+impedance_sweep      worst R2 0.9950 (knn/knn/knn/knn/knn/knn)  median affine R2 0.823  mixed channels 0.92  least attr effect 0.491  max|y| 160  role orders 4  strongest attribute v/w
+   -> impedance_sweep: PASS
+contact_distances    worst R2 0.9965 (knn/knn/knn/knn/knn/knn)  median affine R2 0.837  mixed channels 0.62  least attr effect 0.972  max|y| 6  role orders 4  strongest attribute u/v/w
+   -> contact_distances: PASS
+neuron_rates         worst R2 0.9931 (knn/knn/knn/knn/knn/knn)  median affine R2 0.519  mixed channels 1.00  least attr effect 0.430  max|y| 98  role orders 3  strongest attribute u/v
+   -> neuron_rates: PASS
+ledger_digits        worst R2 1.0000 (quad/quad/quad/quad/quad/quad)  median affine R2 0.001  mixed channels 1.00  least attr effect 0.999  max|y| 9  role orders 3  strongest attribute u/v/w
+   -> ledger_digits: PASS
+negative controls
+bad_affine           worst R2 0.9987 (knn/knn/knn/knn/knn/knn)  median affine R2 1.000  mixed channels 0.96  least attr effect 0.776  max|y| 5  role orders 1  strongest attribute u/v/w
+   -> bad_affine: REJECTED as required: not affine, roles vary
+bad_monotone         worst R2 0.9880 (quad/knn/knn/knn/knn/knn)  median affine R2 0.953  mixed channels 0.00  least attr effect 0.972  max|y| 1  role orders 1  strongest attribute u/v/w
+   -> bad_monotone: REJECTED as required: not affine, not single-attribute channels, roles vary
+bad_lossy            worst R2 0.4733 (mlp/mlp/mlp/mlp/quad/mlp)  median affine R2 0.592  mixed channels 0.83  least attr effect 0.958  max|y| 1  role orders 1  strongest attribute u/v/w
+   -> bad_lossy: REJECTED as required: decodable>=0.98, roles vary
+
+RULES
+   -> exactly 10 rules: PASS
+searched 421782 expressions of at most four leaves on 3000 pairs
+   -> positive control: the search finds a hidden four-leaf rule: PASS
+atc                    best small expr 0.8947  ties 0.0000  dependence u/v/w 0.19/0.30/0.34  flat boxes 0.0000
+   -> atc: PASS
+mitten_lags            best small expr 0.9137  ties 0.0000  dependence u/v/w 0.19/0.33/0.33  flat boxes 0.0000
+   -> mitten_lags: PASS
+pandora                best small expr 0.9600  ties 0.0000  dependence u/v/w 0.26/0.24/0.29  flat boxes 0.0000
+   -> pandora: PASS
+improvement_per_cost   best small expr 0.9773  ties 0.0000  dependence u/v/w 0.18/0.41/0.17  flat boxes 0.0000
+   -> improvement_per_cost: PASS
+patch_rate             best small expr 0.9617  ties 0.0000  dependence u/v/w 0.21/0.13/0.40  flat boxes 0.0000
+   -> patch_rate: PASS
+weibull_hazard         best small expr 0.9423  ties 0.0000  dependence u/v/w 0.25/0.37/0.20  flat boxes 0.0000
+   -> weibull_hazard: PASS
+real_option            best small expr 0.9710  ties 0.0000  dependence u/v/w 0.24/0.28/0.28  flat boxes 0.0000
+   -> real_option: PASS
+scarcest_factor        best small expr 0.9020  ties 0.0000  dependence u/v/w 0.27/0.07/0.35  flat boxes 0.0000
+   -> scarcest_factor: PASS
+meld                   best small expr 0.9470  ties 0.0000  dependence u/v/w 0.26/0.23/0.31  flat boxes 0.0000
+   -> meld: PASS
+search_effort          best small expr 0.9157  ties 0.0000  dependence u/v/w 0.17/0.28/0.35  flat boxes 0.0000
+   -> search_effort: PASS
+negative controls
+bad_disguised_ratio    best small expr 1.0000  ties 0.0000  dependence u/v/w 0.34/0.33/0.00  flat boxes 0.0000
+   -> bad_disguised_ratio: REJECTED as required: not a small expression (<0.98)
+bad_four_leaves        best small expr 1.0000  ties 0.0000  dependence u/v/w 0.38/0.11/0.25  flat boxes 0.0000
+   -> bad_four_leaves: REJECTED as required: not a small expression (<0.98)
+bad_plateau            best small expr 0.8422  ties 0.2699  dependence u/v/w 0.63/0.15/0.10  flat boxes 0.4803
+   -> bad_plateau: REJECTED as required: ties<1%, no flat region
+bad_one_attribute      best small expr 1.0000  ties 0.0000  dependence u/v/w 0.50/0.00/0.00  flat boxes 0.0000
+   -> bad_one_attribute: REJECTED as required: not a small expression (<0.98), >=2 attributes
+pairwise agreement between rules (order as listed)
+   1.00 0.80 0.71 0.20 0.68 0.71 0.79 0.36 0.54 0.19
+   0.80 1.00 0.73 0.22 0.61 0.70 0.77 0.41 0.53 0.25
+   0.71 0.73 1.00 0.35 0.52 0.82 0.63 0.25 0.65 0.20
+   0.20 0.22 0.35 1.00 0.42 0.30 0.15 0.49 0.63 0.77
+   0.68 0.61 0.52 0.42 1.00 0.43 0.70 0.38 0.64 0.38
+   0.71 0.70 0.82 0.30 0.43 1.00 0.63 0.35 0.51 0.23
+   0.79 0.77 0.63 0.15 0.70 0.63 1.00 0.49 0.43 0.23
+   0.36 0.41 0.25 0.49 0.38 0.35 0.49 1.00 0.20 0.67
+   0.54 0.53 0.65 0.63 0.64 0.51 0.43 0.20 1.00 0.43
+   0.19 0.25 0.20 0.77 0.38 0.23 0.23 0.67 0.43 1.00
+   -> pairwise agreement range 0.147..0.820: PASS
+   -> duplicate-rule control, agreement 1.000: REJECTED as required: in (0.05,0.95)
+
+134 checks, 0 failed, 270 s
+OVERALL PASS
