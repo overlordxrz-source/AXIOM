@@ -122,3 +122,5 @@ Run on the frozen DSL and the frozen held-out families. Forecasts are in the scr
 
 The check agrees: 2000/2000 ([johnson_keys.txt](counts/johnson_keys.txt)), with sorting by p₁ alone failing on 1,103/2000. Size 12 is not claimed to be the shortest, because sizes 9–11 were not searched.
 - The near miss 1/p₂ − 1/p₁ has size **8**. The output file's label "size7" is a typo, left in place. It is optimal on 1921/2000. At that rate 8 random instances would all pass about 72% of the time (0.9605⁸ = 0.725). It is now known development data and cannot serve as a blind test.
+
+**The registered run is done:** see [RUN_READING.md](RUN_READING.md).

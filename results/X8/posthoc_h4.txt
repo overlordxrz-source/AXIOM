@@ -1,0 +1,11 @@
+p1 = fiif  p2 = lfff
+19084 /20000 size 10 ('argsort', ('div', ('div', ('sub', 1, ('div', ('attr', 'lfff'), ('attr', 'fiif'))), ('attr', 'lfff')), ('attr', 'lfff'))) 
+    from [(1, 7, 'L-rel', '284/300', 67954, 8), (4, 7, 'L-rel', '282/300', 63947, 8)]
+19646 /20000 size 12 ('argsort', ('div', ('sub', ('lt', 1, ('div', ('attr', 'fiif'), ('attr', 'lfff'))), ('div', ('attr', 'lfff'), ('attr', 'fiif'))), ('attr', 'lfff'))) 
+    from [(3, 4, 'L-rel', '295/300', 141065, 8), (3, 7, 'L-rel', '295/300', 134889, 8)]
+19646 /20000 size 10 ('argsort', ('div', ('sub', ('lt', ('attr', 'lfff'), ('attr', 'fiif')), ('div', ('attr', 'lfff'), ('attr', 'fiif'))), ('attr', 'lfff'))) 
+    from [(3, 4, 'L-cooc', '295/300', 107120, 8), (3, 7, 'L-cooc', '295/300', 101285, 8)]
+20000 /20000 size 10 ('argsort', ('add', ('attr', 'fiif'), ('div', ('div', 1, ('le', ('attr', 'fiif'), ('attr', 'lfff'))), ('attr', 'lfff')))) 
+    from [(3, 4, 'L-random', '300/300', 73628, 8), (3, 7, 'L-random', '300/300', 127968, 8)]
+19767 /20000 size 12 ('argsort', ('div', ('div', ('sub', ('div', ('attr', 'fiif'), ('attr', 'lfff')), ('div', ('attr', 'lfff'), ('attr', 'fiif'))), ('attr', 'lfff')), ('attr', 'fiif'))) 
+    from [(4, 7, 'L-cooc', '296/300', 104892, 8)]
