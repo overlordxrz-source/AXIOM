@@ -2,7 +2,7 @@
 infeasible); milp(inst, tl) -> dict(obj, proven, nodes, s). Instances expose only inst['attrs'] (arrays under random
 names, shuffled order), inst['n'], inst['m'] and inst['sol_type']; inst['_c'] holds canonical arrays for scoring and
 must never be read by a solver arm. Run with /opt/homebrew/bin/python3."""
-import time, string, numpy as np
+import time, string, zlib, numpy as np
 from scipy.optimize import milp, LinearConstraint, Bounds
 from scipy.sparse import lil_matrix, csr_matrix
 INF = float('inf')
@@ -14,8 +14,11 @@ def _names(rng, k):
     return list(out)
 
 
-def _wrap(canon, rng, sol_type, n, m=1):
-    keys = list(canon); nm = _names(rng, len(keys)); order = rng.permutation(len(keys))
+def _wrap(canon, rng, sol_type, n, m=1, fam=''):
+    """Attribute names and their order are random per FAMILY (stable across its instances, seeded by the family id),
+    so a program can refer to an attribute, while names carry no meaning across families."""
+    frng = np.random.default_rng(zlib.crc32(fam.encode()))
+    keys = list(canon); nm = _names(frng, len(keys)); order = frng.permutation(len(keys))
     return dict(attrs={nm[i]: canon[keys[i]] for i in order}, n=n, m=m, sol_type=sol_type, _c=canon)
 
 
@@ -59,7 +62,7 @@ def _completions(p, sol):
 
 class T1:  # 1||sum C
     sol_type = 'perm'
-    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n)), rng, 'perm', n)
+    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n)), rng, 'perm', n, fam='T1')
     def cost(self, I, s):
         p = I['_c']['p']; return float(sum(_completions(p, s).values())) if _perm_ok(s, len(p)) else INF
     def milp(self, I, tl): return _disj(I['_c']['p'], tl)
@@ -67,7 +70,7 @@ class T1:  # 1||sum C
 
 class T2:  # 1||sum wC
     sol_type = 'perm'
-    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n), w=rng.integers(1, 30, n)), rng, 'perm', n)
+    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n), w=rng.integers(1, 30, n)), rng, 'perm', n, fam='T2')
     def cost(self, I, s):
         c = I['_c']
         if not _perm_ok(s, len(c['p'])): return INF
@@ -78,7 +81,7 @@ class T2:  # 1||sum wC
 class T3:  # 1||Lmax
     sol_type = 'perm'
     def gen(self, n, rng):
-        p = rng.integers(1, 30, n); return _wrap(dict(p=p, d=rng.integers(1, int(p.sum()) + 1, n)), rng, 'perm', n)
+        p = rng.integers(1, 30, n); return _wrap(dict(p=p, d=rng.integers(1, int(p.sum()) + 1, n)), rng, 'perm', n, fam='T3')
     def cost(self, I, s):
         c = I['_c']
         if not _perm_ok(s, len(c['p'])): return INF
@@ -89,7 +92,7 @@ class T3:  # 1||Lmax
 class T4:  # TSP whose metric is secretly a line; only the distance matrix is exposed
     sol_type = 'perm'
     def gen(self, n, rng):
-        x = rng.integers(0, 1000, n); return _wrap(dict(D=np.abs(x[:, None] - x[None, :])), rng, 'perm', n)
+        x = rng.integers(0, 1000, n); return _wrap(dict(D=np.abs(x[:, None] - x[None, :])), rng, 'perm', n, fam='T4')
     def cost(self, I, s):
         D = I['_c']['D']
         if not _perm_ok(s, len(D)): return INF
@@ -110,7 +113,7 @@ class T4:  # TSP whose metric is secretly a line; only the distance matrix is ex
 class T5:  # interval scheduling: maximum number of pairwise disjoint intervals (cost = -count)
     sol_type = 'subset'
     def gen(self, n, rng):
-        a = rng.integers(0, 100, n); return _wrap(dict(a=a, b=a + rng.integers(1, 30, n)), rng, 'subset', n)
+        a = rng.integers(0, 100, n); return _wrap(dict(a=a, b=a + rng.integers(1, 30, n)), rng, 'subset', n, fam='T5')
     def cost(self, I, s):
         c = I['_c']; S = [j for j in range(len(s)) if s[j]]
         for x in S:
@@ -128,7 +131,7 @@ class T5:  # interval scheduling: maximum number of pairwise disjoint intervals 
 
 class T6:  # P||sum C, m machines; solution = list of m job sequences
     sol_type = 'machines'
-    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n)), rng, 'machines', n, m=3)
+    def gen(self, n, rng): return _wrap(dict(p=rng.integers(1, 30, n)), rng, 'machines', n, m=3, fam='T6')
     def cost(self, I, s):
         p = I['_c']['p']
         if sorted(j for q in s for j in q) != list(range(len(p))) or len(s) != I['m']: return INF
@@ -147,7 +150,7 @@ class T6:  # P||sum C, m machines; solution = list of m job sequences
 
 class T7:  # unit-time jobs, deadlines, maximise total weight of on-time jobs (cost = -weight); subset must be schedulable
     sol_type = 'subset'
-    def gen(self, n, rng): return _wrap(dict(d=rng.integers(1, max(2, n // 2) + 1, n), w=rng.integers(1, 50, n)), rng, 'subset', n)
+    def gen(self, n, rng): return _wrap(dict(d=rng.integers(1, max(2, n // 2) + 1, n), w=rng.integers(1, 50, n)), rng, 'subset', n, fam='T7')
     def cost(self, I, s):
         c = I['_c']; S = sorted(c['d'][j] for j in range(len(s)) if s[j])
         if any(S[k] < k + 1 for k in range(len(S))): return INF
