@@ -63,3 +63,13 @@ g ∈ {2,4,8}). Beyond them:
 So a missing saddle neither forces a gain (blind PAIR) nor accompanies every gain-free case. Only the proved direction
 survives (a saddle forbids gain). Also found: **route-order coupling gives a gain on G1 at K = 3** (g = 2 and 4).
 F023's "route order gives no gain" holds only at K = 2 (corrected in the F023 reading).
+
+## Review corrections (2026-12-19; [REVIEW_F024_F027](../../research/reviews/REVIEW_F024_F027.md): established with caveats)
+- **Item 1 is withdrawn as worded, even within this packet.**
+  - Zero-gain cells without a saddle: blind PAIR at g = 4 and 8 (shortest paths, 20/22 zero-gain cells have a
+    saddle, not all); 684 Boolean cells (8,190/8,874); 34 F025 fakes; F027 G2 SUMA (M < A = N).
+  - "Every zero-gain case" was true only for the 16 main-run S cells. The commit messages of 27518a4 and 3b7dc6a
+    repeat the false wording; this note supersedes them.
+  - Established: the sandwich M ≤ A ≤ N and "saddle ⇒ no gain" (proved, standard).
+- **Item 3 is superseded by F025:** A = M is largely generic to F010's observation geometry, so "F010 is special"
+  is withdrawn. "As in the continuum theorem" (Lemma 3.2) was not checked by the review.

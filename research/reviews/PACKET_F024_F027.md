@@ -24,3 +24,6 @@
    and the per-input zero full-information loss?
 4. Selection effects: real cells were chosen as gap cells. Are the readings honest about it?
 5. Any wording that claims more than is shown, especially "accounts for every zero-gain cell".
+
+**Amendment after review (2026-12-19).** The claim "a saddle accounts for every zero-gain shortest-path cell
+(16/16)" holds only for the 16 main-run S cells and is withdrawn as general. See REVIEW_F024_F027 §4.

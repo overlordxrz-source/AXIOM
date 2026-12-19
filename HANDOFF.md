@@ -17,7 +17,9 @@
 * **[F027](results/F027/READING.md):** H-robust (my post hoc pattern) withdrawn by its blind test (1/4).
 * **F024 correction:** "a saddle explains every zero-gain case" is false beyond the computed cells (odd g, K = 3).
   Route order gives a gain at K = 3 (corrects F023).
-* **Review of F024–F027 RUNNING** (REVIEW_F024_F027.md). When it returns: commit it, apply corrections.
+* **Review of F024–F027 DONE** ([REVIEW_F024_F027](research/reviews/REVIEW_F024_F027.md)): every row replays byte for byte; key
+  cells match independent code. F024/F025/F026 established with caveats, H-robust withdrawal established. Corrections appended to
+  each reading. Established: sandwich, saddle ⇒ no gain, F010 discrete A = M 20/20, blind outcomes, counts as tabulated.
 * **HRLR:** domain chosen under the owner's delegation ([note](research/foundations/H3/HRLR_DOMAIN_CHOICE.md)):
   symmetric SAT, with the disguised-copy criterion written down. The paper count says the gate fails trivially with a
   small hand-written library. Design question: make the composition space large and expensive per try.

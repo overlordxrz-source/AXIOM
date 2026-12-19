@@ -27,3 +27,11 @@ construction:
 
 What remains true and reusable: a validated zoom procedure, a null-model method (local shuffles), the saddle
 explanation of zero-gain cases, and the exact computational tools.
+
+## Review corrections (2026-12-19; [REVIEW_F024_F027](../../research/reviews/REVIEW_F024_F027.md): withdrawal established)
+- **"A coincidence of 5 cells" misdescribes it.** Under F027's preregistered robustness criterion, H-robust already
+  held in only 2/4 of F026's own A = M cells. It was formed on a looser notion (gap rate) than the one tested.
+- The reviewer ran the two F010 K = 3 cells I left out of the shuffle selection: both fail as well (0/4 there).
+- Provenance: the shuffle selection argument is recorded in the command line in this session only, not in a file.
+  It was `[{"graph":"G2","coupling":"CAP34"},{"domain":"F010"}]`.
+- The F024 `F.stderr` "DONE." line came from an uncommitted wrapper.

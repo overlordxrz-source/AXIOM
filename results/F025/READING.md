@@ -34,3 +34,11 @@ Brier .25; 2 of 5.
    destroy only structure beyond some scale. Next, F026: shuffle losses only within blocks of nearby inputs, sweep
    the block size, and find the scale at which the gap and A = M break. This is reading (b) (differences by
    distance) combined with (c).
+
+## Review corrections (2026-12-19; [REVIEW_F024_F027](../../research/reviews/REVIEW_F024_F027.md): established with caveats)
+- **"Fully shuffled fakes usually lose the gap (a saddle appears)" is scoped.** Saddles appear in 137/240 = 57%
+  pooled: CAP 40/40, F010 K = 2 68/80, F010 K = 3 28/80, SUM **1/40**. SUM fakes lose the gap *without* a saddle
+  (29/39 have M < N), so the stated mechanism is wrong for SUM.
+- **"A = M carried by observation geometry (86%)" is scoped by K:** 48/52 at K = 3, but only 7/12 at K = 2. The
+  K = 2 evidence is thin.
+- Header date: the prereg says 2026-12-19, but it was stamped 2026-12-18 23:51 GMT.

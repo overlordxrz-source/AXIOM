@@ -32,3 +32,16 @@ Brier .259; 1 of 6. The "shared carrying scale" (W6) is **closed**.
   A = M) have gains that survive fine shuffles. The one cell that does not reach it (SUM, A > M) has a fragile gain.
   Hypothesis H-robust: *reaching the one-input bound and robustness to fine-scale scrambling go together*. It needs a
   blind test on cells not used to find it.
+
+## Review corrections (2026-12-19; [REVIEW_F024_F027](../../research/reviews/REVIEW_F024_F027.md): established with caveats)
+- **"CAP unchanged up to b = 3" is false.** At b = 2 the mean gain falls from .375 to .250 (0/20 fakes equal the
+  real cell); at b = 3 all 20/20 equal it. This is non-monotone.
+- **"Gains survive shuffles within 2 steps" holds for the gap rate only** (1.00 in all A = M cells). The gain
+  *size* is unchanged only in the two full-grid K = 2 F010 cells; F010 (4,2,8) mid loses 50%, CAP 33%, and F027's
+  K = 3 F010 cells lose the gap or 50–75%. "F010's gain is carried by coarse structure" holds for **full-grid K = 2
+  only**.
+- The table column "A = M among gapped fakes" is computed among fakes with M < N, as the prereg words it. W5 still
+  fails.
+- **W6 is closed for these 5 cells on the b grid {1,2,3,5,9} only.** b* = 9 is censored (it means > 5), and CAP's
+  b*/g equals that of F010 (5,2,8).
+- Header date: stamped 2026-12-18 23:54 GMT.
