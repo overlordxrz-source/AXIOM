@@ -34,3 +34,18 @@ The certificates used:
   pairwise separable). Cited from memory; the code checks the ratio order, not this bound.
 - TSP on a line: any tour covers the span twice.
 These certificates rest on textbook theorems, checked here at instance level only for the line bound.
+
+## Count before build: how much can relation ordering save? (2026-12-19, after addendum 2)
+L-rel and L-norel (addendum 2) differ only in the order of candidates within one size level. `engine.discover` checks candidates one at a time, so order can change the evaluation count, and the contrast is not empty by construction. Ceiling on the training families with no library ([order_ceiling_train.txt](counts/order_ceiling_train.txt), [script](../../experiments/x8/count_order_ceiling.py)). The ceiling is the evaluations spent on the final size level before the accepted program, i.e. what a perfect within-level order would remove.
+
+|family|plain-order evals|of which earlier levels|accepted program|max saving|
+|---|---|---|---|---|
+|T1|5|0|5|0|
+|T2|40|2|5|33|
+|T3|6|0|5|1|
+|T4|194|51|5|138|
+|T6|5|0|5|0|
+
+- Total: 250 evaluations, of which at most 172 (69%) can be saved, almost all on the two composed rules (T2, T4).
+- So the contrast has power only on families whose rule is a composition several nodes deep. The absolute stakes are tens to low hundreds of evaluations per family.
+- Held-out ceilings are counted at the expressibility gate, before any arm runs.
