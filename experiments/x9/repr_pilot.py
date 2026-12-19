@@ -5,13 +5,13 @@ key explains at >= 95% is a disguised copy and is reported in a separate row.
 Aggregation: 8 seeds (0-7), means over seeds unless stated. "Labels needed for 95%" never reached within 256 = tie.
  G1 (.35) PRIMARY, Johnson: phi7 beats BOTH the kernel and the expert features in mean pair accuracy at 16 AND 64 labels
  G2 (.60) same, against the kernel only
- G3 (.60) mean held-out accuracy (4 families, 16 labels) rises monotonically over k = 1, 2, 4, 7
- G4 (.75) scrambled experience is within 1 point of, or below, the random network (16 labels, mean of 4)
- G5 (.75) 7 families beat one family with 7x the data (16 labels, mean of 4)
+ G3 (.60) mean held-out accuracy (the 3 non-copies, 16 labels) rises monotonically over k = 1, 2, 4, 7
+ G4 (.75) scrambled experience is within 1 point of, or below, the random network (16 labels, mean of the 3 non-copies)
+ G5 (.75) 7 families beat one family with 7x the data (16 labels, mean of the 3 non-copies)
  G6 (.70) retrieval (best of 7 stored keys, 64 labels) is below phi7 on Johnson
  G7 (.35) phi7 beats `compiled` (all 7 stored keys as features: explicit knowledge used as a representation) on Johnson at 64
  G8 (.10) phi7 orders >= 90% of 8-item Johnson instances optimally at 64 labels
- G9 (.97) with the 14,000 acquisition labels charged in full, phi7 does not pay back within the 4 held-out families
+ G9 (.97) with the 14,000 acquisition labels charged in full, phi7 does not pay back within the 4 held-out families (copy included, generous)
  G10 (.50) marginal accounting (training families had to be learned anyway): phi7 saves >= 32 labels per family, in the
      mean, over the better of kernel and expert for reaching 95% pair accuracy (ties count 0)
 Stop: if phi7 beats neither the kernel nor the expert features on Johnson, this route shows no representation gain that a
