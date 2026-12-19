@@ -1,5 +1,38 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## Resume here · 2026-12-19 ~05:10 GMT (latest): X8 built to the gate (DSL + held-out frozen blind); Astra note reviewed
+
+* **X8 state** (all frozen and stamped, nothing run on held-out yet):
+  * [Addendum 1](research/preregistrations/X8_ADDENDUM.md): S-train/S-full specialist baselines, R-feat, L-rel vs
+    L-flat vs L-rand, blind DSL design.
+  * [Addendum 2](research/preregistrations/X8_ADDENDUM2.md) (stamped 04:49 GMT): **L-norel** (the same fragments,
+    reachable set and budgets, with the links removed; primary contrast) and **L-cooc**. Forecast p = .35 that L-rel
+    beats L-norel in ≥ 4/5 orders. H3 is a disguised copy and is excluded from held-out totals. AutoKT is prior art.
+  * DSL frozen by a blind agent ([FREEZE.md](experiments/x8/FREEZE.md), 14 primitives, no n/m leaf); engine with
+    schema rebinding ([engine.py](experiments/x8/engine.py)); plain search finds T1–T4 and T6 in ≤ 194 evaluations.
+  * Held-out families H1–H6 were written blind to the DSL by a second agent
+    ([HELDOUT_FREEZE.md](experiments/x8/HELDOUT_FREEZE.md), stamped 04:43 GMT). The in-repo rerun passes. H2–H6 MILP
+    objectives are rounded to integers (validated at n ≤ 8).
+  * Count before build ([reading](results/X8/READING.md)): on training, ordering can save at most 172 of 250
+    evaluations, almost all on the composed rules T2/T4.
+* **Astra's proof note reviewed** ([review](research/reviews/REVIEW_ASTRA_NOTE.md); materials in
+  research/external/astra_2026-12-19/):
+  * Confirmed by independent code: Prop 1 openings P = {K, K−2, …} (105/105 via the repo recursion; discrete
+    n ≤ 6, including ratio-1/3 weights after grid refinement); the two-batch reader (8/8, with a negative control);
+    the poset value and openings; Prop 2 safe batches ⇔ vertex covers (640/640); the four-price example; equal
+    weights at n=6, K=2 give openings {3, 4}.
+  * Discrete checks confirm the lower-bound half; the upper bound rests on the note's proof.
+  * The page-6 m-chain example has correct arithmetic but is weak as evidence: the small-batch table is constant,
+    and A and B are the same poset relabelled. A rewording was proposed.
+  * Open: Γ = 65/63, the limits 4/13 and 52/49, and the boundary example (replay only).
+* **Next:**
+  1. X8 expressibility gate for H1–H6 on the frozen DSL (exact and near-optimal), including a held-out ordering
+     ceiling and independent confirmation of H3's 2000/2000.
+  2. Build the arms, write the run prereg with forecasts, then run 5 orders with checkpoints.
+  3. Independently check the Astra page-4 items.
+  4. F010 manuscript: add the opening set and the two-batch reader only after an owner decision and a fresh
+     review.
+
 ## Resume here · 2026-12-19 ~05:00 GMT (latest): F028 reviewed; X8 longitudinal design stamped, nothing built
 
 * **F028 reviewed: established with caveats** ([review](research/reviews/REVIEW_F028.md)).
