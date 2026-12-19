@@ -64,7 +64,23 @@ Decay curves and bumps are the kinds whose instances resemble each other. On qua
 
 Neither forecast of a 1-point benefit came true; the registered arm has raw readings beside the description. **The description alone does improve with more kinds** (post hoc, mean of the two new-surface cells, primary / replication): +1.0 ± 0.8 / +0.6 ± 1.1 at 16,000 steps, +1.0 ± 1.1 / +1.1 ± 0.9 at 4,000, and +1.4 ± 0.7 / +1.4 ± 1.0 at fixed exposure. It stays below the best conventional arm. More kinds here also means more instances (128 against 32). On known surfaces the network with 2 kinds is slightly better (by 0.5 ± 0.5 at fixed compute), as expected when it specialises.
 
-**Against memory, only exposure was matched.** Both met the same rule and surface pairs, and memory had about 5 times as many answers. No comparison at equal compute was run, although one was asked for: the network used far more computing than memory.
+## Against memory, at equal exposure and at equal compute
+The registered run matched **exposure**: the same rule and surface pairs, with about 5 times as many answers for memory. The network wins at 16 answers in every corner (table at the top).
+
+**Equal compute was added afterwards** (post hoc, seeds 0–5, the scored questions replayed exactly, [code](../../experiments/x10/memory_compute.py), [output](memory_compute_summary.txt)). Memory was enlarged until fitting took 490 to 506 s of processor time, against about 390 s for the network alone. That gave it about 215 times the network's answers, and stored scorers that are 98% accurate. Network + raw minus large memory:
+
+|structure / surface|4 answers|16 answers|64 answers|
+|---|---|---|---|
+|familiar / familiar|+4.6 ± 1.4 (6/6)|+1.0 ± 1.0 (5/6)|**−6.1 ± 1.3** (0/6)|
+|familiar / unfamiliar|+2.1 ± 0.8 (6/6)|+1.9 ± 1.0 (6/6)|+8.3 ± 0.7 (6/6)|
+|unfamiliar / familiar|+2.0 ± 0.7 (6/6)|+1.5 ± 1.5 (5/6)|+4.9 ± 1.3 (6/6)|
+|unfamiliar / unfamiliar|−0.0 ± 0.6 (3/6)|+0.6 ± 0.7 (5/6)|+7.8 ± 0.9 (6/6)|
+
+- On problems both have met, memory is far better once there are enough answers to pick the right stored rule. With few answers the network is better.
+- Far more experience barely helps memory on anything new (within ± 1 point of the small memory). But on new surfaces the network's lead is no credit to the network: plain conventional arms lead memory by as much.
+- Forecasts: "large memory wins familiar/familiar at 16" missed (p = .60); "the network wins unfamiliar/familiar" (p = .60) and "both new-surface cells" (p = .90) hit. They were written after reading the faulty first version, so they count for little.
+- The voting rule was kept from the registered run. It assumes 10% errors, which is cautious for scorers this accurate, so a sharper vote could close the 1-point gap at 16 answers.
+- *A first version of this comparison is void:* a 32-bit solve was inaccurate and favoured the network ([note](void_float32/README.md)). It was never used in this reading.
 
 ## Complementary knowledge
 Gain from adding the network to a fusion of raw, kernel, hand-made and memory arms (16 answers):

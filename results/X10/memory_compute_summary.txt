@@ -1,0 +1,13 @@
+fit cpu s [489, 491, 499, 499, 506, 501]
+familiar|familiar|4          large memory  70.5  stored memory  70.8  network+raw  75.1  network - large +4.60 +- 1.36 (6/6)  large - stored -0.37
+familiar|familiar|16         large memory  83.2  stored memory  82.2  network+raw  84.3  network - large +1.02 +- 1.02 (5/6)  large - stored +1.00
+familiar|familiar|64         large memory  96.2  stored memory  91.3  network+raw  90.1  network - large -6.07 +- 1.30 (0/6)  large - stored +4.91
+familiar|unfamiliar|4        large memory  65.5  stored memory  65.3  network+raw  67.6  network - large +2.14 +- 0.82 (6/6)  large - stored +0.17
+familiar|unfamiliar|16       large memory  74.7  stored memory  74.5  network+raw  76.6  network - large +1.92 +- 0.97 (6/6)  large - stored +0.16
+familiar|unfamiliar|64       large memory  77.1  stored memory  77.3  network+raw  85.3  network - large +8.25 +- 0.65 (6/6)  large - stored -0.20
+unfamiliar|familiar|4        large memory  70.1  stored memory  70.1  network+raw  72.1  network - large +1.98 +- 0.73 (6/6)  large - stored +0.04
+unfamiliar|familiar|16       large memory  80.7  stored memory  80.8  network+raw  82.2  network - large +1.49 +- 1.50 (5/6)  large - stored -0.12
+unfamiliar|familiar|64       large memory  83.9  stored memory  83.0  network+raw  88.8  network - large +4.91 +- 1.26 (6/6)  large - stored +0.82
+unfamiliar|unfamiliar|4      large memory  65.3  stored memory  65.2  network+raw  65.2  network - large -0.04 +- 0.57 (3/6)  large - stored +0.08
+unfamiliar|unfamiliar|16     large memory  74.3  stored memory  74.0  network+raw  74.9  network - large +0.61 +- 0.72 (5/6)  large - stored +0.34
+unfamiliar|unfamiliar|64     large memory  76.6  stored memory  77.0  network+raw  84.4  network - large +7.77 +- 0.91 (6/6)  large - stored -0.40
