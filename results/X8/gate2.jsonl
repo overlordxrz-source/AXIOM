@@ -1,0 +1,11 @@
+{"family": "1||sum wC (Smith)", "n": 8, "milp_obj": 1163.9999999999998, "status": 0, "nodes": 526, "milp_s": 0.21, "special_obj": 1164.0, "cert": true, "special_s": 7e-05}
+{"family": "1||sum wC (Smith)", "n": 12, "milp_obj": 5575.999991999146, "status": 1, "nodes": 177573, "milp_s": 60.0, "special_obj": 5576.0, "cert": true, "special_s": 5e-05}
+{"family": "1||sum wC (Smith)", "n": 16, "milp_obj": 8265.000000000002, "status": 1, "nodes": 38495, "milp_s": 60.0, "special_obj": 8136.0, "cert": true, "special_s": 9e-05}
+{"family": "1||sum wC (Smith)", "n": 20, "milp_obj": 14030.000000000015, "status": 1, "nodes": 22768, "milp_s": 60.0, "special_obj": 13570.0, "cert": true, "special_s": 5e-05}
+{"family": "TSP, hidden line metric (MTZ)", "n": 10, "milp_obj": 1606.0, "status": 0, "nodes": 843, "milp_s": 0.36, "special_obj": 1606.0, "cert": true, "special_s": 2.2e-05}
+{"family": "TSP, hidden line metric (MTZ)", "n": 15, "milp_obj": 1613.9999999999966, "status": 0, "nodes": 39397, "milp_s": 17.16, "special_obj": 1614.0, "cert": true, "special_s": 1.2e-05}
+{"family": "TSP, hidden line metric (MTZ)", "n": 20, "milp_obj": 1875.9999999999995, "status": 1, "nodes": 97061, "milp_s": 60.0, "special_obj": 1876.0, "cert": true, "special_s": 1.2e-05}
+{"family": "TSP, hidden line metric (MTZ)", "n": 25, "milp_obj": 1873.9999999999893, "status": 1, "nodes": 63258, "milp_s": 60.01, "special_obj": 1874.0, "cert": true, "special_s": 1.5e-05}
+{"family": "bottleneck path (flow + max)", "n": 40, "milp_obj": 214.0, "status": 0, "nodes": 1, "milp_s": 0.01, "special_obj": 119.0, "cert": true, "special_s": 4e-05}
+{"family": "bottleneck path (flow + max)", "n": 80, "milp_obj": 88.0, "status": 0, "nodes": 1, "milp_s": 0.04, "special_obj": 37.0, "cert": true, "special_s": 6e-05}
+{"family": "bottleneck path (flow + max)", "n": 160, "milp_obj": 31.0, "status": 0, "nodes": 1, "milp_s": 0.2, "special_obj": 28.0, "cert": true, "special_s": 0.00022}
