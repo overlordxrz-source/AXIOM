@@ -1,0 +1,5 @@
+{"name": "gate_decay_90.json", "cmd": ["experiments/x11/gate.py", "90", "decay"], "cpu": "unknown", "python": "3.14.10", "wall": 431, "log": "decay 90 403 0.837"}
+{"name": "gate_impedance_sweep_90.json", "cmd": ["experiments/x11/gate.py", "90", "impedance_sweep"], "cpu": "unknown", "python": "3.14.10", "wall": 458, "log": "impedance_sweep 90 428 0.837"}
+{"name": "gate_leaf_outline_90.json", "cmd": ["experiments/x11/gate.py", "90", "leaf_outline"], "cpu": "unknown", "python": "3.14.10", "wall": 496, "log": "leaf_outline 90 463 0.843"}
+{"name": "gate_ringdown_90.json", "cmd": ["experiments/x11/gate.py", "90", "ringdown"], "cpu": "unknown", "python": "3.14.10", "wall": 498, "log": "ringdown 90 466 0.837"}
+{"name": "gate_epidemic_counts_90.json", "cmd": ["experiments/x11/gate.py", "90", "epidemic_counts"], "cpu": "unknown", "python": "3.14.10", "wall": 1093, "log": "epidemic_counts 90 1064 0.836"}
