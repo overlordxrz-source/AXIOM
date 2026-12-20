@@ -29,7 +29,7 @@ def collect(jobs, out):
     print('COLLECTED', n, 'of', len(jobs), flush=True)
 R = 'experiments/x12/run.py'
 @app.local_entrypoint()
-def check(): collect([(['experiments/x12/dev.py', 'train', '90', 'true', '4000', 'p12', '/out/net', '{"pw":1.0,"G":24,"m":24}', '_B'], ['net/90_true_p12_4000_B.pt'])], 'results/X12/cloud_check')
+def check(): registered(); collect([(['experiments/x12/dev.py', 'train', '90', 'true', '4000', 'p12', '/out/net', '{"pw":1.0,"G":24,"m":24}', '_B'], ['net/90_true_p12_4000_B.pt'])], 'results/X12/cloud_check')
 @app.local_entrypoint()
 def trainall(): registered(); collect([([R, 'train', str(s), m, '16000', '/out/net'], [f'json/train_{s}_{m}.json', f'net/{s}_{m}.pt']) for s in range(6) for m in MODES], 'results/X12')
 @app.local_entrypoint()

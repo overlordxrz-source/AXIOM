@@ -141,3 +141,6 @@ The other rules match. Ties between readings go to the raw one.
 One constraint slipped: two of my small scripts overlapped for under two minutes.
 
 READY AFTER FIXES
+
+---
+*Added by the author, 2026-12-20, not by the reviewer.* The same reviewer checked commit 7fb97e0 and reported M1 to M7 fixed and no error in the frozen code. Two further suggestions were applied before the stamp: the launcher's check also verifies the frozen hashes, and the scorer also refuses missing trained-kind surfaces.

@@ -24,14 +24,14 @@ def test_leak_check():
 def files(d, drop=(), **t):
     for s_ in range(6):
         for w in ('eval', 'sym'):
-            if (w, s_) not in drop: json.dump(dict(seed=s_, what=w, ninst=8, env={}, rec=[dict(group='blind', family=f'f{i}', inst=j, acc={'a|0': 1.}, match={'a': 1.}, centre={'a': 1.}) for i in range(12) for j in range(8) if (w, s_, i) not in drop]), open(d / f'{w}_{s_}.json', 'w'))
+            if (w, s_) not in drop: json.dump(dict(seed=s_, what=w, ninst=8, env={}, rec=[dict(group='blind', family=f'f{i}', inst=j, acc={'a|0': 1.}, match={'a': 1.}, centre={'a': 1.}) for i in range(12) for j in range(8) if (w, s_, i) not in drop] + [dict(group='trained', family=f't{i}', inst=j, acc={'a|0': 1.}, match={'a': 1.}, centre={'a': 1.}) for i in range(16) for j in range(2) if w == 'eval' and (w, s_, 'trained') not in drop]), open(d / f'{w}_{s_}.json', 'w'))
         for m in ('true', 'none', 'shuf', 'same', 'told', 'met', 'symtrue'): json.dump(dict(dict(seed=s_, mode=m, steps=16000, setting=S.SETTING, env={}, kinds=28 if m == 'met' else 16), **t), open(d / f'train_{s_}_{m}.json', 'w'))
 def test_complete_set_is_accepted(tmp_path): files(tmp_path); assert len(S.load(list(range(6)), tmp_path)) == 12
 @pytest.mark.parametrize('seeds', ([0, 2, 4], [0, 0, 0, 1, 1, 1], [1, 2, 3, 4, 5, 6]))
 def test_wrong_seeds_refused(tmp_path, seeds):
     files(tmp_path)
     with pytest.raises(AssertionError): S.load(seeds, tmp_path)
-@pytest.mark.parametrize('drop', ([('sym', 3)], [('eval', 2)], [('eval', 2, 5)], [('sym', 0, 11)]))
+@pytest.mark.parametrize('drop', ([('sym', 3)], [('eval', 2)], [('eval', 2, 5)], [('eval', 4, 'trained')], [('sym', 0, 11)]))
 def test_missing_data_refused(tmp_path, drop):
     files(tmp_path, drop)
     with pytest.raises((AssertionError, FileNotFoundError)): S.load(list(range(6)), tmp_path)

@@ -31,7 +31,7 @@ def load(S, OUT, smoke=False):
             f = json.load(open(f'{OUT}/{what}_{s}.json')); r = f['rec']; assert (f['seed'], f['what']) == (s, what); cnt = {}
             for e in r: cnt[e['group'], e['family'], e['inst']] = cnt.get((e['group'], e['family'], e['inst']), 0) + 1; v = [*e['acc'].values(), *e['match'].values(), *e['centre'].values()]; assert np.isfinite(v).all(), (what, s, e['family'])
             assert set(cnt.values()) == {1}, 'repeated surface'; fam = {k for g, k, _ in cnt if g == 'blind'}; out[what, s] = r
-            if not smoke: assert f['env'] == {} and f['ninst'] == NINST and len(fam) == NFAM and sum(g == 'blind' for g, _, _ in cnt) == NFAM * NINST, (what, s, 'families or instances')
+            if not smoke: assert f['env'] == {} and f['ninst'] == NINST and len(fam) == NFAM and sum(g == 'blind' for g, _, _ in cnt) == NFAM * NINST and len(cnt) == NFAM * NINST + 32 * (what == 'eval'), (what, s, 'families or instances')
             assert fam == {e['family'] for e in out['eval', S[0]] if e['group'] == 'blind'}, 'families differ'; assert [sorted(e['acc']) for e in r] == [sorted(r[0]['acc'])] * len(r), 'arms differ'
     for s in S if not smoke else ():
         for m in ('true', 'none', 'shuf', 'same', 'told', 'met', 'symtrue'): t = json.load(open(f'{OUT}/train_{s}_{m}.json')); assert (t['seed'], t['mode'], t['steps'], t['setting'], t['env'], t['kinds']) == (s, m, STEPS, SETTING, {}, 16 + NFAM * (m == 'met')), (s, m, 'not the registered training')
