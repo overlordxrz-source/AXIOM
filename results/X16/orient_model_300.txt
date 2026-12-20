@@ -1,0 +1,81 @@
+matching level (and % of pairs oriented alike) if everything but the orientation were perfect; pools of n unlabelled true attributes
+
+bend 0.0, n 64
+  practised  habit  99.8 ( 99%) informed  99.8 ( 99%) paired  98.7 ( 94%)
+  new0       habit  78.3 ( 42%) informed  97.0 ( 91%) paired  88.5 ( 68%)
+  new1       habit  66.8 ( 34%) informed  90.3 ( 83%) paired  78.6 ( 62%)
+  new2       habit  86.7 ( 63%) informed  98.0 ( 94%) paired  89.5 ( 69%)
+  new3       habit  73.7 ( 37%) informed  94.8 ( 89%) paired  85.4 ( 69%)
+  new4       habit  86.3 ( 59%) informed  85.3 ( 56%) paired  86.0 ( 58%)
+  new5       habit  84.7 ( 49%) informed  90.5 ( 68%) paired  88.0 ( 60%)
+  mean of new0-5 habit  79.4 ( 47%) informed  92.6 ( 80%) paired  86.0 ( 64%)
+
+bend 0.0, n 1024
+  practised  habit 100.0 (100%) informed 100.0 (100%) paired 100.0 (100%)
+  new0       habit 100.0 (100%) informed 100.0 (100%) paired 100.0 (100%)
+  new1       habit  92.6 ( 87%) informed 100.0 (100%) paired  99.4 ( 99%)
+  new2       habit 100.0 (100%) informed 100.0 (100%) paired  99.9 (100%)
+  new3       habit 100.0 (100%) informed 100.0 (100%) paired  99.8 (100%)
+  new4       habit  99.4 ( 98%) informed  99.6 ( 99%) paired  99.6 ( 99%)
+  new5       habit  84.9 ( 49%) informed  99.9 (100%) paired  99.2 ( 97%)
+  mean of new0-5 habit  96.2 ( 89%) informed  99.9 (100%) paired  99.7 ( 99%)
+
+bend 0.2, n 64
+  practised  habit  99.8 ( 99%) informed  99.8 ( 99%) paired  91.1 ( 67%)
+  new0       habit  74.3 ( 30%) informed  90.2 ( 71%) paired  69.5 ( 20%)
+  new1       habit  73.9 ( 39%) informed  86.9 ( 74%) paired  73.0 ( 51%)
+  new2       habit  74.5 ( 34%) informed  96.2 ( 88%) paired  76.9 ( 36%)
+  new3       habit  74.8 ( 37%) informed  85.6 ( 64%) paired  71.4 ( 35%)
+  new4       habit  75.1 ( 34%) informed  83.3 ( 50%) paired  82.0 ( 46%)
+  new5       habit  96.2 ( 87%) informed  89.0 ( 63%) paired  87.4 ( 58%)
+  mean of new0-5 habit  78.1 ( 44%) informed  88.5 ( 68%) paired  76.7 ( 41%)
+
+bend 0.2, n 1024
+  practised  habit 100.0 (100%) informed 100.0 (100%) paired  94.6 ( 79%)
+  new0       habit  83.1 ( 52%) informed 100.0 (100%) paired  73.5 ( 30%)
+  new1       habit  83.1 ( 55%) informed 100.0 (100%) paired  74.7 ( 52%)
+  new2       habit  90.3 ( 74%) informed 100.0 (100%) paired  78.9 ( 41%)
+  new3       habit  94.8 ( 81%) informed 100.0 (100%) paired  76.5 ( 45%)
+  new4       habit  78.9 ( 46%) informed  82.9 ( 49%) paired  85.1 ( 55%)
+  new5       habit  96.8 ( 89%) informed  99.5 ( 98%) paired  88.1 ( 60%)
+  mean of new0-5 habit  87.8 ( 66%) informed  97.1 ( 91%) paired  79.5 ( 47%)
+
+bend 0.4, n 64
+  practised  habit  99.8 ( 99%) informed  99.8 ( 99%) paired  77.8 ( 39%)
+  new0       habit  65.8 ( 13%) informed  84.5 ( 55%) paired  61.5 (  9%)
+  new1       habit  72.7 ( 31%) informed  83.5 ( 64%) paired  63.1 ( 30%)
+  new2       habit  65.9 ( 13%) informed  92.5 ( 75%) paired  64.6 ( 14%)
+  new3       habit  64.5 ( 12%) informed  80.0 ( 46%) paired  62.8 ( 18%)
+  new4       habit  75.7 ( 40%) informed  83.4 ( 51%) paired  74.5 ( 32%)
+  new5       habit  98.5 ( 95%) informed  89.1 ( 63%) paired  82.6 ( 47%)
+  mean of new0-5 habit  73.9 ( 34%) informed  85.5 ( 59%) paired  68.2 ( 25%)
+
+bend 0.4, n 1024
+  practised  habit 100.0 (100%) informed 100.0 (100%) paired  81.7 ( 50%)
+  new0       habit  74.2 ( 27%) informed 100.0 (100%) paired  63.0 ( 11%)
+  new1       habit  76.3 ( 41%) informed 100.0 (100%) paired  64.1 ( 31%)
+  new2       habit  74.4 ( 31%) informed 100.0 (100%) paired  65.6 ( 17%)
+  new3       habit  66.2 ( 15%) informed  99.9 (100%) paired  64.7 ( 18%)
+  new4       habit  75.3 ( 41%) informed  83.6 ( 51%) paired  75.8 ( 36%)
+  new5       habit 100.0 (100%) informed  97.6 ( 92%) paired  82.1 ( 47%)
+  mean of new0-5 habit  77.7 ( 42%) informed  96.9 ( 90%) paired  69.2 ( 27%)
+
+Does the habit model, with no fitted number, say how well the network does on the 60 fresh populations? Level = 50 + (level on the practised population - 50) x (model share)
+  bend 0.0 fit  habit     R2 +0.34  correlation +0.74  mean predicted 68.7 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation -0.19 (coverage +0.59) | all, coverage +0.94
+  bend 0.0 fit  informed  R2 -1.31  correlation +0.49  mean predicted 75.2 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.21 (coverage +0.59) | all, coverage +0.94
+  bend 0.0 fit  paired    R2 -0.47  correlation +0.59  mean predicted 73.0 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.42 (coverage +0.59) | all, coverage +0.94
+  bend 0.0 test habit     R2 +0.28  correlation +0.67  mean predicted 68.9 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.13 (coverage +0.71) | all, coverage +0.90
+  bend 0.0 test informed  R2 -1.57  correlation +0.49  mean predicted 76.7 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.35 (coverage +0.71) | all, coverage +0.90
+  bend 0.0 test paired    R2 -0.72  correlation +0.59  mean predicted 74.9 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.52 (coverage +0.71) | all, coverage +0.90
+  bend 0.2 fit  habit     R2 +0.17  correlation +0.82  mean predicted 66.7 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.17 (coverage +0.59) | all, coverage +0.94
+  bend 0.2 fit  informed  R2 -0.20  correlation +0.63  mean predicted 72.3 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.13 (coverage +0.59) | all, coverage +0.94
+  bend 0.2 fit  paired    R2 +0.33  correlation +0.71  mean predicted 68.4 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.45 (coverage +0.59) | all, coverage +0.94
+  bend 0.2 test habit     R2 +0.54  correlation +0.86  mean predicted 67.4 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.51 (coverage +0.71) | all, coverage +0.90
+  bend 0.2 test informed  R2 -0.33  correlation +0.63  mean predicted 73.8 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.18 (coverage +0.71) | all, coverage +0.90
+  bend 0.2 test paired    R2 +0.42  correlation +0.69  mean predicted 69.7 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.51 (coverage +0.71) | all, coverage +0.90
+  bend 0.4 fit  habit     R2 +0.19  correlation +0.79  mean predicted 65.9 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.19 (coverage +0.59) | all, coverage +0.94
+  bend 0.4 fit  informed  R2 +0.26  correlation +0.70  mean predicted 70.5 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.05 (coverage +0.59) | all, coverage +0.94
+  bend 0.4 fit  paired    R2 +0.14  correlation +0.70  mean predicted 65.9 actual 68.5 | only the 15 populations not pulled toward the practised one: correlation +0.58 (coverage +0.59) | all, coverage +0.94
+  bend 0.4 test habit     R2 +0.28  correlation +0.82  mean predicted 65.9 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.31 (coverage +0.71) | all, coverage +0.90
+  bend 0.4 test informed  R2 +0.21  correlation +0.69  mean predicted 71.7 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.26 (coverage +0.71) | all, coverage +0.90
+  bend 0.4 test paired    R2 +0.17  correlation +0.62  mean predicted 67.2 actual 68.9 | only the 15 populations not pulled toward the practised one: correlation +0.71 (coverage +0.71) | all, coverage +0.90
