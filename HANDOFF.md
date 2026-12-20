@@ -1,14 +1,17 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~04:50 GMT (latest): X11 closed flat; X12 registered and training; X13 planned
+## Resume here · 2026-12-20 ~07:20 GMT (latest): X11, X12 closed; X14 being piloted; X13 and Before the Ding separate
 
-* **X11: FLAT, reviewed, verdict stands.** [Reading, corrected](results/X11/READING.md) · [review](research/reviews/REVIEW_X11.md).
-  The endless arm is not covered by the verdict. Robustness runs (`results/X11/long/`, 10 runs) were paused by me after the owner reported a stuck key while playing; resume when the owner is done. They cannot change the verdict.
-* **X12: registered** (stamp 04:00:53 GMT). [Protocol](research/preregistrations/X12.md). The Modal check passed; 42 trainings launched 23:19 EST.
-  Next: all 42 networks present, bill read, `cloud.py::evalall`, commit raw, then `python3 experiments/x12/score.py 0 1 2 3 4 5`. **Do not change X12.**
-* **X13, future, not registered:** [continuous variety against a fixed pool, and its interaction with correspondences](research/preregistrations/X13_DRAFT.md).
-  Nothing is built. First step is a cheap gate on spent families.
-* **Answer geometry (ChatGPT): reviewed** as a parallel direction, [record](research/external/answer_geometry_2026-12-19/PROVENANCE.md). "Before the Ding" is open: needs a task with real jumps, such as modular addition.
+* **X11: FLAT, reviewed, closed.** [Reading](results/X11/READING.md). The 10 robustness runs (32,000 steps) were stopped to free memory at the owner's request and have no output. They cannot change the verdict; rerun when the Mac is free:
+  `X11_OUT=results/X11/long python3 experiments/x11/run.py SEED JOB 32000`, seeds 0 and 1, jobs 0:k12 1:k12 2:k12 3:k12 met.
+* **X12: conclusion 1 SUPPORTED, conclusion 2 NOT SHOWN, reviewed, closed.** [Reading](results/X12/READING.md) · [review](research/reviews/REVIEW_X12.md).
+  Scope: translation into a known frame, items from the practised population. For clearly different populations the gain mostly vanishes (found after scoring; own check agrees). Networks in `results/X12/net/` (outside git, hashes in `NETWORKS.sha256`).
+* **X14: draft, not registered.** [Protocol draft](research/preregistrations/X14.md) · [identifiability](research/foundations/X14_IDENTIFIABILITY.md) · [notes and predictions](research/preregistrations/X14_NOTES.md).
+  No reference surface anywhere; exact counterfactual middle link; three separate scores. **Do not read `experiments/x14/blind/`** (new families, being written by a separate agent; ask it only for hashes).
+  Left: pilots, design review, forecasts, stamp. Then trainings on Modal (approved by the owner: cap $5, free credit only, after registration), evaluation on the Mac.
+* **X13, future, not registered:** [continuous variety against a fixed pool](research/preregistrations/X13_DRAFT.md), stamped before any X12 score. Unchanged.
+* **Before the Ding, separate, open:** needs a task with real jumps, such as modular addition. [Record](research/external/answer_geometry_2026-12-19/PROVENANCE.md).
+* Natural next after X14: practice on *varied item populations*, the main limit of X12.
 * F010 manuscript additions wait for the owner's decision.
 
 ## Resume here · 2026-12-20 ~02:40 GMT (superseded): X11 running unscored; X12 drafted, not registered
