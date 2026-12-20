@@ -1,6 +1,16 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~06:45 GMT (latest): X11, X12 closed; X14 being piloted; X13 and Before the Ding separate
+## Resume here · 2026-12-20 ~11:00 GMT (latest): X14 closed, all three questions SUPPORTED with narrowed scope; roadmap reassessed
+
+* **X14: reviewed, corrected, closed, stamped.** [Reading](results/X14/READING.md) · [review](research/reviews/REVIEW_X14.md) · [my check](results/X14/review_check.txt) · [deviations](results/X14/DEVIATIONS.md).
+  Matching between two unfamiliar surfaces +13.1; rule transfer +7.1 (mostly rules near practised ones; the registration's 90% limit was 95% in the code); composition along familiar, fixed surfaces follows the middle link. Changed populations: not shown.
+  60 networks in `results/X14/net/` (outside git, hashes in `NETWORKS.sha256`). X14's blind families are spent. Do not extend X14.
+* **[Roadmap](ROADMAP.md) reassessed.** Order: X16 boundary map, X17 does discovery get cheaper, X15 scaling, X13 variety; Before the Ding beside them.
+* **Next: X16 gate 0** ([draft](research/preregistrations/X16_DRAFT.md)), free, on the Mac with the saved networks; then its identifiability note. Nothing built yet.
+* Modal: about $1.70 of this month's free credit left at 05:25 EST. X14's approval is used up; any further cloud run needs the owner's yes.
+* Still open: X11's 10 robustness runs (command below); F010 manuscript additions (owner's decision).
+
+## Resume here · 2026-12-20 ~06:45 GMT (superseded): X11, X12 closed; X14 being piloted; X13 and Before the Ding separate
 
 * **X11: FLAT, reviewed, closed.** [Reading](results/X11/READING.md). The 10 robustness runs (32,000 steps) were stopped to free memory at the owner's request and have no output. They cannot change the verdict; rerun when the Mac is free:
   `X11_OUT=results/X11/long python3 experiments/x11/run.py SEED JOB 32000`, seeds 0 and 1, jobs 0:k12 1:k12 2:k12 3:k12 met.

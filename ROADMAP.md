@@ -1,4 +1,47 @@
 # Roadmap
+*Reassessed 2026-12-20 after X14. The version of 2026-12-14 is kept below.*
+
+## The two questions everything serves
+1. **Vagalinski Conjecture (H1-F):** do structurally different problems share discoverable invariants that determine optimal reasoning?
+2. **HRLR:** can a system gather connected knowledge across domains so that each further discovery gets cheaper?
+
+**Where they stand: neither has been shown.** X10 to X14 all use *one* problem type (three hidden attributes and a ranking rule) seen through different surfaces. They bear on one ingredient: seeing the same thing through different representations.
+
+## What the evidence says
+|finding|source|status|
+|---|---|---|
+|More *kinds* of surface, with practice on answers only, does not help on unfamiliar surfaces|X10, X11|no gain of 1 point or more, reviewed|
+|Practice with *correspondences* does help there|X12, X14|matching +13 points, reviewed; plain distance only|
+|No shared external reference surface is needed|X14|within about one point, reviewed|
+|Relations compose over three steps, and follow a change of the middle link alone|X14|shown for *familiar, fixed* surfaces, reviewed; expected, and a fitted chain does it too|
+|Rules transfer between unfamiliar surfaces|X14|+7 points, mostly for rules near practised ones; +3 for clearly different rules (exploratory)|
+|The gain on items from *other populations*|X12, X14 side tests|not shown; conventional methods fall too|
+|Relations over ever-new instances|X14 pilots|49% to 73% with four times the steps; one seed, missed its bar|
+|Stored fragments make later search cheaper|X8|not supported, reviewed|
+|Experience pays back its cost|X9 pilots|no|
+
+**Reading.** Of the three things that can change (representation, population, structure), transfer is established for **representation** only. It is weak or unknown for the other two. And nothing yet tests progress that accumulates.
+
+## Order of work
+|#|work|why here|first gate|
+|---|---|---|---|
+|1|**X16, the boundary map** ([draft](research/preregistrations/X16_DRAFT.md)): vary representation, population and structure one at a time and together|It turns the main weakness of X12 and X14 into the question, and says what later experiments may assume|free: the saved X14 networks on the Mac|
+|2|**X17, does discovery get cheaper?** (idea only): domains arrive one after another; measure examples, steps and search needed for the *k*-th one, against a fresh start and against equal practice without variety|The direct test of the second north star. X8 and X9 were early forms, both unfavourable. It needs X16 to know along which axis knowledge carries over|prior art and a dimension count, no compute|
+|3|**X15, scaling** ([plan](research/preregistrations/X15_DRAFT.md))|A promising lead from one seed. If relations can be learned over new instances, composition across *unfamiliar* surfaces becomes testable|one doubling, 4 seeds; stop below +2 points|
+|4|**X13, endless variety against a fixed pool** ([plan](research/preregistrations/X13_DRAFT.md))|X11 found little from variety alone. Its remaining interest is the interaction with correspondence practice, and X16 may show that populations, not surfaces, are the variety that is missing|its own 18-training gate|
+|side|**Before the Ding**: can hidden measures predict a jump in learning before it happens?|Separate question, small and cheap, needs none of the above|about 40 modular-addition runs: fit on 20, test on 20; stop if the hidden measures add less than 0.05 explained variance or the interval includes 0|
+
+**Why X16 first.** Every later experiment assumes something about what transfers. X14 showed that the assumption holds for one axis, under one population. Scaling (X15) or variety (X13) along an axis that does not carry over would buy precision about the wrong thing.
+
+**What would change the order.** If X16's first paid gate fails (practice on the test population itself does not help), populations are dropped as a training question and X17 moves up with one fixed population.
+
+**What only a different problem type can show.** The conjecture is about *structurally different* problems. X16's structure axis therefore ends with a second problem type. Until that runs, no result here counts for or against the conjecture.
+
+Standing rules: negative results are read by [charter 5a](RESEARCH_CHARTER.md). Cloud runs need the owner's approval each time.
+
+---
+
+## Superseded: roadmap of 2026-12-14
 
 | stage | content | status (2026-12-14) |
 |---|---|---|
