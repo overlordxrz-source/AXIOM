@@ -1,6 +1,17 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~02:40 GMT (latest): X11 running unscored; X12 drafted, not registered
+## Resume here · 2026-12-20 ~04:50 GMT (latest): X11 closed flat; X12 registered and training; X13 planned
+
+* **X11: FLAT, reviewed, verdict stands.** [Reading, corrected](results/X11/READING.md) · [review](research/reviews/REVIEW_X11.md).
+  The endless arm is not covered by the verdict. Robustness runs (`results/X11/long/`, 10 runs) are paused at the owner's request while the Mac is in use; they cannot change the verdict.
+* **X12: registered** (stamp 04:00:53 GMT). [Protocol](research/preregistrations/X12.md). The Modal check passed; 42 trainings launched 23:19 EST.
+  Next: all 42 networks present, bill read, `cloud.py::evalall`, commit raw, then `python3 experiments/x12/score.py 0 1 2 3 4 5`. **Do not change X12.**
+* **X13, future, not registered:** [continuous variety against a fixed pool, and its interaction with correspondences](research/preregistrations/X13_DRAFT.md).
+  Nothing is built. First step is a cheap gate on spent families.
+* **Answer geometry (ChatGPT): reviewed** as a parallel direction, [record](research/external/answer_geometry_2026-12-19/PROVENANCE.md). "Before the Ding" is open: needs a task with real jumps, such as modular addition.
+* F010 manuscript additions wait for the owner's decision.
+
+## Resume here · 2026-12-20 ~02:40 GMT (superseded): X11 running unscored; X12 drafted, not registered
 
 * **X11, number of training kinds (registered, stamped 23:32:47 GMT 2026-12-19): running, nothing scored.**
   [Protocol](research/preregistrations/X11.md) · [addendum 1](research/preregistrations/X11_ADDENDUM_1.md).

@@ -44,7 +44,7 @@ Brier score 0.117.
 
 ## What follows
 **The stopping rule applies:** no further registered test that only adds kinds in this range. This constrains 1 to 12 kinds, for these five hidden kinds, this network, these problems and 8,000 steps. **It does not rule out larger-scale diversity.**
-The stamped protocol counts the endless arm among what a flat result constrains. The data do not support that, so this reading does not claim it. Endless variety needs its own registered test, with its own contrast.
+The stamped protocol counts the endless arm among what a flat result constrains. The data do not support that, so this reading does not claim it. Endless variety needs its own registered test, with its own contrast. A [plan](../../research/preregistrations/X13_DRAFT.md) is recorded, not registered.
 
 ## Deviations and limits
 - The stamped scorer lacked the "uninformative" line; the written rule was applied through addendum 1. Both give the same verdict here.
