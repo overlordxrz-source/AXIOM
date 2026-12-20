@@ -3,7 +3,7 @@
 ## Resume here · 2026-12-20 ~04:50 GMT (latest): X11 closed flat; X12 registered and training; X13 planned
 
 * **X11: FLAT, reviewed, verdict stands.** [Reading, corrected](results/X11/READING.md) · [review](research/reviews/REVIEW_X11.md).
-  The endless arm is not covered by the verdict. Robustness runs (`results/X11/long/`, 10 runs) are paused at the owner's request while the Mac is in use; they cannot change the verdict.
+  The endless arm is not covered by the verdict. Robustness runs (`results/X11/long/`, 10 runs) were paused by me after the owner reported a stuck key while playing; resume when the owner is done. They cannot change the verdict.
 * **X12: registered** (stamp 04:00:53 GMT). [Protocol](research/preregistrations/X12.md). The Modal check passed; 42 trainings launched 23:19 EST.
   Next: all 42 networks present, bill read, `cloud.py::evalall`, commit raw, then `python3 experiments/x12/score.py 0 1 2 3 4 5`. **Do not change X12.**
 * **X13, future, not registered:** [continuous variety against a fixed pool, and its interaction with correspondences](research/preregistrations/X13_DRAFT.md).

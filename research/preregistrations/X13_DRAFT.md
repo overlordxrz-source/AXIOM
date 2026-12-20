@@ -56,7 +56,7 @@ All three are judged on **fresh families** written for this test.
 
 ## Fresh families
 - **24 families**, written **after** the generator and training code are frozen, by at least two separate authors who see neither the generator, the earlier families nor their names. All families of X10 and X12 are spent and may not be used.
-- Where possible, one author is outside this project, or some families come from published instrument physics or real recordings. A generator and families written by the same kind of model may share habits; that limit is stated with any result.
+- Where possible, and only with the owner's approval, one author is outside this project, or some families come from published instrument physics or real recordings. A generator and families written by the same kind of model may share habits; that limit is stated with any result.
 - Why 24: in X11 the five kinds, not the seeds, limited the conclusion. With X11's spread between kinds (0.67 points), 5 kinds give an interval of about ±0.84 and 24 give about ±0.28.
 - Each family's closeness to the generator is measured by a frozen rule before scoring. **A positive claim must also hold on the half of the families farthest from the generator.** X11's endless gain came 72% from two kinds.
 
