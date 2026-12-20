@@ -1,0 +1,32 @@
+Toy check of I-2 (theory note research/ideas/I2_I3_THEORY.md). Answers have 3 components with 10 values each; scores are % of instances fully right.
+
+3 sources, equal competence .6: all-fail instances 47.9% of 40000
+  oracle selection of one source (per instance)                      all-fail   0.0   overall  52.1
+  random recombination (each component from a random source)         all-fail   8.5   overall  21.6
+  componentwise plurality (target-free)                              all-fail  14.6   overall  39.3
+  vote weighted by Dawid-Skene competence (target-free)              all-fail  15.6   overall  39.0
+  vote weighted by the true competence (needs labels or transfer)    all-fail  15.0   overall  39.3
+  Dawid-Skene estimate of competence (rows: sources): [[0.59, 0.6, 0.61], [0.6, 0.61, 0.6], [0.6, 0.6, 0.6]]
+
+3 sources, each good on one component (.9) and poor elsewhere (.35): all-fail instances 70.5% of 40000
+  oracle selection of one source (per instance)                      all-fail   0.0   overall  29.5
+  random recombination (each component from a random source)         all-fail   9.0   overall  14.8
+  componentwise plurality (target-free)                              all-fail  15.6   overall  28.9
+  vote weighted by Dawid-Skene competence (target-free)              all-fail  69.9   overall  73.0
+  vote weighted by the true competence (needs labels or transfer)    all-fail  69.9   overall  73.0
+  Dawid-Skene estimate of competence (rows: sources): [[0.89, 0.35, 0.36], [0.35, 0.88, 0.36], [0.35, 0.36, 0.87]]
+
+2 sources, each good on one component (.9), poor elsewhere (.35): all-fail instances 79.1% of 40000
+  oracle selection of one source (per instance)                      all-fail   0.0   overall  20.9
+  random recombination (each component from a random source)         all-fail   6.7   overall  13.6
+  componentwise plurality (target-free)                              all-fail   6.8   overall  13.8
+  vote weighted by Dawid-Skene competence (target-free)              all-fail   6.7   overall  13.8
+  vote weighted by the true competence (needs labels or transfer)    all-fail  20.1   overall  28.2
+  Dawid-Skene estimate of competence (rows: sources): [[0.55, 0.55, 0.35], [0.55, 0.55, 0.35]]
+
+Distributions over 8 labels, 3 sources. Truth gets weight a from every source; source i puts its top weight on decoy i; rest spread at random.
+  a = 0.30: 20000 instances where no source puts the truth first; plurality of first choices 0.0; equivariant combiner of first choices (upper bound 1/u) 20.0; sum rule 100.0; product rule 100.0
+  a = 0.25: 20000 instances where no source puts the truth first; plurality of first choices 0.0; equivariant combiner of first choices (upper bound 1/u) 20.0; sum rule 98.9; product rule 99.5
+  a = 0.20: 20000 instances where no source puts the truth first; plurality of first choices 0.0; equivariant combiner of first choices (upper bound 1/u) 19.8; sum rule 67.0; product rule 84.4
+
+Controls: oracle selection and plurality must score 0 on all-fail (by definition); random recombination is the chance level of recombining; the 2-source rows are the predicted failure (two views do not identify competence).
