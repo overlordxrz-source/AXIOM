@@ -1,0 +1,12 @@
+robot_arm      rank min 6 max 6 | r99.9 min 6 max 6
+xray_disc      rank min 24 max 24 | r99.9 min 20 max 22
+polarimeter    rank min 21 max 22 | r99.9 min 8 max 8
+flight_times   rank min 13 max 13 | r99.9 min 4 max 5
+tax_benefit    rank min 24 max 24 | r99.9 min 17 max 19
+magnet_memory  rank min 24 max 24 | r99.9 min 18 max 20
+retention      rank min 24 max 24 | r99.9 min 12 max 14
+fault_tree     rank min 24 max 24 | r99.9 min 19 max 22
+quote_board    rank min 24 max 24 | r99.9 min 5 max 7
+call_centre    rank min 24 max 24 | r99.9 min 8 max 10
+buried_magnet  rank min 24 max 24 | r99.9 min 17 max 21
+sun_panels     rank min 24 max 24 | r99.9 min 9 max 12
