@@ -89,6 +89,23 @@ Total cost of solving p by route r, with route-discovery cost amortised over N i
 * Committed results in `results/` are evidence and are never overwritten; reruns go to `scratch/`.
 * Retracted claims are marked WITHDRAWN where they were made, with the reason.
 
+### 5a. How a negative result is read (owner's standing principle, added 2026-12-20)
+
+Whenever an experiment produces a negative result, its reading distinguishes, wherever possible, between:
+
+| kind | what would show it |
+|---|---|
+| **Implementation failure** | a positive control of the same size that also fails; a bug; a test that does not run what it says |
+| **Architectural limitation** | the system cannot even represent the solution: hand-set or directly fitted weights fail too |
+| **Learning or optimisation limitation** | a solution exists in the same system (shown by construction or stronger supervision), but training does not find it |
+| **Insufficient compute or training** | performance still rises with steps, data or size at the point where the run ended |
+| **Fundamental mathematical impossibility** | a proof under stated assumptions. A failed experiment never shows this |
+
+* The reading states **explicitly which of these remain unresolved**. "Not tested" is a valid entry.
+* Unsuccessful experiments are preserved. Disproven claims are withdrawn.
+* A broader hypothesis is not dropped because one instance of it failed, and it is not kept alive by relabelling that failure either: the failed version stays failed.
+* This complements X9's separation of representable, reachable within budget, and learned.
+
 ## 6. Scope of this charter version
 
 AXIOM-001 (foundations) and AXIOM-002 (synthetic universe, first two families) are in scope. No neural model is
