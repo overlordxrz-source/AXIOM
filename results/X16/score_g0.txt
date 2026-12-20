@@ -1,0 +1,207 @@
+## 1. POPULATION. matching level: practised population -> changed one (all four parts changed)
+  trained kinds true        91.0 ->  74.9   loss +16.2 ± 1.0
+  trained kinds none        67.8 ->  66.8   loss +1.0 ± 1.0
+  trained kinds same        52.8 ->  53.4   loss -0.6 ± 1.5
+  trained kinds met         89.8 ->  75.0   loss +14.8 ± 1.0
+  trained kinds ref         91.4 ->  75.9   loss +15.5 ± 1.4
+  trained kinds untrained   52.2 ->  52.5   loss -0.3 ± 1.6
+  trained kinds gw          67.6 ->  58.5   loss +9.1 ± 3.1
+  trained kinds isomap      65.5 ->  58.7   loss +6.8 ± 2.0
+  trained kinds pca         63.6 ->  57.3   loss +6.3 ± 2.4
+  unfamiliar    true        78.9 ->  66.8   loss +12.1 ± 2.0
+  unfamiliar    none        65.6 ->  64.6   loss +1.0 ± 1.5
+  unfamiliar    same        52.8 ->  52.8   loss -0.1 ± 0.6
+  unfamiliar    met         85.2 ->  71.9   loss +13.3 ± 1.8
+  unfamiliar    ref         79.4 ->  67.9   loss +11.6 ± 1.8
+  unfamiliar    untrained   52.7 ->  52.5   loss +0.2 ± 1.2
+  unfamiliar    gw          67.3 ->  57.6   loss +9.7 ± 4.2
+  unfamiliar    isomap      64.9 ->  57.6   loss +7.3 ± 3.4
+  unfamiliar    pca         62.9 ->  56.3   loss +6.7 ± 2.3
+  partners shuffled (50 expected): {'true': 50.0, 'none': 50.1, 'met': 50.1}
+  where the loss comes from (Shapley shares of statistics, context pool, items asked, candidate list; they sum to the loss)
+  old true   statistics +6.3 ± 1.2 | context +7.3 ± 0.9 | items +1.4 ± 0.2 | list +1.1 ± 0.2 | share of pool (statistics + context) 0.84, items 0.09, list 0.07
+  old none   statistics +1.0 ± 1.3 | context +0.3 ± 0.1 | items +0.4 ± 0.8 | list -0.7 ± 0.1 | share of pool (statistics + context) 1.31, items 0.41, list -0.72
+  old met    statistics +5.3 ± 1.5 | context +6.9 ± 1.0 | items +1.6 ± 0.5 | list +1.0 ± 0.5 | share of pool (statistics + context) 0.82, items 0.11, list 0.07
+  old ref    statistics +6.1 ± 1.2 | context +7.0 ± 1.3 | items +1.3 ± 0.4 | list +1.1 ± 0.2 | share of pool (statistics + context) 0.84, items 0.09, list 0.07
+  new true   statistics +4.8 ± 0.8 | context +5.3 ± 0.9 | items +1.1 ± 0.9 | list +0.8 ± 0.3 | share of pool (statistics + context) 0.84, items 0.09, list 0.07
+  new none   statistics +0.8 ± 0.4 | context +0.2 ± 0.3 | items +1.0 ± 1.2 | list -1.0 ± 0.4 | share of pool (statistics + context) 0.99, items 1.02, list -1.01
+  new met    statistics +4.7 ± 1.1 | context +5.9 ± 1.5 | items +1.4 ± 1.0 | list +1.3 ± 0.4 | share of pool (statistics + context) 0.80, items 0.10, list 0.10
+  new ref    statistics +5.0 ± 0.9 | context +4.8 ± 0.7 | items +1.0 ± 0.9 | list +0.8 ± 0.3 | share of pool (statistics + context) 0.85, items 0.08, list 0.07
+  wrong orientation? level on the second half of the items: natural orientation / the best of 48 chosen on the first half
+  old true  practised 91.1 / 91.9   changed 75.0 / 83.6   loss +16.1 ± 0.9 -> +8.3 ± 0.8   pairs turned (better by 5) 6.6% -> 54.5%
+  old none  practised 67.8 / 69.7   changed 66.9 / 70.2   loss +0.9 ± 1.0 -> -0.5 ± 0.4   pairs turned (better by 5) 26.8% -> 36.1%
+  old met   practised 89.7 / 90.7   changed 75.1 / 83.1   loss +14.7 ± 1.0 -> +7.6 ± 0.5   pairs turned (better by 5) 8.3% -> 53.0%
+  old gw    practised 67.5 / 80.5   changed 58.6 / 83.2   loss +8.9 ± 3.5 -> -2.8 ± 1.2   pairs turned (better by 5) 65.4% -> 82.6%
+  new true  practised 78.7 / 82.7   changed 66.8 / 78.3   loss +11.9 ± 1.9 -> +4.5 ± 1.4   pairs turned (better by 5) 32.6% -> 67.9%
+  new none  practised 65.5 / 68.9   changed 64.4 / 70.0   loss +1.1 ± 1.7 -> -1.1 ± 1.0   pairs turned (better by 5) 34.8% -> 52.0%
+  new met   practised 85.0 / 86.3   changed 71.8 / 79.5   loss +13.2 ± 1.6 -> +6.8 ± 1.4   pairs turned (better by 5) 14.1% -> 54.8%
+  new gw    practised 67.5 / 80.7   changed 57.7 / 83.8   loss +9.8 ± 4.4 -> -3.1 ± 1.2   pairs turned (better by 5) 68.9% -> 85.9%
+  information still in the description: items decoded with 256 known items per surface (as ranks), then matched
+  old raw     practised 98.5 (64) 99.7 (256)   changed 98.8 (64) 99.7 (256)
+  old true    practised 98.5 (64) 99.7 (256)   changed 98.5 (64) 99.7 (256)
+  old none    practised 89.5 (64) 98.7 (256)   changed 88.2 (64) 99.0 (256)
+  old met     practised 98.2 (64) 99.6 (256)   changed 98.2 (64) 99.6 (256)
+  old gw      practised 87.1 (64) 90.2 (256)   changed 89.1 (64) 92.0 (256)
+  old isomap  practised 89.1 (64) 91.8 (256)   changed 91.4 (64) 93.6 (256)
+  old pca     practised 94.5 (64) 97.0 (256)   changed 94.6 (64) 96.8 (256)
+  new raw     practised 98.9 (64) 99.8 (256)   changed 98.8 (64) 99.8 (256)
+  new true    practised 98.0 (64) 99.7 (256)   changed 97.8 (64) 99.8 (256)
+  new none    practised 86.5 (64) 98.2 (256)   changed 85.5 (64) 98.0 (256)
+  new met     practised 98.4 (64) 99.8 (256)   changed 98.1 (64) 99.8 (256)
+  new gw      practised 86.3 (64) 89.7 (256)   changed 87.9 (64) 91.4 (256)
+  new isomap  practised 89.0 (64) 91.8 (256)   changed 91.2 (64) 93.8 (256)
+  new pca     practised 94.0 (64) 96.7 (256)   changed 93.1 (64) 96.2 (256)
+  size of the unlabelled pool
+  old true  practised {16: 73.4, 64: 90.3, 256: 93.5, 1024: 94.2}  changed {16: 65.2, 64: 73.8, 256: 79.4, 1024: 81.0}
+  old none  practised {16: 63.0, 64: 67.2, 256: 68.3, 1024: 68.7}  changed {16: 62.1, 64: 66.1, 256: 67.2, 1024: 67.7}
+  old met   practised {16: 71.4, 64: 88.9, 256: 92.6, 1024: 93.3}  changed {16: 63.3, 64: 73.9, 256: 79.8, 1024: 81.5}
+  old gw    practised {64: 66.0, 256: 69.9}  changed {64: 57.2, 256: 59.8}
+  new true  practised {16: 68.0, 64: 78.2, 256: 81.3, 1024: 81.7}  changed {16: 61.0, 64: 66.5, 256: 68.8, 1024: 69.9}
+  new none  practised {16: 62.1, 64: 65.1, 256: 66.0, 1024: 66.1}  changed {16: 61.4, 64: 64.1, 256: 64.9, 1024: 65.1}
+  new met   practised {16: 69.7, 64: 84.4, 256: 88.2, 1024: 88.9}  changed {16: 62.3, 64: 71.2, 256: 74.8, 1024: 76.5}
+  new gw    practised {64: 65.7, 256: 69.1}  changed {64: 58.1, 256: 58.4}
+  changed population, single items, by how common they are under the practised one (quarters, rare to common)
+  true  [69.2, 67.1, 65.9, 64.8]
+  none  [66.0, 64.9, 64.6, 62.9]
+  met   [74.7, 72.0, 70.5, 70.3]
+  gw    [57.4, 55.8, 58.4, 59.0]
+
+## 2. STRUCTURE. closest agreement with any of the 256 practised rules, by set: {'practised': [100.0, 100.0], 'near': [94.5, 95.0], 'far': [76.0, 83.4], 'proto': [90.6, 89.0]} (practised population, changed ones)
+  trained kinds, practised population: accuracy after 64 / 1,024 answers; first on the same surface, then on the other one
+    practised  true 86.9/94.1, 69.6/65.9 | none 82.5/92.3, 53.2/51.0 | met 86.6/93.9, 68.2/64.7 | gw 83.3/87.7, 59.0/58.9 | isomap 83.3/87.7, 58.9/58.0 | raw 89.4/95.1 | true attributes 91.5/96.0
+    near       true 87.5/94.4, 69.1/66.3 | none 82.7/92.7, 53.2/51.2 | met 87.1/94.2, 68.0/64.9 | gw 83.2/87.8, 59.2/59.1 | isomap 83.2/87.8, 58.7/58.0 | raw 89.8/95.5 | true attributes 92.1/96.3
+    far        true 74.6/85.1, 62.7/57.1 | none 66.0/76.9, 55.2/54.0 | met 74.4/84.8, 61.9/56.5 | gw 70.5/77.3, 55.8/56.3 | isomap 70.5/77.3, 55.3/55.1 | raw 75.1/84.6 | true attributes 78.1/85.7
+    proto      true 88.6/95.0, 75.2/71.3 | none 83.2/93.1, 53.9/52.3 | met 88.1/94.7, 73.1/68.6 | gw 83.2/87.7, 61.8/61.3 | isomap 83.2/87.7, 60.4/59.7 | raw 89.7/96.0 | true attributes 92.6/97.2
+    band       true 82.8/94.6, 64.4/57.3 | none 64.8/77.9, 58.2/57.5 | met 82.5/94.4, 63.1/56.2 | gw 74.3/82.5, 58.2/58.9 | isomap 74.3/82.5, 57.1/57.2 | raw 81.1/92.5 | true attributes 85.3/93.0
+  trained kinds, changed population: accuracy after 64 / 1,024 answers; first on the same surface, then on the other one
+    practised  true 85.9/93.3, 55.2/53.5 | none 82.0/91.3, 51.3/50.3 | met 85.2/93.1, 54.7/53.5 | gw 84.5/88.6, 54.3/54.7 | isomap 84.5/88.6, 54.5/54.4 | raw 88.5/94.4 | true attributes 90.9/95.3
+    near       true 87.1/94.3, 55.8/53.5 | none 83.3/92.7, 50.7/49.7 | met 86.6/94.0, 54.7/53.1 | gw 85.8/89.7, 53.6/54.0 | isomap 85.8/89.7, 53.6/53.5 | raw 89.9/95.5 | true attributes 92.5/96.5
+    far        true 75.6/84.9, 54.9/52.3 | none 70.1/79.4, 52.1/51.6 | met 75.2/84.7, 54.3/51.9 | gw 74.0/79.8, 53.8/54.2 | isomap 74.0/79.8, 53.3/53.5 | raw 76.8/84.6 | true attributes 78.8/85.4
+    proto      true 88.2/94.7, 61.4/58.5 | none 83.3/92.7, 54.2/53.4 | met 87.5/94.4, 60.6/58.4 | gw 85.1/89.6, 57.2/57.6 | isomap 85.1/89.6, 57.9/58.0 | raw 89.3/95.8 | true attributes 92.5/97.2
+    band       true 81.0/94.1, 56.5/52.7 | none 62.6/75.3, 58.5/58.2 | met 80.8/93.9, 56.2/52.9 | gw 74.8/84.0, 56.1/57.1 | isomap 74.8/84.0, 55.6/56.2 | raw 78.8/91.4 | true attributes 83.4/92.6
+  unfamiliar kinds, practised population: accuracy after 64 / 1,024 answers; first on the same surface, then on the other one
+    practised  true 85.8/93.9, 61.2/58.2 | none 79.8/90.5, 53.1/51.4 | met 86.0/93.9, 64.3/61.6 | gw 82.6/87.1, 59.6/59.6 | isomap 82.6/87.1, 56.5/55.7 | raw 88.8/95.1 | true attributes 91.5/96.0
+    near       true 86.2/94.2, 60.9/58.5 | none 79.9/90.9, 53.2/51.5 | met 86.5/94.2, 64.5/61.5 | gw 82.6/87.1, 59.2/59.1 | isomap 82.6/87.1, 56.5/55.8 | raw 89.3/95.5 | true attributes 92.1/96.4
+    far        true 73.8/84.9, 57.8/53.5 | none 65.9/76.4, 55.2/53.7 | met 74.3/85.0, 59.4/54.6 | gw 70.3/77.0, 56.5/56.7 | isomap 70.3/77.0, 54.7/54.5 | raw 75.2/85.0 | true attributes 78.1/85.7
+    proto      true 86.8/94.6, 63.8/59.2 | none 80.7/91.3, 53.4/52.3 | met 87.3/94.6, 67.9/63.5 | gw 82.9/87.5, 61.6/61.8 | isomap 82.9/87.5, 59.3/58.3 | raw 89.3/95.9 | true attributes 92.6/97.2
+    band       true 80.9/93.9, 58.1/53.2 | none 64.7/77.5, 57.6/56.5 | met 82.2/94.5, 60.6/54.2 | gw 73.7/81.7, 58.3/58.8 | isomap 73.7/81.7, 56.6/56.6 | raw 81.4/93.0 | true attributes 85.5/93.0
+  unfamiliar kinds, changed population: accuracy after 64 / 1,024 answers; first on the same surface, then on the other one
+    practised  true 84.8/93.2, 52.4/51.2 | none 79.1/89.7, 51.4/50.4 | met 84.6/92.9, 54.0/52.4 | gw 83.6/87.9, 53.1/53.1 | isomap 83.6/87.9, 52.8/52.9 | raw 87.9/94.4 | true attributes 91.0/95.3
+    near       true 85.8/94.1, 52.0/52.0 | none 80.3/90.9, 51.7/50.9 | met 85.8/93.8, 54.5/52.7 | gw 84.8/89.0, 52.8/52.9 | isomap 84.8/89.0, 52.6/52.9 | raw 89.1/95.5 | true attributes 92.4/96.6
+    far        true 74.6/84.7, 52.6/51.4 | none 68.4/78.7, 52.4/51.8 | met 74.7/84.8, 53.7/51.6 | gw 73.0/79.2, 52.7/53.1 | isomap 73.0/79.2, 52.0/52.6 | raw 76.5/84.9 | true attributes 78.5/85.3
+    proto      true 86.5/94.4, 56.1/54.0 | none 80.7/91.0, 53.8/53.1 | met 86.7/94.3, 59.5/56.2 | gw 84.4/88.9, 56.6/57.0 | isomap 84.4/88.9, 56.1/57.0 | raw 88.9/95.8 | true attributes 92.5/97.2
+    band       true 79.8/93.7, 54.5/51.7 | none 62.4/75.0, 57.6/57.3 | met 81.0/94.4, 55.4/52.5 | gw 73.7/83.3, 55.5/56.4 | isomap 73.7/83.3, 55.3/56.4 | raw 79.9/92.4 | true attributes 83.5/92.5
+  share of the true-attribute score above chance, unfamiliar kinds, practised population
+    practised true   same surface [0.71, 0.86, 0.92, 0.95]  other surface [0.29, 0.27, 0.23, 0.18]
+    practised none   same surface [0.28, 0.72, 0.84, 0.88]  other surface [0.09, 0.07, 0.05, 0.03]
+    practised met    same surface [0.73, 0.87, 0.92, 0.95]  other surface [0.36, 0.34, 0.31, 0.25]
+    practised gw     same surface [0.75, 0.79, 0.8, 0.81]  other surface [0.25, 0.23, 0.21, 0.21]
+    practised raw    same surface [0.85, 0.93, 0.97, 0.98]  other surface [0.01, -0.0, -0.01, -0.02]
+    near      true   same surface [0.72, 0.86, 0.92, 0.95]  other surface [0.28, 0.26, 0.22, 0.18]
+    near      none   same surface [0.28, 0.71, 0.83, 0.88]  other surface [0.1, 0.07, 0.04, 0.03]
+    near      met    same surface [0.73, 0.87, 0.92, 0.95]  other surface [0.34, 0.34, 0.3, 0.25]
+    near      gw     same surface [0.74, 0.77, 0.79, 0.8]  other surface [0.24, 0.22, 0.21, 0.2]
+    near      raw    same surface [0.87, 0.93, 0.96, 0.98]  other surface [0.01, 0.0, 0.0, 0.0]
+    far       true   same surface [0.88, 0.84, 0.93, 0.98]  other surface [0.44, 0.27, 0.16, 0.09]
+    far       none   same surface [0.46, 0.56, 0.68, 0.74]  other surface [0.29, 0.18, 0.13, 0.1]
+    far       met    same surface [0.91, 0.86, 0.94, 0.98]  other surface [0.55, 0.33, 0.21, 0.12]
+    far       gw     same surface [0.76, 0.72, 0.74, 0.75]  other surface [0.29, 0.23, 0.2, 0.19]
+    far       raw    same surface [0.91, 0.9, 0.96, 0.98]  other surface [0.04, 0.04, 0.02, 0.01]
+    proto     true   same surface [0.76, 0.86, 0.91, 0.94]  other surface [0.36, 0.32, 0.26, 0.19]
+    proto     none   same surface [0.29, 0.72, 0.83, 0.87]  other surface [0.11, 0.08, 0.06, 0.05]
+    proto     met    same surface [0.8, 0.88, 0.91, 0.94]  other surface [0.45, 0.42, 0.36, 0.29]
+    proto     gw     same surface [0.75, 0.77, 0.79, 0.79]  other surface [0.3, 0.27, 0.26, 0.25]
+    proto     raw    same surface [0.88, 0.92, 0.95, 0.97]  other surface [0.0, 0.01, 0.0, 0.0]
+    band      true   same surface [0.94, 0.87, 0.98, 1.02]  other surface [0.47, 0.23, 0.1, 0.08]
+    band      none   same surface [0.47, 0.41, 0.54, 0.64]  other surface [0.32, 0.21, 0.19, 0.15]
+    band      met    same surface [0.99, 0.91, 1.0, 1.03]  other surface [0.58, 0.3, 0.14, 0.1]
+    band      gw     same surface [0.71, 0.67, 0.71, 0.74]  other surface [0.32, 0.23, 0.21, 0.2]
+    band      raw    same surface [0.9, 0.88, 0.97, 1.0]  other surface [0.05, 0.04, 0.02, 0.01]
+  true - none on the other surface, unfamiliar kinds:
+    practised  practised 64: +8.1 ± 2.7; practised 1024: +6.8 ± 3.6; changed 64: +1.1 ± 2.1; changed 1024: +0.8 ± 2.2;
+    near       practised 64: +7.7 ± 1.3; practised 1024: +7.0 ± 1.8; changed 64: +0.2 ± 1.7; changed 1024: +1.1 ± 1.3;
+    far        practised 64: +2.6 ± 1.1; practised 1024: -0.2 ± 1.3; changed 64: +0.2 ± 1.0; changed 1024: -0.4 ± 1.7;
+    proto      practised 64: +10.4 ± 2.9; practised 1024: +6.9 ± 3.8; changed 64: +2.3 ± 2.2; changed 1024: +1.0 ± 1.6;
+    band       practised 64: +0.5 ± 0.7; practised 1024: -3.2 ± 0.7; changed 64: -3.1 ± 0.9; changed 1024: -5.6 ± 1.6;
+  over the 180 unpractised rules: rank correlation of closeness with the gain (as a share of the room): 0.40 (p 1.8e-08)
+
+## 3. DISTANCE. true / none / true - none, unfamiliar kinds; practised population, then changed
+  plain           78.8   65.4  +13.4 ± 1.6      67.8   64.4  +3.5 ± 1.2
+  centred         79.1   65.2  +13.9 ± 1.8      68.0   64.1  +3.9 ± 1.3
+  own 1.0         76.3   65.3  +11.0 ± 1.8      65.0   64.2  +0.9 ± 1.2
+  shared 1.0      75.0   65.5  +9.5 ± 1.4      64.0   64.4  -0.4 ± 1.1
+  fixed 1.0       74.7   65.5  +9.2 ± 1.2      64.9   64.4  +0.5 ± 1.3
+  own 0.1         71.2   65.6  +5.6 ± 1.6      60.9   64.3  -3.4 ± 0.9
+  shared 0.1      65.8   65.5  +0.2 ± 1.3      57.8   64.3  -6.4 ± 0.7
+  fixed 0.1       64.9   65.6  -0.6 ± 0.9      57.9   64.3  -6.4 ± 0.6
+  own 0.01        64.9   65.2  -0.3 ± 1.4      57.3   63.7  -6.4 ± 0.5
+  shared 0.01     58.1   64.6  -6.5 ± 1.3      54.2   63.5  -9.2 ± 0.4
+  fixed 0.01      60.8   64.7  -4.0 ± 0.9      55.7   63.5  -7.8 ± 0.6
+  own 0.0001      58.4   57.7  +0.7 ± 1.4      54.3   56.6  -2.3 ± 0.8
+  shared 0.0001   54.7   53.1  +1.6 ± 1.1      52.8   53.4  -0.6 ± 0.3
+  fixed 0.0001    59.6   53.6  +6.0 ± 1.5      55.1   53.4  +1.7 ± 0.9
+  fixed top1      74.0   65.4  +8.5 ± 1.9      62.0   64.3  -2.3 ± 0.9
+  own top1        72.2   65.2  +7.0 ± 1.6      62.6   64.2  -1.6 ± 0.9
+  fixed top2      76.5   59.9  +16.6 ± 1.6      67.4   59.7  +7.7 ± 1.5
+  own top2        73.7   62.1  +11.6 ± 1.5      66.3   61.1  +5.2 ± 1.2
+  fixed top3      76.6   59.1  +17.5 ± 1.1      67.1   58.2  +8.9 ± 2.0
+  own top3        75.2   60.4  +14.8 ± 1.8      65.6   59.7  +5.8 ± 1.8
+  fixed top4      76.7   58.3  +18.4 ± 1.5      66.3   57.5  +8.8 ± 1.9
+  own top4        76.0   59.6  +16.4 ± 2.5      64.8   58.4  +6.4 ± 2.3
+  fixed top6      73.8   56.7  +17.1 ± 2.1      64.9   56.7  +8.3 ± 1.8
+  own top6        74.2   56.8  +17.4 ± 2.0      63.6   56.1  +7.5 ± 1.4
+  fixed top8      71.7   56.2  +15.5 ± 2.0      63.0   55.4  +7.6 ± 1.4
+  own top8        72.8   55.6  +17.2 ± 2.0      62.6   54.8  +7.8 ± 1.1
+  fixed top16     65.6   53.3  +12.3 ± 1.9      58.6   53.1  +5.5 ± 1.1
+  own top16       65.0   54.0  +11.0 ± 1.6      58.0   53.7  +4.3 ± 0.7
+  true: spread of the first 12 directions [1.122, 0.801, 0.657, 0.529, 0.372, 0.172, 0.149, 0.138, 0.133, 0.129, 0.125, 0.122] 
+        agreement between two surfaces, trained kinds [0.92, 0.82, 0.7, 0.65, 0.5, 0.37, 0.12, 0.02, 0.01, 0.03, 0.06, 0.03] 
+        unfamiliar kinds [0.79, 0.56, 0.42, 0.39, 0.26, 0.31, 0.3, 0.3, 0.29, 0.29, 0.29, 0.28]
+  none: spread of the first 12 directions [127.02, 0.548, 0.461, 0.394, 0.361, 0.341, 0.307, 0.283, 0.269, 0.249, 0.243, 0.235] 
+        agreement between two surfaces, trained kinds [0.61, 0.04, -0.02, -0.03, 0.05, 0.04, -0.01, 0.01, -0.01, 0.01, -0.01, -0.0] 
+        unfamiliar kinds [0.56, 0.37, 0.37, 0.34, 0.34, 0.36, 0.35, 0.34, 0.35, 0.33, 0.34, 0.34]
+
+## 4. FORECASTING success from unlabelled pools. Fitted on 30 populations and 12 families, tested on 30 other populations and 12 other families
+  single pairs of surfaces
+    level   observable  R² on new ones +0.17 [-0.08, +0.38]; nearest neighbours +0.16; best single predictor in the fit half agree (r 0.39); weights {'clouds': np.float64(-2.09), 'novel': np.float64(-2.49), 'dims': np.float64(0.88), 'agree': np.float64(3.61), 'stable': np.float64(1.35), 'gwcost': np.float64(-1.11), 'far': np.float64(-2.52)}
+    level   structural  R² on new ones +0.23 [+0.10, +0.37]; nearest neighbours +0.17; best single predictor in the fit half coverage (r 0.43); weights {'gap': np.float64(1.02), 'asymmetry': np.float64(0.09), 'spread': np.float64(-0.25), 'balance': np.float64(-0.18), 'coverage': np.float64(5.82)}
+    level   both        R² on new ones +0.28 [+0.08, +0.47]; nearest neighbours +0.24; best single predictor in the fit half coverage (r 0.43); weights {'clouds': np.float64(-1.61), 'novel': np.float64(-1.41), 'dims': np.float64(1.2), 'agree': np.float64(3.25), 'stable': np.float64(0.85), 'gwcost': np.float64(-1.55), 'far': np.float64(-2.01), 'gap': np.float64(0.81), 'asymmetry': np.float64(0.23), 'spread': np.float64(-0.31), 'balance': np.float64(-0.08), 'coverage': np.float64(3.83)}
+    gain    observable  R² on new ones +0.22 [+0.06, +0.35]; nearest neighbours +0.20; best single predictor in the fit half novel (r 0.31); weights {'clouds': np.float64(-1.1), 'novel': np.float64(-2.05), 'dims': np.float64(0.23), 'agree': np.float64(1.59), 'stable': np.float64(1.7), 'gwcost': np.float64(0.49), 'far': np.float64(-1.9)}
+    gain    structural  R² on new ones +0.21 [+0.07, +0.35]; nearest neighbours +0.14; best single predictor in the fit half coverage (r 0.40); weights {'gap': np.float64(1.29), 'asymmetry': np.float64(0.08), 'spread': np.float64(1.69), 'balance': np.float64(-0.28), 'coverage': np.float64(5.69)}
+    gain    both        R² on new ones +0.28 [+0.11, +0.43]; nearest neighbours +0.22; best single predictor in the fit half coverage (r 0.40); weights {'clouds': np.float64(-0.78), 'novel': np.float64(-1.01), 'dims': np.float64(0.28), 'agree': np.float64(1.46), 'stable': np.float64(1.31), 'gwcost': np.float64(0.09), 'far': np.float64(-1.55), 'gap': np.float64(1.03), 'asymmetry': np.float64(0.12), 'spread': np.float64(1.42), 'balance': np.float64(-0.15), 'coverage': np.float64(3.78)}
+    over_gw observable  R² on new ones +0.02 [+0.00, +0.05]; nearest neighbours -0.06; best single predictor in the fit half far (r 0.09); weights {'clouds': np.float64(-1.16), 'novel': np.float64(-0.04), 'dims': np.float64(0.33), 'agree': np.float64(-0.18), 'stable': np.float64(0.5), 'gwcost': np.float64(-0.36), 'far': np.float64(-1.62)}
+    over_gw structural  R² on new ones +0.01 [-0.03, +0.03]; nearest neighbours -0.13; best single predictor in the fit half balance (r 0.09); weights {'gap': np.float64(0.1), 'asymmetry': np.float64(-0.41), 'spread': np.float64(-0.39), 'balance': np.float64(1.12), 'coverage': np.float64(1.18)}
+    over_gw both        R² on new ones +0.03 [-0.01, +0.06]; nearest neighbours -0.05; best single predictor in the fit half balance (r 0.09); weights {'clouds': np.float64(-0.93), 'novel': np.float64(0.1), 'dims': np.float64(0.4), 'agree': np.float64(-0.36), 'stable': np.float64(0.32), 'gwcost': np.float64(-0.5), 'far': np.float64(-1.48), 'gap': np.float64(0.05), 'asymmetry': np.float64(-0.4), 'spread': np.float64(-0.4), 'balance': np.float64(1.1), 'coverage': np.float64(1.0)}
+  averages per population
+    level   observable  R² on new ones +0.80 [+0.60, +0.91]; nearest neighbours +0.84; best single predictor in the fit half stable (r 0.95); weights {'clouds': np.float64(-1.88), 'novel': np.float64(0.54), 'dims': np.float64(-0.62), 'agree': np.float64(0.76), 'stable': np.float64(2.81), 'gwcost': np.float64(-0.03), 'far': np.float64(-0.55)}
+    level   structural  R² on new ones +0.80 [+0.60, +0.91]; nearest neighbours +0.75; best single predictor in the fit half coverage (r 0.94); weights {'gap': np.float64(1.02), 'asymmetry': np.float64(0.09), 'spread': np.float64(-0.25), 'balance': np.float64(-0.18), 'coverage': np.float64(5.82)}
+    level   both        R² on new ones +0.93 [+0.88, +0.96]; nearest neighbours +0.84; best single predictor in the fit half stable (r 0.95); weights {'clouds': np.float64(-1.28), 'novel': np.float64(0.43), 'dims': np.float64(-0.45), 'agree': np.float64(0.38), 'stable': np.float64(2.66), 'gwcost': np.float64(0.79), 'far': np.float64(-0.17), 'gap': np.float64(0.03), 'asymmetry': np.float64(-0.16), 'spread': np.float64(-0.93), 'balance': np.float64(-0.11), 'coverage': np.float64(0.28)}
+    gain    observable  R² on new ones +0.86 [+0.73, +0.92]; nearest neighbours +0.85; best single predictor in the fit half stable (r 0.95); weights {'clouds': np.float64(-0.4), 'novel': np.float64(-0.62), 'dims': np.float64(-0.31), 'agree': np.float64(-0.02), 'stable': np.float64(2.08), 'gwcost': np.float64(1.33), 'far': np.float64(0.27)}
+    gain    structural  R² on new ones +0.78 [+0.58, +0.89]; nearest neighbours +0.74; best single predictor in the fit half coverage (r 0.87); weights {'gap': np.float64(1.29), 'asymmetry': np.float64(0.08), 'spread': np.float64(1.69), 'balance': np.float64(-0.28), 'coverage': np.float64(5.69)}
+    gain    both        R² on new ones +0.90 [+0.81, +0.95]; nearest neighbours +0.82; best single predictor in the fit half stable (r 0.95); weights {'clouds': np.float64(-0.8), 'novel': np.float64(-0.2), 'dims': np.float64(-0.37), 'agree': np.float64(0.2), 'stable': np.float64(1.98), 'gwcost': np.float64(0.99), 'far': np.float64(0.13), 'gap': np.float64(0.44), 'asymmetry': np.float64(-0.09), 'spread': np.float64(0.65), 'balance': np.float64(-0.14), 'coverage': np.float64(0.77)}
+    over_gw observable  R² on new ones -1.46 [-2.78, -0.73]; nearest neighbours -0.08; best single predictor in the fit half clouds (r 0.57); weights {'clouds': np.float64(-2.05), 'novel': np.float64(1.67), 'dims': np.float64(-0.51), 'agree': np.float64(-0.21), 'stable': np.float64(1.36), 'gwcost': np.float64(-0.58), 'far': np.float64(0.3)}
+    over_gw structural  R² on new ones +0.16 [-0.42, +0.41]; nearest neighbours +0.07; best single predictor in the fit half balance (r 0.61); weights {'gap': np.float64(0.1), 'asymmetry': np.float64(-0.41), 'spread': np.float64(-0.39), 'balance': np.float64(1.12), 'coverage': np.float64(1.18)}
+    over_gw both        R² on new ones -0.66 [-1.61, -0.18]; nearest neighbours +0.06; best single predictor in the fit half balance (r 0.61); weights {'clouds': np.float64(-0.68), 'novel': np.float64(-0.13), 'dims': np.float64(-0.62), 'agree': np.float64(-0.83), 'stable': np.float64(1.1), 'gwcost': np.float64(-0.84), 'far': np.float64(0.23), 'gap': np.float64(-0.39), 'asymmetry': np.float64(-0.34), 'spread': np.float64(-0.4), 'balance': np.float64(1.26), 'coverage': np.float64(0.16)}
+  choosing per pair between the network and Gromov-Wasserstein: always network 68.9, always GW 60.0, forecast 68.9, best possible 71.5
+
+## FORECASTS
+  A1 p 0.50 true  Brier 0.250
+  A2 p 0.55 true  Brier 0.202
+  A3 p 0.25 true  Brier 0.562
+  A4 p 0.35 true  Brier 0.423
+  A5 p 0.70 true  Brier 0.090
+  A6 p 0.45 false Brier 0.203
+  A7 p 0.65 true  Brier 0.122
+  B1 p 0.40 true  Brier 0.360
+  B2 p 0.55 false Brier 0.303
+  B3 p 0.70 true  Brier 0.090
+  B4 p 0.70 true  Brier 0.090
+  C1 p 0.40 false Brier 0.160
+  C2 p 0.60 true  Brier 0.160
+  C3 p 0.25 false Brier 0.062
+  D1 p 0.50 false Brier 0.250
+  D2 p 0.75 false Brier 0.562
+  D3 p 0.45 true  Brier 0.303
+  D4 p 0.55 true  Brier 0.202
+  D5 p 0.20 false Brier 0.040
+  mean Brier 0.233 (always one half: 0.250)
