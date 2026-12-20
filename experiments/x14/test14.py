@@ -5,6 +5,7 @@ twin     : match against a scrambled twin of J (same unlabelled distribution, pa
 import sys; sys.path.insert(0, 'experiments/x14'); from x14 import *
 import align as AL; from align import Pop, ica, krr, gw, Bank
 from sklearn.manifold import Isomap
+from scipy.optimize import linear_sum_assignment
 NM, C, NQ = 64, 64, 200; LAMS = np.array([1e-3, 1e-2, 1e-1, 1., 10., 100.])
 class Frame(Pop):
     """X12's aligner, with surface I's own pool estimates in place of the known population"""
@@ -23,7 +24,7 @@ def conventional(I, J, ZI, ZJ, rng):
     u, f = a['isomap']; g = gw(DJ, u, rng, [Frame(u).canon(b[n][0], [b[n][0]])[0] for n in ('isomap', 'pca')]); o['gw'] = (f(ZI), krr(J.U, g, ZJ)); return o
 def unit(a, b): m = np.concatenate([a, b]); c, s = m.mean(0), m.std(0).mean() + 1e-9; return (a - c) / s, (b - c) / s
 def pct(A, B): D = E.Memory.dist(A, B); t = np.diag(D)[:, None]; return float(100 * (1 - ((D < t).sum(1) + .5 * ((D == t).sum(1) - 1)) / (len(D) - 1)).mean())
-_r = np.random.default_rng(1405)
+def exact(A, B): D = E.Memory.dist(A, B); i, j = linear_sum_assignment(D); return 100 * float((D.argmin(1) == np.arange(len(D))).mean()), 100 * float((i == j).mean())          # nearest is the partner; partner under the best one-to-one assignment of the whole list (secondary, uses the complete set)
 def lift(z): d = z.shape[1]; r = np.random.default_rng([d, 1406]); O, p = r.normal(size=(d, 300)) / d ** .5, r.uniform(0, 6.283, 300); s = z * (3 / d) ** .5; return np.c_[s, np.cos(z @ O * .7 + p) * (2 / 300) ** .5 * 1.7]
 def learn(Fa, Y, Fb):
     """ridge on answered comparisons, one column per rule; penalty by exact leave-one-out per rule; no intercept (swapping the two items flips the answer)"""
@@ -50,5 +51,7 @@ def task(I, J, world, rng, ids, nets, bank=None, tJ=None):
     R = lambda v, k: np.where(E.kmany(ids, v[:k]) < E.kmany(ids, v[k:]), 1., -1.); Ya, Yb = R(xa, C), R(xb, NQ); V = np.mean([R(act(h, act(J.h, xb)), NQ) > 0 for h in H], 0) if world == 'sym' else None; out = {}
     for n, (a, b) in d.items():
         a, b = unit(a, b); fa, fb = lift(a[NM:]), lift(b[2 * NM:]); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0
-        out[n] = dict(match=pct(a[:NM], b[:NM]), twin=pct(a[:NM], b[NM:2 * NM]), acc=100 * float((p == (Yb > 0)).mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V).mean()))))
-    fa, fb = lift(xa * 4 - 2), lift(xb * 4 - 2); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0; out['oracle'] = dict(match=100., twin=50., acc=100 * float((p == (Yb > 0)).mean())); return out
+        t1, asg = exact(a[:NM], b[:NM]); out[n] = dict(match=pct(a[:NM], b[:NM]), top1=t1, assign=asg, twin=pct(a[:NM], b[NM:2 * NM]), acc=100 * float((p == (Yb > 0)).mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V).mean()))))
+    fa, fb = lift(xa * 4 - 2), lift(xb * 4 - 2); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0; out['oracle'] = dict(match=100., twin=50., acc=100 * float((p == (Yb > 0)).mean()))
+    a, b = unit(*d['gw']); tb = b[NM:2 * NM].copy(); k = rng.random(NM) < .1; tb[k] = a[:NM][k]; p = rng.random((NQ, Yb.shape[1])) < .5; k = rng.random(NQ) < .1; p[k] = (Yb > 0)[k]          # deliberate leaks: one twin partner in ten, one answer in ten
+    out['leak'] = dict(match=50., twin=pct(a[:NM], tb), acc=100 * float((p == (Yb > 0)).mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V).mean())))); return out

@@ -1,0 +1,26 @@
+import sys, numpy as np, torch; sys.path.insert(0, 'experiments/x14'); from x14 import *; from test14 import shuffle, pct, learn, lift
+def test_twist_keeps_population_and_inverts():
+    x = WORLD['asym'](np.random.default_rng(1), 20000)
+    for s in range(6):
+        a, b = twist(s, 1), twist(s, 2); assert all(i != j for i, j in zip(a.p, b.p)) and all(a.p[j] != j and b.p[j] != j for j in range(3))
+        for t in (a, b): y = t(x); assert np.abs(np.sort(x, 0) - np.sort(y, 0)).mean() < .004 and np.abs(np.corrcoef(y.T) - np.eye(3)).max() < .03 and np.abs(t.inv()(y) - x).max() < .01
+def stream(name, n=400):
+    """what the training loop draws for pairs, as bytes"""
+    f, rng, W, out = graph(3, name), np.random.default_rng(5), WORLD['asym'], []; G = groups(3); inv = {v: k for k, v in KINDS.items()}; half = {k: g > 1 for g in range(4) for k in G[g]}
+    for _ in range(n): x = W(rng, 24); f1, t1, f2, t2 = f(rng); I, J = Surf(f1, 'asym', rng), Surf(f2, 'asym', rng); out.append((inv[f1], inv[f2], I(t1(x) if t1 else x).tobytes(), J(t2(x) if t2 else x).tobytes(), I.U.tobytes() + J.U.tobytes(), half[inv[f1]] != half[inv[f2]]))
+    return out
+def test_counterfactual_changes_only_the_far_side_of_the_middle_link():
+    a, b = stream('chain1'), stream('chain2'); n = 0
+    for p, q in zip(a, b):
+        assert p[:2] == q[:2] and p[4:] == q[4:]; d = (p[2] != q[2]) + (p[3] != q[3]); assert d == int(p[5]); n += d
+        if d: G = groups(3); far = 0 if p[0] in G[2] + G[3] else 1; assert p[2 + far] != q[2 + far] and p[3 - far] == q[3 - far]
+    assert 90 < n < 180
+def test_graphs_pair_only_their_edges():
+    for name, ok in dict(chain1={(0, 1), (1, 2), (2, 3)}, cut={(0, 1), (2, 3)}).items(): G = groups(3); g = {k: i for i in range(4) for k in G[i]}; assert {tuple(sorted((g[p[0]], g[p[1]]))) for p in stream(name)} == ok
+def test_twin_scrambles_partners():
+    r = np.random.default_rng(2); v = []
+    for _ in range(200): x = WORLD['asym'](r, 64); v.append(pct(x, shuffle(r, 'asym')(x)))
+    assert abs(np.mean(v) - 50) < 1.2 and pct(x, x) == 100
+def test_learner_transfers_under_identity_and_not_under_noise():
+    r = np.random.default_rng(3); x, z = r.random((128, 3)), r.random((400, 3)); k = lambda v: (v[:, 0] - v[:, 1] * v[:, 2])[:, None]; Y = np.where(k(x[:64]) < k(x[64:]), 1., -1.); Z = k(z[:200]) < k(z[200:]); g = lambda a, b: ((learn(lift(a[:64]) - lift(a[64:]), Y, lift(b[:200]) - lift(b[200:])) > 0) == Z).mean()
+    assert g(x * 4 - 2, z * 4 - 2) > .85 and .35 < g(x * 4 - 2, r.random((400, 3)) * 4 - 2) < .65

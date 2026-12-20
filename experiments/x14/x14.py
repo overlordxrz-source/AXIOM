@@ -2,7 +2,8 @@
  A transfer  : does practice with correspondences help to match two surfaces that are BOTH of unfamiliar kinds?
  B compose   : are relations learned along a chain of paired kinds inherited by kinds never paired with each other?
 Network, losses, optimiser and sizes are X12's. Differences: (1) no pair, question or read-out uses the reference surface; those pairs are ordinary pairs of two kinds;
-(2) part B restricts which kinds are paired, and the second half of the kinds shows twist(x) instead of x."""
+(2) part B restricts which kinds are paired. A pair that crosses from the first half of the kinds to the second shows x on one side and twist(x) on the other; every other pair shows x on both.
+COUNTERFACTUAL: chain1 and chain2 have the same start, the same random stream and the same numbers everywhere, except the readings on the far side of the middle link (twist 1 or twist 2)."""
 import sys, time, numpy as np, torch
 sys.path[:0] = ['experiments/x12', 'experiments/x11']; from x12 import E, KINDS, Surf, energy, WORLD, H, act, NS, NU
 _q = np.random.default_rng(1401); QX = {w: np.sort(WORLD[w](_q, 200000), 0) for w in WORLD}; _g = (np.arange(200000) + .5) / 200000
@@ -13,17 +14,20 @@ class Twist:
         o = np.empty_like(x)
         for j in range(3): u = np.interp(x[:, s.p[j]], s.Q[:, s.p[j]], _g); o[:, j] = np.interp(u if s.s[j] > 0 else 1 - u, _g, s.Q[:, j])
         return o
-def twist(seed, world='asym'): r = np.random.default_rng([seed, 1402]); return Twist([(1, 2, 0), (2, 0, 1)][r.integers(2)], r.choice([-1, 1], 3), world)          # every attribute moves
-def groups(seed): K = list(KINDS); o = np.random.default_rng([seed, 1403]).permutation(len(K)); return [[K[i] for i in o[4 * g:4 * g + 4]] for g in range(4)]          # groups 0, 1 show x; groups 2, 3 show twist(x)
+    def inv(s): q = np.argsort(s.p); t = Twist(q, [s.s[i] for i in q]); t.Q = s.Q; return t
+def twist(seed, k=1, world='asym'):
+    """two twists per seed, k = 1 or 2. Each moves every attribute, and they send every attribute to different places"""
+    r = np.random.default_rng([seed, 1402]); c = [(1, 2, 0), (2, 0, 1)]; i = r.integers(2); s1, s2 = r.choice([-1, 1], 3), r.choice([-1, 1], 3); return Twist(c[i], s1, world) if k == 1 else Twist(c[1 - i], s2, world)
+def groups(seed): K = list(KINDS); o = np.random.default_rng([seed, 1403]).permutation(len(K)); return [[K[i] for i in o[4 * g:4 * g + 4]] for g in range(4)]          # halves: groups 0, 1 and groups 2, 3
 EDGES = dict(chain=[(0, 1), (1, 2), (2, 3)], cut=[(0, 1), (2, 3)], direct=[(a, b) for a in range(4) for b in range(a + 1, 4)])
 def free(makers):
     """part A: two kinds drawn independently, as X12 did for its ordinary pairs"""
     return lambda rng: (makers[rng.integers(len(makers))], None, makers[rng.integers(len(makers))], None)
 def graph(seed, name):
-    """part B: an edge of the graph, then a kind from each end; random order"""
-    G, tw, e = groups(seed), twist(seed), EDGES[name]
+    """part B: an edge of the graph, then a kind from each end; random order. name: chain1, chain2, direct1, cut (the digit picks the twist)"""
+    k = int(name[-1]) if name[-1].isdigit() else 1; G, tw, e = groups(seed), twist(seed, k), EDGES[name.rstrip('12')]
     def f(rng):
-        a, b = e[rng.integers(len(e))]; a, b = (a, b) if rng.random() < .5 else (b, a); return KINDS[G[a][rng.integers(4)]], tw if a > 1 else None, KINDS[G[b][rng.integers(4)]], tw if b > 1 else None
+        a, b = e[rng.integers(len(e))]; x = (a < 2) != (b < 2); a, b = (a, b) if rng.random() < .5 else (b, a); return KINDS[G[a][rng.integers(4)]], tw if x and a > 1 else None, KINDS[G[b][rng.integers(4)]], tw if x and b > 1 else None
     return f
 def train(seed, mode, makers, pairs, world, keys, steps, B=12, Q=32, G=24, m=24, pw=1., log=None):
     """mode: true (right partner), none (pair term computed, weight 0), same (item matched to itself on one surface, read with other context). pairs(rng) -> maker, twist or None, maker, twist or None"""
