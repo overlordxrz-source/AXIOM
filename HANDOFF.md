@@ -1,6 +1,29 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-19 ~13:35 GMT (latest): X10 closed, negative on new surfaces; X8 closed; X9 pilots reviewed
+## Resume here · 2026-12-20 ~02:40 GMT (latest): X11 running unscored; X12 drafted, not registered
+
+* **X11, number of training kinds (registered, stamped 23:32:47 GMT 2026-12-19): running, nothing scored.**
+  [Protocol](research/preregistrations/X11.md) · [addendum 1](research/preregistrations/X11_ADDENDUM_1.md).
+  * 150 runs, output `results/X11/run_{seed}_{job}.json`. The log gets the line ALLDONE at the end.
+  * Commit the raw files first. Then score only with `python3 experiments/x11/score_written_rule.py 0 1 2 3 4 5`
+    (the stamped scorer lacks the "uninformative" rule; the wrapper adds it, stamped files unchanged).
+  * Then the registered robustness runs: `k12` and `met`, 32,000 steps, seeds 0 and 1. They cannot change the verdict.
+* **X12, practice with correspondences: draft, under review before registration.**
+  [Draft](research/preregistrations/X12.md) · [identifiability](research/foundations/X12_IDENTIFIABILITY.md) ·
+  [tuning result](research/preregistrations/X12_TUNING_RESULT.md).
+  * **Do not read `experiments/x12/blind/blind.py` or score anything on those families before registration.**
+  * Setting fixed (pair weight 1, 24 sets of 24). One check at 16,000 steps (seed 91, `true` and `none`, spent kinds)
+    sets the forecasts only. No more tuning.
+  * Then: answer the review, fill in forecasts and hashes, stamp, queue 36 trainings, score 12 evaluation files.
+* **Outside audit (ChatGPT): five findings confirmed and answered**, [record](research/reviews/AUDIT_CHATGPT_2026-12-19.md).
+* **Waiting, owner's instruction:** an exploratory "answer geometry" package from ChatGPT (`Answer_geometry_lab.zip`).
+  Do not open it until X12 is stamped. Then review it independently as a parallel direction. X12 is not changed because of it.
+* **Running jobs (temporary, outside the repo):** launchd label `local.axiom.sched` feeds a queue in the session scratchpad.
+  If the session is lost, unfinished X11 runs can be repeated with `python3 experiments/x11/run.py SEED JOB STEPS`
+  (missing files show what is left). Remove it at the end: `launchctl bootout gui/$(id -u)/local.axiom.sched`.
+* F010 manuscript additions wait for the owner's decision.
+
+## Resume here · 2026-12-19 ~13:35 GMT: X10 closed, negative on new surfaces; X8 closed; X9 pilots reviewed
 
 * **X8 is run, reviewed and closed.** [Reading](results/X8/RUN_READING.md) ·
   [review](research/reviews/REVIEW_X8_RUN.md) · [stamped run protocol](research/preregistrations/X8_RUN.md) ·
