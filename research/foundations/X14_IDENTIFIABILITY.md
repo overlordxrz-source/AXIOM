@@ -44,6 +44,6 @@ Surfaces are nodes; an edge means that paired items were shown in training. Let 
 ## Known work
 Found by short searches on 2026-12-20, read as search summaries only:
 - Pairs of modalities never trained together do align when both are tied to a third: [OneProt](https://arxiv.org/abs/2411.04863) (above chance, weaker than trained pairs), [EmergentBridge](https://arxiv.org/abs/2604.11043) (alignment with the anchor does not ensure alignment of the rest), [Che and Eysenbach](https://arxiv.org/abs/2501.11326) (conditions under which it is justified).
-- Zero-shot translation between languages never paired lags behind going through a middle language by 2 to 10 BLEU points: [Arivazhagan and others](https://arxiv.org/abs/1903.07091); training for [agreement](https://arxiv.org/abs/1904.02338) helps.
+- Zero-shot translation between languages never paired is reported to lag behind going through a middle language by 2 to 10 BLEU points (search summary; which of the papers found says this is still to be confirmed, perhaps [this one](https://arxiv.org/abs/1903.07091)); training for [agreement](https://arxiv.org/abs/1904.02338) helps.
 - Matching vision and language with no pairs at all, by Gromov-Wasserstein and quadratic assignment: [Schnaus and others](https://arxiv.org/abs/2503.24129).
 - So composition through a shared space is expected, imperfect, and not new. Not found: the twist test above, and matching of two families both absent from training. Novelty unconfirmed.
