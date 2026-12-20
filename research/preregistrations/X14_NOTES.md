@@ -12,3 +12,6 @@ These networks met the reference surface in *training*, so this does not yet ans
 **Pilot predictions, written before the runs** (seed 90, 4,000 steps, tested on X12's spent families or new instances of trained kinds):
 - part A, trained with no reference surface: `true` matches at least 72: p = .75.
 - part B, `direct` (every cross pair trained, with the twist) prefers the twisted partner in at least 75% of choices: p = .60. If below 65 at 4,000 steps, try a simpler twist or more steps before judging composition.
+
+**Own check of the X12 review, 2026-12-20 06:42 GMT.** Prediction (given before the run): on clearly different populations the translation gain falls below half, p = .80. Outcome: from +11.9 to +0.9 ± 4.2. Yes. Direct matching falls from +12.9 to +2.5 ± 3.4; there the networks still beat Gromov-Wasserstein (68.5 and 65.9 against 57.3).
+**Consequence for X14:** it changes one thing, the reference surface, and keeps X12's single practised population. New populations enter as a registered side test. Practice on *varied* populations is the natural next experiment, not part of X14.

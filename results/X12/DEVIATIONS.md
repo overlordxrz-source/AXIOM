@@ -4,4 +4,4 @@
 2. **Watcher changed while running.** The launch script would have stopped the trainings if the connection from this Mac had dropped. It was replaced by one that stops them only at the registered limit, 145 minutes after launch. No training was touched.
 3. **Training ended 00:53:22 EST, 2026-12-20,** 95 minutes after launch, inside the 145-minute limit. 42 of 42 networks exist, all with 16,000 steps and no changed setting. No further restarts: three in all. Bill read before the evaluation: $24.55 metered for the month, $22.10 just before X12's first use of Modal.
    The networks (51 MB) are kept outside git in `net/`; their hashes are in `NETWORKS.sha256`, written before the evaluation.
-4. **Evaluation:** 12 of 12 files, no restarts, 01:08:44 EST. Metered for the month afterwards: $24.63, so X12 cost about $2.50 as far as the meter shows (it can lag).
+4. *(Written with the score, unlike items 1 to 3.)* **Evaluation:** 12 of 12 files, no restarts, 01:08:44 EST. Metered for the month afterwards: $24.63, so X12 cost about $2.50 as far as the meter shows (it can lag).

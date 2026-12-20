@@ -1,0 +1,11 @@
+0 34 s
+1 66 s
+2 97 s
+3 128 s
+4 159 s
+5 189 s
+gap of the new populations (best turn): [0.142, 0.104, 0.113, 0.105, 0.103, 0.11]
+translate asy {'untrained': 55.1, 'true': 68.7, 'none': 56.8, 'same': 58.0, 'told': 64.6} {'pca': 66.9, 'ica': 65.3, 'isomap': 61.9, 'isomap_ica': 61.2, 'gw': 67.1} true - none +11.9 +- 1.7 [ 9.8 13.1 12.5  9.9 13.1 13.1]
+translate new {'untrained': 54.0, 'true': 54.2, 'none': 53.3, 'same': 54.8, 'told': 52.6} {'pca': 59.9, 'ica': 58.9, 'isomap': 60.2, 'isomap_ica': 59.8, 'gw': 56.9} true - none +0.9 +- 4.2 [ 4.4  0.4 -3.1  2.7 -4.4  5.3]
+direct asy {'untrained': 54.8, 'true': 80.9, 'none': 68.1, 'same': 58.3, 'told': 72.8} {'pca': 61.2, 'ica': 60.9, 'isomap': 66.5, 'isomap_ica': 55.9, 'gw': 69.0} true - none +12.9 +- 2.0 [ 9.9 11.5 12.4 14.8 14.  14.6]
+direct new {'untrained': 53.5, 'true': 68.5, 'none': 65.9, 'same': 54.6, 'told': 60.7} {'pca': 56.2, 'ica': 55.6, 'isomap': 56.0, 'isomap_ica': 56.0, 'gw': 57.3} true - none +2.5 +- 3.4 [-1.   3.8 -1.7  5.9  2.6  5.5]

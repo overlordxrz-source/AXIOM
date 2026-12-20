@@ -6,6 +6,15 @@ Network, losses, optimiser and sizes are X12's. Differences: (1) no pair, questi
 COUNTERFACTUAL: chain1 and chain2 have the same start, the same random stream and the same numbers everywhere, except the readings on the far side of the middle link (twist 1 or twist 2)."""
 import sys, time, numpy as np, torch
 sys.path[:0] = ['experiments/x12', 'experiments/x11']; from x12 import E, KINDS, Surf, energy, WORLD, H, act, NS, NU
+def newpop(i):
+    """a population unlike the practised one: three independent attributes, each a random beta law or a mixture of two. Redrawn until, under the best of the 48 turns, the three quantile curves differ from the practised ones by at least .10 on average"""
+    r = np.random.default_rng([i, 1400]); u = (np.arange(64) + .5) / 64; base = np.quantile(WORLD['asym'](np.random.default_rng(1399), 40000), u, 0)
+    while True:
+        P = [(np.exp(r.uniform(-.3, 2.3, (2, 2))), r.uniform(.3, .7) if r.random() < .4 else 1.) for _ in range(3)]
+        def f(rng, n, P=P): return .05 + .9 * np.stack([np.where(rng.random(n) < w, rng.beta(*a[0], n), rng.beta(*a[1], n)) for a, w in P], 1)
+        q = np.quantile(f(np.random.default_rng(1398), 40000), u, 0); d = min(np.abs(np.sort(act(h, q), 0) - base).mean() for h in H)
+        if d >= .10: f.gap = d; return f
+NPOP = 6; WORLD.update({f'new{i}': newpop(i) for i in range(NPOP)})
 _q = np.random.default_rng(1401); QX = {w: np.sort(WORLD[w](_q, 200000), 0) for w in WORLD}; _g = (np.arange(200000) + .5) / 200000
 class Twist:
     """a symmetry of the population's quantiles: attribute j of twist(x) has the rank of attribute p[j] (reversed if s[j] < 0). Keeps the population exactly, also the lopsided one (attributes are independent)"""
