@@ -1,0 +1,4 @@
+# X12: events during the counted runs (kept as they happen; written before any score)
+
+1. **Restarts by the provider.** Modal interrupted three training containers (23:32:49, 23:33:11 and 23:33:11 EST, 2026-12-19, about 14 minutes after launch) and restarted each by itself with the same input. A training starts from its fixed seed and saves nothing until it ends, so a restart repeats the same computation from the beginning. X12.md allows repeats only after a crash, to be reported; this is that report. Modal's log does not name the three trainings. Later restarts are added below.
+2. **Watcher changed while running.** The launch script would have stopped the trainings if the connection from this Mac had dropped. It was replaced by one that stops them only at the registered limit, 145 minutes after launch. No training was touched.
