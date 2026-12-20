@@ -16,16 +16,16 @@ A network practised correspondences under one population of items, 16 kinds of s
 - With true attributes the rules are as easy as before. The loss is in reading the surfaces.
 
 ## A trap to settle on paper first
-For a single surface, **a bend of the surface and a change of the population can look the same**: stretching an attribute's scale and crowding the items there give the same readings. With one known population a network can undo the bend. With varied populations, one surface alone no longer says which it was (conjecture; to be proved or refuted in an identifiability note). Then:
+For a single surface, **a bend of the surface and a change of the population can look the same**: stretching an attribute's scale and crowding the items there give the same readings. With one known population a network can undo the bend. That the two can be exchanged freely is already shown ([X14 note](../foundations/X14_IDENTIFIABILITY.md), section 1: moving the items by σ and bending the surface by σ⁻¹ changes no reading). What is new, and only a conjecture so far, is what follows for a network that describes each surface alone and has practised many populations:
 - practice on many populations may *lower* the score on the practised one;
 - a network that describes each surface alone may have a ceiling that one reading both surfaces together does not.
 
 That is a possible mathematical limit for this architecture. It must be worked out before any training is bought.
 
 ## Gates, cheapest first
-0. **Free, on the Mac, exploratory.** The saved X14 networks (`true`, `none`, `met`), Gromov-Wasserstein and the true attributes, on every cell of the table above. Spent families only. Output: which axis costs most, and whether losses add.
+0. **Free, on the Mac, exploratory.** The saved X14 networks (`true`, `none`, `met`), Gromov-Wasserstein and the true attributes, on every cell of the table above. Spent families only. **Partly done:** X14's reviewer already crossed all 6 changed populations with all 6 seeds for matching on unfamiliar families ([output](../../results/X14/review_scripts/popx.txt)); do not repeat it. Missing: trained kinds under changed populations, the rules near and far, and the conventional methods on the same grid. Output: which axis costs most, and whether losses add.
    *Predictions:* population costs `true` more than unfamiliar families do, in matching (p .65); clearly different rules cost more than new close ones (p .9); the losses of representation and population add up to within 3 points (p .45).
-1. **The note on the trap above**, with a numerical ceiling: the best possible matching for a reader of one surface and for a reader of both.
+1. **A note on the consequences of the trap above**, with a numerical ceiling: the best possible matching for a reader of one surface and for a reader of both.
 2. **Positive control, about 6 trainings:** practice on the changed population itself, `true` and `none`, 3 seeds. **Stop if** matching on that population does not come within 5 points of the level reached on the practised one. Then varied practice cannot be expected to help either.
 3. **Main experiment, only if 2 passes:** one population against a new population at every draw, equal steps, `true` and `none`; tested on fresh families *and* fresh populations, written by separate authors after the code is frozen.
 4. **Second problem type.** Same surfaces, a task that is not ranking by a rule. The only part that touches the Vagalinski Conjecture.
