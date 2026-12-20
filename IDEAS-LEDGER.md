@@ -69,3 +69,30 @@ I-1 overall: **opened a direction** (zoom procedure, coupling question). No cros
 **Ledger note (2026-12-19).** H-robust (F026/F027, withdrawn) was my post hoc pattern, not the owner's idea. Its
 withdrawal does not count against I-1. What I-1's readings actually produced: (a) a validated zoom procedure; (c) a
 null model that removed a candidate; (b) + (c) a way to locate where a gain lives.
+
+## I-2: complementarity of imperfect reasoning pathways: 2026-12-20
+Context: sent after X16 gate 0 was scored, with I-3, as "two additional hypotheses that I believe connect directly to our north stars". Instruction: record, relate to AXIOM findings and literature, assess suitability; do not modify registered experiments.
+
+Words (verbatim):
+"Suppose there exist multiple optimal and near-optimal reasoning pathways toward a solution. Their differences in performance may arise from differences in the underlying structural relationships their representations capture or omit.
+A pathway with 99.9% efficiency may lack a structural component present in one with 80% efficiency, and vice versa.
+My hypothesis is that the marginal intellectual value of a reasoning pathway depends partly on its structural complementarity with existing knowledge, independently of its standalone performance.
+Investigate whether a system can autonomously:
+* Identify which structural components different pathways capture and omit.
+* Extract useful information from incorrect answers and failed reasoning.
+* Predict the marginal usefulness of a pathway before incorporating it.
+* Combine individually inferior mechanisms into a superior mechanism without being given that superior mechanism as a training target.
+* Progressively improve its internal representations through this process.
+Distinguish selecting the best existing pathway from constructing a genuinely improved one. Include strong ensemble, mixture-of-experts, algorithm-selection and conventional composition baselines. Where possible, test whether the constructed mechanism solves instances on which every individual source fails."
+
+Readings and tests: [assessment](research/ideas/I2_I3_ASSESSMENT.md). Outcome: open.
+
+## I-3: multiple interpretations and decision-relevant uncertainty: 2026-12-20
+Words (verbatim):
+"Inspired by X16, investigate whether retaining several competing interpretations of a representation, weighted by calibrated confidence, can outperform committing prematurely to a single interpretation.
+An intelligence may not need to determine the uniquely correct interpretation if several plausible interpretations permit the same optimal action.
+Investigate whether it can acquire additional information selectively when competing interpretations disagree about which actions are optimal.
+Connect this to F010, our findings concerning sets of optimal trajectories, and the mathematical limitations of canonical representations."
+Shared with I-2 (verbatim): "Investigate whether these mechanisms could operate recursively, allowing the system to improve its own ability to discover, evaluate and integrate complementary knowledge. [...] The overarching intuition is that intelligence may improve through discovering the relationships between imperfect pathways themselves, including the information contained in their disagreements and complementary failures."
+
+Readings and tests: [assessment](research/ideas/I2_I3_ASSESSMENT.md). Outcome: open.
