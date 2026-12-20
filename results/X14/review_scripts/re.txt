@@ -1,0 +1,165 @@
+records [132, 132, 132, 132, 132, 132] 128
+== match
+pca          asym  63.35  new  56.23 drop +7.12 [+3.18,+11.07] seeds>0 6/6
+ica          asym  60.24  new  55.42 drop +4.81 [+1.71,+7.91] seeds>0 6/6
+isomap       asym  65.33  new  57.05 drop +8.28 [+4.99,+11.56] seeds>0 6/6
+isomap_ica   asym  57.40  new  55.88 drop +1.51 [-0.36,+3.38] seeds>0 5/6
+gw           asym  68.11  new  57.45 drop +10.65 [+6.38,+14.92] seeds>0 6/6
+memory       asym  52.91  new  51.78 drop +1.14 [-0.24,+2.51] seeds>0 5/6
+memory_c     asym  55.89  new  53.03 drop +2.87 [+0.19,+5.54] seeds>0 5/6
+untrained    asym  52.15  new  51.95 drop +0.20 [-0.77,+1.17] seeds>0 5/6
+untrained_c  asym  55.39  new  54.10 drop +1.29 [-1.12,+3.71] seeds>0 3/6
+true         asym  78.62  new  66.58 drop +12.04 [+5.59,+18.50] seeds>0 6/6
+true_c       asym  52.20  new  51.63 drop +0.56 [-2.65,+3.78] seeds>0 4/6
+none         asym  65.52  new  64.53 drop +0.99 [-2.48,+4.47] seeds>0 3/6
+none_c       asym  58.88  new  56.47 drop +2.40 [+0.08,+4.72] seeds>0 6/6
+same         asym  52.63  new  52.60 drop +0.03 [-1.12,+1.18] seeds>0 4/6
+same_c       asym  55.59  new  53.85 drop +1.74 [-0.25,+3.73] seeds>0 5/6
+met          asym  84.94  new  71.38 drop +13.56 [+7.42,+19.70] seeds>0 6/6
+met_c        asym  53.56  new  50.89 drop +2.67 [+0.94,+4.40] seeds>0 6/6
+ref          asym  78.65  new  66.88 drop +11.77 [+5.26,+18.28] seeds>0 6/6
+ref_c        asym  52.17  new  51.09 drop +1.08 [-0.67,+2.84] seeds>0 5/6
+oracle       asym 100.00  new 100.00 drop +0.00 [+0.00,+0.00] seeds>0 0/6
+leak         asym  50.00  new  50.00 drop +0.00 [+0.00,+0.00] seeds>0 0/6
+  true-none: +13.10 [+12.69,+13.51] seeds>0 6/6   | new: +2.05 [-1.35,+5.45] seeds>0 5/6
+  true-none_c: +19.75 [+18.59,+20.90] seeds>0 6/6   | new: +10.10 [+6.06,+14.15] seeds>0 6/6
+  true_c-none_c: -6.68 [-8.26,-5.10] seeds>0 0/6   | new: -4.84 [-8.30,-1.39] seeds>0 0/6
+  true-same: +25.99 [+24.87,+27.10] seeds>0 6/6   | new: +13.98 [+8.23,+19.72] seeds>0 6/6
+  true-same_c: +23.03 [+21.70,+24.36] seeds>0 6/6   | new: +12.73 [+7.84,+17.62] seeds>0 6/6
+  true-untrained_c: +23.23 [+21.43,+25.03] seeds>0 6/6   | new: +12.48 [+7.93,+17.03] seeds>0 6/6
+  true-gw: +10.52 [+9.13,+11.90] seeds>0 6/6   | new: +9.13 [+4.62,+13.63] seeds>0 6/6
+  true-isomap: +13.29 [+12.38,+14.20] seeds>0 6/6   | new: +9.53 [+5.85,+13.20] seeds>0 6/6
+  true-pca: +15.27 [+14.40,+16.13] seeds>0 6/6   | new: +10.35 [+7.36,+13.34] seeds>0 6/6
+  ref-none: +13.13 [+12.72,+13.53] seeds>0 6/6   | new: +2.36 [-1.00,+5.71] seeds>0 5/6
+  true-ref: -0.03 [-0.63,+0.58] seeds>0 2/6   | new: -0.30 [-0.57,-0.04] seeds>0 1/6
+  true-met: -6.32 [-7.07,-5.56] seeds>0 0/6   | new: -4.80 [-5.52,-4.09] seeds>0 0/6
+  met-none: +19.42 [+18.94,+19.90] seeds>0 6/6   | new: +6.85 [+3.28,+10.43] seeds>0 6/6
+== acc
+pca          asym  56.99  new  52.47 drop +4.52 [+1.42,+7.63] seeds>0 5/6
+ica          asym  55.95  new  51.97 drop +3.98 [+1.41,+6.55] seeds>0 6/6
+isomap       asym  57.93  new  53.30 drop +4.62 [+2.62,+6.63] seeds>0 6/6
+isomap_ica   asym  54.46  new  52.49 drop +1.98 [+0.32,+3.63] seeds>0 5/6
+gw           asym  59.30  new  53.37 drop +5.93 [+3.94,+7.93] seeds>0 6/6
+memory       asym  50.59  new  50.50 drop +0.09 [-1.27,+1.45] seeds>0 4/6
+memory_c     asym  52.82  new  50.39 drop +2.43 [+1.34,+3.52] seeds>0 6/6
+untrained    asym  50.25  new  49.77 drop +0.48 [-0.49,+1.45] seeds>0 4/6
+untrained_c  asym  52.78  new  51.10 drop +1.68 [+0.20,+3.16] seeds>0 5/6
+true         asym  61.39  new  52.79 drop +8.61 [+6.01,+11.20] seeds>0 6/6
+true_c       asym  50.72  new  50.83 drop -0.10 [-1.60,+1.39] seeds>0 5/6
+none         asym  53.05  new  51.00 drop +2.05 [+1.27,+2.83] seeds>0 6/6
+none_c       asym  54.28  new  50.44 drop +3.84 [+2.38,+5.31] seeds>0 6/6
+same         asym  50.35  new  50.14 drop +0.21 [-0.78,+1.21] seeds>0 5/6
+same_c       asym  53.11  new  51.20 drop +1.91 [+0.47,+3.35] seeds>0 6/6
+met          asym  64.28  new  53.94 drop +10.34 [+7.14,+13.54] seeds>0 6/6
+met_c        asym  51.65  new  50.12 drop +1.53 [+0.26,+2.81] seeds>0 5/6
+ref          asym  61.10  new  52.70 drop +8.40 [+5.74,+11.06] seeds>0 6/6
+ref_c        asym  50.49  new  50.54 drop -0.05 [-1.22,+1.12] seeds>0 3/6
+oracle       asym  92.12  new  92.22 drop -0.09 [-0.62,+0.44] seeds>0 3/6
+leak         asym  55.05  new  55.00 drop +0.05 [-0.16,+0.25] seeds>0 3/6
+  true-none: +8.34 [+7.31,+9.38] seeds>0 6/6   | new: +1.79 [-0.37,+3.94] seeds>0 5/6
+  true-none_c: +7.12 [+6.00,+8.23] seeds>0 6/6   | new: +2.35 [+0.64,+4.06] seeds>0 6/6
+  true_c-none_c: -3.56 [-4.66,-2.45] seeds>0 0/6   | new: +0.39 [-0.58,+1.36] seeds>0 4/6
+  true-same: +11.04 [+10.08,+12.01] seeds>0 6/6   | new: +2.65 [+0.71,+4.58] seeds>0 6/6
+  true-same_c: +8.29 [+7.13,+9.45] seeds>0 6/6   | new: +1.59 [-0.94,+4.12] seeds>0 5/6
+  true-untrained_c: +8.62 [+7.32,+9.91] seeds>0 6/6   | new: +1.69 [-0.59,+3.97] seeds>0 5/6
+  true-gw: +2.09 [+1.30,+2.88] seeds>0 6/6   | new: -0.58 [-1.72,+0.56] seeds>0 2/6
+  true-isomap: +3.47 [+2.70,+4.24] seeds>0 6/6   | new: -0.51 [-1.65,+0.62] seeds>0 2/6
+  true-pca: +4.40 [+3.45,+5.36] seeds>0 6/6   | new: +0.32 [-1.07,+1.71] seeds>0 4/6
+  ref-none: +8.05 [+6.81,+9.29] seeds>0 6/6   | new: +1.70 [-0.34,+3.74] seeds>0 5/6
+  true-ref: +0.30 [+0.01,+0.59] seeds>0 4/6   | new: +0.09 [-0.42,+0.59] seeds>0 3/6
+  true-met: -2.88 [-3.70,-2.06] seeds>0 0/6   | new: -1.15 [-2.03,-0.26] seeds>0 0/6
+  met-none: +11.23 [+9.85,+12.61] seeds>0 6/6   | new: +2.93 [+0.39,+5.48] seeds>0 6/6
+asym true none match families+seeds [10.15 15.98] 0.0
+     buried_magnet +12.62 [+11.77,+13.46] seeds>0 6/6
+     call_centre +14.03 [+13.10,+14.96] seeds>0 6/6
+     fault_tree +16.43 [+14.18,+18.68] seeds>0 6/6
+     flight_times +12.16 [+10.74,+13.57] seeds>0 6/6
+     magnet_memory +15.87 [+14.35,+17.38] seeds>0 6/6
+     polarimeter +7.31 [+5.45,+9.18] seeds>0 6/6
+     quote_board +13.22 [+12.11,+14.34] seeds>0 6/6
+     retention +13.45 [+11.46,+15.45] seeds>0 6/6
+     robot_arm +11.72 [+10.22,+13.21] seeds>0 6/6
+     sun_panels +14.55 [+13.19,+15.91] seeds>0 6/6
+     tax_benefit +15.17 [+14.50,+15.84] seeds>0 6/6
+     xray_disc +10.68 [+8.28,+13.07] seeds>0 6/6
+     pairs with mean>0: 66 of 66
+asym true gw match families+seeds [ 7.62 13.39] 0.0
+     buried_magnet +9.44 [+6.88,+12.00] seeds>0 6/6
+     call_centre +12.45 [+11.14,+13.75] seeds>0 6/6
+     fault_tree +12.30 [+10.62,+13.99] seeds>0 6/6
+     flight_times +10.66 [+6.45,+14.87] seeds>0 6/6
+     magnet_memory +11.94 [+8.28,+15.59] seeds>0 6/6
+     polarimeter +6.54 [+3.86,+9.22] seeds>0 6/6
+     quote_board +10.88 [+7.01,+14.75] seeds>0 6/6
+     retention +11.93 [+8.88,+14.98] seeds>0 6/6
+     robot_arm +8.65 [+5.38,+11.92] seeds>0 6/6
+     sun_panels +12.38 [+8.81,+15.94] seeds>0 6/6
+     tax_benefit +11.41 [+10.07,+12.75] seeds>0 6/6
+     xray_disc +7.62 [+4.78,+10.46] seeds>0 6/6
+     pairs with mean>0: 66 of 66
+asym true none_c acc families+seeds [4.48 9.76] 0.0
+     buried_magnet +6.45 [+4.24,+8.66] seeds>0 6/6
+     call_centre +8.03 [+5.41,+10.66] seeds>0 6/6
+     fault_tree +9.23 [+6.43,+12.03] seeds>0 6/6
+     flight_times +7.56 [+3.99,+11.12] seeds>0 6/6
+     magnet_memory +9.16 [+6.99,+11.32] seeds>0 6/6
+     polarimeter +3.18 [+0.19,+6.17] seeds>0 5/6
+     quote_board +6.69 [+4.76,+8.62] seeds>0 6/6
+     retention +6.85 [+3.89,+9.80] seeds>0 6/6
+     robot_arm +5.15 [+4.10,+6.20] seeds>0 6/6
+     sun_panels +8.63 [+6.52,+10.74] seeds>0 6/6
+     tax_benefit +8.60 [+5.51,+11.69] seeds>0 6/6
+     xray_disc +5.87 [+4.48,+7.25] seeds>0 6/6
+     pairs with mean>0: 62 of 66
+asym true gw acc families+seeds [0.07 4.05] 0.0215
+     buried_magnet +0.78 [-1.82,+3.38] seeds>0 4/6
+     call_centre +2.78 [+1.28,+4.28] seeds>0 6/6
+     fault_tree +3.18 [+2.49,+3.88] seeds>0 6/6
+     flight_times +2.65 [+0.61,+4.69] seeds>0 5/6
+     magnet_memory +2.55 [-0.21,+5.31] seeds>0 6/6
+     polarimeter -0.27 [-1.75,+1.22] seeds>0 2/6
+     quote_board +2.75 [+0.59,+4.90] seeds>0 6/6
+     retention +2.46 [-0.56,+5.47] seeds>0 4/6
+     robot_arm +1.41 [-0.95,+3.78] seeds>0 5/6
+     sun_panels +3.47 [-0.23,+7.17] seeds>0 5/6
+     tax_benefit +2.90 [+1.66,+4.14] seeds>0 6/6
+     xray_disc +0.43 [-2.00,+2.86] seeds>0 4/6
+     pairs with mean>0: 49 of 66
+asym true isomap acc families+seeds [0.79 5.99] 0.0058
+     buried_magnet +2.88 [+0.52,+5.24] seeds>0 5/6
+     call_centre +4.26 [+1.76,+6.76] seeds>0 6/6
+     fault_tree +6.91 [+4.65,+9.16] seeds>0 6/6
+     flight_times +2.99 [+0.62,+5.36] seeds>0 5/6
+     magnet_memory +3.34 [+0.76,+5.91] seeds>0 5/6
+     polarimeter -0.37 [-2.48,+1.73] seeds>0 2/6
+     quote_board +3.30 [+0.92,+5.68] seeds>0 6/6
+     retention +3.77 [+1.06,+6.48] seeds>0 5/6
+     robot_arm +0.69 [-1.05,+2.43] seeds>0 3/6
+     sun_panels +5.64 [+2.02,+9.27] seeds>0 6/6
+     tax_benefit +4.53 [+3.16,+5.90] seeds>0 6/6
+     xray_disc +3.68 [+1.61,+5.75] seeds>0 6/6
+     pairs with mean>0: 54 of 66
+asym true_c none_c match families+seeds [-9.92 -3.63] 0.9997
+     buried_magnet -7.88 [-9.30,-6.45] seeds>0 0/6
+     call_centre -8.91 [-11.19,-6.62] seeds>0 0/6
+     fault_tree -8.65 [-15.59,-1.71] seeds>0 1/6
+     flight_times -4.76 [-8.57,-0.96] seeds>0 1/6
+     magnet_memory -4.50 [-9.67,+0.66] seeds>0 1/6
+     polarimeter -6.85 [-9.11,-4.60] seeds>0 0/6
+     quote_board -7.36 [-11.80,-2.92] seeds>0 0/6
+     retention -6.45 [-11.37,-1.54] seeds>0 1/6
+     robot_arm -4.41 [-7.81,-1.01] seeds>0 0/6
+     sun_panels -8.37 [-12.77,-3.98] seeds>0 0/6
+     tax_benefit -6.30 [-10.65,-1.96] seeds>0 1/6
+     xray_disc -5.71 [-8.55,-2.87] seeds>0 0/6
+     pairs with mean>0: 5 of 66
+new true none match families+seeds [-0.76  5.03] 0.0784
+new true gw match families+seeds [ 4.79 13.3 ] 0.0003
+new true none_c acc families+seeds [-0.21  4.84] 0.0344
+new true gw acc families+seeds [-2.9   1.85] 0.7066
+new true isomap acc families+seeds [-3.13  2.22] 0.668
+new true_c none_c match families+seeds [-8.58 -1.07] 0.9936
+memory {'buried_magnet': np.float64(52.1), 'call_centre': np.float64(52.4), 'fault_tree': np.float64(53.4), 'flight_times': np.float64(52.3), 'magnet_memory': np.float64(52.7), 'polarimeter': np.float64(52.1), 'quote_board': np.float64(52.4), 'retention': np.float64(54.0), 'robot_arm': np.float64(52.5), 'sun_panels': np.float64(54.4), 'tax_benefit': np.float64(53.6), 'xray_disc': np.float64(53.1)}
+memory_c {'buried_magnet': np.float64(56.6), 'call_centre': np.float64(56.7), 'fault_tree': np.float64(53.1), 'flight_times': np.float64(57.1), 'magnet_memory': np.float64(55.7), 'polarimeter': np.float64(52.4), 'quote_board': np.float64(56.1), 'retention': np.float64(57.1), 'robot_arm': np.float64(55.0), 'sun_panels': np.float64(57.1), 'tax_benefit': np.float64(58.3), 'xray_disc': np.float64(55.6)}
+top1 {'true': np.float64(7.8), 'none': np.float64(3.1), 'none_c': np.float64(2.8), 'gw': np.float64(5.0), 'met': np.float64(11.3), 'ref': np.float64(8.1)}
+assign {'true': np.float64(10.0), 'none': np.float64(3.5), 'none_c': np.float64(3.3), 'gw': np.float64(5.6), 'met': np.float64(14.8), 'ref': np.float64(10.3)}

@@ -1,0 +1,16 @@
+F1. agreement of each unpractised test rule with the closest of the 256 practised rules, practised population, 20,000 fresh comparisons
+  median 94.5, range 65.4 to 98.5; >=90%: 47/60; >=95%: 27/60
+F2. true - gw
+  match: seeds +10.52 [+9.13, +11.90]; seeds and families [ 7.57 13.36]
+  acc: seeds +2.09 [+1.30, +2.88]; seeds and families [0.09 3.95]
+F3. matching, aligned reading: true_c 52.2 none_c 58.9
+F4. changed minus practised population, matching / rules
+  true     -12.0 / -8.6
+  met      -13.6 / -10.3
+  ref      -11.8 / -8.4
+  gw       -10.7 / -5.9
+  isomap   -8.3 / -4.6
+  pca      -7.1 / -4.5
+  none     -1.0 / -2.0
+  none_c   -2.4 / -3.8
+  oracle   +0.0 / +0.1

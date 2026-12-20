@@ -1,0 +1,78 @@
+                           match  proj:new  proj:old  proj:far  proj:x10   own:new   own:old   own:far   own:x10
+gw                          68.2      59.7      59.7      56.4      63.1      59.5      59.6      56.5      62.8
+isomap                      65.9      57.5      57.6      55.1      60.7      57.5      57.5      55.5      60.5
+pca                         63.2      57.4      57.5      54.6      58.8      57.1      57.1      54.8      58.6
+gw both ways                68.7      59.8      60.0      56.3      63.4      59.6      59.8      56.7      63.1
+gw+isomap+pca both          68.4      59.1      59.4      55.6      61.5      59.1      59.4      56.9      61.9
+true                        78.8      61.8      61.4      57.7      64.8      61.7      61.3      57.8      64.8
+true metric                 77.6      61.8      61.6      57.9      65.0      61.6      61.2      57.7      64.5
+none                        65.9      53.0      53.2      54.9      54.1      52.8      52.8      54.5      53.7
+none metric                 65.7      54.8      54.8      56.0      56.7      54.6      54.7      55.5      56.4
+same                        53.0      50.4      50.6      51.3      50.7      50.9      50.8      52.8      51.2
+same metric                 59.1      50.7      50.7      52.3      50.7      51.1      50.8      52.8      51.0
+ref                         79.4      62.0      61.8      57.9      65.1      62.1      61.8      58.0      65.2
+ref metric                  78.3      61.7      61.5      58.1      64.8      61.5      61.3      58.0      64.5
+true attributes            100.0      92.1      91.6      78.0      92.2      91.3      91.0      78.8      91.5
+true - none                 match     +12.87 [+11.86,+13.89] 6/6 | with families [ 9.6 16.1]
+true - none                 proj:new  +8.87 [+7.89,+9.86] 6/6 | with families [ 5.8 12.2]
+true - none                 proj:old  +8.27 [+7.09,+9.44] 6/6 | with families [ 5.2 11.8]
+true - none                 proj:far  +2.80 [+1.96,+3.65] 6/6 | with families [1.2 4.5]
+true - none                 proj:x10  +10.68 [+9.86,+11.50] 6/6 | with families [ 7.2 14.3]
+true - none                 own:new   +8.91 [+7.95,+9.88] 6/6 | with families [ 6.  12.2]
+true - none                 own:old   +8.45 [+7.00,+9.91] 6/6 | with families [ 5.4 11.9]
+true - none                 own:far   +3.31 [+2.40,+4.21] 6/6 | with families [1.7 5. ]
+true - none                 own:x10   +11.11 [+10.56,+11.67] 6/6 | with families [ 7.6 14.7]
+true metric - none metric          match     +11.91 [+10.55,+13.27] 6/6 | with families [ 8.6 15.3]
+true metric - none metric          proj:new  +7.08 [+5.91,+8.25] 6/6 | with families [4.5 9.8]
+true metric - none metric          proj:old  +6.80 [+5.27,+8.32] 6/6 | with families [4.1 9.8]
+true metric - none metric          proj:far  +1.97 [+1.22,+2.73] 6/6 | with families [0.5 3.5]
+true metric - none metric          proj:x10  +8.26 [+7.86,+8.66] 6/6 | with families [ 5.4 11.3]
+true metric - none metric          own:new   +7.03 [+5.75,+8.31] 6/6 | with families [4.4 9.9]
+true metric - none metric          own:old   +6.55 [+5.48,+7.61] 6/6 | with families [4.1 9.4]
+true metric - none metric          own:far   +2.25 [+1.66,+2.83] 6/6 | with families [0.8 3.8]
+true metric - none metric          own:x10   +8.07 [+7.36,+8.79] 6/6 | with families [ 5.4 11.1]
+true - none metric          match     +13.08 [+11.98,+14.18] 6/6 | with families [ 9.8 16.3]
+true - none metric          proj:new  +7.07 [+5.84,+8.30] 6/6 | with families [ 4.3 10.1]
+true - none metric          proj:old  +6.64 [+5.53,+7.74] 6/6 | with families [3.8 9.6]
+true - none metric          proj:far  +1.74 [+1.04,+2.43] 6/6 | with families [0.3 3.2]
+true - none metric          proj:x10  +8.11 [+7.18,+9.03] 6/6 | with families [ 5.  11.2]
+true - none metric          own:new   +7.18 [+5.94,+8.41] 6/6 | with families [ 4.3 10.2]
+true - none metric          own:old   +6.62 [+5.66,+7.59] 6/6 | with families [4.  9.4]
+true - none metric          own:far   +2.27 [+1.67,+2.88] 6/6 | with families [0.8 3.9]
+true - none metric          own:x10   +8.38 [+7.42,+9.34] 6/6 | with families [ 5.4 11.4]
+true - gw                   match     +10.61 [+9.29,+11.92] 6/6 | with families [ 6.8 14.6]
+true - gw                   proj:new  +2.14 [+1.25,+3.03] 6/6 | with families [-0.6  5.1]
+true - gw                   proj:old  +1.74 [+0.61,+2.88] 5/6 | with families [-1.4  5. ]
+true - gw                   proj:far  +1.31 [+0.74,+1.87] 6/6 | with families [-0.4  3. ]
+true - gw                   proj:x10  +1.76 [+0.81,+2.71] 6/6 | with families [-1.2  5. ]
+true - gw                   own:new   +2.25 [+1.52,+2.98] 6/6 | with families [-0.4  5. ]
+true - gw                   own:old   +1.69 [+0.41,+2.97] 5/6 | with families [-1.3  4.9]
+true - gw                   own:far   +1.24 [+0.58,+1.91] 5/6 | with families [-0.4  2.9]
+true - gw                   own:x10   +2.02 [+0.98,+3.07] 6/6 | with families [-0.7  5.2]
+true - gw both ways         match     +10.08 [+9.24,+10.92] 6/6 | with families [ 6.4 14. ]
+true - gw both ways         proj:new  +2.00 [+1.25,+2.75] 6/6 | with families [-0.7  4.8]
+true - gw both ways         proj:old  +1.40 [+0.24,+2.55] 5/6 | with families [-1.7  4.7]
+true - gw both ways         proj:far  +1.44 [+0.91,+1.97] 6/6 | with families [-0.4  3.3]
+true - gw both ways         proj:x10  +1.44 [+0.20,+2.67] 5/6 | with families [-1.6  4.8]
+true - gw both ways         own:new   +2.14 [+1.70,+2.58] 6/6 | with families [-0.5  4.9]
+true - gw both ways         own:old   +1.51 [+0.33,+2.70] 5/6 | with families [-1.4  4.7]
+true - gw both ways         own:far   +1.11 [+0.52,+1.70] 6/6 | with families [-0.7  2.9]
+true - gw both ways         own:x10   +1.74 [+0.67,+2.81] 6/6 | with families [-1.1  5. ]
+true - gw+isomap+pca both   match     +10.37 [+9.42,+11.31] 6/6 | with families [ 6.8 14.1]
+true - gw+isomap+pca both   proj:new  +2.68 [+0.96,+4.41] 6/6 | with families [-0.6  6.1]
+true - gw+isomap+pca both   proj:old  +2.01 [+0.12,+3.90] 5/6 | with families [-1.7  6. ]
+true - gw+isomap+pca both   proj:far  +2.06 [+1.82,+2.30] 6/6 | with families [0.5 3.7]
+true - gw+isomap+pca both   proj:x10  +3.26 [+1.87,+4.66] 6/6 | with families [-0.3  6.8]
+true - gw+isomap+pca both   own:new   +2.64 [+0.85,+4.43] 6/6 | with families [-0.6  5.9]
+true - gw+isomap+pca both   own:old   +1.89 [-0.05,+3.83] 5/6 | with families [-1.6  5.8]
+true - gw+isomap+pca both   own:far   +0.84 [+0.48,+1.19] 6/6 | with families [-0.6  2.4]
+true - gw+isomap+pca both   own:x10   +2.90 [+1.55,+4.25] 6/6 | with families [-0.5  6.4]
+true - ref                  match     -0.61 [-1.56,+0.33] 1/6 | with families [-1.8  0.5]
+true - ref                  proj:new  -0.22 [-0.66,+0.22] 2/6 | with families [-1.5  1. ]
+true - ref                  proj:old  -0.35 [-1.42,+0.71] 2/6 | with families [-1.9  1.1]
+true - ref                  proj:far  -0.17 [-0.61,+0.26] 2/6 | with families [-1.   0.6]
+true - ref                  proj:x10  -0.31 [-1.05,+0.43] 2/6 | with families [-1.5  0.8]
+true - ref                  own:new   -0.35 [-0.88,+0.17] 1/6 | with families [-1.6  0.9]
+true - ref                  own:old   -0.48 [-1.30,+0.34] 1/6 | with families [-2.   0.9]
+true - ref                  own:far   -0.20 [-0.50,+0.10] 2/6 | with families [-0.9  0.5]
+true - ref                  own:x10   -0.39 [-1.04,+0.26] 1/6 | with families [-1.6  0.7]

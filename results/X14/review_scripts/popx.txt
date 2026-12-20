@@ -1,0 +1,11 @@
+population: distance from practised; own asymmetry (0 = symmetric)
+[(0, np.float64(0.025)), (np.float64(0.142), np.float64(0.022)), (np.float64(0.104), np.float64(0.017)), (np.float64(0.113), np.float64(0.011)), (np.float64(0.105), np.float64(0.014)), (np.float64(0.103), np.float64(0.005)), (np.float64(0.11), np.float64(0.008))]
+practised {'true': np.float64(78.6), 'none': np.float64(66.1), 'met': np.float64(85.6), 'ref': np.float64(79.1)} true-none +12.55 [+11.45,+13.65] 6/6
+new0 {'true': np.float64(65.7), 'none': np.float64(65.2), 'met': np.float64(70.5), 'ref': np.float64(66.2)} true-none +0.54 [-1.45,+2.52] 3/6
+new1 {'true': np.float64(61.1), 'none': np.float64(60.4), 'met': np.float64(65.1), 'ref': np.float64(61.7)} true-none +0.71 [-1.08,+2.49] 4/6
+new2 {'true': np.float64(65.3), 'none': np.float64(62.9), 'met': np.float64(70.6), 'ref': np.float64(66.0)} true-none +2.33 [+0.70,+3.96] 6/6
+new3 {'true': np.float64(60.7), 'none': np.float64(60.3), 'met': np.float64(64.9), 'ref': np.float64(61.7)} true-none +0.34 [-0.66,+1.35] 3/6
+new4 {'true': np.float64(71.6), 'none': np.float64(68.3), 'met': np.float64(76.6), 'ref': np.float64(72.8)} true-none +3.27 [+2.47,+4.07] 6/6
+new5 {'true': np.float64(74.7), 'none': np.float64(68.0), 'met': np.float64(79.1), 'ref': np.float64(75.0)} true-none +6.63 [+5.13,+8.13] 6/6
+true-none over POPULATIONS (6), seeds averaged: +2.30 [-0.23,+4.84] 6/6 [0.5 0.7 2.3 0.3 3.3 6.6]
+met-none over populations +6.95 [+4.26,+9.63] 6/6
