@@ -1,0 +1,118 @@
+## Leak checks. twin: partners scrambled, 50 expected; rules: symmetric population, accuracy minus its average over the 48 relative symmetries, 0 expected. Alarm above z = 3.09
+  pca            twin +0.09 (z +1.0)   rules +0.00 (z +0.0)
+  ica            twin -0.02 (z -0.2)   rules +0.17 (z +0.6)
+  isomap         twin -0.02 (z -0.2)   rules -0.61 (z -1.9)
+  isomap_ica     twin +0.06 (z +0.7)   rules +0.22 (z +0.7)
+  gw             twin +0.00 (z +0.0)   rules +0.34 (z +1.0)
+  memory         twin -0.08 (z -1.0)   rules -0.16 (z -0.6)
+  memory_c       twin -0.04 (z -0.5)   rules +0.47 (z +1.7)
+  untrained      twin -0.01 (z -0.1)   rules +0.19 (z +0.7)
+  untrained_c    twin -0.14 (z -1.6)   rules -0.87 (z -3.3)
+  true           twin +0.14 (z +1.6)   rules +0.23 (z +0.9)
+  true_c         twin -0.03 (z -0.3)   rules -0.09 (z -0.4)
+  none           twin -0.02 (z -0.2)   rules +0.49 (z +2.1)
+  none_c         twin +0.10 (z +1.1)   rules -0.14 (z -0.5)
+  same           twin -0.02 (z -0.3)   rules +0.46 (z +1.7)
+  same_c         twin +0.08 (z +0.9)   rules -0.00 (z -0.0)
+  met            twin +0.06 (z +0.8)   rules +0.08 (z +0.3)
+  met_c          twin +0.06 (z +0.7)   rules +0.03 (z +0.1)
+  ref            twin +0.10 (z +1.2)   rules +0.16 (z +0.6)
+  ref_c          twin +0.01 (z +0.1)   rules -0.01 (z -0.0)
+  leak           twin +5.28 (z +58.9)   rules +4.90 (z +87.0)   ALARM
+  deliberate leaks noticed: [np.True_, np.True_] | passed: True
+
+## 1. DIRECT MATCHING of two unfamiliar families: percentile of the true partner (50 = chance)
+  met        (met         )   84.9
+  ref        (ref         )   78.6
+  true       (true        )   78.6
+  none       (none        )   65.5
+  same       (same_c      )   55.6
+  untrained  (untrained_c )   55.4
+  conventional (gw)   68.1  | all: {'pca': 63.4, 'ica': 60.2, 'isomap': 65.3, 'isomap_ica': 57.4, 'gw': 68.1, 'memory': 52.9, 'memory_c': 55.9} | oracle 100.0
+  true - none                                  +13.10  [+12.69, +13.51]  >0: 6/6
+  true - same_c                                +23.03  [+21.70, +24.36]  >0: 6/6
+  true - untrained_c                           +23.23  [+21.43, +25.03]  >0: 6/6
+  true - ref                                    -0.03  [-0.63, +0.58]  >0: 2/6
+  true - met                                    -6.32  [-7.07, -5.56]  >0: 0/6
+  true - best conventional (gw)                +10.52  [+9.13, +11.90]  >0: 6/6
+  positive control: met - none                 +19.42  [+18.94, +19.90]  >0: 6/6
+  true - none over seeds AND families [+10.22, +15.88]; by family {'buried_magnet': 12.6, 'call_centre': 14.0, 'fault_tree': 16.4, 'flight_times': 12.2, 'magnet_memory': 15.9, 'polarimeter': 7.3, 'quote_board': 13.2, 'retention': 13.5, 'robot_arm': 11.7, 'sun_panels': 14.5, 'tax_benefit': 15.2, 'xray_disc': 10.7}
+  secondary, nearest is the partner / best one-to-one assignment, % (chance 1.6): {'none': (3.1, 3.5), 'same': (3.1, 3.4), 'untrained': (2.6, 3.0), 'met': (11.3, 14.8), 'true': (7.8, 10.0), 'ref': (8.1, 10.3), 'gw': (5.0, 5.6)}
+
+## 3a. RULE TRANSFER between two unfamiliar families: accuracy on J after 64 answers on I (50 = chance)
+  met        (met         )   64.3
+  ref        (ref         )   61.1
+  true       (true        )   61.4
+  none       (none_c      )   54.3
+  same       (same_c      )   53.1
+  untrained  (untrained_c )   52.8
+  conventional (gw)   59.3  | all: {'pca': 57.0, 'ica': 56.0, 'isomap': 57.9, 'isomap_ica': 54.5, 'gw': 59.3, 'memory': 50.6, 'memory_c': 52.8} | oracle 92.1
+  true - none_c                                 +7.12  [+6.00, +8.23]  >0: 6/6
+  true - same_c                                 +8.29  [+7.13, +9.45]  >0: 6/6
+  true - untrained_c                            +8.62  [+7.32, +9.91]  >0: 6/6
+  true - ref                                    +0.30  [+0.01, +0.59]  >0: 4/6
+  true - met                                    -2.88  [-3.70, -2.06]  >0: 0/6
+  true - best conventional (gw)                 +2.09  [+1.30, +2.88]  >0: 6/6
+  positive control: met - none                 +10.00  [+9.13, +10.87]  >0: 6/6
+  true - none over seeds AND families [+4.62, +9.60]; by family {'buried_magnet': 6.4, 'call_centre': 8.0, 'fault_tree': 9.2, 'flight_times': 7.6, 'magnet_memory': 9.2, 'polarimeter': 3.2, 'quote_board': 6.7, 'retention': 6.8, 'robot_arm': 5.1, 'sun_panels': 8.6, 'tax_benefit': 8.6, 'xray_disc': 5.9}
+  the same with ten PRACTISED rules: {'none': 53.9, 'same': 52.8, 'untrained': 52.5, 'met': 64.4, 'true': 61.2, 'ref': 61.0, 'pca': 57.1, 'ica': 55.8, 'isomap': 57.9, 'isomap_ica': 54.4, 'gw': 59.4, 'memory': 50.6, 'memory_c': 52.7, 'oracle': 91.5}
+
+## 2. TRANSITIVE COMPOSITION, matching: own twist's partner minus the other twist's partner
+  bridge itself, paired in training            +47.58  [+47.11, +48.05]  >0: 6/6
+      levels: own 99.9  other 52.3  natural 52.2
+  two steps, never paired                      +47.59  [+46.65, +48.53]  >0: 6/6
+      levels: own 99.8  other 52.3  natural 52.4
+  ENDPOINTS, three steps, never paired         +47.60  [+46.89, +48.31]  >0: 6/6
+      levels: own 99.8  other 52.2  natural 52.9
+  chain1 alone: twist 1 minus twist 2          +47.64  [+46.98, +48.30]  >0: 6/6
+  chain2 alone: twist 2 minus twist 1          +47.56  [+46.76, +48.35]  >0: 6/6
+  own minus natural partner (endpoints)        +46.93  [+46.05, +47.80]  >0: 6/6
+  level of the own partner minus 50            +49.78  [+49.71, +49.86]  >0: 6/6
+  middle link only (mid): own minus other       -1.64  [-2.71, -0.56]  >0: 0/6
+  chains minus middle-only networks            +49.23  [+47.50, +50.97]  >0: 6/6
+  no bridge (cut): twist 1 minus twist 2        -6.25  [-32.20, +19.70]  >0: 3/6
+  no bridge (cut): natural minus mean of twists  +4.27  [-15.02, +23.55]  >0: 2/6
+  positive control, all pairs trained (direct1) +47.68  [+46.91, +48.45]  >0: 6/6
+  share of direct pairing reached at the endpoints: 1.00
+      levels of the explicit chain: own 94.0
+  conventional rival: explicit chain of fitted maps +41.87  [+37.49, +46.26]  >0: 6/6
+  networks minus explicit chain                 +5.72  [+1.26, +10.19]  >0: 6/6
+
+## 3b. RULE TRANSFER along the chain: accuracy under the own twist minus under the other twist
+  bridge itself, paired in training            +41.24  [+34.83, +47.66]  >0: 6/6
+      levels: own 89.7  other 48.5  natural 49.3
+  two steps, never paired                      +41.13  [+34.51, +47.75]  >0: 6/6
+      levels: own 89.4  other 48.3  natural 49.4
+  ENDPOINTS, three steps, never paired         +40.74  [+34.04, +47.44]  >0: 6/6
+      levels: own 89.1  other 48.4  natural 49.3
+  chain1 alone: twist 1 minus twist 2          +40.65  [+34.17, +47.12]  >0: 6/6
+  chain2 alone: twist 2 minus twist 1          +40.84  [+33.88, +47.80]  >0: 6/6
+  own minus natural partner (endpoints)        +39.81  [+38.19, +41.44]  >0: 6/6
+  level of the own partner minus 50            +39.10  [+37.58, +40.62]  >0: 6/6
+  middle link only (mid): own minus other       -1.03  [-2.47, +0.40]  >0: 0/6
+  chains minus middle-only networks            +41.77  [+34.49, +49.06]  >0: 6/6
+  no bridge (cut): twist 1 minus twist 2        -0.90  [-25.00, +23.21]  >0: 4/6
+  no bridge (cut): natural minus mean of twists  +1.35  [-12.05, +14.74]  >0: 3/6
+  positive control, all pairs trained (direct1) +41.87  [+35.64, +48.10]  >0: 6/6
+  share of direct pairing reached at the endpoints: 0.97
+      levels of the explicit chain: own 84.5
+  conventional rival: explicit chain of fitted maps +35.90  [+29.11, +42.69]  >0: 6/6
+  networks minus explicit chain                 +4.84  [+3.13, +6.55]  >0: 6/6
+
+## SIDE TEST (no verdict): the same families and instances, items from populations unlike the practised one
+  matching {'true': 66.6, 'none': 64.5, 'same': 53.8, 'untrained': 54.1, 'met': 71.4, 'ref': 66.9, 'gw': 57.5}
+  true - none                                   +2.05  [-1.35, +5.45]  >0: 5/6
+  true - best conventional (gw)                 +9.13  [+4.62, +13.63]  >0: 6/6
+  rule transfer {'true': 52.8, 'none': 51.0, 'same': 51.2, 'untrained': 51.1, 'met': 53.9, 'ref': 52.7, 'gw': 53.4}
+  true - none                                   +1.79  [-0.37, +3.94]  >0: 5/6
+  true - best conventional (gw)                 -0.58  [-1.72, +0.56]  >0: 2/6
+
+VERDICTS
+  1: SUPPORTED
+  1 practical: SUPPORTED
+  3a: SUPPORTED
+  3a practical: SUPPORTED
+  2: SUPPORTED
+  2 replaces the natural relation: YES
+  3b: SUPPORTED
+  3b replaces the natural relation: YES
