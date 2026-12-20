@@ -1,8 +1,11 @@
-import sys, numpy as np, torch; sys.path.insert(0, 'experiments/x14'); from x14 import *; from test14 import shuffle, pct, learn, lift
-def test_twist_keeps_population_and_inverts():
+import sys, numpy as np, pytest, torch; sys.path.insert(0, 'experiments/x14'); import x14; from x14 import *; from test14 import shuffle, pct, learn, lift
+@pytest.fixture(autouse=True, params=['full', 'flip', 'cycle'])
+def every_twist(request, monkeypatch): monkeypatch.setattr(x14, 'TWIST', request.param); return request.param
+def test_twist_keeps_population_and_inverts(every_twist):
     x = WORLD['asym'](np.random.default_rng(1), 20000)
     for s in range(6):
-        a, b = twist(s, 1), twist(s, 2); assert all(i != j for i, j in zip(a.p, b.p)) and all(a.p[j] != j and b.p[j] != j for j in range(3))
+        a, b = twist(s, 1), twist(s, 2); assert (a.p, tuple(a.s)) != (b.p, tuple(b.s)); d = lambda u, v: np.abs(u - v).mean(); assert min(d(a(x), x), d(b(x), x), d(a(x), b(x))) > .12
+        if every_twist != 'flip': assert all(i != j for i, j in zip(a.p, b.p)) and all(a.p[j] != j and b.p[j] != j for j in range(3))
         for t in (a, b): y = t(x); assert np.abs(np.sort(x, 0) - np.sort(y, 0)).mean() < .004 and np.abs(np.corrcoef(y.T) - np.eye(3)).max() < .03 and np.abs(t.inv()(y) - x).max() < .01
 def stream(name, n=400):
     """what the training loop draws for pairs, as bytes"""

@@ -37,7 +37,8 @@ def twist(seed, k=1, world='asym'):
     """two twists per seed, k = 1 or 2. full: each moves every attribute, and they send every attribute to different places. flip: each reverses two of the three attributes; natural, twist 1 and twist 2 are then equally far apart"""
     r = np.random.default_rng([seed, 1402])
     if TWIST == 'flip': o = r.permutation(3); s = np.full(3, -1); s[o[k - 1]] = 1; return Twist((0, 1, 2), s, world)
-    if TWIST == 'cycle': return Twist([(1, 2, 0), (2, 0, 1)][(r.integers(2) + k - 1) % 2], (1, 1, 1), world); c = [(1, 2, 0), (2, 0, 1)]; i = r.integers(2); s1, s2 = r.choice([-1, 1], 3), r.choice([-1, 1], 3); return Twist(c[i], s1, world) if k == 1 else Twist(c[1 - i], s2, world)
+    if TWIST == 'cycle': return Twist([(1, 2, 0), (2, 0, 1)][(r.integers(2) + k - 1) % 2], (1, 1, 1), world)
+    c = [(1, 2, 0), (2, 0, 1)]; i = r.integers(2); s1, s2 = r.choice([-1, 1], 3), r.choice([-1, 1], 3); return Twist(c[i], s1, world) if k == 1 else Twist(c[1 - i], s2, world)
 def groups(seed): K = list(KINDS); o = np.random.default_rng([seed, 1403]).permutation(len(K)); return [[K[i] for i in o[4 * g:4 * g + 4]] for g in range(4)]          # halves: groups 0, 1 and groups 2, 3
 EDGES = dict(chain=[(0, 1), (1, 2), (2, 3)], cut=[(0, 1), (2, 3)], direct=[(a, b) for a in range(4) for b in range(a + 1, 4)])
 def free(makers):
