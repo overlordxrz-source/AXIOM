@@ -7,7 +7,8 @@ def test_both_supported(): assert [x.split(':')[0] for x in S.conclude(arms(**GO
 def test_audit_case_fails_both(): p, v = S.conclude(arms(true=63, met=60, conv=70), arms(), True); assert p.startswith('UNINFORMATIVE') and v.startswith('REJECTED')
 def test_pairing_effect_without_practical_value(): p, v = S.conclude(arms(**GOOD, conv=75), arms(**GOOD), True); assert p == 'SUPPORTED' and v.startswith('REJECTED')
 def test_matching_must_improve_too(): assert S.conclude(arms(**GOOD), arms(true=60, met=60), True)[0] == 'UNDECIDED'
-def test_untrained_must_be_beaten(): assert S.conclude(arms(**GOOD, untrained=67), arms(**GOOD), True)[0] == 'UNDECIDED'
+def test_pairing_effect_without_beating_untrained(): assert S.conclude(arms(**GOOD, untrained=67), arms(**GOOD), True)[0].startswith('PAIRING EFFECT ONLY')
+def test_control_must_beat_untrained_too(): assert S.conclude(arms(**GOOD, untrained=69), arms(**GOOD), True)[0].startswith('UNINFORMATIVE')
 def test_shuffled_must_be_beaten(): assert S.conclude(arms(**GOOD, shuf=67), arms(**GOOD), True)[0] == 'UNDECIDED'
 def test_small_gain(): assert S.conclude(arms(true=60.5, met=70), arms(**GOOD), True)[0] == 'NO USEFUL GAIN'
 def test_leak_blocks_every_claim(): assert all(x.startswith('NO CLAIM') for x in S.conclude(arms(**GOOD), arms(**GOOD), False))

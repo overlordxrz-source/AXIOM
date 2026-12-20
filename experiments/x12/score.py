@@ -10,11 +10,12 @@ def leak(ex, arms):
     z = {a: np.mean(ex[a]) / (np.std(ex[a], ddof=1) / len(ex[a]) ** .5 + 1e-12) for a in arms}; al = {a: bool(z[a] > 3.09) for a in arms}; return al['leak_control'] and not any(v for a, v in al.items() if a != 'leak_control'), z, al
 def conclude(acc, match, leak_ok):
     """acc, match: arm -> one value per seed on the blind families, no examples. 'conv' = the conventional method that is best ON the blind families (a harder rival than any that could be chosen in advance)"""
-    d = lambda t, b: ci(np.asarray(t['true']) - np.asarray(t[b])); met = np.mean(np.asarray(acc['met']) - np.asarray(acc['none'])); a, m = {b: d(acc, b) for b in ('none', 'shuf', 'untrained')}, {b: d(match, b) for b in ('none', 'shuf', 'untrained')}
+    d = lambda t, b: ci(np.asarray(t['true']) - np.asarray(t[b])); met = min(np.mean(np.asarray(acc['met']) - np.asarray(acc[b])) for b in ('none', 'untrained')); a, m = {b: d(acc, b) for b in ('none', 'shuf', 'untrained')}, {b: d(match, b) for b in ('none', 'shuf', 'untrained')}
     if not leak_ok: return 'NO CLAIM: leak check failed', 'NO CLAIM: leak check failed'
     c = d(acc, 'conv'); value = 'SUPPORTED: beats the best conventional method' if c[1] > 0 else 'REJECTED: worse than the best conventional method' if c[2] < 0 else 'NOT SHOWN'
     if met < NEED: return 'UNINFORMATIVE: meeting the kinds in training does not help enough', value
     if a['none'][0] >= NEED and min(v[1] for v in (*a.values(), *m.values())) > 0: return 'SUPPORTED', value
+    if a['none'][0] >= NEED and min(t[b][1] for t in (a, m) for b in ('none', 'shuf')) > 0: return 'PAIRING EFFECT ONLY: better than training without correspondences, but not shown to be better than an untrained network', value
     return 'NO USEFUL GAIN' if a['none'][2] < NEED else 'UNDECIDED', value
 def main(S):
     OUT = os.environ.get('X12_OUT', 'results/X12'); n = len(S); R = {s: json.load(open(f'{OUT}/eval_{s}.json')) for s in S}; Y = [e for s in S if os.path.exists(f'{OUT}/sym_{s}.json') for e in json.load(open(f'{OUT}/sym_{s}.json'))]; FAM = list(dict.fromkeys(e['family'] for e in R[S[0]] if e['group'] == 'blind'))
@@ -29,7 +30,7 @@ def main(S):
         print(f'\n## Leak check, symmetric population, {len(Y)} surfaces: accuracy minus the exact limit for the same questions (alarm above z = 3.09)'); [print(f'  {a:18s} {np.mean(ex[a]):+6.2f}  z = {z[a]:+6.2f}{"   ALARM" if al[a] else ""}') for a in arms]; print('  passed:', ok)
     else: ok = False; print('\n## Leak check: no symmetric runs found, so no claim can be made')
     for t, X, u in (('accuracy on known rules, minus 50', T, 50), ('matching percentile of the true partner, minus 50', Mt, 50)):
-        print(f'\n## PRIMARY, unfamiliar kinds, no examples: {t}'); [line(f'{a} ({ver[a]})', X[a].mean(1) - u) for a in X]; [line(f'true - {b}', (X['true'] - X[b]).mean(1)) for b in X if b != 'true']; line('positive control: met - none', (X['met'] - X['none']).mean(1))
+        print(f'\n## PRIMARY, unfamiliar kinds, no examples: {t}'); [line(f'{a} ({ver[a]})', X[a].mean(1) - u) for a in X]; [line(f'true - {b}', (X['true'] - X[b]).mean(1)) for b in X if b != 'true']; line('positive control: met - none', (X['met'] - X['none']).mean(1)); line('positive control: met - untrained', (X['met'] - X['untrained']).mean(1))
     f = T['true'] - T['none']; r = np.random.default_rng(0); bs = [f[r.integers(n, size=n)][:, r.integers(len(FAM), size=len(FAM))].mean() for _ in range(20000)]; print('  true - none by family', dict(zip(FAM, f.mean(0).round(1))), f'; families > 0: {(f.mean(0) > 0).sum()}/{len(FAM)}; interval over seeds AND families {np.percentile(bs, [2.5, 97.5]).round(2)}')
     print(f'  surface known up to symmetry {tab(acc("oracle_up_to_h")).mean() - 50:+.2f}; best conventional per family {np.stack([tab(acc(c)) for c in CV]).mean(1).max(0).mean() - 50:+.2f}')
     p, v = conclude({a: x.mean(1) for a, x in T.items()}, {a: x.mean(1) for a, x in Mt.items()}, ok); print(f'\nCONCLUSION 1, practice with correspondences helps to find new ones: {p}\nCONCLUSION 2, practical value: {v}')
