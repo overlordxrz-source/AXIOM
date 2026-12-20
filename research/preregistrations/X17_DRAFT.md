@@ -39,14 +39,14 @@ A learner that meets domains one after another, and keeps what it found **togeth
 ## Measures
 1. **Examples** to a fixed competence, per domain.
 2. **Total cost** to a checked solution: proposing, testing, learning, look-up, storage, false accepts, failures at the full budget.
-3. **Bits saved** by the learner's proposals on the next solution *before* it searches; and the share of the available bits, where these are known or bounded.
+3. **Place of the solution** in the learner's order *before* it searches (typical and total), and bits saved; the share of what was available only in the made-up world, where it is known.
 4. All of these by **position in the sequence** and by **distance** of the new domain from past ones.
 5. Verdict per curve: POSITIVE (falls below no memory), STILL FALLING or SATURATED (with the ideal curve), NO EFFECT, INTERFERENCE (worse than contents only), NEGATIVE (above no memory). Definitions and margins to be fixed by simulation.
 
 The owner's five distinctions are reported as five separate answers (table in the theory note). None is inferred from another.
 
 ## Gates, cheapest first
-- **A. Counting, no search:** on the natural list, how many bits do past formulas save on the next one, with contents only and with links, over random orders? This measures whether there is anything for links to find. **Stop this testbed if links save less than 1 bit per formula beyond contents after 50 formulas, or if re-dealt links save as much.**
+- **A. Counting, no search:** on the natural list, at what **place** does the true formula stand in the learner's order (typical and total tries), with no memory, contents only, links, and re-dealt links, over random orders? By sampling where candidates cannot all be listed. **Stop this testbed if, after 50 formulas, links do not halve the *total* tries against contents only, or if re-dealt links do as well.** *(Changed 2026-12-20 after review: the first version used bits, which do not measure search.)*
   It needs a public list of formulas; a download, for which the owner is asked.
 - **B. Made-up world:** the whole pipeline must recover the known curves, and report no effect in the negative control.
 - **C. Pilot on 20 natural domains,** spent afterwards: spread between orders, power simulation, budget.

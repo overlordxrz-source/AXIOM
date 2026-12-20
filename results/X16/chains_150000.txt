@@ -1,0 +1,4 @@
+n = 3: {'cases': 11025, 'known': 4946, 'two': 4946, 'one': 4946, 'known_not_two': 0, 'two_not_one': 0}
+n = 4: {'cases': 150000, 'known': 49073, 'two': 47178, 'one': 47039, 'known_not_two': 1895, 'two_not_one': 139}
+  smallest found: P known suffices, unknown P fails | surfaces [(3, 1, 0, 2), (2, 3, 1, 0)] | populations [(2, 1, 2, 1), (1, 2, 1, 2)]
+  smallest found: two surfaces suffice, one fails | surfaces [(2, 0, 3, 1), (3, 1, 2, 0), (1, 0, 2, 3)] | populations [(2, 1, 1, 2), (1, 1, 2, 2), (1, 2, 2, 1)]

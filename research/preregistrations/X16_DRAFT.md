@@ -20,6 +20,7 @@ For a single surface, **a bend of the surface and a change of the population can
 - practice on many populations may *lower* the score on the practised one;
 - a network that describes each surface alone may have a ceiling that one reading both surfaces together does not.
 
+**Settled 2026-12-20:** such a limit exists for rule transfer when bends are limited and the populations form a suitable loop ([Result 4](../foundations/X16_POPULATIONS.md)); its size is open.
 That is a possible mathematical limit for this architecture. It must be worked out before any training is bought.
 
 ## Gates, cheapest first

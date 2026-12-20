@@ -1,7 +1,8 @@
 # Unknown populations: what a reader of one surface can and cannot know (X16 theory note)
-Status: elementary arguments, 2026-12-20, **not yet independently reviewed**. Continues the [X14 note](X14_IDENTIFIABILITY.md). No novelty claimed.
+Status: elementary arguments, 2026-12-20, [independently reviewed](../reviews/REVIEW_X16_X17_THEORY.md) and corrected the same day. **Two conclusions of the first version were wrong; they are struck through below.** Continues the [X14 note](X14_IDENTIFIABILITY.md). No novelty claimed.
 
-**Why this note.** The X16 draft conjectured a "trap": since a bend of the surface and a change of the population look alike, a network that describes each surface alone might pay a price once populations vary. **In the ideal limit that conjecture is false, except in one specific case, given below.** So if a network loses ability on a new population, pure information theory is not a ready excuse.
+**Why this note.** The X16 draft conjectured a "trap": since a bend of the surface and a change of the population look alike, a network that describes each surface alone might pay a price once populations vary. ~~**In the ideal limit that conjecture is false, except in one specific case, given below.** So if a network loses ability on a new population, pure information theory is not a ready excuse.~~
+**Corrected:** the conjecture is false when every composite of admissible steps is itself one step (Result 2). **It is true in general when bends are limited, which is the practical case** (Result 4): there are families of lopsided populations, each unambiguous when known, on which a reader of both surfaces succeeds and no reader of one surface can always tell which attribute is which. Finding the partner in a list is not affected if surfaces are known up to bends and the 48 symmetries.
 
 ## Setting
 Items x ∈ X. A set 𝒢 of admissible surfaces, each one-to-one, and a set 𝒫 of admissible populations. A surface g with population P gives readings g(x) with law g#P. Pools are unlimited, so a reader knows the law exactly. Both surfaces of a pair share P.
@@ -9,43 +10,53 @@ Items x ∈ X. A set 𝒢 of admissible surfaces, each one-to-one, and a set �
 - **Two-surface reader:** may use both laws at once.
 - **Known or unknown P:** whether the reader is told which P ∈ 𝒫 applies.
 
-"Can match" means: right for every admissible pair of surfaces and every admissible population, up to probability zero, with different items kept apart.
+"Can match" (**exact matching**) means: right for every admissible pair of surfaces and every admissible population, up to probability zero, with different items kept apart. Maps are compared up to probability zero, and a pair may show the same surface twice.
+**List matching**, which the experiments score, asks only for the partner among independently drawn items. It is easier: for populations without atoms a one-surface reader has no ceiling if at every P the closed chains form a finite group.
 
 Call a one-to-one map σ **admissible from P to P′** if σ = h⁻¹∘g for some g, h ∈ 𝒢 and σ#P = P′. This says: reading law g#P = h#P′, so the pair (g, P) with item x cannot be told from the pair (h, P′) with item σ(x).
 
 ## Result 1. When matching is possible
-1. **P known, either reader:** possible only if no admissible σ from P to P, other than the identity, exists.
-2. **P unknown, two-surface reader:** possible only if for all P, P′ ∈ 𝒫 there is at most one admissible σ from P to P′.
+1. **P known, either reader:** possible **if and only if** no admissible σ from P to P, other than the identity, exists.
+2. **P unknown, two-surface reader:** possible **if and only if** for all P, P′ ∈ 𝒫 there is at most one admissible σ from P to P′.
 3. **P unknown, one-surface reader:** possible **if and only if** every closed chain P₀ → P₁ → … → P₀ of admissible maps and their inverses composes to the identity.
 
 **Proof of 3.** Suppose a matching d exists. Put δ(P, x) = d(g(x), g#P). It does not depend on g, since the same item must get equal descriptions on all surfaces. If σ = h⁻¹g is admissible from P to P′, then g(x) = h(σx) and the laws agree, so δ(P, x) = δ(P′, σx). Around a closed chain with composite τ this gives δ(P₀, x) = δ(P₀, τx), and since different items must be kept apart, τ = identity.
-Conversely, let all closed chains compose to the identity. Call populations linked if a chain joins them. In each class pick one P₀, and for P in the class let c_P be the composite of any chain from P to P₀; it does not depend on the chain. Define d(r, law) = (class, c_P(g⁻¹(r))) for any (g, P) with that law. If (h, P′) has the same law, then σ = h⁻¹g is admissible from P to P′ and c_P′∘σ = c_P, so d is well defined. Two surfaces sharing P give the same item the same value, and different items different values. ∎ *(Measurability is assumed, not checked, when 𝒢 and 𝒫 are infinite.)*
-**Proof of 2.** If σ ≠ σ′ are both admissible from P to P′, with σ = h⁻¹g and σ′ = h′⁻¹g′, then the pairs of surfaces (g, g′) under P and (h, h′) under P′ give the same two laws. Reading g(x) = h(σx) has partner g′(x) in the first case and h′(σx) = g′(σ′⁻¹σx) in the second. These differ on a set of positive probability, so no rule is right in both. **1** is the case of one population. (For the one-surface reader it also follows from chains of length one.) ∎
+Conversely, let all closed chains compose to the identity. Call populations linked if a chain joins them. In each class pick one P₀, and for P in the class let c_P be the composite of any chain from P to P₀; it does not depend on the chain. Define d(r, law) = (class, c_P(g⁻¹(r))) for one chosen (g, P) per law. If (h, P′) has the same law, then σ = h⁻¹g is admissible from P to P′ and c_P′∘σ = c_P, so d is well defined. Two surfaces sharing P give the same item the same value, and different items different values. ∎ *(Measurability is assumed, not checked, when 𝒢 and 𝒫 are infinite.)*
+**Proof of 2.** If σ ≠ σ′ are both admissible from P to P′, with σ = h⁻¹g and σ′ = h′⁻¹g′, then the pairs of surfaces (g, g′) under P and (h, h′) under P′ give the same two laws. Reading g(x) = h(σx) has partner g′(x) in the first case and h′(σx) = g′(σ′⁻¹σx) in the second. These differ on a set of positive probability, so no rule is right in both. *Converse:* if (g, g′, P) and (h, h′, P′) give the same two laws and g(x) = h(y), then y = σx, and σ′ = h′⁻¹g′ is admissible from P to P′ as well; so σ = σ′ and h′(y) = g′(x). **1** is the case of one population. (For the one-surface reader it also follows from chains of length one.) ∎
 
 ## Result 2. When is nothing lost by not knowing the population?
-Let Γ be the group generated by all maps h⁻¹g with g, h ∈ 𝒢. Every composite of a closed chain from P to P lies in Γ and preserves P.
+Let Γ be the group generated by all maps h⁻¹g with g, h ∈ 𝒢 (all surfaces having the same image; otherwise speak of chains only). Every composite of a closed chain from P to P lies in Γ and preserves P.
 - **Sufficient for all three readers:** no element of Γ except the identity preserves any P ∈ 𝒫.
-- **If moreover every element of Γ is itself one admissible step** (chains can be shortened), the condition is also necessary, and 1, 2 and 3 say the same thing. Nothing is lost by not knowing P, and nothing is lost by reading each surface alone.
+- **If moreover every element of Γ has the form h⁻¹g** (chains can be shortened), the condition is also necessary, and 1, 2 and 3 say the same thing. Nothing is lost by not knowing P, and nothing is lost by reading each surface alone.
 
-**The exception is real, but needs hidden symmetry.** The three readers can differ only if some P has a symmetry that lies in Γ but is not one admissible step. Checked by computer ([chains.py](../../experiments/x16/chains.py)): matching decided directly agrees with the conditions of Result 1 in all cases tried.
+**The exception needs hidden symmetry, and limited bends supply it** for every independent population whenever small bends add up to any bend. It also needs a loop of populations in 𝒫 (Result 4). The three readers can differ only if some P has a symmetry that lies in Γ but is not one admissible step. Checked by computer ([chains.py](../../experiments/x16/chains.py), [output](../../results/X16/chains_150000.txt)): matching decided directly agrees with the conditions of Result 1 in all cases tried.
 |items|cases|P known suffices, unknown P fails|two surfaces suffice, one fails|
 |---|---|---|---|
-|3 (all sets of surfaces, up to 3 of 10 populations)|11,025|0|0|
+|3 (all sets of surfaces, up to 3 of 10 populations); by the review, three items never separate the readers, whatever the weights|11,025|0|0|
 |4 (random sets)|150,000|1,895|139|
 
 Example for the first: surfaces 3102 and 2310, populations (2,1,2,1) and (1,2,1,2). For the second: surfaces 2031, 3120, 1023, populations (2,1,1,2), (1,1,2,2), (1,2,2,1).
 *(A first version of this note claimed an example with three items. The search shows there is none of that size in the cases covered; the claim was wrong and is replaced by the table.)*
 
 ## Result 3. If any bend is admissible, unlabelled readings never say which attribute is which
-Let attributes be independent with continuous distributions, and let 𝒢 be closed under increasing changes of scale of each attribute and under the 48 turns. Then for **every** such P, all 48 rank symmetries (give attribute j the rank of attribute k, perhaps reversed) are admissible and preserve P.
-*Proof.* Replacing x_j by Q_j(F_k(x_k)) is an increasing change of scale of x_k followed by a swap. ∎
+Let attributes be independent, each with a continuous and strictly increasing distribution function on its whole range, and let 𝒢 be closed, on the item side, under increasing changes of scale of each attribute and under the 48 signed permutations. Then for **every** such P, all 48 rank symmetries (give attribute j the rank of attribute k, perhaps reversed) are admissible and preserve P.
+*Proof.* Replacing x_j by Q_j(F_k(x_k)) is an increasing change of scale of x_k followed by a swap. For a reversed rank use Q_j(1 − F_k(x_k)): a reflection, then an increasing change. ∎ (With a gap in a distribution the claim can fail: the gap tells the attributes apart.)
 **So lopsidedness helps only as far as bends are limited.** A lopsided population tells the attributes apart only because the usual bends are too weak to turn one attribute's distribution into another's. This is a matter of degree: it depends on the *pair* (population, usual bends), not on the population alone.
-What survives under all 48 are descriptions such as the sorted distances of the three ranks from the middle. They keep almost all items apart, so **matching has no ceiling below 100 even here**, while rule transfer does (X14 note, section 3).
+What survives under all 48 are descriptions such as the sorted distances of the three ranks from the middle. They keep almost all items apart. ~~So **matching has no ceiling below 100 even here**, while rule transfer does (X14 note, section 3).~~ **Corrected:** if 𝒢 is *one* surface composed with all bends and the 48 symmetries, at most 48 maps in Γ preserve P, so **list** matching has no ceiling below 100, while exact matching is impossible (Result 1) and rule transfer has a ceiling. For a larger 𝒢, such as all one-to-one maps, list matching can be hopeless too.
+
+## Result 4 (found by the reviewer, 2026-12-20). With limited bends, a loop of populations defeats every reader of one surface
+Let bends change the two halves of an attribute's scale by a limited amount, and let all 48 signed permutations be allowed. There are ten lopsided populations such that
+- each one alone is unambiguous (the nearest other turn needs 4.85 times the allowed bend), and any two are joined by at most one admissible map. So a reader who knows the population succeeds, and so does a reader of both surfaces who does not know it;
+- neighbours are joined, and once round the loop attributes 1 and 2 have changed places.
+
+By Result 1.3 **no reader of one surface can be right on all ten.** Checked again independently: [loop.py](../../experiments/x16/loop.py), [output](../../results/X16/loop.txt).
+*In words:* each small step is harmless, but the steps add up to an exchange. A reader that names the attributes consistently along the way arrives with the names swapped. Two surfaces seen together never need names, only agreement.
+*Not shown:* how large the loss is (the errors can be confined to one cut of the loop), and whether X14's populations contain such a loop. With one shape number per attribute it does not happen, since sorting works.
 
 ## What this says about the experiments
-- A fall in **matching** on a new population cannot be blamed on identifiability in the ideal limit. The candidates are finite pools, learned reliance on the practised population, extrapolation to items rarely met, and geometry (a crowded list is harder).
+- A fall in **list matching** on a new population cannot be blamed on identifiability in the ideal limit, provided the surfaces are known up to bends and the 48 symmetries. For unfamiliar families that is an assumption. The candidates are finite pools, learned reliance on the practised population, extrapolation to items rarely met, and geometry (a crowded list is harder).
 - A fall in **rule transfer** can come from near-symmetry. The relevant quantity is how far the attribute distributions differ *after the usual bends*.
-- Varied practice need not lower the ceiling. The X16 draft's worry is withdrawn in that form. Whether it lowers what a small network learns is an empirical question.
+- ~~Varied practice need not lower the ceiling. The X16 draft's worry is withdrawn in that form. Whether it lowers what a small network learns is an empirical question.~~ **Corrected:** varied practice *can* lower the ceiling of a one-surface reader for rule transfer, if the practised populations form a loop that exchanges two attributes by small steps. By how much is open. **The X16 draft's worry stands in this form.**
 
 ## Relation to known work (read 2026-12-20)
 - [Syrota and others, 2611.11460](https://arxiv.org/abs/2611.11460) (HTML, main sections read; appendices not): with exactly isometric latent spaces, an unpaired alignment is identifiable exactly when the data space has no symmetry but the identity. Result 1.1 has the same form, with "admissible map" in place of "isometry". They report no bound from a near-symmetry to an error, and a margin test of low power.
@@ -55,4 +66,6 @@ What survives under all 48 are descriptions such as the sorted distances of the 
 
 ## Open, and shaped for a proof or a counterexample
 **Q1.** With finite pools of n readings and bends of typical size b, bound the best rule-transfer accuracy by a function of a "gap after bending" Δ(P, b). X16's predictor test is the empirical counterpart.
-**Q2.** Link to the Vagalinski Conjecture: replace "same item" by "same set of optimal actions". A description then needs to keep apart only items whose optimal sets differ, so symmetries that preserve optimal sets do no harm. The expected condition: every closed chain composes to a map that preserves the optimal-action sets, not necessarily to the identity. ([F015](H1/F015.md) shows why sets, and not single actions, are the right object.)
+**Q2.** Link to the Vagalinski Conjecture: replace "same item" by "same set of optimal actions". A description then needs to keep apart only items whose optimal sets differ, so symmetries that preserve optimal sets do no harm. **For finite sets this is settled (review):** optimal sets can be kept apart if and only if every closed chain preserves them; to *act* from the description, every single step must preserve them. ([F015](H1/F015.md) shows why sets, and not single actions, are the right object.)
+
+**Known roots, named by the reviewer from memory, not looked up:** Result 1.3 is the standard fact that a groupoid whose closed loops are trivial is trivial; maps carrying one prior to another are the "indeterminacies" of Xi and Bloem-Reddy (2022); Result 3 is the probability integral transform, as in nonlinear ICA (Hyvärinen and Pajunen 1999).
