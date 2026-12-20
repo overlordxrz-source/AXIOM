@@ -1,6 +1,6 @@
 # What can be known about an unfamiliar representation without being told? (X12 identifiability note)
 
-Status: elementary proofs, written for X12 (2026-12-19). Not independently reviewed yet. The ideas are standard (measure-preserving
+Status: elementary proofs, written for X12 (2026-12-19). Independently reviewed before registration ([review](../reviews/REVIEW_X12_PREREG.md)): Results 1 and 2 hold; three repairs, marked below. The ideas are standard (measure-preserving
 rearrangements; see "Known work"). No novelty is claimed.
 
 ## Setting
@@ -17,8 +17,8 @@ surface g there is another one-to-one surface g' (defined up to probability zero
 So any method, with any computing power and any amount of unlabelled data, has accuracies under g and g' that sum to exactly 1.
 
 **Proof.** Let F be the distribution function of κ(x) and U = F(κ(x)), which is uniform on (0,1). Because P conditioned on U has no atoms, there is a
-one-to-one measurable change of variables x ↔ (U, S), with S uniform and independent of U (Rokhlin; on R^3 the conditional distribution functions
-taken one after another do it). Put τ(U, S) = (1 − U, S). Then τ is one-to-one, preserves P, and U(τ(x)) = 1 − U(x), so τ reverses the order of κ
+one-to-one measurable change of variables x ↔ (U, S), with S uniform and independent of U (Rokhlin. Concretely: map R^3 one-to-one and measurably onto an interval, and let S be the distribution function of that single number given U. It is continuous because there are no atoms, and one-to-one outside probability zero.
+*Repaired 2026-12-19:* an earlier version took the coordinates one after another, which fails when U fixes a coordinate, for example for κ(x) = x₁). Put τ(U, S) = (1 − U, S). Then τ is one-to-one, preserves P, and U(τ(x)) = 1 − U(x), so τ reverses the order of κ
 for almost every pair. Let g' = g∘τ⁻¹. If x has distribution P, so has x' = τ(x), and g'(x') = g(x). The same reading r stands for x under g and for τ(x)
 under g'. Distributions of readings agree, and every comparison is reversed. A method sees only readings, so it gives the same (possibly random)
 answer in both cases and is right in exactly one. ∎
@@ -26,9 +26,14 @@ answer in both cases and is right in exactly one. ∎
 *Scope:* g' is only shown to be one-to-one and measurable. It is not claimed to be smooth or natural-looking. That is the point: only a preference for
 natural-looking surfaces can tell them apart.
 
-**A few examples do not remove this by themselves.** Given k correspondence examples (x_i, g(x_i)), or k answered comparisons, change τ at those
-finitely many points only: let it fix each x_i, and send the point that used to map to x_i to the old value τ(x_i) (if that clashes with another example, follow the chain; finitely many
-points are touched). τ stays one-to-one and is altered on a set of probability zero, so g' still agrees with every example and still reverses almost every new question.
+**A few examples do not remove this by themselves.** Given k correspondence examples (x_i, g(x_i)), or k answered comparisons, change τ at
+finitely many points only: let it fix each x_i and each τ(x_i). Since τ undoes itself, nothing else is affected. τ stays one-to-one and is altered on a set of probability zero, so g' still agrees with every example and still reverses almost every new question.
+*Made exact 2026-12-19:* this g' depends on the examples. For every set of examples some reversed surface still fits. It is not one rival fixed in advance: a random example would tell a fixed pair g, g' apart almost surely.
+
+**Several rules at once** *(added 2026-12-19, not reviewed)*. The rival above reverses one given rule. It need not reverse ten rules together. A weaker statement still holds for an average over any list of rules.
+Write x as a number in (0,1) that is uniform under P. Cut (0,1) into n equal cells. Let τ shuffle the cells at random and, inside each cell, shift by an independent random amount (wrapping round). Every such τ is one-to-one and preserves P, so
+all the surfaces g∘τ⁻¹ give the same distribution of readings. For two items in different cells, the pair (τ(x), τ(y)) has the same distribution as (τ(y), τ(x)). So averaged over τ each rule is answered correctly exactly half the time on such pairs, whatever the method says.
+Two items share a cell with probability 1/n. So the average accuracy over these surfaces is at most 1/2 + 1/(2n), for every rule and so for any average over rules. With n as large as we like: no method has a guaranteed average accuracy above 1/2 over all one-to-one surfaces.
 
 **Exactly what is ruled out.** No method can be better than chance on *both* g and g'. So no method has a guaranteed accuracy above 1/2 over all one-to-one surfaces. This is a proof, under the stated assumptions.
 **What is not ruled out.** A method may be nearly perfect on the surfaces that actually occur, if its preferences match them. Whether g' ever occurs, or looks natural, is not settled by the proof.
