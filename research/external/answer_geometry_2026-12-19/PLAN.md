@@ -1,0 +1,10 @@
+# AXIOM  /  Answer geometry pilot
+Exploratory design written before training. No external registration. Separate from X11 and X12.
+
+- Teach a 48-unit recurrent neural network all valid one- and two-move sequences on 0 through 20. Moves are +1, +2, +3 and their inverses. All numbers and moves are categorical. Give only exact target IDs, no order, distance, or partial credit. Backpropagate categorical cross-entropy on both steps of the two-move paths. Include every single step as a prefix.
+- Compare five paired initializations with a table in which each move independently permutes its allowed outputs. Same valid starting states and output sets for each move. Also measure the initial network. No tuning after looking at the test.
+- Test at six moves on 2,100 paths per seed balanced by final answer. Generate valid paths backwards. Measure first-choice accuracy. Report eight moves separately. This tests longer compositions of known transitions.
+- Form one hidden center for each answer using only the single-move states. Compare inter-center Euclidean distance with absolute answer difference via Spearman correlation. A second check asks how often the true answer is the nearest center for longer expressions.
+- After an external check rejects the first answer, give one more guess. Compare the highest remaining output score with the closest remaining center, then measure the fraction of original mistakes recovered. Report both over the identical mistakes. The network gets no true answer.
+- Check for drift by resetting to the embedding of the predicted symbol at every step. This is a supplied algorithm with an obvious advantage when individual transitions are mastered. Also try replacing the hidden state by the nearest stored single-move center at intermediate steps. No checker during these interventions.
+- Interpret within this toy task only. Distance between correct answers and distance to the right answer are separate questions. Success on one does not imply success on the other. No novelty, efficiency or universal transfer claim.
