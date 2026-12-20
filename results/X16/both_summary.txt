@@ -1,0 +1,23 @@
+
+both: matching, unfamiliar families; level on practised / changed population, loss, and difference from the network as it is (± over seeds)
+  net         78.7 / 66.8  loss +11.9 ± 1.0   minus net: practised +0.0 ± 0.0, changed +0.0 ± 0.0
+  read        71.0 / 56.5  loss +14.5 ± 0.9   minus net: practised -7.7 ± 0.4, changed -10.3 ± 0.6
+  pair128     71.1 / 56.6  loss +14.5 ± 1.1   minus net: practised -7.6 ± 0.4, changed -10.2 ± 0.7
+  pair1024    71.3 / 56.5  loss +14.8 ± 1.2   minus net: practised -7.4 ± 0.8, changed -10.3 ± 0.6
+  label32     72.5 / 61.1  loss +11.3 ± 1.6   minus net: practised -6.2 ± 0.8, changed -5.7 ± 1.5
+  gw          68.4 / 57.5  loss +10.9 ± 1.0   minus net: practised -10.3 ± 2.0, changed -9.3 ± 2.2
+  gw+net      68.9 / 57.4  loss +11.4 ± 2.1   minus net: practised -9.8 ± 1.5, changed -9.4 ± 1.5
+  gw+pair     68.9 / 57.5  loss +11.3 ± 2.0   minus net: practised -9.8 ± 1.6, changed -9.3 ± 1.4
+  gw+label32  70.1 / 62.9  loss +7.2 ± 1.1   minus net: practised -8.6 ± 1.8, changed -3.9 ± 1.5
+  share left unturned, practised [0.87, 0.86, 0.59]
+  share left unturned, changed [0.82, 0.81, 0.4]
+
+both2: matching, unfamiliar families; level on practised / changed population, loss, and difference from the network as it is (± over seeds)
+  net         78.2 / 66.3  loss +11.9 ± 1.9   minus net: practised +0.0 ± 0.0, changed +0.0 ± 0.0
+  pair128     72.7 / 64.9  loss +7.8 ± 1.6   minus net: practised -5.5 ± 1.0, changed -1.4 ± 1.0
+  pair512     72.4 / 64.8  loss +7.6 ± 2.4   minus net: practised -5.8 ± 1.5, changed -1.4 ± 0.4
+  pair128+    77.5 / 65.9  loss +11.6 ± 2.1   minus net: practised -0.7 ± 1.1, changed -0.4 ± 0.5
+  pair512+    77.3 / 66.0  loss +11.3 ± 2.6   minus net: practised -0.9 ± 1.7, changed -0.3 ± 0.5
+  label32     79.8 / 73.1  loss +6.7 ± 0.7   minus net: practised +1.6 ± 1.0, changed +6.9 ± 1.9
+  share left unturned, practised [0.46, 0.48, 0.94, 0.93, 0.0]
+  share left unturned, changed [0.45, 0.43, 0.9, 0.9, 0.0]
