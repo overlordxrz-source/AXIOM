@@ -10,7 +10,8 @@ Owner's words: [ideas ledger](../../IDEAS-LEDGER.md), entries I-2 and I-3. **Hyp
 |I-2: a constructed mechanism beats the best per-instance choice among its sources, and solves instances every source fails|open in AXIOM; three internal attempts gave nothing usable|
 |I-3: several interpretations can permit the same optimal action|**proved inside AXIOM** (F010, F015, populations note Q2), known outside|
 |I-3: keeping calibrated weights beats committing|**a theorem when the weights are calibrated**; the open question is whether a learned system gets such weights|
-|I-3: ask for information only where interpretations disagree about the action|known (value of information, query by committee); open here: by how much, at what cost|
+|I-3: ask for information only where interpretations disagree about the action|known (value of information, query by committee). **First check:** no gain over random asking here, because the interpretations disagree on most actions|
+|I-3: weigh interpretations instead of committing|**First check:** +0.3 without labels; 4 labels give +5.2. The information is missing, not the way of using it|
 |Recursion: the system improves its own ability to find and integrate complementary knowledge|no non-recursive positive yet in AXIOM; premature|
 
 ## I-2. Complementary pathways
@@ -63,17 +64,33 @@ So: no internal positive for *learned* complementarity; one positive for *suppli
 
 **Hidden costs.** k interpretations cost k times the inference (here 48). Calibration needs data from shifted conditions. Asking costs labels, which must be charged.
 
-**First exploratory check** ([forecasts, fixed first](I3_CHECK.md), [code](../../experiments/ideas/i3_check.py)): RESULTS_PENDING
+**First exploratory check** ([forecasts, fixed first](I3_CHECK.md), [code](../../experiments/ideas/i3_check.py), [scores](../../results/IDEAS/score_i3.txt)). Saved X14 network, unfamiliar families, 6 seeds × 66 pairs; the 48 turns are the interpretations; the weights' settings were fixed on trained kinds and other populations.
+|changed population|level|minus `net`|
+|---|---|---|
+|`net` (the habit)|66.5|–|
+|commit to the turn the pools favour|65.9|−0.6 ± 1.1|
+|**weigh all 48, no labels**|66.8|**+0.3 ± 0.3**|
+|4 labels, asked where interpretations disagree / at random|71.7 / 71.4|**+5.2** / +4.9|
+|8 labels, same|73.1 / 72.5|+6.6 / +6.0|
+|16 labels, same|73.6 / 73.5|+7.1 / +7.0|
+|32 labels|73.9|+7.4|
+|the best turn, chosen on the scored items themselves (upward biased)|76.0|+9.5|
+- **Weighing without labels gains almost nothing**, though it does undo the harm of committing (+0.9 over `commit`). The unlabelled pools carry almost no information about the turn: the truly best turn gets only 1.18 times its prior weight. This fits the theorem: weights cannot be better than their information.
+- **A little labelled information carries most of the gain:** 4 pairs give 70% of what 32 give. One pair carries several of the 5.6 bits that name one of 48 turns.
+- **Asking where the interpretations disagree is not better than asking at random** (+0.3, +0.6, +0.1 at 4, 8, 16). The likely reason is measured: the two heaviest interpretations choose *different* partners for two thirds of the items. When almost every question is decision-relevant, choosing questions cannot help much. Selective asking pays only where most questions would not change the action.
+- At home the best turn is "no turn" in only 36% of pairs, and choosing among 48 on the scored items gives +2.9. Most of that is the bias of taking the best of 48 noisy scores, not a real error of the habit.
+- Forecasts: 3 of 7 true; mean Brier .174 (one half every time: .250). Q2 missed narrowly (+0.9 against a bar of 1).
+**Verdict for this testbed:** *the information is missing, not the way of using it.* Neither weighting nor selective asking can create information the pools do not have. A testbed for I-3's selective part needs actions that most questions leave unchanged: rule transfer, where many turns give the same answer, or F010-type decisions, where most coordinates do not change the first step.
 
 **What would falsify it, in X16's scope.** On changed populations, at equal label budgets (4, 8, 16): weights derived without labels are not above committing to the habit, **and** asking where interpretations disagree is not above random asking. Then the idea has no support in this testbed.
 
-**Suitability.** Good. It has a testbed (X16), a theory (Result 4, Q2, F015), a known remedy to compare with (weighted frames), and its costs are measurable. **Recommended place: a candidate gate 3 of X16, after gate 2 is read, registered separately.**
+**Suitability.** Good in principle: a theory (Result 4, Q2, F015), a known remedy to compare with (weighted frames), measurable costs. **But not in X16's matching task as it stands**, where the first check found the information missing and almost every question relevant. The decisive test needs a task where most questions do not change the action, so that selective asking *could* save something. **Recommended place: a candidate gate 3 of X16 on rule transfer, after gate 2 is read, registered separately**, or a small F010-type decision problem where the relevant partition is known exactly.
 
 ## The recursive version
 Recursion (the system improves its own way of finding and combining) needs a non-recursive positive first, and AXIOM has none for either idea. The roadmap's stage AXIOM-008 already says to read `~/rsi-harness` first. The measurable form is X17's change-of-world arm: after field A, is the skill of combining pathways or of asking useful questions learned faster in field B than by an equal learner starting in B?
 
 ## Recommendation for the roadmap (for the owner to decide)
-1. **I-3 → candidate X16 gate 3**, after gate 2. Cheap, local, and it bears directly on the population result.
+1. **I-3 → candidate X16 gate 3 on rule transfer**, after gate 2. Cheap and local. The first check rules out X16's matching task as the place for its selective part.
 2. **I-2 → an arm of X17**, with structured partial answers, noise-pathway controls, a learned selector, stacking and boosting as baselines, and equal compute.
 3. **Recursion → after a positive for either**, as part of X17's change of world.
 Nothing here is registered or started beyond the one exploratory check above.
