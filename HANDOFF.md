@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~22:30 GMT (latest): X16 gate 0 scored, under review; gate 2 ready to stamp and train; X17 drafted
+## Resume here · 2026-12-20 ~20:30 GMT (latest): X16 gate 0 scored, under review; gate 2 ready to stamp and train; X17 drafted
 
 * **Governing directive:** [2026-12-20](research/directives/2026-12-20_X16_X17.md): X16, then X17. X12 and X14 stay as closed. No cloud spending without asking.
 * **X16 gate 0** (saved networks, exploratory): [plan](research/preregistrations/X16_G0.md), [reading, before review](results/X16/READING_G0.md). In short: on a changed population the network loses track of which attribute is which; 84% of the loss follows the unlabelled readings; items stay decodable; 32 known pairs give back 6.9 of 12 points. Review file will be `research/reviews/REVIEW_X16_G0.md`; apply its corrections before relying on the reading.
