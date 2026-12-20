@@ -7,7 +7,7 @@ image = modal.Image.debian_slim(python_version='3.14').pip_install('numpy==2.4.4
 for f in FILES: image = image.add_local_file(f, f'/w/{f}')
 app = modal.App('x12'); vol = modal.Volume.from_name('x12-out', create_if_missing=True)
 def sha(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
-@app.function(image=image, cpu=(1.0, 1.0), memory=(512, 4096), timeout=150 * 60, max_containers=60, retries=0, volumes={'/out': vol})
+@app.function(image=image, cpu=(1.0, 1.0), memory=(512, 4096), timeout=145 * 60, max_containers=60, retries=0, volumes={'/out': vol})
 def go(cmd, outs, hashes):
     """runs one command in /w with networks in /out/net and json in /out/json; outs: files it must leave behind"""
     import subprocess, time
@@ -19,13 +19,13 @@ def go(cmd, outs, hashes):
     return json.load(open(mark)), {o: open('/out/' + o, 'rb').read() for o in outs}
 def hashes(): return {f: sha(f) for f in FILES}
 def registered():
-    t = open('research/preregistrations/X12.md').read(); H = dict(re.findall(r'^\|([\w/.]+)\|([0-9a-f]{64})\|$', t, re.M)); assert os.path.exists('research/stamps/X12/digicert.tsr') and 'REGISTERED' in t.splitlines()[0] and 'NOT REGISTERED' not in t.splitlines()[0]; assert all(H.get(f) == sha(f) for f in FILES if 'dev.py' not in f), 'files differ from the registration'
+    t = open('research/preregistrations/X12.md').read(); H = dict(re.findall(r'^\|([\w/.]+)\|([0-9a-f]{64})\|$', t, re.M)); assert os.path.exists('research/stamps/X12/digicert.tsr') and len(H) >= 15 and 'REGISTERED' in t.splitlines()[0] and 'NOT REGISTERED' not in t.splitlines()[0]; assert all(H.get(f) == sha(f) for f in FILES if 'x12/dev.py' not in f), 'files differ from the registration'
 def collect(jobs, out):
     n = 0
     for r in go.starmap([(c, o, hashes()) for c, o in jobs], order_outputs=False, return_exceptions=True):
         if isinstance(r, BaseException): print('FAILED', repr(r)[:500], flush=True); continue
         info, data = r; n += 1; print(n, info['wall'], 's', ' '.join(info['cmd'][1:5]), flush=True); open('results/X12/cloud_provenance.jsonl', 'a').write(json.dumps(info) + '\n')
-        for o, b in data.items(): d = f'{out}/{os.path.basename(o)}'; os.makedirs(out, exist_ok=True); open(d, 'xb').write(b)
+        for o, b in data.items(): d = f"{out}/{'net/' if o.endswith('.pt') else ''}{os.path.basename(o)}"; os.makedirs(os.path.dirname(d), exist_ok=True); open(d, 'xb').write(b)
     print('COLLECTED', n, 'of', len(jobs), flush=True)
 R = 'experiments/x12/run.py'
 @app.local_entrypoint()
