@@ -1,0 +1,55 @@
+1. E[log2 tries] lies between H - log2(1 + ln N) and H, when candidates are tried in order of probability (H = entropy given what is known)
+  N     10 concentration  0.01: H   0.53  E log2 tries   0.12  lower bound  -1.19
+  N     10 concentration  0.10: H   1.86  E log2 tries   0.78  lower bound   0.14
+  N     10 concentration  1.00: H   2.60  E log2 tries   1.12  lower bound   0.87
+  N     10 concentration 10.00: H   3.23  E log2 tries   1.81  lower bound   1.51
+  N   1000 concentration  0.01: H   4.37  E log2 tries   2.37  lower bound   1.39
+  N   1000 concentration  0.10: H   7.24  E log2 tries   4.77  lower bound   4.26
+  N   1000 concentration  1.00: H   9.37  E log2 tries   7.14  lower bound   6.39
+  N   1000 concentration 10.00: H   9.90  E log2 tries   8.11  lower bound   6.92
+  N 100000 concentration  0.01: H  10.72  E log2 tries   8.12  lower bound   7.08
+  N 100000 concentration  0.10: H  13.90  E log2 tries  11.33  lower bound  10.26
+  N 100000 concentration  1.00: H  16.00  E log2 tries  13.73  lower bound  12.36
+  N 100000 concentration 10.00: H  16.54  E log2 tries  14.73  lower bound  12.89
+
+2. Order of experience needed. A domain = a chain of R mechanisms out of N; chains follow links (a Markov table with the given information per link). Bits needed for the next domain, averaged over 60 worlds: learner without memory, with contents only (frequencies), with contents and links, the same with links re-dealt, and one that knows the world
+  X8-like: 10 mechanisms; 1.48 bits per link
+    domains seen              3      7     15     30     60    120    250    500   1000
+    no memory             13.29  13.29  13.29  13.29  13.29  13.29  13.29  13.29  13.29
+    contents              13.14  12.91  12.57  12.43  12.30  12.25  12.23  12.21  12.20
+    contents + links      12.02  10.90   9.57   8.71   8.08   7.71   7.49   7.37   7.31
+    links re-dealt        13.02  12.71  12.37  12.10  11.91  11.76  11.72  11.66  11.63
+    knows the world        6.38   6.38   6.38   6.38   6.38   6.38   6.38   6.38   6.38
+    links worth at least 1 bit (half the search) from 3 domains
+  20 mechanisms; 2.04 bits per link
+    domains seen              3      7     15     30     60    120    250    500   1000
+    no memory             17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29
+    contents              17.83  17.62  17.20  16.86  16.69  16.52  16.47  16.44  16.43
+    contents + links      17.19  16.36  15.06  13.72  12.57  11.67  11.13  10.85  10.68
+    links re-dealt        17.63  17.43  17.07  16.71  16.53  16.18  16.07  15.96  15.91
+    knows the world        9.56   9.56   9.56   9.56   9.56   9.56   9.56   9.56   9.56
+    links worth at least 1 bit (half the search) from 7 domains
+  20 mechanisms in 4 classes (links between classes); 2.05 bits per link
+    domains seen              3      7     15     30     60    120    250    500   1000
+    no memory             17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29
+    contents              17.88  17.70  17.31  16.94  16.71  16.56  16.48  16.47  16.45
+    contents + links      17.31  16.53  15.23  13.82  12.69  11.79  11.22  10.91  10.74
+    links re-dealt        17.69  17.57  17.19  16.84  16.54  16.29  16.17  16.07  15.97
+    knows the world        9.64   9.64   9.64   9.64   9.64   9.64   9.64   9.64   9.64
+    links worth at least 1 bit (half the search) from 7 domains
+  40 mechanisms; 2.37 bits per link
+    domains seen              3      7     15     30     60    120    250    500   1000
+    no memory             21.29  21.29  21.29  21.29  21.29  21.29  21.29  21.29  21.29
+    contents              21.91  21.97  21.83  21.53  21.15  20.94  20.81  20.78  20.77
+    contents + links      21.60  21.30  20.70  19.67  18.33  17.03  15.89  15.16  14.65
+    links re-dealt        21.79  21.87  21.79  21.57  21.19  21.01  20.75  20.66  20.54
+    knows the world       13.06  13.06  13.06  13.06  13.06  13.06  13.06  13.06  13.06
+    links worth at least 1 bit (half the search) from 15 domains
+  20 mechanisms, links nearly uninformative (negative control); 0.20 bits per link
+    domains seen              3      7     15     30     60    120    250    500   1000
+    no memory             17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29  17.29
+    contents              18.47  18.38  17.88  17.56  17.35  17.20  17.15  17.14  17.12
+    contents + links      18.37  18.33  17.90  17.53  17.19  16.88  16.67  16.49  16.40
+    links re-dealt        18.38  18.39  17.98  17.66  17.37  17.22  17.04  16.91  16.83
+    knows the world       16.12  16.12  16.12  16.12  16.12  16.12  16.12  16.12  16.12
+    links worth at least 1 bit (half the search) from None domains
