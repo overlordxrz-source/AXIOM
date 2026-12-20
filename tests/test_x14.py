@@ -7,10 +7,14 @@ def test_twist_keeps_population_and_inverts(every_twist):
         a, b = twist(s, 1), twist(s, 2); assert (a.p, tuple(a.s)) != (b.p, tuple(b.s)); d = lambda u, v: np.abs(u - v).mean(); assert min(d(a(x), x), d(b(x), x), d(a(x), b(x))) > .12
         if every_twist != 'flip': assert all(i != j for i, j in zip(a.p, b.p)) and all(a.p[j] != j and b.p[j] != j for j in range(3))
         for t in (a, b): y = t(x); assert np.abs(np.sort(x, 0) - np.sort(y, 0)).mean() < .004 and np.abs(np.corrcoef(y.T) - np.eye(3)).max() < .03 and np.abs(t.inv()(y) - x).max() < .01
+@pytest.fixture(autouse=True, params=[False, True])
+def fixed(request, monkeypatch): monkeypatch.setattr(x14, 'FIXED', request.param); nodes.cache_clear(); yield request.param; nodes.cache_clear()
+def test_fixed_nodes_repeat(fixed):
+    k, mk = list(nodes(3).items())[5]; r = np.random.default_rng(0); I, J = (show(mk, 'asym', r, fixed) for _ in range(2)); x = np.random.default_rng(1).random((9, 3)); same = np.allclose(I.f(act(I.h, x)), J.f(act(J.h, x))); assert same == fixed
 def stream(name, n=400):
     """what the training loop draws for pairs, as bytes"""
-    f, rng, W, out = graph(3, name), np.random.default_rng(5), WORLD['asym'], []; G = groups(3); inv = {v: k for k, v in KINDS.items()}; half = {k: g > 1 for g in range(4) for k in G[g]}
-    for _ in range(n): x = W(rng, 24); f1, t1, f2, t2 = f(rng); I, J = Surf(f1, 'asym', rng), Surf(f2, 'asym', rng); out.append((inv[f1], inv[f2], I(t1(x) if t1 else x).tobytes(), J(t2(x) if t2 else x).tobytes(), I.U.tobytes() + J.U.tobytes(), half[inv[f1]] != half[inv[f2]]))
+    f, rng, W, out = graph(3, name), np.random.default_rng(5), WORLD['asym'], []; G = groups(3); inv = {v: k for k, v in nodes(3).items()}; fx = x14.FIXED; half = {k: g > 1 for g in range(4) for k in G[g]}
+    for _ in range(n): x = W(rng, 24); f1, t1, f2, t2 = f(rng); I, J = show(f1, 'asym', rng, fx), show(f2, 'asym', rng, fx); out.append((inv[f1], inv[f2], I(t1(x) if t1 else x).tobytes(), J(t2(x) if t2 else x).tobytes(), I.U.tobytes() + J.U.tobytes(), half[inv[f1]] != half[inv[f2]]))
     return out
 def test_counterfactual_changes_only_the_far_side_of_the_middle_link():
     a, b = stream('chain1'), stream('chain2'); n = 0

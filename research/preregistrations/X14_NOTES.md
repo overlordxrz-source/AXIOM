@@ -21,3 +21,15 @@ Part B, `direct`: **prediction failed.** Choices between the two twists stay at 
 Next, three variants of `direct1`, 4,000 steps. Predictions that the own twist is nearer in at least 75% of choices across the middle: P1 kind label, present twist: .45. P2 kind label, reversals only (two of three attributes reversed, so that natural, twist 1 and twist 2 are equally far apart): .50. P3 no label, reversals only: .25.
 Rule: take the simplest variant that passes 75%; if several pass, the one nearest the present design. If none passes, test 16,000 steps once; if that fails too, part B is dropped from X14 and reported as not testable here.
 P1's first run was stopped after a few minutes: an edit made the present twist return nothing. Fixed, the tests now cover every kind of twist, P1 restarted. P2 and P3 were not affected. Nothing of P1's first run was evaluated.
+
+**Second pilot outcome, 2026-12-20 07:02 GMT.** P2 and P3 fail (49 to 52% across the middle; needed 75%); P1 below:
+```
+12 the bridge  direct1    [69.9, 71.3, 71.4, 47.9, 50.8, 51.7, 48.8]
+02 two steps   direct1    [73.4, 72.6, 75.1, 50.8, 50.5, 50.3, 49.0]
+13 two steps   direct1    [66.8, 67.8, 70.6, 48.2, 49.9, 50.7, 49.6]
+03 three steps direct1    [68.7, 69.6, 72.4, 49.0, 50.3, 50.9, 49.9]
+```
+**Diagnosis** ([output](../../results/X14/dev/orient.txt)). My guess was that networks learn only features no turn changes. Half wrong: the part A pilot network puts the natural partner nearer than an exchanged one in 80% of cases and nearer than a reversed one in 63%; X12's `true` 91% and 74%. So which attribute is which is learned from natural pairs, but not when natural and twisted pairs compete.
+**Departure from the rule above, stated openly:** the rule allowed one more test, 16,000 steps. I run that, and also a new variant, because the diagnosis points at a needless difficulty: every draw of a kind was a new instance with a new random turn. For a question about chains, the nodes can be fixed representations, as image, sound and text are. New variant: 16 fixed surfaces per seed, no random turn, kind label; items and unlabelled pools are always new. This narrows question 2: composition across *representations met in training*, for new items.
+Predictions (own twist nearer in at least 75% across the middle): P4 fixed surfaces, present twist, 4,000 steps: .70. P5 fixed, exchange only (cycle), 4,000 steps: .75. P6 not fixed, label, present twist, 16,000 steps: .35.
+Choice, fixed now: if P6 passes, keep new instances (the stronger claim). Else P4, else P5. If all fail, part B is dropped from X14 and reported as not testable here.

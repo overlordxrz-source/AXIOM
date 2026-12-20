@@ -4,7 +4,7 @@
 Network, losses, optimiser and sizes are X12's. Differences: (1) no pair, question or read-out uses the reference surface; those pairs are ordinary pairs of two kinds;
 (2) part B restricts which kinds are paired. A pair that crosses from the first half of the kinds to the second shows x on one side and twist(x) on the other; every other pair shows x on both.
 COUNTERFACTUAL: chain1 and chain2 have the same start, the same random stream and the same numbers everywhere, except the readings on the far side of the middle link (twist 1 or twist 2)."""
-import os, sys, time, numpy as np, torch
+import functools, os, sys, time, numpy as np, torch
 sys.path[:0] = ['experiments/x12', 'experiments/x11']; from x12 import E, KINDS, Surf, energy, WORLD, H, act, NS, NU
 def newpop(i):
     """a population unlike the practised one: three independent attributes, each a random beta law or a mixture of two. Redrawn until, under the best of the 48 turns, the three quantile curves differ from the practised ones by at least .10 on average"""
@@ -16,7 +16,15 @@ def newpop(i):
         if d >= .10: f.gap = d; return f
 NPOP = 6; WORLD.update({f'new{i}': newpop(i) for i in range(NPOP)})
 _q = np.random.default_rng(1401); QX = {w: np.sort(WORLD[w](_q, 200000), 0) for w in WORLD}; _g = (np.arange(200000) + .5) / 200000
-TWIST = os.environ.get('X14_TWIST', 'full'); LABEL = os.environ.get('X14_LABEL') == '1'; NAMES = list(KINDS)
+TWIST = os.environ.get('X14_TWIST', 'full'); LABEL = os.environ.get('X14_LABEL') == '1'; NAMES = list(KINDS); FIXED = os.environ.get('X14_FIXED') == '1'
+@functools.lru_cache(None)
+def nodes(seed):
+    """part B: the 16 representations. FIXED: one surface of each kind, drawn once per seed, always the same and never turned; otherwise a new instance at every draw"""
+    if not FIXED: return dict(KINDS)
+    o = {}
+    for i, (k, mk) in enumerate(KINDS.items()): f = mk(np.random.default_rng([seed, 1407, i])); o[k] = lambda rng, f=f: f
+    return o
+def show(mk, world, rng, fixed): return Surf(mk, world, rng, H[0] if fixed else None)
 class Named(E.Phi):
     """part B: the same network, told which of the 16 kinds a surface is of (one learned vector per kind, added to every reading). It is not told the groups, the graph or any relation"""
     def __init__(s): super().__init__(); s.kind = torch.nn.Embedding(16, 96); torch.nn.init.normal_(s.kind.weight, 0., .3)
@@ -46,19 +54,19 @@ def free(makers):
     return lambda rng: (makers[rng.integers(len(makers))], None, makers[rng.integers(len(makers))], None)
 def graph(seed, name):
     """part B: an edge of the graph, then a kind from each end; random order. name: chain1, chain2, direct1, cut (the digit picks the twist)"""
-    k = int(name[-1]) if name[-1].isdigit() else 1; G, tw, e = groups(seed), twist(seed, k), EDGES[name.rstrip('12')]
+    k = int(name[-1]) if name[-1].isdigit() else 1; G, tw, e, N = groups(seed), twist(seed, k), EDGES[name.rstrip('12')], nodes(seed)
     def f(rng):
-        a, b = e[rng.integers(len(e))]; x = (a < 2) != (b < 2); a, b = (a, b) if rng.random() < .5 else (b, a); return KINDS[G[a][rng.integers(4)]], tw if x and a > 1 else None, KINDS[G[b][rng.integers(4)]], tw if x and b > 1 else None
+        a, b = e[rng.integers(len(e))]; x = (a < 2) != (b < 2); a, b = (a, b) if rng.random() < .5 else (b, a); return N[G[a][rng.integers(4)]], tw if x and a > 1 else None, N[G[b][rng.integers(4)]], tw if x and b > 1 else None
     return f
 def train(seed, mode, makers, pairs, world, keys, steps, B=12, Q=32, G=24, m=24, pw=1., log=None, label=False):
     """mode: true (right partner), none (pair term computed, weight 0), same (item matched to itself on one surface, read with other context). pairs(rng) -> maker, twist or None, maker, twist or None"""
-    torch.manual_seed(seed); net = Named() if label else E.Phi(); ix = {f: i for i, f in enumerate(KINDS.values())}; run = (lambda r, U, f: net(r, U, torch.tensor([ix[q] for q in f]))) if label else (lambda r, U, f: net(r, U)); lt = torch.nn.Parameter(torch.tensor(0.)); rng = np.random.default_rng([seed, 1404]); W = WORLD[world]
+    torch.manual_seed(seed); net = Named() if label else E.Phi(); ix = {f: i for i, f in enumerate(makers)}; fx = label and FIXED; run = (lambda r, U, f: net(r, U, torch.tensor([ix[q] for q in f]))) if label else (lambda r, U, f: net(r, U)); lt = torch.nn.Parameter(torch.tensor(0.)); rng = np.random.default_rng([seed, 1404]); W = WORLD[world]
     opt = torch.optim.AdamW([*net.parameters(), lt], lr=1e-3, weight_decay=1e-4); sch = torch.optim.lr_scheduler.OneCycleLR(opt, 1e-3, steps); t = time.time(); T = []; ten = lambda v: torch.tensor(np.stack(v)); nrm = lambda g: g / (g - g.mean((0, 1))).pow(2).sum(-1).mean().sqrt(); ce = torch.nn.functional.cross_entropy
     for k in range(steps):
         c = int(round(2 ** rng.uniform(1.5, 6))); n = c + Q; R, Us, KA, K1, K2 = [], [], [], [], []
-        for _ in range(B): mk = makers[rng.integers(len(makers))]; KA.append(mk); I = Surf(mk, world, rng); key = keys[rng.integers(len(keys))]; a, b = W(rng, n), W(rng, n); y = (key(a) < key(b))[:, None]; R.append(I(np.concatenate([np.where(y, a, b), np.where(y, b, a)]))); Us.append(I.U[:NS])
+        for _ in range(B): mk = makers[rng.integers(len(makers))]; KA.append(mk); I = show(mk, world, rng, fx); key = keys[rng.integers(len(keys))]; a, b = W(rng, n), W(rng, n); y = (key(a) < key(b))[:, None]; R.append(I(np.concatenate([np.where(y, a, b), np.where(y, b, a)]))); Us.append(I.U[:NS])
         P1, P2, V1, V2, VB = [], [], [], [], [[], []]
-        for _ in range(G): x = W(rng, m); f1, t1, f2, t2 = pairs(rng); K1.append(f1); K2.append(f2); I, J = Surf(f1, world, rng), Surf(f2, world, rng); P1.append(I(t1(x) if t1 else x)); P2.append(J(t2(x) if t2 else x)); V1.append(I.U[:NS]); V2.append(J.U[:NS]); VB[0].append(I.U[NS:2 * NS]); VB[1].append(J.U[NS:2 * NS])
+        for _ in range(G): x = W(rng, m); f1, t1, f2, t2 = pairs(rng); K1.append(f1); K2.append(f2); I, J = show(f1, world, rng, fx), show(f2, world, rng, fx); P1.append(I(t1(x) if t1 else x)); P2.append(J(t2(x) if t2 else x)); V1.append(I.U[:NS]); V2.append(J.U[:NS]); VB[0].append(I.U[NS:2 * NS]); VB[1].append(J.U[NS:2 * NS])
         f = run(ten(R), ten(Us), KA); d = f[:, :n] - f[:, n:]; D, q = d[:, :c], d[:, c:]; w = D.transpose(1, 2) @ torch.linalg.solve(D @ D.transpose(1, 2) + (net.lam.exp() + 1e-3) * torch.eye(c), torch.ones(B, c, 1)); z = (q @ w)[..., 0] * net.sc.exp(); ans = torch.nn.functional.softplus(-z).mean()
         g = nrm(run(ten(P1 + P2), ten(V1 + V2), K1 + K2)); p1, p2 = g[:G], g[G:]; en = energy(p1, p2).mean(); tgt = torch.arange(m).expand(G, m); q1, q2 = p1, p2
         if mode == 'same': q1, q2 = g, nrm(run(ten(P1 + P2), ten(VB[0] + VB[1]), K1 + K2)); tgt = tgt.repeat(2, 1)

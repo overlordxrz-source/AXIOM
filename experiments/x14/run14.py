@@ -5,14 +5,14 @@ def compose(nets, seed, n, world='asym'):
     """part B: new instances of trained kinds, every pair of kinds across the halves. The SAME readings are put to every network.
     matching: percentile of the partner J(twist1(x)), J(twist2(x)) or J(x) of an item on I, each among the 64 of its own sort. near12: how often twist 1's partner is nearer than twist 2's
     transfer: 64 answered comparisons on I, then 200 questions about readings of J; the right answers follow from twist 1, from twist 2, or from the natural relation"""
-    from test14 import pct, unit, lift, learn; G = groups(seed); T = [twist(seed, 1), twist(seed, 2)]; W = WORLD[world]; ids = E.rules(seed, E.blind().RULES)[0][:10]; rec = []
+    from test14 import pct, unit, lift, learn; G, N = groups(seed), nodes(seed); T = [twist(seed, 1), twist(seed, 2)]; W = WORLD[world]; ids = E.rules(seed, E.blind().RULES)[0][:10]; rec = []
     ph = lambda net, r, U, kd: net(torch.tensor(np.asarray(r, np.float32))[None], torch.tensor(U[:NS])[None], *([torch.tensor([NAMES.index(kd)])] if LABEL else []))[0].numpy().astype(float); R = lambda v, k: np.where(E.kmany(ids, v[:k]) < E.kmany(ids, v[k:]), 1., -1.)
     for a in (0, 1):
         for b in (2, 3):
             for p in range(4):
                 for q in range(4):
                     for k in range(n):
-                        r = np.random.default_rng([seed, 1411, a, b, p, q, k]); I, J = Surf(KINDS[G[a][p]], world, r), Surf(KINDS[G[b][q]], world, r); x, xa, z = W(r, 64), W(r, 128), W(r, 400); e = dict(link=f'{a}{b}', kinds=[G[a][p], G[b][q]], r={})
+                        r = np.random.default_rng([seed, 1411, a, b, p, q, k]); I, J = show(N[G[a][p]], world, r, FIXED), show(N[G[b][q]], world, r, FIXED); x, xa, z = W(r, 64), W(r, 128), W(r, 400); e = dict(link=f'{a}{b}', kinds=[G[a][p], G[b][q]], r={})
                         ZI, ZJ = I(np.concatenate([x, xa])), J(np.concatenate([T[0](x), T[1](x), x, z])); Ya = R(xa, 64); Yb = dict(t1=R(T[0].inv()(z), 200), t2=R(T[1].inv()(z), 200), nat=R(z, 200))
                         for m, net in nets.items():
                             with torch.no_grad(): A, B = ph(net, ZI, I.U, G[a][p]), ph(net, ZJ, J.U, G[b][q])
@@ -36,7 +36,7 @@ if __name__ == '__main__':
     what, seed = sys.argv[1], int(sys.argv[2]); t = time.time()
     if what[:5] == 'train':
         arm, steps, d = sys.argv[3], int(sys.argv[4]), sys.argv[5]; M = list(KINDS.values()); keys = E.rules(seed, E.blind().RULES)[1]
-        M = M + list(families().values()) if arm == 'met' else M
+        M = M + list(families().values()) if arm == 'met' else list(nodes(seed).values()) if what == 'trainB' else M
         net, info = train(seed, 'true' if what == 'trainB' or arm == 'met' else arm, M, graph(seed, arm) if what == 'trainB' else free(M), 'asym', keys, steps, log=500, label=LABEL and what == 'trainB'); torch.save(net.state_dict(), f'{d}/{seed}_{arm}.pt'); json.dump(dict(seed=seed, arm=arm, steps=steps, env=ENV, **info), open(f'{OUT}/train_{seed}_{arm}.json', 'w')); print(seed, arm, steps, info, flush=True)
     elif what == 'evalA': w = sys.argv[4]; rec = unfamiliar(seed, sys.argv[3], w); json.dump(dict(seed=seed, what=f'A_{w}', env=ENV, rec=rec), open(f'{OUT}/A_{w}_{seed}.json', 'w')); print(seed, w, len(rec), round(time.time() - t), 's', flush=True)
     else:
