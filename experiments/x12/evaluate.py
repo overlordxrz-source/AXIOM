@@ -17,4 +17,5 @@ def task(maker, world, rng, pop, ids, readers, bank, plain_base=True):
     for n, rd in readers.items():
         u, (a, b) = rd(U, [Z, Kz]); c = pop.canon(u, [a, b]); B = {n: (u, [a, b]), n + '_c': (u, c)}; put(n, 0, a); put(n + '_c', 0, c[0]); p, q, pu = rd.phi(Z, U), rd.phi(Kz, U), rd.phi(U, U); family(n, B, dict(fz, phi=E.blocks((p, pu))), dict(fk, phi=E.blocks((q, pu))))
     t, tk = act(I.h, x), act(I.h, kx); tu = act(I.h, I.xU); c = pop.canon(tu, [t, tk]); put('oracle_up_to_h', 0, c[0]); family('oracle_up_to_h', {'o': (tu, [t, tk]), 'oc': (tu, c)}, fz, fk)
-    V = np.stack([E.kmany(ids, act(h, t[:NQ])) < E.kmany(ids, act(h, t[NQ:])) for h in H]).mean(0); out['ceiling_if_h_unknown', 0] = (100 * np.maximum(V, 1 - V).mean(), 0., 0.); return out
+    V = np.stack([E.kmany(ids, act(h, t[:NQ])) < E.kmany(ids, act(h, t[NQ:])) for h in H]).mean(0); out['ceiling_if_h_unknown', 0] = (100 * np.maximum(V, 1 - V).mean(), 0., 0.)        # exact limit for THIS surface, these rules and these questions when the 48 symmetries stay equally likely
+    g = I.h if rng.random() < .2 else H[rng.integers(48)]; put('leak_control', 0, act(inv(g), t)); return out        # a deliberate leak: the true symmetry is given away on one surface in five, guessed on the others. The leak check must notice it

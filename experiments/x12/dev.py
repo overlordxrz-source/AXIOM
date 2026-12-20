@@ -6,10 +6,12 @@ if __name__ == '__main__':
     seed = int(sys.argv[2])
     if sys.argv[1] == 'train':
         from x12 import *; mode, steps, pool, d = sys.argv[3], int(sys.argv[4]), sys.argv[5], sys.argv[6]; tr, held = split(seed); M = [KINDS[k] for k in tr]; M = M + [endless] * 12 if pool == 'p12e' else M
-        net, info = train(seed, mode, M, 'asym', E.rules(seed, E.blind().RULES)[1], steps, log=1000); torch.save(net.state_dict(), f'{d}/{seed}_{mode}_{pool}_{steps}.pt'); print(seed, mode, pool, steps, info, flush=True)
+        net, hd, info = train(seed, mode, M, 'asym', E.rules(seed, E.blind().RULES)[1], steps, log=1000); torch.save((net.state_dict(), hd.state_dict()), f'{d}/{seed}_{mode}_{pool}_{steps}.pt'); print(seed, mode, pool, steps, info, flush=True)
     else:
         from evaluate import *; ni, d = int(sys.argv[3]), sys.argv[4]; tr, held = split(seed); ids = E.rules(seed, E.blind().RULES)[0][:10]; rng = np.random.default_rng([seed, 1298]); pop = Pop('asym', rng); bank = Bank([KINDS[k] for k in tr], 'asym', rng); RD = {}
-        for a in sys.argv[5:]: n, f = a.split('='); net = E.Phi(); net.load_state_dict(torch.load(f'{d}/{f}.pt')); RD[n] = Reader(net.eval(), 'asym', np.random.default_rng([seed, 1297]))
+        for a in sys.argv[5:]:
+            n, f = a.split('='); q = torch.load(f'{d}/{f}.pt'); net = E.Phi(); net.load_state_dict(q[0] if isinstance(q, tuple) else q); RD[n] = Reader(net.eval(), 'asym', np.random.default_rng([seed, 1297]))
+            if isinstance(q, tuple) and 'told' in f: hd = torch.nn.Linear(E.M, 3); hd.load_state_dict(q[1]); RD[n + '_direct'] = Direct(net, hd)
         for lab, ks in (('HIDDEN', held), ('trained', tr[:4])):
             T = {k: [task(KINDS[k], 'asym', rng, pop, ids, RD, bank) for _ in range(ni)] for k in ks}; print(lab, ks)
             for k in KS:

@@ -17,22 +17,36 @@ class Pop:
             out.append(o)
         return out
 LG = (1e-3, 1e-2, 1e-1, 1., 10., 100., 1e4)
-def ridge(F, Y, G, l): m = Y.mean(0); K = F @ F.T; return m + G @ F.T @ np.linalg.solve(K + l * np.eye(len(F)), Y - m)
-def loo(F, Y, l): """leave-one-out error, intercept = mean of the others approximated through the hat matrix"""; n = len(F); K = F @ F.T; J = np.ones((n, n)) / n; Hh = J + (K - J @ K) @ np.linalg.inv(K + l * np.eye(n)) @ (np.eye(n) - J); r = Y - Hh @ Y; return float(((r / np.clip(1 - np.diag(Hh), .05, None)[:, None]) ** 2).mean())
+def ridge(F, Y, G, l):
+    """ridge with a free intercept: fitted on (F, Y), applied to G"""
+    c, m = F.mean(0), Y.mean(0); A = F - c; return m + (G - c) @ A.T @ np.linalg.solve(A @ A.T + l * np.eye(len(F)), Y - m)
+def loo(F, Y, l):
+    """leave-one-out residuals of ridge(), exact (checked against explicit refits in tests/test_x12_align.py)"""
+    n = len(F); A = F - F.mean(0); K = A @ A.T; Hh = np.ones((n, n)) / n + K @ np.linalg.inv(K + l * np.eye(n)); return (Y - Hh @ Y) / (1 - np.diag(Hh))[:, None]
+def turn(E_, drop=None):
+    """most likely symmetry given squared errors E_ [48, k]. 'As given' counts as likely as the 47 turned versions together (Gaussian error, variance .03), so one noisy example cannot throw a good guess away"""
+    return int(np.argmin(E_.sum(1) / .06 - (0 if drop is None else E_[:, drop] / .06) + np.where(np.arange(48) > 0, np.log(47), 0.)))
 def shot(bases, feats, kx, kf, kb):
     """few-correspondence fitter shared by all arms. bases: name -> zero-example estimates for the questions; kb: the same at the k examples; feats/kf: features. Options: a base turned by the symmetry that best fits
-    the examples, plus a ridge correction of its residual (leave-one-out penalty, including 'no correction'); or a ridge fit from scratch. Best leave-one-out error wins.
-    The base as given counts as likely as the 47 turned versions together (Gaussian error, variance .03), so one noisy example cannot throw a good guess away."""
-    best, k = None, len(kx); c0 = kx.mean(0)
+    the examples, with or without a ridge correction of its residual; or a ridge fit from scratch. The option with the best leave-one-out error wins. Each fold repeats the whole fit, the choice of symmetry included."""
+    best, k = (9e9, None), len(kx); mse = lambda r: float((r ** 2).mean())
+    def offer(s, f):
+        nonlocal best
+        if s < best[0]: best = (s, f)
     for n, b in bases.items():
-        e = [((act(h, kb[n]) - kx) ** 2).sum() / .06 + (np.log(47) if i else 0) for i, h in enumerate(H)]; h = H[int(np.argmin(e))]; z, r = act(h, b), kx - act(h, kb[n]); s = float((r ** 2).mean()); best = min(best or (9e9, 0, 0), (s * (1 + 2 / k), n, z), key=lambda t: t[0])
+        T = np.stack([act(h, kb[n]) for h in H]); E_ = ((T - kx) ** 2).sum(2); j = turn(E_); fo = np.array([turn(E_, i) for i in range(k)]); offer(mse(kx - T[fo, np.arange(k)]), (n, j, None, 0))
         if k >= 4:
             for m in feats:
-                for l in LG: s = loo(kf[m], r, l); best = min(best, (s, n + '+' + m, z + ridge(kf[m], r, feats[m], l)), key=lambda t: t[0]) if s < best[0] else best
+                for l in LG:
+                    r = np.empty_like(kx)
+                    for q in set(fo.tolist()): r[fo == q] = loo(kf[m], kx - T[q], l)[fo == q]
+                    offer(mse(r), (n, j, m, l))
     if k >= 4:
         for m in feats:
-            for l in LG: s = loo(kf[m], kx, l); best = (s, m, ridge(kf[m], kx, feats[m], l)) if s < best[0] else best
-    return best[2]
+            for l in LG: offer(mse(loo(kf[m], kx, l)), (None, 0, m, l))
+    n, j, m, l = best[1]
+    if n is None: return ridge(kf[m], kx, feats[m], l)
+    z = act(H[j], bases[n]); return z if m is None else z + ridge(kf[m], kx - act(H[j], kb[n]), feats[m], l)
 def feature(z, U):
     """raw, kernel and hand-made descriptions of readings, scaled on the pool"""
     f = lambda a, b: E.blocks((a, b)); V = np.linalg.svd(U - U.mean(0), full_matrices=False)[2][:3].T; pu = (U - U.mean(0)) @ V; sd = pu.std(0) + 1e-9; ex = lambda q: np.concatenate([(p := (q - U.mean(0)) @ V / sd), p ** 2, p[:, [0]] * p[:, [1]], p[:, [0]] * p[:, [2]], p[:, [1]] * p[:, [2]]], 1)
@@ -82,3 +96,8 @@ class Reader:
         with torch.no_grad(): return s.net(torch.tensor(r)[None], torch.tensor(U[:NS])[None])[0].numpy().astype(float)
     def lift(s, f): z = (f - s.mu) / s.sd; return np.c_[z, np.cos(z @ s.O + s.p) * 2 ** .5 / 4]
     def __call__(s, U, Z): return np.clip(s.lift(s.phi(U, U)) @ s.W + s.m, 0, 1), [np.clip(s.lift(s.phi(z, U)) @ s.W + s.m, 0, 1) for z in Z]
+class Direct(Reader):
+    """the told system as it was trained to be used: its own attribute head, no reference surface"""
+    def __init__(s, net, hd): s.net, s.O = net, None; s.b, s.w = hd.bias.detach().numpy().astype(float), hd.weight.detach().numpy().astype(float).T
+    def read(s, z, U): return np.clip((s.phi(z, U) @ s.w + s.b) / 2 + .5, 0, 1)
+    def __call__(s, U, Z): return s.read(U, U), [s.read(z, U) for z in Z]

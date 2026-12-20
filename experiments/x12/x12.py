@@ -26,11 +26,11 @@ def train(seed, mode, makers, world, keys, steps, B=12, Q=32, G=12, m=48, log=No
         for _ in range(G): x = W(rng, m); I, J = make(makers, world, rng, .25), make(makers, world, rng); XX.append(x); P1.append(I(x)); P2.append(J(x)); V1.append(I.U[:NS]); V2.append(J.U[:NS])
         ten = lambda v: torch.tensor(np.stack(v)); f = net(ten(R), ten(Us)); d = f[:, :n] - f[:, n:]; D, q = d[:, :c], d[:, c:]
         w = D.transpose(1, 2) @ torch.linalg.solve(D @ D.transpose(1, 2) + (net.lam.exp() + 1e-3) * torch.eye(c), torch.ones(B, c, 1)); z = (q @ w)[..., 0] * net.sc.exp(); ans = torch.nn.functional.softplus(-z).mean()
-        g = net(ten(P1 + P2), ten(V1 + V2)); g = g / (g - g.mean((0, 1))).pow(2).sum(-1).mean().sqrt(); p1, p2 = g[:G], g[G:]; en = energy(p1, p2).mean()
+        g = net(ten(P1 + P2), ten(V1 + V2)); ho = hd(g); g = g / (g - g.mean((0, 1))).pow(2).sum(-1).mean().sqrt(); p1, p2 = g[:G], g[G:]; en = energy(p1, p2).mean()
         tgt = torch.arange(m).expand(G, m); sh_t = torch.tensor(np.stack([sh.permutation(m) for _ in range(G)]))            # drawn in every mode
         S = -torch.cdist(p1, p2).pow(2) * lt.exp() * 4; lab = sh_t if mode == 'shuf' else tgt; inv_ = torch.argsort(lab, 1); ce = torch.nn.functional.cross_entropy; pair = .5 * (ce(S.reshape(-1, m), lab.reshape(-1)) + ce(S.transpose(1, 2).reshape(-1, m), inv_.reshape(-1)))
-        tx = (ten(XX).float() - .5) * 2; mse = .5 * ((hd(p1) - tx) ** 2 + (hd(p2) - tx) ** 2).mean()
+        tx = (ten(XX).float() - .5) * 2; mse = ((ho - torch.cat([tx, tx])) ** 2).mean()        # the head reads the description itself, so it can be used as it is at test time
         loss = ans + en + dict(none=0., told=0.).get(mode, 1.) * .3 * pair + (3. if mode == 'told' else 0.) * mse; opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_([*net.parameters(), lt, *hd.parameters()], 1.); opt.step(); sch.step()
         T.append([float((z > 0).float().mean()), float(en.detach()), float((S.argmax(2) == tgt).float().mean()), float(mse.detach())])
         if log and (k + 1) % log == 0: print(mode, k + 1, np.mean(T[-log:], 0).round(3), round(time.time() - t), 's', flush=True)
-    return net.eval(), dict(s=round(time.time() - t), train=np.mean(T[-200:], 0).round(4).tolist())
+    return net.eval(), hd.eval(), dict(s=round(time.time() - t), train=np.mean(T[-200:], 0).round(4).tolist())
