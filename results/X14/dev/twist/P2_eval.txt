@@ -1,0 +1,10 @@
+twists [((0, 1, 2), (np.int64(-1), np.int64(1), np.int64(-1))), ((0, 1, 2), (np.int64(-1), np.int64(-1), np.int64(1)))] 12 s
+link, network: ('m_t1', 'm_t2', 'm_nat', 'near12', 'a_t1', 'a_t2', 'a_nat')
+12 the bridge  untrained  [52.2, 50.7, 49.1, 51.8, 52.2, 50.3, 49.3]
+12 the bridge  direct1    [70.1, 69.9, 70.8, 50.3, 52.5, 50.1, 50.0]
+02 two steps   untrained  [51.0, 51.6, 51.7, 50.6, 50.2, 50.9, 49.7]
+02 two steps   direct1    [73.5, 72.7, 74.1, 50.2, 51.3, 50.6, 48.2]
+13 two steps   untrained  [49.7, 50.4, 50.9, 48.9, 50.0, 49.1, 50.5]
+13 two steps   direct1    [67.4, 68.0, 69.8, 49.8, 51.1, 51.3, 49.6]
+03 three steps untrained  [50.5, 50.8, 50.6, 47.5, 51.1, 49.1, 48.6]
+03 three steps direct1    [69.8, 69.0, 71.8, 51.5, 51.1, 50.1, 50.2]
