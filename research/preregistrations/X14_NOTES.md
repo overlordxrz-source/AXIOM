@@ -40,3 +40,6 @@ P6 (new instances, 16,000 steps) is still running. By the choice fixed above it 
 
 **Design review received, 2026-12-20 07:49 GMT** ([review](../reviews/REVIEW_X14_DESIGN.md): register after fixes). P6 has not finished; its last logged line: `true 13000 [ 0.79   0.097  0.203  3.82  -0.93 ] 2709 s`.
 On the reviewer's advice the bar for choosing P6 is now the verdict's own quantity with room to spare: `direct1` must separate the twists by at least 20 points in matching **and** 8 in rule transfer, at the endpoints, besides the 75%. Otherwise fixed surfaces (P4: 46 and 35 points).
+
+**Last pilot outcome, 2026-12-20 08:05 GMT.** P6 (new instances, 16,000 steps, [output](../../results/X14/dev/twist/P6_eval.txt)): the own twist is nearer in 70 to 75% by link, about 73% across the middle; needed 75%. At the endpoints it separates the twists by 21.5 points in matching and 9.4 in rule transfer, just over the added bar of 20 and 8. The 75% condition fails, so **fixed surfaces (P4) are used, by the rule.** My .35 for passing was right to be low.
+Correction to the diagnosis above: new instances do not prevent learning a twist, they make it much slower. At 4,000 steps nothing, at 16,000 partly. Chaining over new instances with longer training is a natural later test, not part of X14.
