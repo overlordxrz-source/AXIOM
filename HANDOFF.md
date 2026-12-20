@@ -1,6 +1,15 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~11:00 GMT (latest): X14 closed, all three questions SUPPORTED with narrowed scope; roadmap reassessed
+## Resume here · 2026-12-20 ~22:30 GMT (latest): X16 gate 0 scored, under review; gate 2 ready to stamp and train; X17 drafted
+
+* **Governing directive:** [2026-12-20](research/directives/2026-12-20_X16_X17.md): X16, then X17. X12 and X14 stay as closed. No cloud spending without asking.
+* **X16 gate 0** (saved networks, exploratory): [plan](research/preregistrations/X16_G0.md), [reading, before review](results/X16/READING_G0.md). In short: on a changed population the network loses track of which attribute is which; 84% of the loss follows the unlabelled readings; items stay decodable; 32 known pairs give back 6.9 of 12 points. Review file will be `research/reviews/REVIEW_X16_G0.md`; apply its corrections before relying on the reading.
+* **X16 gate 2** ([registration draft](research/preregistrations/X16_G2.md), code `experiments/x16/{train16,g2,score_g2}.py`, tested on stand-ins): 24 local trainings, about 18 minutes each, two at a time, 3 to 4 hours. **Do not start before the review releases it.** Then: add file hashes, commit, stamp as `X16_G2`, train, commit raw, score.
+* **Theory**, reviewed and corrected: [populations](research/foundations/X16_POPULATIONS.md) (Result 4: a loop of populations defeats any reader of one surface), [cost of experience](research/foundations/H3/COST_OF_EXPERIENCE.md) (bounds hold for typical tries, not totals).
+* **X17**: [draft](research/preregistrations/X17_DRAFT.md). First gate is a count on a public list of formulas; the download needs the owner's yes.
+* Still open: X11's 10 robustness runs; F010 manuscript additions (owner's decision); X13, X15, Before the Ding on the roadmap.
+
+## Resume here · 2026-12-20 ~11:00 GMT (superseded): X14 closed, all three questions SUPPORTED with narrowed scope; roadmap reassessed
 
 * **X14: reviewed, corrected, closed, stamped.** [Reading](results/X14/READING.md) · [review](research/reviews/REVIEW_X14.md) · [my check](results/X14/review_check.txt) · [deviations](results/X14/DEVIATIONS.md).
   Matching between two unfamiliar surfaces +13.1; rule transfer +7.1 (mostly rules near practised ones; the registration's 90% limit was 95% in the code); composition along familiar, fixed surfaces follows the middle link. Changed populations: not shown.
