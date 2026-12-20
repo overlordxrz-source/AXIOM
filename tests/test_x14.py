@@ -31,3 +31,6 @@ def test_twin_scrambles_partners():
 def test_learner_transfers_under_identity_and_not_under_noise():
     r = np.random.default_rng(3); x, z = r.random((128, 3)), r.random((400, 3)); k = lambda v: (v[:, 0] - v[:, 1] * v[:, 2])[:, None]; Y = np.where(k(x[:64]) < k(x[64:]), 1., -1.); Z = k(z[:200]) < k(z[200:]); g = lambda a, b: ((learn(lift(a[:64]) - lift(a[64:]), Y, lift(b[:200]) - lift(b[200:])) > 0) == Z).mean()
     assert g(x * 4 - 2, z * 4 - 2) > .85 and .35 < g(x * 4 - 2, r.random((400, 3)) * 4 - 2) < .65
+def test_new_populations_are_unlike_the_practised_one():
+    base = np.sort(WORLD['asym'](np.random.default_rng(1), 20000), 0)
+    for i in range(NPOP): x = WORLD[f'new{i}'](np.random.default_rng(2), 20000); assert x.min() >= .05 and x.max() <= .95 and min(np.abs(np.sort(act(h, x), 0) - base).mean() for h in H) > .09

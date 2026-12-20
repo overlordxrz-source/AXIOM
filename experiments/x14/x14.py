@@ -16,7 +16,7 @@ def newpop(i):
         if d >= .10: f.gap = d; return f
 NPOP = 6; WORLD.update({f'new{i}': newpop(i) for i in range(NPOP)})
 _q = np.random.default_rng(1401); QX = {w: np.sort(WORLD[w](_q, 200000), 0) for w in WORLD}; _g = (np.arange(200000) + .5) / 200000
-TWIST = os.environ.get('X14_TWIST', 'full'); LABEL = os.environ.get('X14_LABEL') == '1'; NAMES = list(KINDS); FIXED = os.environ.get('X14_FIXED') == '1'
+TWIST = os.environ.get('X14_TWIST', 'full'); LABEL = os.environ.get('X14_LABEL', '1') == '1'; NAMES = list(KINDS); FIXED = os.environ.get('X14_FIXED', '1') == '1'
 @functools.lru_cache(None)
 def nodes(seed):
     """part B: the 16 representations. FIXED: one surface of each kind, drawn once per seed, always the same and never turned; otherwise a new instance at every draw"""

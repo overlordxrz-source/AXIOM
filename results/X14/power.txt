@@ -1,0 +1,65 @@
+Part A (matching margin 5, rule transfer margin 2), working control, gains over same and untrained equal to the gain over none; family spread SD 5 points
+  margin 5.0 true gain    0 seed SD 1.0: {'NO USEFUL GAIN': 0.99, 'SUPPORTED': 0.0, 'UNDECIDED': 0.0}
+  margin 5.0 true gain    0 seed SD 2.0: {'NO USEFUL GAIN': 0.95, 'SUPPORTED': 0.0, 'UNDECIDED': 0.05}
+  margin 5.0 true gain    0 seed SD 4.0: {'NO USEFUL GAIN': 0.65, 'SUPPORTED': 0.0, 'UNDECIDED': 0.35}
+  margin 5.0 true gain  2.5 seed SD 1.0: {'NO USEFUL GAIN': 0.84, 'SUPPORTED': 0.05, 'UNDECIDED': 0.11}
+  margin 5.0 true gain  2.5 seed SD 2.0: {'NO USEFUL GAIN': 0.6, 'SUPPORTED': 0.07, 'UNDECIDED': 0.33}
+  margin 5.0 true gain  2.5 seed SD 4.0: {'NO USEFUL GAIN': 0.28, 'SUPPORTED': 0.04, 'UNDECIDED': 0.69}
+  margin 5.0 true gain    5 seed SD 1.0: {'NO USEFUL GAIN': 0.25, 'SUPPORTED': 0.49, 'UNDECIDED': 0.26}
+  margin 5.0 true gain    5 seed SD 2.0: {'NO USEFUL GAIN': 0.14, 'SUPPORTED': 0.49, 'UNDECIDED': 0.37}
+  margin 5.0 true gain    5 seed SD 4.0: {'NO USEFUL GAIN': 0.06, 'SUPPORTED': 0.28, 'UNDECIDED': 0.66}
+  margin 5.0 true gain  7.5 seed SD 1.0: {'NO USEFUL GAIN': 0.01, 'SUPPORTED': 0.95, 'UNDECIDED': 0.04}
+  margin 5.0 true gain  7.5 seed SD 2.0: {'NO USEFUL GAIN': 0.0, 'SUPPORTED': 0.94, 'UNDECIDED': 0.05}
+  margin 5.0 true gain  7.5 seed SD 4.0: {'NO USEFUL GAIN': 0.0, 'SUPPORTED': 0.75, 'UNDECIDED': 0.24}
+  margin 5.0 true gain   10 seed SD 1.0: {'SUPPORTED': 1.0, 'UNDECIDED': 0.0}
+  margin 5.0 true gain   10 seed SD 2.0: {'SUPPORTED': 1.0, 'UNDECIDED': 0.0}
+  margin 5.0 true gain   10 seed SD 4.0: {'SUPPORTED': 0.97, 'UNDECIDED': 0.03}
+  margin 2.0 true gain    0 seed SD 1.0: {'NO USEFUL GAIN': 0.75, 'SUPPORTED': 0.02, 'UNDECIDED': 0.23}
+  margin 2.0 true gain    0 seed SD 2.0: {'NO USEFUL GAIN': 0.48, 'SUPPORTED': 0.01, 'UNDECIDED': 0.5}
+  margin 2.0 true gain    0 seed SD 4.0: {'NO USEFUL GAIN': 0.21, 'SUPPORTED': 0.0, 'UNDECIDED': 0.79}
+  margin 2.0 true gain    1 seed SD 1.0: {'NO USEFUL GAIN': 0.51, 'SUPPORTED': 0.1, 'UNDECIDED': 0.39}
+  margin 2.0 true gain    1 seed SD 2.0: {'NO USEFUL GAIN': 0.29, 'SUPPORTED': 0.07, 'UNDECIDED': 0.64}
+  margin 2.0 true gain    1 seed SD 4.0: {'NO USEFUL GAIN': 0.11, 'SUPPORTED': 0.01, 'UNDECIDED': 0.88}
+  margin 2.0 true gain    2 seed SD 1.0: {'NO USEFUL GAIN': 0.27, 'SUPPORTED': 0.28, 'UNDECIDED': 0.46}
+  margin 2.0 true gain    2 seed SD 2.0: {'NO USEFUL GAIN': 0.15, 'SUPPORTED': 0.16, 'UNDECIDED': 0.7}
+  margin 2.0 true gain    2 seed SD 4.0: {'NO USEFUL GAIN': 0.05, 'SUPPORTED': 0.02, 'UNDECIDED': 0.92}
+  margin 2.0 true gain    3 seed SD 1.0: {'NO USEFUL GAIN': 0.1, 'SUPPORTED': 0.52, 'UNDECIDED': 0.38}
+  margin 2.0 true gain    3 seed SD 2.0: {'NO USEFUL GAIN': 0.05, 'SUPPORTED': 0.37, 'UNDECIDED': 0.58}
+  margin 2.0 true gain    3 seed SD 4.0: {'NO USEFUL GAIN': 0.02, 'SUPPORTED': 0.09, 'UNDECIDED': 0.89}
+  margin 2.0 true gain    4 seed SD 1.0: {'NO USEFUL GAIN': 0.03, 'SUPPORTED': 0.76, 'UNDECIDED': 0.21}
+  margin 2.0 true gain    4 seed SD 2.0: {'NO USEFUL GAIN': 0.01, 'SUPPORTED': 0.64, 'UNDECIDED': 0.35}
+  margin 2.0 true gain    4 seed SD 4.0: {'NO USEFUL GAIN': 0.01, 'SUPPORTED': 0.19, 'UNDECIDED': 0.8}
+  margin 2.0 true gain    6 seed SD 1.0: {'SUPPORTED': 0.98, 'UNDECIDED': 0.02}
+  margin 2.0 true gain    6 seed SD 2.0: {'SUPPORTED': 0.93, 'UNDECIDED': 0.07}
+  margin 2.0 true gain    6 seed SD 4.0: {'NO USEFUL GAIN': 0.0, 'SUPPORTED': 0.52, 'UNDECIDED': 0.48}
+Part B (matching margin 5, rule transfer margin 2); each chain network has its own noise; cut centred on 0 with the same noise
+  margin 5.0 true gain    0 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.99}
+  margin 5.0 true gain    0 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.99, 'UNDECIDED': 0.0}
+  margin 5.0 true gain    0 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.65, 'UNDECIDED': 0.34}
+  margin 5.0 true gain  2.5 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.99}
+  margin 5.0 true gain  2.5 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.63, 'SUPPORTED': 0.0, 'UNDECIDED': 0.35}
+  margin 5.0 true gain  2.5 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.23, 'SUPPORTED': 0.01, 'UNDECIDED': 0.75}
+  margin 5.0 true gain    5 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.02, 'SUPPORTED': 0.46, 'UNDECIDED': 0.5}
+  margin 5.0 true gain    5 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.02, 'SUPPORTED': 0.46, 'UNDECIDED': 0.51}
+  margin 5.0 true gain    5 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.03, 'SUPPORTED': 0.13, 'UNDECIDED': 0.82}
+  margin 5.0 true gain   10 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 5.0 true gain   10 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 5.0 true gain   10 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.79, 'UNDECIDED': 0.2}
+  margin 5.0 true gain   20 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 5.0 true gain   20 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 5.0 true gain   20 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 2.0 true gain    0 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.99}
+  margin 2.0 true gain    0 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.48, 'SUPPORTED': 0.0, 'UNDECIDED': 0.51}
+  margin 2.0 true gain    0 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.14, 'SUPPORTED': 0.0, 'UNDECIDED': 0.85}
+  margin 2.0 true gain    1 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.78, 'UNDECIDED': 0.21}
+  margin 2.0 true gain    1 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.15, 'SUPPORTED': 0.01, 'UNDECIDED': 0.84}
+  margin 2.0 true gain    1 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.06, 'SUPPORTED': 0.0, 'UNDECIDED': 0.93}
+  margin 2.0 true gain    2 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.03, 'SUPPORTED': 0.49, 'UNDECIDED': 0.48}
+  margin 2.0 true gain    2 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.03, 'SUPPORTED': 0.08, 'UNDECIDED': 0.89}
+  margin 2.0 true gain    2 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.02, 'SUPPORTED': 0.01, 'UNDECIDED': 0.96}
+  margin 2.0 true gain    4 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 2.0 true gain    4 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.55, 'UNDECIDED': 0.45}
+  margin 2.0 true gain    4 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'NO USEFUL COMPOSITION': 0.0, 'SUPPORTED': 0.07, 'UNDECIDED': 0.92}
+  margin 2.0 true gain    8 seed SD 1.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99}
+  margin 2.0 true gain    8 seed SD 3.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.99, 'UNDECIDED': 0.0}
+  margin 2.0 true gain    8 seed SD 6.0: {'NO CLAIM (networks never shown the bridge prefer a twist)': 0.01, 'SUPPORTED': 0.55, 'UNDECIDED': 0.44}
