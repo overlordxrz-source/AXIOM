@@ -1,6 +1,6 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~07:20 GMT (latest): X11, X12 closed; X14 being piloted; X13 and Before the Ding separate
+## Resume here · 2026-12-20 ~06:45 GMT (latest): X11, X12 closed; X14 being piloted; X13 and Before the Ding separate
 
 * **X11: FLAT, reviewed, closed.** [Reading](results/X11/READING.md). The 10 robustness runs (32,000 steps) were stopped to free memory at the owner's request and have no output. They cannot change the verdict; rerun when the Mac is free:
   `X11_OUT=results/X11/long python3 experiments/x11/run.py SEED JOB 32000`, seeds 0 and 1, jobs 0:k12 1:k12 2:k12 3:k12 met.
