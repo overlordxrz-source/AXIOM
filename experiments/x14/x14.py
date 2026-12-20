@@ -47,13 +47,16 @@ def twist(seed, k=1, world='asym'):
     if TWIST == 'flip': o = r.permutation(3); s = np.full(3, -1); s[o[k - 1]] = 1; return Twist((0, 1, 2), s, world)
     if TWIST == 'cycle': return Twist([(1, 2, 0), (2, 0, 1)][(r.integers(2) + k - 1) % 2], (1, 1, 1), world)
     c = [(1, 2, 0), (2, 0, 1)]; i = r.integers(2); s1, s2 = r.choice([-1, 1], 3), r.choice([-1, 1], 3); return Twist(c[i], s1, world) if k == 1 else Twist(c[1 - i], s2, world)
+def askedrules(seed):
+    """the rules asked at test: ten that no network was trained on (nor a near copy, 90% agreement), then ten practised ones"""
+    ids, _, new, _ = E.rules(seed, E.blind().RULES); return torch.cat([torch.tensor([k.__closure__[0].cell_contents for k in new]), ids[:10]])
 def groups(seed): K = list(KINDS); o = np.random.default_rng([seed, 1403]).permutation(len(K)); return [[K[i] for i in o[4 * g:4 * g + 4]] for g in range(4)]          # halves: groups 0, 1 and groups 2, 3
-EDGES = dict(chain=[(0, 1), (1, 2), (2, 3)], cut=[(0, 1), (2, 3)], direct=[(a, b) for a in range(4) for b in range(a + 1, 4)])
+EDGES = dict(chain=[(0, 1), (1, 2), (2, 3)], cut=[(0, 1), (2, 3)], mid=[(1, 2)], direct=[(a, b) for a in range(4) for b in range(a + 1, 4)])
 def free(makers):
     """part A: two kinds drawn independently, as X12 did for its ordinary pairs"""
     return lambda rng: (makers[rng.integers(len(makers))], None, makers[rng.integers(len(makers))], None)
 def graph(seed, name):
-    """part B: an edge of the graph, then a kind from each end; random order. name: chain1, chain2, direct1, cut (the digit picks the twist)"""
+    """part B: an edge of the graph, then a kind from each end; random order. name: chain1, chain2, mid1, mid2, direct1, cut (the digit picks the twist)"""
     k = int(name[-1]) if name[-1].isdigit() else 1; G, tw, e, N = groups(seed), twist(seed, k), EDGES[name.rstrip('12')], nodes(seed)
     def f(rng):
         a, b = e[rng.integers(len(e))]; x = (a < 2) != (b < 2); a, b = (a, b) if rng.random() < .5 else (b, a); return N[G[a][rng.integers(4)]], tw if x and a > 1 else None, N[G[b][rng.integers(4)]], tw if x and b > 1 else None

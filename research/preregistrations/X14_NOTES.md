@@ -37,3 +37,6 @@ Choice, fixed now: if P6 passes, keep new instances (the stronger claim). Else P
 **Third pilot outcome, 2026-12-20 07:15 GMT.** P4 (fixed surfaces, present twist): the own twist is nearer in 99.2% across the middle, and matching is 99.7 for it against 52.0 for the other. P5 (exchange only) 98.8%. Both pass; both predictions came true. So what stopped the network was the new instance and new turn at every draw, not the twist.
 P6 (new instances, 16,000 steps) is still running. By the choice fixed above it decides between new instances and fixed surfaces.
 **Not run, on purpose:** no `chain` or `cut` network has been trained with fixed surfaces, so the forecasts for questions 2 and 3b are made without having seen any such result.
+
+**Design review received, 2026-12-20 07:49 GMT** ([review](../reviews/REVIEW_X14_DESIGN.md): register after fixes). P6 has not finished; its last logged line: `true 13000 [ 0.79   0.097  0.203  3.82  -0.93 ] 2709 s`.
+On the reviewer's advice the bar for choosing P6 is now the verdict's own quantity with room to spare: `direct1` must separate the twists by at least 20 points in matching **and** 8 in rule transfer, at the endpoints, besides the 75%. Otherwise fixed surfaces (P4: 46 and 35 points).

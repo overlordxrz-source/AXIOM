@@ -1,6 +1,6 @@
 """Test side of X14. Two surfaces I, J; independent unlabelled pools of 128 readings each; nobody is told the attributes, the population or a reference surface.
 match    : percentile of the true partner of an item on I among NM items on J, each reading described on its own (50 = chance)
-transfer : C answered comparisons on I under a rule nobody names, then NQ questions about J; one fixed learner for every system
+transfer : C answered comparisons on I under a rule nobody names, then NQ questions about J; one fixed learner for every system. acc: ten rules no network was trained on; old: ten practised ones
 twin     : match against a scrambled twin of J (same unlabelled distribution, partners shuffled in cells). Any honest method averages 50"""
 import sys; sys.path.insert(0, 'experiments/x14'); from x14 import *
 import align as AL; from align import Pop, ica, krr, gw, Bank
@@ -51,7 +51,7 @@ def task(I, J, world, rng, ids, nets, bank=None, tJ=None):
     R = lambda v, k: np.where(E.kmany(ids, v[:k]) < E.kmany(ids, v[k:]), 1., -1.); Ya, Yb = R(xa, C), R(xb, NQ); V = np.mean([R(act(h, act(J.h, xb)), NQ) > 0 for h in H], 0) if world == 'sym' else None; out = {}
     for n, (a, b) in d.items():
         a, b = unit(a, b); fa, fb = lift(a[NM:]), lift(b[2 * NM:]); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0
-        t1, asg = exact(a[:NM], b[:NM]); out[n] = dict(match=pct(a[:NM], b[:NM]), top1=t1, assign=asg, twin=pct(a[:NM], b[NM:2 * NM]), acc=100 * float((p == (Yb > 0)).mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V).mean()))))
-    fa, fb = lift(xa * 4 - 2), lift(xb * 4 - 2); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0; out['oracle'] = dict(match=100., twin=50., acc=100 * float((p == (Yb > 0)).mean()))
+        t1, asg = exact(a[:NM], b[:NM]); out[n] = dict(match=pct(a[:NM], b[:NM]), top1=t1, assign=asg, twin=pct(a[:NM], b[NM:2 * NM]), acc=100 * float((p == (Yb > 0))[:, :10].mean()), old=100 * float((p == (Yb > 0))[:, 10:].mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V)[:, :10].mean()))))
+    fa, fb = lift(xa * 4 - 2), lift(xb * 4 - 2); p = learn(fa[:C] - fa[C:], Ya, fb[:NQ] - fb[NQ:]) > 0; out['oracle'] = dict(match=100., twin=50., acc=100 * float((p == (Yb > 0))[:, :10].mean()), old=100 * float((p == (Yb > 0))[:, 10:].mean()))
     a, b = unit(*d['gw']); tb = b[NM:2 * NM].copy(); k = rng.random(NM) < .1; tb[k] = a[:NM][k]; p = rng.random((NQ, Yb.shape[1])) < .5; k = rng.random(NQ) < .1; p[k] = (Yb > 0)[k]          # deliberate leaks: one twin partner in ten, one answer in ten
-    out['leak'] = dict(match=50., twin=pct(a[:NM], tb), acc=100 * float((p == (Yb > 0)).mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V).mean())))); return out
+    out['leak'] = dict(match=50., twin=pct(a[:NM], tb), acc=100 * float((p == (Yb > 0))[:, :10].mean()), **({} if V is None else dict(cen=100 * float(np.where(p, V, 1 - V)[:, :10].mean())))); return out

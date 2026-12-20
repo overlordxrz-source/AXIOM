@@ -23,7 +23,7 @@ def test_counterfactual_changes_only_the_far_side_of_the_middle_link():
         if d: G = groups(3); far = 0 if p[0] in G[2] + G[3] else 1; assert p[2 + far] != q[2 + far] and p[3 - far] == q[3 - far]
     assert 90 < n < 180
 def test_graphs_pair_only_their_edges():
-    for name, ok in dict(chain1={(0, 1), (1, 2), (2, 3)}, cut={(0, 1), (2, 3)}).items(): G = groups(3); g = {k: i for i in range(4) for k in G[i]}; assert {tuple(sorted((g[p[0]], g[p[1]]))) for p in stream(name)} == ok
+    for name, ok in dict(chain1={(0, 1), (1, 2), (2, 3)}, cut={(0, 1), (2, 3)}, mid2={(1, 2)}).items(): G = groups(3); g = {k: i for i in range(4) for k in G[i]}; assert {tuple(sorted((g[p[0]], g[p[1]]))) for p in stream(name)} == ok
 def test_twin_scrambles_partners():
     r = np.random.default_rng(2); v = []
     for _ in range(200): x = WORLD['asym'](r, 64); v.append(pct(x, shuffle(r, 'asym')(x)))
@@ -34,3 +34,12 @@ def test_learner_transfers_under_identity_and_not_under_noise():
 def test_new_populations_are_unlike_the_practised_one():
     base = np.sort(WORLD['asym'](np.random.default_rng(1), 20000), 0)
     for i in range(NPOP): x = WORLD[f'new{i}'](np.random.default_rng(2), 20000); assert x.min() >= .05 and x.max() <= .95 and min(np.abs(np.sort(act(h, x), 0) - base).mean() for h in H) > .09
+def test_counterfactual_inside_the_real_training_loop(every_twist, fixed, monkeypatch):
+    """every array the networks are fed by train() itself: answers, pools and kind labels identical, pair readings differ only on the far side of the middle link"""
+    if every_twist != 'full': pytest.skip('one twist is enough')
+    seen = []; go = x14.Named.forward; monkeypatch.setattr(x14.Named, 'forward', lambda s, r, U, k: (seen[-1].append((r.numpy().copy(), U.numpy().copy(), k.numpy().copy())), go(s, r, U, k))[1]); keys = E.rules(3, E.blind().RULES)[1][:20]; M = list(nodes(3).values()); g = {NAMES.index(k): i for i in range(4) for k in groups(3)[i]}
+    for a in ('chain1', 'chain2'): seen.append([]); torch.manual_seed(0); train(3, 'true', M, graph(3, a), 'asym', keys, 1, label=True)
+    (A1, P1), (A2, P2) = seen; assert all((u == v).all() for u, v in zip(A1, A2)) and (P1[1] == P2[1]).all() and (P1[2] == P2[2]).all(); n = len(P1[0]) // 2
+    for i in range(n): x, y = g[P1[2][i]], g[P1[2][i + n]]; cross = (x < 2) != (y < 2); d = [(P1[0][j] != P2[0][j]).any() for j in (i, i + n)]; assert d == [cross and x > 1, cross and y > 1]
+def test_new_rules_are_not_training_rules():
+    ids = askedrules(2); tr, _, new, _ = E.rules(2, E.blind().RULES); x = np.random.default_rng(0).random((50, 3)); assert len(ids) == 20 and not set(ids[:10].tolist()) & set(tr.tolist()) and set(ids[10:].tolist()) <= set(tr.tolist()) and np.allclose(E.kmany(ids[:10], x), np.stack([k(x) for k in new], 1))

@@ -2,7 +2,7 @@
 Evaluation runs on the Mac. The blind families are uploaded because `met` trains on them."""
 import modal, json, os, hashlib, re
 X = 'experiments/'; FILES = [X + f for f in ('x14/run14.py', 'x14/x14.py', 'x14/blind/blind.py', 'x12/x12.py', 'x12/world.py', 'x11/kinds.py', 'x10/x10.py', 'x10/formats.py', 'x10/blind/blind.py', 'x9/amortise.py', 'x9/repr_pilot.py', 'x9/diversity.py')]
-ENV = dict(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1'); JOBS = [('trainA', m) for m in ('true', 'none', 'same', 'met')] + [('trainB', m) for m in ('chain1', 'chain2', 'cut', 'direct1')]
+ENV = dict(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1'); JOBS = [('trainA', m) for m in ('true', 'none', 'same', 'met')] + [('trainB', m) for m in ('chain1', 'chain2', 'mid1', 'mid2', 'cut', 'direct1')]
 image = modal.Image.debian_slim(python_version='3.14').pip_install('numpy==2.4.4', 'scipy==1.17.1', 'scikit-learn==1.8.0').pip_install('torch==2.11.0', index_url='https://download.pytorch.org/whl/cpu').env(ENV)
 for f in FILES: image = image.add_local_file(f, f'/w/{f}')
 app = modal.App('x14'); vol = modal.Volume.from_name('x14-out', create_if_missing=True)

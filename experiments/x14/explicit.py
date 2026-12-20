@@ -1,5 +1,5 @@
 """Part B's conventional rival, for fixed surfaces only: no network. Fit one kernel-ridge map per link on paired readings (1-2, 2-3, 3-4, as the chains are paired), apply them one after the other, compare in the last surface's own readings.
-NP pairs per link, the middle stops drawn at random; the link across the middle follows the twist."""
+NP pairs per link, the result averaged over all paths; the link across the middle follows the twist."""
 import sys; sys.path.insert(0, 'experiments/x14'); from x14 import *; NP = 1024
 def fit(X, Y, rng):
     """kernel ridge with a Gaussian kernel; width and penalty by 4-fold error"""
@@ -19,9 +19,9 @@ class Explicit:
             r = np.random.default_rng([s.seed, 1415, a, p, b, q]); I, J = show(s.N[s.G[a][p]], s.w, r, True), show(s.N[s.G[b][q]], s.w, r, True); x = s.W(r, NP); s.c[key] = fit(I(x), J(twist(s.seed, t)(x) if t else x), r)
         return s.c[key]
     def __call__(s, ZI, a, p, b, q, k):
-        r = np.random.default_rng([s.seed, 1416, a, p, b, q]); stops = [(a, p)] + [(g, int(r.integers(4))) for g in range(a + 1, b)] + [(b, q)]
-        for u, v in zip(stops, stops[1:]): ZI = s.link(*u, *v, k)(ZI)
-        return ZI
+        Z = {p: ZI}
+        for g in range(a + 1, b): Z = {v: np.mean([s.link(g - 1, u, g, v, k)(z) for u, z in Z.items()], 0) for v in range(4)}
+        return np.mean([s.link(b - 1, u, b, q, k)(z) for u, z in Z.items()], 0)
 if __name__ == '__main__':          # check on the pilot seed: percentile of twist 1's, twist 2's and the natural partner at the endpoints
     from test14 import pct; t = time.time(); X = Explicit(90); T = twist(90, 1), twist(90, 2); o = []
     for p in range(4):
