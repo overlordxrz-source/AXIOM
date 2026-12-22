@@ -7,7 +7,7 @@ Material: [note](../external/transfer_correction_2026-12-22/AXIOM_transfer_corre
 2. **Its new certificate beats one of mine.** It is always at least as sharp as my inversion bound. The carried proof is sharper still and closes the example the note calls loose, *if the right proof is carried*.
 3. **There is no contradiction about the old bound.** The old grid contains no small changes at all.
 4. **The three-way split is not an invariant.** It is the only way two sets can relate, and a change of one part in a million flips it.
-5. **Your question has a clear answer in this toy: yes, equally good strategies differ predictably later,** partly without any memory. And the strategy worth keeping is usually *not* the one that solved the present problem best.
+5. **Your question has a clear answer in this toy: yes, equally good strategies differ predictably later,** partly without any memory. For fresh problems the strategy worth keeping is usually *not* one that solved the present problem best; for variants of the present problem it is.
 
 ## 1. The certificate
 The note proves L ≤ best target value ≤ loss of any source-optimal reader ≤ U, with U the heaviest target weight among conflicts that weigh at most the source optimum, and L the lightest among those that weigh at least that much. I checked the proof and tried 1,050 random transfers: no violation ([T2](../../results/TRANSFER/t2.txt)). What I add:
@@ -53,7 +53,7 @@ These conditions agree with direct solution in all 6,138 grid cases, including t
 
 Test ([T3](../../results/TRANSFER/t3.txt)): 200 present problems with 8 to 75 tied best strategies out of 324; later problems; mean loss above the best possible, lower is better.
 
-|later problems|random pick|slack|track record, 3 earlier|track record, 100 earlier|best of the tied|
+|later problems|random pick|slack|track record, 3 earlier|track record, 100 earlier|best of the tied (hindsight)|
 |---|---|---|---|---|---|
 |changed versions of the present one|.086|.044|.040|.036|.031|
 |fresh, stable world|.191|.142|.113|.110|.110|
@@ -64,12 +64,26 @@ Test ([T3](../../results/TRANSFER/t3.txt)): 200 present problems with 8 to 75 ti
 - **Experience adds to slack in a stable world,** by .032 [.022, .043] after ten problems, and three problems give most of it. For changed versions of the *same* problem it adds almost nothing (.005 [−.002, .013]).
 - **Experience misleads when the world reverses.** Then slack is better by .087 [.073, .101].
 
-**The more important result was not among my forecasts.** In the stable world the best of the *tied* strategies loses .110 later. The strategy with the best *track record overall*, chosen without looking at the present problem, loses .016. **So the winner of the present problem is mostly the wrong thing to keep:** it is fitted to that problem. And with room for three, three that cover for each other lose .003 against .013 for the three individually best ([.009, .012] better) and .255 for three at random.
+**A larger effect was not among my first forecasts, so I tested it separately with forecasts and new random numbers** ([T4](../../results/TRANSFER/t4.txt)). Pick the strategy with the best track record among *all* 324, ignoring the present problem. Every pick uses earlier problems only.
+
+|later problems|slack among the winners|best winner, *in hindsight*|best record among all, 1 / 3 / 10 / 100 earlier|
+|---|---|---|---|
+|fresh, stable world|.132|.098|.064 / .023 / .017 / .016|
+|changed versions of the present one|.040|.032|.081 / .050 / .044 / .040|
+|fresh, world reversed|.423|.367|.502 / .511 / .534 / .539|
+
+- **For fresh problems from a stable world, the winners of the present problem are mostly the wrong thing to keep.** They are fitted to that problem: even the best of them, chosen in hindsight, loses to a strategy picked after a single earlier problem.
+- **For changed versions of the same problem that is not true.** There the winner with the most slack is as good as the best record after 100 problems, and better than it after one or three.
+- **When the world reverses, the best overall record is the worst rule from three problems on.** Only a random winner is worse.
+
+With room for three strategies, three that cover for each other (chosen on 40 earlier problems) lose .003 later, against .013 for the three individually best ([.009, .012] better) and .255 for three at random.
+
+*Correction, same evening:* my first wording said without qualification that the winner is mostly the wrong thing to keep, and quoted .016 from T3, whose table column of that name is a hindsight value. The out-of-sample value (T3's portfolio line, and T4) is the same, but the statement needs the limits above. Forecasts of T4: all three hit (.8, .55, .7).
 
 *What this does not show.* All 324 strategies were listed and scored on every earlier problem, so nothing was discovered and no cost was saved in building the record. The world is one toy with a built-in tendency. Track records, covering sets and their guarantees are known as algorithm portfolios. The open part is whether a learner can do this when strategies must be *found*, and scoring them costs.
 
 ## 5. What it means for the conjecture and for HRLR
-- **A retention rule to build in and to attack:** keep by *use across problems* and by *what the kept set still misses*, not by success on the last problem. Controls: slack; keep the last winners; keep at random; track record of shuffled strategies.
+- **A retention rule to build in and to attack:** for unfamiliar problems keep by *use across problems* and by *what the kept set still misses*; for variants of a known problem keep the winner with the most slack. A learner must therefore tell the two situations apart. Controls: slack; keep the last winners; keep at random; track record of shuffled strategies.
 - **A test memory must be able to fail:** a change of world after the experience, in which it should do harm unless the learner notices.
 - **For the conjecture:** the transferable thing here was neither the answer nor the optimal strategy, but robustness against the *kind* of change the world makes. That is a statement about a distribution of problems, not about one pair. So a formulation about two problems with "the same structure" may be aimed at the wrong object. I would test: *what is worth keeping from a problem is determined by the family it comes from, and can be learned from few members at a cost below solving the next ones afresh.*
 

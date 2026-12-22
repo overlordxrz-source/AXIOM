@@ -1,0 +1,20 @@
+candidate laws: 16265
+16 development domains form 8 families: 1557 laws: subsets of 5, union/intersection; divisors of 720, lcm/gcd; divisors of 2310, lcm/gcd (copy of subsets); numbers 0..27, max/min; pairs in a 6x5 grid, coordinatewise max/min || 1461 laws: partitions of 4 things, join/meet || 105 laws: numbers mod 24, plus/times; numbers mod 25, plus/times; field with 29 elements, plus/times || 854 laws: subsets of 5, difference-union/intersection || 182 laws: field with 16 elements; field with 32 elements || 513 laws: relations on 2 things, union/composition || 1101 laws: latest/after (max, capped plus), 0..23 || 751 laws: best/then (min, capped plus), 0..23; graded truth, max/strong and, 0..20
+   subsets of 5, union/intersection: size 56,585,268; frequency, all laws 70,741,696; frequency, the six licence laws 425,984; links 425,984; perfect 294,912
+   divisors of 720, lcm/gcd: size 46,692,746; frequency, all laws 18,138,000; frequency, the six licence laws 351,000; links 351,000; perfect 243,000
+   divisors of 2310, lcm/gcd (copy of subsets): size 56,582,620; frequency, all laws 6,567,040; frequency, the six licence laws 425,984; links 425,984; perfect 294,912
+   numbers 0..27, max/min: size 38,033,456; frequency, all laws 27,097,840; frequency, the six licence laws 285,376; links 285,376; perfect 197,568
+   pairs in a 6x5 grid, coordinatewise max/min: size 46,691,956; frequency, all laws 8,946,210; frequency, the six licence laws 351,000; links 351,000; perfect 243,000
+   no licence exists: partitions of 4 things, join/meet
+   numbers mod 24, plus/times: size 2,229,093; frequency, all laws 2,245,551; frequency, the six licence laws 179,717; links 179,717; perfect 124,416
+   numbers mod 25, plus/times: size 2,498,982; frequency, all laws 2,453,064; frequency, the six licence laws 203,130; links 203,130; perfect 140,625
+   field with 29 elements, plus/times: size 3,845,960; frequency, all laws 3,800,431; frequency, the six licence laws 317,057; links 317,062; perfect 219,501
+   subsets of 5, difference-union/intersection: size 31,885,920; frequency, all laws 63,688,837; frequency, the six licence laws 425,984; links 425,989; perfect 294,912
+   field with 16 elements: size 1,341,629; frequency, all laws 706,063; frequency, the six licence laws 53,248; links 53,253; perfect 36,864
+   field with 32 elements: size 10,042,698; frequency, all laws 5,413,313; frequency, the six licence laws 425,984; links 425,989; perfect 294,912
+   relations on 2 things, union/composition: size 8,222,087; frequency, all laws 4,934,875; frequency, the six licence laws 53,248; links 53,268; perfect 36,864
+   latest/after (max, capped plus), 0..23: size 37,504,513; frequency, all laws 14,088,316; frequency, the six licence laws 179,727; links 179,722; perfect 124,416
+   best/then (min, capped plus), 0..23: size 32,773,187; frequency, all laws 17,756,622; frequency, the six licence laws 179,717; links 179,732; perfect 124,416
+   graded truth, max/strong and, 0..20: size 22,012,817; frequency, all laws 11,926,841; frequency, the six licence laws 120,393; links 120,398; perfect 83,349
+families weighted equally (7), bill relative to perfect (geometric mean): size 112.63, frequency over all laws 73.15, frequency over licence laws 1.44, links 1.44, perfect 1
+room left after the frequency order that knows what a licence is: 31% of its bill (bar: 40%)
