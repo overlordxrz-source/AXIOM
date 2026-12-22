@@ -232,6 +232,9 @@ def seq(W, orders, say, seed=5):
         for t, k in enumerate(q):
             x = arms(W, k, q[:t], r) if t else {a: W.place(k, flat(B0)) for a in A0}; new[o, t] = W.core[k] not in {W.core[j] for j in q[:t]}
             for a, v in x.items(): bill[a][o, t] = min(v[0], CAP)
+    return dict(bill), new
+def seq_report(bill, new, say):
+    orders, n = new.shape
     say(f'{orders} random orders of all {n} formulas; bill per formula at most {CAP:.0e} tries; plain products cost no search in any arm and are left out')
     c = {a: np.cumsum(b, 1) for a, b in bill.items()}; base = c['none']
     for a, b in bill.items():
@@ -239,7 +242,9 @@ def seq(W, orders, say, seed=5):
         say(f'   {a:18s} typical bill by quarter of the sequence, new structures: ' + ' / '.join(f'{2 ** np.mean(np.log2(b[:, u:u + n // 4][new[:, u:u + n // 4]])):6,.0f}' for u in range(0, n - 3, n // 4)) + '; repeated structures: ' + ' / '.join(f'{2 ** np.mean(np.log2(b[:, u:u + n // 4][~new[:, u:u + n // 4]])):5,.0f}' for u in range(0, n - 3, n // 4)) + '; cumulative bill relative to no memory after 10, 20, 40, all: ' + ' / '.join(f'{(c[a][:, t - 1] / base[:, t - 1]).mean():.2f}' for t in (10, 20, 40, n)) + f'; side by side with no memory, all: {(sbs[:, -1] / base[:, -1]).mean():.2f}; stays cheaper from formula (median) {np.median([x or n + 1 for x in be]):.0f}')
 A0 = ['none', 'contents', 'links', 're-dealt links', 'parts', 'random parts', 'tests', 're-dealt tests', 'store of answers']
 def representation(say):  # bits with names and factors as given, against bits after the standard tests
-    b = Bank(); F = []
+    for k in (6, 7, 8): KS.append(k); kI[k] = k - 1   # formulas as given have up to 8 factors and longer sums; used only here, after all scores
+    for m in (5, 6, 7): [(SH.append((m, c)), sI.__setitem__((m, c), len(SH) - 1)) for c in (0, 1)]
+    q = .5 ** np.array(KS, float); B0['K'] = q / q.sum(); q = np.array([.5 ** (m + c) for m, c in SH]); B0['S'] = q / q.sum(); b = Bank(); F = []
     for nm, e, C in load():
         t = conv(e, C); u = reduce(t, np.random.default_rng(1))
         if vars_(u): F.append((eval(rename(strip(M(1., t[2]))), {}), len(vars_(t)), eval(rename(strip(u)), {}), len(vars_(u))))
@@ -261,7 +266,9 @@ if __name__ == '__main__':
         G_ = [pickle.load(open(f, 'rb')) for f in sorted(glob.glob(f'results/X17/gateA/run_{a[2]}_{a[3]}*.pkl'))]; g_ = {m: sum((q[m] for q in (G_ if 'hindsight' not in m else G_[:1])), []) for m in G_[0]}; L = {x[0]: repr(core(x[1])) for x in the_list(a[2])}
         for m, v in g_.items(): say(f' {a[2]}, {m}:'); report([(n, o) for n, o in v], None, L, say)
         open(f'results/X17/gateA/report_{a[2]}_{a[3]}.txt', 'w').write('\n'.join(out) + '\n')
-    if a[1] == 'seq': seq(World('nat'), int(a[2]), say); representation(say); open('results/X17/gateA/sequence.txt', 'w').write('\n'.join(out) + '\n')
+    if a[1] == 'seq': pickle.dump(seq(World('nat'), int(a[2]), say, int(a[3])), open(f'results/X17/gateA/seq_{a[3]}.pkl', 'wb'))
+    if a[1] == 'seqreport':
+        Z = [pickle.load(open(f, 'rb')) for f in sorted(glob.glob('results/X17/gateA/seq_*.pkl'))]; seq_report({k: np.concatenate([z[0][k] for z in Z]) for k in A0}, np.concatenate([z[1] for z in Z]), say); representation(say); open('results/X17/gateA/sequence.txt', 'w').write('\n'.join(out) + '\n')
     if a[1] == 'half':  # is the count of places stable? two disjoint halves of the sampled candidates
         R = []
         for h in (0, 1): W = World(a[2], h); r = np.random.default_rng(0); R.append([[v[0] for v in arms(W, k, list(np.random.default_rng(k).choice([j for j in range(len(W.items)) if j != k], 50, False)), np.random.default_rng(k)).values()] for k in range(len(W.items))])

@@ -1,0 +1,84 @@
+ nat, unfamiliar:
+   936 cases, 41 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    290,759   typical    3,794   bits  21.6   beyond the cap 14%
+   contents           total bill    100,119   typical    1,195   bits  18.0   beyond the cap 4%
+   links              total bill    119,898   typical    1,319   bits  16.8   beyond the cap 5%
+   re-dealt links     total bill    126,917   typical    1,597   bits  18.6   beyond the cap 5%
+   parts              total bill    107,273   typical    1,891   bits  17.3   beyond the cap 3%
+   random parts       total bill     92,416   typical    1,522   bits  16.9   beyond the cap 3%
+   tests              total bill     98,451   typical    1,421   bits  17.7   beyond the cap 4%
+   re-dealt tests     total bill    116,190   typical    1,275   bits  17.5   beyond the cap 5%
+   store of answers   total bill    100,119   typical    1,195   bits  18.7   beyond the cap 4%
+   bill per structure, failures included, at the smallest equal budget that finds 80% (60%, 90%) of the structures: none 333,824 (25,602, 523,662), contents 10,452 (1,275, 35,033), links 5,396 (1,939, 50,217), re-dealt links 11,464 (1,614, 52,618), parts 15,093 (2,291, 55,215), random parts 17,319 (2,051, 23,540), tests 9,713 (1,285, 30,858), re-dealt tests 7,659 (1,851, 54,090), store of answers 10,452 (1,275, 35,033)
+   EQUAL SUCCESS none / contents: 31.94 [4.14, 67.81]
+   EQUAL SUCCESS contents / links: 1.94 [0.28, 6.15]
+   EQUAL SUCCESS re-dealt links / links: 2.12 [0.32, 6.19]
+   EQUAL SUCCESS contents / parts: 0.69 [0.40, 3.25]
+   EQUAL SUCCESS random parts / parts: 1.15 [0.21, 4.36]
+   EQUAL SUCCESS contents / tests: 1.08 [0.85, 2.39]
+   EQUAL SUCCESS re-dealt tests / tests: 0.79 [0.49, 1.89]
+   EQUAL SUCCESS contents / store of answers: 1.00 [1.00, 1.00]
+   none / contents: total 2.90 [1.54, 8.82], typical 3.17 [1.48, 6.45]
+   contents / links: total 0.84 [0.40, 1.59], typical 0.91 [0.57, 1.40]
+   re-dealt links / links: total 1.06 [0.71, 1.79], typical 1.21 [0.79, 1.78]
+   contents / parts: total 0.93 [0.58, 1.27], typical 0.63 [0.41, 0.97]
+   random parts / parts: total 0.86 [0.50, 1.44], typical 0.80 [0.51, 1.25]
+   contents / tests: total 1.02 [0.97, 1.12], typical 0.84 [0.71, 1.01]
+   re-dealt tests / tests: total 1.18 [0.97, 1.67], typical 0.90 [0.75, 1.07]
+   contents / store of answers: total 1.00 [1.00, 1.00], typical 1.00 [1.00, 1.00]
+ nat, as it comes:
+   936 cases, 41 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    290,759   typical    3,794   bits  21.6   beyond the cap 14%
+   contents           total bill    104,194   typical    1,082   bits  17.8   beyond the cap 4%
+   links              total bill    118,587   typical      993   bits  16.3   beyond the cap 5%
+   re-dealt links     total bill    133,532   typical    1,405   bits  18.4   beyond the cap 5%
+   parts              total bill    106,666   typical    1,331   bits  16.7   beyond the cap 4%
+   random parts       total bill    106,410   typical    1,551   bits  17.0   beyond the cap 3%
+   tests              total bill    100,842   typical    1,087   bits  17.2   beyond the cap 3%
+   re-dealt tests     total bill    119,351   typical    1,085   bits  17.2   beyond the cap 5%
+   store of answers   total bill    103,927   typical      719   bits  17.8   beyond the cap 4%
+   bill per structure, failures included, at the smallest equal budget that finds 80% (60%, 90%) of the structures: none 333,824 (25,602, 523,662), contents 10,415 (1,095, 40,552), links 5,244 (1,684, 41,219), re-dealt links 13,451 (1,227, 68,625), parts 12,438 (2,166, 59,738), random parts 22,023 (2,453, 35,819), tests 7,413 (1,123, 35,965), re-dealt tests 6,790 (1,767, 59,397), store of answers 9,990 (705, 40,127)
+   EQUAL SUCCESS none / contents: 32.05 [4.03, 82.56]
+   EQUAL SUCCESS contents / links: 1.99 [0.27, 7.09]
+   EQUAL SUCCESS re-dealt links / links: 2.57 [0.37, 7.09]
+   EQUAL SUCCESS contents / parts: 0.84 [0.39, 4.20]
+   EQUAL SUCCESS random parts / parts: 1.77 [0.42, 6.42]
+   EQUAL SUCCESS contents / tests: 1.40 [0.84, 2.08]
+   EQUAL SUCCESS re-dealt tests / tests: 0.92 [0.55, 1.75]
+   EQUAL SUCCESS contents / store of answers: 1.04 [1.00, 1.58]
+   none / contents: total 2.79 [1.47, 8.16], typical 3.51 [1.59, 7.25]
+   contents / links: total 0.88 [0.46, 1.68], typical 1.09 [0.72, 1.63]
+   re-dealt links / links: total 1.13 [0.81, 1.92], typical 1.41 [0.98, 2.03]
+   contents / parts: total 0.98 [0.64, 1.44], typical 0.81 [0.55, 1.22]
+   random parts / parts: total 1.00 [0.62, 1.62], typical 1.16 [0.78, 1.70]
+   contents / tests: total 1.03 [0.98, 1.13], typical 1.00 [0.84, 1.18]
+   re-dealt tests / tests: total 1.18 [1.00, 1.57], typical 1.00 [0.83, 1.20]
+   contents / store of answers: total 1.00 [1.00, 1.01], typical 1.50 [1.13, 2.33]
+ nat, in hindsight: experience contains the formula itself:
+   78 cases, 41 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    290,759   typical    3,794   bits  21.6   beyond the cap 14%
+   contents           total bill     60,319   typical      499   bits  16.2   beyond the cap 3%
+   links              total bill     31,274   typical      216   bits  12.9   beyond the cap 1%
+   re-dealt links     total bill     69,179   typical      577   bits  16.4   beyond the cap 3%
+   parts              total bill     24,623   typical      146   bits  12.1   beyond the cap 0%
+   random parts       total bill     73,163   typical      957   bits  15.8   beyond the cap 3%
+   tests              total bill     42,129   typical      185   bits  13.7   beyond the cap 1%
+   re-dealt tests     total bill     59,406   typical      400   bits  15.1   beyond the cap 3%
+   store of answers   total bill          2   typical        2   bits   7.1   beyond the cap 0%
+   bill per structure, failures included, at the smallest equal budget that finds 80% (60%, 90%) of the structures: none 333,824 (25,602, 523,662), contents 4,652 (359, 11,956), links 841 (182, 1,695), re-dealt links 5,103 (427, 26,821), parts 671 (124, 1,078), random parts 11,458 (1,264, 32,986), tests 1,400 (140, 3,486), re-dealt tests 3,516 (357, 6,502), store of answers 2 (1, 2)
+   EQUAL SUCCESS none / contents: 71.76 [13.83, 143.47]
+   EQUAL SUCCESS contents / links: 5.53 [1.94, 11.27]
+   EQUAL SUCCESS re-dealt links / links: 6.07 [3.12, 26.25]
+   EQUAL SUCCESS contents / parts: 6.93 [4.22, 28.27]
+   EQUAL SUCCESS random parts / parts: 17.08 [9.82, 71.36]
+   EQUAL SUCCESS contents / tests: 3.32 [1.74, 11.40]
+   EQUAL SUCCESS re-dealt tests / tests: 2.51 [1.36, 6.28]
+   EQUAL SUCCESS contents / store of answers: 2425.40 [331.01, 14184.80]
+   none / contents: total 4.82 [2.33, 27.45], typical 7.61 [4.11, 13.81]
+   contents / links: total 1.93 [1.05, 13.76], typical 2.31 [1.69, 3.21]
+   re-dealt links / links: total 2.21 [1.13, 15.74], typical 2.68 [1.90, 3.87]
+   contents / parts: total 2.45 [1.19, 31.95], typical 3.42 [2.13, 5.66]
+   random parts / parts: total 2.97 [1.36, 39.71], typical 6.56 [3.77, 11.65]
+   contents / tests: total 1.43 [1.09, 3.61], typical 2.69 [1.79, 4.22]
+   re-dealt tests / tests: total 1.41 [1.05, 3.14], typical 2.16 [1.54, 3.14]
+   contents / store of answers: total 30954.61 [4200.99, 74246.41], typical 318.68 [103.85, 1085.25]

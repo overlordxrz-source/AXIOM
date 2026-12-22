@@ -1,0 +1,13 @@
+"""POST HOC, exploratory, after the natural list was scored and links had failed. 1) when do links help or hurt? 2) does running two orders side by side (two tries per step, first hit counts: bill 2 x min) beat contents alone?"""
+import sys; sys.argv = ['x']; sys.path.insert(0, 'experiments/x17'); from gate_a import *
+out = []; say = lambda s: (out.append(s), print(s)); r = np.random.default_rng(0)
+def data(kind, pat): G = [pickle.load(open(f, 'rb')) for f in sorted(glob.glob(f'results/X17/gateA/{pat}'))]; L = {x[0]: x[1] for x in the_list(kind)}; d = defaultdict(list); [d[repr(core(L[n]))].append({a: math.log(v[0]) for a, v in o.items()}) for g in G for n, o in g['unfamiliar']]; return d
+b80 = lambda v: np.minimum(v, np.sort(v)[int(math.ceil(.8 * len(v))) - 1]).mean()
+for kind, pat in (('nat', 'run_nat_50_s*.pkl'), ('pos', 'run_pos_50.pkl'), ('neg', 'run_neg_50.pkl')):
+    d = data(kind, pat); C = sorted(d); g = {a: np.exp(np.array([np.mean([o[a] for o in d[c]]) for c in C])) for a in A0}; mix = lambda *A: np.exp(np.array([np.mean([math.log(len(A)) + min(o[a] for a in A) for o in d[c]]) for c in C]))
+    q = np.log2(g['contents'] / g['links']); say(f'{kind}: links against contents, factor per structure: at least 3 times cheaper {np.mean(q > math.log2(3)):.0%}, within 3 {np.mean(abs(q) <= math.log2(3)):.0%}, at least 3 times dearer {np.mean(q < -math.log2(3)):.0%}; spread (sd) {q.std():.1f} doublings; re-dealt links: ' + '/'.join(f'{x:.0%}' for x in (lambda z: (np.mean(z > math.log2(3)), np.mean(abs(z) <= math.log2(3)), np.mean(z < -math.log2(3))))(np.log2(g['contents'] / g['re-dealt links']))))
+    I = r.integers(0, len(C), (3000, len(C)))
+    for nm, m in (('contents + links', mix('contents', 'links')), ('contents + re-dealt links', mix('contents', 're-dealt links')), ('contents + none', mix('contents', 'none')), ('contents + tests', mix('contents', 'tests'))): x = np.array([b80(g['contents'][i]) / b80(m[i]) for i in I]); t = np.log(g['contents'] / m); say(f'   side by side {nm}: contents alone / this, equal success {b80(g["contents"]) / b80(m):.2f} [{np.quantile(x, .025):.2f}, {np.quantile(x, .975):.2f}], typical {np.exp(t.mean()):.2f} [{np.exp(np.quantile(t[I].mean(1), .025)):.2f}, {np.exp(np.quantile(t[I].mean(1), .975)):.2f}]')
+    if kind == 'nat':
+        W = [(c, d[c]) for c in C]; ty = lambda c: {x for x in ('sin', 'cos', 'exp', 'log', 'tanh') if f"'{x}'" in c}; seen = Counter(x for c in C for x in {(a, b) for a, b in re.findall(r"\('F', '(\w+)'|\('S'", c) and [(k, 1) for k in ty(c)]}); say('   (structures containing each function: ' + ', '.join(f'{a[0]} {n}' for a, n in seen.items()) + ')')
+open('results/X17/gateA/posthoc.txt', 'w').write('\n'.join(out) + '\n')
