@@ -5,10 +5,15 @@ import ast, re, math, itertools, numpy as np
 from fractions import Fraction as Q
 PATH = 'research/external/srsd_feynman/feynman.py.txt'; FN = ('sin', 'cos', 'tan', 'exp', 'log', 'tanh', 'asin', 'acos')
 # product: ('M', coef, ((atom, power), ...)); atom: ('v', i) | ('S', (products...)) | ('F', name, product)
-def key(a): return repr(strip(a))
+def key(a): return repr(exact(a))   # merging needs equal inner numbers too (first version merged exp(u)+exp(-u); found by the check against the source)
+def exact(t): return t if t[0] == 'v' else ('M', round(t[1], 9), tuple(sorted(((exact(a), str(p)) for a, p in t[2]), key=repr))) if t[0] == 'M' else ('S', tuple(sorted((exact(m) for m in t[1]), key=repr))) if t[0] == 'S' else ('F', t[1], exact(t[2]))
 def strip(t): return t if t[0] == 'v' else ('M', tuple(sorted(((strip(a), str(p)) for a, p in t[2]), key=repr))) if t[0] == 'M' else ('S', tuple(sorted((strip(m) for m in t[1]), key=repr))) if t[0] == 'S' else ('F', t[1], strip(t[2]))
 def M(c, fs):
-    d = {}
+    d = {}; ex = [(a, p) for a, p in fs if a[0] == 'F' and a[1] == 'exp']
+    if len(ex) > 1 or any(p != 1 for _, p in ex):   # exp(a)^p exp(b) = exp(pa + b)
+        g = add([mul(M(float(p), ()), a[2]) for a, p in ex]); fs = [x for x in fs if x not in ex]
+        if g[2]: fs = fs + [(('F', 'exp', g), Q(1))]
+        else: c = c * math.exp(g[1])
     for a, p in fs: k = key(a); d[k] = (a, d[k][1] + p) if k in d else (a, p)
     return ('M', c, tuple(sorted(((a, p) for a, p in d.values() if p), key=lambda x: (repr(strip(x[0])), x[1]))))
 def mul(a, b): return M(a[1] * b[1], a[2] + b[2])
@@ -21,14 +26,13 @@ def add(ts):
         if len(t[2]) == 1 and t[2][0][0][0] == 'S' and t[2][0][1] == 1: fl += [mul(M(t[1], ()), s) for s in t[2][0][0][1]]
         else: fl.append(t)
     d = {}
-    for t in fl: k = repr(strip(M(1, t[2]))); d[k] = M(d[k][1] + t[1], t[2]) if k in d else t
+    for t in fl: k = key(M(1., t[2])); d[k] = M(d[k][1] + t[1], t[2]) if k in d else t
     fl = [t for t in d.values() if abs(t[1]) > 1e-12]
     if not fl: return M(0., ())
     if len(fl) == 1: return fl[0]
     at = {key(a): a for t in fl for a, _ in t[2]}; com = [(a, min(dict((key(b), p) for b, p in t[2]).get(k, 0) for t in fl)) for k, a in at.items()]; com = [(a, p) for a, p in com if p]
-    inv = M(1., [(a, -p) for a, p in com]); fl = [mul(t, inv) for t in fl]; c = fl[0][1]
-    if len({repr(strip(t)) for t in fl}) < len(fl) : return add([mul(t, M(1., com)) for t in fl]) if False else mul(M(1., com), M(1., ((('S', tuple(fl)), 1),)))
-    return M(1., tuple(com) + ((('S', tuple(sorted(fl, key=lambda t: repr(strip(t))))), Q(1)),))
+    inv = M(1., [(a, -p) for a, p in com]); fl = sorted([mul(t, inv) for t in fl], key=lambda t: (repr(strip(t)), key(M(1., t[2])), t[1])); c = fl[0][1]; fl = [M(t[1] / c, t[2]) for t in fl]
+    return M(c, tuple(com) + ((('S', tuple(fl)), Q(1)),))
 def fun(n, a): return M(1., ((('F', n, a), Q(1)),)) if a[2] else M(getattr(math, n)(a[1]), ())
 def conv(n, C):
     if isinstance(n, ast.BinOp):
@@ -120,8 +124,7 @@ def reduce(t, r):
             if (len(vars_(u)), size(u), repr(strip(u))) < (len(vars_(best)), size(best), repr(strip(best))): best = u
         if best == t: break
         t = best
-    fs = [(a, p) for a, p in t[2] if a[0] != 'v']; t = M(1., t[2])
-    return t
+    return M(1., t[2])
 def rename(s):  # skeleton up to renaming of variables
     V = sorted(set(re.findall(r"\('v', (\d+)\)", repr(s)))); best = None
     for p in itertools.permutations(range(len(V))) if len(V) <= 6 else [range(len(V))]:
