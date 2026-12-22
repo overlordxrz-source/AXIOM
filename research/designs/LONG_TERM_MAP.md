@@ -1,5 +1,5 @@
 # Can the long-term directions become one architecture? (22 December 2026)
-**Answer: they can share one loop and one currency without sharing one fate.** An idea of organisation, not evidence. The loop is [HRLR loop v1](HRLR_LOOP_V1.md); nothing is built. *Status: my proposal, to be attacked.*
+**Answer: they can share one loop and one currency without sharing one fate.** An idea of organisation, not evidence. The loop is [HRLR loop v1](HRLR_LOOP_V1.md); nothing is built. *Status: my proposal, not independently reviewed.*
 
 ## One currency
 The bill for a problem has five parts, and each direction claims to lower a different one:
@@ -8,7 +8,7 @@ The bill for a problem has five parts, and each direction claims to lower a diff
 
 |direction (whose)|part it claims to lower|in the loop|size known so far|
 |---|---|---|---|
-|**Representation change** (owner)|search: fewer things left to find|reduce|16 bits per physics formula when supplied; [learned](../../results/LOOP/l2.txt): after 1 to 31 problems it has *met* the kinds, whether it can use them is open|
+|**Representation change** (owner)|search: fewer things left to find|reduce|16 bits of description per physics formula when supplied (not tries, tests not charged); the kinds are [met](../../results/LOOP/L1_L2_READING.md) after 1 to 31 problems, whether a learner can use them is open|
 |**Minimum necessary information** (owner, I-3; F010)|questions and checking: ask only what can change the decision|ask, choose tests, check|exact for sorted prices (F010). In X14's testbed four well-chosen questions beat four random ones by 1.1 ± .4 points with a standard rule; a choice in hindsight by 3.9 (biased upward), so some room is left ([review](../reviews/REVIEW_I2_I3.md))|
 |**Complementary pathways** (owner, I-2)|failed attempts: what one way misses another finds|keep a covering set, run orders side by side|toy: three covering strategies lose .003 against .013 for the three best ones; physics: links and contents err on different formulas, 2.2 times cheaper together but [0.6, 5.0], undecided|
 |**Before the Ding** (owner)|failed attempts: stop hopeless ones, continue those about to succeed|decide when to stop|in gate A 83% of the spending (contents, at most 10⁶ tries each) goes to the dearest tenth of the structures, so *foresight* has room; whether anything visible foretells success is open. On 40 small networks hidden measures did not foretell the jump (that toy could not decide)|
@@ -28,7 +28,7 @@ A whole that works proves none of its parts, and a whole that fails refutes none
 |Recursive improvement|number of problems until the bill stops falling, in the 2nd, 3rd, 4th world|no fall against a learner that starts there with equal budget|a fall within one world (that is ordinary learning)|
 
 ## Where they really touch (each a testable statement, none established)
-1. **Representation × information.** A reduction is worth looking for only if its test costs less than the search it removes. In physics about 4 calls against a factor of thousands. Where tests on pairs and triples of inputs dominate, the balance can tip.
+1. **Representation × information.** A reduction is worth looking for only if its test costs less than the search it removes. In physics a test costs about 4 calls and removes 8 to 15 bits of description where it applies. Where tests on pairs and triples of inputs dominate, the balance can tip.
 2. **Pathways × memory.** What to keep is what the kept set still misses, not what scored best ([T3, T4](../assessments/2026-12-22_TRANSFER_CORRECTION.md)). But for variants of a known problem the present winner with most slack is as good.
 3. **Ding × pathways.** Side-by-side runs need a rule for moving budget. A forecast of success is that rule; without one, equal shares cost at most the number of runs.
 4. **Information × lower bounds.** The short F010 proof says what makes a set of doubts irreducible: enough *disjoint* conflicts, each expensive. For problems whose doubts are intervals this gives a checkable reason to stop asking. It fails when not knowing *which* conflicts matter costs extra (equal weights: 2/7 against 1/2).

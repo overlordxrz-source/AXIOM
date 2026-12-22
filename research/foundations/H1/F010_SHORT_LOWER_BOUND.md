@@ -1,6 +1,6 @@
 # F010: a shorter proof of the lower bound (22 December 2026)
 
-*22 December, later: worked out, generalised and [independently reviewed](../../reviews/REVIEW_F010_SHORT_PROOF.md) as [a self-contained note](../../papers/F010/short_proof/F010_SHORT_PROOF.md). Use that version. This one is kept as first written.*
+*22 December, later: worked out, generalised and [independently reviewed](../../reviews/REVIEW_F010_SHORT_PROOF.md) as [a self-contained note](../../papers/F010/short_proof/F010_SHORT_PROOF.md). Use that version. This one is kept as first written; the stamped bytes are the file in commit 80bc5e0 (receipt checked).*
 
 **Status:** found by the independent reviewer of the [pair-witness assessment](../../reviews/REVIEW_PAIR_WITNESSES.md) (finding F10) while testing a suggestion of mine; proved again by me below; exact arithmetic for all 45 cases 2 ≤ K < n ≤ 11 ([code](../../../experiments/pairs/p8_after_review.py), [output](../../../results/PAIRS/p8d.txt)). The pair-of-lists view comes from the [note](../../external/pair_witnesses_2026-12-20/AXIOM_pair_witnesses.md) of ChatGPT and the owner. **Not yet read by a third party. The paper is unchanged; whether to use this is the owner's decision.**
 

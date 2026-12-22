@@ -1,16 +1,16 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-22 ~22:00 GMT (latest): roadmap approved; X17 gate A done (STOP); loop designed; short F010 proof reviewed; X16 gate 2 still training
+## Resume here · 2026-12-22 ~21:50 GMT (latest): roadmap approved; X17 gate A done (STOP); loop designed; short F010 proof reviewed; X16 gate 2 still training
 
 * **Governing message:** [roadmap approved with six additions](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md) updated. No cloud spending without asking. Nothing unpublished leaves the machine; the owner shares the F010 note themself.
 * **X16 gate 2: unchanged and unscored.** Lanes as described below. Expected trainings until about 00:30 GMT on 23 December. When all 18 exist and `evaluation done` is in `done_*.txt`: commit raw `results/X16/gate2/eval_{0..5}.json`, **then** `python3 experiments/x16/score_g2.py`, reading by the outcome table in the reassessment section 8, independent review.
 * **ChatGPT's second package:** correct in every checked point. [Assessment](research/assessments/2026-12-22_TRANSFER_CORRECTION.md) (reconciliation of the 2δ question, exact conditions for all/some/none, which equally good strategies are worth keeping). Code `experiments/transfer/`.
 * **X17 gate A: STOP** by the registered rule. [Registration with amendment](research/preregistrations/X17_GATE_A.md) · [reading](results/X17/gateA/READING.md). The positive control failed the first main number; it was replaced before the natural list was scored. 120 formulas are only 43 structures. Links not shown (1.94 [0.28, 6.15]); a supplied change of representation is worth about 16 bits.
-* **Review of both:** @@REVIEW@@
-* **HRLR loop:** [design](research/designs/HRLR_LOOP_V1.md), nothing built. Two counts behind it: `results/LOOP/l1.txt` (two-operation world has no room, sealed fields in `experiments/loop/SEAL.md` unspent), `l2.txt` (kinds of reduction are met within 1 to 31 problems, so progress must be tested across worlds). Next: gate L-a. It needs problems from a second world: a public list (download, owner's yes) or a list written blind by a second agent.
+* **Review of both:** running since 21:39 GMT. If `research/reviews/REVIEW_X17_GATE_A.md` is missing, relaunch a fresh reviewer from [its prompt](research/reviews/PROMPT_X17_GATE_A.md). Until it lands, neither reading is established.
+* **HRLR loop:** [design](research/designs/HRLR_LOOP_V1.md), nothing built. **Second version, not reviewed;** the first supplied the relation it claimed to test. Two counts behind it, [read here](results/LOOP/L1_L2_READING.md) (sealed fields in `experiments/loop/SEAL.md` unspent). Next: independent review of the design, then problem lists for the other worlds written blind by a second agent, then gate L-a.
 * **[Long-term map](research/designs/LONG_TERM_MAP.md):** one loop, one currency, five separately falsifiable directions. Unreviewed proposal.
 * **F010:** [self-contained short proof, second version](research/papers/F010/short_proof/F010_SHORT_PROOF.md), [independent review](research/reviews/REVIEW_F010_SHORT_PROOF.md) (theorem correct, both versions), own check `results/F010_SHORT/f4.txt`. New: exact value with a randomised slot; random reads only bounded. [Second manuscript draft](research/papers/F010/adaptive_reading_v2.tex), first draft unchanged. **Owner decides** whether the second draft replaces the first.
-* Then, in order: change-of-description side check; Before the Ding once (pilot of 6 runs, needs the two training lanes free). X13 and X15 paused.
+* Then: Before the Ding once (pilot of 6 runs, needs the two training lanes free). The change-of-description side check is low priority: a pass would be no evidence for the conjecture. X13 and X15 paused.
 
 ## Resume here · 2026-12-22 ~20:55 GMT (superseded): both assessments reviewed and corrected; X16 gate 2 training
 

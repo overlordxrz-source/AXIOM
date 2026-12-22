@@ -1,15 +1,15 @@
 # The smallest complete HRLR loop: a design (22 December 2026)
-**Design only. Nothing here is built or registered, and no compute is requested.** Written for the owner's [directive of 22 December, point 3](../directives/2026-12-22_ROADMAP_APPROVED.md). Terms: *problem* = one unknown function to be found; *world* = a field with its own values and basic operations; *reduction* = a change of variables after which less remains to be found; *bill* = everything spent, in basic operations.
+**Design only, second version, not independently reviewed. Nothing here is built or registered, and no compute is requested.** *The first version (commit 93d30f9) supplied the very relation it claimed to test; corrected the same evening, marked below.* Written for the owner's [directive of 22 December, point 3](../directives/2026-12-22_ROADMAP_APPROVED.md). Terms: *problem* = one unknown function to be found; *world* = a field with its own values and basic operations; *reduction* = a change of variables after which less remains to be found; *bill* = everything spent, in basic operations.
 
 ## The question, and the substitute questions it must not turn into
 **Does experience lower the total bill for genuinely unfamiliar problems, again and again, when acquiring, organising, searching and checking that experience are all charged?**
-Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does a learner find laws in tables ([L1](../../results/LOOP/l1.txt): no room beyond knowing what a licence is); do links help in one list ([X17 gate A](../../results/X17/gateA/READING.md): not shown).
+Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does a learner find laws in tables ([L1](../../results/LOOP/L1_L2_READING.md): once the useful laws are known, links add nothing to frequencies); do links help in one list ([X17 gate A](../../results/X17/gateA/READING.md): not shown).
 
 ## What the counts say the loop must look like
 |count|result|consequence|
 |---|---|---|
 |X17 gate A|on physics formulas a supplied change of representation is worth 16 bits; frequencies 4; links and parts nothing shown|**the thing to be learned is the change of representation,** not a store of answers or links|
-|[L2](../../results/LOOP/l2.txt)|power laws apply in 74% of formulas, joint rescalings in 42%, sums and differences in 8%. They are met after 1, 2 and 8 solved formulas (95%: 3, 6, 31)|**inside one world such knowledge is complete after about ten problems.** Then the curve must go flat, whatever the learner. "Progressively" can only be tested by **changing the world**|
+|[L2](../../results/LOOP/l2.txt)|power laws apply in 74% of formulas, joint rescalings in 42%, sums and differences in 8%. They are *met* after 1, 2 and 8 solved formulas in the median (95%: 3, 6, 31)|these three kinds, defined by hand, are usually met early inside one world. ~~Then the curve must go flat, whatever the learner.~~ *Whether use of them saturates was not measured.* Early progress in one world can therefore be a one-time gain, so "progressively" must also be tested by **changing the world**|
 |[T3, T4](../assessments/2026-12-22_TRANSFER_CORRECTION.md)|for variants keep the winner with most slack, for fresh problems the best record across problems; experience harms when the world reverses|the loop must be able to notice which case it is in, and to unlearn|
 |[Result 2](../foundations/H3/COST_OF_EXPERIENCE.md)|running memory and no memory side by side never costs more than twice|always do so|
 
@@ -19,12 +19,20 @@ Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does 
 |world|values, operations|source of problems|status|
 |---|---|---|---|
 |1 physics|numbers; plus, times, power, sin, exp, …|the published list, 41 to 43 structures|in the repository|
-|2 bits|words of 8 to 16 bits; and, or, xor, plus, shift|a published list of bit-manipulation problems|download needed, owner decides|
-|3 remainders|numbers mod n; plus, times|check digits, calendars, codes: a public list, or written by a second agent blind to the learner|open|
-|4 graded values|0 to 1; max, min, bounded sums|as 3|open|
+|2 bits|words of 8 to 16 bits; and, or, xor, plus, shift|known bit tricks, written down by a second agent blind to the learner|no download needed. The one public list I found (SyGuS benchmarks) states no licence and has some 20 to 30 distinct tasks|
+|3 remainders|numbers mod n; plus, times|check digits, calendars, codes, as 2|to be written, sealed and stamped|
+|4 graded values|0 to 1; max, min, bounded sums|as 2|to be written, sealed and stamped|
 |made-up worlds, many|operations transported by a hidden relabelling, for example velocity addition for plus|generated|**controls only, never evidence**|
 
-*Why these are one test:* in each world some inputs can be moved by an operation (x → x∘λ) so that the answer moves in a simple way or not at all. In physics that is scaling and shifting, in bits a xor mask. The **contents** differ completely; the **relation** "input moved by one operation, answer moved by another" is the same. Whether a learner carries this relation over, and whether that pays, is the conjecture in a form that can fail.
+*Why these are one test:* in each world some inputs can be moved by an operation (x → x∘λ) so that the answer moves in a simple way or not at all. In physics that is scaling and shifting, in bits a xor mask. The **contents** differ completely; the **relation** "input moved by one operation, answer moved by another" is the same. ~~Whether a learner carries this relation over, and whether that pays, is the conjecture in a form that can fail.~~ *Corrected: the loop below is **given** this form of test, so carrying it over proves nothing.*
+
+**What can be carried between worlds, stated openly**
+|carried|is it more than a frequency?|role|
+|---|---|---|
+|how many inputs a useful test moves, which kind of answer movement, in which order|**no**|control arm "counts carried over"|
+|**which operations are worth moving by, judged by the laws they obey.** Operations have no names here, so a learner cannot carry "plus pays". It can carry "operations that can be undone, and whose order does not matter, pay as movers; those that forget (max, and, or) do not", or a law linking two operations|**yes: it links a property of an operation to its use**|**the claim under test**|
+
+The laws of the new world's operations have to be found by calling them, and that is charged. This is the smallest form I can name of "the same relation in an unrelated field decides how to reason". It is a guess, it may be partly textbook, and gate L-a must show that it can save anything at all.
 
 ## The loop
 1. **Ask** a few points (acquisition).
@@ -57,8 +65,8 @@ Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does 
 Each part is switched off *alone* in the full loop, and switched on *alone* in the empty loop. If the two disagree, parts depend on each other, and that is reported rather than one number.
 
 ## Rivals, at the same bill
-1. No memory. 2. No memory, given in addition everything the loop spent on learning. 3. **Textbook**: fixed standard tests, then frequency order. The strongest rival in physics, by construction the wrong one elsewhere. 4. Ready-made formula search by evolution (established open tool). 5. Library learning (parts, compression). 6. A small network trained on all past solutions to propose candidates. 7. Store of answers with small edits.
-A claim about HRLR needs a win over 2, 3, 5 **and** 6. Beating 1 is ordinary learning.
+1. No memory. 2. No memory, given in addition everything the loop spent on learning. 3. **Textbook**: fixed standard tests, then frequency order. The strongest rival in physics, by construction the wrong one elsewhere. 4. Ready-made formula search by evolution (established open tool). 5. Library learning (parts, compression). 6. A small network trained on all past solutions to propose candidates. 7. Store of answers with small edits. 8. **Same supplied form of test, no memory, fixed blind order.** Without this rival a win could come from what we supplied. 9. **Counts carried over**, no laws.
+A claim about HRLR needs a win over 2, 3, 5, 6, 8 **and** 9. Beating 1 is ordinary learning.
 
 ## Controls
 |danger|control|
@@ -66,7 +74,7 @@ A claim about HRLR needs a win over 2, 3, 5 **and** 6. Beating 1 is ordinary lea
 |memorisation|arm 7; problems whose structure occurred before are reported separately|
 |leakage|operations and inputs renamed for every problem and order; problem lists of worlds 2 to 4 fixed and stamped before the learner sees world 1; no pretrained model in any arm|
 |disguised copies|two tests: same common form after any renaming of operations; and *an old program, renamed in every possible way, already solves the new problem*. Hits are removed or reported apart. X8 lost a held-out family that way|
-|contents posing as relations|re-dealt reductions, same number and frequencies|
+|contents posing as relations|re-dealt reductions, same number and frequencies; and the learned rule "law → worth" with the laws dealt to the wrong operations|
 |a world that gives nothing|a made-up world without any reduction: the loop must cost no more than twice no memory|
 |a world that is all signal|a made-up world with unfamiliar operations: the loop must win, or it cannot see the effect|
 |experience as a trap|after three worlds, one in which remembered reductions almost hold and fail outside the range|
@@ -83,15 +91,15 @@ A claim about HRLR needs a win over 2, 3, 5 **and** 6. Beating 1 is ordinary lea
 ## Gates, cheapest first
 |gate|question|cost|stop if|my forecast|
 |---|---|---|---|---|
-|**L-a, count**|in a second world, how much of the bill are the tests, and how much would a perfect order of tests save against a blind one *and* against frequencies carried over from world 1?|minutes on this Mac|less than 40% beyond frequencies|room beyond a blind order .75; beyond frequencies .4|
+|**L-a, count**|in a second world, how much of the bill are the tests, how much would a perfect order of tests save against a blind one *and* against counts carried over from world 1, and how much of that could a rule "law → worth" reach with the laws' price charged?|minutes on this Mac|less than 40% beyond carried counts|room beyond a blind order .75; beyond counts .35; reachable by laws .2|
 |**L-b, controls**|does a counting version win in the made-up signal world and lose at most a factor 2 in the empty one?|minutes|either fails|.8|
-|**L-c, two natural worlds, counting learner**|does experience in world 1 lower the bill of the first ten problems of world 2, against equal budget and against textbook?|an hour or so on this Mac|no gain over arm 2|.3|
-|**L-d, full loop**|all worlds, orders, ablations, rivals|to be estimated from L-c, owner approves|–|.1 that it beats arms 2, 3, 5 and 6 together|
+|**L-c, two natural worlds, counting learner**|does experience in world 1 lower the bill of the first ten problems of world 2, against equal budget and against textbook?|an hour or so on this Mac|no gain over arms 2, 8 and 9|.15|
+|**L-d, full loop**|all worlds, orders, ablations, rivals|to be estimated from L-c, owner approves|–|.05 that it beats all six named rivals together|
 
 **Rough room for L-a, by arithmetic, not measured.** Four inputs, four operations usable from either side, answer unchanged or moved in 8 ways: 4·8·9 = 288 tests on single inputs and 6·64·9 = 3,456 on pairs, about 4 calls each: 1,200 and 13,800 calls. The remaining search costs thousands of tries. So a good order of tests could save a factor of a few, *if* most of the bill is in pairs. If single inputs do the work, there is little to save.
 
 ## What would count against the founding idea itself
-If L-c fails while L-b passes, then with reductions as the carried relation, experience in one field did not make another cheaper: a failure of **this form of relation in these worlds**. The larger claim would then need another candidate for "what is the same", named in advance. If L-a finds no room, the test was the wrong one and says nothing about the idea.
+~~If L-c fails while L-b passes, then with reductions as the carried relation, experience in one field did not make another cheaper.~~ *Corrected:* the form of the test is supplied, so L-c cannot refute or support "inputs moved, answer moved" as a shared relation. If L-c fails while L-a found room and L-b passes, what has failed is **the rule from an operation's laws to its worth, learned in one field and used in another**. If only the counts arm gains, that is ordinary transfer of frequencies, and it is reported as such. If L-a finds no room, the test was the wrong one and says nothing about the idea. None of these outcomes decides the larger claim, which would need another candidate for "what is the same", named in advance.
 
 ## Prior work this must not claim as its own
 Finding formulas with symmetry and separability tests (AI Feynman), learned libraries (DreamCoder, Stitch, babble), forgetting for long task sequences (Forgetgol), meta-learning of search order, discovery of symmetries from data. **Possibly new, to be checked before registration:** the charged, longitudinal measurement across worlds with opaque operations, and carrying over the *relation* between operation and reduction when no content can be carried.

@@ -29,5 +29,5 @@ Among the source's best policies (exact ties), choose one by: random; slack; ave
 **Forecasts.** Slack beats random in (a) by at least a quarter of the gap to the best possible choice (.75). In (b) track record beats slack from e = 10 on (.7). In (c), with the track record taken from *shuffled* policies, no gain (.9). In (d) track record is worse than slack (.75). With room for 3 policies, a covering set beats the 3 individually best on new problems (.8). Stop: if slack does as well as track record in (b), this world gives no reason to keep a memory, and I will say so.
 
 ---
-## Added after the tests (22 December, evening; everything above is as stamped)
+## Added after the tests (22 December, evening; the stamped bytes are the file in commit 1f3d269)
 Conditions hold in 6,138 of 6,138 cases; the split flips under changes of one part in a million and is not symmetric in direction. All five retention forecasts hit. What I had not foreseen: for fresh problems the best record over *all* strategies beats every present winner, for variants of the present problem it does not. Results, limits and scoring: [assessment](../assessments/2026-12-22_TRANSFER_CORRECTION.md).

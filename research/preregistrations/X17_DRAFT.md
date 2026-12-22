@@ -1,4 +1,5 @@
 # X17 (DRAFT, not registered, nothing built): does accumulated relational knowledge make discovery cheaper, and keep making it cheaper?
+**Status, 22 December 2026: gate A was run and fired STOP for the physics list ([reading](../../results/X17/gateA/READING.md)). Gates B and C were not started. The question continues in [HRLR loop v1](../designs/HRLR_LOOP_V1.md).**
 Written 2026-12-20 on the owner's [directive](../directives/2026-12-20_X16_X17.md). Theory and counts: [COST_OF_EXPERIENCE](../foundations/H3/COST_OF_EXPERIENCE.md). **Which testbed is used waits for X16 and for gate A below.**
 
 ## Claim under test
