@@ -1,0 +1,58 @@
+list neg: 80 formulas (left out: 0 with 3 variables), 47 structures; candidates sampled 1 variables 8642, 2 variables 8617; experience 50 formulas, 2 draws
+ unfamiliar:
+   160 cases, 47 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    224,770   typical    3,590   bits  21.9   beyond the cap 10%
+   contents           total bill     86,733   typical      473   bits  15.9   beyond the cap 4%
+   links              total bill     87,087   typical      653   bits  15.8   beyond the cap 4%
+   re-dealt links     total bill     93,453   typical      559   bits  16.3   beyond the cap 5%
+   parts              total bill     92,890   typical      843   bits  16.1   beyond the cap 5%
+   random parts       total bill     95,760   typical      650   bits  15.7   beyond the cap 5%
+   tests              total bill     87,335   typical      454   bits  15.5   beyond the cap 4%
+   re-dealt tests     total bill     86,753   typical      530   bits  15.8   beyond the cap 4%
+   store of answers   total bill     86,733   typical      473   bits  16.4   beyond the cap 4%
+   none / contents: total 2.59 [1.49, 8.62], typical 7.58 [3.94, 14.48]
+   contents / links: total 1.00 [0.94, 1.02], typical 0.72 [0.59, 0.88]
+   re-dealt links / links: total 1.07 [0.98, 1.31], typical 0.86 [0.72, 1.02]
+   contents / parts: total 0.93 [0.79, 0.98], typical 0.56 [0.46, 0.69]
+   random parts / parts: total 1.03 [0.96, 1.24], typical 0.77 [0.62, 0.96]
+   contents / tests: total 0.99 [0.80, 1.11], typical 1.04 [0.88, 1.22]
+   re-dealt tests / tests: total 0.99 [0.81, 1.10], typical 1.17 [1.01, 1.34]
+   contents / store of answers: total 1.00 [1.00, 1.00], typical 1.00 [1.00, 1.00]
+ as it comes:
+   160 cases, 47 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    224,770   typical    3,590   bits  21.9   beyond the cap 10%
+   contents           total bill     88,435   typical      483   bits  15.9   beyond the cap 5%
+   links              total bill     89,366   typical      637   bits  15.8   beyond the cap 5%
+   re-dealt links     total bill     90,448   typical      580   bits  16.3   beyond the cap 5%
+   parts              total bill     92,169   typical      782   bits  16.0   beyond the cap 5%
+   random parts       total bill    100,371   typical      645   bits  15.7   beyond the cap 5%
+   tests              total bill     89,306   typical      438   bits  15.4   beyond the cap 4%
+   re-dealt tests     total bill     88,303   typical      513   bits  15.8   beyond the cap 5%
+   store of answers   total bill     88,433   typical      412   bits  16.2   beyond the cap 5%
+   none / contents: total 2.54 [1.46, 8.44], typical 7.43 [3.72, 14.67]
+   contents / links: total 0.99 [0.93, 1.01], typical 0.76 [0.62, 0.92]
+   re-dealt links / links: total 1.01 [0.96, 1.12], typical 0.91 [0.76, 1.10]
+   contents / parts: total 0.96 [0.82, 0.99], typical 0.62 [0.51, 0.74]
+   random parts / parts: total 1.09 [1.00, 1.43], typical 0.83 [0.63, 1.08]
+   contents / tests: total 0.99 [0.79, 1.09], typical 1.10 [0.94, 1.29]
+   re-dealt tests / tests: total 0.99 [0.79, 1.09], typical 1.17 [1.02, 1.34]
+   contents / store of answers: total 1.00 [1.00, 1.00], typical 1.17 [1.06, 1.35]
+ in hindsight: experience contains the formula itself:
+   80 cases, 47 structures of equal weight, bill per formula at most 1e+06 tries
+   none               total bill    224,770   typical    3,590   bits  21.9   beyond the cap 10%
+   contents           total bill     80,433   typical      328   bits  15.0   beyond the cap 4%
+   links              total bill     68,318   typical      247   bits  13.5   beyond the cap 4%
+   re-dealt links     total bill     87,506   typical      361   bits  15.2   beyond the cap 5%
+   parts              total bill     36,456   typical       77   bits  10.2   beyond the cap 1%
+   random parts       total bill     91,748   typical      532   bits  15.1   beyond the cap 5%
+   tests              total bill     59,402   typical      179   bits  13.4   beyond the cap 2%
+   re-dealt tests     total bill     80,708   typical      323   bits  14.6   beyond the cap 4%
+   store of answers   total bill          6   typical        5   bits   7.3   beyond the cap 0%
+   none / contents: total 2.79 [1.58, 10.48], typical 10.95 [6.08, 20.09]
+   contents / links: total 1.18 [1.00, 3.65], typical 1.33 [1.16, 1.53]
+   re-dealt links / links: total 1.28 [1.00, 5.18], typical 1.46 [1.21, 1.79]
+   contents / parts: total 2.21 [1.12, 436.00], typical 4.27 [2.54, 7.78]
+   random parts / parts: total 2.52 [1.22, 552.90], typical 6.93 [3.70, 13.98]
+   contents / tests: total 1.35 [0.91, 3.12], typical 1.84 [1.55, 2.23]
+   re-dealt tests / tests: total 1.36 [0.91, 3.14], typical 1.81 [1.51, 2.21]
+   contents / store of answers: total 13512.91 [2817.38, 28434.01], typical 67.24 [27.27, 182.17]

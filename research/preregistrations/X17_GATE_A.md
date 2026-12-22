@@ -40,3 +40,11 @@ Experience: 50 random formulas, 10 draws. Bill per formula: its place, at most 1
 |in hindsight, links halve the bill against contents|.45|
 |the store and the parts halve the bill when copies are allowed ("as it comes")|.6|
 |the standard change of variables saves more bits than all memory arms together|.8|
+
+## Amendment, 22 December, before the natural list was scored
+**The positive control failed the registered rule** ([output](../../results/X17/gateA/run_pos_50.txt)). Links are strongly present there and are learned (typical bill 2.8 times smaller, against re-dealt links 3.2 times), but the total bill fell only 1.40-fold [.96, 2.44]. My forecast that both controls behave (.75) **missed**.
+**Fault found** ([check](../../results/X17/gateA/measure_check.txt), controls only): 85 to 95% of the total bill comes from the dearest tenth of the structures, which no arm reaches and for which every arm pays the same. The rule could not be passed by any learner. (I had carried it over from the draft; the reviewer's "count total tries" was right, but a cap turns the total into a count of failures.)
+**New main number, bill at equal success:** the mean bill per structure, failures included, at the smallest equal budget per formula that finds 80% of the structures. It is still a total bill, not a typical one. On the controls: contents/links 7.0 [2.9, 39] with links, .51 [.35, 1.44] without; re-dealt/links 16 [4.7, 47] and .68.
+**Rules unchanged otherwise:** pass needs a ratio of at least 2, and the interval against the own control above 1. The registered total is reported beside it. Draws: 12 instead of 10 (three seeds of four).
+Limits seen on the controls: "in hindsight" flatters every flexible arm (1.94 even without links), so it is only an upper bound. Parts and tests have no positive list of their own, so a failure of theirs will mean "not shown here".
+Forecasts for the new number: links pass .15; parts .07; tests .2; contents halve the bill against none .85.

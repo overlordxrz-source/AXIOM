@@ -204,10 +204,16 @@ def made_up(kind, r):  # lists of 80 made-up formulas; 'pos': what stands inside
         if s: out.append((f'{kind}{len(out)}', s, n, t))
     return out
 CAP = 1e6
+PAIRS = (('none', 'contents'), ('contents', 'links'), ('re-dealt links', 'links'), ('contents', 'parts'), ('random parts', 'parts'), ('contents', 'tests'), ('re-dealt tests', 'tests'), ('contents', 'store of answers'))
 def report(res, W, cores, say):
     A = list(res[0][1]); cs = sorted({cores[k] for k, _ in res}); g = {a: np.array([np.mean([min(o[a][0], CAP) for k, o in res if cores[k] == c]) for c in cs]) for a in A}; lg = {a: np.array([np.mean([math.log2(min(o[a][0], CAP)) for k, o in res if cores[k] == c]) for c in cs]) for a in A}; bt = {a: np.array([np.mean([o[a][1] for k, o in res if cores[k] == c]) for c in cs]) for a in A}; r = np.random.default_rng(0); I = r.integers(0, len(cs), (2000, len(cs)))
     say(f'   {len(res)} cases, {len(cs)} structures of equal weight, bill per formula at most {CAP:.0e} tries')
     for a in A: say(f'   {a:18s} total bill {g[a].mean():10,.0f}   typical {2 ** lg[a].mean():8,.0f}   bits {bt[a].mean():5.1f}   beyond the cap {np.mean([o[a][0] >= CAP for _, o in res]):.0%}')
+    # amendment of 22 December, after the positive control failed the registered total: bill at equal success
+    pl = {a: np.exp(np.array([np.mean([math.log(o[a][0]) for k, o in res if cores[k] == c]) for c in cs])) for a in A}
+    def b80(v, q=.8): b = np.sort(v)[int(math.ceil(q * len(v))) - 1]; return np.minimum(v, b).mean()
+    say('   bill per structure, failures included, at the smallest equal budget that finds 80% (60%, 90%) of the structures: ' + ', '.join(f'{a} {b80(pl[a]):,.0f} ({b80(pl[a], .6):,.0f}, {b80(pl[a], .9):,.0f})' for a in A))
+    for a, b in PAIRS: x = np.array([b80(pl[a][i]) / b80(pl[b][i]) for i in I]); say(f'   EQUAL SUCCESS {a} / {b}: {b80(pl[a]) / b80(pl[b]):.2f} [{np.quantile(x, .025):.2f}, {np.quantile(x, .975):.2f}]')
     for a, b in (('none', 'contents'), ('contents', 'links'), ('re-dealt links', 'links'), ('contents', 'parts'), ('random parts', 'parts'), ('contents', 'tests'), ('re-dealt tests', 'tests'), ('contents', 'store of answers')):
         x = g[a][I].mean(1) / g[b][I].mean(1); y = 2 ** (lg[a] - lg[b])[I].mean(1); say(f'   {a} / {b}: total {g[a].mean() / g[b].mean():.2f} [{np.quantile(x, .025):.2f}, {np.quantile(x, .975):.2f}], typical {2 ** (lg[a] - lg[b]).mean():.2f} [{np.quantile(y, .025):.2f}, {np.quantile(y, .975):.2f}]')
 def main(kind, draws, size, seed=0, half=None):
@@ -218,8 +224,8 @@ def main(kind, draws, size, seed=0, half=None):
             for _ in range(draws): res[mode].append((k, arms(W, k, list(r.choice(O, min(size, len(O)), False)), r)))
     return W, res
 def hindsight(W, r): return [(k, arms(W, k, list(range(len(W.items))), r)) for k in range(len(W.items))]
-def seq(W, orders, say):
-    r = np.random.default_rng(5); n = len(W.items); A = None; bill = defaultdict(lambda: np.zeros((orders, n))); new = np.zeros((orders, n), bool)
+def seq(W, orders, say, seed=5):
+    r = np.random.default_rng(seed); n = len(W.items); A = None; bill = defaultdict(lambda: np.zeros((orders, n))); new = np.zeros((orders, n), bool)
     for o in range(orders):
         q = list(r.permutation(n))
         for t, k in enumerate(q):
@@ -246,10 +252,14 @@ if __name__ == '__main__':
     a = sys.argv; out = []; say = lambda s: (out.append(s), print(s, flush=True))
     if a[1] == 'pool': pool(a[2], int(a[3]), int(a[4]))
     if a[1] == 'run':
-        kind, draws, size = a[2], int(a[3]), int(a[4]); W, res = main(kind, draws, size); say(f'list {kind}: {len(W.items)} formulas (left out: {W.dropped} with 3 variables), {len(set(W.core))} structures; candidates sampled ' + ', '.join(f'{n} variables {W.T[n][3]}' for n in (1, 2)) + f'; experience {size} formulas, {draws} draws')
+        kind, draws, size = a[2], int(a[3]), int(a[4]); sd = int(a[5]) if len(a) > 5 else 0; tag = f'{kind}_{size}' + (f'_s{sd}' if len(a) > 5 else ''); W, res = main(kind, draws, size, sd); say(f'list {kind}: {len(W.items)} formulas (left out: {W.dropped} with 3 variables), {len(set(W.core))} structures; candidates sampled ' + ', '.join(f'{n} variables {W.T[n][3]}' for n in (1, 2)) + f'; experience {size} formulas, {draws} draws')
         res['in hindsight: experience contains the formula itself'] = hindsight(W, np.random.default_rng(3))
         for m, v in res.items(): say(f' {m}:'); report(v, W, W.core, say)
-        open(f'results/X17/gateA/run_{kind}_{size}.txt', 'w').write('\n'.join(out) + '\n'); pickle.dump({m: [(W.items[k][0], {x: tuple(map(float, y)) for x, y in o.items()}) for k, o in v] for m, v in res.items()}, open(f'results/X17/gateA/run_{kind}_{size}.pkl', 'wb'))
+        open(f'results/X17/gateA/run_{tag}.txt', 'w').write('\n'.join(out) + '\n'); pickle.dump({m: [(W.items[k][0], {x: tuple(map(float, y)) for x, y in o.items()}) for k, o in v] for m, v in res.items()}, open(f'results/X17/gateA/run_{tag}.pkl', 'wb'))
+    if a[1] == 'report':  # the same report from saved raw counts
+        G_ = [pickle.load(open(f, 'rb')) for f in sorted(glob.glob(f'results/X17/gateA/run_{a[2]}_{a[3]}*.pkl'))]; g_ = {m: sum((q[m] for q in (G_ if 'hindsight' not in m else G_[:1])), []) for m in G_[0]}; L = {x[0]: repr(core(x[1])) for x in the_list(a[2])}
+        for m, v in g_.items(): say(f' {a[2]}, {m}:'); report([(n, o) for n, o in v], None, L, say)
+        open(f'results/X17/gateA/report_{a[2]}_{a[3]}.txt', 'w').write('\n'.join(out) + '\n')
     if a[1] == 'seq': seq(World('nat'), int(a[2]), say); representation(say); open('results/X17/gateA/sequence.txt', 'w').write('\n'.join(out) + '\n')
     if a[1] == 'half':  # is the count of places stable? two disjoint halves of the sampled candidates
         R = []
