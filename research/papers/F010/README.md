@@ -33,3 +33,8 @@ Scope: the grid check shows that the worst case is reached and that no grid inpu
 
 **Corollary 2.8 review (2026-12-18, [REVIEW_F010_COR28](../../reviews/REVIEW_F010_COR28.md)): established with caveats.** The proof is sound given Lemma 3.3; the ratio statements also rest on Theorem 2.5. The reviewer's own evaluator, written from Definition 2.2, gives N = 2^{-K}U(n−K) with a unique minimiser {1..K} at 12 pairs.
 **Provenance correction:** the line "closed-form ratio checks (n<=40): 2223; failures: 0" in results/F010_nonadaptive/check.stdout was appended by an inline script that was never committed, so it did not replay. That log is kept as it is. The script is now committed as experiments/f010_nonadaptive_ratio_check.py, and its output is in results/F010_nonadaptive/ratio_check.stdout (identical line). Wording fixes: the prefix reader is itself adaptive in its last two reads, and the 3/52 holds only in the limit; Appendix C now states the input grids.
+
+## 22 December 2026
+- `adaptive_reading.tex` / `.pdf`: first draft of 18 December, **unchanged**.
+- `short_proof/F010_SHORT_PROOF.md`: self-contained note with the shorter proof (second version, after [independent review](../../reviews/REVIEW_F010_SHORT_PROOF.md): theorem and proof correct, three surrounding statements corrected). Meant for sharing by the owner.
+- `adaptive_reading_v2.tex` / `.pdf`: second draft. Old proof kept, new sections "A second proof" and "Randomised slots". The wording of the new sections has not been reviewed separately. The owner decides whether it replaces the first draft.
