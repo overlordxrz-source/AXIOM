@@ -1,6 +1,15 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-20 ~21:20 GMT (latest): X16 gate 2 training; I-2/I-3 review running; owner extended I-2/I-3
+## Resume here · 2026-12-22 ~20:30 GMT (latest): reassessment and pair-note assessment written; X16 gate 2 training
+
+* **Governing messages:** [22 December](research/directives/2026-12-22_REASSESSMENT.md) (independent reassessment; attack on the pair-witness note). The owner's [founding brief](research/directives/2026-12-14_FOUNDING_BRIEF.md) and [early messages](research/directives/2026-12-14_to_18_OWNER_MESSAGES.md) are now in the repository verbatim. No cloud spending without asking. Recursion deferred.
+* **X16 gate 2** ([registration](research/preregistrations/X16_G2.md)): 18 trainings on the Mac, relaunched 19:37:29 GMT, detached from the app, about 25 minutes per 16,000 steps, two at a time (the three `varied_long` take three times as long). **Expected: trainings until about 00:30 GMT on 23 December, evaluation after that.** Nothing scored; do not look at a network or score before all 18 exist. To resume after an interruption: check that no `run_g2.sh` is running, move the unfinished logs to `interrupted_N/`, start `experiments/x16/run_g2.sh` in its own session; it skips what is finished. When `done_*.txt` ends with "evaluation done" and `eval_{0..5}.json` exist: commit raw before scoring, `python3 experiments/x16/score_g2.py`, reading, independent review. What each outcome would change: table in section 8 of the reassessment.
+* **[Reassessment](research/assessments/2026-12-22_REASSESSMENT.md)**, timestamped 20:14 GMT, before the new files were opened. Review: `research/reviews/REVIEW_REASSESSMENT_2026-12-22.md`. **Its roadmap is a recommendation; ROADMAP.md is unchanged until the owner decides.** Checks: `experiments/assess/`, `results/ASSESS/`.
+* **[Pair-witness assessment](research/assessments/2026-12-22_PAIR_WITNESSES.md)**. Review: `research/reviews/REVIEW_PAIR_WITNESSES.md`. Checks: `experiments/pairs/`, `results/PAIRS/`; supplied files unchanged in `research/external/pair_witnesses_2026-12-20/`.
+* **I-2/I-3:** [review](research/reviews/REVIEW_I2_I3.md) landed 22 December, corrections made; the [theory note](research/ideas/I2_I3_THEORY.md) is still unreviewed as a whole.
+* **Waiting for the owner:** the roadmap recommendation ("Names and steps" first); X17's gate A download; F010 manuscript additions.
+
+## Resume here · 2026-12-20 ~21:20 GMT (superseded): X16 gate 2 training; I-2/I-3 review running; owner extended I-2/I-3
 
 * **Directives:** [X16/X17](research/directives/2026-12-20_X16_X17.md); [evening: roadmap agreed, gate 2 to proceed, I-2/I-3 extended](research/directives/2026-12-20_I2_I3_extension.md). No cloud spending without asking. Recursion deferred.
 * **X16 gate 0: reviewed (RELEASE) and corrected** ([review](research/reviews/REVIEW_X16_G0.md), [corrected reading](results/X16/READING_G0.md), [own check](results/X16/natural_cells.txt)). Pool and items interact (no shares); the orientation test is not specific (random rotations repair as much); `label32` does not identify turns; the decoding leg of the release could not have failed.
