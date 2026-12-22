@@ -1,0 +1,78 @@
+# ChatGPT's correction note: attack, reconciliation, and which strategies are worth keeping (22 December 2026)
+
+Material: [note](../external/transfer_correction_2026-12-22/AXIOM_transfer_correction.md) and [checker](../external/transfer_correction_2026-12-22/axiom_transfer_audit.py), stored unchanged. My own answer to the transfer question was [written and timestamped](../ideas/WHICH_OPTIMA_TRANSFER.md) before the zip was opened. The attack was written from the note's text before its checker was read or run. **Exploratory, toy-sized, not yet independently reviewed. No novelty claimed.**
+
+## In brief
+1. **The correction is right.** I could not break any proof or count in it. The replacement example holds, and all of its counts agree with my own code ([T1](../../results/TRANSFER/t1.txt)).
+2. **Its new certificate beats one of mine.** It is always at least as sharp as my inversion bound. The carried proof is sharper still and closes the example the note calls loose, *if the right proof is carried*.
+3. **There is no contradiction about the old bound.** The old grid contains no small changes at all.
+4. **The three-way split is not an invariant.** It is the only way two sets can relate, and a change of one part in a million flips it.
+5. **Your question has a clear answer in this toy: yes, equally good strategies differ predictably later,** partly without any memory. And the strategy worth keeping is usually *not* the one that solved the present problem best.
+
+## 1. The certificate
+The note proves L ≤ best target value ≤ loss of any source-optimal reader ≤ U, with U the heaviest target weight among conflicts that weigh at most the source optimum, and L the lightest among those that weigh at least that much. I checked the proof and tried 1,050 random transfers: no violation ([T2](../../results/TRANSFER/t2.txt)). What I add:
+
+- **"The smaller of U − L and 2δ" is never 2δ.** With t_i ≤ s_i + δ ≤ m + δ and t_j ≥ s_j − δ ≥ m − δ, always U − L ≤ 2δ.
+- **It is never worse than my inversion bound,** because every pair it compares is one of my inversions. So my "sharpening A" is superseded.
+- **Order, proved and seen in all 1,050 cases:** true excess ≤ gap with a carried proof ≤ U − L ≤ inversion bound ≤ 2δ. The carried proof wins twice: it uses the old reader's real loss instead of U, and only the few conflicts of the proof instead of all heavy ones. It costs one evaluation of the old reader.
+- **Their loose example, (3,2,1) → (4,1,3).** U − L leaves two units. There are three smallest proofs of the source optimum. One gives the lower bound 3 and closes the gap completely; the other two give 1 and close nothing. **Equally short proofs of the same fact differ in what they are worth later.** That is the owner's question in miniature.
+
+## 2. Reconciling "useful for small changes" with "uninformative on the grid"
+Both are true. They answer different questions and use different yardsticks.
+
+- **The grid has no small changes.** Even after the best common rescaling, some weight changes by a factor of at least 2.0, 2.4 and 4.9 in its three pairs. Its totals (7, 3 and 9 sixteenths) differ as well. So the regime in which the bound works is absent.
+- **The yardstick matters.** The bound says something only if it is below what one would know anyway:
+
+|weights moved by at most|2δ (median, worst reader's loss = 1)|below the worst reader's loss|below the best-to-worst spread|below the old reader's own loss|U − L (median)|
+|---|---|---|---|---|---|
+|1%|.013|100%|100%|100%|.000|
+|10%|.109|100%|100%|89%|.000|
+|20%|.214|100%|100%|56%|.002|
+|50%|.442|100%|94%|15%|.033|
+|100%|.768|80%|55%|1%|.079|
+|unrelated|1.427|17%|9%|0%|.392|
+
+So: 2δ beats doing nothing up to about 50%, and beats simply evaluating the old reader up to about 10 to 20%. U − L stays informative far longer, and is below the spread in 90% of cases even for unrelated weights.
+
+## 3. When all, some or none of the optimal strategies transfer
+Let H_s be the conflicts heavier than the source optimum, and H_t the same for the target.
+
+- **Some** transfer exactly when one strategy avoids H_s and H_t together. That strategy is the proof.
+- **None** transfer exactly when every strategy leaves a member of H_s or H_t. A small set of such conflicts is the proof.
+- **All** transfer exactly when every strategy that meets H_t already meets H_s.
+
+These conditions agree with direct solution in all 6,138 grid cases, including the three groups of 490, which the note explains correctly by the unique or tied cheapest end.
+
+**Why it is not an invariant.** Two non-empty sets must stand in one of these relations, so the split occurs everywhere and proves nothing by occurring. The class also differs in the reverse direction in 14 of 30 tied pairs, and shaking the weights by one part in a million changed it in 16 of 30. With unequal random weights there is usually a *single* optimal strategy (median 1 of 324), so "some" hardly exists. What can be compared across problems is the **amount**: the least and the greatest loss among the present best.
+
+## 4. Are equally good strategies equally useful later?
+**In general nothing can be said.** If the future is symmetric between two strategies, no rule separates them (relabel them). So a difference can only come from an asymmetry, and there are two sources.
+
+- **Slack: visible now.** Among equally good strategies, prefer the one whose *other* unresolved conflicts are lightest. No memory needed.
+- **Track record: visible only with experience.** How the strategy did on earlier problems.
+
+Test ([T3](../../results/TRANSFER/t3.txt)): 200 present problems with 8 to 75 tied best strategies out of 324; later problems; mean loss above the best possible, lower is better.
+
+|later problems|random pick|slack|track record, 3 earlier|track record, 100 earlier|best of the tied|
+|---|---|---|---|---|---|
+|changed versions of the present one|.086|.044|.040|.036|.031|
+|fresh, stable world|.191|.142|.113|.110|.110|
+|same, track record of *shuffled* strategies (control)|.190|.142|.190|.193|.109|
+|fresh, world reversed after the experience|.566|**.441**|.526|.485|.373|
+
+- **Slack alone closes 59 to 76% of the possible gain** without any memory (intervals exclude 0 in every world). Any claim that memory helps to choose among solutions must beat slack, not a random pick.
+- **Experience adds to slack in a stable world,** by .032 [.022, .043] after ten problems, and three problems give most of it. For changed versions of the *same* problem it adds almost nothing (.005 [−.002, .013]).
+- **Experience misleads when the world reverses.** Then slack is better by .087 [.073, .101].
+
+**The more important result was not among my forecasts.** In the stable world the best of the *tied* strategies loses .110 later. The strategy with the best *track record overall*, chosen without looking at the present problem, loses .016. **So the winner of the present problem is mostly the wrong thing to keep:** it is fitted to that problem. And with room for three, three that cover for each other lose .003 against .013 for the three individually best ([.009, .012] better) and .255 for three at random.
+
+*What this does not show.* All 324 strategies were listed and scored on every earlier problem, so nothing was discovered and no cost was saved in building the record. The world is one toy with a built-in tendency. Track records, covering sets and their guarantees are known as algorithm portfolios. The open part is whether a learner can do this when strategies must be *found*, and scoring them costs.
+
+## 5. What it means for the conjecture and for HRLR
+- **A retention rule to build in and to attack:** keep by *use across problems* and by *what the kept set still misses*, not by success on the last problem. Controls: slack; keep the last winners; keep at random; track record of shuffled strategies.
+- **A test memory must be able to fail:** a change of world after the experience, in which it should do harm unless the learner notices.
+- **For the conjecture:** the transferable thing here was neither the answer nor the optimal strategy, but robustness against the *kind* of change the world makes. That is a statement about a distribution of problems, not about one pair. So a formulation about two problems with "the same structure" may be aimed at the wrong object. I would test: *what is worth keeping from a problem is determined by the family it comes from, and can be learned from few members at a cost below solving the next ones afresh.*
+
+## 6. Forecasts
+Hit: example (.95), counts and split (.9, .9), exact conditions (.97), certificate valid (.98), order of the bounds (.95 each), some but not every smallest proof closes the loose example (.95, .8), no small change in the grid (.7), split fragile (.85: 10 of 13 "some" cases changed) and directional (.8: 14 of 30); in T3 all five (.75, .7, .9, .75, .8).
+**Missed:** I expected 2δ to be uninformative for *all* unrelated weights; it is below the worst reader's loss in 17%.
