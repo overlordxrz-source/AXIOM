@@ -1,0 +1,7 @@
+C7: share of trials in which listing all 593,775 sets leaves exactly one: 18 examples 10%, 20 examples 54%, 22 examples 86%, 25 examples 99%, 30 examples 100%, 45 examples 100%
+C8: 1 hidden places: floor 4.9 questions, general halving rule 4.93, room 1%; flipping one reading at a time up to 29
+C8: 2 hidden places: floor 8.8 questions, general halving rule 8.83, room 1%; flipping one reading at a time up to 29
+C8: 3 hidden places: floor 12.0 questions, general halving rule 12.01, room 0%; flipping one reading at a time up to 29
+C9: presented leap, share of re-descriptions with a lower / a higher leap: I 1: 0.0% / 83.9%; A 1: 0.0% / 93.5%; C 1: 0.0% / 14.1%; D 3: 88.5% / 0.0%; G 3: 88.5% / 0.0%; E 3: 48.4% / 19.4%; F 5: 96.8% / 0.0%
+    P(B step 1 | A step 1) / P(B step 1) for the hard cells: D->G 0.42; D->E 0.52; D->F 2.66; G->D 0.42; G->E 2.66; G->F 2.66; E->D 0.52; E->G 2.66; E->F 0.83; F->D 2.66; F->G 2.66; F->E 0.83
+    blind tries until step 1: D 16, G 16, E 6, F 6; until all four at once 1736
