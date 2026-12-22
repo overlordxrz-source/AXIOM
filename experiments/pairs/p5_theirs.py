@@ -12,6 +12,6 @@ for mask in range(1, 1024):
             if a == b: continue
             tot += 1; D = 2 * abs(W[a][0] - W[b][0]).max(); I = inversion(W[a][0], W[b][0], W[a][1]); ex = value(T[b], *O[a][1:]) - O[b][0]; top = T[b][2].max(); zero += top < 1e-12
             if top < 1e-12: continue
-             vac += D >= top - 1e-12; ivac += I >= top - 1e-12 and I > 1e-12; viol += ex > D + 1e-12; vio2 += ex > I + 1e-12; pos += ex > 1e-12; iv0 += I < 1e-12
+            vac += D >= top - 1e-12; ivac += I >= top - 1e-12 and I > 1e-12; viol += ex > D + 1e-12; vio2 += ex > I + 1e-12; pos += ex > 1e-12; iv0 += I < 1e-12
 say(f'{tot} transfers: 2-delta violated {viol}, inversion bound violated {vio2}; one source-optimal policy loses anything on the target in {pos}; 2-delta says nothing (at least the worst possible loss) in {vac} ({vac / tot:.0%}), the inversion bound in {ivac} ({ivac / tot:.0%}); shares are of the {tot}, {zero} of which have no conflict at all and are left out of these counts; the inversion bound certifies exact transfer in {iv0} ({iv0 / tot:.0%})')
 open('results/PAIRS/p5.txt', 'w').write('\n'.join(out) + '\n')

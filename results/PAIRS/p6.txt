@@ -1,0 +1,8 @@
+n=3, 3 price levels, equal weights: 24 policies, 55 pairs; best value 0.2422; smallest proof uses 3 conflicts
+n=3, 4 price levels, equal weights: 48 policies, 210 pairs; best value 0.1641; smallest proof uses 3 conflicts
+n=3, 5 price levels, equal weights: 96 policies, 630 pairs; best value 0.2422; smallest proof uses 3 conflicts
+n=4, 3 price levels, equal weights: 108 policies, 120 pairs; best value 0.4922; smallest proof uses 4 conflicts
+n=4, 4 price levels, equal weights: 324 policies, 630 pairs; best value 0.4922; smallest proof uses 4 conflicts
+proof size over random sources: median 3, largest 7
+same lists, new weights: 250 transfers; gap below true excess 0, above inversion bound 0; median excess 0.225, certified gap 0.306, inversion 0.657 (share of worst possible loss); policy truly optimal 6%, proved so without solving in 19% of those
+other lists, new weights: 250 transfers; gap below true excess 0, above inversion bound 0; median excess 0.235, certified gap 0.350, inversion 0.723 (share of worst possible loss); policy truly optimal 6%, proved so without solving in 19% of those
