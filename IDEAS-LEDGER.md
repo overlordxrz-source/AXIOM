@@ -107,3 +107,10 @@ Context: sent after the assessment and the gate 0 corrections; full message in [
 **Link (longer-term direction):** "whether multiple imperfect interpretations could contain complementary information that, when combined, reduces the need for external information altogether. Can the system recognise when to combine existing knowledge, when to acquire additional information, and when enough information already exists to act?"
 
 Readings and tests: [theory note](research/ideas/I2_I3_THEORY.md) (in progress). Outcome: open.
+
+## I-4: which of several equally optimal strategies is worth keeping: 2026-12-22
+**Owner, verbatim:** "When several reasoning strategies are equally optimal for the current problem, can their future usefulness across unfamiliar problems differ predictably? Can an intelligence autonomously learn which solutions, relationships or representations are worth retaining? Do not assume the observed three-way split is itself an invariant." (Follows a three-way split found by ChatGPT: every, some or no optimal strategy transfers.)
+**Reading.** (a) Given two problems: exact conditions for all, some, none. (b) Given a stream of problems: is there a rule for choosing among ties, and does it need experience?
+**Tests:** [theory and forecasts, stamped before the second package was opened](research/ideas/WHICH_OPTIMA_TRANSFER.md), [assessment](research/assessments/2026-12-22_TRANSFER_CORRECTION.md), T1 to T4 in `experiments/transfer/`.
+**Outcome so far (toy, exploratory):** yes, predictably; partly without memory (slack), more with experience in a stable world, and misleadingly after a reversal. The split is not an invariant. For fresh problems the best record across problems beats every present winner; for variants of the present problem it does not. Whether a learner can do this when strategies must be *found* is open.
+

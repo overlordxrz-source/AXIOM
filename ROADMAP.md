@@ -1,4 +1,22 @@
 # Roadmap
+*Current order, approved by the owner on 22 December 2026 with additions ([directive](research/directives/2026-12-22_ROADMAP_APPROVED.md)). The version of 20 December is kept below.*
+
+|#|work|state (22 December, evening)|next|
+|---|---|---|---|
+|1|**X16, gate 2** (does practice on a second population carry over?)|18 trainings running unchanged on the Mac|score once, when all exist|
+|2|**X17, gate A** (is there anything for links to save on physics formulas?)|**done: STOP** ([reading](results/X17/gateA/READING.md)); representation, not links, carries the saving|no second list is sought for links|
+|3|**The smallest complete HRLR loop**|[design](research/designs/HRLR_LOOP_V1.md), built around learned changes of representation and changes of world|gate L-a, a count; needs problems from a second world|
+|4|Change-of-description side check|not started|protocol|
+|5|**Before the Ding**, once and fairly|design in [an earlier review](research/reviews/REVIEW_ANSWER_GEOMETRY.md)|pilot of 6 runs|
+|6|Repeated operators; combining failures|not started|after 3|
+|side|F010 short proof|reviewed: theorem and proof correct ([note](research/papers/F010/short_proof/F010_SHORT_PROOF.md))|owner decides on its place in the manuscript|
+|paused|X13, X15|agreed by the owner|–|
+
+How the long-term directions fit together and stay separately testable: [map](research/designs/LONG_TERM_MAP.md).
+
+---
+
+## Superseded: roadmap of 2026-12-20
 *Reassessed 2026-12-20 after X14. The version of 2026-12-14 is kept below.*
 
 ## The two questions everything serves
