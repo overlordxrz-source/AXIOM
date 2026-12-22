@@ -1,0 +1,22 @@
+Counts, masks, depths: ((1, 1, 1), (1, 1, 0)) ((1, 1, 1), (1, 1, 1)) [1, 2, 3, 4, 5, 6] [2, 3]
+Counts, masks, depths: ((0, 0, 1, 1), (1, 2, 1, 2)) ((0, 0, 1, 1), (1, 2, 1, 2)) [1, 2, 4, 5, 6, 7, 9, 10] [3, 2]
+transfers 6138
+positive reader spread 5468
+2delta < reader spread 48
+positive delta and 2delta < reader spread 0
+certificate endpoints both attained 6138
+positive pair cost 6078
+2delta >= largest pair cost 5882
+positive delta 6024
+2delta >= worst available reader 6024
+unavoidable positive loss 1470
+all 490
+none 490
+some 490
+('decreasing', 'equal', 'all') 245
+('decreasing', 'increasing', 'none') 245
+('equal', 'decreasing', 'some') 245
+('equal', 'increasing', 'some') 245
+('increasing', 'decreasing', 'none') 245
+('increasing', 'equal', 'all') 245
+Both off-grid controls passed.

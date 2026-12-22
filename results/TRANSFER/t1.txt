@@ -1,0 +1,8 @@
+a) A: ones by position [0, 0, 1, 1] / [1, 2, 1, 2]; masks ['0001', '0010', '0100', '0101', '0110', '0111', '1001', '1010']; depth 3; correlations between two positions among negatives [0, 1, 0, 0, 1, 0]
+a) B: ones by position [0, 0, 1, 1] / [1, 2, 1, 2]; masks ['0001', '0010', '0100', '0101', '0110', '0111', '1001', '1010']; depth 2; correlations between two positions among negatives [0, 0, 1, 1, 0, 0]
+b) transfers 6138; with positive largest target conflict 6078, 2 delta at least that 5882; delta > 0 in 6024, 2 delta at least the loss of the WORST reader in 6024; readers differ in 5468, 2 delta below their spread in 48, of which delta = 0 in 48
+   target optimum zero 4668; the rest by (source, target, class): {(0, 1, 'all'): 245, (0, 2, 'none'): 245, (1, 0, 'some'): 245, (1, 2, 'some'): 245, (2, 0, 'none'): 245, (2, 1, 'all'): 245}; my conditions agree in 6138 of 6138
+c) grid: certificate violated 0, both ends attained 6138
+e) grid weights [4. 2. 1.] and [1. 1. 1.]: after the best common factor some weight still changes by a factor 2.00
+e) grid weights [4. 2. 1.] and [1. 2. 6.]: after the best common factor some weight still changes by a factor 4.90
+e) grid weights [1. 1. 1.] and [1. 2. 6.]: after the best common factor some weight still changes by a factor 2.45
