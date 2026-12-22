@@ -131,8 +131,9 @@ def pool(kind, seed, N):
     pickle.dump((out, tr), open(f'{SCR}/pool_{kind}_{seed}.pkl', 'wb')); print(seed, {n: (len(v), tr[n]) for n, v in out.items()}, flush=True)
 def outcome(u, n):  # what a few extra measurements on the new problem show, per remaining variable: behaviour for small and large values
     res = []
-    for i in range(n):
-        y = {j: np.ones(2) for j in range(n)}; q = []
+    V = sorted(vars_(u)); assert len(V) == n   # natural formulas keep their own numbering (first run crashed here, nothing scored)
+    for i in V:
+        y = {j: np.ones(2) for j in V}; q = []
         for lo, hi in ((1e-4, 1e-3), (30., 33.)):
             y[i] = np.array([lo, hi]); f = np.abs(ev(u, y)); s = np.log(f[1] / f[0]) / math.log(hi / lo) if np.all(np.isfinite(f)) and f.min() > 0 else 99.; q.append(str(round(2 * s) / 2) if abs(2 * s - round(2 * s)) < .15 and abs(s) < 6 else 'other')
         res.append(tuple(q))
