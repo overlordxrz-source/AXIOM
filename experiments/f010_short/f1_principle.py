@@ -42,7 +42,7 @@ def recursion(n, K, c):
     return g(0, n, K)
 geo = lambda n: [Q(1, 2 ** (k + 1)) for k in range(1, n + 1)]; J = lambda k: 2 ** (k + 1) // 3 if k >= 0 else 0
 def F(n, K): x = Q(1, 2 ** (n - K)); B = (1 - x) / (2 ** (K + 1) * (4 - 3 * x)); return 1 / (1 / B + 8 * J(K - 3))
-def harm(n, K, dec): U = (1 - Q(1, 2 ** (n - K))) / 8 if dec else (1 - Q(1, 2 ** (n - K))) / (6 - 4 * Q(1, 2 ** (n - K))); return 1 / (2 ** K / U + sum((16 if dec else 8) * 2 ** (K - 1 - 2 * j) * 1 for j in range(K) if K - 1 - 2 * j >= 0))
+def harm(n, K, dec): x = Q(1, 2 ** (n - K)); U = (1 - x) / 8 if dec else (1 - x) / (6 - 4 * x); return 1 / (2 ** K / U + sum((8 if dec else 4) * 2 ** k for k in range(K - 1, 0, -2)))   # chain: tail, then {K-1}, {K-3}, ... ; the first version had the wrong exponents (equal in 0 of 15)
 part = sys.argv[1]
 if part == '1':
     bad = tot = 0
