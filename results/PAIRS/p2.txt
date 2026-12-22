@@ -1,0 +1,13 @@
+(1) leaf loss against heaviest consistent row, 2,400 leaves: largest difference 0.0e+00
+(2) 1,200 source-target pairs: 2-delta violated 0, inversion bound violated 0, inversion above 2-delta 0; median inversion / 2-delta 0.46
+    same lists, new weights: source policy exactly optimal on target 22%; median actual excess 0.135, inversion bound 0.53, 2-delta 1.35 (all as a share of the worst possible loss); bound below the worst possible loss: inversion 100%, 2-delta 25%
+    other lists, new weights: source policy exactly optimal on target 8%; median actual excess 0.260, inversion bound 0.78, 2-delta 1.62 (all as a share of the worst possible loss); bound below the worst possible loss: inversion 91%, 2-delta 6%
+(3) n=3, 3 price levels: 10 lists, 55 pairs, 25 distinct rows, 24 cannot be dropped, 8 of them must be separated by every optimal two-read policy; possible transcripts of two reads 18
+(3) n=3, 5 price levels: 35 lists, 630 pairs, 77 distinct rows, 74 cannot be dropped, 16 of them must be separated by every optimal two-read policy; possible transcripts of two reads 45
+(3) n=4, 3 price levels: 15 lists, 120 pairs, 50 distinct rows, 45 cannot be dropped, 6 of them must be separated by every optimal two-read policy; possible transcripts of two reads 36
+(3) n=4, 5 price levels: 70 lists, 2485 pairs, 213 distinct rows, 189 cannot be dropped, 8 of them must be separated by every optimal two-read policy; possible transcripts of two reads 90
+(3) n=5, 4 price levels: 56 lists, 1596 pairs, 245 distinct rows, 196 cannot be dropped, 18 of them must be separated by every optimal two-read policy; possible transcripts of two reads 100
+(4)  3 of 35 target lists seen, mean excess: try stored policies 0.2929 | nearest table 0.2674 | smallest inversion 0.2643 | solve the sample 0.4276 | random stored policy 0.2975 | best stored 0.0000
+(4)  6 of 35 target lists seen, mean excess: try stored policies 0.2475 | nearest table 0.2322 | smallest inversion 0.2058 | solve the sample 0.3402 | random stored policy 0.2975 | best stored 0.0000
+(4) 12 of 35 target lists seen, mean excess: try stored policies 0.1033 | nearest table 0.1890 | smallest inversion 0.1700 | solve the sample 0.1982 | random stored policy 0.2975 | best stored 0.0000
+(4) 24 of 35 target lists seen, mean excess: try stored policies 0.0165 | nearest table 0.1551 | smallest inversion 0.1075 | solve the sample 0.0244 | random stored policy 0.2975 | best stored 0.0000
