@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 29, in <module>
+    r['ladder'] = lad(A, g, s)[1]; lib, o = lad(U, g, s + 10); r['unrelated'] = o; _, k, a = solve(A[-1], lib, g, s + 50); r['unrelated_then_8'] = (k, round(a, 3)); lib, _ = lad(A[:1], g, s + 20); _, k, a = solve(A[-1], lib, g, s + 60); r['missing_then_8'] = (k, round(a, 3))
+                  ~~~^^^^^^^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 22, in lad
+    f, k, a = solve(S, lib, g, seed * 100 + i); out.append((len(S), k, round(a, 3)))
+              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 10, in solve
+    with torch.no_grad(): Tt = inp(T)
+                               ~~~^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 9, in <lambda>
+    torch.manual_seed(seed); inp = lambda x: torch.cat([x] + [torch.tanh(f(x)) for f in lib], 1); m = torch.nn.Sequential(torch.nn.Linear(N + len(lib), 256), torch.nn.ReLU(), torch.nn.Linear(256, 1)); full = lambda x: m(inp(x)); opt = torch.optim.Adam(m.parameters(), 3e-3); T = draw(g, 4096); yt = T[:, S].prod(1)
+                                                                         ~^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 9, in <lambda>
+    torch.manual_seed(seed); inp = lambda x: torch.cat([x] + [torch.tanh(f(x)) for f in lib], 1); m = torch.nn.Sequential(torch.nn.Linear(N + len(lib), 256), torch.nn.ReLU(), torch.nn.Linear(256, 1)); full = lambda x: m(inp(x)); opt = torch.optim.Adam(m.parameters(), 3e-3); T = draw(g, 4096); yt = T[:, S].prod(1)
+                                                                                                                                                                                                                            ~~~^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/assess/c3_ladder.py", line 9, in <lambda>
+    torch.manual_seed(seed); inp = lambda x: torch.cat([x] + [torch.tanh(f(x)) for f in lib], 1); m = torch.nn.Sequential(torch.nn.Linear(N + len(lib), 256), torch.nn.ReLU(), torch.nn.Linear(256, 1)); full = lambda x: m(inp(x)); opt = torch.optim.Adam(m.parameters(), 3e-3); T = draw(g, 4096); yt = T[:, S].prod(1)
+                                                                         ~^^^
+  [Previous line repeated 994 more times]
+RecursionError: maximum recursion depth exceeded

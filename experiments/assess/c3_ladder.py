@@ -1,21 +1,27 @@
 """C3. When can solved problems make an unfamiliar problem easier? A staircase of problems whose answers are statistically independent of each other. Known effect (staircase/curriculum results for parities); here as a positive control for H3-See's testbeds.
 30 random bits; problem k asks for the parity of a hidden set S_k. Learner: a fresh small network per problem, on the bits plus the outputs of the networks it already has. Fresh samples throughout, held-out accuracy on 4,096 new inputs, solved = 95%.
 Arms: scratch on each size; `ladder` S_2 < S_3 < ... < S_8 (each adds one bit); `unrelated` the same sizes on other bits, then the last target; `missing` only S_2 is known, then S_8. Budget per problem 3,000 steps of 512.
-Forecast (3 seeds): scratch solves size 2 always and size 6, 8 never (.9); ladder solves all seven (.85) with no growth beyond a factor 3 from first to last (.6); unrelated and missing never solve size 8 (.95)."""
+Forecast (3 seeds): scratch solves size 2 always and size 6, 8 never (.9); ladder solves all seven (.85) with no growth beyond a factor 3 from first to last (.6); unrelated and missing never solve size 8 (.95).
+(First version crashed before any result: a stored network called itself. Fixed; forecasts unchanged.)"""
 import sys, json, time, numpy as np, torch
 torch.set_num_threads(1); N, CAP, BS = 30, 3000, 512
 def draw(g, n): return (torch.randint(0, 2, (n, N), generator=g) * 2 - 1).float()
+def feats(x, lib):
+    """the bits, then the output of every stored network in turn; network k sees the bits and the first k outputs"""
+    z = x
+    for f in lib: z = torch.cat([z, torch.tanh(f(z))], 1)
+    return z
 def solve(S, lib, g, seed, cap=CAP):
-    torch.manual_seed(seed); inp = lambda x: torch.cat([x] + [torch.tanh(f(x)) for f in lib], 1); m = torch.nn.Sequential(torch.nn.Linear(N + len(lib), 256), torch.nn.ReLU(), torch.nn.Linear(256, 1)); full = lambda x: m(inp(x)); opt = torch.optim.Adam(m.parameters(), 3e-3); T = draw(g, 4096); yt = T[:, S].prod(1)
-    with torch.no_grad(): Tt = inp(T)
+    torch.manual_seed(seed); m = torch.nn.Sequential(torch.nn.Linear(N + len(lib), 256), torch.nn.ReLU(), torch.nn.Linear(256, 1)); opt = torch.optim.Adam(m.parameters(), 3e-3); T = draw(g, 4096); yt = T[:, S].prod(1)
+    with torch.no_grad(): Tt = feats(T, lib)
     for k in range(1, cap + 1):
-        with torch.no_grad(): x = draw(g, BS); z = inp(x)
+        with torch.no_grad(): x = draw(g, BS); z = feats(x, lib)
         loss = torch.nn.functional.softplus(-m(z)[:, 0] * x[:, S].prod(1)).mean(); opt.zero_grad(); loss.backward(); opt.step()
         if k % 50 == 0:
             with torch.no_grad(): acc = float(((m(Tt)[:, 0] > 0) == (yt > 0)).float().mean())
             if acc >= .95: break
     for p in m.parameters(): p.requires_grad_(False)
-    return full, k, acc
+    return m, k, acc
 def lad(sets, g, seed):
     lib, out = [], []
     for i, S in enumerate(sets):
