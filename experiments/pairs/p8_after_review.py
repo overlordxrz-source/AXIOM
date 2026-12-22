@@ -54,6 +54,6 @@ if part == 'd':
             for k in range(1, K + 1): lo, hi = w[1:], w[1:]; lo[k - 1], hi[k - 1] = w[k - 1], w[k + 1]; C.append((lo, hi))
             C.append((w[1:K + 1] + [w[K]] * (n - K), w[1:K + 1] + [Q(1)] * (n - K))); assert all(z == sorted(z) and 0 <= z[0] and z[-1] <= 1 for c2 in C for z in c2)
             vals[n, K] = F; e = 8 if K % 2 == 0 else 16; assert F == 3 * (1 - x) / (26 * 2 ** K - e - (20 * 2 ** K - e) * x);   # the paper's closed form
-             tot += 1; ok += all(pair(*c2, lam) == F for c2 in C); W_ = w[1:]; bad += sum(not any(all(z[i] == W_[i] for z in c2 for i in S) for c2 in C) for S in itertools.combinations(range(n), K))
+            tot += 1; ok += all(pair(*c2, lam) == F for c2 in C); W_ = w[1:]; bad += sum(not any(all(z[i] == W_[i] for z in c2 for i in S) for c2 in C) for S in itertools.combinations(range(n), K))
     say(f'd) {tot} cases 2 <= K < n <= {sys.argv[2]}: all K+1 conflicts weigh exactly F in {ok}; sets of K reads along the worst input that resolve all of them: {bad}'); say('   F(n,K) used, equal to the closed form of the paper: ' + ', '.join(f'({a},{b}) {v}' for (a, b), v in vals.items() if a <= 5)); say(f'   negative control, K+1 reads (1..K+1) resolve all: {all(any(z[i] != W_[i] for z in c2 for i in range(K + 1)) for c2 in C)}')
 open(f'results/PAIRS/p8{part}.txt', 'w').write('\n'.join(out) + '\n')
