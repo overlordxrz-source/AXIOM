@@ -1,0 +1,4 @@
+C2: 83328 invertible descriptions. Leap in the presented description: {'I': 1, 'A': 1, 'C': 1, 'D': 3, 'G': 3, 'E': 3, 'F': 5}. Largest |correlation| between two cells: 0.75
+Share of descriptions by leap: I 1: 16.1%, 2: 32.3%, 3: 32.3%, 4: 16.1%, 5: 3.2%; A 1: 6.5%, 2: 82.0%, 3: 11.5%; C 1: 85.9%, 2: 14.1%; D 1: 6.5%, 2: 82.0%, 3: 11.5%; G 1: 6.5%, 2: 82.0%, 3: 11.5%; E 1: 16.1%, 2: 32.3%, 3: 32.3%, 4: 16.1%, 5: 3.2%; F 1: 16.1%, 2: 32.3%, 3: 32.3%, 4: 16.1%, 5: 3.2%
+Largest leap over ALL cells under one shared description, counts: {1: 8, 2: 7256, 3: 35360, 4: 32640, 5: 8064}
+Best shared description (parity masks, bit 0 = a): ['10000', '01000', '11100', '00010', '11111'], leaps {'I': 1, 'A': 1, 'C': 1, 'D': 1, 'G': 1, 'E': 1, 'F': 1}
