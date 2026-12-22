@@ -1,0 +1,7 @@
+1) q=2/3, n=7, K=2: one list 520/2471 = 0.2104, recursion (a real reader) 2/9 = 0.2222
+1) q=1/3, n=7, K=2: one list 121/2060 = 0.0587, recursion (a real reader) 121/2060 = 0.0587
+1) q=1/2, n=7, K=2: one list 31/250 = 0.1240, recursion (a real reader) 31/250 = 0.1240
+   price grid, adversary restricted, 9 levels: 0.2222
+2) reader mixing 8/9 and 1/9, worst over all lists and thresholds in steps of 1/24: 1/36 (claimed at most 1/36); A* = 1/32
+   three lists with weights 2/5, 2/5, 1/5 at t = 1/2: best expected cost when reading a1 1/40, a2 1/40 (claimed at least 1/40)
+3) forced guarantee after reading a1 = 0: 1/32; after reading a2 = 1 the run a1 has weight 1/4, so W/4 = 1/16: whichever is read, a decoder that minimises its guarantee pays at least 1/32 on some list
