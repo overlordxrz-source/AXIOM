@@ -1,0 +1,6 @@
+(a) depth A 2, B 3; masks equal: True ['001', '010', '011', '100', '101', '110']; ones per bit among positives A [1, 1, 1] B [1, 1, 1], among negatives A [1, 1, 0] B [1, 1, 1]; pairs separated per bit A [3, 3, 3] B [3, 3, 3]
+(b) sorted: 60,000 random sets, largest |joint - pair| 0.0e+00
+(c) unsorted control: joint > pair in 4.3% of 20,000 sets, largest gap 1.236
+(d) decoder may randomise: joint > largest pair in 0.0% of 1,500 sets, largest relative gap 0.0%
+    smallest hand example, three worlds, slots 0 1 2, losses |slot - world|: randomised joint 1.000, largest pair 1.000
+(f) smallest group without a common action never exceeds the number of actions (2 to 5) in 4,000 random families; largest seen 4; sharp example: world i excludes only action i
