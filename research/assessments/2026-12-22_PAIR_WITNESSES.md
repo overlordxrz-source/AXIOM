@@ -14,7 +14,7 @@ Material: [note](../external/pair_witnesses_2026-12-20/AXIOM_pair_witnesses.md) 
 |question|answer|
 |---|---|
 |Is the pair formula for F010 right?|**Yes**, proved again and checked on 60,000 random sets. It also holds in a case the note left open: a decoder that inserts at random|
-|Is the 2δ transfer bound right?|**Yes.** ~~but nearly empty.~~ Useful when the weights move by up to about 20%; it says nothing about unrelated problems|
+|Is the 2δ transfer bound right?|**Yes.** ~~but nearly empty.~~ Useful when the weights move by up to about 10%; at 20% simply evaluating the old policy says as much, and for unrelated problems it says nothing|
 |Can the table be found more cheaply than solving?|**Not shown.** ~~It holds the same information as the losses at the ends of the policy, and at two reads has more entries than there are ends~~|
 |Is there anything here for the north stars?|**One idea worth a proper test:** carry a policy to a *changed* problem together with a short proof that it is good. ~~Yes~~ On unrelated problems the proof carries nothing|
 
@@ -41,14 +41,14 @@ On a new problem, evaluate the old policy (an upper bound) and look up the new w
 
 **Is the *carried* proof what helps?** I had not tested this. The reviewer did, and I repeated it (150 transfers per row, same lists, medians as a share of the worst possible loss, [P8](../../results/PAIRS/p8a.txt)):
 
-|new weights|true excess|gap: its own proof|another problem's proof|one fixed proof|no proof|
-|---|---|---|---|---|---|
-|unrelated|.223|.342|.292|.279|.428|
-|moved by up to 20%|.000|**.000**|.075|.042|.156|
-|up to 50%|.000|**.004**|.086|.054|.175|
-|up to 100%|.000|**.025**|.090|.058|.183|
+|new weights|true excess|gap: its own proof|another problem's proof|one fixed proof|no proof|inversion bound (A)|2δ|
+|---|---|---|---|---|---|---|---|
+|unrelated|.223|.342|.292|.279|.428|.614|1.370|
+|moved by up to 20%|.000|**.000**|.075|.042|.156|.033|.162|
+|up to 50%|.000|**.004**|.086|.054|.175|.098|.351|
+|up to 100%|.000|**.025**|.090|.058|.183|.167|.611|
 
-~~What works is *knowing how badly*.~~ So on unrelated problems the carried proof is worth nothing special; any valid proof does as well or better. On changed versions of a problem it certifies most of what there is to certify. The table in the first version showed only the first case, without the controls.
+~~What works is *knowing how badly*.~~ So on unrelated problems the carried proof is worth nothing special; any valid proof does as well or better. On changed versions of a problem it certifies most of what there is to certify. There the inversion bound also beats 2δ by a factor of 3 to 5, without evaluating the old policy. The table in the first version showed only the first case, without the controls.
 
 *Limits.* The correspondence between the problems is given. Evaluating the old policy needs the new problem's lists. No saving in work was measured; in this toy it could be at most about six times.
 

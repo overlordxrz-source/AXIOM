@@ -7,4 +7,10 @@ for s in range(6):
     sys.argv = ['x', str(s)]; g = {'KS': KS, 'np': np, 'json': json, 'sys': sys}; exec(src, g); exec(body, g); old = json.load(open(f'results/ASSESS/c1_{s}.json')); assert abs(np.mean([e['net'] for e in g['rec']]) - np.mean([e['net'] for e in old])) > 1e-6, 'same network'
     for p in res:
         n = np.mean([e['net'] for e in g['rec'] if e['p'] == p]); C = [np.mean([e[f'k{k}'] for e in old if e['p'] == p]) for k in KS]; j = max(1, next(i for i in range(8) if C[i] >= n)); a, b = np.log2(KS[j - 1]), np.log2(KS[j]); res[p].append((n, 2 ** (a + (b - a) * (n - C[j - 1]) / (C[j] - C[j - 1]))))
-out = [f"C1b {p}: trained without pairs {np.mean([x[0] for x in v]):.1f}, worth {np.mean([x[1] for x in v]):.1f} labelled pairs (seeds {min(x[1] for x in v):.1f} to {max(x[1] for x in v):.1f})" for p, v in res.items()]; open('results/ASSESS/c1b.txt', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
+out = [f"C1b {p}: trained without pairs {np.mean([x[0] for x in v]):.1f}, worth {np.mean([x[1] for x in v]):.1f} labelled pairs (seeds {min(x[1] for x in v):.1f} to {max(x[1] for x in v):.1f})" for p, v in res.items()]; 
+for p in res:
+    d = []
+    for s in range(6):
+        old = json.load(open(f'results/ASSESS/c1_{s}.json')); n = np.mean([e['net'] for e in old if e['p'] == p]); C = [np.mean([e[f'k{k}'] for e in old if e['p'] == p]) for k in KS]; j = max(1, next(i for i in range(8) if C[i] >= n)); a, b = np.log2(KS[j - 1]), np.log2(KS[j]); d.append(2 ** (a + (b - a) * (n - C[j - 1]) / (C[j] - C[j - 1])) - res[p][s][1])
+    d = np.array(d); h = 2.571 * d.std(ddof=1) / 6 ** .5; out.append(f'C1b {p}: worth of the pair practice itself, paired by seed: {d.mean():.1f} labels [{d.mean() - h:.1f}, {d.mean() + h:.1f}]; seeds ' + ', '.join(f'{x:.1f}' for x in d))
+open('results/ASSESS/c1b.txt', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
