@@ -1,0 +1,301 @@
+seeds [0, 1, 2, 3, 4, 5] pairs per seed [66, 66, 66, 66, 66, 66] replay ok ['132/132', '132/132', '132/132', '132/132', '132/132', '132/132'] LAM [1.0, 1.0, 1.0, 1.0, 1.0, 1.0] LAM2 [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+=== PRACTISED population (truth: no turn) ===
+ class turn (i3 fitted turns)
+  net                                 78.54 ± 1.62
+  fitted identity (krr, kept)         78.56 ± 1.63   minus net:   0.02 ± 0.03
+  best                                81.46 ± 1.20   minus net:   2.92 ± 0.61
+  best_cf                             80.57 ± 1.24   minus net:   2.03 ± 0.70
+  commit                              72.91 ± 2.29   minus net:  -5.63 ± 1.18
+  weighted                            78.12 ± 1.67   minus net:  -0.42 ± 0.45
+  i3_r1                               77.66 ± 1.28   minus net:  -0.88 ± 1.12
+  i3_r2                               77.68 ± 1.24   minus net:  -0.86 ± 0.96
+  i3_r4                               78.21 ± 0.85   minus net:  -0.33 ± 1.04
+  i3_r8                               78.89 ± 0.79   minus net:   0.35 ± 0.98
+  i3_r16                              79.71 ± 1.12   minus net:   1.17 ± 0.52
+  i3_r32                              79.79 ± 1.13   minus net:   1.24 ± 0.49
+  flat_r1                             70.02 ± 0.93   minus net:  -8.52 ± 1.59
+  flat_r2                             72.96 ± 1.26   minus net:  -5.58 ± 0.67
+  flat_r4                             75.95 ± 0.99   minus net:  -2.59 ± 0.89
+  flat_r8                             78.20 ± 0.82   minus net:  -0.34 ± 1.00
+  flat_r16                            79.30 ± 1.29   minus net:   0.76 ± 0.41
+  flat_r32                            79.71 ± 1.15   minus net:   1.17 ± 0.47
+  select4                             78.31 ± 1.01   minus net:  -0.23 ± 0.73
+  select8                             79.35 ± 1.19   minus net:   0.81 ± 0.50
+  select16                            79.86 ± 1.11   minus net:   1.32 ± 0.56
+  eig4                                79.14 ± 0.54   minus net:   0.60 ± 1.26
+  eig8                                79.80 ± 0.96   minus net:   1.26 ± 0.77
+  eig16                               80.17 ± 1.12   minus net:   1.63 ± 0.77
+  oracle4                             80.97 ± 1.40   minus net:   2.43 ± 0.64
+  oracle8                             80.99 ± 1.40   minus net:   2.44 ± 0.63
+  share committed to "no turn", i3 k=4   0.64 ± 0.16
+  share committed to "no turn", i3 k=32   0.23 ± 0.11
+  share committed to "no turn", flat k=32   0.10 ± 0.06
+  best-of-48 is "no turn"              0.36 ± 0.05
+  gap argmin is "no turn"              0.43 ± 0.06
+  variance of fitted members / raw     0.47 ± 0.01
+  spearman(-gap, level) over 48        0.12 ± 0.04
+  weight ratio of best member (w0/prior)   1.27 ± 0.26
+  top-1 accuracy of net (64 candidates)   0.08 ± 0.01
+  two heaviest: same partner           0.39 ± 0.02
+  identity vs fitted identity: same partner   0.93 ± 0.01
+  select4 steps with zero criterion    0.00 ± 0.00
+  select8 steps with zero criterion    0.01 ± 0.01
+  select16 steps with zero criterion   0.33 ± 0.49
+  eig4 steps with zero criterion       0.00 ± 0.00
+  eig8 steps with zero criterion       0.00 ± 0.01
+  eig16 steps with zero criterion      0.08 ± 0.18
+  top posterior weight after 1 random labels (i3 prior):   0.69 ± 0.08
+  top posterior weight after 2 random labels (i3 prior):   0.68 ± 0.09
+  top posterior weight after 4 random labels (i3 prior):   0.68 ± 0.08
+  top posterior weight after 8 labels (k=32 run):   0.71 ± 0.06
+ class rot (47 random rank rotations, same krr)
+  best                                81.55 ± 1.27   minus net:   3.01 ± 0.55
+  best_cf                             80.63 ± 1.27   minus net:   2.08 ± 0.58
+  commit                              74.25 ± 2.64   minus net:  -4.29 ± 1.92
+  weighted                            78.03 ± 1.61   minus net:  -0.51 ± 0.40
+  i3_r1                               77.44 ± 1.33   minus net:  -1.10 ± 1.10
+  i3_r2                               77.58 ± 1.42   minus net:  -0.96 ± 0.96
+  i3_r4                               78.38 ± 0.91   minus net:  -0.16 ± 0.75
+  i3_r8                               79.20 ± 0.95   minus net:   0.66 ± 0.81
+  i3_r16                              79.62 ± 0.99   minus net:   1.08 ± 0.77
+  i3_r32                              79.85 ± 1.15   minus net:   1.31 ± 0.52
+  flat_r1                             69.94 ± 1.70   minus net:  -8.60 ± 0.87
+  flat_r2                             73.17 ± 1.74   minus net:  -5.37 ± 0.42
+  flat_r4                             76.39 ± 1.12   minus net:  -2.15 ± 0.72
+  flat_r8                             78.05 ± 1.08   minus net:  -0.49 ± 0.62
+  flat_r16                            79.03 ± 1.31   minus net:   0.49 ± 0.55
+  flat_r32                            79.60 ± 1.24   minus net:   1.06 ± 0.44
+  select4                             79.11 ± 1.26   minus net:   0.56 ± 0.81
+  select8                             79.52 ± 1.30   minus net:   0.98 ± 0.43
+  select16                            79.84 ± 1.04   minus net:   1.30 ± 0.70
+  eig4                                79.70 ± 1.24   minus net:   1.16 ± 0.78
+  eig8                                80.14 ± 1.36   minus net:   1.60 ± 0.57
+  eig16                               80.24 ± 1.31   minus net:   1.70 ± 0.49
+  oracle4                             81.15 ± 1.41   minus net:   2.61 ± 0.64
+  oracle8                             81.15 ± 1.41   minus net:   2.61 ± 0.64
+  share committed to "no turn", i3 k=4   0.59 ± 0.15
+  share committed to "no turn", i3 k=32   0.23 ± 0.12
+  share committed to "no turn", flat k=32   0.14 ± 0.10
+  best-of-48 is "no turn"              0.45 ± 0.05
+  gap argmin is "no turn"              0.45 ± 0.06
+  variance of fitted members / raw     0.45 ± 0.01
+  spearman(-gap, level) over 48        0.13 ± 0.10
+  weight ratio of best member (w0/prior)   1.31 ± 0.37
+ class scal (identity shrunk toward the mean by .30-.98)
+  best                                78.67 ± 1.61   minus net:   0.13 ± 0.03
+  best_cf                             78.19 ± 1.64   minus net:  -0.35 ± 0.07
+  commit                              78.41 ± 1.64   minus net:  -0.13 ± 0.07
+  weighted                            78.43 ± 1.60   minus net:  -0.11 ± 0.11
+  i3_r1                               78.25 ± 1.42   minus net:  -0.29 ± 0.26
+  i3_r2                               77.97 ± 1.33   minus net:  -0.57 ± 0.39
+  i3_r4                               77.60 ± 1.33   minus net:  -0.95 ± 0.59
+  i3_r8                               77.02 ± 1.36   minus net:  -1.53 ± 0.59
+  i3_r16                              76.70 ± 1.38   minus net:  -1.85 ± 0.64
+  i3_r32                              76.43 ± 1.43   minus net:  -2.12 ± 0.65
+  flat_r4                             75.86 ± 1.69   minus net:  -2.68 ± 0.68
+  flat_r32                            76.08 ± 1.57   minus net:  -2.46 ± 0.68
+  share committed to "no turn", i3 k=4   0.72 ± 0.18
+  share committed to "no turn", i3 k=32   0.21 ± 0.11
+  share committed to "no turn", flat k=32   0.03 ± 0.03
+  best-of-48 is "no turn"              0.38 ± 0.03
+  gap argmin is "no turn"              0.37 ± 0.07
+  variance of fitted members / raw     0.45 ± 0.00
+  spearman(-gap, level) over 48        0.87 ± 0.03
+  identity vs alpha .9: same partner   0.89 ± 0.00
+  raw readings, kernel regression, 8 labels  78.74 ± 0.62   minus net:   0.20 ± 1.92
+  description + regression correction, 8 labels  82.95 ± 1.03   minus net:   4.41 ± 0.67
+  raw readings, kernel regression, 16 labels  90.35 ± 0.79   minus net:  11.81 ± 2.21
+  description + regression correction, 16 labels  88.63 ± 0.83   minus net:  10.09 ± 1.06
+  raw readings, kernel regression, 32 labels  96.33 ± 0.29   minus net:  17.79 ± 1.70
+  description + regression correction, 32 labels  93.54 ± 0.53   minus net:  14.99 ± 1.21
+
+=== CHANGED population ===
+ class turn (i3 fitted turns)
+  net                                 66.51 ± 1.40
+  fitted identity (krr, kept)         66.53 ± 1.39   minus net:   0.02 ± 0.02
+  best                                75.97 ± 0.76   minus net:   9.46 ± 0.76
+  best_cf                             74.57 ± 0.77   minus net:   8.06 ± 0.80
+  commit                              65.92 ± 1.24   minus net:  -0.59 ± 1.09
+  weighted                            66.76 ± 1.13   minus net:   0.25 ± 0.32
+  i3_r1                               68.25 ± 1.16   minus net:   1.74 ± 0.43
+  i3_r2                               69.59 ± 1.20   minus net:   3.08 ± 0.91
+  i3_r4                               71.40 ± 1.16   minus net:   4.89 ± 0.51
+  i3_r8                               72.43 ± 0.88   minus net:   5.93 ± 0.73
+  i3_r16                              73.26 ± 1.32   minus net:   6.75 ± 0.76
+  i3_r32                              73.88 ± 1.13   minus net:   7.37 ± 0.63
+  flat_r1                             67.03 ± 0.84   minus net:   0.52 ± 0.89
+  flat_r2                             69.01 ± 1.09   minus net:   2.50 ± 0.82
+  flat_r4                             70.72 ± 0.91   minus net:   4.22 ± 0.94
+  flat_r8                             72.17 ± 1.12   minus net:   5.66 ± 0.81
+  flat_r16                            73.14 ± 1.02   minus net:   6.63 ± 0.78
+  flat_r32                            73.82 ± 1.00   minus net:   7.31 ± 0.67
+  select4                             71.50 ± 1.63   minus net:   4.99 ± 0.94
+  select8                             73.12 ± 1.38   minus net:   6.61 ± 0.70
+  select16                            73.87 ± 1.03   minus net:   7.36 ± 0.64
+  eig4                                72.53 ± 1.15   minus net:   6.02 ± 0.73
+  eig8                                73.37 ± 0.75   minus net:   6.87 ± 1.05
+  eig16                               73.80 ± 0.90   minus net:   7.29 ± 0.77
+  oracle4                             75.27 ± 0.77   minus net:   8.76 ± 0.94
+  oracle8                             75.28 ± 0.79   minus net:   8.77 ± 0.92
+  share committed to "no turn", i3 k=4   0.30 ± 0.12
+  share committed to "no turn", i3 k=32   0.05 ± 0.04
+  share committed to "no turn", flat k=32   0.02 ± 0.02
+  best-of-48 is "no turn"              0.12 ± 0.04
+  gap argmin is "no turn"              0.48 ± 0.09
+  variance of fitted members / raw     0.49 ± 0.01
+  spearman(-gap, level) over 48        0.05 ± 0.05
+  weight ratio of best member (w0/prior)   1.18 ± 0.36
+  top-1 accuracy of net (64 candidates)   0.04 ± 0.00
+  two heaviest: same partner           0.34 ± 0.03
+  identity vs fitted identity: same partner   0.88 ± 0.01
+  select4 steps with zero criterion    0.00 ± 0.00
+  select8 steps with zero criterion    0.00 ± 0.00
+  select16 steps with zero criterion   0.14 ± 0.32
+  eig4 steps with zero criterion       0.00 ± 0.00
+  eig8 steps with zero criterion       0.01 ± 0.01
+  eig16 steps with zero criterion      0.10 ± 0.22
+  top posterior weight after 1 random labels (i3 prior):   0.55 ± 0.10
+  top posterior weight after 2 random labels (i3 prior):   0.54 ± 0.10
+  top posterior weight after 4 random labels (i3 prior):   0.54 ± 0.12
+  top posterior weight after 8 labels (k=32 run):   0.62 ± 0.11
+ class rot (47 random rank rotations, same krr)
+  best                                76.00 ± 1.04   minus net:   9.49 ± 0.77
+  best_cf                             74.62 ± 1.05   minus net:   8.11 ± 0.82
+  commit                              65.85 ± 1.78   minus net:  -0.66 ± 1.37
+  weighted                            66.73 ± 1.27   minus net:   0.22 ± 0.25
+  i3_r1                               68.27 ± 0.97   minus net:   1.76 ± 1.25
+  i3_r2                               69.75 ± 1.22   minus net:   3.24 ± 0.65
+  i3_r4                               71.28 ± 1.05   minus net:   4.77 ± 0.81
+  i3_r8                               72.58 ± 1.48   minus net:   6.08 ± 0.91
+  i3_r16                              73.65 ± 1.33   minus net:   7.14 ± 0.87
+  i3_r32                              74.00 ± 1.27   minus net:   7.50 ± 0.65
+  flat_r1                             67.02 ± 0.96   minus net:   0.51 ± 0.72
+  flat_r2                             68.75 ± 1.51   minus net:   2.24 ± 1.13
+  flat_r4                             71.27 ± 1.52   minus net:   4.76 ± 1.10
+  flat_r8                             72.57 ± 1.46   minus net:   6.06 ± 0.87
+  flat_r16                            73.31 ± 1.29   minus net:   6.80 ± 0.71
+  flat_r32                            73.88 ± 1.23   minus net:   7.37 ± 0.68
+  select4                             71.64 ± 1.16   minus net:   5.13 ± 1.08
+  select8                             72.86 ± 1.37   minus net:   6.35 ± 0.96
+  select16                            73.82 ± 1.59   minus net:   7.31 ± 1.08
+  eig4                                72.51 ± 1.43   minus net:   6.00 ± 0.91
+  eig8                                73.59 ± 1.60   minus net:   7.08 ± 0.91
+  eig16                               73.84 ± 1.38   minus net:   7.33 ± 0.88
+  oracle4                             75.29 ± 0.91   minus net:   8.78 ± 0.79
+  oracle8                             75.35 ± 0.86   minus net:   8.85 ± 0.81
+  share committed to "no turn", i3 k=4   0.29 ± 0.12
+  share committed to "no turn", i3 k=32   0.05 ± 0.04
+  share committed to "no turn", flat k=32   0.02 ± 0.02
+  best-of-48 is "no turn"              0.14 ± 0.04
+  gap argmin is "no turn"              0.46 ± 0.15
+  variance of fitted members / raw     0.49 ± 0.01
+  spearman(-gap, level) over 48        0.03 ± 0.03
+  weight ratio of best member (w0/prior)   1.04 ± 0.50
+ class scal (identity shrunk toward the mean by .30-.98)
+  best                                66.80 ± 1.33   minus net:   0.29 ± 0.13
+  best_cf                             66.17 ± 1.38   minus net:  -0.34 ± 0.20
+  commit                              66.34 ± 1.40   minus net:  -0.17 ± 0.03
+  weighted                            66.36 ± 1.45   minus net:  -0.15 ± 0.11
+  i3_r1                               66.07 ± 1.57   minus net:  -0.44 ± 0.46
+  i3_r2                               65.58 ± 1.85   minus net:  -0.93 ± 0.85
+  i3_r4                               65.04 ± 1.73   minus net:  -1.46 ± 0.81
+  i3_r8                               64.51 ± 1.72   minus net:  -2.00 ± 0.82
+  i3_r16                              64.01 ± 1.56   minus net:  -2.50 ± 0.76
+  i3_r32                              63.79 ± 1.43   minus net:  -2.72 ± 0.67
+  flat_r4                             63.26 ± 1.22   minus net:  -3.25 ± 0.39
+  flat_r32                            63.51 ± 1.32   minus net:  -3.00 ± 0.68
+  share committed to "no turn", i3 k=4   0.51 ± 0.17
+  share committed to "no turn", i3 k=32   0.08 ± 0.06
+  share committed to "no turn", flat k=32   0.02 ± 0.01
+  best-of-48 is "no turn"              0.44 ± 0.07
+  gap argmin is "no turn"              0.39 ± 0.06
+  variance of fitted members / raw     0.45 ± 0.00
+  spearman(-gap, level) over 48        0.75 ± 0.08
+  identity vs alpha .9: same partner   0.87 ± 0.01
+  raw readings, kernel regression, 8 labels  76.99 ± 1.21   minus net:  10.48 ± 1.16
+  description + regression correction, 8 labels  77.73 ± 1.14   minus net:  11.22 ± 0.89
+  raw readings, kernel regression, 16 labels  88.85 ± 0.92   minus net:  22.34 ± 1.49
+  description + regression correction, 16 labels  85.75 ± 0.92   minus net:  19.24 ± 0.66
+  raw readings, kernel regression, 32 labels  95.48 ± 0.61   minus net:  28.97 ± 1.59
+  description + regression correction, 32 labels  92.42 ± 0.72   minus net:  25.91 ± 1.02
+
+=== POSITIVE CONTROL: practised population, a known wrong turn imposed before surface I (pools cannot see it); right member h0 = inverse turn ===
+  net on the same pair, no turn imposed  78.67 ± 0.71
+  net with the turn imposed (identity member)  58.89 ± 0.97
+  right member h0 (fitted inverse turn)  68.97 ± 0.98
+  best of 48 members                  74.82 ± 0.83
+  best is h0                           0.11 ± 0.05
+  best_cf                             73.28 ± 0.93
+  gap argmin is h0                     0.01 ± 0.01
+  weight ratio of h0 before labels     0.86 ± 0.47
+  i3 prior, 1 random labels: level    63.04 ± 1.34
+     hit (commits to h0)               0.01 ± 0.01
+     posterior mass on h0              0.02 ± 0.00
+     commits to identity               0.54 ± 0.11
+  i3 prior, 2 random labels: level    66.05 ± 1.39
+     hit (commits to h0)               0.03 ± 0.02
+     posterior mass on h0              0.04 ± 0.01
+     commits to identity               0.31 ± 0.11
+  i3 prior, 4 random labels: level    69.42 ± 1.29
+     hit (commits to h0)               0.06 ± 0.01
+     posterior mass on h0              0.06 ± 0.01
+     commits to identity               0.14 ± 0.08
+  i3 prior, 8 random labels: level    70.96 ± 1.06
+     hit (commits to h0)               0.07 ± 0.01
+     posterior mass on h0              0.07 ± 0.01
+     commits to identity               0.06 ± 0.05
+  i3 prior, 16 random labels: level   72.17 ± 0.99
+     hit (commits to h0)               0.09 ± 0.03
+     posterior mass on h0              0.09 ± 0.03
+     commits to identity               0.03 ± 0.04
+  i3 prior, 32 random labels: level   72.84 ± 0.83
+     hit (commits to h0)               0.11 ± 0.02
+     posterior mass on h0              0.11 ± 0.03
+     commits to identity               0.02 ± 0.02
+  flat prior, 1 random labels: level  64.06 ± 1.03
+     hit (commits to h0)               0.04 ± 0.02
+     posterior mass on h0              0.03 ± 0.00
+     commits to identity               0.06 ± 0.02
+  flat prior, 2 random labels: level  66.81 ± 0.93
+     hit (commits to h0)               0.05 ± 0.03
+     posterior mass on h0              0.04 ± 0.01
+     commits to identity               0.02 ± 0.01
+  flat prior, 4 random labels: level  69.01 ± 1.34
+     hit (commits to h0)               0.05 ± 0.01
+     posterior mass on h0              0.05 ± 0.01
+     commits to identity               0.02 ± 0.01
+  flat prior, 8 random labels: level  71.02 ± 0.83
+     hit (commits to h0)               0.09 ± 0.03
+     posterior mass on h0              0.08 ± 0.02
+     commits to identity               0.01 ± 0.01
+  flat prior, 16 random labels: level  72.03 ± 0.88
+     hit (commits to h0)               0.10 ± 0.03
+     posterior mass on h0              0.09 ± 0.02
+     commits to identity               0.01 ± 0.01
+  flat prior, 32 random labels: level  72.73 ± 0.83
+     hit (commits to h0)               0.11 ± 0.04
+     posterior mass on h0              0.11 ± 0.03
+     commits to identity               0.00 ± 0.01
+  select4 level                       70.01 ± 1.06
+     hit                               0.07 ± 0.03
+  select8 level                       71.65 ± 1.13
+     hit                               0.08 ± 0.03
+  select16 level                      72.37 ± 0.85
+     hit                               0.11 ± 0.03
+  eig4 level                          71.02 ± 1.19
+     hit                               0.08 ± 0.04
+  eig8 level                          72.30 ± 0.71
+     hit                               0.10 ± 0.04
+  eig16 level                         72.71 ± 0.85
+     hit                               0.11 ± 0.02
+  oracle4 level                       74.59 ± 0.71
+     hit                               0.09 ± 0.05
+  oracle8 level                       74.61 ± 0.74
+     hit                               0.09 ± 0.05
+ subset where the right member restores the level (lv[h0] >= untouched - 5): share   0.33 ± 0.07
+     i3 4 labels hit, valid subset     0.08 ± 0.03
+     flat 4 labels hit, valid subset   0.06 ± 0.02
+     i3 32 labels hit, valid subset    0.14 ± 0.08
+     flat 32 labels hit, valid subset   0.13 ± 0.09
+     best is h0, valid subset          0.17 ± 0.09

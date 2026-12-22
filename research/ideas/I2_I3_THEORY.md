@@ -4,6 +4,8 @@
 **Prior art inside AXIOM:** differs from the [first assessment](I2_I3_ASSESSMENT.md), which is under independent review, by covering the extended questions: identifiability, impossibility, lower bounds. It builds on [F010](../foundations/H1/F010.md), [F015](../foundations/H1/F015.md), [F017](../foundations/H1/F017.md) and the populations note, [Result 4](../foundations/X16_POPULATIONS.md). [C001](../candidates/C001_question_discovery.md) (parked) is AXIOM's own earlier proposal on choosing questions. I-3's questioning part is the same family; C001's list of arms is reused below.
 **Not to be cited from the first assessment until its review lands:** "4 pairs give 70% of what 32 give" and "the information is missing". Both come from choosing among 48 fitted turn maps. Gate 0's review found that procedure does not identify turns, and that plain regression with the same 32 pairs reaches about 95 (gate 0 review; I have not rechecked it). So the label numbers so far describe that estimator. They do not yet measure the information in the pairs.
 
+**Settled 2026-12-22.** [The review](../reviews/REVIEW_I2_I3.md) and an [own check](../../results/IDEAS/own_check.txt) confirm it: a known imposed turn is found in 6–8% of pairs with 4 labels and 7–11% with 32 (chance 2%), random rotations gain as much as the turns, and regression between raw readings with 32 pairs reaches about 95. Both sentences are withdrawn.
+
 ## Summary
 
 |question|answer here|kind|
@@ -61,7 +63,7 @@
 - systematic errors that a non-neutral decoder has learned;
 - a verifier.
 
-Oracle selection of the best single source is neutral per instance and scores zero on all-fail instances by definition. So the owner's target lies strictly beyond every selector.
+~~Oracle selection of the best single source is neutral per instance and scores zero on all-fail instances by definition.~~ Choosing the best source for each instance needs the target, so it is not a neutral combiner; it is the ceiling of selection, and it scores zero on all-fail instances by definition. So the owner's target lies strictly beyond every selector.
 
 **Proposition 5 (what target-free reconstruction cannot do).** Anything a learner can observe without targets is unchanged if the target Y is relabelled by a permutation π: the inputs, the internal states and their joint distribution are all the same. So a target-free procedure returns the same combiner in the world with target f and in the world with π∘f, and it is wrong in one of them wherever π moves the answer. *Every target-free method therefore rests on an assumption that excludes such twins*: answer semantics ("sources are better than chance"), a verifier, known structural constraints, or knowledge carried over from tasks where targets were available. Beyond relabelling, there are failures of counting: with two sources and one agreement rate per component, the two sources' competences on that component are not identified. Three conditionally independent sources generically identify them. This is latent-class identifiability via Kruskal's theorem ([Allman, Matias & Rhodes 2009](https://arxiv.org/abs/0809.5032)), the basis of Dawid–Skene estimation and of the spectral meta-learner ([Parisi et al. 2014](https://pubmed.ncbi.nlm.nih.gov/24474744/)). The shape is the same as X16's Result 4: what no available observation separates, no method can recover.
 
