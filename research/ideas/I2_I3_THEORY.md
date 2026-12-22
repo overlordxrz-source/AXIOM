@@ -6,6 +6,8 @@
 
 **Settled 2026-12-22.** [The review](../reviews/REVIEW_I2_I3.md) and an [own check](../../results/IDEAS/own_check.txt) confirm it: a known imposed turn is found in 6–8% of pairs with 4 labels and 7–11% with 32 (chance 2%), random rotations gain as much as the turns, and regression between raw readings with 32 pairs reaches about 95. Both sentences are withdrawn.
 
+**Added 2026-12-22 (evening), after the owner asked for the exact assumptions behind I-2.** "Wrong final answers cannot be combined" holds only for answers *without parts*, by rules that treat answers alike, and except by elimination (Proposition 4). For answers with parts, or when the internal steps are available, Proposition 3 is the exact condition for *possible*. For *identifiable* and *learnable* only sufficient examples are known; a first attempt at exact conditions was refuted by review ([assessment, section 3](../assessments/2026-12-22_PAIR_WITNESSES.md), [review, F3 and F4](../reviews/REVIEW_PAIR_WITNESSES.md)). A check of the final answer alone is passed by accident with probability E/S, where E is the number of different wrong endings and S the number of equally likely answers.
+
 ## Summary
 
 |question|answer here|kind|
