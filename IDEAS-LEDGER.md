@@ -127,3 +127,4 @@ Readings and tests: [theory note](research/ideas/I2_I3_THEORY.md) (in progress).
 
 ## I-2, a data point from LIVE2: 2026-12-23
 Two ways with equal success (4.0 and 3.9 in 100) solve largely different problems (157 and 150 by one only). Running both beats two similar ways by .87 per 100 [0.38, 1.35]. This is diversification: no part of a failed attempt was used. Synthesis from failures stays untested.
+**First small count of synthesis, same night, exploratory:** two descriptions that both fail on 228 machines, combined, prove 25; with a *blind* partner of the same size 29 to 33. No synthesis shown for this pair and this way of combining ([reading](results/NEVER/READING_RUNGS.md)).

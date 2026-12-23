@@ -1,0 +1,24 @@
+# 6s
+# 6s
+# 6s
+# 6s
+share proved, percent                              need 2           need 3           need 4           need 5           need 6           need 7  left, 8 or more  stops (control)
+no class at all                                       0.0              0.0              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 4 4
+A1 exit from start state                             79.2             10.8              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 57 62
+A2 exits from all states                            100.0             99.2             79.2             68.3             41.7             33.3             10.2              0.0  moves per easy (3-5) / hard: 1069 2383
+A3 + left-over followed, start state                100.0            100.0             89.2             85.8             73.3             65.8             27.6              0.0  moves per easy (3-5) / hard: 2197 6156
+A4 + left-over followed, all states                 100.0            100.0             95.0            100.0             95.0             92.5             56.3              0.0  moves per easy (3-5) / hard: 9102 32556
+A5 the same, depth 3                                100.0            100.0             96.7             96.7             95.0             92.5             54.3              0.0  moves per easy (3-5) / hard: 33075 119064
+nearest cell                                         97.5              0.0              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 8 8
+last 2 cells                                         97.5             69.2             23.3              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 22 24
+last 3 cells                                         97.5             83.3             62.5             47.5             22.5              5.8              0.0              0.0  moves per easy (3-5) / hard: 43 56
+last 4 cells                                         97.5             84.2             70.0             63.3             50.8             40.0              0.0              0.0  moves per easy (3-5) / hard: 86 120
+last 6 cells                                         97.5             84.2             70.0             67.5             57.5             63.3              0.0              0.0  moves per easy (3-5) / hard: 344 504
+length mod 2                                         22.5              0.0              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 8 8
+length mod 3                                          8.3             11.7              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 12 12
+marks mod 2                                           9.2              0.0              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 8 8
+marks mod 3                                           7.5              5.0              0.0              0.0              0.0              0.0              0.0              0.0  moves per easy (3-5) / hard: 12 12
+A2 and marks mod 2                                  100.0             98.3             84.2             76.7             51.7             45.8             19.3              0.0  moves per easy (3-5) / hard: 2226 5182
+A2 and last 3 cells                                 100.0             99.2             92.5             98.3             95.0             95.8             52.0              0.0  moves per easy (3-5) / hard: 6529 17708
+left-over only, all states, no exits                 99.2             97.5             85.0             73.3             65.8             50.0             20.9              0.0  moves per easy (3-5) / hard: 5029 9875
+need 3 to 5 together: {'no': 0.0, 'A1': 3.6, 'A2': 82.2, 'A3': 91.7, 'A4': 98.3, 'A5': 97.8}
