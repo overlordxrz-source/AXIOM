@@ -1,0 +1,10 @@
+4205 problems, 4205 tried by the engine: closed with the needed facts 1946 (46%), with none 1038
+bundle 64, S           : closed 1438 (34.2%); by thirds 670 306 462
+bundle 64, S+C own     : closed 1565 (37.2%); by thirds 712 381 472
+bundle 64, S+C+L own   : closed 1552 (36.9%); by thirds 711 367 474
+bundle 64, S+C human   : closed 1641 (39.0%); by thirds 740 380 521
+bundle 64, S+C+L human : closed 1691 (40.2%); by thirds 755 392 544
+   S+C own minus S: +127 problems [+37, +248]
+   S+C+L own minus S+C own: -13 problems [-53, +20]
+   S+C+L human minus S+C human: +50 problems [+22, +87]
+   S+C+L human minus S+C+L own: +139 problems [+64, +241]
