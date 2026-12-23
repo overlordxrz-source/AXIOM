@@ -1,0 +1,25 @@
+A. Total surprise saved over a whole field never exceeds the length of what was carried over (bits)
+   4000 random families: exceeded 0 times, largest share of the ceiling reached 1.000 | control, fresh learner that lacks this way of discovering: exceeded 3408 times (must be often)
+
+B. Exact example. A solution is 8 places filled from 10 signs that are new in every field; the way of discovering is WHICH places are equal (3 groups). Fresh learner: knows that some places are equal, not which.
+   ways 966 = 9.9 bits; candidates per way 720; without any idea 100000000
+   field of     1 problems: mean tries fresh       347760, carried over        360, ratio  964.66; total surprise saved 9.9 bits at every length
+   field of     3 problems: mean tries fresh       348482, carried over       1082, ratio  322.22; total surprise saved 9.9 bits at every length
+   field of    10 problems: mean tries fresh       351005, carried over       3605, ratio   97.37; total surprise saved 9.9 bits at every length
+   field of   100 problems: mean tries fresh       383450, carried over      36050, ratio   10.64; total surprise saved 9.9 bits at every length
+   field of  1000 problems: mean tries fresh       707900, carried over     360500, ratio    1.96; total surprise saved 9.9 bits at every length
+   field of 10000 problems: mean tries fresh      3952400, carried over    3605000, ratio    1.10; total surprise saved 9.9 bits at every length
+   whole bill, 20 fields, the first one always from nothing:
+         1 problems each: with carrying over / without = 0.051
+        10 problems each: with carrying over / without = 0.060
+       100 problems each: with carrying over / without = 0.139
+      1000 problems each: with carrying over / without = 0.534
+     10000 problems each: with carrying over / without = 0.916
+
+C. Staircase. A way of discovering of 30 bits, reached in s equal steps, each step rewarded on its own; tries for finding it
+    1 steps:      536870912 tries
+    2 steps:          32768 tries
+    3 steps:           1536 tries
+    5 steps:            160 tries
+   10 steps:             40 tries
+   3 steps, the middle rung missing: 524800 | rungs there, but every earlier step makes the choice wider (10 bits become 10, 11, 12): 3584
