@@ -1,10 +1,10 @@
 """ROOM.md. room.py build DIR | score DIR"""
 import sys, os, numpy as np; sys.path.insert(0, 'experiments/loop3'); from live1 import *
-d = sys.argv[2]; W = int(os.environ.get('PLACES', '64'))
+d = sys.argv[2]; W = int(os.environ.get('PLACES', '64')); B = 64   # LIVE1's own B is 16; the counts here used 64 candidates
 if sys.argv[1] == 'build':
     with open(f'{d}/in', 'w') as o:
         for G in (0, 1, 2):
-            Q, blk = problems(G); Q = np.sort(np.random.default_rng([22, G]).choice(Q, 200, replace=False)); bad = {int(x) for x in open(REF)}; ok = np.array([good(x) for x in names[:n]]); ok[list(bad)] = False; M, post = similar(Q); SL = resemblance(Q, post, ok); hit = []; miss = []
+            Q, blk = problems(G); Q = np.sort(np.random.default_rng([22, G]).choice(Q, 200, replace=False)); bad = {int(x) for x in open(REF)}; ok = np.array([good(x) for x in names[:n]]); ok[list(bad)] = False; M, post = similar(Q); import live1; live1.B = 64; SL = resemblance(Q, post, ok); hit = []; miss = []
             for i, L in zip(Q, SL):
                 need = sorted(set(D[Dp[i]:Dp[i + 1]].tolist())); H = [f for f in need if ok[f]][:W]; hit.append(set(H) <= set(L[:W])); miss.append(len(need) - len(H)); b = H + [f for f in L if f not in H][:W - len(H)]
                 for a, F in (('N', L[:W]), ('H', b)): o.write(f'{G}|{i}|{a}\t{names[i]}\t(intros; grind only [{", ".join("_root_." + names[x] for x in F)}])\n')
