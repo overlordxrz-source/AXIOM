@@ -1,0 +1,37 @@
+numbers: 3587 problems; nearness by fifths 0.41 0.57 0.68 0.81 1.00; the switch uses memory on 76%
+sequences: 6358 problems; nearness by fifths 0.36 0.50 0.62 0.76 0.94; the switch uses memory on 92%
+maps: 7883 problems; nearness by fifths 0.44 0.61 0.71 0.81 0.93; the switch uses memory on 92%
+1. IS IT SEEN? difference between the nearest and the farthest end
+   L2 - N pooled: +2.67 per 100 [+0.83, +4.75]
+   L2 - N numbers: +9.43 per 100 [+5.15, +13.88]
+   L2 - N sequences: -0.71 per 100 [-3.46, +2.92]
+   L2 - N maps: +2.32 per 100 [+0.40, +4.95]
+   L2 - X pooled: +1.48 per 100 [-1.75, +4.62]
+   X - N (no memory in it) pooled: +1.19 per 100 [-0.61, +3.15]
+   L2 - N fifth 1 of 5, 5 = nearest: +0.28 per 100 [-0.32, +0.85]
+   L2 - N fifth 2 of 5, 5 = nearest: +1.32 per 100 [+0.42, +2.17]
+   L2 - N fifth 3 of 5, 5 = nearest: +1.54 per 100 [+0.56, +2.47]
+   L2 - N fifth 4 of 5, 5 = nearest: +2.95 per 100 [+1.51, +4.19]
+   L2 - N fifth 5 of 5, 5 = nearest: +2.08 per 100 [+0.51, +3.94]
+2. DOES ACTING ON IT SAVE ANYTHING? the switch
+   switch - always memory pooled: -0.01 per 100 [-0.10, +0.10]
+   switch - always memory numbers: +0.11 per 100 [-0.27, +0.58]
+   switch - always memory sequences: +0.02 per 100 [-0.07, +0.10]
+   switch - always memory maps: -0.09 per 100 [-0.17, -0.02]
+   switch - never memory pooled: +1.62 per 100 [+1.02, +2.20]
+   switch - random gate of the same size pooled: +0.19 per 100 [+0.09, +0.31]
+   memory wins 642 and loses 351 of 17828: perfect foresight would add 1.97 per 100 to always using it
+3. WHERE IS A SECOND TRY WITH MEMORY WORTH ITS PRICE? problems N failed, ranked by nearness
+   M2 - B2 pooled: +6.31 per 100 [+2.24, +10.47]
+   M2 - X2 pooled: +1.79 per 100 [-2.85, +6.24]
+   M2 - B2 numbers: +13.80 per 100 [+4.57, +26.17]
+   M2 - B2 sequences: -2.33 per 100 [-9.31, +4.84]
+   M2 - B2 maps: +9.69 per 100 [+5.21, +13.65]
+   M2: closes 379 of 6543; the nearest half of the problems holds 69% of them
+   X2: closes 348 of 6543; the nearest half of the problems holds 66% of them
+   B2: closes 158 of 6543; the nearest half of the problems holds 71% of them
+
+OUTCOME
+1. SEEN, BUT IT FORETELLS A SECOND ORDER WITHOUT MEMORY AS WELL
+2. NO SAVING SHOWN
+3. NOT SHOWN

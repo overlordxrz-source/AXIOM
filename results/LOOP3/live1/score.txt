@@ -1,0 +1,109 @@
+numbers: 3587 problems
+   N  closes 892 of 3587 (24.9%); without memory on the same problems 892; engine milliseconds, median 52, mean with a cap of 2 s 167
+   X  closes 924 of 3587 (25.8%); without memory on the same problems 892; engine milliseconds, median 54, mean with a cap of 2 s 170
+   L1 closes 926 of 3587 (25.8%); without memory on the same problems 892; engine milliseconds, median 48, mean with a cap of 2 s 147
+   L2 closes 975 of 3587 (27.2%); without memory on the same problems 892; engine milliseconds, median 48, mean with a cap of 2 s 144
+   P  closes 889 of 3587 (24.8%); without memory on the same problems 892; engine milliseconds, median 47, mean with a cap of 2 s 140
+   H  closes 460 of 1200 (38.3%); without memory on the same problems 312; engine milliseconds, median 44, mean with a cap of 2 s 107
+   T  closes 307 of 1200 (25.6%); without memory on the same problems 312; engine milliseconds, median 43, mean with a cap of 2 s 122
+   D  closes 275 of 1200 (22.9%); without memory on the same problems 312; engine milliseconds, median 43, mean with a cap of 2 s 127
+   B2 closes 48 of 1340 (3.6%); without memory on the same problems 0; engine milliseconds, median 49, mean with a cap of 2 s 139
+   X2 closes 81 of 1340 (6.0%); without memory on the same problems 0; engine milliseconds, median 57, mean with a cap of 2 s 155
+   M2 closes 115 of 1340 (8.6%); without memory on the same problems 0; engine milliseconds, median 56, mean with a cap of 2 s 179
+sequences: 6358 problems
+   N  closes 1734 of 6358 (27.3%); without memory on the same problems 1734; engine milliseconds, median 37, mean with a cap of 2 s 74
+   X  closes 1876 of 6358 (29.5%); without memory on the same problems 1734; engine milliseconds, median 40, mean with a cap of 2 s 80
+   L1 closes 1737 of 6358 (27.3%); without memory on the same problems 1734; engine milliseconds, median 36, mean with a cap of 2 s 70
+   L2 closes 1783 of 6358 (28.0%); without memory on the same problems 1734; engine milliseconds, median 36, mean with a cap of 2 s 71
+   P  closes 1646 of 6358 (25.9%); without memory on the same problems 1734; engine milliseconds, median 35, mean with a cap of 2 s 68
+   H  closes 499 of 1200 (41.6%); without memory on the same problems 321; engine milliseconds, median 34, mean with a cap of 2 s 65
+   T  closes 337 of 1200 (28.1%); without memory on the same problems 321; engine milliseconds, median 33, mean with a cap of 2 s 60
+   D  closes 285 of 1200 (23.8%); without memory on the same problems 321; engine milliseconds, median 34, mean with a cap of 2 s 61
+   B2 closes 70 of 2332 (3.0%); without memory on the same problems 0; engine milliseconds, median 34, mean with a cap of 2 s 73
+   X2 closes 155 of 2332 (6.6%); without memory on the same problems 0; engine milliseconds, median 42, mean with a cap of 2 s 95
+   M2 closes 122 of 2332 (5.2%); without memory on the same problems 0; engine milliseconds, median 35, mean with a cap of 2 s 79
+maps: 7883 problems
+   N  closes 2124 of 7883 (26.9%); without memory on the same problems 2124; engine milliseconds, median 41, mean with a cap of 2 s 54
+   X  closes 2199 of 7883 (27.9%); without memory on the same problems 2124; engine milliseconds, median 43, mean with a cap of 2 s 56
+   L1 closes 2186 of 7883 (27.7%); without memory on the same problems 2124; engine milliseconds, median 41, mean with a cap of 2 s 54
+   L2 closes 2283 of 7883 (29.0%); without memory on the same problems 2124; engine milliseconds, median 62, mean with a cap of 2 s 93
+   P  closes 2130 of 7883 (27.0%); without memory on the same problems 2124; engine milliseconds, median 62, mean with a cap of 2 s 98
+   H  closes 418 of 1200 (34.8%); without memory on the same problems 331; engine milliseconds, median 59, mean with a cap of 2 s 88
+   T  closes 318 of 1200 (26.5%); without memory on the same problems 331; engine milliseconds, median 56, mean with a cap of 2 s 83
+   D  closes 307 of 1200 (25.6%); without memory on the same problems 331; engine milliseconds, median 63, mean with a cap of 2 s 89
+   B2 closes 40 of 2871 (1.4%); without memory on the same problems 0; engine milliseconds, median 63, mean with a cap of 2 s 89
+   X2 closes 112 of 2871 (3.9%); without memory on the same problems 0; engine milliseconds, median 74, mean with a cap of 2 s 110
+   M2 closes 142 of 2871 (4.9%); without memory on the same problems 0; engine milliseconds, median 63, mean with a cap of 2 s 94
+   L2 - N pooled: +1.63 per 100 [+0.97, +2.22]; only L2 642, only N 351, n 17828
+   L2 - N numbers: +2.31 per 100 [+0.78, +4.31]; only L2 160, only N 77, n 3587
+   L2 - N sequences: +0.77 per 100 [-0.22, +1.74]; only L2 215, only N 166, n 6358
+   L2 - N maps: +2.02 per 100 [+1.05, +2.77]; only L2 267, only N 108, n 7883
+   L2 - X pooled: +0.24 per 100 [-0.86, +1.09]; only L2 619, only X 577, n 17828
+   L2 - X numbers: +1.42 per 100 [-0.29, +3.91]; only L2 161, only X 110, n 3587
+   L2 - X sequences: -1.46 per 100 [-3.44, +0.32]; only L2 192, only X 285, n 6358
+   L2 - X maps: +1.07 per 100 [+0.12, +1.75]; only L2 266, only X 182, n 7883
+   X - N pooled: +1.40 per 100 [+0.92, +2.04]; only X 374, only N 125, n 17828
+   X - N numbers: +0.89 per 100 [+0.03, +1.45]; only X 72, only N 40, n 3587
+   X - N sequences: +2.23 per 100 [+1.12, +3.52]; only X 194, only N 52, n 6358
+   X - N maps: +0.95 per 100 [+0.62, +1.39]; only X 108, only N 33, n 7883
+   L2 - P pooled: +2.11 per 100 [+1.75, +2.48]; only L2 515, only P 139, n 17828
+   L2 - P numbers: +2.40 per 100 [+1.38, +3.67]; only L2 130, only P 44, n 3587
+   L2 - P sequences: +2.15 per 100 [+1.58, +2.82]; only L2 189, only P 52, n 6358
+   L2 - P maps: +1.94 per 100 [+1.41, +2.35]; only L2 196, only P 43, n 7883
+   L2 - L1 pooled: +1.08 per 100 [+0.71, +1.42]; only L2 410, only L1 218, n 17828
+   L2 - L1 numbers: +1.37 per 100 [+0.60, +2.43]; only L2 99, only L1 50, n 3587
+   L2 - L1 sequences: +0.72 per 100 [+0.19, +1.28]; only L2 143, only L1 97, n 6358
+   L2 - L1 maps: +1.23 per 100 [+0.66, +1.65]; only L2 168, only L1 71, n 7883
+   L1 - N pooled: +0.56 per 100 [+0.10, +1.02]; only L1 469, only N 370, n 17828
+   L1 - N numbers: +0.95 per 100 [-0.20, +2.30]; only L1 117, only N 83, n 3587
+   L1 - N sequences: +0.05 per 100 [-0.69, +0.78]; only L1 172, only N 169, n 6358
+   L1 - N maps: +0.79 per 100 [+0.15, +1.45]; only L1 180, only N 118, n 7883
+   L2 - D pooled: +4.67 per 100 [+3.58, +5.83]; only L2 176, only D 8, n 3600
+   L2 - D numbers: +5.17 per 100 [+3.15, +7.95]; only L2 67, only D 5, n 1200
+   L2 - D sequences: +4.67 per 100 [+3.16, +6.12]; only L2 58, only D 2, n 1200
+   L2 - D maps: +4.17 per 100 [+2.13, +6.15]; only L2 51, only D 1, n 1200
+   D - N pooled: -2.69 per 100 [-3.51, -1.83]; only D 17, only N 114, n 3600
+   D - N numbers: -3.08 per 100 [-4.77, -1.10]; only D 8, only N 45, n 1200
+   D - N sequences: -3.00 per 100 [-4.16, -1.77]; only D 4, only N 40, n 1200
+   D - N maps: -2.00 per 100 [-2.94, -0.80]; only D 5, only N 29, n 1200
+   T - N pooled: -0.06 per 100 [-1.03, +1.12]; only T 98, only N 100, n 3600
+   T - N numbers: -0.42 per 100 [-1.95, +1.78]; only T 33, only N 38, n 1200
+   T - N sequences: +1.33 per 100 [-0.78, +3.77]; only T 49, only N 33, n 1200
+   T - N maps: -1.08 per 100 [-2.28, +0.26]; only T 16, only N 29, n 1200
+   H - N pooled: +11.47 per 100 [+8.67, +14.47]; only H 474, only N 61, n 3600
+   H - N numbers: +12.33 per 100 [+7.79, +16.40]; only H 163, only N 15, n 1200
+   H - N sequences: +14.83 per 100 [+11.36, +18.57]; only H 196, only N 18, n 1200
+   H - N maps: +7.25 per 100 [+1.10, +14.16]; only H 115, only N 28, n 1200
+SECOND TRY after N has failed (a reading, no verdict)
+   M2 - B2 pooled: +3.38 per 100 [+2.24, +4.51]; only M2 348, only B2 127, n 6543
+   M2 - B2 numbers: +5.00 per 100 [+2.01, +9.01]; only M2 98, only B2 31, n 1340
+   M2 - B2 sequences: +2.23 per 100 [+0.54, +3.78]; only M2 111, only B2 59, n 2332
+   M2 - B2 maps: +3.55 per 100 [+1.88, +4.97]; only M2 139, only B2 37, n 2871
+   M2 - X2 pooled: +0.47 per 100 [-0.80, +1.58]; only M2 277, only X2 246, n 6543
+   M2 - X2 numbers: +2.54 per 100 [-0.35, +5.89]; only M2 82, only X2 48, n 1340
+   M2 - X2 sequences: -1.42 per 100 [-3.77, +0.40]; only M2 77, only X2 110, n 2332
+   M2 - X2 maps: +1.04 per 100 [-0.19, +2.23]; only M2 118, only X2 88, n 2871
+   X2 - B2 pooled: +2.90 per 100 [+2.25, +3.67]; only X2 267, only B2 77, n 6543
+   X2 - B2 numbers: +2.46 per 100 [+1.25, +4.27]; only X2 56, only B2 23, n 1340
+   X2 - B2 sequences: +3.64 per 100 [+2.22, +5.26]; only X2 115, only B2 30, n 2332
+   X2 - B2 maps: +2.51 per 100 [+1.65, +3.30]; only X2 96, only B2 24, n 2871
+READINGS beside the verdicts, pooled
+   L2 - N without the largest file of each field: +1.57 per 100 [+0.79, +2.26]; only L2 536, only N 299, n 15117
+   L2 - X without the largest file of each field: +0.13 per 100 [-1.11, +1.15]; only L2 513, only X 493, n 15117
+   L2 - P without the largest file of each field: +2.10 per 100 [+1.69, +2.54]; only L2 420, only P 103, n 15117
+   L2 - D without the largest file of each field: +4.58 per 100 [+3.35, +5.92]; only L2 145, only D 5, n 3059
+   L2 - N without repeated last names: +1.50 per 100 [+0.68, +2.32]; only L2 363, only N 208, n 10329
+   L2 - X without repeated last names: -0.08 per 100 [-1.53, +1.09]; only L2 348, only X 356, n 10329
+   L2 - P without repeated last names: +2.02 per 100 [+1.57, +2.52]; only L2 298, only P 89, n 10329
+   L2 - D without repeated last names: +4.17 per 100 [+3.01, +5.43]; only L2 103, only D 7, n 2300
+   L2 - N without the solver's own theorems: +1.66 per 100 [+0.99, +2.25]; only L2 641, only N 349, n 17590
+   L2 - X without the solver's own theorems: +0.24 per 100 [-0.87, +1.11]; only L2 618, only X 575, n 17590
+   L2 - P without the solver's own theorems: +2.14 per 100 [+1.78, +2.51]; only L2 514, only P 138, n 17590
+   L2 - D without the solver's own theorems: +4.78 per 100 [+3.68, +5.97]; only L2 176, only D 8, n 3512
+   L2 - N strict leak filter: +1.12 per 100 [+0.46, +1.70]; only L2 521, only N 321, n 17828
+   L2 - X strict leak filter: +0.01 per 100 [-1.06, +0.80]; only L2 502, only X 500, n 17828
+   L2 - P strict leak filter: +1.73 per 100 [+1.38, +2.06]; only L2 429, only P 121, n 17828
+   L2 - D strict leak filter: +3.11 per 100 [+2.19, +4.13]; only L2 124, only D 12, n 3600
+
+OUTCOME by the table in LIVE1.md (first row that fits)
+NO MORE THAN A SECOND ORDER WITHOUT MEMORY WAS SHOWN
