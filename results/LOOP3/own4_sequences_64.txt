@@ -1,0 +1,27 @@
+sequences, bundle 64: 9963 theorems tried; closable without facts 528; with needed facts 4331; closed tries refused by the kernel 3, using something from the target or later 204
+scored 6358, of them closable 2194; facts used per proof, median 1
+none              closed 1202 (thirds 387 431 384); remembered at the end 0
+counts            closed 1106 (thirds 374 375 357); remembered at the end 2330
+links             closed 1144 (thirds 389 382 373); remembered at the end 2353
+dummy             closed 987 (thirds 317 337 333); remembered at the end 2137
+counts-all        closed 1440 (thirds 427 502 511); remembered at the end 3809
+links-all         closed 1536 (thirds 445 531 560); remembered at the end 3809
+first third       closed 1029 (thirds 389 329 311); remembered at the end 866
+first two thirds  closed 1094 (thirds 389 382 323); remembered at the end 1590
+latest            closed 1136 (thirds 389 382 365); remembered at the end 866
+closable per third 619 764 811; files 225, in the last third 110
+ALL SCORED PROBLEMS
+   counts minus none: -96 [-141, -53]
+   links minus counts: +38 [-2, +82]
+   links minus dummy: +157 [+97, +228]
+   counts-all minus none: +238 [+137, +352]
+   links-all minus counts-all: +96 [+41, +172]
+   links-all minus links: +392 [+252, +562]
+1. own links pay for their places: NO
+LAST THIRD ONLY
+   first third minus none: -73 [-147, -27]
+   first two thirds minus first third: +12 [+1, +26]
+   links minus first third: +62 [+22, +125]
+2. more experience helps on the same problems: YES
+   links minus latest: +8 [+0, +18]
+3. amount, not only nearness: NEARNESS CANNOT BE EXCLUDED
