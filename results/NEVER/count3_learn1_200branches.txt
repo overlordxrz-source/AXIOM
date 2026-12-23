@@ -1,0 +1,33 @@
+branches with machines 199 machines 93020 training 51071 [0s]
+stored automata 766 | held-out machines with need 4 to 7: 2599 | proved by none of them ("new"): {4: 3, 5: 19, 6: 58, 7: 45} in 28 branches [1s]
+best fixed order on the training machines (2, 1) {(0, 0): 45347, (0, 1): 35742, (1, 0): 40053, (1, 1): 30663, (2, 0): 37923, (2, 1): 29557} [13s]
+training machines 3585 choices logged 2594379 moves spent on training 120011289 [14s]
+--- new: 125 machines [16s]
+   fixed                                mean moves    248216 = 1.00 of fixed [1.00, 1.00]; typical ratio 1.00; inside the deciding level 1.00; not found in budget 0
+   random order                         mean moves    288553 = 1.16 of fixed [0.88, 1.30]; typical ratio 1.09; inside the deciding level 1.30; not found in budget 2
+   A place in the automaton             mean moves    264831 = 1.07 of fixed [0.97, 1.11]; typical ratio 1.03; inside the deciding level 1.12; not found in budget 0
+   B relation to what is there          mean moves    245065 = 0.99 of fixed [0.97, 1.01]; typical ratio 1.00; inside the deciding level 0.98; not found in budget 0
+   B from machines needing 4 or 5 only  mean moves    249667 = 1.01 of fixed [0.74, 1.13]; typical ratio 0.98; inside the deciding level 1.01; not found in budget 2
+   A shuffled                           mean moves    292398 = 1.18 of fixed [0.81, 1.34]; typical ratio 1.06; inside the deciding level 1.33; not found in budget 2
+   B shuffled                           mean moves    286000 = 1.15 of fixed [0.81, 1.31]; typical ratio 1.09; inside the deciding level 1.28; not found in budget 2
+   A reversed                           mean moves    318524 = 1.28 of fixed [0.89, 1.47]; typical ratio 1.17; inside the deciding level 1.52; not found in budget 2
+   B reversed                           mean moves    328280 = 1.32 of fixed [0.88, 1.53]; typical ratio 1.21; inside the deciding level 1.59; not found in budget 2
+   B from 10 machines                   mean moves    256821 = 1.03 of fixed [0.77, 1.16]; typical ratio 1.04; inside the deciding level 1.06; not found in budget 2
+   B from 100 machines                  mean moves    247050 = 1.00 of fixed [0.77, 1.10]; typical ratio 1.01; inside the deciding level 0.99; not found in budget 1
+   B from 1000 machines                 mean moves    245786 = 0.99 of fixed [0.97, 1.02]; typical ratio 1.00; inside the deciding level 0.98; not found in budget 0
+   told the right first choices (nothing wasted in the level): at least 0.46 of fixed
+--- known: 2000 machines [22s]
+   fixed                                mean moves     14010 = 1.00 of fixed [1.00, 1.00]; typical ratio 1.00; inside the deciding level 1.00; not found in budget 0
+   random order                         mean moves     16959 = 1.21 of fixed [1.09, 1.42]; typical ratio 1.16; inside the deciding level 1.35; not found in budget 0
+   A place in the automaton             mean moves     13569 = 0.97 of fixed [0.90, 1.01]; typical ratio 1.00; inside the deciding level 0.95; not found in budget 0
+   B relation to what is there          mean moves     13793 = 0.98 of fixed [0.97, 0.99]; typical ratio 0.99; inside the deciding level 0.97; not found in budget 0
+   B from machines needing 4 or 5 only  mean moves     14299 = 1.02 of fixed [0.99, 1.06]; typical ratio 0.99; inside the deciding level 1.03; not found in budget 0
+   A shuffled                           mean moves     16195 = 1.16 of fixed [1.08, 1.29]; typical ratio 1.16; inside the deciding level 1.26; not found in budget 0
+   B shuffled                           mean moves     16683 = 1.19 of fixed [1.08, 1.36]; typical ratio 1.22; inside the deciding level 1.31; not found in budget 0
+   A reversed                           mean moves     18983 = 1.35 of fixed [1.22, 1.57]; typical ratio 1.33; inside the deciding level 1.58; not found in budget 0
+   B reversed                           mean moves     18390 = 1.31 of fixed [1.16, 1.56]; typical ratio 1.34; inside the deciding level 1.51; not found in budget 0
+   B from 10 machines                   mean moves     15031 = 1.07 of fixed [1.03, 1.15]; typical ratio 1.04; inside the deciding level 1.12; not found in budget 0
+   B from 100 machines                  mean moves     14007 = 1.00 of fixed [0.96, 1.03]; typical ratio 1.03; inside the deciding level 1.00; not found in budget 0
+   B from 1000 machines                 mean moves     13821 = 0.99 of fixed [0.97, 1.00]; typical ratio 0.99; inside the deciding level 0.98; not found in budget 0
+   told the right first choices (nothing wasted in the level): at least 0.39 of fixed
+done [28s]
