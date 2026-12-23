@@ -88,4 +88,4 @@ By section 4 the step lists suffice. The programs use finitely many thresholds, 
 - It says nothing about *learning*. It is a fact about reading sorted lists under uncertainty.
 - The value of A°(n,K) for K ≥ 2 is open. The limit in section 7 is known only to about five digits.
 - Whether any of this is new is not checked. That randomisation and adaptivity can be traded against each other is a classical subject.
-- The manuscript and the shared note are unchanged until this has been reviewed.
+- ~~The manuscript and the shared note are unchanged until this has been reviewed.~~ Reviewed on 23 December; the shared note (third version) and the second manuscript draft quote it since then. The first draft is untouched.
