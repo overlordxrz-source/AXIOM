@@ -30,7 +30,14 @@ Matching with 64 readings, chance 50:
 
 From a random start the network matches surfaces almost without orienting them, and more steps do not change that. From X14's network it keeps the ability it came with. It did not gain any: .70 against .72. The review's short runs had seen it get worse (1,050 steps); after 16,000 it is back where it began.
 
-@LOSS@
+**Which start reaches the lower training loss?** Same 150 batches for all networks of a seed, no updates, means of six seeds:
+|network|answers|pairs|total|
+|---|---|---|---|
+|`spec`|0.479|2.575|**3.107**|
+|`cont`|0.476|2.541|**3.068**|
+|`warm`|0.492|2.266|**2.850**|
+
+`warm` stands below `cont` in all six seeds (by 0.07 to 0.34). The training from a random start therefore stopped at a loss that the same network can undercut on the same problems. The gain is all in matching pairs; answers are slightly worse.
 
 ## What it means
 1. **Part of gate 2's failure was optimisation.** The same network reaches better solutions on the same population when it starts elsewhere. Gate 2's "cannot learn it" was too strong as a statement about the network, as its corrected reading already said.
