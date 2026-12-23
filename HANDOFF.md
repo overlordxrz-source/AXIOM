@@ -9,14 +9,14 @@ Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engin
 |---|---|---|
 |LIVE2|**done, reviewed: dropped.** Do not rerun or rescore. The three fields are used up. Two first readings withdrawn|[text](experiments/loop3/LIVE2.md), [review](research/reviews/REVIEW_LIVE2_RESULT.md)|
 |Reconciliation the owner asked for|**given**, 23 December, evening|[file](research/assessments/2026-12-23_RECONCILIATION.md)|
-|Small machines that never stop|counts done, exploratory. Dropped as the test for capabilities 3 and 4|[notes, last section](research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md), `experiments/never/`, `results/NEVER/`|
+|Small machines that never stop|counts done, exploratory. Cannot test capability 4 (three or four kinds); capability 3 untested there, gate K0 decides|[notes, last section](research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md), `experiments/never/`, `results/NEVER/`|
 |Design for capabilities 3 and 4|argument written, nothing registered, no learner|[file](research/designs/CONSTRUCTING_KINDS.md)|
 |**Independent review of the two rows above**|**running** since ~18:35 GMT. If `research/reviews/REVIEW_NEVER_AND_KINDS.md` is missing or unfinished, start a fresh reviewer with the brief|[brief](research/reviews/PROMPT_NEVER_AND_KINDS.md)|
 |Forecasts|#28 yes, #30 no, #31 no, #32 yes, #33 no, #34 no. None of AXIOM's is open|`~/.agents/ledger/`|
 
 **Next, in this order:**
-1. Apply the review; correct on the record.
-2. Gate K1 of the design (laws of one operation: what is left after small tables and simple rewriting?), then K2, K3. Counts only. Laws are generated here, nothing is downloaded. Forecast first.
+1. Apply the review (it reads commit 3aa607a; corrections made after that are marked in the files); correct on the record.
+2. Prior art inside AXIOM for laws of one operation (magmas, operation tables, D001 to D003). Then gate K0 (small machines) and gate K1 of the design (laws of one operation: what is left after small tables and simple rewriting?), then K2, K3. Counts only. Laws are generated here, nothing is downloaded. Forecast first.
 3. Literature: raw notes in `research/literature/raw_2026-12-23/` are unchecked; the two readers stopped midway. Finish the question "does forming the next abstraction get cheaper?" before any claim of novelty.
 4. Still open from the directive: phase 4 (complementary failures as synthesis; early signals: seen, predictive, causal), evidence ledgers since 15 December.
 5. Paused: X13, X15. Closed: X9 to X16, X17 gate A. Before the Ding once, later. The owner decides about the second F010 manuscript draft.

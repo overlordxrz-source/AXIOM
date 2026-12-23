@@ -6,7 +6,7 @@
 |---|---|---|
 |1. Retrieve something that exists|yes. LIVE1: own proofs beat plain resemblance by 1.6 in 100. Small machines: stored descriptions prove 97 / 75 / 43% of other machines that need 5 / 6 / 7 classes|that memory beats a second good order without memory (+0.24 [−0.86, 1.09])|
 |2. Learn a better search order|on easy cases only (four-state machines: 91% of the possible saving)|on machines nothing stored solves: two learned orders cost 1.03 and 1.04 times the best fixed order|
-|3. Construct a description that was not available|without experience: D001/D002 found new coordinates, at 14 times the price of a direct check (D003)|that experience helps in constructing. **Never tested**|
+|3. Construct a description that was not available|without experience: D001/D002 found new coordinates, at 14 times the price of a direct check (D003)|that experience helps. X9 to X16 tested it for descriptions made *in one pass* by a trained network: help on practised kinds only, none or under a point on new ones. For a description *searched for* on the new problem it was **never tested**|
 |4. Get better at constructing|nothing|**never tested**|
 
 **LIVE2 is finished and [reviewed](../reviews/REVIEW_LIVE2_RESULT.md): dropped.** "1 in 100" was the size fixed beforehand as worth having, not an estimate. The estimate is +0.11 [−0.53, 0.74]. But memory and cosine solve *different* problems (157 and 150 by one only), and the two together solve more than the best two word orders together: +0.87 in 100 [0.38, 1.35], strict filter +0.58 [0.10, 1.00]. Found after the verdict; the fields are used up. It is ordinary diversification, not synthesis. My first wording ("memory gives nothing that comparing statements does not give") was wrong and is withdrawn.
@@ -69,3 +69,12 @@ My odds that the hypothesis wins in the world below: about 1 in 5 for capability
 |intelligence is the capacity to discover such transformations|a definition, not testable as it stands|
 |one principle lies behind all of it|too vague today; see the yardstick above|
 The original conjecture stays on file unchanged; none of these rows replaces it.
+
+## Added the same evening: both gates of section 3 are done, and the recommendation changes
+*Exploratory; under independent review. Details: [design](../designs/CONSTRUCTING_KINDS.md).*
+1. **Do kinds invented by people open the leftovers? Yes.** Windows on both sides of the head: 200 of 342. Repeated blocks: 110 of the other 142.
+2. **Does experience say more than the machine's own run? Not shown,** and only asked for the choice *within* a supplied kind: .94 [.80, 1.10] of the cost of the own run. That is capability 2.
+3. **What changes:** this world has three or four kinds, so it can never test capability 4. Capability 3 stays untested there; one more cheap gate (K0) decides whether it is worth building for. The test in section 3 is not to be built as written.
+4. **Next:** a world with at least 30 independent kinds. First to be counted: laws of one operation.
+5. **"No description with up to 7 classes exists"** holds for that size and form only; larger ones should exist.
+

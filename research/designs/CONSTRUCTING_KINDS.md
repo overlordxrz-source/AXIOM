@@ -1,7 +1,14 @@
 # What it takes to test capabilities 3 and 4 (23 December 2026, evening)
 *Status: a design argument with exploratory counts behind it. Not reviewed, nothing registered, no learner built. Follows the [reconciliation](../assessments/2026-12-23_RECONCILIATION.md).*
 
-**Answer first. The small machines cannot test capability 4 and are dropped as the main test for 3. They showed what is needed: a world with many independent *kinds* of description, not only many problems.**
+**Answer first. The small machines cannot test capability 4: they have only three or four *kinds* of description, and capability 4 needs many. Capability 3 is *untested* there, not refuted.** ~~They are dropped as the main test for 3.~~
+
+> **Corrected the same evening, before the review came back (the review reads commit 3aa607a).**
+> 1. *"Dropped for 3" did not follow.* Gate 2 tested the order of 48 settings inside a kind I supplied. That is capability 2. Its result, .94 [.80, 1.10], means "not shown", and there is much room left (told the right setting: 1,915 moves; own run: 10,981). This world also holds the only positive control for a missing kind so far.
+> 2. *"Outside the starting language" needs a size.* The search shows that no automaton with **up to 7 classes** exists, in the form used here. Windows and repeated blocks are, by the paper, special types of regular language, so larger automata should exist for the same machines (not checked). Here a kind is therefore a *short way to write large automata*. Read (c) below as "outside the starting language up to a stated size".
+> 3. *The medians of gate 2 point the other way:* experience alone 2,052, own run 4,214, of which 2,000 is the fee for running the machine. The means are ruled by few dear machines.
+> 4. *Experience was not charged.* Trying everything on everything cost about 143 million moves. Perfect knowledge could save at most about 2.2 million on these 247 machines. Gathered this way it could not have paid back.
+> 5. **A cheap gate that could justify dropping it for 3 (K0):** does a general compressor without memory, run on the machine's own tape, come up with "repeated block" by itself? If so, the problem gives the kind away and little is left for experience.
 
 ## 1. What the last gates showed (exploratory)
 |step on the 342 leftover machines|result|
@@ -27,7 +34,7 @@ Both kinds are published and use no memory ([Busy Beaver paper](https://arxiv.or
 - **Each level has far fewer units than the one below.** That is why capability 4 is so hard to test: to show that the cost of finding a kind halves with experience takes roughly 20 to 31 independent kinds (80% power; assuming the cost of single kinds scatters by a factor of 3 to 4, which nobody has measured). A world with three kinds can never show it, however many machines it has.
 
 ## 3. Sharper definitions
-- **Capability 3:** the system solves a problem through a description that is (a) not stored, (b) not reached by the best method without memory at the same total budget, (c) outside the starting language, shown by exhaustion, and (d) made by a kind the system formed itself.
+- **Capability 3:** the system solves a problem through a description that is (a) not stored, (b) not reached by the best method without memory at the same total budget, (c) outside the starting language up to a stated size, shown by exhaustion, and (d) made by a kind the system formed itself.
 - **Capability 4:** with everything on levels 1 to 3 wiped and only level 4 kept, the next kind costs less to find than for a fresh start, and less again after more experience.
 - **Still supplied in any test:** some language in which kinds can be written. "Invents from nothing" is not testable; "forms a kind that was in no list it was given" is.
 
@@ -41,6 +48,7 @@ Both kinds are published and use no memory ([Busy Beaver paper](https://arxiv.or
 **Gates, all without a learner, in this order**
 |gate|question|stop if|
 |---|---|---|
+|K0 (small machines, for capability 3 only)|does a general compressor on the machine's own tape give the kind away?|it opens at least half of what repeated blocks open (55 of 110)|
 |K1|what is left after small tables and simple rewriting, and how many laws does it touch?|fewer than 200 laws|
 |K2|how many different kinds are needed for the remainder?|fewer than 30|
 |K3|does the law itself tell which kind it needs, without experience?|it closes 60% of the gap between blind order and being told|
