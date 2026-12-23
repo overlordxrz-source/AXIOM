@@ -1,0 +1,17 @@
+# Loop 3, gate R: does *reduction* help? (rule written 23 December, ~01:35 GMT, before any number)
+**Idea.** Not "which old fact was used" but "which map carries this problem into a field where it is already easy". In the library such maps are visible without names: a symbol φ is
+- **faithful** if a known fact says φ(a) = φ(b) → a = b (or the same with "if and only if");
+- **structure-preserving** for an operation if a known fact says φ(op(…)) = something about φ of the parts (a *carrying law*), or restates a relation through φ.
+Example found by the pattern, not by name: turning a bit vector into a number. This definition of "structure-preserving" is supplied by me; the maps and laws are found in the facts known *before* the problem.
+**Development field numbers only** (integers, bit vectors, bounded numbers; old field: natural numbers). Problems: X18's scored problems that have at least one faithful map for one of their rare symbols and at least one carrying law for an operation they contain. No human proof is used as memory by any arm. Real engine, real tries, equal number of tries (2) and facts (64) in every arm.
+|arm|a try|
+|---|---|
+|**A, direct**|the 64 facts that resemble the problem most; second try: the next 64|
+|**R, reduction**|apply the faithful map, rewrite with up to 24 carrying laws, then finish with facts that resemble the *translated* problem; second try: the second map|
+|**F, flat**|the same facts as R, but no reduction step: facts only|
+|**W, wrong laws**|as R, but the carrying laws are those for operations that do *not* occur in the problem|
+Every try ends with the same three finishers as before.
+**Rule.** Reduction has room if R closes at least 1.25 times as many problems as A, and more than W, both with intervals (files resampled) above 1 and 0. "The step matters, not only the facts" if R also beats F. Also reported: closed by R and not by A, which is what running it beside would add.
+**Procedure.** 40 problems to debug (seed 0), never scored; then 240 others (seed 1), once.
+**Forecast.** Applicable to at least 40% of number problems: .5. R/A at least 1.25: .4. R beats W: .8. R beats F: .5. R adds at least 5 points to A: .55.
+**What a pass would mean.** Moving problems between fields by structure-preserving maps saves real tries here, with maps found by a supplied pattern. It would not show that a learner discovers the idea of such maps, nor progressive gains.
