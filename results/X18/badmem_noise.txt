@@ -1,0 +1,4 @@
+noise: 17132 problems; bad links cost the best track record +0.114 doublings (+8.2%); L alone: clean 648.0, bad 912.6 tries (typical)
+real signals: gain -0.009 [-0.016, -0.003] = -8% of the cost; on problems with mostly bad neighbours -0.009 (n=6511), others -0.010; share given to L: bad 0.108, others 0.250 (track record 0.105, 0.240)
+signals exchanged in family: gain -0.013 [-0.021, -0.008] = -12% of the cost; on problems with mostly bad neighbours -0.009 (n=6511), others -0.016; share given to L: bad 0.099, others 0.234 (track record 0.105, 0.240)
+for comparison, gain of the recogniser with clean memory: -0.031; so +0.022 is specific to the bad memory
