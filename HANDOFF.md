@@ -17,7 +17,8 @@ Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engin
 
 **Next, in this order:**
 1. Apply that review, on the record.
-2. **Count stairs in a natural collection, no learner.** Prior art first (here: X17 gate A, X8 copy check, `near8.py`; in print: library learning, curricula). Fix collection, language of lengths, order, shuffled control and the stop rule (largest step over 40 bits for more than half of the kinds, or shuffled just as good) *before* looking. Forecast first. A download needs the owner's yes.
+2. With the review, also correct in the ceiling note: (a) "cheap only by stairs" is too strong, asking the problem is a second cheap road (K0: hundreds of bits in 13,500 moves); (b) strike "worth about one sentence, as the ceiling allows" (the prompt test of Surina and others was in the original fields, nothing was carried over); (c) section 7's count and its 40-bit rule are withdrawn; (d) cite X17 gate A (typical bill rose along the sequence).
+   Then **count stairs by the [draft](research/designs/STAIRS_COUNT.md)**: Lean core on this Mac, no download, no learner; made-up positive and empty control first; definitions and forecasts in the ledger before the first real number.
 3. Only if stairs exist: smallest learner, with the arms of section 7 of the ceiling note. A made-up world is the positive control, never the evidence.
 4. Still open from the directive: phase 4 (complementary failures as synthesis; early signals: seen, predictive, causal), evidence ledgers since 15 December. The raw notes in `research/literature/raw_2026-12-23/` are unchecked except Hyperagents and Surina and others, which were read in the source for the ceiling note.
 5. Paused: X13, X15. Closed: X9 to X16, X17 gate A. Before the Ding once, later. The owner decides about the second F010 manuscript draft.
