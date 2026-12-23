@@ -1,0 +1,16 @@
+maps, bundle 64: 17770 theorems tried; closable without facts 299; with needed facts 10149; closed tries refused by the kernel 4, using something from the target or later 41
+scored 7883, of them closable 3163; facts used per proof, median 2
+adaptive       closed 646 (thirds 342 167 137); remembered at the end 2666
+none (S)       closed 471 (thirds 240 170 61); remembered at the end 2513
+S:C 3:1        closed 633 (thirds 351 166 116); remembered at the end 2509
+S:L 3:1        closed 681 (thirds 356 168 157); remembered at the end 2634
+S:C:L 2:1:1    closed 587 (thirds 337 166 84); remembered at the end 2097
+S:C 1:1        closed 527 (thirds 307 162 58); remembered at the end 1899
+S:L 1:1        closed 584 (thirds 333 167 84); remembered at the end 2135
+S:C:L 1:1:1    closed 490 (thirds 282 147 61); remembered at the end 1694
+best fixed mixture in hindsight: S:L 3:1
+   adaptive minus S: +175 [+41, +345]
+   adaptive minus S:L 3:1: -35 [-60, -14]
+   adaptive minus S: +76 [+13, +157]
+chosen as best: S 36%, S:C 3:1 30%, S:L 3:1 31%, S:C:L 2:1:1 0%, S:C 1:1 2%, S:L 1:1 0%, S:C:L 1:1:1 0%
+share of places given to memory (C and L), mean over problems: 16%
