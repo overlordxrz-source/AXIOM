@@ -23,3 +23,4 @@ Every try ends with the same three finishers as before.
 4. Facts that a finisher cannot take at all (218 of 3,858 for grind) are left out for that finisher, in every arm.
 5. The check for outdated names is switched off (it crashed and was slow).
 Applicable: 1,876 of 4,205 number problems, 45% (forecast "at least 40%", .5: hit).
+**Debugging result (never scored):** 40 problems, direct 23, reduction 27, flat 28, wrong laws 25. Rule, arms and forecasts are left as they are. The finisher `grind` brings built-in procedures for linear arithmetic and rings; this is supplied knowledge, the same in every arm.
