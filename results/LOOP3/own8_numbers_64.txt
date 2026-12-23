@@ -1,0 +1,25 @@
+numbers, bundle 64: 8489 theorems tried; closable without facts 2030; with needed facts 4694; closed tries refused by the kernel 15, using something from the target or later 1937
+scored 3587, of them closable 1166; facts used per proof, median 2
+adaptive          closed 724 (thirds 231 215 278); remembered at the end 1801
+random 1          closed 740 (thirds 258 210 272); remembered at the end 1802
+random 2          closed 706 (thirds 249 203 254); remembered at the end 1767
+none              closed 638 (thirds 213 169 256); remembered at the end 0
+links             closed 744 (thirds 260 208 276); remembered at the end 1838
+latest            closed 751 (thirds 260 212 279); remembered at the end 1837
+teacher all       closed 837 (thirds 278 224 335); remembered at the end 2887
+teacher first third closed 696 (thirds 278 196 222); remembered at the end 585
+teacher latest    closed 843 (thirds 278 225 340); remembered at the end 2887
+remembered after the first third: learner 456, teacher 585
+CONTROL 1, all scored problems
+   random 1 minus none: +102 [+52, +169]
+   adaptive minus random 1: -16 [-59, +21]
+   random 2 minus none: +68 [+22, +132]
+   adaptive minus random 2: +18 [-15, +52]
+   adaptive minus random mean: +1 [-34, +34]
+   adaptive minus links: -20 [-54, +12]
+CONTROL 2, last third only
+   teacher all minus none: +79 [+16, +158]
+   teacher first third minus none: -34 [-91, -2]
+   teacher all minus teacher first third: +113 [+20, +242]
+   teacher all minus teacher latest: -5 [-18, +5]
+   links minus latest: -3 [-16, +8]
