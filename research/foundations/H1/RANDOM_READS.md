@@ -70,7 +70,7 @@ Outputs: [their checker](../../../results/F010_RANDOM/their_checker.txt), [my at
 |5|.687|.714|
 |8|.669|.698|
 
-These are linear programs that are exact by section 4 up to the grid of thresholds. **Conjecture:** for one read and many prices the value in model I tends to 1/24, which is 2/3 of A\* (at n = 13: 0.0416613 against 0.0416667).
+These are linear programs that are exact by section 4 up to the grid of thresholds. ~~**Conjecture:** for one read and many prices the value in model I tends to 1/24, which is 2/3 of A\* (at n = 13: 0.0416613 against 0.0416667).~~ **WITHDRAWN 23 December: false.** The independent reviewer found that my nine thresholds skip the ones the adversary needs (0.467 and 0.4925). My own check in exact fractions: the adversary guarantees 0.0416762 at n = 14 and 0.0416789 at n = 20, both above 1/24 = 0.0416667 ([output](../../../results/F010_RANDOM/r5.txt)). The limit is about 0.04168; no closed form is known to me. *Values in this section are lower bounds, because a grid of thresholds restricts the adversary.*
 **Random sets drawn in advance beat the best reader that adapts but does not randomise**, in all six cases with 2 ≤ K < n ≤ 5: .86 to .93 of A\* in model I, .92 to .99 in model II.
 **Adaptive random readers** can do much better still, perhaps: with prices restricted to a grid the program gives at least .47 of A\* for (3,2) and .44 for (4,2). These are lower bounds for the value; the truth lies between them and .93 or .91.
 [Numbers](../../../results/F010_RANDOM/).
