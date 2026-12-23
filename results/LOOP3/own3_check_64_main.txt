@@ -1,0 +1,15 @@
+bundle 64, main: 4205 scored problems (closed with needed facts 1946, with none 1038), 4284 further theorems feed the memories (closable 3389)
+S                closed 1438; without free closures 400 (thirds 127 119 154); remembered 2235
+S+C own          closed 1521; without free closures 483 (thirds 162 189 132); remembered 2276
+S+C+L own        closed 1584; without free closures 546 (thirds 192 188 166); remembered 2398
+S+C+dummy own    closed 1441; without free closures 403 (thirds 154 162 87); remembered 2059
+S+C human        closed 1666; without free closures 628 (thirds 204 202 222); remembered 18600
+S+C+L human      closed 1739; without free closures 701 (thirds 224 217 260); remembered 18600
+S+C+dummy human  closed 1581; without free closures 543 (thirds 192 174 177); remembered 18600
+   S+C own minus S: +83 [-5, +219]
+   S+C+L own minus S+C own: +63 [+13, +117]
+   S+C+L own minus S+C+dummy own: +143 [+66, +243]
+   S+C human minus S: +228 [+117, +365]
+   S+C+L human minus S+C human: +73 [+35, +118]
+   S+C+L human minus S+C+dummy human: +158 [+72, +263]
+   S+C+L human minus S+C+L own: +155 [+59, +273]

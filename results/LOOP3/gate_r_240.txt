@@ -1,0 +1,58 @@
+closed tries looked into: 1160; not closed again or refused by the kernel: 4; with a constant from the target or later: 179
+   most frequent late constants: Int.not_le_eq 42, Fin.instLawfulOrderLT 12, Char.instLawfulOrderLT 11, Nat.instLawfulOrderOrd 8, USize.toBitVec_toUInt32 8, instLawfulCommIdentityUSizeHMulOfNat 8, Char.leTotal 8, instLawfulCommIdentityUSizeHOrOfNat 8
+
+== registered reading, all finishers: 240 problems from 29 files
+direct                       closed 156 (65.0%); tries by finisher {'grind': 182, 'elim': 67, 'simp': 11}; 2.9 s per problem
+reduction                    closed 134 (55.8%); tries by finisher {'grind': 180, 'elim': 74, 'simp': 20}; 3.0 s per problem
+flat (same facts, no step)   closed 151 (62.9%); tries by finisher {'grind': 232, 'simp': 16, 'elim': 76}; 3.4 s per problem
+wrong laws                   closed 145 (60.4%); tries by finisher {'grind': 211, 'elim': 76, 'simp': 15}; 3.1 s per problem
+reduction / direct = 0.86 [0.77, 0.99]
+   R minus W: -11 [-27, +1]
+   R minus F: -17 [-41, -1]
+   R minus A: -22 [-53, -1]
+   F minus A: -5 [-14, +2]
+   W minus A: -11 [-27, +0]
+   R not A 7; A not R 29; F not A 6; R and neither A nor F 1; any arm 163
+   RULE: FAIL
+
+== second reading, without grind: 240 problems from 29 files
+direct                       closed 52 (21.7%); tries by finisher {'elim': 67, 'simp': 11}; 2.9 s per problem
+reduction                    closed 61 (25.4%); tries by finisher {'elim': 74, 'simp': 20}; 3.0 s per problem
+flat (same facts, no step)   closed 58 (24.2%); tries by finisher {'simp': 16, 'elim': 76}; 3.4 s per problem
+wrong laws                   closed 61 (25.4%); tries by finisher {'elim': 76, 'simp': 15}; 3.1 s per problem
+reduction / direct = 1.17 [0.92, 1.38]
+   R minus W: +0 [-4, +4]
+   R minus F: +3 [-3, +10]
+   R minus A: +9 [-3, +25]
+   F minus A: +6 [-6, +22]
+   W minus A: +9 [-1, +24]
+   R not A 16; A not R 7; F not A 12; R and neither A nor F 4; any arm 68
+   RULE: FAIL
+
+== registered reading, all finishers, after the leak filter: 240 problems from 29 files
+direct                       closed 134 (55.8%); tries by finisher {'grind': 158, 'elim': 46, 'simp': 10}; 2.9 s per problem
+reduction                    closed 116 (48.3%); tries by finisher {'grind': 159, 'elim': 54, 'simp': 19}; 3.0 s per problem
+flat (same facts, no step)   closed 132 (55.0%); tries by finisher {'grind': 207, 'elim': 55, 'simp': 15}; 3.4 s per problem
+wrong laws                   closed 125 (52.1%); tries by finisher {'grind': 185, 'elim': 55, 'simp': 14}; 3.1 s per problem
+reduction / direct = 0.87 [0.76, 1.02]
+   R minus W: -9 [-26, +4]
+   R minus F: -16 [-40, +0]
+   R minus A: -18 [-47, +2]
+   F minus A: -2 [-10, +5]
+   W minus A: -9 [-23, +1]
+   R not A 11; A not R 29; F not A 9; R and neither A nor F 3; any arm 146
+   RULE: FAIL
+
+== second reading, without grind, after the leak filter: 240 problems from 29 files
+direct                       closed 40 (16.7%); tries by finisher {'elim': 46, 'simp': 10}; 2.9 s per problem
+reduction                    closed 49 (20.4%); tries by finisher {'elim': 54, 'simp': 19}; 3.0 s per problem
+flat (same facts, no step)   closed 46 (19.2%); tries by finisher {'elim': 55, 'simp': 15}; 3.4 s per problem
+wrong laws                   closed 49 (20.4%); tries by finisher {'elim': 55, 'simp': 14}; 3.1 s per problem
+reduction / direct = 1.23 [0.89, 1.58]
+   R minus W: +0 [-4, +4]
+   R minus F: +3 [-3, +10]
+   R minus A: +9 [-3, +25]
+   F minus A: +6 [-6, +22]
+   W minus A: +9 [-1, +24]
+   R not A 16; A not R 7; F not A 12; R and neither A nor F 4; any arm 56
+   RULE: FAIL
