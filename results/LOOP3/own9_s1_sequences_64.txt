@@ -1,0 +1,19 @@
+sequences, bundle 64: 8354 theorems tried; closable without facts 528; with needed facts 3555; closed tries refused by the kernel 3, using something from the target or later 204
+scored 6358, of them closable 2194; facts used per proof, median 1
+none              closed 1265 (thirds 446 413 406); remembered at the end 0
+links             closed 1311 (thirds 477 435 399); remembered at the end 2184
+latest            closed 1312 (thirds 477 433 402); remembered at the end 2184
+teacher all       closed 1603 (thirds 519 553 531); remembered at the end 3136
+teacher first third closed 1346 (thirds 519 438 389); remembered at the end 1162
+teacher latest    closed 1592 (thirds 519 543 530); remembered at the end 3136
+remembered after the first third: learner 971, teacher 1162
+   links minus none: +46 [+3, +96]
+lead of links over none per third, as a share of the closable problems: 4.8% (+31 of 644), 2.8% (+22 of 778), -0.9% (-7 of 772)
+teacher the same: 11.3%, 18.0%, 16.2%
+LAST third only
+   teacher all minus none: +125 [+57, +209]
+   teacher first third minus none: -17 [-36, +1]
+   teacher all minus teacher first third: +142 [+70, +230]
+   teacher all minus teacher latest: +1 [-6, +9]
+   links minus latest: -3 [-11, +4]
+   links minus none: -7 [-26, +11]

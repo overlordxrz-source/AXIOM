@@ -1,0 +1,19 @@
+maps, bundle 64: 9407 theorems tried; closable without facts 299; with needed facts 4354; closed tries refused by the kernel 4, using something from the target or later 41
+scored 7883, of them closable 3163; facts used per proof, median 2
+none              closed 525 (thirds 349 113 63); remembered at the end 0
+links             closed 620 (thirds 389 162 69); remembered at the end 1080
+latest            closed 615 (thirds 389 159 67); remembered at the end 1075
+teacher all       closed 1169 (thirds 591 384 194); remembered at the end 4248
+teacher first third closed 1006 (thirds 591 291 124); remembered at the end 1210
+teacher latest    closed 1165 (thirds 591 380 194); remembered at the end 4248
+remembered after the first third: learner 599, teacher 1210
+   links minus none: +95 [+19, +199]
+lead of links over none per third, as a share of the closable problems: 4.2% (+40 of 956), 4.5% (+49 of 1096), 0.5% (+6 of 1111)
+teacher the same: 25.3%, 24.7%, 11.8%
+LAST third only
+   teacher all minus none: +131 [+51, +243]
+   teacher first third minus none: +61 [+3, +144]
+   teacher all minus teacher first third: +70 [+34, +115]
+   teacher all minus teacher latest: +0 [-8, +7]
+   links minus latest: +2 [-2, +8]
+   links minus none: +6 [-6, +27]
