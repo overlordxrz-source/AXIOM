@@ -17,3 +17,11 @@ OWN4: a learner's own memory was no better than none, while a memory of *all* pr
 ## Added after reading the first run (02:32 GMT), before the next
 The arm "effort" practised with 256 places and was scored on 64, against "none" with 64 throughout. That is not an equal budget. **Fair rival:** everybody gets 256 (and 128) places on every problem, for remembering and for the score.
 Forecasts: own links beat none at 256 in both fields .5, at 128 in both .3. If they do not at 256, "effort" only shows that practice paid for by somebody else is useful.
+
+# OWN6: can the learner find out by itself how much of its memory to use?
+*23 December, ~02:35 GMT, written before the run. Exploratory: the same problems a third time.*
+Read so far: with fixed equal shares, own memory hurts at small budgets and helps at large ones, and which it is differs by field. Trying both ways on each problem does notice it, but costs twice as much.
+**Idea.** When a proof has been found, the learner can *calculate*, without another try, which other mixtures of its orders would have contained the facts it used. So one paid try informs about all mixtures.
+**Rule.** Seven mixtures of the places: S; S:C 3:1; S:L 3:1; S:C:L 2:1:1; S:C 1:1; S:L 1:1; S:C:L 1:1:1. On one problem in ten a mixture drawn at random is used, otherwise the one with the most (estimated) closures over the last 500 problems; start with S alone. A found proof counts for every mixture that would have contained it, weighted by one over the chance that it was found at all under the rule. Nothing else is known to the learner. Same places as "none" on every problem, random tries included.
+**Arms:** none; the adaptive rule; each fixed mixture with its own memory, to see what the best fixed choice in hindsight would give. Bundles 64, 128, 256.
+**Forecasts.** Adaptive at least as good as none (within 1%) in all six cases .5 · above none with its interval: maps at all three sizes .4, sequences at any size .25 · within 5% of the best fixed mixture in all six cases .5 · it uses less memory in sequences than in maps, at every size .8
