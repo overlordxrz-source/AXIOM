@@ -1,0 +1,25 @@
+Fixed threshold      t*, p*, V = 0.43532079614088 0.81142329937236 0.02535697810539
+Read-aware threshold u,v,p*,V = 0.94696532812840 0.32133575481521 0.81281478665660 0.02680310905888
+231 lists, 101 thresholds. Rational worst with scaling = 169/6250 unscaled counterexample = 2299647/61000000
+Interior check, read-aware = False worst loss 0.02535697810538621
+Interior check, read-aware = True worst loss 0.0268031090588834
+Rational policy worst-case upper bound = 169/6250
+LP read-aware = False uniform grid 0.025356485740570377 augmented grid 0.025356978105386202 p 0.8114232993723585
+LP read-aware = True uniform grid 0.026785714285714288 augmented grid 0.026803109058883393 p 0.8245107395335836
+n k   fixed slot   mixed slot (deterministic reads in both columns)
+2 1 1/16 1/32
+3 1 3/40 3/64
+3 2 1/40 1/80
+4 1 7/88 7/128
+4 2 3/104 3/176
+4 3 1/80 1/160
+5 1 15/184 15/256
+5 2 7/232 7/368
+5 3 3/208 3/352
+5 4 1/168 1/336
+6 1 31/376 31/512
+6 2 15/488 15/752
+6 3 7/464 7/736
+6 4 3/440 3/752
+6 5 1/336 1/672
+OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 nice -n 19  f010_random_check.py  1.25s user 0.08s system 101% cpu 1.311 total

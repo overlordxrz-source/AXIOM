@@ -38,3 +38,47 @@ Now the threshold may follow the read. For the pair (0,0), (0,1) after reading p
 
 **Forecasts, before computing:** A°(n,1)/A\*(n,1) falls with n, from 0.811 to a limit between 0.6 and 0.75 (.6). For (3,2) random sets chosen in advance beat the best adaptive reader without random reads, 1/80 (.6). For all K < n ≤ 6 they do (.4). ChatGPT's two values are right (.95, both agree with mine to the printed digits); its proof for model I has no gap (.85), for model II (.7; the interior prices are where I would expect one).
 Check of sections 2 and 3 by a linear program with interior prices and all slots: [r1.txt](../../../results/F010_RANDOM/r1.txt).
+
+---
+*Everything above is as stamped (receipts `research/stamps/RANDOM_READS_blind`). Below: written after opening the package.*
+
+## 5. ChatGPT's derivation: verdict
+Package: [`research/external/f010_two_prices_2026-12-22/`](../../external/f010_two_prices_2026-12-22/). I read and attacked it before running its checker. **I found no error.**
+- **Timing.** Its two models are my models I and II, stated correctly. It also says correctly that an adversary who may choose the *list* after learning which price is read brings the value back to 1/32.
+- **Three lists, both extensions to interior prices, optimality in both models:** correct. The rescaling is the same idea as mine; its proof by interpolation is simpler than my convexity argument, mine covers more prices. It had caught the unscaled rule as its own mistake; my random lists confirm that the unscaled rule fails (0.0387).
+- **Exact values.** Model I is a root of 63280x³ − 4624x² + 116x − 1, model II of 8192x⁴ − 9216x³ + 640x² − 48x + 1 (mine, by elimination).
+- **The simple certificate** 169/6250 = 0.02704 with the reader 4/5, 1/5: correct in both models, and the easiest thing to quote.
+- **Its section 4**, a separate proof of the deterministic values with a reader in two rounds: correct, 812 of 812 cases exactly. It says the widths "sum to 1"; for odd K they sum to 1 − a₁, which only helps. The two-round reader is **not new here**: it is the "two-batch reader" [reviewed on 19 December](../../reviews/REVIEW_PROP1_TWOBATCH.md). ChatGPT could not know that.
+- **Credit.** The number 0.02536 was found first by our reviewer on 22 December, numerically. The first proof of both values, and the second timing model, are ChatGPT's. My sections 2 and 3 are a blind repetition with the numbers known.
+Outputs: [their checker](../../../results/F010_RANDOM/their_checker.txt), [my attack](../../../results/F010_RANDOM/r2.txt).
+
+## 6. Random reads always help
+**Theorem (strict gain).** For all 1 ≤ K < n and F010's weights, A°(n,K) < A\*(n,K), in models I and II.
+*Proof.* Let R be the best reader without random reads: for K = 1 it reads position 1; for odd K ≥ 3 it reads position 1 and goes on with K−1 reads on the rest; for even K it reads position 2, sees v, and reads position 1 only if v ≥ c. It is enough to find a reader R′ whose cost is at most A\* − η, for some η > 0, on every list where R costs more than A\* − δ. Then R with probability 1−ε and R′ with probability ε has regret below A\* for small ε, since R′ costs at most 1 elsewhere.
+- *Even K.* R costs vU\*(1) or something strictly smaller than A\* if v < c, and at most (1−v)y if v ≥ c, with cU\*(1) = (1−c)y = A\*. (The middle term is strictly smaller because 1/A\* < 2^{K+1}/U\*(n−K).) So R is near its worst only when v is near c. R′ does not look at position 2, **assumes** a₂ = c, reads position 1, and spends its other K−1 reads on positions 3,…,n as the best reader for n−2 prices would. On the lists in question the assumption is nearly true and costs next to nothing, and the rest costs at most about (1−c)·H(n−2,K−1)/4 < (1−c)·H(n−2,K−2)/4 = A\*.
+- *Odd K ≥ 3.* Read position 1 and use the even case for the rest.
+- *K = 1.* R is near its worst only when a₁ is near 0 and the other prices are nearly all 0 or nearly all 1. R′ reads position 2 and assumes a₁ = 0 and all later prices equal to a₂. ∎
+
+*My first version was wrong for K = 1:* it had R′ read position 2 without assuming anything about position 1. The check showed the regret rising by 2%. Kept as control. Check with 2% of R′: 0.980 to 0.989 of A\* in [all eight cases](../../../results/F010_RANDOM/r4.txt).
+**The lesson is general:** a second reader helps because it *assumes* what the first reader's worst case would look like, and saves the read.
+
+## 7. How much? (numeric)
+|one read, n prices|model I / A\*|model II / A\*|
+|---|---|---|
+|2|.811|.858|
+|3|.742|.774|
+|5|.687|.714|
+|8|.669|.698|
+
+These are linear programs that are exact by section 4 up to the grid of thresholds. **Conjecture:** for one read and many prices the value in model I tends to 1/24, which is 2/3 of A\* (at n = 13: 0.0416613 against 0.0416667).
+**Random sets drawn in advance beat the best reader that adapts but does not randomise**, in all six cases with 2 ≤ K < n ≤ 5: .86 to .93 of A\* in model I, .92 to .99 in model II.
+**Adaptive random readers** can do much better still, perhaps: with prices restricted to a grid the program gives at least .47 of A\* for (3,2) and .44 for (4,2). These are lower bounds for the value; the truth lies between them and .93 or .91.
+[Numbers](../../../results/F010_RANDOM/).
+
+**Forecasts scored.** Ratio falls with n to a limit between .6 and .75: hit. Random sets beat 1/80 at (3,2): hit. For all K < n ≤ 6 (.4): holds up to n = 5, n = 6 not computed. ChatGPT's values and both proofs: hit.
+
+## 8. What this is not
+- It says nothing about *learning*. It is a fact about reading sorted lists under uncertainty.
+- The value of A°(n,K) for K ≥ 2 is open, and so is the limit in section 7.
+- Whether any of this is new is not checked. That randomisation and adaptivity can be traded against each other is a classical subject.
+- The manuscript and the shared note are unchanged until this has been reviewed.

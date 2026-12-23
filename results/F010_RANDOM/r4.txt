@@ -1,0 +1,12 @@
+n=4, one read: threshold 1/2 alone 0.0380435, nine thresholds 0.0386401, 1/24 = 0.0416667, value / (1 - 2^-(n-1)) = 0.0441602, 1/24 - value times 2^n = 0.0484
+n=7, one read: threshold 1/2 alone 0.0412304, nine thresholds 0.0413212, 1/24 = 0.0416667, value / (1 - 2^-(n-1)) = 0.0419771, 1/24 - value times 2^n = 0.0442
+n=10, one read: threshold 1/2 alone 0.0416124, nine thresholds 0.0416238, 1/24 = 0.0416667, value / (1 - 2^-(n-1)) = 0.0417052, 1/24 - value times 2^n = 0.0439
+n=13, one read: threshold 1/2 alone 0.0416599, nine thresholds 0.0416613, 1/24 = 0.0416667, value / (1 - 2^-(n-1)) = 0.0416715, 1/24 - value times 2^n = 0.0439
+n=2, K=1: best deterministic reader on 21 lists 1.00000 of A*, with 2% of R' 0.98000, with 2% of a reader that assumes nothing (position 2) 1.02000
+n=3, K=1: best deterministic reader on 56 lists 1.00000 of A*, with 2% of R' 0.98000, with 2% of a reader that assumes nothing (position 2) 1.00667
+n=4, K=1: best deterministic reader on 126 lists 1.00000 of A*, with 2% of R' 0.98000, with 2% of a reader that assumes nothing (position 2) 1.00286
+n=3, K=2: best deterministic reader on 165 lists 1.00000 of A*, with 2% of R' 0.98000, with 2% of a reader that assumes nothing (last K positions) 0.98000
+n=4, K=2: best deterministic reader on 495 lists 1.00000 of A*, with 2% of R' 0.98667, with 2% of a reader that assumes nothing (last K positions) 1.04182
+n=5, K=2: best deterministic reader on 1287 lists 1.00000 of A*, with 2% of R' 0.98857, with 2% of a reader that assumes nothing (last K positions) 1.01292
+n=4, K=3: best deterministic reader on 495 lists 1.00000 of A*, with 2% of R' 0.98000, with 2% of a reader that assumes nothing (last K positions) 0.98940
+n=5, K=3: best deterministic reader on 1287 lists 1.00000 of A*, with 2% of R' 0.98667, with 2% of a reader that assumes nothing (last K positions) 1.00880

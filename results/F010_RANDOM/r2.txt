@@ -1,0 +1,6 @@
+g' as printed: True; identity for g > 0: True; numerator rises (discriminant of its derivative): -80
+objective of section 3: True
+model I: h = 0.435320796140880, value 0.025356978105386201793; equation for the value: 4*(63280*x**3 - 4624*x**2 + 116*x - 1)
+model II: u = 0.946965328128405, value 0.026803109058883387064; equation for the value: 16*(8192*x**4 - 9216*x**3 + 640*x**2 - 48*x + 1)
+their policies on 40,000 random lists: model I worst 0.0253569781 (value 0.0253569781), model II scaled 0.0268031091 (0.0268031091), unscaled 0.038680 (control, must be larger)
+two-round reader: guaranteed cost equals the exact value in 812 of 812; uses exactly K reads in 812; without the choice worse in 812
