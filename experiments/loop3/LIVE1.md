@@ -94,7 +94,7 @@ Closed, of 17,828: N 4,750, X 4,999, L1 4,849, L2 5,041, P 4,665.
 
 ## Seen afterwards (exploratory, chosen after the score; [after.txt](../../results/LOOP3/live1/after.txt))
 - Memory and X change different places and close different problems. Of the 16 facts X changes 1.5, L2 changes 3.5, and they share 0.05. Of the failures of N, M2 closes 379, X2 348, one of the two 625; the pair without memory, B2 or X2, 425. This suggests memory could add *on top of* X. It is not a result: any third, different order might do the same, and that control was not run.
-- The learner's own proofs are the better memory: L2 − T +2.03 [0.85, 3.15]. The human's facts are often of no use to this engine. Not foreseen, one look among several.
+- The learner's own proofs are the better memory: L2 − T +2.03 [0.85, 3.15]. A possible reason, not tested: a fact the human needed is not always one this engine can use. Not foreseen, one look among several.
 - The engine's limit counts steps, not seconds, so the slower last stage of maps (62 instead of 41 ms) costs no proofs.
 
 ## Forecasts scored
