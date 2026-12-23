@@ -38,3 +38,6 @@ Scope: the grid check shows that the worst case is reached and that no grid inpu
 - `adaptive_reading.tex` / `.pdf`: first draft of 18 December, **unchanged**.
 - `short_proof/F010_SHORT_PROOF.md`: self-contained note with the shorter proof (second version, after [independent review](../../reviews/REVIEW_F010_SHORT_PROOF.md): theorem and proof correct, three surrounding statements corrected). Meant for sharing by the owner.
 - `adaptive_reading_v2.tex` / `.pdf`: second draft. Old proof kept, new sections "A second proof" and "Randomised slots". The wording of the new sections was [reviewed](../../reviews/REVIEW_LOOP_DESIGN.md) on 23 December (part D: correct; five small additions made). The later results on random reads ([RANDOM_READS](../../foundations/H1/RANDOM_READS.md)) are not in it. The owner decides whether it replaces the first draft.
+
+## Changed 2026-12-23: random reads in the second draft
+Only Remark "Randomised reads", discussion item 1 and one status item of `adaptive_reading_v2` changed, after the [random-reads review](../../reviews/REVIEW_RANDOM_READS.md). The new statements are quoted from [RANDOM_READS](../../foundations/H1/RANDOM_READS.md), not proved in the manuscript. The first draft `adaptive_reading.tex` is unchanged. The wording of these three places has not been reviewed.

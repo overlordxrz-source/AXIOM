@@ -1,6 +1,6 @@
 # Reading K of n sorted prices: a short proof
 
-*Self-contained. Second version, 22 December 2026. Status: a proof written by an AI model, checked in exact arithmetic for small cases, and attacked by a second, independent AI referee, who found no error in the theorem and three statements around it that had to change (listed at the end). No human has checked it. Unpublished. An earlier and longer proof of the first version exists.*
+*Self-contained. Third version, 23 December 2026 (only the paragraph on random reads in section 5 changed; the second version is in the project's history). Status: a proof written by an AI model, checked in exact arithmetic for small cases, and attacked by a second, independent AI referee, who found no error in the theorem and three statements around it that had to change (listed at the end). No human has checked it. Unpublished. An earlier and longer proof of the first version exists.*
 
 ## 1. The problem
 There are n unknown prices 0 ≤ a₁ ≤ … ≤ aₙ ≤ 1, with weights λ_i = 2^{−(i+1)}. A **reader** looks at K of them, one after another; which one it looks at next may depend on what it has seen. Then a threshold t ∈ [0,1] is revealed, and a **decoder** chooses a slot j ∈ {0,…,n}. The cost is
@@ -87,7 +87,12 @@ Sections 3 and 4 together prove the Theorem.
 
 This is not sharp. For n = 2, K = 1 it gives 1/64, while **1/40 ≤ A° ≤ 1/36 < 1/32 = A\***, so random reads really help there. *Upper bound:* with probability 8/9 read a₁ and use the best random slot; with probability 1/9 read a₂ and choose slot 2 if a₂ < t, slot 1 otherwise. If a₁ ≥ t only the second part can cost anything, at most (1/9)(1/4); if a₁ < t only the first, at most (8/9)(1/32). *Lower bound:* take t = 1/2 and the lists (0,0), (0,1), (1,1) with probabilities 2/5, 2/5, 1/5; whichever price is read, every slot rule costs at least 1/40 on average.
 
-**The exact value of A° is not known to me, nor whether A° < A\* for all K < n.** In particular, "two worlds suffice" fails for random reads: with two prices of weight 1, one read decided by a fair coin, the lists (0,0), (0,1), (1,1) force cost 1/6 together and at most 1/8 in pairs.
+**What is known since 23 December** (proofs in a separate note, checked by a fresh independent AI reviewer):
+- For n = 2, K = 1, with the list and the threshold fixed before the draw, A° = **0.0253570…**, the root near 0.02536 of 63280x³ − 4624x² + 116x − 1. If the adversary may choose the threshold after learning which price was read, the value is **0.0268031…**, a root of 8192x⁴ − 9216x³ + 640x² − 48x + 1. If it may choose the *list* after that, random reads gain nothing. The number 0.02536 was first found numerically by an AI referee; the first proof of both values, and the second timing model, are ChatGPT's.
+- **A°(n,K) < A\*(n,K) for all 1 ≤ K < n**, in both timing models.
+- For one read and many prices, A°(n,1) tends to a limit between 0.0416788 (proved) and 0.041681 (numeric), about two thirds of A\*. It is not exactly 1/24; I had conjectured that and was wrong.
+
+The value of A° for K ≥ 2 is open. In particular, "two worlds suffice" fails for random reads: with two prices of weight 1, one read decided by a fair coin, the lists (0,0), (0,1), (1,1) force cost 1/6 together and at most 1/8 in pairs.
 
 **Average cost** instead of worst cost, and other weights, are not covered.
 
