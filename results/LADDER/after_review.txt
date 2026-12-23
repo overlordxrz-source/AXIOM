@@ -1,0 +1,10 @@
+whole bill of 20 fields, with / without carrying over
+  9.915879378835774 bits: 1000 problems 0.53; 10000 problems 0.92; 1000000 problems 1.00;
+  20 bits: 1000 problems 0.05; 10000 problems 0.06; 1000000 problems 0.51;
+  30 bits: 1000 problems 0.05; 10000 problems 0.05; 1000000 problems 0.05;
+three rungs of 1,024, f false but rewarded choices per rung, full breadth: {0: 3072, 10: 136192, 102: 10970112}
+even/odd over 30 places: solved examples until elimination has the answer, mean 31.5; a rule wrong in one place agrees with 0.500 of answers
+1,024 ways of 10 bits, 300 problems, peaked: surprise saved 10.0 bits, doublings of tries saved 8.4, total tries fresh / with M 1.12
+1,024 ways of 10 bits, 300 problems, middle: surprise saved 10.0 bits, doublings of tries saved 11.7, total tries fresh / with M 1.06
+1,024 ways of 10 bits, 300 problems, flat: surprise saved 10.0 bits, doublings of tries saved 20.3, total tries fresh / with M 1.04
+1,024 ways of 10 bits, 300 problems, nearly flat: surprise saved 7.7 bits, doublings of tries saved 52.5, total tries fresh / with M 1.08
