@@ -1,3 +1,5 @@
+*Read together with [OWN7](OWN7.md): with a quarter of the places instead of a third or half, own links do help. What follows holds for equal shares.*
+
 # Own memory on fresh fields: does what a learner proved itself make later proofs easier, and more so the more it has?
 *Rule and forecasts, 23 December 2026, written before any engine run on these problems. Everything the [review](../../research/reviews/REVIEW_HELP_OR_HURT.md) faulted in [OWN2](OWN2.md) is fixed beforehand.*
 **Prior art.** Inside: OWN2 (numbers; own links undecided). Outside: provers that learn from their own proofs in rounds and then prove more are known (MaLARea and its successors). So a gain from own memory would be a *known kind* of effect. What is asked here is narrower: do *links* add to use counts at equal places, and does *more* experience help on the *same* problems.

@@ -1,0 +1,33 @@
+numbers, bundle 64: 8489 theorems tried; closable without facts 2030; with needed facts 4694; closed tries refused by the kernel 15, using something from the target or later 1937
+scored 3587, of them closable 1166; facts used per proof, median 2
+adaptive          closed 724 (thirds 231 215 278); remembered at the end 1801
+none              closed 638 (thirds 213 169 256); remembered at the end 0
+links             closed 744 (thirds 260 208 276); remembered at the end 1838
+counts            closed 682 (thirds 234 207 241); remembered at the end 1700
+dummy             closed 611 (thirds 217 178 216); remembered at the end 1570
+first third       closed 668 (thirds 260 190 218); remembered at the end 456
+first two thirds  closed 699 (thirds 260 208 231); remembered at the end 807
+latest            closed 751 (thirds 260 212 279); remembered at the end 1837
+links-all         closed 837 (thirds 278 224 335); remembered at the end 2887
+ALL SCORED PROBLEMS
+   links minus none: +106 [+55, +170]
+   links minus counts: +62 [+20, +114]
+   links minus dummy: +133 [+67, +222]
+   adaptive minus none: +86 [+25, +168]
+   adaptive minus links: -20 [-54, +12]
+   links-all minus none: +199 [+108, +304]
+   counts minus none: +44 [-15, +122]
+1. own memory helps: YES
+2. it is the links: YES
+3. the learner finds its share: YES
+   positive control, links-all above none: YES
+LAST THIRD ONLY
+   links minus first third: +58 [+9, +140]
+   links minus none: +20 [+2, +43]
+   first two thirds minus first third: +13 [+1, +30]
+   adaptive minus none: +22 [+0, +52]
+   links minus latest: -3 [-16, +8]
+4. more experience helps on the same problems, and beats none: YES
+5. amount, not nearness: NO
+chosen as best: S 26%, S:C 3:1 5%, S:L 3:1 30%, S:C:L 2:1:1 4%, S:C 1:1 7%, S:L 1:1 29%, S:C:L 1:1:1 0%
+share of places given to memory (C and L), mean over problems: 29%

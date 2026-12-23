@@ -25,3 +25,22 @@ Read so far: with fixed equal shares, own memory hurts at small budgets and help
 **Rule.** Seven mixtures of the places: S; S:C 3:1; S:L 3:1; S:C:L 2:1:1; S:C 1:1; S:L 1:1; S:C:L 1:1:1. On one problem in ten a mixture drawn at random is used, otherwise the one with the most (estimated) closures over the last 500 problems; start with S alone. A found proof counts for every mixture that would have contained it, weighted by one over the chance that it was found at all under the rule. Nothing else is known to the learner. Same places as "none" on every problem, random tries included.
 **Arms:** none; the adaptive rule; each fixed mixture with its own memory, to see what the best fixed choice in hindsight would give. Bundles 64, 128, 256.
 **Forecasts.** Adaptive at least as good as none (within 1%) in all six cases .5 · above none with its interval: maps at all three sizes .4, sequences at any size .25 · within 5% of the best fixed mixture in all six cases .5 · it uses less memory in sequences than in maps, at every size .8
+
+---
+# Outcomes of OWN5 and OWN6 (exploratory, not yet reviewed)
+**OWN5** ([sequences](../../results/LOOP3/own5_sequences_64.txt), [maps](../../results/LOOP3/own5_maps_64.txt)), equal shares, bundle 64:
+- **At equal numbers, proofs beyond the reach of resemblance are worth much more than proofs within reach:** +224 [101, 369] in sequences, +221 [70, 459] in maps. A memory of proofs within reach is no better than none (−69 [−120, −24], +56 [−8, 138]).
+- Practising with 256 places while being tested on 64 beats no memory in both (+58 [4, 117], +202 [43, 431]). But that practice was not charged.
+- Trying both ways on each problem and following the last 30 outcomes does better than no memory (+24 [3, 47], +56 [6, 127], [figures](../../results/LOOP3/own5_notice.txt)), **but it needs two bundles of 64, and one bundle of 128 without memory closes more** (1,389 against 1,226; 601 against 527). So noticing by trying both does not pay.
+
+**OWN5b, equal budgets.** Own counts minus no memory, equal shares:
+|places|32|64|128|256|
+|---|---|---|---|---|
+|sequences|−142 [−206, −86]|−96 [−141, −53]|−66 [−104, −28]|−33 [−74, 18]|
+|maps|−40 [−100, 1]|+56 [−27, 183]|+204 [32, 434]|+391 [118, 773]|
+
+**When memory helps or hurts, as far as seen here:** it hurts when it takes places from an order that would have used them well, and helps when that order has run dry. The larger the budget, the better for memory, in both fields.
+
+**OWN6** ([sequences](../../results/LOOP3/own6_sequences_64.txt), [maps](../../results/LOOP3/own6_maps_64.txt)), bundle 64: the best of seven fixed mixtures *in hindsight* is a quarter of the places for own links, in both. The learner that chooses its share from its own found proofs, before trying: +28 [−5, 64] over none in sequences, +175 [41, 345] in maps; below the best fixed mixture by 4 and 5%.
+Confirmation with the share fixed beforehand: [OWN7](OWN7.md).
+**Forecasts.** OWN5: beyond above within in both (.7) yes; effort beats none, sequences (.45) yes, maps (.55) yes; noticing with both outcomes within 2% of the better arm (.8) yes; with its own outcome only (.6): not in every window, so no; beating both arms by 2% in either field (.15): yes in maps. OWN5b: own links beat none at 256 in both (.5) no, at 128 in both (.3) no. OWN6 at 64 only (sizes 128 and 256 were not completed for this summary): at least as good as none: yes in both; within 5% of the best mixture: sequences 4.4%, maps 5.1%, so just not in both.

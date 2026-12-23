@@ -23,3 +23,32 @@
 The same table is computed for sequences and maps, as **exploration only**.
 **Forecasts:** 1 .75 · 2 .55 · 3 .55 · 4 .45 · 5 .25 · links-all above none .95.
 **If 1 fails:** the quarter was a lucky pick; own memory is not shown to pay anywhere at this budget, and the loop is not built.
+
+---
+# Outcome (23 December; raw engine outcome committed before scoring; **not yet reviewed**)
+50,934 tries on 8,489 number theorems. [Table](../../results/LOOP3/own7_numbers_64.txt). Exploration: [sequences](../../results/LOOP3/own7_sequences_64.txt), [maps](../../results/LOOP3/own7_maps_64.txt).
+|closed, bundle 64|**numbers (confirmation)**, 3,587 scored, 1,166 closable|sequences (exploration)|maps (exploration)|
+|---|---|---|---|
+|none|638|1,202|471|
+|**own links, a quarter of the places**|**744**|1,287|681|
+|own counts, a quarter|682|1,194|633|
+|own links, proofs re-dealt|611|1,124|485|
+|the learner chooses its share itself|724|1,231|646|
+|only the latest proofs, as many as after the first third|751|1,284|647|
+|links from every provable theorem|837|1,575|1,090|
+
+|verdict (numbers)|result| |
+|---|---|---|
+|1. own memory helps|**YES**|links − none +106 [55, 170], 17% more|
+|2. it is the links|**YES**|over counts +62 [20, 114], over re-dealt +133 [67, 222]|
+|3. the learner can find its share itself|**YES**|+86 [25, 168]|
+|4. more experience makes the same later problems easier, and beats none|**YES**|last third: over first third +58 [9, 140], over none +20 [2, 43] (narrow)|
+|5. amount, not nearness|**NO**|over "latest" −3 [−16, 8]|
+
+All five forecasts leaned the right way (.75, .55, .55 yes; .45 for the fourth, which happened; .25 for the fifth, which did not).
+
+## What this says, and what it does not
+- **A learner's own proofs, stored as links, make later proofs easier here, if they get a quarter of the places and not half.** In OWN4 the same memory was no better than none or harmful, because it pushed resemblance out.
+- **Accumulation is not shown.** A learner that keeps only its latest 456 proofs does as well as one that keeps all 1,838. In the two exploratory fields the difference is +3 [−4, 10] and +34 [−7, 109]. What helps may simply be that *recent* proofs are about the same things. **So "each discovery makes the next one cheaper, more and more" is still not shown.**
+- The lead over no memory does not grow along the stream on numbers: 47, 39, 20 problems in the three thirds.
+- *Limits.* A replay: nobody ran the engine on the real bundles. Human statements in human order. One library. The same number problems were used before with equal shares, where links were ahead too. "none" is one particular measure of resemblance; a better one may leave less for memory to add. The places left over in the links order are filled by use counts.
