@@ -1,11 +1,13 @@
 # X18, reading (23 December 2026; not yet independently reviewed)
-**In one sentence:** on a natural record of 18,765 proof problems the *look* of a memory told almost nothing about whether its relationships would help or hurt; keeping score of recent outcomes told a little; and simply running memory beside other orders captured a real gain without any foresight.
+**In one sentence:** on a natural record of 18,765 proof problems relationships were harmful when trusted alone and useful when run beside other orders; a running score of recent outcomes avoided about three quarters of the harm from damaged memory; and nothing we could see *beforehand* improved on that score.
+
+*Corrected the same day, before review: the first version explained the failed control by signals that "contain almost none" of the information. Further checks (section 3b) show that this was wrong for the control: the signals do recognise damaged memory, and the control could not have been passed even by a rule told the truth. The control was badly designed.*
 
 **Status of the main question: not read, because the positive control failed.** The [registration](../../research/preregistrations/X18.md) says that then the instrument is broken and question 2 has no answer. What follows is the registered description plus a diagnosis made afterwards. It cannot be turned into "X18 showed that foresight is impossible".
 
 ## 0. Control: failed
 In half of the files the remembered links were replaced by those of random problems. That cost the best track record 8.2% (.114 doublings). The recogniser won back −8% of it, that is, nothing. ([output](badmem_noise.txt)) The hard case, links that agree with each other but on the wrong facts, cost 9.5%; won back −10%. ([output](badmem_coh.txt))
-**What did notice the bad memory was the plain track record:** the shares that did best on the last 30 problems gave L .105 where neighbours came from bad files and .240 elsewhere, before any signal was used.
+**What did react to the bad memory was the plain running score** (best shares on the last 30 problems). On the *same* 6,305 problems it gave L a share of .306 with clean memory and .107 with bad memory (change −.199, interval −.269 to −.138). With shares fixed in advance the bad links cost these problems .80 doublings; with the running score .22. The coherent but wrong memory: .306 to .099, and .78 against .24. ([output](noticed.txt))
 
 ## 1. Do relationships help or hurt here? Both, strongly
 |L alone against the better of C and S|all|numbers|sequences|maps|
@@ -35,7 +37,18 @@ How many doublings L is dearer than the better of C and S, predicted by regressi
 |(c) everything seen before the first try|**.89**|.00|**.03**|**−.03**|
 |outcomes of the last 30 problems|.00|.00|**.11**|–|
 
-So the tool can see such a signal when there is one. Here my seventeen signals contain almost none. Agreement among neighbours, my favourite, included. Even a rule fitted *and* judged on the same problems gained .006 of .9 doublings ([output](diag.txt)).
+So the tool can see such a signal when there is one. For the question "will L be dearer on this problem?" my seventeen signals contain almost none. Agreement among neighbours, my favourite, included. Even a rule fitted *and* judged on the same problems gained .006 of .9 doublings ([output](diag.txt)).
+### 3b. Damaged memory was visible, but seeing it was worth nothing beyond the running score
+|([outputs](seen.txt), [told the truth: noise](told_noise.txt), [coherent but wrong](told_coh.txt))|noisy memory|coherent but wrong|
+|---|---|---|
+|signals tell bad neighbours from good ones (.5 = guessing, 1 = always)|small look .80, full **.95**|small look .52, full **.86**|
+|being *told outright* which neighbours are bad explains, of L's disadvantage|1.4%|0.1%|
+|gain over the running score of a rule *told outright*|−.001 doublings|−.001|
+|hindsight with one set of shares for bad and one for other problems|−.104|−.101|
+
+**So the control asked for the impossible** in the plain sense: a quarter of the harm could not be won back by any rule of this form, because the running score had already taken what there was, and what remains varies from problem to problem for other reasons. A control has to be passable by an ideal player; I did not check that. *Lesson for the next registration: first run the player who is told the truth.*
+And: **"is this memory sound?" and "will it help here?" are different questions.** The first was answerable by looking. The second was not.
+
 **Which kind of negative is this?** Not a mathematical limit and not a limit of compute. It is a limit of *these signals on this record with these three stores*. Other signals could do better; outcomes on *similar* earlier problems are the obvious candidate, since outcomes are the only thing that told anything. By the stop rule they may not be tried on this record without a new registration.
 
 ## Forecasts
@@ -51,8 +64,8 @@ So the tool can see such a signal when there is one. Here my seventeen signals c
 |question 2 with (a) .07, (b) .2, (c) .4; question 3 .25|not read; the printed gains were −.016, −.019, −.031 and −.013 doublings ([table](policies_clean.txt))|
 
 ## What it means for the owner's question
-1. *Before paying anything*, this system could not tell. The theory note says when it could: when a relationship makes a prediction about something cheap to look at. Links of the form "problems like this needed that" make almost no such prediction here.
-2. *After paying a little*, it can: a running score noticed bad memory without being told.
+1. *Before paying anything*, this system could not tell whether relationships would help on the next problem. It could tell, by reading, whether they were damaged. The theory note says when it could: when a relationship makes a prediction about something cheap to look at. Links of the form "problems like this needed that" make almost no such prediction here.
+2. *After paying a little*, it can react: a running score of outcomes withdrew trust from bad memory without being told, and did better than knowing the truth about the memory.
 3. The protection against harm is not foresight but running beside, at most three times the best store with three stores.
 4. So a loop should **store outcomes, not only links**, and earn trust locally.
 
