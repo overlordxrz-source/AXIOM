@@ -8,7 +8,7 @@
 **If the rule does not beat always-links in any field:** foresight by nearness is worth nothing here, because harm is too rare or too small to be worth avoiding. The answer to the owner then is "recognisable or not, there is little to save".
 
 ---
-# Outcome (exploratory, not reviewed) · [figures](../../results/LOOP3/own12.txt)
+# Outcome (exploratory, not reviewed; a replay, and the review of OWN11 found that the real engine closes many of these problems without memory by other proofs) · [figures](../../results/LOOP3/own12.txt)
 |gain of own links over no memory, per 100 closable problems|numbers|sequences|maps|
 |---|---|---|---|
 |farthest fifth|**−4.0 [−6.5, −0.9]**|−0.1 [−2.3, 2.6]|+0.3 [−1.2, 1.1]|

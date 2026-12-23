@@ -1,0 +1,11 @@
+seconds of tries 1395
+before leak filter
+   Lonly    n= 60  none closes 32  links closes 50  only links 18 only none 0
+   Nonly    n= 25  none closes 23  links closes 20  only links 0 only none 3
+   both     n= 90  none closes 80  links closes 84  only links 5 only none 1
+   neither  n=240  none closes 97  links closes 101  only links 7 only none 3
+after leak filter
+   Lonly    n= 60  none closes 26  links closes 45  only links 19 only none 0
+   Nonly    n= 25  none closes 21  links closes 19  only links 0 only none 2
+   both     n= 90  none closes 76  links closes 80  only links 5 only none 1
+   neither  n=240  none closes 58  links closes 61  only links 6 only none 3

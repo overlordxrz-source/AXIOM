@@ -29,7 +29,7 @@ Read so far: with fixed equal shares, own memory hurts at small budgets and help
 ---
 # Outcomes of OWN5 and OWN6 (exploratory, not yet reviewed)
 **OWN5** ([sequences](../../results/LOOP3/own5_sequences_64.txt), [maps](../../results/LOOP3/own5_maps_64.txt)), equal shares, bundle 64:
-- **At equal numbers, proofs beyond the reach of resemblance are worth much more than proofs within reach:** +224 [101, 369] in sequences, +221 [70, 459] in maps. A memory of proofs within reach is no better than none (−69 [−120, −24], +56 [−8, 138]).
+- **At equal numbers, proofs beyond the reach of resemblance are worth more than proofs within reach:** +224 [101, 369] in sequences, +221 [70, 459] in maps. *Corrected after [review](../../research/reviews/REVIEW_LOOP3_R_OWN4.md):* they also hold twice as many facts; matched on file and length the gap is +55 to +126 in sequences, not +224. At equal shares a memory of proofs within reach is no better than none (−69 [−120, −24], +56 [−8, 138]); at a quarter it is (+64 [22, 113]). All these proofs were supplied by a teacher.
 - Practising with 256 places while being tested on 64 beats no memory in both (+58 [4, 117], +202 [43, 431]). But that practice was not charged.
 - Trying both ways on each problem and following the last 30 outcomes does better than no memory (+24 [3, 47], +56 [6, 127], [figures](../../results/LOOP3/own5_notice.txt)), **but it needs two bundles of 64, and one bundle of 128 without memory closes more** (1,389 against 1,226; 601 against 527). So noticing by trying both does not pay.
 

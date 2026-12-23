@@ -7,7 +7,7 @@
 **If links − none on the last third is not above zero in at least two fields:** own memory adds nothing that better looking at the statements would not give, and the live loop is not built on it.
 
 ---
-# Outcome (exploratory, not reviewed) · [numbers](../../results/LOOP3/own11_numbers.txt) · [sequences](../../results/LOOP3/own11_sequences.txt) · [maps](../../results/LOOP3/own11_maps.txt)
+# Outcome (exploratory; replay reproduced in review, but see the live check under *Reading*) · [numbers](../../results/LOOP3/own11_numbers.txt) · [sequences](../../results/LOOP3/own11_sequences.txt) · [maps](../../results/LOOP3/own11_maps.txt)
 The stronger order alone closes more: 709, 1,287, 565 instead of 638, 1,202, 471.
 |closed, % of closable, by thirds of the stream|numbers|sequences|maps|
 |---|---|---|---|
@@ -24,4 +24,4 @@ The stronger order alone closes more: 709, 1,287, 565 instead of 638, 1,202, 471
 |links − first two thirds|+0.9 [0.3, 1.7]|+0.5 [0.0, 1.2]|+0.7 [0.1, 1.3]|
 
 **Forecasts.** Links over none: numbers (.7), sequences (.4), maps (.75): all yes · over latest: numbers (.7) yes, sequences (.55) yes, maps (.7) no · lead larger in the last third everywhere (.6) yes.
-**Reading.** Against the stronger rival the learner's lead still grows with its stock, in all three fields; in two of three the amount itself is responsible. **The gain flattens:** the last third of the stock adds 0.5 to 0.9 per 100, the second third added 1.5 to 2.1. "Cheaper and cheaper" is therefore too strong; "cheaper, with shrinking steps" is what was seen, and coverage by nearer neighbours explains most of it.
+**Reading.** Against the stronger rival the learner's lead still grows with its stock, in all three fields; in two of three the amount itself is responsible. **The gain flattens:** the last third of the stock adds 0.5 to 0.9 per 100, the second third added 1.5 to 2.1. *Corrected after review:* what was seen is that a growing store of solved near problems raises the share of problems whose needed facts are in the bundle, with shrinking steps. **Run with the real engine, a lead of own links in this order is not shown** ([review](../../research/reviews/REVIEW_LOOP3_R_OWN4.md): +7 [−32, 45] of 732 and +10 [−14, 35] of 389 problems; the replay said +27 and +12). The engine often finds another proof without memory, which the replay cannot see.

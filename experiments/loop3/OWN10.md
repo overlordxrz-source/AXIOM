@@ -10,7 +10,7 @@
 **What a yes would not show:** structure. Rival: *coverage*, a larger stock contains a nearer neighbour more often. That would be the known behaviour of nearest-neighbour memory. Checked by one more figure: does the gain vanish when the nearest remembered problem is equally near?
 
 ---
-# Outcome (exploratory, not reviewed) · [numbers](../../results/LOOP3/own10_numbers.txt) · [sequences](../../results/LOOP3/own10_sequences.txt) · [maps](../../results/LOOP3/own10_maps.txt)
+# Outcome (exploratory; replay reproduced in review, but see the live check under *Reading*) · [numbers](../../results/LOOP3/own10_numbers.txt) · [sequences](../../results/LOOP3/own10_sequences.txt) · [maps](../../results/LOOP3/own10_maps.txt)
 Check passed: `none` closes 638, 1,202 and 471, as known.
 |closed, % of closable problems, mean of three draws|first third|second|last third|
 |---|---|---|---|
@@ -29,7 +29,7 @@ Check passed: `none` closes 638, 1,202 and 471, as known.
 |control: teacher all − teacher latest|+5.3 [2.9, 8.1]|+5.4 [4.1, 6.6]|+2.3 [1.2, 3.8]|
 |places used per problem, links − none|−7.6 [−10.8, −5.0]|−3.0 [−4.5, −1.7]|−2.6 [−4.8, −0.8]|
 
-**Reading.** When the problems come in no particular order, the lead of a learner with its own links over one without memory grows with the stock in all three fields. In numbers and sequences the *amount* itself does it; the test can see such an effect (control positive in all three). In maps the latest proofs do as well as all; what grows there may be which proofs it is able to find, not how many it keeps.
+**Reading.** When the problems come in no particular order, the lead of a learner with its own links over one without memory grows with the stock in all three fields. *Corrected after review:* in the replay, amount itself adds about 1 to 2 per 100 (numbers +2.1 [0.9, 3.4] in twelve fresh draws, not +3.9; beside a better order +1.4, +1.8 and, in maps with six draws, +0.8 [0.3, 1.2]). **Run with the real engine, a lead of own links in this order is not shown** ([review](../../research/reviews/REVIEW_LOOP3_R_OWN4.md): +7 [−32, 45] of 732 and +10 [−14, 35] of 389 problems; the replay said +27 and +12). The engine often finds another proof without memory, which the replay cannot see.
 **By the rule:** above zero in two fields of three, so the live loop is not dropped for this memory.
 **Forecasts.** Teacher all over latest in all three (.85) yes · links over latest: numbers (.6) yes, sequences (.7) yes, maps (.7) no · lead larger in the last third in all three (.65) yes · price lower for all than for first third in all three (.65) yes.
 **Coverage.** With the larger stock the nearest remembered problem is nearer (.76 against .66 in numbers). Where it is *not* nearer, the gain is smaller: +3.0 against +4.7, sequences +0.8 against +2.1 per 100. So most of it looks like what every memory of neighbours does: a larger stock holds a nearer neighbour more often. **No structure has been shown.**

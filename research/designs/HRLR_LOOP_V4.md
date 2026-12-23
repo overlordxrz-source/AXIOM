@@ -1,22 +1,25 @@
 # HRLR loop, version 4: the live loop
-*DRAFT, rewritten 23 December 2026, ~03:15 GMT, after OWN4 to OWN11. It replaces the draft of 02:25 GMT (in git, 8297789), whose arms and decision table were overtaken. Not reviewed, not built, not registered. Nothing here runs without the owner's yes.*
+*DRAFT, rewritten 23 December 2026, ~03:15 GMT, after OWN4 to OWN11; stage 0 added ~04:20 GMT after their review. It replaces the draft of 02:25 GMT (in git, 8297789), whose arms and decision table were overtaken. Not reviewed, not built, not registered. Nothing here runs without the owner's yes.*
 
 ## The question
 **Does a learner's own stock of verified proofs make new problems of the same kind cheaper, the more it holds, when all its work is charged?** And: is there anything in it beyond a memory of near neighbours?
 
-## What the counts say so far (replays; [OWN7](../../experiments/loop3/OWN7.md) registered, the rest exploratory; under review)
-- Own links beside resemblance beat no memory, use counts and re-dealt links. Use counts as a third order did harm.
-- In library order, and in an order sorted by depth, nothing could show whether *amount* matters: not even a teacher's memory gained ([OWN8](../../experiments/loop3/OWN8.md), [OWN9](../../experiments/loop3/OWN9.md)).
-- When problems are met in random order, the lead grows with the stock in all three fields, also beside a stronger resemblance order; amount alone does it in two of three ([OWN10](../../experiments/loop3/OWN10.md), [OWN11](../../experiments/loop3/OWN11.md)). The steps shrink.
-- A learner choosing its own share does no better than a random choice in two of three fields.
+## What the counts say so far ([reviewed](../reviews/REVIEW_LOOP3_R_OWN4.md) up to OWN11)
+- *Replay, library order, numbers:* own proofs of near problems add to resemblance: +106 over the order used, +53 [6, 103] over a better one ([OWN7](../../experiments/loop3/OWN7.md)). With the real bundles the engine agrees in size (+102 [25, 179]). The 20 nearest solved problems, read off in order, do as well as the links: this is look-up.
+- *Replay, random order:* the lead grows with the stock; amount alone adds 1 to 2 per 100 ([OWN10](../../experiments/loop3/OWN10.md), [OWN11](../../experiments/loop3/OWN11.md)).
+- ***Real engine, random order, good rival: no lead shown*** (+7 [−32, 45] of 732, +10 [−14, 35] of 389). The engine often finds another proof without memory.
+- In library order nothing could show whether amount matters: not even a teacher's memory gained ([OWN8](../../experiments/loop3/OWN8.md)).
 
-## Stage 1: confirm the replay on problems nobody here has seen
+## Stage 0: does it hold with the real engine at all?
+**[LIVE1](../../experiments/loop3/LIVE1.md):** three real rounds on the known fields, memory only from the learner's own live proofs, about 1 problem in 100 visible. If own memory does not pay there, this loop is closed for this kind of memory and nothing below happens.
+
+## Stage 1, only if LIVE1 says yes twice: confirm on problems nobody here has seen
 All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.**
 
 **Which one** (only public file lists and sizes were looked at, no statement read). *Batteries*, tag v4.38.0-rc1, the version of our Lean: 297 Lean files, 1.5 MB. Too small: with 2,194 scored problems the interval for "amount alone" was about ±0.8 per 100 at an effect of 1.0, so at least 2,000 scored closable problems are needed per field. *Mathlib*, same tag: 9,425 Lean files, 105 MB of text, of which `Mathlib/Order` 4 MB and `Mathlib/Algebra` 13 MB. **Proposal: Mathlib from its public repository at that tag, only `Order` and `Algebra` used, two fields.** To be measured before asking for more: how large the prebuilt files for these two folders are (the whole set is several GB; 55 GB are free here) and whether the engine's finishers keep their speed with it.
 **One risk to fix beforehand:** Mathlib's statements use more abstract structures. If the teacher's memory does not beat no memory there, the engine or the resemblance is unsuited and nothing is concluded about accumulation.
  Everything is fixed and stamped before the library is opened: the resemblance order (the reviewer's best, chosen on the known fields), share, bundle, three draws, verdicts. Cost: engine outcomes for 8,489 theorems took about 8 minutes on two lanes here.
-**Verdicts, last third, random order:** (1) links − none above 0; (2) links − latest above 0: *amount*; control: teacher all − teacher latest above 0, otherwise (2) is not read. **If (1) fails, stop. If (2) fails with a positive control, the live loop is not built around accumulation.**
+**Done live, as LIVE1, with the same verdicts,** not as a replay.
 
 ## Stage 2: live, only after stage 1
 |step|what happens|charged|
@@ -41,4 +44,4 @@ What was seen is what any memory of neighbours does. HRLR claims more: that *rel
 Human statements, one engine, facts supplied as true. Transfer between fields is not tested. That a growing memory of near neighbours helps is a known kind of effect; new would be the split into amount, nearness and links at fully charged cost.
 
 ## Gates, in order
-1. Review of OWN4 to OWN11 landed and applied. 2. Independent review of this design. 3. Owner's yes to the download. 4. Stage 1. 5. Owner's yes to the Mac time for stage 2.
+1. LIVE1: design review, stamp, owner's yes, run. 2. If yes twice: independent review of LIVE1. 3. Owner's yes to the download. 4. Stage 1. 5. Design review of stage 2 and the owner's yes to its Mac time.

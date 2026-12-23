@@ -38,7 +38,7 @@ Looking into the 182 closed tries of the *debugging* problems showed: all pass t
 |all finishers (registered)|134|116|132|125|.87 [.76, 1.02]|
 |without grind (declared before reading)|40|49|46|49|1.23 [.89, 1.58]|
 
-- **True laws did no better than wrong ones** (−9 [−26, 4]; without grind 0 [−4, 4]). So nothing measurable was *carried* by the structure of the maps.
+- **True laws did no better than wrong ones** (−9 [−26, 4]; without grind 0 [−4, 4]). *Corrected after review:* this comparison is weak. There were two true laws per map in the median, so both arms share nearly all their facts.
 - Before the filter the reduction was *below* direct: 134 against 156, −22 [−53, −1].
 - *What it would add if run beside direct* (after the filter): 11 problems that direct does not close, against 9 added by the same facts without the step; without grind 16 against 12.
 - 179 of 1,160 closed tries use something declared at or after the theorem, mostly instances found by the engine. Four did not close again or were refused.
@@ -57,5 +57,5 @@ In 50 of the 240 problems the human proof itself used one of the two maps tried,
 - **A strong finisher already does it.** `grind` has reductions of this kind built in, and closes most of these directly.
 - **Little room:** only 581 of 4,205 number problems (14%) have a human proof that uses a faithful map at all.
 
-So the failure is one of room and of this way of choosing maps and laws, in this world with these finishers. It does not show that reduction as such is useless: the engine's own built-in reduction, written by people, is what makes `grind` strong. *Not tested:* maps learned from failures, chains of maps, fields without a strong finisher.
+So the failure is one of room, in this world with these finishers: even the human's own map, laws and facts close 38 of these 50 with all finishers, direct 39 ([review](../../research/reviews/REVIEW_LOOP3_R_OWN4.md)). It does not show that reduction as such is useless: the engine's own built-in reduction, written by people, is what makes `grind` strong. *Not tested:* maps learned from failures, chains of maps, fields without a strong finisher.
 **Consequence, as the rule said:** the loop is not built on this kind of reduction.

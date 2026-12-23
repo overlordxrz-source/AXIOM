@@ -7,7 +7,7 @@
 **If it does not beat the fixed quarter in any field:** the learner can *see* where memory helps, and gains nothing by acting on it at this budget. Then the owner's question is answered for this world, and the subject rests until a world where memory's mistakes cost more.
 
 ---
-# Outcome (exploratory, not reviewed) · [numbers](../../results/LOOP3/own13_numbers.txt) · [sequences](../../results/LOOP3/own13_sequences.txt) · [maps](../../results/LOOP3/own13_maps.txt)
+# Outcome (exploratory, not reviewed; a replay, and the review of OWN11 found that the real engine closes many of these problems without memory by other proofs) · [numbers](../../results/LOOP3/own13_numbers.txt) · [sequences](../../results/LOOP3/own13_sequences.txt) · [maps](../../results/LOOP3/own13_maps.txt)
 |closed, mean of three draws|numbers|sequences|maps|
 |---|---|---|---|
 |no memory|709|1,287|565|
