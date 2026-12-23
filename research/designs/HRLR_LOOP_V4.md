@@ -11,7 +11,11 @@
 - A learner choosing its own share does no better than a random choice in two of three fields.
 
 ## Stage 1: confirm the replay on problems nobody here has seen
-All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.** Everything is fixed and stamped before the library is opened: the resemblance order (the reviewer's best, chosen on the known fields), share, bundle, three draws, verdicts. Cost: engine outcomes for 8,489 theorems took about 8 minutes on two lanes here.
+All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.**
+
+**Which one** (only public file lists and sizes were looked at, no statement read). *Batteries*, tag v4.38.0-rc1, the version of our Lean: 297 Lean files, 1.5 MB. Too small: with 2,194 scored problems the interval for "amount alone" was about ±0.8 per 100 at an effect of 1.0, so at least 2,000 scored closable problems are needed per field. *Mathlib*, same tag: 9,425 Lean files, 105 MB of text, of which `Mathlib/Order` 4 MB and `Mathlib/Algebra` 13 MB. **Proposal: Mathlib from its public repository at that tag, only `Order` and `Algebra` used, two fields.** To be measured before asking for more: how large the prebuilt files for these two folders are (the whole set is several GB; 55 GB are free here) and whether the engine's finishers keep their speed with it.
+**One risk to fix beforehand:** Mathlib's statements use more abstract structures. If the teacher's memory does not beat no memory there, the engine or the resemblance is unsuited and nothing is concluded about accumulation.
+ Everything is fixed and stamped before the library is opened: the resemblance order (the reviewer's best, chosen on the known fields), share, bundle, three draws, verdicts. Cost: engine outcomes for 8,489 theorems took about 8 minutes on two lanes here.
 **Verdicts, last third, random order:** (1) links − none above 0; (2) links − latest above 0: *amount*; control: teacher all − teacher latest above 0, otherwise (2) is not read. **If (1) fails, stop. If (2) fails with a positive control, the live loop is not built around accumulation.**
 
 ## Stage 2: live, only after stage 1
