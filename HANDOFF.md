@@ -1,11 +1,11 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-23 ~10:55 GMT (latest): LIVE1 scored; its independent review is running
+## Resume here · 2026-12-23 ~10:35 GMT (latest): LIVE1 scored; its independent review is running
 
 * **Governing messages:** [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md) and [22 December](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md). No cloud spending without asking. Nothing unpublished leaves the machine.
 * **LIVE1, real engine, 17,828 problems** ([outcome](experiments/loop3/LIVE1.md#outcome-added-23-december-2026-after-the-run-everything-above-is-the-stamped-text-git-0abb3e5), raw data and scores in `results/LOOP3/live1/`): own proofs beat plain resemblance (+1.63 [0.97, 2.22] per 100) and more of them beat fewer (+2.11 [1.75, 2.48] over an eighth), **but not a second word order without memory (+0.24 [−0.86, 1.09])**. Row of the table: *no more than a second order without memory was shown.* No download, no claim for memory; X belongs to the rival from now on.
 * **FORESEE, the owner's help-or-hurt question** ([outcome](experiments/loop3/FORESEE.md)): no, no, no by its rules. Nearness tells beforehand where memory beats plain resemblance; that this is about memory is not shown; acting on it saves nothing, because a quarter of the places does no visible harm even to the farthest fifth.
-* **Under independent review** since ~10:50 GMT. If `research/reviews/REVIEW_LIVE1_RESULT.md` is missing or unfinished, relaunch a fresh reviewer from [its brief](research/reviews/PROMPT_LIVE1_RESULT.md). Not established before it lands and its corrections are applied.
+* **Under independent review** since ~10:34 GMT. If `research/reviews/REVIEW_LIVE1_RESULT.md` is missing or unfinished, relaunch a fresh reviewer from [its brief](research/reviews/PROMPT_LIVE1_RESULT.md). Not established before it lands and its corrections are applied.
 * **Then:** apply corrections; update version 4 of the loop, roadmap, I-5, OWN12; new backup bundle. X16 is closed (see below). X13, X15 paused.
 
 ## Resume here · 2026-12-23 ~05:45 GMT (superseded): X16 closed; the live test LIVE1 is running; replays do not count solved problems
