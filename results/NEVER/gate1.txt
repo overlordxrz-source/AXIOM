@@ -1,0 +1,13 @@
+machines that stop, after more than 25 steps: 79 wrongly proved: 0
+machines with a 2-class automaton proved by windows: 0.997 mean moves 332
+[2s]
+leftovers 342 proved by windows 200 0.585 | moves until proof: median 5168 mean 7974 | moves of the whole ladder when it fails: mean 21357
+   budget 50 proved 22
+   needs 5 4 proved 4
+   needs 6 34 proved 33
+   needs 7 50 proved 38
+   none up to 7 204 proved 103
+   first step (cells, visits) that proves: {(2, 2): 19, (4, 1): 1, (3, 2): 35, (10, 0): 10, (6, 1): 1, (4, 2): 23, (2, 4): 42, (12, 0): 18, (3, 4): 41, (6, 2): 10}
+[0s]
+machines needing 5 or more classes, sample 2500 proved 0.928 mean moves, failures included 3793 median 1580
+[0s]

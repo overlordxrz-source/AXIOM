@@ -1,0 +1,12 @@
+machines some block description proves: 247 in 107 branches [12s]
+   size order (no memory)                               mean    42551 median   14504 | mean over best without memory 3.87 [3.14, 4.73]
+   own run, penalty 0 per cell (no memory)              mean    16884 median    4523 | mean over best without memory 1.54 [1.18, 1.98]
+   own run, penalty 0.02 per cell (no memory)           mean    13313 median    4419 | mean over best without memory 1.21 [1.01, 1.46]
+   own run, penalty 0.05 per cell (no memory)           mean    10981 median    4214 | mean over best without memory 1.00 [1.00, 1.00]
+   own run, penalty 0.1 per cell (no memory)            mean    12339 median    4265 | mean over best without memory 1.12 [0.98, 1.28]
+   own run, penalty 0.2 per cell (no memory)            mean    17851 median    4894 | mean over best without memory 1.63 [1.24, 2.06]
+   experience only (order learned on other branches)    mean    16563 median    2052 | mean over best without memory 1.51 [1.08, 2.00]
+   experience and own run                               mean    26398 median    4040 | mean over best without memory 2.40 [1.61, 3.34]
+   the same, runs and outcomes re-dealt                 mean    46829 median    4303 | mean over best without memory 4.26 [2.95, 5.78]
+   told the right one: mean 1915, median 916 | best without memory: own run, penalty 0.05 per cell (no memory) | cost of trying everything on everything (the experience): 143322981
+[12s]

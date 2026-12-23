@@ -1,0 +1,9 @@
+machines some block description proves: 247 in 107 branches [10s]
+   settings picked (per cell, per threshold, weight of experience): {'own': [(0.05, 0.3, 0), (0.05, 0.3, 0), (0.05, 0.3, 0), (0.05, 0.3, 0), (0.05, 0.3, 0)], 'mix': [(0.02, 0.1, 0.2), (0.02, 0.1, 0.2), (0.02, 0.1, 0.2), (0.05, 0.3, 0.2), (0.035, 0.1, 0.2)], 'mixshuf': [(0.05, 0.3, 0), (0.05, 0.3, 0), (0.05, 0.3, 0), (0.035, 0.3, 0.4), (0.07, 0.1, 0.4)]}
+   size order (no memory)                               mean    42551 median   14504 | mean over best without memory 3.87 [3.14, 4.73]
+   experience only (order learned on other branches)    mean    16563 median    2052 | mean over best without memory 1.51 [1.08, 2.00]
+   own run, settings from training (no memory)          mean    10981 median    4214 | mean over best without memory 1.00 [1.00, 1.00]
+   own run and experience, simple mix                   mean    10349 median    3775 | mean over best without memory 0.94 [0.80, 1.10]
+   the same, experience dealt to the wrong descriptions mean    13200 median    4671 | mean over best without memory 1.20 [1.01, 1.45]
+   told the right one: mean 1915, median 916 | best without memory: own run, settings from training (no memory) | cost of trying everything on everything (the experience): 143322981
+[17s]

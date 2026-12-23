@@ -1,0 +1,18 @@
+machines that stop, after more than 25 steps: 172 wrongly proved: 0
+machines with a 2-class automaton proved by blocks: 0.919 mean moves 200614
+[17s]
+left by windows too: 142 machines in 81 branches; proved by blocks 110 (0.775); moves until proof: median 15654, mean 39550; whole ladder when it fails: mean 938708
+   budget 28 proved 18
+   needs 6 1 proved 0
+   needs 7 12 proved 9
+   none up to 7 101 proved 83
+   block length, threshold that proves first: {(4, 2): 38, (6, 2): 18, (3, 2): 13, (4, 3): 9, (2, 3): 8, (5, 2): 7, (3, 3): 4, (8, 2): 3, (5, 3): 2, (2, 2): 2, (10, 2): 2, (6, 3): 2}
+   still open: ['1RB1LC_0RC0RB_1LD0LA_1LE---_1LA1RE', '1RB1RA_1RC1LB_0LD0RA_1RA1LE_---0LD', '1RB1LA_0LB0RC_1RD0RD_1LE0LA_---1LC', '1RB1RD_1LC0LC_---0RD_1RA0LE_1LD0LC', '1RB0LA_0RC---_1LB1RD_0LD0RE_1LE1RA', '1RB1RD_1LC---_1LE1LD_1RE0LC_1RA0RD', '1RB1LC_1LB1RA_0LE0LD_0RA1RD_---0LC', '1RB0LA_0RC---_1RD---_0LD0RE_1LE1RA']
+settled by windows: 200 machines in 96 branches; proved by blocks 137 (0.685); moves until proof: median 14483, mean 44961; whole ladder when it fails: mean 2549908
+   budget 22 proved 19
+   needs 5 4 proved 2
+   needs 6 33 proved 7
+   needs 7 38 proved 26
+   none up to 7 103 proved 83
+   block length, threshold that proves first: {(4, 2): 37, (6, 2): 32, (2, 2): 15, (2, 3): 15, (3, 2): 8, (3, 3): 8, (4, 3): 4, (5, 2): 4, (8, 2): 4, (12, 2): 3, (5, 3): 2, (7, 2): 2}
+[7s]
