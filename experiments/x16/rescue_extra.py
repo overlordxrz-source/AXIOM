@@ -27,5 +27,5 @@ else:
     for s in seeds:
         keys = E.rules(s, E.blind().RULES)[1]
         for a in [x for x in F if x != 'home']:
-            INIT[0], INIT[1] = get(F[a].format(s)), logt(a, s); ref = {k: v.clone() for k, v in INIT[0].state_dict().items()}; net, info = g['warmtrain'](s, 'true', M, free(M), SPEC[s], keys, 20 if TRY else 150); assert all(torch.equal(ref[k], v) for k, v in net.state_dict().items()); say(f'{a} seed {s}: ' + ' '.join(f'{x:.3f}' for x in np.array(info['train'])[:4]))
+            INIT[0], INIT[1] = get(F[a].format(s)), logt(a, s); ref = {k: v.clone() for k, v in INIT[0].state_dict().items()}; net, info = g['warmtrain'](s, 'true', M, free(M), SPEC[s % 3], keys, 20 if TRY else 150); assert all(torch.equal(ref[k], v) for k, v in net.state_dict().items()); say(f'{a} seed {s}: ' + ' '.join(f'{x:.3f}' for x in np.array(info['train'])[:4]))
 if not TRY: open(f'results/X16/rescue/extra_{what}_{"".join(map(str, seeds))}.txt', 'x').write('\n'.join(out) + '\n')
