@@ -1,4 +1,5 @@
 # Loop 3: corrected replay with own proofs (rule and forecast written 23 December before running; last replay on numbers)
+> **What this measures (added 23 December, [ROOM](ROOM.md)):** whether the facts of the *known* proof are found, not whether the problem is solved. The real engine often solves it with other facts: in maps with 64 facts chosen by resemblance it closes 46%, where the count says 7%. Do not read the figures below as "problems solved".
 **Corrected after independent review, 23 December ([review](../../research/reviews/REVIEW_HELP_OR_HURT.md)).** Withdrawn: "own links do not pay for their places". It rested on counting a fact twice when two orders propose it. The question is open. "Strict" was not strict.
 
 **Why again.** The first replay ([own.py](own.py)) had three faults, found by an outside check. (1) A leak: for the 1,038 problems the engine closes with no facts, it stored the *human* proof's facts as "own" memory. (2) Own memory was starved: it learned from the 4,205 scored problems only, the human arms from every earlier theorem. (3) No zero point: at equal shares any further order takes places in the bundle, also a worthless one.

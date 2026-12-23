@@ -11,7 +11,7 @@
 - In library order nothing could show whether amount matters: not even a teacher's memory gained ([OWN8](../../experiments/loop3/OWN8.md)).
 
 ## Stage 0: does it hold with the real engine at all?
-**[LIVE1](../../experiments/loop3/LIVE1.md):** three real rounds on the known fields, memory only from the learner's own live proofs, about 1 problem in 100 visible. If own memory does not pay there, this loop is closed for this kind of memory and nothing below happens.
+**[LIVE1](../../experiments/loop3/LIVE1.md):** three real rounds on the known fields with 16 facts per try (at 64 there is little room, [ROOM](../../experiments/loop3/ROOM.md)), memory only from the learner's own live proofs, about 1 problem in 100 visible. If own memory does not pay there, this loop is closed for this kind of memory and nothing below happens.
 
 ## Stage 1, only if LIVE1 says yes twice: confirm on problems nobody here has seen
 All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.**
