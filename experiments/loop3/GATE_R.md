@@ -15,3 +15,11 @@ Every try ends with the same three finishers as before.
 **Procedure.** 40 problems to debug (seed 0), never scored; then 240 others (seed 1), once.
 **Forecast.** Applicable to at least 40% of number problems: .5. R/A at least 1.25: .4. R beats W: .8. R beats F: .5. R adds at least 5 points to A: .55.
 **What a pass would mean.** Moving problems between fields by structure-preserving maps saves real tries here, with maps found by a supplied pattern. It would not show that a learner discovers the idea of such maps, nor progressive gains.
+
+## Changes while debugging (40 problems, seed 0, never scored), before the count
+1. A map is applied to an equation only if it starts from the kind of thing the equation is about (found in the statement, not by name). First version also used maps in the wrong direction.
+2. Each try is run as three separate finishers with their own limits, because one that runs out of its limit ended the whole chain.
+3. `try a; b` had swallowed the rest of the line, so the reduction step had never run. Fixed with brackets.
+4. Facts that a finisher cannot take at all (218 of 3,858 for grind) are left out for that finisher, in every arm.
+5. The check for outdated names is switched off (it crashed and was slow).
+Applicable: 1,876 of 4,205 number problems, 45% (forecast "at least 40%", .5: hit).
