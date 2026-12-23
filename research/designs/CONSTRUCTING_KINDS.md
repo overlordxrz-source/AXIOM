@@ -1,0 +1,60 @@
+# What it takes to test capabilities 3 and 4 (23 December 2026, evening)
+*Status: a design argument with exploratory counts behind it. Not reviewed, nothing registered, no learner built. Follows the [reconciliation](../assessments/2026-12-23_RECONCILIATION.md).*
+
+**Answer first. The small machines cannot test capability 4 and are dropped as the main test for 3. They showed what is needed: a world with many independent *kinds* of description, not only many problems.**
+
+## 1. What the last gates showed (exploratory)
+|step on the 342 leftover machines|result|
+|---|---|
+|a kind invented by people, windows of cells on both sides ([gate 1](../../results/NEVER/gate1.txt))|proves 200|
+|a second kind, repeated blocks, on the other 142 ([gate 1b](../../results/NEVER/gate1b.txt))|proves 110; among them 83 of the 101 machines for which no automaton with up to 7 classes exists|
+|*within* that second kind: which block to try first? ([gate 2](../../results/NEVER/gate2.txt), [2b](../../results/NEVER/gate2b.txt))|the machine's own run: 10,981 moves. Experience with other machines alone: 16,563. Both together: 10,349, that is .94 [.80, 1.10] of the own run|
+
+Both kinds are published and use no memory ([Busy Beaver paper](https://arxiv.org/abs/2509.12337), section 4). There, windows settle 6,005,142 machines, repeated blocks 6,577, automata found one by one 40, and 13 needed their own proofs. No false proof in our controls (79 and 172 stopping machines).
+
+**Limits.** The leftovers are chosen as what other methods fail on. Gate 2 covers 247 machines in 107 branches and only the machines some block description proves. Two simple learners were tried, so "experience adds nothing" is not shown for every learner; a saving above 20% is excluded for this one.
+
+## 2. The point behind it: four levels
+|level|what is stored|in the small machines|independent units there|
+|---|---|---|---|
+|1|a solution|one machine's proof|thousands|
+|2|a description|one automaton, one block|hundreds|
+|3|a **kind** of description: a rule that makes descriptions|windows, repeated blocks, counting|**about three or four**|
+|4|a way of finding kinds|–|–|
+
+- **Fetching at one level is constructing at the level below.** Whoever has the kind "repeated blocks" makes a new description for a machine never seen. So your capabilities 1 and 3 are the same act at different levels, and capability 4 is capability 3 one level up.
+- **What helped across machines here was the kind, not the particular description.** *Caution:* I supplied the kind from the literature. This shows what a kind is worth, not that a system can find one.
+- **Each level has far fewer units than the one below.** That is why capability 4 is so hard to test: to show that the cost of finding a kind halves with experience takes roughly 20 to 31 independent kinds (80% power; assuming the cost of single kinds scatters by a factor of 3 to 4, which nobody has measured). A world with three kinds can never show it, however many machines it has.
+
+## 3. Sharper definitions
+- **Capability 3:** the system solves a problem through a description that is (a) not stored, (b) not reached by the best method without memory at the same total budget, (c) outside the starting language, shown by exhaustion, and (d) made by a kind the system formed itself.
+- **Capability 4:** with everything on levels 1 to 3 wiped and only level 4 kept, the next kind costs less to find than for a fresh start, and less again after more experience.
+- **Still supplied in any test:** some language in which kinds can be written. "Invents from nothing" is not testable; "forms a kind that was in no list it was given" is.
+
+## 4. What the world must have
+1. At least 30 independent kinds, counted before a learner is built. 2. Problems not made by us. 3. An exact, cheap check. 4. Strong methods without memory leave a real remainder. 5. For part of the remainder the starting language *provably* fails. 6. The problem alone does not give the kind away. 7. Runs on this Mac.
+
+**First candidate to count: laws of one operation.** Example: xy = yx, or x(yx) = y. There are 4,694 such laws with at most four operations, and the question is whether one law forces another. Every law is a small world of its own. A new description would be, for example, coordinates in which the strange operation becomes ordinary addition and multiplication. That is what D001 found once: xy + x + y became plain multiplication. One good description of a law answers thousands of questions at once, so the price of finding it can be paid back within a single law.
+- *Known:* all 22,028,942 questions were settled by a public project ([report](https://arxiv.org/abs/2512.07087)), mostly with older automatic methods. So there is an answer key, no hope of new theorems, and a danger that I bring in the known kinds.
+- *Against it:* small tables may settle nearly everything, as small automata did here. Then it is dropped the same way.
+
+**Gates, all without a learner, in this order**
+|gate|question|stop if|
+|---|---|---|
+|K1|what is left after small tables and simple rewriting, and how many laws does it touch?|fewer than 200 laws|
+|K2|how many different kinds are needed for the remainder?|fewer than 30|
+|K3|does the law itself tell which kind it needs, without experience?|it closes 60% of the gap between blind order and being told|
+
+My odds that this world passes all three: about 1 in 6. K2 is the likeliest to fail.
+
+## 5. The experiment, if a world passes
+Equal total budget, all learning and failures charged. Arms: stored descriptions only (1); same experience as search order only (2); full system (3); **levels 1 to 3 wiped, level 4 kept (4)**; level 4 reset; experience shuffled, unrelated, or misleading; kinds drawn blindly; best method without memory; kinds supplied by people (positive control and upper limit).
+**Passes 3** if the full system beats arms 1, 2 and the best method without memory on problems that meet (a) to (d). **Passes 4** if the wiped arm still beats a fresh start and its cost falls over the sequence of kinds. **Fails** if either interval includes no gain at the planned size. Which margin counts is fixed before the run.
+
+## 6. Nearest published work
+|work|what it shows|what it leaves open|
+|---|---|---|
+|Code2Inv ([2018](https://proceedings.neurips.cc/paper/2018/hash/65b1e92c585fd4c2159d5f33b5030ff2-Abstract.html), section 5.3, read)|a pre-trained searcher needs fewer checks on "new" programs|those are the *same* programs with irrelevant variables added; the grammar is supplied; I found no charge for pre-training|
+|DreamCoder, STEVIE, TheoryCoder-2 (from [raw notes](../literature/raw_2026-12-23/notes.md), **not rechecked**)|systems that build named abstractions and reuse them, once across domains, once with learning charged|whether forming the *next* abstraction gets cheaper|
+|automata proofs for small machines (Busy Beaver paper, section 4 read through a reader agent)|people invented the kinds; per-machine settings by grid search|no learning mentioned in what was read|
+Only a handful of searches so far. "Nobody has tested capability 4" is my impression, not a finding.
