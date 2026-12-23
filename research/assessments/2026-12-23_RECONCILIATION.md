@@ -1,0 +1,71 @@
+# Where AXIOM stands, what survives, what comes next (23 December 2026, evening)
+*Asked for in the [directive](../directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) and the [handoff](../directives/2026-12-23_ACCOUNT_HANDOFF.txt) before any substantial new experiment. My own judgement, not reviewed. Counts on small machines are exploratory.*
+
+## 1. The state, by your four capabilities
+|capability|shown in AXIOM|not shown|
+|---|---|---|
+|1. Retrieve something that exists|yes. LIVE1: own proofs beat plain resemblance by 1.6 in 100. Small machines: stored descriptions prove 97 / 75 / 43% of other machines that need 5 / 6 / 7 classes|that memory beats a second good order without memory (+0.24 [−0.86, 1.09])|
+|2. Learn a better search order|on easy cases only (four-state machines: 91% of the possible saving)|on machines nothing stored solves: two learned orders cost 1.03 and 1.04 times the best fixed order|
+|3. Construct a description that was not available|without experience: D001/D002 found new coordinates, at 14 times the price of a direct check (D003)|that experience helps in constructing. **Never tested**|
+|4. Get better at constructing|nothing|**never tested**|
+
+**LIVE2 is finished and [reviewed](../reviews/REVIEW_LIVE2_RESULT.md): dropped.** "1 in 100" was the size fixed beforehand as worth having, not an estimate. The estimate is +0.11 [−0.53, 0.74]. But memory and cosine solve *different* problems (157 and 150 by one only), and the two together solve more than the best two word orders together: +0.87 in 100 [0.38, 1.35], strict filter +0.58 [0.10, 1.00]. Found after the verdict; the fields are used up. It is ordinary diversification, not synthesis. My first wording ("memory gives nothing that comparing statements does not give") was wrong and is withdrawn.
+
+**Small machines that never stop** ([notes](../ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md), `results/NEVER/`). Question: does a tiny program run for ever? Proof: a description of its tape in a few classes that its moves never leave.
+- Knowing the right description is worth a factor of thousands: 61 moves against 383,817 at 7 classes.
+- Ordering the search by experience saved nothing where nothing stored fits. This refutes two hand-made tables in one search procedure, not ordering in general.
+- **A rival that had been left out:** remembering only the last few symbols, with no experience at all, proves 71% of those "new" machines, and cuts their average cost to a quarter. The population used so far was too easy.
+- Left after stored descriptions *and* that rival: 342 held-out machines in 132 branches. For 204 of them no description with up to 7 classes exists (searched completely; the right half of the tape is kept exactly).
+- The two "refused" cases were searches that ran out of budget, not failed proofs. Copies between branches: 10 of 306; they could only have flattered memory, so they do not explain the null.
+
+## 2. The strongest surviving hypothesis
+**Experience with constructing descriptions makes constructing the next one cheaper, for problems whose description is neither stored nor readable from the problem itself.** It survives because nobody here has tested it, not because something supports it. The one hint: for machines of 5 and 6 classes left over, 34 of 38 needed descriptions differ from a stored one in at most two places, against 7 of 38 for equally many random ones. Trying all such changes blindly would cost more than searching afresh.
+
+**The strongest competing explanation: the problem itself says more about how to describe it than other problems do.** Three results lean that way: the last-few-symbols rival, the second word order in LIVE1, and the direct check in D003.
+
+My odds that the hypothesis wins in the world below: about 1 in 5 for capability 3, below 1 in 10 for capability 4.
+
+## 3. What I would do next
+**The smallest fair test, on the machines that survive every cheap method.** Same total budget for all, every failed attempt and all earlier learning charged:
+|arm|what it can show|
+|---|---|
+|stored descriptions only|1|
+|same experience, used only to order a fixed search|2|
+|full system: builds new descriptions from parts and changes learned earlier|3, if it beats both arms above and the best method without memory|
+|the same with its *store wiped*, only its way of building kept|4, if it still wins and its cost falls with experience|
+|its way of building reset, store kept; experience shuffled; parts drawn blindly|causes|
+|the best method without memory (last symbols, then search, best mixture)|the rival to beat|
+
+**What a pass would not show.** The language of descriptions (finite automata) is supplied. A pass means: builds members of a supplied language that it could not reach before. It does not mean: invents a new *kind* of description. **What the stronger claim needs:** the 204 machines where the supplied small descriptions provably do not exist, a system that must extend its own language to solve them, and a positive control showing that kinds invented by people (repeated blocks, counting) do solve some of them.
+
+**First, two cheap gates, no learner:** do human-made kinds open a fair part of the leftovers? Does past experience say anything about the needed description beyond what the machine's own run says? If either fails, this world is dropped for capabilities 3 and 4.
+
+## 4. Where I disagree
+- **With your four-way split, in one point.** In a fixed language, "constructing" can always be re-described as "searching in a better order". The split becomes real only with a test: not stored, not reached by the best method without memory at the same budget, and, for the strong form, provably not in the language.
+- **With the picture that a better representation beats the problem's difficulty.** Translating, solving and translating back is itself a method for the original problem. So with all costs charged it can never beat the best method there is; it can *be* that method. The open question is only how cheaply it is *found*.
+- **With ChatGPT's handoff:** nothing factual is wrong. Its question about wins by one method only was the useful one and changed our reading of LIVE2.
+- **With my predecessor:** the leftovers were called new although the cheapest rival had not been charged.
+
+## 5. Three programmes, each with its own way to fail
+|programme|its claim|what would count against it|now|
+|---|---|---|---|
+|Vagalinski Conjecture (H1)|structurally different problems share discoverable invariants that fix optimal reasoning|a natural set of different problems where no shared description lowers total cost, though supplied ones do|open; F010 is a theorem about the price of information inside it, not evidence for it|
+|Structural intelligence (H2)|building, keeping and pruning connections is what makes reasoning cheaper|equal experience without that organisation does as well|open; small negatives only|
+|HRLR (H3)|a workspace of relations of relations makes further discovery cheaper|the complete loop loses to the same loop with a part removed|never built, so not tested|
+
+**Do they meet?** One candidate, unproven: what a system carries with it is worth exactly what it says about the *decisive choice* that the problem does not say cheaply. F010, LIVE1/2 and the small machines can all be read that way. Part of this is true by definition (the value of information), so it is a common yardstick, not yet a discovery. It would become one if the measured quantity predicted savings in a world it was not fitted to.
+
+## 6. Your formulations, sorted
+|formulation|status|
+|---|---|
+|every finite, fully specified problem with a stated cost has a best path|true by definition|
+|*every* problem has a best method|**false:** some computable problems have no fastest program (Blum 1967, speed-up theorem)|
+|a change of description can turn hopeless into easy|established for examples, here and in the literature|
+|it can do so for every problem|false once translation is charged (section 4)|
+|experience always makes discovery cheaper|false: impossible if past problems say nothing about new ones|
+|experience makes discovery cheaper on repeats|true, and only capability 1|
+|experience makes *constructing descriptions* cheaper on new structures|testable, open, the target|
+|wrong answers contain usable information|true in some systems, false when only "wrong" is reported; whether a system can use it *causally* is open|
+|intelligence is the capacity to discover such transformations|a definition, not testable as it stands|
+|one principle lies behind all of it|too vague today; see the yardstick above|
+The original conjecture stays on file unchanged; none of these rows replaces it.
