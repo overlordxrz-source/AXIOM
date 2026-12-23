@@ -8,6 +8,7 @@
 
 ---
 # Outcome (exploratory, not reviewed; a replay, and the review of OWN11 found that the real engine closes many of these problems without memory by other proofs) · [numbers](../../results/LOOP3/own13_numbers.txt) · [sequences](../../results/LOOP3/own13_sequences.txt) · [maps](../../results/LOOP3/own13_maps.txt)
+**Added 23 December, after the live test ([FORESEE](FORESEE.md), reviewed):** by its rule this finding holds for replays only. With the real engine nearness still tells where memory beats *plain resemblance* (numbers and maps), but it is not shown to say anything about memory that it does not also say about a second word order, and acting on it saves nothing.
 |closed, mean of three draws|numbers|sequences|maps|
 |---|---|---|---|
 |no memory|709|1,287|565|

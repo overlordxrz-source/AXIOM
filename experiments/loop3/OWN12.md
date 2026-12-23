@@ -9,6 +9,7 @@
 
 ---
 # Outcome (exploratory, not reviewed; a replay, and the review of OWN11 found that the real engine closes many of these problems without memory by other proofs) · [figures](../../results/LOOP3/own12.txt)
+**Added 23 December, after the live test ([FORESEE](FORESEE.md), reviewed):** by its rule this finding holds for replays only. With the real engine nearness still tells where memory beats *plain resemblance* (numbers and maps), but it is not shown to say anything about memory that it does not also say about a second word order, and acting on it saves nothing.
 |gain of own links over no memory, per 100 closable problems|numbers|sequences|maps|
 |---|---|---|---|
 |farthest fifth|**−4.0 [−6.5, −0.9]**|−0.1 [−2.3, 2.6]|+0.3 [−1.2, 1.1]|
