@@ -3,7 +3,7 @@
 ## START HERE: 23 December 2026, evening (~18:35 GMT)
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
 
-**Governing messages, newest first:** [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their message with the four capabilities ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs, at most 2 subagents.
+**Governing messages, newest first:** [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their [message with the four capabilities](research/directives/2026-12-23_FOUR_CAPABILITIES.md) ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs, at most 2 subagents.
 
 |item|state|where|
 |---|---|---|
