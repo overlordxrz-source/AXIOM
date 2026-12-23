@@ -23,7 +23,7 @@ Files resampled within fields, fields pooled, each field reported. If LIVE1's co
 
 ---
 # Outcome (added 23 December 2026, after LIVE1; everything above is the stamped text, git 7cabb8c)
-*Run once on LIVE1's raw outcomes. Status: computed, independent review pending.*
+*Run once on LIVE1's raw outcomes. Status: computed, [independently reviewed](../../research/reviews/REVIEW_LIVE1_RESULT.md): the three answers stand. Wording corrected the same day.*
 
 **1. No by the rule. 2. No. 3. No.**
 
@@ -41,8 +41,10 @@ L2 − N by fifths, farthest to nearest: +0.28 [−0.32, 0.85], +1.32, +1.54, +2
 
 **What this says.**
 - The learner can see beforehand where memory beats *plain resemblance*. That half of OWN12 now holds live, carried by numbers and maps. That the signal concerns *memory*, and not any second order, is not shown. The program's line "it foretells a second order without memory as well" says too much: that slope is not shown either.
-- **Acting on it saves nothing, for a simple reason: with a quarter of the places, memory does no visible harm even to the farthest fifth.** There is nothing to win by withholding it. Memory does lose 351 problems that resemblance alone closes; knowing them all beforehand would add 1.97 per 100. Nearness does not find them.
+- **Acting on it saves nothing, for a simple reason: with a quarter of the places, memory does no visible harm even to the farthest fifth.** There is nothing to win by withholding it *according to nearness* (*corrected, the last three words were missing*). Memory does lose 351 problems that resemblance alone closes; knowing them all beforehand would add 1.97 per 100. Nearness does not find them.
 - The signal does not show either where a second try with memory is worth more than a second try without.
-- Not excluded: another signal. By the rule none is tried on these data.
+- **Nearness is above all a sign of easy problems** (*added after review*): without memory the engine closes 10% in the farthest fifth and 48% in the nearest.
+- Not excluded: another signal. By the rule I try none on these data.
+- *Seen by the reviewer, exploratory, one of seven signals tried:* how concentrated the remembered problems' votes are (the first fact's share of all votes, known before the try) tells where memory beats X: slope +6.25 [4.17, 8.56], in all three fields. But proofs re-dealt at random show a slope too (+3.38 [0.18, 5.80]), except within files (−0.36 [−4.29, 3.07]), and acting on it is not shown to pay. A hypothesis for fresh data, no result.
 
 **Forecasts.** 1: .45, no (slope of L2 − N alone .60, yes) · 2: .05, no · 3: .35, no · farthest fifth below 0 as a number .65, no (+0.28).

@@ -64,7 +64,7 @@ All positive results on own memory so far are replays: a problem counts as close
 
 ---
 # Outcome (added 23 December 2026, after the run; everything above is the stamped text, git 0abb3e5)
-*Run 05:41 to 07:27 GMT, 119,569 tries, every stage complete. Raw outcomes committed (25653e5) before scoring; scored once (1f27fab). Status: computed, independent review pending.*
+*Run 05:41 to 07:27 GMT, 119,569 tries, every stage complete. Raw outcomes committed (25653e5) before scoring; scored once (1f27fab). Status: computed, [independently reviewed](../../research/reviews/REVIEW_LIVE1_RESULT.md): the verdict stands (own code, blind: L2 − X +0.24 [−0.81, 1.07]; all 119,569 bundles rebuilt identically; 90 of 90 engine repeats agree; no leak). Wording corrected the same day, list at the end.*
 
 **Verdict by the table: no more than a second order without memory was shown. No download, no claim for memory; X joins the rival from now on.**
 
@@ -80,6 +80,8 @@ All positive results on own memory so far are replays: a problem counts as close
 |L2 − L1|+1.08 [0.71, 1.42]|410 / 218|
 |L1 − N|+0.56 [0.10, 1.02]|469 / 370|
 |T − N (1,200 per field)|−0.06 [−1.03, 1.12]|98 / 100|
+|*P − N (added after review, no registered contrast)*|−0.48 [−1.01, −0.04]| |
+|*L1 − X (added after review, no registered contrast)*|−0.84 [−1.68, −0.17]| |
 
 Closed, of 17,828: N 4,750, X 4,999, L1 4,849, L2 5,041, P 4,665.
 **By field, L2 − X:** numbers +1.42 [−0.29, 3.91], sequences −1.46 [−3.44, 0.32], maps +1.07 [0.12, 1.75]. The maps figure is one of three fields and carries no verdict.
@@ -87,10 +89,10 @@ Closed, of 17,828: N 4,750, X 4,999, L1 4,849, L2 5,041, P 4,665.
 **Second try** (no verdict), of 6,543 failures: M2 379, X2 348, B2 158. M2 − B2 +3.38 [2.24, 4.51]; M2 − X2 +0.47 [−0.80, 1.58].
 
 ## What this says, and what not
-1. **With the real engine the learner's own proofs help it close more new problems than plain resemblance does, and more of them help more** (none → one round → two rounds; an eighth → all). Earlier only replays said so. Links matter: the same proofs re-dealt among the problems do harm. As the rules say, D harms, so L2 above D says at least "unrelated facts cost places".
-2. **A second word order without any memory gains as much.** So there is no evidence that remembering is worth more than a second way of comparing statements. "Discovery gets progressively cheaper" is **not** shown: the lead over the strong rival is not shown, and growth was measured only against less memory. As the rules say, more proofs also means nearer proofs: this is look-up of neighbours, not structure.
+1. **With the real engine the learner's own proofs help it close more new problems than plain resemblance does, and more of them help more** (one round +0.56, two rounds +1.63 over none). Earlier only replays said so. *Corrected:* of the lead over an eighth of the stock (+2.11) about .5 is harm done by a thin stock, which closes slightly *fewer* problems than no memory. The step from one round to two (+1.08) is free of that, but mixes amount, nearness and how the proofs were earned. Links matter: the same proofs re-dealt among the problems do harm. As the rules say, D harms, so L2 above D says at least "unrelated facts cost places".
+2. **Against a second word order without any memory no difference was shown** (+0.24 [−0.86, 1.09]; *corrected, said "gains as much"*). Against this rival the same memory goes from −0.84 after one round to +0.24 after two. So there is no evidence that remembering is worth more than a second way of comparing statements. "Discovery gets progressively cheaper" is **not** shown: the lead over the strong rival is not shown, and growth was measured only against less memory. As the rules say, more proofs also means nearer proofs: this is look-up of neighbours, not structure.
 3. Not excluded: a lead over X of up to 1.1 per 100. Not shown either: that memory and X are equal.
-4. The human's facts add 11.5. Memory reaches about a seventh of that.
+4. The human's facts add 11.5. Memory reaches about a sixth of that (1.97 on the same 3,600 problems; *corrected, said a seventh, which divided two different samples*).
 
 ## Seen afterwards (exploratory, chosen after the score; [after.txt](../../results/LOOP3/live1/after.txt))
 - Memory and X change different places and close different problems. Of the 16 facts X changes 1.5, L2 changes 3.5, and they share 0.05. Of the failures of N, M2 closes 379, X2 348, one of the two 625; the pair without memory, B2 or X2, 425. This suggests memory could add *on top of* X. It is not a result: any third, different order might do the same, and that control was not run.
@@ -111,4 +113,11 @@ Closed, of 17,828: N 4,750, X 4,999, L1 4,849, L2 5,041, P 4,665.
 |T − N above 0|.55|no|
 |M2 above B2 / above X2|.65 / .45|yes / no|
 
-The row that came had no forecast of its own; mine imply about .10. I was too pessimistic about memory against resemblance and did not see that the rival would take the whole lead.
+The row that came had no forecast of its own; mine imply about .10. I was too pessimistic about memory against resemblance and did not see that the rival would take most of the lead (1.40 of 1.63; *corrected, said the whole*).
+
+## Added after the review
+- **The "not shown" is weaker than planned.** The stamped text says a true lead of 1.0 shows in about 85 of 100 runs. That holds for L2 − N (error .32). For the deciding L2 − X the error came out at .48: about 55 of 100. A lead above about 1.1 is excluded, a smaller one is not.
+- **The fields disagree:** numbers and maps lean to memory, sequences to X. One sequence file (427 problems) alone moves L2 − X from +0.55 to +0.24.
+- **Memory is not just re-ranked resemblance:** of the 642 problems that L2 closes and N does not, 237 proofs use a fact beyond place 64 of resemblance (reviewer's count).
+- **On top of X?** The reviewer ran a small check, exploratory: of 1,000 problems that N *and* X fail, own memory closes 47, a third order without memory (cosine of the statements' symbols) 35, difference +1.2 [−0.4, 2.6]; the facts stated last before the problem 13. So not any third order does the same, but a lead over a sensible one is not shown. Followed up once, in [LIVE2](LIVE2.md).
+- **What may be claimed:** with this engine and 16 facts per try, facts from the learner's own proofs of similar problems close 1.6 more problems per 100 than plain resemblance, and two rounds of proofs give more than one. A second order of resemblance without memory gives 1.4. That memory is worth more than such an order was not shown.
