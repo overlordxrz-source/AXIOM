@@ -1,0 +1,16 @@
+not proved: 92 | at least one try too large: 85 | every try at depth 4 too large: 61
+(1, 50, 'refused') 184
+(1, 400, 'refused') 184
+(2, 50, 'refused') 154
+(2, 50, 'too large') 30
+(2, 400, 'refused') 146
+(2, 400, 'too large') 38
+(3, 50, 'refused') 64
+(3, 50, 'too large') 120
+(3, 400, 'refused') 56
+(3, 400, 'too large') 128
+(4, 50, 'refused') 33
+(4, 50, 'too large') 151
+(4, 400, 'refused') 27
+(4, 400, 'too large') 157
+classes used where proved: over 100: 49 over 150: 25 of 250

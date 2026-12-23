@@ -1,7 +1,9 @@
-# Two worlds down, and what they have in common (23 December 2026, late evening)
+# Two worlds examined, and what follows (23 December 2026, late evening)
 *Exploratory; not independently reviewed. Follows [the design](../designs/CONSTRUCTING_KINDS.md) and its [review](../reviews/REVIEW_NEVER_AND_KINDS.md).*
 
-**In short.** Both worlds considered for your capabilities 3 and 4 fail for the same reason: *asking the problem itself is cheap, so experience has little left to say.* Capability 3 **without** experience works well in one of them. Whether experience can add to it has to be tested where asking is dear.
+**In short.** On the small machines a rule *we supplied*, using only the machine's own behaviour and no experience, builds most of the descriptions that plain search misses. So experience has little room to add anything there. The laws of one operation are *parked*, for a different reason: probably too few kinds, which nobody has counted.
+
+> **Corrected the same night, four errors of mine.** (1) ~~Capability 3 is met without experience.~~ No: we supplied the rule, and by our own definition that does not count. (2) ~~K1 stops.~~ On the published figures K1 *passes*; K2 is undecided. (3) ~~Both worlds fail for the same reason.~~ They do not. (4) ~~No size limit was hit.~~ 85 of the 92 failures hit it. Baxter's theorem was also stated too broadly (section 4).
 
 ## 1. Small machines: the problem gives its description away (gate K0: stop)
 **Method, no memory, no named kind:** two stretches of tape count as the same if the machine *reacts* to them alike: entered in any state, it leaves in the same state, and what it leaves behind is again alike, down to a small depth. One representative per class gives a finite description; the unchanged checker then says whether it proves anything. Code `react.cpp`, `k0.py`; figures [k0](../../results/NEVER/k0.txt), [k0b](../../results/NEVER/k0b.txt).
@@ -13,14 +15,17 @@
 |all|250. Together with both human kinds 325; 17 remain|
 |sample of 2,500 ordinary hard machines (4 to 7 classes)|99.6%, mean 5,907 moves|
 
-Checks: 0 of 172 stopping machines wrongly proved; a second checker, written differently, accepts all 75 proofs tried; none of the 15 stops within 20 million steps. Descriptions have up to 198 classes, so *no size limit was hit that search could have reached*. Failures cost more than for blocks (mean 96,638 against 39,550 moves on the 110).
+Checks: 0 of 172 stopping machines wrongly proved; a second checker, written differently, accepts all 75 proofs tried; none of the 15 stops within 20 million steps. ~~Descriptions have up to 198 classes, so no size limit was hit that search could have reached.~~ **The room for 200 classes did limit it:** in 85 of the 92 failures at least one description was too large ([k0c](../../results/NEVER/k0c.txt)), so 250 is a lower bound for this rule. The gate was announced as "a general compressor on the tape"; I ran this rule instead, as the forecast (#35) says. Failures cost more than for blocks (mean 96,638 against 39,550 moves on the 110).
 
 **Read carefully:**
-- This *is* a system constructing a description it was not given, on problems where plain search fails, with all costs charged. In that sense capability 3 is met **without experience**. The language (automata) and the rule "same reaction, same class" are supplied. The rule is an old idea (Myhill and Nerode; bisimulation; from memory, not looked up), so nothing here is claimed as new.
-- It leaves experience almost nothing to add. **This world is dropped for capability 3 as well.**
+- ~~This is a system constructing a description it was not given; capability 3 is met without experience.~~ The program builds descriptions nobody gave it, where plain search fails, with all costs charged. **But we supplied the rule** ("same reaction, same class") and the language (automata). By [definition (d)](../designs/CONSTRUCTING_KINDS.md) that is not capability 3. It is a very strong rival *without memory*, which any claim for capability 3 here would have to beat. The rule is an old idea (Myhill and Nerode; bisimulation; from memory, not looked up), so nothing here is claimed as new.
+- With both human kinds it leaves 17 machines. **This world is dropped for capability 3 as well,** because too little is left, not because the capability was shown.
 
-## 2. Laws of one operation: ruled out by published figures (gates K1, K2: stop, nothing computed)
-From the [project's report](https://arxiv.org/abs/2512.07087), read through a reader agent: one automatic prover settles every true case; tables of size 2 to 4 refute over 96% of the false ones; about two dozen refutations needed constructions of their own; the report names roughly ten families of construction. We need at least 30 kinds. Also: a plain network guessed the answers with 99.7% accuracy from labelled pairs, so labels leak heavily between laws.
+## 2. Laws of one operation: parked (K1 passes, K2 undecided; nothing computed)
+From the [project's report](https://arxiv.org/abs/2512.07087), read through a reader agent: one automatic prover settles every true case; tables of size 2 to 4 refute 96 to 99% of the false ones (its totals disagree with each other).
+- **K1 passes.** What the tables leave touches at least 309, 473 or 715 laws, depending on which of its totals is right (n laws make n(n−1) pairs). The threshold was 200.
+- **K2 is undecided.** The report does not say how many kinds there are. It names roughly ten families and speaks of about two dozen refutations with constructions of their own. By our rule for "different kinds" nobody has counted. Reaching 30 looks unlikely to me.
+- A plain network guessed the answers with 99.7% accuracy from labelled pairs. So labelled experience says a great deal *there*. It may only have learnt that implications chain together; the authors name this, and the control was not run.
 
 ## 3. The pattern
 |case|what the problem itself said cheaply|what experience added|
@@ -29,13 +34,14 @@ From the [project's report](https://arxiv.org/abs/2512.07087), read through a re
 |LIVE1, LIVE2|the statement's own words|no lead over a second word order (but different problems solved)|
 |small machines, choice of block|the machine's own run|.95 [.83, 1.07], not shown|
 |small machines, the kind itself|the machine's reactions|not tested; little room left|
+|laws of one operation|small tables|**much, it seems** (labelled pairs, 99.7%), cause open|
 
-**Proposal (a yardstick, partly true by definition):** what experience can save is bounded by what it says about the decisive choice *beyond what cheap questions to the problem already say* ([bound](../ideas/WILL_MEMORY_HELP.md), section 1). F010 is about the other side of the same scale: the price of questions. **It makes a prediction that can fail:** raise only the price of asking, leave everything else alone, and the value of the same experience must rise from about nothing. If it does not, the yardstick is wrong or the experience was empty.
+**Proposal (a yardstick, partly true by definition):** what experience can save is bounded by what it says about the decisive choice *beyond what cheap questions to the problem already say* ([bound](../ideas/WILL_MEMORY_HELP.md), section 1). F010 is about the other side of the same scale: the price of questions. ~~It makes a prediction that can fail: raise the price of asking, and the value of experience must rise.~~ Nearly automatic, and "or the experience was empty" removed the last way to fail. The price of asking is only a check that the set-up works, **not the question.**
 
 ## 4. What theory has already settled
 **Baxter (2000), read in the source** ([paper](https://arxiv.org/abs/1106.0245), introduction and section 3): if tasks come from one common source, the examples needed per task fall like a + b/n with the number n of tasks learnt together, down to what someone would need who was told the right features; and features that suit enough tasks also suit new ones from the same source.
-- So "experience with other problems can make a new one cheaper through a better representation" is **an established theorem, counted in examples, for problems from one source.** It is not open.
-- **What it does not cover:** computing cost; problems from *another* source; finding the *next* representation faster than the last.
+- So "experience with other problems can make a new one need fewer *examples*" is established for problems from one source, **when the learner chooses among representations it was supplied with.** (a + b/n is an upper bound for particular classes of features.)
+- **What it does not cover:** *constructing* a representation outside the supplied family (your capability 3); computing cost; problems from *another* source; finding the *next* representation faster than the last.
 - **If the problems have nothing in common, no gain is possible.** "Genuinely unfamiliar" therefore has to mean: new at one level, related at a deeper one. How far that reaches is the real question.
 
 ## 5. A contradiction in my own requirements
@@ -48,4 +54,4 @@ I asked for natural problems *and* at least 30 kinds. Natural fields seem to hav
 Only both together would speak for your founding idea. The first alone must be reported as "possible in a world built to allow it".
 
 ## 6. Next
-The first part, smallest version: hidden rules that can only be learnt by paid questions, several levels of common structure, the dials above, and the rival "ask the problem more" at the same total budget. **Before building:** a design with its ceiling calculated for every setting of the dials, so that we know beforehand what the best possible learner would gain, and an attack on that design by a fresh reviewer.
+**The question is capability 4:** total cost, computing included, of forming the k-th kind, with the stored kinds wiped and only the way of forming them kept, against a fresh start. One whole learning sequence is one unit. A learner told the generator's family is only the upper limit, since choosing from a supplied family is Baxter again. Main rival: "ask the problem more" at the same total budget. **Before building:** earlier work here and in print, then the ceiling with a stop rule, then a fresh reviewer's attack.

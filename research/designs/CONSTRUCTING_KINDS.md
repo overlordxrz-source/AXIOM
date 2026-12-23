@@ -10,7 +10,7 @@
 > 4. *Experience was not charged.* Trying everything on everything cost about 143 million moves. Perfect knowledge could save at most about 2.2 million on these 247 machines. Gathered this way it could not have paid back.
 > 5. **A cheap gate that could justify dropping it for 3 (K0):** does a general compressor without memory, run on the machine's own tape, come up with "repeated block" by itself? If so, the problem gives the kind away and little is left for experience.
 
-> **Gates K0, K1 and K2: stop (23 December, late evening).** The machines' own reactions give the description away (81 of 110, no memory), and published figures rule out the laws of one operation. Both worlds are dropped for capabilities 3 and 4. Why, and what follows: [when experience can pay](../assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md).
+> **Gates (23 December, late evening).** *K0: stop.* A supplied rule without memory builds the description from the machine's own reactions (81 of 110); small machines are dropped for capabilities 3 and 4. *K1: passes* on published figures (at least 309 laws left, threshold 200). *K2: undecided*, 30 kinds unlikely; the laws of one operation are parked. ~~K1 and K2: stop.~~ Why, and what follows: [when experience can pay](../assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md).
 >
 > **After the review (23 December, late evening).** All 310 proofs confirmed by a second checker; numbers upheld. What changes:
 > 1. **"Kind" and "level" are relative to a language and a budget,** not facts about the world. "Repeated blocks" is a new kind if the language stops at 7 classes, and plain search if it stops at 12. 251 machines have nothing up to 7 classes, a third of them yield at 8.
