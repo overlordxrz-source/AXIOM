@@ -1,0 +1,31 @@
+# Can a system see beforehand whether what it has accumulated will help or hurt?
+*Owner's question, 23 December 2026: "whether the system can autonomously recognize when accumulated relationships will help or hurt future discovery, before paying the cost of using them." Theory note, written before any test. Not reviewed. Elementary; parts are known (see the end).*
+
+## 1. What foresight is worth: a ceiling
+Several stores of knowledge (one of them may be "no memory") each propose an order of tries. Store a needs T_a tries on the present problem. Give store a the share w_a of the tries (Σ w_a = 1). Then the search ends after about min_a T_a/w_a tries.
+**Two stores.** Equal shares cost at most twice the better store, on every problem. So **perfect foresight about "use memory or not" can save at most a factor of two** over running both side by side, in every total and every average. ([Known here since 20 December](../foundations/H3/COST_OF_EXPERIENCE.md), Result 2; this is its other half.)
+**k stores.** Perfect foresight saves at most a factor of k over equal shares.
+**A signal φ seen beforehand.** Let J be the store that ends the search when shares may depend on φ. The mean saving, in doublings, over the best shares that ignore φ is at most **I(J; φ) ≤ log₂ k**.
+*Proof.* Let w^φ be the best shares given φ, r^φ(a) = P(J = a | φ), and r̄ the average of r^φ. Without φ use r̄: on each problem this costs at most T_J/r̄_J. So the saving is at most E[log₂(w^φ_J / r̄_J)] ≤ E[log₂(r^φ_J / r̄_J)] = I(J; φ), since Σ r log w is largest at w = r. ∎
+**Reading.**
+1. For *one* memory against none, the right protection against harm is not foresight but running both. Foresight is worth at most one doubling.
+2. Foresight becomes valuable when there are **many** stored relationships, each useful rarely. Then not knowing which costs up to log₂ k doublings, and k grows with experience. **That is the point at which accumulating knowledge can start to hurt, and at which recognising relevance pays.**
+3. What cannot be interrupted is outside this bound: overwriting a learned representation, wrong results accepted as true, the cost of reading the memory. For those, keep a copy, keep the check, and charge the reading.
+
+## 2. What can be seen beforehand, and when
+A stored relationship can only be recognised in advance if it **says something about what is cheap to look at**. Let the relationship give the cheap observations D the probability P_m(D), and let P_0(D) be the probability without it. All advance evidence is in the ratio λ = P_m(D)/P_0(D).
+- **It cannot be fooled often.** If the relationship does not hold here (D follows P_0), then P(λ ≥ c) ≤ 1/c (Markov). No other assumption is needed.
+- **It is recognised quickly if it is informative:** if it holds, log₂ λ grows on average by the information D carries about it, per observation.
+- **A relationship with no cheap consequence is not recognisable before use.** So a memory should keep each relationship *together with its cheapest consequence*, a test.
+
+But *true here* is not *useful here*. In [L1](../../results/LOOP/L1_L2_READING.md) knowing how often a law is true left the bill at 73 times the best order; knowing which laws matter brought it to 1.44. So the estimate must have two parts:
+
+  **expected gain = P(it holds here | cheap evidence) × (what it was worth where it held) − cost of looking.**
+
+The first part comes from the new world, the second from the old ones. Only the second can be accumulated.
+
+## 3. A cheap consequence every web of relationships has: agreement
+Relationships of the kind "problems like this one needed that fact" make a prediction before any try: **problems that resemble the present one should agree with each other** about what they needed, more than chance. If the stored links are wrong or irrelevant here, they disagree. This can be seen without solving anything. It is the signal I would test first.
+
+## Known work
+Learned knowledge that slows a problem solver is the *utility problem* (Minton 1988, explanation-based learning; the remedy was to estimate each rule's saving × frequency − cost of matching, from past use; COMPOSER made it statistical). Choosing a method per problem from features: algorithm selection and portfolios. Seeing negative transfer before training: transferability scores. Finding which stored fact a proof needs: premise selection. I found no statement of the bound in section 1; that is a weak sign, since it is a standard coding argument. Only search summaries were read.
