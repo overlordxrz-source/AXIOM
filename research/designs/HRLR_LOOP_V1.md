@@ -10,9 +10,9 @@ Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does 
 ## What the counts say the loop must look like
 |count|result|consequence|
 |---|---|---|
-|X17 gate A|on physics formulas a supplied change of representation is worth 16 bits; frequencies 4; links and parts nothing shown|**the thing to be learned is the change of representation,** not a store of answers or links|
+|X17 gate A|on physics formulas a supplied change of representation shortens the description by about 14 bits, frequencies by 4 (3 times fewer tries in the typical case); links and parts nothing shown|**the thing to be learned is the change of representation,** not a store of answers or links|
 |[L2](../../results/LOOP/l2.txt)|power laws apply in 74% of formulas, joint rescalings in 42%, sums and differences in 8%. They are *met* after 1, 2 and 8 solved formulas in the median (95%: 3, 6, 31)|these three kinds, defined by hand, are usually met early inside one world. ~~Then the curve must go flat, whatever the learner.~~ *Whether use of them saturates was not measured.* Early progress in one world can therefore be a one-time gain, so "progressively" must also be tested by **changing the world**|
-|[T3, T4](../assessments/2026-12-22_TRANSFER_CORRECTION.md)|for variants keep the winner with most slack, for fresh problems the best record across problems; experience harms when the world reverses|the loop must be able to notice which case it is in, and to unlearn|
+|[T3, T4](../assessments/2026-12-22_TRANSFER_CORRECTION.md)|in one toy: for variants the winner with most slack is about as good as the best record, for fresh problems the best record wins from about three problems on, and is the strategy fitted to the average weights; experience harms when the world reverses|the loop must be able to notice which case it is in, and to unlearn|
 |[Result 2](../foundations/H3/COST_OF_EXPERIENCE.md)|running memory and no memory side by side never costs more than twice|always do so|
 
 ## The world and the problem

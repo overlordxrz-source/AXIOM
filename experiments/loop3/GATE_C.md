@@ -15,3 +15,18 @@
 - **P3 (founding idea proper):** the same rule, but only with neighbours from *other fields* and the same build seen in another field, gains above 0 at 64 in both fields, interval above 0. Forecast .2.
 - **P4:** the registered gate (+5 points at 64) passes in at least one of the two. Forecast .25.
 **What P1 would mean:** on this record a system can tell beforehand, from one cheap sign, when a *correspondence* will help or hurt. Not covered: own proofs instead of human ones, a real prover, theorems of the same build being near-copies under another name.
+
+## Reading, 23 December (exploratory code, not independently reviewed; the addendum's clock time was a guess, its time stamp says 01:12 GMT)
+|field|problems|same build seen before|M added, at 64|untranslated / wrong translation|gain with the sign|without|difference|"only with the sign" at 32 / 64|
+|---|---|---|---|---|---|---|---|---|
+|numbers (development)|1,405|53%|+0.5|−2.9 / −2.6|+3.8|−3.2|+7.0|not run|
+|sequences|1,660|47%|+2.1 [−0.4, 4.6]|+0.7 / −2.5|+3.8 [−0.2, 7.4]|+0.6|**+3.2 [−0.3, 6.8]**|+1.7 [0.1, 3.1] / +1.8 [−0.2, 3.6]|
+|maps|1,981|64%|+2.1 [0.5, 3.6]|−0.1 / −1.8|+3.3 [1.4, 5.0]|+0.0|**+3.3 [1.0, 6.0]**|+1.2 [0.4, 2.1] / +2.1 [0.9, 3.1]|
+
+Points of problems whose needed facts all stand in the bundle. Outputs: [numbers](../../results/LOOP3/gate_c_0.txt), [sequences](../../results/LOOP3/gate_c_1.txt), [maps](../../results/LOOP3/gate_c_2.txt).
+- **The registered gate fails in all three fields** (5 points required). P4 (.25): miss.
+- **P1, the main prediction (.65): missed, narrowly.** The sign separates help from no help in maps; in sequences the difference has the predicted size but its interval touches 0, and both were required.
+- **P2 (.65): hit** as worded (the rule was above C, S, L in both fields at 32 and 64); in sequences at 64 the interval touches 0.
+- **P3, correspondences from *other* fields (.2): fails clearly.** Even with the sign they make the bundle worse (−5.5 points in sequences, −0.8 in maps): their proposals take places from better ones.
+**What it says.** Translating is a real effect: right correspondences beat wrong ones by 3 to 5 points everywhere. It is worth 1 to 2 points net, comes from theorems of the same build *inside* a field, and a one-look-up sign tells roughly when to use it. **The founding idea in its strong form, structure carried from one field to another, shows nothing here.**
+**Kind of negative:** this way of matching (statement skeleton plus exchange of symbols), this record, equal shares. Not a limit of principle: matching by *role* instead of by build, or learned shares, was not tried.

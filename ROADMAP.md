@@ -4,7 +4,7 @@
 |#|work|state (22 December, evening)|next|
 |---|---|---|---|
 |1|**X16, gate 2** (does practice on a second population carry over?)|18 trainings running unchanged on the Mac|score once, when all exist|
-|2|**X17, gate A** (is there anything for links to save on physics formulas?)|**done: STOP** ([reading](results/X17/gateA/READING.md)): links not shown, a halving neither shown nor excluded; a supplied change of variables shortens the description by about 16 bits (tests not charged)|no second list is sought for links|
+|2|**X17, gate A** (is there anything for links to save on physics formulas?)|**done: STOP** ([reading](results/X17/gateA/READING.md)): links not shown (a halving of the typical bill is excluded for this arm, for the main number it is open); a supplied change of variables shortens the description by about 14 bits (tests not charged, tries not measured)|no second list is sought for links|
 |3|**The smallest complete HRLR loop**|[design](research/designs/HRLR_LOOP_V1.md), built around learned changes of representation and changes of world|review of the design, then gate L-a, a count; problem lists for the other worlds written blind by a second agent|
 |4|Change-of-description side check|not started|protocol|
 |5|**Before the Ding**, once and fairly|design in [an earlier review](research/reviews/REVIEW_ANSWER_GEOMETRY.md)|pilot of 6 runs|
