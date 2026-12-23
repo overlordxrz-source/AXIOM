@@ -1,50 +1,40 @@
-# HRLR loop, version 4: the live loop (DRAFT, 23 December 2026, 02:25 GMT)
-> **What the counts decided (02:45 GMT; [OWN4](../../experiments/loop3/OWN4.md) to [OWN7](../../experiments/loop3/OWN7.md), under independent review).**
-> OWN4 with equal shares: own memory no better than none, so by the table below the loop was not to be built as drafted. OWN7, registered and confirmed on numbers: with *a quarter* of the places own links beat no memory, counts and re-dealt links, and more experience helps on the same later problems. But the latest proofs do as well as all proofs.
-> **So: build it, with these changes, and without the words "progressively cheaper".**
-> 1. Links get a quarter of the places, or the share the learner works out from its own proofs (OWN6). Equal shares are dropped.
-> 2. Arms: none; links ¼; own share; latest only; links re-dealt; links from all provable theorems (positive control); **practice**: the same total work, but a part of it spent on harder tries at problems already met and missed, because proofs beyond easy reach were worth most (OWN5). All work charged.
-> 3. **The question that is left, and the heart of HRLR:** is there any kind of memory for which *more* beats *latest*? If neither the live loop nor the practice arm shows that, this world gives "recent work helps nearby work" and nothing more.
-> 4. Seven arms on 2,000 problems, bundles 16 to 128: about 15 hours of computing, 8 on two lanes of the Mac, no money. **Not started: needs the independent review of OWN7, a review of this design, and the owner's yes.**
-*Written while OWN4's engine runs, before any of its outcomes was seen, so that what follows from each outcome is fixed. Not reviewed, nothing built, not registered.*
+# HRLR loop, version 4: the live loop
+*DRAFT, rewritten 23 December 2026, ~03:15 GMT, after OWN4 to OWN11. It replaces the draft of 02:25 GMT (in git, 8297789), whose arms and decision table were overtaken. Not reviewed, not built, not registered. Nothing here runs without the owner's yes.*
 
-## Why a fourth version
-Version 1 and 2 supplied the relation they claimed to test. Version 3 was stopped by its counts. The counts left one question open: **does a learner's own stock of proofs, used as counts and links, make the *same* later problems cheaper the more it holds?** [OWN4](../../experiments/loop3/OWN4.md) answers it as a *replay*, without running the engine on real bundles. Version 4 does it live.
+## The question
+**Does a learner's own stock of verified proofs make new problems of the same kind cheaper, the more it holds, when all its work is charged?** And: is there anything in it beyond a memory of near neighbours?
 
-## One round
+## What the counts say so far (replays; [OWN7](../../experiments/loop3/OWN7.md) registered, the rest exploratory; under review)
+- Own links beside resemblance beat no memory, use counts and re-dealt links. Use counts as a third order did harm.
+- In library order, and in an order sorted by depth, nothing could show whether *amount* matters: not even a teacher's memory gained ([OWN8](../../experiments/loop3/OWN8.md), [OWN9](../../experiments/loop3/OWN9.md)).
+- When problems are met in random order, the lead grows with the stock in all three fields, also beside a stronger resemblance order; amount alone does it in two of three ([OWN10](../../experiments/loop3/OWN10.md), [OWN11](../../experiments/loop3/OWN11.md)). The steps shrink.
+- A learner choosing its own share does no better than a random choice in two of three fields.
+
+## Stage 1: confirm the replay on problems nobody here has seen
+All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.** Everything is fixed and stamped before the library is opened: the resemblance order (the reviewer's best, chosen on the known fields), share, bundle, three draws, verdicts. Cost: engine outcomes for 8,489 theorems took about 8 minutes on two lanes here.
+**Verdicts, last third, random order:** (1) links − none above 0; (2) links − latest above 0: *amount*; control: teacher all − teacher latest above 0, otherwise (2) is not read. **If (1) fails, stop. If (2) fails with a positive control, the live loop is not built around accumulation.**
+
+## Stage 2: live, only after stage 1
 |step|what happens|charged|
 |---|---|---|
-|1 meet|the next theorem of the library, in library order, name hidden|–|
-|2 look|find earlier theorems that share rare symbols; read the facts their proofs used|every entry read|
-|3 decide|give each order (resemblance S, own counts C, own links L) its share of the places|the running score's upkeep|
-|4 try|bundles of 16, 32, 64, 128 different facts in turn, three finishers each, until closed or the budget ends|engine work of every try, failed ones too|
-|5 verify|the kernel; reject proofs that use the theorem itself or later facts|yes|
-|6 remember|the facts the proof *used*, linked to this theorem|every entry written|
-|7 correct|the shares move with the last 30 outcomes|–|
-|8 reuse|the next round starts with the larger stock|–|
+|meet|the next theorem in random order; facts stated before it in the library are allowed|–|
+|look|resemblance; the nearest remembered problems|**every entry read**: this grows with the stock and was *not* charged in the replays|
+|try|bundles of 16, 32, 64 facts, three finishers each, until closed or the budget ends|engine work of all tries|
+|verify|the kernel; proofs that use the theorem itself or later facts are refused|yes|
+|remember|the facts the proof used, linked to the theorem|every entry written|
 
-**Main number:** engine work per problem until closed (a failure costs the full budget), plus reading and writing. Not "closed at 64 places", which hides the price of trying.
+**Arms, equal budget:** none · own links · latest only · frozen after a third · re-dealt links · teacher's links (positive control) · **practice**: the same total work, part of it spent on harder tries at problems met and missed (proofs beyond easy reach were worth most, OWN5).
+**Main number:** total work per problem until closed, reading and writing included.
+**Rough cost:** 1.4 s per bundle of 64 (gate R). Seven arms, 2,000 problems: of the order of 15 hours of computing, 8 on two lanes of the Mac, no money. To be measured on 200 problems first; there the replay's order of the arms must also hold live.
 
-## Arms, equal budget
-none (S only) · counts · links · links with re-dealt proofs · links from *all* provable theorems (positive control: helped in every count so far) · links, shares fixed (does the running score earn its place?) · **frozen after 1/3** · **frozen after 2/3** · **latest only**.
-"Progressively cheaper" is read on the **last third** only, on the same problems: all against frozen, all against latest.
+## Recognising help or harm before paying
+Not solved. Shown: a damaged memory can be recognised beforehand (X18). Not shown: that a learner can tell on which *problem* memory will help, or choose its share better than chance. Untested candidate for this loop: the small bundle as a probe (buy 64 only after seeing how 16 failed). It enters stage 2 as an extra arm only if a replay on the known fields shows a gain over a fixed rule first.
 
-## Recognising help or harm before paying (owner, 23 December)
-Known: signals recognise a *damaged* memory but not whether links *help* on a given problem (X18); reacting to outcomes saves tries. New here, because trying is now charged step by step: **the small bundle is the probe.** Sixteen facts cost little; whether to buy 64 or 128, and from which order, is decided after seeing how the engine fails on 16. Arm: shares and stopping chosen from the outcome of the small try, against the same steps without that choice.
+## The step after: structure, not coverage
+What was seen is what any memory of neighbours does. HRLR claims more: that *relations between* stored items save work. Test to design: at an equal number of stored entries, does a memory that merges its proofs into fewer general patterns beat one that keeps the raw proofs? Matching ([gate C](../../experiments/loop3/GATE_C.md)) and reduction ([gate R](../../experiments/loop3/GATE_R.md)) did not pay here, so this needs a new idea, not a larger run.
 
-## What each outcome of OWN4 decides
-|OWN4|then|
-|---|---|
-|links pay (1 yes in both fields) and more experience helps (2 yes)|build version 4 as above|
-|links pay in one field or none, more experience helps|build it with counts as the memory; links stay as one arm, not as the core claim|
-|more experience does not help on the same problems in either field|**do not build.** This world cannot show the main claim with this kind of memory|
-|3 says "nearness cannot be excluded"|build, but "progressively cheaper" may not be claimed; the honest name is "recent work helps nearby work"|
+## What even full success would not show
+Human statements, one engine, facts supplied as true. Transfer between fields is not tested. That a growing memory of near neighbours helps is a known kind of effect; new would be the split into amount, nearness and links at fully charged cost.
 
-## Gates before the full run
-1. **Cost.** One bundle of 64 with three finishers takes about 1.4 s here (gate R, 240 problems). Nine arms on 2,000 problems with up to four bundles: of the order of 10 to 20 hours on two lanes of the Mac, no money. **Needs the owner's yes.**
-2. **Replay against live**, 200 number problems: does the live engine keep the order of the arms? If links − counts changes its sign, stop.
-3. **Untouched problems.** Every field of this library has been looked at by now. The final claim needs a library nobody here has opened. None is on this Mac; a download needs the owner's yes.
-4. Independent review of this design before anything is built.
-
-## What even a full success would not show
-Human statements in human order, one engine, facts supplied as true. It would show that *own* proofs make later proofs cheaper in one library: a known kind of effect. New would be the split into counts, links, amount and nearness at equal cost. It would not show transfer between fields; matching and reduction both failed at that here.
+## Gates, in order
+1. Review of OWN4 to OWN11 landed and applied. 2. Independent review of this design. 3. Owner's yes to the download. 4. Stage 1. 5. Owner's yes to the Mac time for stage 2.
