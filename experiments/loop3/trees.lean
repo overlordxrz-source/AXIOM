@@ -1,5 +1,5 @@
 /- Statements of all theorems of the core library as trees without supplied (implicit, instance) arguments, prefix notation, tab separated: name, tokens.
-   Tokens: A<k> application with k kept arguments (head first), C:<const>, V<i> variable numbered by first appearance, L lambda, P forall (type, body), N:<literal>, J projection, S sort. Instance binders are dropped. -/
+   Tokens: A<k> application with k kept arguments (head first), C:<const>, V<i> variable numbered by first appearance, L lambda, P forall (type, body), N:<literal>, J projection, S sort. Instance binders and the types of variables that are used later are dropped; hypotheses stay. -/
 import Init
 import Std
 import Lean
@@ -27,7 +27,7 @@ partial def go (env : Environment) (depth : Nat) (e : Expr) : StateM St Unit := 
   | .proj _ i x => push s!"J{i}"; go env depth x
   | .lam _ _ b _ => push "L"; go env (depth + 1) b
   | .letE _ _ v b _ => push "T"; go env depth v; go env (depth + 1) b
-  | .forallE _ t b i => if i.isInstImplicit then go env (depth + 1) b else push "P"; go env depth t; go env (depth + 1) b
+  | .forallE _ t b i => if i.isInstImplicit || b.hasLooseBVar 0 then go env (depth + 1) b else push "P"; go env depth t; go env (depth + 1) b
   | .app .. => do
     let f := e.getAppFn; let as := e.getAppArgs
     let bi := match f with | .const n _ => (match env.find? n with | some c => binfos c.type | none => []) | _ => []

@@ -1,0 +1,7 @@
+# Loop 3, gate C: does matching across things point to the needed facts? (rule written 23 December before any number was seen)
+**Matching:** an earlier theorem j has a statement built like the new one i, but about other symbols. Walk both statements side by side; where both have a symbol, note "old plays the part of new". For each fact f that j needed, look for an earlier fact with the same build whose symbols are the *translated* symbols of f, and propose it. Order M = proposals of the 60 most similarly built earlier theorems, weighted by similarity; ties by C. Memory = human proofs, so this is an upper estimate for a loop with its own proofs.
+**Controls:** M-same (f itself, not translated); M-wrong (translation with its targets exchanged at random).
+**Measure:** share of problems (copies excluded as in X18) whose needed facts *all* stand in the first 64 (also 16, 32) places of the equal mixture of C, S, L and the fourth order. The engine closes 92, 86 and 78% of closable problems at 16, 32, 64 facts.
+**Rule:** passes if adding M lifts the share at 64 by at least 5 points over C, S, L alone, *and* by at least 2.5 points more than the better control. Settings may be changed on numbers only; sequences and maps are read once with the settings frozen.
+**Split:** whether a theorem with exactly the same build occurred earlier (then it is translation of a near-copy); and M from *other fields only*, which is the founding idea proper.
+**Forecast:** passes in numbers .35, sequences .5, maps .55; other fields only passes anywhere .15.
