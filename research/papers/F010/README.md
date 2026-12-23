@@ -37,4 +37,4 @@ Scope: the grid check shows that the worst case is reached and that no grid inpu
 ## 22 December 2026
 - `adaptive_reading.tex` / `.pdf`: first draft of 18 December, **unchanged**.
 - `short_proof/F010_SHORT_PROOF.md`: self-contained note with the shorter proof (second version, after [independent review](../../reviews/REVIEW_F010_SHORT_PROOF.md): theorem and proof correct, three surrounding statements corrected). Meant for sharing by the owner.
-- `adaptive_reading_v2.tex` / `.pdf`: second draft. Old proof kept, new sections "A second proof" and "Randomised slots". The wording of the new sections has not been reviewed separately. The owner decides whether it replaces the first draft.
+- `adaptive_reading_v2.tex` / `.pdf`: second draft. Old proof kept, new sections "A second proof" and "Randomised slots". The wording of the new sections was [reviewed](../../reviews/REVIEW_LOOP_DESIGN.md) on 23 December (part D: correct; five small additions made). The later results on random reads ([RANDOM_READS](../../foundations/H1/RANDOM_READS.md)) are not in it. The owner decides whether it replaces the first draft.

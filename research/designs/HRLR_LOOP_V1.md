@@ -1,4 +1,6 @@
 # The smallest complete HRLR loop: a design (22 December 2026)
+**WITHDRAWN 23 December 2026 after [independent review](../reviews/REVIEW_LOOP_DESIGN.md) (verdict: revise, do not run gate L-a). Replaced by [version 3](HRLR_LOOP_V3.md). Reasons: (1) the rule named below as the claim under test is false as stated: min, max, and, or can move inputs as well as any other operation, and in physics plus and times obey the same laws while one pays 74% of the time and the other 2%; (2) learned from laws, it would still be a frequency under a condition, on a supplied list of laws; (3) the saving possible from a better order of tests is about 8% of the physics bill at equal success, not "a factor of a few"; test calls were overestimated 8 to 18 times; (4) one memory dummy was the treatment itself, and several table entries went beyond their sources. All exact replacements are in the review, section A10. The text below is kept as it was.**
+
 **Design only, second version, not independently reviewed. Nothing here is built or registered, and no compute is requested.** *The first version (commit 93d30f9) supplied the very relation it claimed to test; corrected the same evening, marked below.* Written for the owner's [directive of 22 December, point 3](../directives/2026-12-22_ROADMAP_APPROVED.md). Terms: *problem* = one unknown function to be found; *world* = a field with its own values and basic operations; *reduction* = a change of variables after which less remains to be found; *bill* = everything spent, in basic operations.
 
 ## The question, and the substitute questions it must not turn into
@@ -30,7 +32,7 @@ Not: does memory help on variants of old problems (yes, cheaply: X6, X12); does 
 |carried|is it more than a frequency?|role|
 |---|---|---|
 |how many inputs a useful test moves, which kind of answer movement, in which order|**no**|control arm "counts carried over"|
-|**which operations are worth moving by, judged by the laws they obey.** Operations have no names here, so a learner cannot carry "plus pays". It can carry "operations that can be undone, and whose order does not matter, pay as movers; those that forget (max, and, or) do not", or a law linking two operations|**yes: it links a property of an operation to its use**|**the claim under test**|
+|**which operations are worth moving by, judged by the laws they obey.** Operations have no names here, so a learner cannot carry "plus pays". ~~It can carry "operations that can be undone, and whose order does not matter, pay as movers; those that forget (max, and, or) do not", or a law linking two operations~~ *(false, see the top)*|**yes: it links a property of an operation to its use**|**the claim under test**|
 
 The laws of the new world's operations have to be found by calling them, and that is charged. This is the smallest form I can name of "the same relation in an unrelated field decides how to reason". It is a guess, it may be partly textbook, and gate L-a must show that it can save anything at all.
 
