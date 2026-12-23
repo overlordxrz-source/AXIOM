@@ -9,8 +9,18 @@ Can an intelligence, through accumulated experience, autonomously discover a new
 - **Measured savings in cost from a change of description: two, both with the mechanism supplied by us.** Clauses turned into parity equations (E001b: .0034 times the cost at 26 variables) and hidden puzzles solved through their group structure (X1: about 300 times fewer queries than the best search without structure).
 - **Suggestive, but not cost:** in physics a supplied rescaling shortens the description of the *already known* formula by about 14 bits (X17). These are bits, not tries. X6 reused a whole pattern under new names, which is reuse, not a change of description. AX24 re-described nothing.
 - **Finding facts, links, neighbours or matches by experience** gave little: X8, X17's links, gate C, and LIVE1's own memory against a second word order without memory.
-- **Finding a change of description was tested once, small:** [D001](../experiment_reports/D001.md) and [D002](../experiment_reports/D002.md) found new coordinates in 12 of 12 disguised operation tables by searching a supplied grammar. [D003](../experiment_reports/D003.md) charged the finding: at least 45,360 table reads against 3,178 for a direct check of two laws, so it did not pay, and the line was stopped. (Added 14:05 local time; I had overlooked it. The lesson D003 teaches is rival (b) below: a direct memory-free check can beat discovery.)
-- **Never tested:** whether a learner gets *better* at finding descriptions with experience, the finding charged. The D-series had no memory. That hypothesis is *untested*, not supported.
+- **Finding a change of description was tested once, small:** [D001](../experiment_reports/D001.md) and [D002](../experiment_reports/D002.md) found new coordinates in 12 of 12 disguised operation tables by searching a supplied grammar. [D003](../experiment_reports/D003.md) charged the finding: at least 45,360 table reads against 3,178 for a direct check of two laws, so it did not pay, and the line was stopped. (Added 11:48 GMT; I had overlooked it. The lesson D003 teaches is rival (b) below: a direct memory-free check can beat discovery.)
+- **Experience that changes the description was tested at length, in another form:** X9 to X16 trained a network on many problem families, froze it, and let a fixed simple learner read new problems through it. It helped on kinds of problem it had practised on and gave nothing, or under one point, on new kinds ([X9](../../results/X9/READING.md), [X10](../../results/X10/READING.md), [X11](../../results/X11/READING.md)); it never beat good hand-made features by more than noise and never paid back its cost. That line is closed.
+
+**So the open cell is one of four:**
+||without experience|with experience|
+|---|---|---|
+|description produced in one pass|raw readings, logarithms|X9 to X16: helps on practised kinds only|
+|description *searched for* on the new problem, search charged|D001 to D003: found, did not pay|**never tested**|
+
+X8 is the nearest warning for that cell: stored fragments of *solutions* made later search dearer, not cheaper. The hypothesis for the open cell is *untested*, not supported.
+
+~~Never tested: a learner that finds the change of description itself, with the finding charged, and gets better at finding.~~ (First wording. As a sentence true, but it hid the D-series and X9 to X16.)
 
 ~~Every large saving in AXIOM came from changing the description of a problem.~~ Too strong, for the reasons above. ~~LIVE1 and LIVE2 are measurements of I(needed representation; experience given the problem) for facts.~~ Wrong: they measure what *one* memory rule yields, with one engine and one bundle size. It is the same slip as the withdrawn "the information is missing" (I-3).
 
