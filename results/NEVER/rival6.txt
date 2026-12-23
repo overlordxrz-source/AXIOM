@@ -1,0 +1,9 @@
+{'known': 1500, 'new': 306, 'no proof up to 7, stored none': 686} no proof up to 7: {-1: 168, 0: 527} [7s]
+training costs [8s]
+best interleaving on training (L = search level, s = last k symbols): s1 s2 s3 s4 s5 s6 L1 L2 L3 L4 s7 L5 s8 L6 L7 4130 against search alone 21313 [8s]
+--- known: 1500 machines; proved by last k symbols, k up to 1..8: [0.0, 0.189, 0.555, 0.671, 0.692, 0.697, 0.7, 0.701]; mean moves of the whole ladder when it fails 1265
+   search alone 17375 moves; best interleaving 3002 (0.17); left after the ladder 448: by classes needed {4: 318, 5: 86, 6: 34, 7: 10}, their cost with search alone 8418, interleaved 9269; the others 21189 -> 333
+--- new: 306 machines; proved by last k symbols, k up to 1..8: [0.0, 0.0, 0.069, 0.356, 0.611, 0.696, 0.706, 0.712]; mean moves of the whole ladder when it fails 2548
+   search alone 367593 moves; best interleaving 91228 (0.25); left after the ladder 88: by classes needed {7: 50, 6: 34, 5: 4}, their cost with search alone 312360, interleaved 314873; the others 389889 -> 949
+--- no proof up to 7, stored none: 686 machines; proved by last k symbols, k up to 1..8: [0.0, 0.0, 0.001, 0.136, 0.329, 0.504, 0.577, 0.63]; mean moves of the whole ladder when it fails 2236
+done [11s]
