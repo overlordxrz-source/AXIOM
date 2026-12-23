@@ -1,17 +1,29 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## START HERE: 23 December 2026, about 14:05 EET (stopped by the account's usage limit)
-Branch `axiom/representation-discovery`. Owner's current request: `research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md`. This block replaces older "next steps" below.
+## START HERE: 23 December 2026, evening (~18:35 GMT)
+Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
 
-1. **LIVE2 part B runs by itself** (detached, needs no agent; stamped in `research/stamps/LIVE2/`). It is finished when `scratch/loop3/live2/b/done_b2.txt` says "all done: b2". If it died, start the same command again; finished fields are skipped: `nohup caffeinate -i zsh experiments/loop3/live2_run.sh scratch/loop3/live2/b b2 2 &`
-   Then, in this order: `zsh experiments/loop3/live2_pack.sh b`; commit the raw files; run the verdict ONCE: `OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 nice -n 19 /opt/homebrew/bin/python3 -W ignore experiments/loop3/live2.py verdict scratch/loop3/live2/b C3 B3 W3`; write the outcome into `experiments/loop3/LIVE2.md` by the first fitting row; score forecasts #19 to #23; name the four outcomes seen by accident; commit; fresh independent review. Part A only chose the rivals and is no evidence about memory.
-2. **Next-experiment candidate, first counts done, nothing reviewed:** `research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md` (last section), code `experiments/never/`, outputs `results/NEVER/`. Only a count: no learner, no registration.
-3. **Literature:** two readers were stopped midway. Raw, unchecked notes: `research/literature/raw_2026-12-23/`. Still to do: finish, check against sources, write the note.
-4. **HRLR was never built:** upheld in `research/assessments/2026-12-23_HRLR_BUILD_CHECK.md` (not reviewed).
-5. **Not done:** the reconciliation the owner asked for before substantial new experiments; phases 4 and 7 (I-2, I-3, ding; sorting the formulations); the phase 6 design and its review; evidence ledgers since 15 December.
+**Governing messages, newest first:** [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their message with the four capabilities ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs, at most 2 subagents.
 
+|item|state|where|
+|---|---|---|
+|LIVE2|**done, reviewed: dropped.** Do not rerun or rescore. The three fields are used up. Two first readings withdrawn|[text](experiments/loop3/LIVE2.md), [review](research/reviews/REVIEW_LIVE2_RESULT.md)|
+|Reconciliation the owner asked for|**given**, 23 December, evening|[file](research/assessments/2026-12-23_RECONCILIATION.md)|
+|Small machines that never stop|counts done, exploratory. Dropped as the test for capabilities 3 and 4|[notes, last section](research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md), `experiments/never/`, `results/NEVER/`|
+|Design for capabilities 3 and 4|argument written, nothing registered, no learner|[file](research/designs/CONSTRUCTING_KINDS.md)|
+|**Independent review of the two rows above**|**running** since ~18:35 GMT. If `research/reviews/REVIEW_NEVER_AND_KINDS.md` is missing or unfinished, start a fresh reviewer with the brief|[brief](research/reviews/PROMPT_NEVER_AND_KINDS.md)|
+|Forecasts|#28 yes, #30 no, #31 no, #32 yes, #33 no, #34 no. None of AXIOM's is open|`~/.agents/ledger/`|
 
-## Resume here · 2026-12-23 ~10:35 GMT (latest): LIVE1 scored; its independent review is running
+**Next, in this order:**
+1. Apply the review; correct on the record.
+2. Gate K1 of the design (laws of one operation: what is left after small tables and simple rewriting?), then K2, K3. Counts only. Laws are generated here, nothing is downloaded. Forecast first.
+3. Literature: raw notes in `research/literature/raw_2026-12-23/` are unchecked; the two readers stopped midway. Finish the question "does forming the next abstraction get cheaper?" before any claim of novelty.
+4. Still open from the directive: phase 4 (complementary failures as synthesis; early signals: seen, predictive, causal), evidence ledgers since 15 December.
+5. Paused: X13, X15. Closed: X9 to X16, X17 gate A. Before the Ding once, later. The owner decides about the second F010 manuscript draft.
+
+Rebuildable inputs of the counts are in `scratch/never/` (git-ignored): `count2.py 5 5 200 1 7 …` and `count2.py 5 5 800 2 7 …`, then `left7.py`, `gate1.py`, `gate1b.py`, `gate2.py`.
+
+## Resume here · 2026-12-23 ~10:35 GMT (superseded): LIVE1 scored; its independent review is running
 
 * **Governing messages:** [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md) and [22 December](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md). No cloud spending without asking. Nothing unpublished leaves the machine.
 * **LIVE1, real engine, 17,828 problems** ([outcome](experiments/loop3/LIVE1.md#outcome-added-23-december-2026-after-the-run-everything-above-is-the-stamped-text-git-0abb3e5), raw data and scores in `results/LOOP3/live1/`): own proofs beat plain resemblance (+1.63 [0.97, 2.22] per 100) and more of them beat fewer (+2.11 [1.75, 2.48] over an eighth), **but not a second word order without memory (+0.24 [−0.86, 1.09])**. Row of the table: *no more than a second order without memory was shown.* No download, no claim for memory; X belongs to the rival from now on.
