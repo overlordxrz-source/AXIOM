@@ -1,0 +1,7 @@
+# OWN13: nearness as a dial, set by the learner itself
+*23 December 2026, ~03:35 GMT, written before the run. Exploratory: random order, stronger resemblance, bundle 64, three draws, as OWN11.*
+**Shares for own links:** 0, 1/4, 1/2, 3/4.
+**Arms.** The four fixed shares, each with its own memory · **own share:** the learner picks the share that, by calculation from its own found proofs, would have found most of them over its last 500 problems (as OWN6; one problem in ten at random) · **own share by nearness:** the same, but kept separately for near, middle and far problems (thirds of its last 500 nearness values), last 250 problems each. Both know only their own outcomes and choose *before* the try.
+**Read, all scored problems and last third:** by nearness − own share (does the signal help the learner?); by nearness − fixed quarter (does it beat a simple rule?); by nearness − best fixed share in hindsight.
+**Forecasts** (interval above zero, all scored problems): over own share: numbers .4, sequences .2, maps .4 · over the fixed quarter: numbers .3, sequences .1, maps .3 · in at least two fields over the quarter .1. And: the share it gives to near problems is larger than to far ones in all three fields .8.
+**If it does not beat the fixed quarter in any field:** the learner can *see* where memory helps, and gains nothing by acting on it at this budget. Then the owner's question is answered for this world, and the subject rests until a world where memory's mistakes cost more.
