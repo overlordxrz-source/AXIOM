@@ -14,7 +14,7 @@ Several stores of knowledge (one of them may be "no memory") each propose an ord
 
 ## 2. What can be seen beforehand, and when
 A stored relationship can only be recognised in advance if it **says something about what is cheap to look at**. Let the relationship give the cheap observations D the probability P_m(D), and let P_0(D) be the probability without it. All advance evidence is in the ratio λ = P_m(D)/P_0(D).
-- **It cannot be fooled often.** If the relationship does not hold here (D follows P_0), then P(λ ≥ c) ≤ 1/c (Markov). No other assumption is needed.
+- **It cannot be fooled often.** If the relationship does not hold here (D follows P_0), then P(λ ≥ c) ≤ 1/c (Markov). *Corrected: this needs P_0 to be the true distribution of D when the relationship does not hold.* And if k relationships are tested, the chance that some useless one passes is up to k/c, so about log₂ k more doublings of evidence are needed: the same price as in section 1.
 - **It is recognised quickly if it is informative:** if it holds, log₂ λ grows on average by the information D carries about it, per observation.
 - **A relationship with no cheap consequence is not recognisable before use.** So a memory should keep each relationship *together with its cheapest consequence*, a test.
 
