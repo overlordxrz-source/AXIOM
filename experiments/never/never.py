@@ -30,3 +30,5 @@ def product(a, b):   # reachable part of the product, canonical numbering
             if z not in idx: idx[z] = len(order); order.append(z)
             d.append(idx[z])
     return np.array(d, u8)
+L.lazy_many.argtypes = [P(i8), cl, ci, ci, ci, ci, cl, P(i8), P(i64), P(i8)]
+def lazy(m, Kmax, budget=10**9, vorder=0, korder=0): m = np.ascontiguousarray(m, i8); r = np.zeros((len(m), 3), i8); c = np.zeros((len(m), 2), i64); d = np.zeros((len(m), 32), i8); L.lazy_many(m, len(m), m.shape[1] // 2, Kmax, vorder, korder, budget, r, c, d); return r, c, d

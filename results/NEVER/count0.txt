@@ -1,0 +1,18 @@
+listed {'problems': 436278, 'stop': 183983, 'nodes': 620261, 'longest': 107, 'branches': 9904}
+loops within 1,000 steps: {2: 159786, 3: 203507, 0: 13959, 1: 59026} cost 462524551 6s
+left over 13959 in 3135 branches of 9904
+side 0 14s
+side 1 22s
+proved by some automaton with at most 1 classes: 9749
+proved by some automaton with at most 2 classes: 12768
+proved by some automaton with at most 3 classes: 13688
+proved by some automaton with at most 4 classes: 13914
+proved by the last-1-symbols automaton on either side: 12287
+proved by the last-2-symbols automaton on either side: 12913
+proved by the last-3-symbols automaton on either side: 13069
+proved by the last-4-symbols automaton on either side: 13092
+proved by the last-5-symbols automaton on either side: 13102
+proved by the last-6-symbols automaton on either side: 13103
+greedy cover (classes, side, machines covered so far): [(4, 0, 12828), (4, 1, 13507), (4, 0, 13671), (4, 1, 13762), (4, 1, 13814), (4, 1, 13844), (4, 0, 13859), (4, 0, 13872), (4, 0, 13881), (4, 0, 13889), (4, 1, 13896), (4, 1, 13902), (4, 0, 13906), (3, 0, 13908), (4, 0, 13910), (3, 0, 13911), (4, 0, 13912), (4, 1, 13913), (4, 1, 13914), (1, 0, 13914), (1, 0, 13914), (1, 0, 13914), (1, 0, 13914), (1, 0, 13914), (1, 0, 13914)]
+ten most widely valid cover 13599 of 13914
+24s

@@ -1,5 +1,16 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## START HERE: 23 December 2026, about 14:05 EET (stopped by the account's usage limit)
+Branch `axiom/representation-discovery`. Owner's current request: `research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md`. This block replaces older "next steps" below.
+
+1. **LIVE2 part B runs by itself** (detached, needs no agent; stamped in `research/stamps/LIVE2/`). It is finished when `scratch/loop3/live2/b/done_b2.txt` says "all done: b2". If it died, start the same command again; finished fields are skipped: `nohup caffeinate -i zsh experiments/loop3/live2_run.sh scratch/loop3/live2/b b2 2 &`
+   Then, in this order: `zsh experiments/loop3/live2_pack.sh b`; commit the raw files; run the verdict ONCE: `OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 nice -n 19 /opt/homebrew/bin/python3 -W ignore experiments/loop3/live2.py verdict scratch/loop3/live2/b C3 B3 W3`; write the outcome into `experiments/loop3/LIVE2.md` by the first fitting row; score forecasts #19 to #23; name the four outcomes seen by accident; commit; fresh independent review. Part A only chose the rivals and is no evidence about memory.
+2. **Next-experiment candidate, first counts done, nothing reviewed:** `research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md` (last section), code `experiments/never/`, outputs `results/NEVER/`. Only a count: no learner, no registration.
+3. **Literature:** two readers were stopped midway. Raw, unchecked notes: `research/literature/raw_2026-12-23/`. Still to do: finish, check against sources, write the note.
+4. **HRLR was never built:** upheld in `research/assessments/2026-12-23_HRLR_BUILD_CHECK.md` (not reviewed).
+5. **Not done:** the reconciliation the owner asked for before substantial new experiments; phases 4 and 7 (I-2, I-3, ding; sorting the formulations); the phase 6 design and its review; evidence ledgers since 15 December.
+
+
 ## Resume here · 2026-12-23 ~10:35 GMT (latest): LIVE1 scored; its independent review is running
 
 * **Governing messages:** [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md) and [22 December](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md). No cloud spending without asking. Nothing unpublished leaves the machine.

@@ -133,3 +133,49 @@ void list_below(const int8_t *node, int n, long T, int8_t *out, long cap, long *
   int used = 0, d = 0; for (int i = 0; i < 2 * n; i++) if (tr[i] != UNDEF) { d++; if ((tr[i] >> 2) + 1 > used) used = (tr[i] >> 2) + 1; if (i / 2 + 1 > used) used = i / 2 + 1; }
   rec(&e, tr, used, d, 0); stats[0] = e.nout; stats[1] = e.nstop; stats[2] = e.nnode; stats[3] = e.maxt; free(e.tape); free(b);
 }
+
+// ---------------------------------------------------------------- search for an automaton without memory: a move of the automaton is chosen only when the machine asks for it, and a choice whose picture already reaches a stop is dropped with everything below it
+// Facts are added step by step and taken back through a trail, so nothing is computed twice inside one search. Counted: moves (every fact offered) and tries (every choice).
+#define LK 16
+typedef struct { const tr_t *tr; int n, K, P, C, uw, pw, used, fail, vorder, korder; long mv, tries, budget; int8_t d[2 * LK]; uint32_t *seen, *under, *popr; uint8_t edge[LK][2 * LK];
+  int32_t *ws; size_t top; int32_t *ln_k, *ln_x; int32_t lh[LK]; int32_t ln; int32_t *wn_k, *wn_x; int32_t wh[2 * LK]; int32_t wn; int64_t *trail; size_t nt, ct; const int32_t *pol; long npol; } Lz;
+static void tpush(Lz *z, int type, int64_t v) { if (z->nt == z->ct) { z->ct = z->ct * 2 + 1024; z->trail = realloc(z->trail, z->ct * sizeof *z->trail); } z->trail[z->nt++] = v << 3 | type; }
+static inline void ladd(Lz *z, int p, int c) { size_t k = (size_t)p * z->C + c; z->mv++; if (z->seen[k >> 5] >> (k & 31) & 1) return; z->seen[k >> 5] |= 1u << (k & 31); tpush(z, 0, k); if (z->tr[p % (2 * z->n)] == UNDEF) { z->fail = 1; return; } z->ws[z->top++] = (int32_t)k; }
+static void lunder(Lz *z, int c, int c0) { uint32_t *u = &z->under[(size_t)c * z->uw + (c0 >> 5)]; if (*u >> (c0 & 31) & 1) return; *u |= 1u << (c0 & 31); tpush(z, 1, (int64_t)c * z->C + c0); int w = (c - 1) & 1; uint32_t *r = z->popr + (size_t)c * z->pw; for (int i = 0; i < z->pw; i++) for (uint32_t b = r[i]; b; b &= b - 1) ladd(z, 2 * (i * 32 + __builtin_ctz(b)) + w, c0); }
+static void lright(Lz *z, int32_t k) {   // the move to the right of node k, whose automaton move is defined
+  int p = k / z->C, c = k % z->C, n = z->n, a = p / (2 * n); tr_t x = z->tr[p % (2 * n)]; int w = x & 1, q2 = x >> 2, a2 = z->d[2 * a + w];
+  if (!z->edge[a2][2 * a + w]) { z->edge[a2][2 * a + w] = 1; tpush(z, 3, a2 * 2 * LK + 2 * a + w);
+    for (int32_t i = z->lh[a2]; i; i = z->ln_x[i]) { int32_t k2 = z->ln_k[i]; int p2 = k2 / z->C, c2 = k2 % z->C; tr_t y = z->tr[p2 % (2 * n)]; int np = ((a * n + (y >> 2)) << 1) | w, nc = 1 + 2 * np + (y & 1); ladd(z, np, nc); lunder(z, nc, c2); } }
+  int x2 = a2 * n + q2; if (!c) { ladd(z, 2 * x2, 0); return; }
+  uint32_t *r = &z->popr[(size_t)c * z->pw + (x2 >> 5)]; if (*r >> (x2 & 31) & 1) return; *r |= 1u << (x2 & 31); tpush(z, 2, (int64_t)c * (z->pw * 32) + x2);
+  uint32_t *u = z->under + (size_t)c * z->uw; for (int i = 0; i < z->uw; i++) for (uint32_t b = u[i]; b; b &= b - 1) ladd(z, 2 * x2 + ((c - 1) & 1), i * 32 + __builtin_ctz(b));
+}
+static void lprop(Lz *z) {
+  while (z->top && !z->fail) { int32_t k = z->ws[--z->top]; int p = k / z->C, c = k % z->C, n = z->n, a = p / (2 * n); tr_t x = z->tr[p % (2 * n)];
+    if (x & 2) { int key = 2 * a + (x & 1); if (z->d[key] < 0) { z->wn_k[z->wn] = k; z->wn_x[z->wn] = z->wh[key]; z->wh[key] = z->wn++; tpush(z, 5, key); } else lright(z, k); }
+    else { z->ln_k[z->ln] = k; z->ln_x[z->ln] = z->lh[a]; z->lh[a] = z->ln++; tpush(z, 4, a); int w = x & 1, q2 = x >> 2; for (int e = 0; e < 2 * z->K; e++) if (z->edge[a][e]) { int np = (((e >> 1) * n + q2) << 1) | (e & 1), nc = 1 + 2 * np + w; ladd(z, np, nc); lunder(z, nc, c); } } }
+  z->top = 0;
+}
+static void lundo(Lz *z, size_t mark) { while (z->nt > mark) { int64_t t = z->trail[--z->nt], v = t >> 3; switch (t & 7) { case 0: z->seen[v >> 5] &= ~(1u << (v & 31)); break; case 1: { int c = v / z->C, c0 = v % z->C; z->under[(size_t)c * z->uw + (c0 >> 5)] &= ~(1u << (c0 & 31)); break; } case 2: { int m = z->pw * 32, c = v / m, x2 = v % m; z->popr[(size_t)c * z->pw + (x2 >> 5)] &= ~(1u << (x2 & 31)); break; } case 3: z->edge[v / (2 * LK)][v % (2 * LK)] = 0; break; case 4: z->ln--; z->lh[v] = z->ln_x[z->ln]; break; case 5: z->wn--; z->wh[v] = z->wn_x[z->wn]; break; } } }
+static int ldfs(Lz *z) {   // 1 found, 0 none below, -1 budget
+  int key = -1; if (z->korder == 0) { for (int k = 0; k < 2 * z->used; k++) if (z->d[k] < 0 && z->wh[k]) { key = k; break; } } else { int best = 0; for (int k = 0; k < 2 * z->used; k++) if (z->d[k] < 0 && z->wh[k]) { int c = 0; for (int32_t i = z->wh[k]; i; i = z->wn_x[i]) c++; if (c > best) best = c, key = k; } }
+  if (key < 0) return 1;
+  int nv = z->used + (z->used < z->K);
+  for (int i = 0; i < nv; i++) { int v = z->vorder == 0 ? i : z->vorder == 1 ? nv - 1 - i : (nv > z->used ? (i == 0 ? z->used : i - 1) : i);
+    if (z->mv > z->budget) return -1; z->tries++; size_t mark = z->nt; int u0 = z->used; z->d[key] = v; if (v == z->used) z->used++; z->fail = 0; z->top = 0;
+    for (int32_t j = z->wh[key]; j && !z->fail; j = z->wn_x[j]) lright(z, z->wn_k[j]);
+    lprop(z); int r = z->fail ? 0 : ldfs(z); if (r) return r; lundo(z, mark); z->used = u0; z->d[key] = -1; z->fail = 0; }
+  return 0;
+}
+static void linit(Lz *z, const tr_t *tr, int n, int K) {
+  z->tr = tr; z->n = n; z->K = K; z->P = K * n * 2; z->C = 2 * z->P + 1; z->uw = z->C / 32 + 1; z->pw = K * n / 32 + 1; size_t N = (size_t)z->P * z->C; z->seen = calloc(N / 32 + 1, 4); z->under = calloc((size_t)z->C * z->uw, 4); z->popr = calloc((size_t)z->C * z->pw, 4); memset(z->edge, 0, sizeof z->edge); z->edge[0][0] = 1;
+  z->ws = malloc((N + 1) * 4); z->ln_k = malloc((N + 1) * 4); z->ln_x = malloc((N + 1) * 4); z->wn_k = malloc((N + 1) * 4); z->wn_x = malloc((N + 1) * 4); memset(z->lh, 0, sizeof z->lh); memset(z->wh, 0, sizeof z->wh); z->ln = z->wn = 1; z->trail = 0; z->nt = z->ct = 0; z->top = 0; z->fail = 0; memset(z->d, -1, sizeof z->d); z->d[0] = 0; z->used = 1; }
+static void lfree(Lz *z) { free(z->seen); free(z->under); free(z->popr); free(z->ws); free(z->ln_k); free(z->ln_x); free(z->wn_k); free(z->wn_x); free(z->trail); }
+// one level: at most K classes. returns 1 found (d filled, -1 = never asked for), 0 = none exists, -1 = budget. stats: moves, tries
+int lazy(const tr_t *tr, int n, int K, int vorder, int korder, long budget, int8_t *d, long *stats) {
+  Lz z; linit(&z, tr, n, K); z.vorder = vorder; z.korder = korder; z.mv = z.tries = 0; z.budget = budget; ladd(&z, 0, 0); lprop(&z); int r = z.fail ? 0 : ldfs(&z); memcpy(d, z.d, 2 * K); stats[0] += z.mv; stats[1] += z.tries; lfree(&z); return r; }
+// small levels first, both sides at each level. out: side, classes, moves, tries, d
+void lazy_many(const tr_t *m, long nm, int n, int Kmax, int vorder, int korder, long budget, int8_t *res, int64_t *cost, int8_t *dout) {
+  for (long i = 0; i < nm; i++) { tr_t mi[2 * MAXQ]; mirror(m + i * 2 * n, n, mi); long st[2] = {0, 0}; res[3 * i] = 0; memset(dout + i * 2 * LK, -1, 2 * LK);
+    for (int K = 1; K <= Kmax && !res[3 * i]; K++) for (int s = 0; s < 2; s++) { int r = lazy(s ? mi : m + i * 2 * n, n, K, vorder, korder, budget - st[0], dout + i * 2 * LK, st); if (r) { res[3 * i] = r; res[3 * i + 1] = s; res[3 * i + 2] = K; break; } }
+    cost[2 * i] = st[0]; cost[2 * i + 1] = st[1]; } }
