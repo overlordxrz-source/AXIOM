@@ -9,6 +9,7 @@
 * **X16 gate 2: scored, [reviewed](research/reviews/REVIEW_X16_G2.md), [reading](results/X16/READING_G2.md) corrected.** Registered verdict: not learned from a random start. **One [rescue](research/preregistrations/X16_RESCUE.md) runs** (stamped; 12 trainings, `experiments/x16/rescue.sh`, logs `results/X16/rescue/`). It skips finished networks if started again. When `done.txt` ends with "evaluation done": commit `results/X16/rescue/eval_*.json`, **then** `python3 experiments/x16/rescue.py score`, reading, short check. Then the testbed of X9 to X16 closes, whatever comes out.
 * **Random reads, X17:** done and reviewed, nothing open. Three sentences on random reads in the second manuscript draft were not reviewed as wording. The owner decides whether the second draft replaces the first.
 * Then: Before the Ding once (6 pilot runs). X13, X15 paused. Sealed fields in `experiments/loop/SEAL.md` unspent.
+* Commits of 22 December (dce8370, 93d30f9) contain about 130 MB of network files by mistake, so backups made from 4f175a9 are now 150 MB. Harmless; history is not rewritten. `.gitignore` now excludes `results/*/net/`.
 * Scratch data (rebuildable, see `experiments/x18/`, `experiments/loop3/`): the session's scratch folder, `x18/`, `loop3/`. Engine outcomes are in the repository (`results/LOOP3/*.tsv*`).
 
 ## Resume here · 2026-12-23 ~01:30 GMT (superseded): all three outstanding reviews landed; loop version 3 stopped by its own counts; help-or-hurt counted, under review; X16 gate 2 finishing
