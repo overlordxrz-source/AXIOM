@@ -1,0 +1,22 @@
+sequences, bundle 64: 9963 theorems tried; closable without facts 528; with needed facts 4331; closed tries refused by the kernel 3, using something from the target or later 204
+scored 6358, of them closable 2194; facts used per proof, median 1
+none              closed 1202 (thirds 387 431 384); remembered at the end 0
+counts            closed 1106 (thirds 374 375 357); remembered at the end 2330
+links             closed 1144 (thirds 389 382 373); remembered at the end 2353
+links-all         closed 1536 (thirds 445 531 560); remembered at the end 3809
+within            closed 1133 (thirds 377 392 364); remembered at the end 1333
+beyond            closed 1357 (thirds 380 470 507); remembered at the end 1325
+effort            closed 1260 (thirds 426 431 403); remembered at the end 2943
+   links minus none: -58 [-108, -12]
+   within minus none: -69 [-120, -24]
+   beyond minus none: +155 [+41, +279]
+   beyond minus within: +224 [+101, +369]
+   effort minus none: +58 [+4, +117]
+   effort minus links: +116 [+67, +171]
+   links-all minus beyond: +179 [+111, +261]
+noticing, both outcomes known, memory of 30 outcomes: closed 1226, links used on 19%  (none 1202, links 1144, better one per problem 1320)
+noticing, both outcomes known, memory of 300 outcomes: closed 1207, links used on 26%  (none 1202, links 1144, better one per problem 1320)
+noticing, both outcomes known, memory of all outcomes: closed 1196, links used on 19%  (none 1202, links 1144, better one per problem 1320)
+noticing, own outcome only, memory of 30 outcomes: closed 1178, links used on 36%  (none 1202, links 1144, better one per problem 1320)
+noticing, own outcome only, memory of 300 outcomes: closed 1183, links used on 62%  (none 1202, links 1144, better one per problem 1320)
+noticing, own outcome only, memory of all outcomes: closed 1159, links used on 62%  (none 1202, links 1144, better one per problem 1320)

@@ -1,0 +1,22 @@
+maps, bundle 64: 17770 theorems tried; closable without facts 299; with needed facts 10149; closed tries refused by the kernel 4, using something from the target or later 41
+scored 7883, of them closable 3163; facts used per proof, median 2
+none              closed 471 (thirds 240 170 61); remembered at the end 0
+counts            closed 527 (thirds 307 162 58); remembered at the end 1899
+links             closed 490 (thirds 282 147 61); remembered at the end 1694
+links-all         closed 953 (thirds 512 242 199); remembered at the end 9850
+within            closed 527 (thirds 292 166 69); remembered at the end 2513
+beyond            closed 748 (thirds 394 202 152); remembered at the end 2527
+effort            closed 673 (thirds 381 189 103); remembered at the end 4182
+   links minus none: +19 [-55, +118]
+   within minus none: +56 [-8, +138]
+   beyond minus none: +277 [+81, +571]
+   beyond minus within: +221 [+70, +459]
+   effort minus none: +202 [+43, +431]
+   effort minus links: +183 [+61, +379]
+   links-all minus beyond: +205 [+75, +386]
+noticing, both outcomes known, memory of 30 outcomes: closed 527, links used on 17%  (none 471, links 490, better one per problem 569)
+noticing, both outcomes known, memory of 300 outcomes: closed 527, links used on 37%  (none 471, links 490, better one per problem 569)
+noticing, both outcomes known, memory of all outcomes: closed 488, links used on 90%  (none 471, links 490, better one per problem 569)
+noticing, own outcome only, memory of 30 outcomes: closed 479, links used on 22%  (none 471, links 490, better one per problem 569)
+noticing, own outcome only, memory of 300 outcomes: closed 475, links used on 59%  (none 471, links 490, better one per problem 569)
+noticing, own outcome only, memory of all outcomes: closed 501, links used on 46%  (none 471, links 490, better one per problem 569)

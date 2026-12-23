@@ -13,3 +13,7 @@ OWN4: a learner's own memory was no better than none, while a memory of *all* pr
 **Noticing.** Per problem choose between "none" and "links" by outcomes on earlier scored problems: (a) both outcomes known each time (costs double), (b) only the outcome of the arm chosen is known, the other is tried on every tenth problem.
 
 **Forecasts.** beyond closes more than within, in both fields .7 · effort beats none in sequences .45, in maps .55 · rule (a) comes within 2% of the better arm in both fields .8, rule (b) .6 · either rule beats *both* arms by 2% in either field .15
+
+## Added after reading the first run (02:32 GMT), before the next
+The arm "effort" practised with 256 places and was scored on 64, against "none" with 64 throughout. That is not an equal budget. **Fair rival:** everybody gets 256 (and 128) places on every problem, for remembering and for the score.
+Forecasts: own links beat none at 256 in both fields .5, at 128 in both .3. If they do not at 256, "effort" only shows that practice paid for by somebody else is useful.
