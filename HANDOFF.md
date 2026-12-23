@@ -1,27 +1,28 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## START HERE: 23 December 2026, evening (~18:35 GMT)
+## START HERE: 23 December 2026, night
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
 
 **Governing messages, newest first:** [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their [message with the four capabilities](research/directives/2026-12-23_FOUR_CAPABILITIES.md) ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs, at most 2 subagents.
 
 |item|state|where|
 |---|---|---|
-|LIVE2|**done, reviewed: dropped.** Do not rerun or rescore. The three fields are used up. Two first readings withdrawn|[text](experiments/loop3/LIVE2.md), [review](research/reviews/REVIEW_LIVE2_RESULT.md)|
-|Reconciliation the owner asked for|**given**, 23 December, evening|[file](research/assessments/2026-12-23_RECONCILIATION.md)|
-|Small machines that never stop|counts done, exploratory. Cannot test capability 4 (three or four kinds); capability 3 untested there, gate K0 decides|[notes, last section](research/ideas/2026-12-23_NEXT_EXPERIMENT_NOTES.md), `experiments/never/`, `results/NEVER/`|
-|Design for capabilities 3 and 4|argument written, nothing registered, no learner|[file](research/designs/CONSTRUCTING_KINDS.md)|
-|**Independent review of the two rows above**|**running** since ~18:35 GMT. If `research/reviews/REVIEW_NEVER_AND_KINDS.md` is missing or unfinished, start a fresh reviewer with the brief|[brief](research/reviews/PROMPT_NEVER_AND_KINDS.md)|
-|Forecasts|#28 yes, #30 no, #31 no, #32 yes, #33 no, #34 no. None of AXIOM's is open|`~/.agents/ledger/`|
+|LIVE2|**done, reviewed: dropped.** Do not rerun or rescore. The three fields are used up|[text](experiments/loop3/LIVE2.md), [review](research/reviews/REVIEW_LIVE2_RESULT.md)|
+|Reconciliation the owner asked for|given 23 December, evening; corrected after review|[file](research/assessments/2026-12-23_RECONCILIATION.md)|
+|Small machines that never stop|**done, reviewed: dropped for capabilities 3 and 4.** Gate K0: a rule we supplied, without memory, builds 250 of 342 missing descriptions|[review](research/reviews/REVIEW_NEVER_AND_KINDS.md), `experiments/never/`, `results/NEVER/`|
+|Laws of one operation|**parked.** K1 passes on published figures, K2 (30 kinds?) undecided|[when experience can pay](research/assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md)|
+|Ceiling for capability 4|written: a way of discovering of l bits saves at most l bits of surprise per field, up to 2^l in computing; cheap only by stairs|[note](research/foundations/H3/CARRIED_OVER.md)|
+|**Independent review of the ceiling and K0**|**running** since the night of 23 December. If `research/reviews/REVIEW_CARRIED_OVER.md` is missing or unfinished, start a fresh reviewer with the brief|[brief](research/reviews/PROMPT_CARRIED_OVER.md)|
+|Forecasts|#28 yes, #30 no, #31 no, #32 yes, #33 no, #34 no, #35 yes (said 40%). None of AXIOM's is open|`~/.agents/ledger/`|
 
 **Next, in this order:**
-1. Apply the review (it reads commit 3aa607a; corrections made after that are marked in the files); correct on the record.
-2. Prior art inside AXIOM for laws of one operation (magmas, operation tables, D001 to D003). Then gate K0 (small machines) and gate K1 of the design (laws of one operation: what is left after small tables and simple rewriting?), then K2, K3. Counts only. Laws are generated here, nothing is downloaded. Forecast first.
-3. Literature: raw notes in `research/literature/raw_2026-12-23/` are unchecked; the two readers stopped midway. Finish the question "does forming the next abstraction get cheaper?" before any claim of novelty.
-4. Still open from the directive: phase 4 (complementary failures as synthesis; early signals: seen, predictive, causal), evidence ledgers since 15 December.
+1. Apply that review, on the record.
+2. **Count stairs in a natural collection, no learner.** Prior art first (here: X17 gate A, X8 copy check, `near8.py`; in print: library learning, curricula). Fix collection, language of lengths, order, shuffled control and the stop rule (largest step over 40 bits for more than half of the kinds, or shuffled just as good) *before* looking. Forecast first. A download needs the owner's yes.
+3. Only if stairs exist: smallest learner, with the arms of section 7 of the ceiling note. A made-up world is the positive control, never the evidence.
+4. Still open from the directive: phase 4 (complementary failures as synthesis; early signals: seen, predictive, causal), evidence ledgers since 15 December. The raw notes in `research/literature/raw_2026-12-23/` are unchecked except Hyperagents and Surina and others, which were read in the source for the ceiling note.
 5. Paused: X13, X15. Closed: X9 to X16, X17 gate A. Before the Ding once, later. The owner decides about the second F010 manuscript draft.
 
-Rebuildable inputs of the counts are in `scratch/never/` (git-ignored): `count2.py 5 5 200 1 7 …` and `count2.py 5 5 800 2 7 …`, then `left7.py`, `gate1.py`, `gate1b.py`, `gate2.py`.
+Rebuildable inputs of the counts are in `scratch/never/` (git-ignored): `count2.py 5 5 200 1 7 …` and `count2.py 5 5 800 2 7 …`, then `left7.py`, `gate1.py`, `gate1b.py`, `gate2.py`, `k0.py left`.
 
 ## Resume here · 2026-12-23 ~10:35 GMT (superseded): LIVE1 scored; its independent review is running
 
