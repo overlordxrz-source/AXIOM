@@ -10,4 +10,4 @@ with open(sys.argv[2], 'w') as f:
         a = np.zeros(i)
         for s in S[Sp[i]:Sp[i + 1]]: p = np.array(post[int(s)]); p = p[p < i]; a[p] += np.log((i + 1) / (len(p) + 1)) ** 2
         ln = np.diff(Sp)[:i]; o = [int(j) for j in np.argsort(-a / np.sqrt(ln)) [:400] if ok(nm[j])]; d = [int(j) for j in D[Dp[i]:Dp[i + 1]] if ok(nm[j])]
-        for m in (16, 64, 160): l = d + [j for j in o if j not in d][:max(0, m - len(d))]; l = rng.permutation(l); f.write(f'{i}:{fam[i]}:{m}\t{nm[i]}\t{",".join(nm[j] for j in l)}\n')
+        for m in [int(x) for x in sys.argv[3].split(",")]: l = d + [j for j in o if j not in d][:max(0, m - len(d))]; l = rng.permutation(l); f.write(f'{i}:{fam[i]}:{m}\t{nm[i]}\t{",".join(nm[j] for j in l)}\n')
