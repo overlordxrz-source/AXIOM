@@ -1,0 +1,75 @@
+# Working notes toward the next experiment (23 December 2026, started 11:45 GMT)
+*Status: my own thinking, unreviewed, nothing registered, nothing run. Written down so that it can be attacked before anything is built. Literature not yet checked.*
+
+## The question that must not be swapped
+Can an intelligence, through accumulated experience, autonomously discover a new representation of a genuinely unfamiliar problem that lowers the total cost of a verified solution, and does it get better at this?
+
+## What the record says about where the savings are
+*Corrected at 12:00 GMT after a second model attacked the first wording (struck out below).*
+- **Measured savings in cost from a change of description: two, both with the mechanism supplied by us.** Clauses turned into parity equations (E001b: .0034 times the cost at 26 variables) and hidden puzzles solved through their group structure (X1: about 300 times fewer queries than the best search without structure).
+- **Suggestive, but not cost:** in physics a supplied rescaling shortens the description of the *already known* formula by about 14 bits (X17). These are bits, not tries. X6 reused a whole pattern under new names, which is reuse, not a change of description. AX24 re-described nothing.
+- **Finding facts, links, neighbours or matches by experience** gave little: X8, X17's links, gate C, and LIVE1's own memory against a second word order without memory.
+- **Never tested:** a learner that finds the change of description itself, with the finding charged, and gets better at finding. That hypothesis is *untested*, not supported.
+
+~~Every large saving in AXIOM came from changing the description of a problem.~~ Too strong, for the reasons above. ~~LIVE1 and LIVE2 are measurements of I(needed representation; experience given the problem) for facts.~~ Wrong: they measure what *one* memory rule yields, with one engine and one bundle size. It is the same slip as the withdrawn "the information is missing" (I-3).
+
+**The strongest argument against the owner's idea that I can see (a hypothesis, not a finding):** the problem itself may say more about how to describe it than experience with other problems does. What would matter is I(needed representation ; experience | whatever can be computed cheaply from the problem). Nobody here has measured it.
+
+## What an admissible world must have (from our own failures)
+1. The direct way fails or is dear at the budget; a solver told the representation succeeds (reassessment).
+2. Checking an answer is sound and cheap (X5, X8's five accepted wrong rules, E/S).
+3. The problems are found, not made by a generator of ours (V1's review, X17).
+4. Representations are built, not picked from our list (V1's review: "choosing the order of supplied tests").
+5. Thousands of problems and many *independent structures* (gate A, V1: four worlds are four units).
+6. The room is counted before a learner is built: at least 40% between the best possible and a learner that only counts.
+7. Strongest memory-free method is a rival, not only blind enumeration (gate R: the engine already contained the reductions).
+8. Runs on this Mac.
+
+## Candidate: small machines that never stop
+**Problem.** A small Turing machine starts on an empty tape. Does it ever stop? The answer must come with a proof.
+**Direct way.** Run it. If it stops, done. If it never stops, running it never ends.
+**Representation.** A finite automaton that reads the tape and keeps only a few classes ("even or odd number of ones", "last two symbols", "whole blocks of 01"). If the machine's moves, seen only through these classes, form a closed set without the stop state, the machine never stops. So the new description turns an endless question into a small finite one.
+**Check.** Finite, exact, cheap: walk through the abstract moves.
+**Why it fits.** All 4-state machines can be listed (about a million), 5-state ones sampled. No one planted their structure. Cheap standard methods settle most; a hard tail remains, and unsolved cases exist for larger sizes, so the domain does not end where we stop.
+
+**The owner's directions become exact there**
+|idea|in this world|
+|---|---|
+|what must be preserved|valid automata are closed under refinement, so each machine has *coarsest* valid ones: exactly the distinctions that must be kept|
+|complementary pathways (I-2)|two automata that each fail while their product succeeds. Neither voting nor choosing can do that, and the check proves it|
+|failure is informative (I-3, ding)|a failed attempt leaves a path to the stop state that the real machine cannot take; it names two situations that were wrongly merged. Compare: using that path against using only the word "failed"|
+|composition|every finite automaton is a cascade of elementary ones (Krohn and Rhodes, to be checked in the source)|
+|1 + 1 = 2|an automaton found once with much search is later one step, and can be a part of the next one|
+|unrelated domains, same relation|word puzzles (rewriting rules), queues and cellular automata also act on words of 0 and 1 and can be settled by the same kind of automaton|
+
+**The five claims, separately testable**
+1. *Answer:* stops or never stops, with proof.
+2. *Pathway:* cost of the check for a given automaton.
+3. *Representation:* does a coarser or different automaton cut that cost, or make the proof possible at all?
+4. *Procedure:* total cost until the first valid automaton is found, all failed attempts included.
+5. *Improvement:* does that cost fall with experience on **other** machines, for machines whose automaton never occurred before?
+
+**Rival without memory that must be in from the start:** (a) automata in order of size; (b) automata read off the machine's own run (last k symbols), k rising; (c) refinement guided by failures.
+**The precise question for the count:** is there anything to learn about *which* representations help, beyond "try the simple ones first" and beyond what the machine's own run shows? If not, experience cannot help here, whatever the learner.
+
+**Ways this can turn out worthless** (to be counted first): the run itself gives the automaton away at once; a handful of automata serve nearly all machines, so counting suffices; or each hard machine needs its own, sharing nothing.
+
+## What is supplied, said openly
+The language of automata, its two-sided form (one automaton for the left half of the tape, one for the right) and the check for closure are all supplied by us. **So a pass would show "finds and composes members of a supplied language of descriptions", not "invents a new kind of description".** The kinds themselves (loops, last-k-symbols, block words, automata) were invented by people. Problems made by *translating* these machines into rewriting rules or queues are disguised copies and do not count as a second domain.
+
+## The count that must come first (no learner)
+The bill: abstract moves checked over all failed candidates, plus steps run. Cap and average are fixed beforehand, because that choice decided gate L-a.
+0. **Checker controls.** No automaton may ever accept a machine that is known to stop. Every refinement of a valid automaton must stay valid (short proof to be written, with the condition for the empty tape). Machines without any finite-automaton proof are reported apart, not as a learner's failure.
+1. **Units.** How many distinct structures are left after loops and small last-k-symbols automata? Grouped by *which small automata prove the machine*. Whole branches of the listing are held out, because siblings are near-copies. This number chooses the class of machines, not a wish.
+2. **Room.** An oracle that pays one check against the best memory-free method, a constraint solver looking for the automaton included. Under 40%: stop.
+3. **Counting.** Stored automata tried in the order of how often they worked in *other* branches. If that closes most of the gap, it is retrieval or ordering: stop.
+4. **Construction, the deciding number.** Machines that **no stored automaton proves** (this is the definition of new). How many are proved by the product of two stored automata of which neither suffices alone? Against products of equally large automata drawn blindly, and of last-k-symbols automata, every pair tried being charged. A null stops this form of reuse only, not experience in general.
+
+## Other candidates considered
+|world|for|against|
+|---|---|---|
+|closed forms for repeated operations (adding is repeated counting, multiplying is repeated adding)|the owner's own example; progress can go on without limit|few natural units; I know all the answers; published work on integer sequences does this|
+|cellular automata predicted through coarser ones|natural, exact, listed completely|the direct way is only quadratic, not hopeless|
+|new definitions that shorten proofs|exponential savings are proven|few natural families, search very dear|
+|inventing lemmas in Lean|real mathematics, our engine exists|needs a trained model or much compute; LIVE1's fields are used up|
+|puzzles with macro moves|classical|a memory-free algorithm for permutation puzzles already finds the good description|
