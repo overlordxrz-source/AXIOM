@@ -1,0 +1,8 @@
+5 classes: 4 machines left, moves asked for [np.int64(8), np.int64(10), np.int64(10), np.int64(8)], stored 721 of 20225 possible; share of unasked moves in stored 0.26
+   nearest stored: {1: 4}
+   random, mean over 20 draws, within 1 / within 2: 0.45 0.97 | stored: 1.0 1.0
+   random with zeros as often as stored: 0.34 0.86
+6 classes: 34 machines left, moves asked for [np.int64(10), np.int64(10), np.int64(9), np.int64(9), np.int64(8), np.int64(8), np.int64(10), np.int64(8), np.int64(9), np.int64(9), np.int64(8), np.int64(8)], stored 651 of 632700 possible; share of unasked moves in stored 0.32
+   nearest stored: {1: 18, 2: 16}
+   random, mean over 20 draws, within 1 / within 2: 0.46 0.86 | stored: 0.53 1.0
+   random with zeros as often as stored: 0.13 0.57

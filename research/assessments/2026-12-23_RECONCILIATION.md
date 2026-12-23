@@ -19,7 +19,7 @@
 - The two "refused" cases were searches that ran out of budget, not failed proofs. Copies between branches: 10 of 306; they could only have flattered memory, so they do not explain the null.
 
 ## 2. The strongest surviving hypothesis
-**Experience with constructing descriptions makes constructing the next one cheaper, for problems whose description is neither stored nor readable from the problem itself.** It survives because nobody here has tested it, not because something supports it. The one hint: for machines of 5 and 6 classes left over, 34 of 38 needed descriptions differ from a stored one in at most two places, against 7 of 38 for equally many random ones. Trying all such changes blindly would cost more than searching afresh.
+**Experience with constructing descriptions makes constructing the next one cheaper, for problems whose description is neither stored nor readable from the problem itself.** It survives because nobody here has tested it, not because something supports it. A hint I first saw all but vanished when counted fairly (`results/NEVER/near8.txt`): of the 34 leftover machines that need 6 classes, 53% need a description one change away from a stored one, against 46% for equally many random descriptions; within two changes 100% against 86%. ~~34 of 38 within two changes, against 7 of 38~~ (that count included entries no machine asks for).
 
 **The strongest competing explanation: the problem itself says more about how to describe it than other problems do.** Three results lean that way: the last-few-symbols rival, the second word order in LIVE1, and the direct check in D003.
 
