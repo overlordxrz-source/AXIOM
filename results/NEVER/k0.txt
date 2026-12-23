@@ -1,0 +1,12 @@
+machines that stop, after more than 25 steps: 172 wrongly proved: 0
+machines needing 2 classes, proved from their own reactions: 1.000, moves median 396
+machines needing 5 classes, proved from their own reactions: 0.993, moves median 1472
+[6s]
+all leftovers: 342, proved from own reactions 250 (0.73); classes used: median 46, largest 198; moves: median when proved 13531, mean failures included 93368
+opened by windows: 200, proved from own reactions 154 (0.77); classes used: median 37, largest 198; moves: median when proved 9910, mean failures included 80267
+opened by blocks only (the 110): 110, proved from own reactions 81 (0.74); classes used: median 59, largest 186; moves: median when proved 24155, mean failures included 96638
+opened by neither: 32, proved from own reactions 15 (0.47); classes used: median 38, largest 163; moves: median when proved 37233, mean failures included 164007
+no automaton up to 7 found: 254, proved from own reactions 173 (0.68); classes used: median 55, largest 195; moves: median when proved 20415, mean failures included 104750
+first step (depth, longest stay) that proves: {(1, 50): 61, (1, 400): 2, (2, 50): 134, (2, 400): 31, (3, 50): 10, (3, 400): 7, (4, 50): 2, (4, 400): 3}
+blocks on the 110: median 15654, mean 39550 moves
+[2s]
