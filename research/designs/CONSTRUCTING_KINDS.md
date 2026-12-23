@@ -1,5 +1,5 @@
 # What it takes to test capabilities 3 and 4 (23 December 2026, evening)
-*Status: a design argument with exploratory counts behind it. Not reviewed, nothing registered, no learner built. Follows the [reconciliation](../assessments/2026-12-23_RECONCILIATION.md).*
+*Status: a design argument with exploratory counts behind it. [Independently reviewed](../reviews/REVIEW_NEVER_AND_KINDS.md), corrections below. Nothing registered, no learner built. Follows the [reconciliation](../assessments/2026-12-23_RECONCILIATION.md).*
 
 **Answer first. The small machines cannot test capability 4: they have only three or four *kinds* of description, and capability 4 needs many. Capability 3 is *untested* there, not refuted.** ~~They are dropped as the main test for 3.~~
 
@@ -9,6 +9,15 @@
 > 3. *The medians of gate 2 point the other way:* experience alone 2,052, own run 4,214, of which 2,000 is the fee for running the machine. The means are ruled by few dear machines.
 > 4. *Experience was not charged.* Trying everything on everything cost about 143 million moves. Perfect knowledge could save at most about 2.2 million on these 247 machines. Gathered this way it could not have paid back.
 > 5. **A cheap gate that could justify dropping it for 3 (K0):** does a general compressor without memory, run on the machine's own tape, come up with "repeated block" by itself? If so, the problem gives the kind away and little is left for experience.
+
+> **After the review (23 December, late evening).** All 310 proofs confirmed by a second checker; numbers upheld. What changes:
+> 1. **"Kind" and "level" are relative to a language and a budget,** not facts about the world. "Repeated blocks" is a new kind if the language stops at 7 classes, and plain search if it stops at 12. 251 machines have nothing up to 7 classes, a third of them yield at 8.
+> 2. ~~Fetching at one level is constructing at the level below; capabilities 1 and 3 are the same act.~~ Use instead: *applying a stored rule constructs a description; it counts as capability 3 only if the system formed that rule.*
+> 3. **Definitions.** (b) needs a named, frozen list of rivals. (c) needs a size at which plain search costs more than the whole budget. (d) needs a test: take the formed kind away and the success must vanish. For capability 4: check that the kept part does not carry kinds along.
+> 4. **20 to 31 kinds is a floor:** it holds only when the same kind is measured with and without experience; for separate groups it is 39 to 63 each, kinds used for learning come on top, and one learning sequence is one unit.
+> 5. **K2 could not be decided as written,** because nothing said when two kinds differ. Rule from now on: *two kinds differ if neither solves the other's problems at ten times the budget.* The odds "1 in 6" are withdrawn until the gates are fixed.
+> 6. Gate 2: no gain shown for any of five mixtures; "above 20% excluded" holds for one of them, averaged over splits (.95 [.83, 1.07]).
+> 7. For capability 3 this world is nearly empty: methods without memory open 310 of 342; 32 machines in 28 branches remain.
 
 ## 1. What the last gates showed (exploratory)
 |step on the 342 leftover machines|result|
