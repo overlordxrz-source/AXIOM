@@ -24,3 +24,9 @@ Every try ends with the same three finishers as before.
 5. The check for outdated names is switched off (it crashed and was slow).
 Applicable: 1,876 of 4,205 number problems, 45% (forecast "at least 40%", .5: hit).
 **Debugging result (never scored):** 40 problems, direct 23, reduction 27, flat 28, wrong laws 25. Rule, arms and forecasts are left as they are. The finisher `grind` brings built-in procedures for linear arithmetic and rings; this is supplied knowledge, the same in every arm.
+
+## Declared 23 December, 02:02 GMT, while the count runs and before any of its results was looked at
+Looking into the 182 closed tries of the *debugging* problems showed: all pass the kernel, but most proofs by `grind` go through its built-in translation of natural and bounded numbers into integer arithmetic (`Nat.ToInt…`, `Int.Internal.Linear…`). **That is itself a reduction through structure-preserving maps, supplied by the engine's authors.** So with `grind` every arm, also "direct" and "wrong laws", already reduces, and the comparison says little.
+- **Main reading: unchanged,** all three finishers, by the registered rule.
+- **Second reading (declared now): simp and elim only,** the finishers without a built-in reduction. Same rule. Forecast: R/A at least 1.25 there: .6; R beats W: .75; R beats F: .55.
+- **Leak filter, both readings:** a closure counts only if its proof passes the kernel and uses no theorem declared at or after the target, apart from `grind`'s own internal theory. Reported before and after the filter.
