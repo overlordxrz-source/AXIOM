@@ -1,6 +1,16 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## Resume here · 2026-12-22 ~21:50 GMT (latest): roadmap approved; X17 gate A done (STOP); loop designed; short F010 proof reviewed; X16 gate 2 still training
+## Resume here · 2026-12-23 ~01:30 GMT (latest): all three outstanding reviews landed; loop version 3 stopped by its own counts; help-or-hurt counted, under review; X16 gate 2 finishing
+
+* **Governing messages:** [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md) (random reads; finish reviews; loop first; when do relationships help or hurt) and [22 December](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md). No cloud spending without asking. Nothing unpublished leaves the machine.
+* **X16 gate 2: unchanged, unscored.** 16 of 18 trainings done; the last two expected about 02:10 GMT, then the evaluation runs by itself. When `evaluation done` is in `results/X16/gate2/done_*.txt`: commit raw `eval_{0..5}.json`, **then** `python3 experiments/x16/score_g2.py`; reading by the outcome table in the reassessment, section 8; independent review.
+* **Random reads** ([note](research/foundations/H1/RANDOM_READS.md), [review](research/reviews/REVIEW_RANDOM_READS.md)): done. ChatGPT's two values correct; random reads always help (theorem); step lists suffice for sets drawn in advance (theorem); my conjecture 1/24 false. Shared note (third version) and second manuscript draft updated; first draft untouched.
+* **X17 gate A and transfer** ([review](research/reviews/REVIEW_X17_GATE_A.md)): done. STOP stands; 42 wording changes applied. No second list is sought.
+* **Loop:** [review of version 2](research/reviews/REVIEW_LOOP_DESIGN.md) landed, design withdrawn. [Version 3](research/designs/HRLR_LOOP_V3.md): status table at the top; not to be built as written. **Next: gate R (reduction)**, see `experiments/loop3/`.
+* **Help or hurt:** [X18](results/X18/READING.md) (control failed, main question not read; exploratory findings), [gate C](experiments/loop3/GATE_C.md) (prediction frozen and stamped, narrowly missed), [replay with own proofs](experiments/loop3/OWN2.md) (the first replay had a leak and is withdrawn). **Under independent review:** if `research/reviews/REVIEW_HELP_OR_HURT.md` is missing or unfinished, relaunch from [its prompt](research/reviews/PROMPT_HELP_OR_HURT.md). Not citable before that. Its raw data are in the session's scratch folder and can be rebuilt: `experiments/x18/extract.lean`, `build.py`, `places.py`; `experiments/loop3/trees.lean`, `match.py`.
+* Then: Before the Ding once (pilot of 6 runs, needs the two training lanes). X13 and X15 paused. Sealed fields in `experiments/loop/SEAL.md` unspent.
+
+## Resume here · 2026-12-22 ~21:50 GMT (superseded): roadmap approved; X17 gate A done (STOP); loop designed; short F010 proof reviewed; X16 gate 2 still training
 
 * **Governing message:** [roadmap approved with six additions](research/directives/2026-12-22_ROADMAP_APPROVED.md). [Roadmap](ROADMAP.md) updated. No cloud spending without asking. Nothing unpublished leaves the machine; the owner shares the F010 note themself.
 * **X16 gate 2: unchanged and unscored.** Lanes as described below. Expected trainings until about 00:30 GMT on 23 December. When all 18 exist and `evaluation done` is in `done_*.txt`: commit raw `results/X16/gate2/eval_{0..5}.json`, **then** `python3 experiments/x16/score_g2.py`, reading by the outcome table in the reassessment section 8, independent review.

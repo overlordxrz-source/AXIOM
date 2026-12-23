@@ -1,15 +1,16 @@
 # Roadmap
-*Current order, approved by the owner on 22 December 2026 with additions ([directive](research/directives/2026-12-22_ROADMAP_APPROVED.md)). The version of 20 December is kept below.*
+*Current order, approved by the owner on 22 December 2026 with additions ([directive](research/directives/2026-12-22_ROADMAP_APPROVED.md)); help or hurt added on [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md). State: 23 December, ~01:30 GMT. The version of 20 December is kept below.*
 
-|#|work|state (22 December, evening)|next|
+|#|work|state|next|
 |---|---|---|---|
 |1|**X16, gate 2** (does practice on a second population carry over?)|18 trainings running unchanged on the Mac|score once, when all exist|
-|2|**X17, gate A** (is there anything for links to save on physics formulas?)|**done: STOP** ([reading](results/X17/gateA/READING.md)): links not shown (a halving of the typical bill is excluded for this arm, for the main number it is open); a supplied change of variables shortens the description by about 14 bits (tests not charged, tries not measured)|no second list is sought for links|
-|3|**The smallest complete HRLR loop**|[design](research/designs/HRLR_LOOP_V1.md), built around learned changes of representation and changes of world|review of the design, then gate L-a, a count; problem lists for the other worlds written blind by a second agent|
+|2|**X17, gate A** (is there anything for links to save on physics formulas?)|**done and reviewed: STOP** ([reading](results/X17/gateA/READING.md)): links not shown (a halving of the typical bill is excluded for this arm, for the main number it is open); a supplied change of variables shortens the description by about 14 bits (tests not charged, tries not measured)|no second list is sought for links|
+|3|**The smallest complete HRLR loop**|version 1/2 withdrawn after review; [version 3](research/designs/HRLR_LOOP_V3.md) (real theorems of the Lean core library) **not to be built as written**: the world has room (46% of number problems close with the right facts, 25% with none), but own links do not pay for their places and matching fails its gate|**gate R, reduction:** never tested so far; does rewriting a problem through structure-preserving maps into an older field let old theorems close it?|
+|3a|**When do relationships help or hurt?** (owner, 23 December)|[theory](research/ideas/WILL_MEMORY_HELP.md), [X18](results/X18/READING.md), [gate C](experiments/loop3/GATE_C.md), [replay](experiments/loop3/OWN2.md); under review. Damage to a memory can be seen beforehand; usefulness could not. The registered main question was not read (control not passable)|act on the review; then only inside the loop|
 |4|Change-of-description side check|not started|protocol|
 |5|**Before the Ding**, once and fairly|design in [an earlier review](research/reviews/REVIEW_ANSWER_GEOMETRY.md)|pilot of 6 runs|
 |6|Repeated operators; combining failures|not started|after 3|
-|side|F010 short proof|reviewed: theorem and proof correct ([note](research/papers/F010/short_proof/F010_SHORT_PROOF.md))|owner decides on its place in the manuscript|
+|side|F010 short proof; random reads|both reviewed ([note, third version](research/papers/F010/short_proof/F010_SHORT_PROOF.md), [random reads](research/foundations/H1/RANDOM_READS.md)): ChatGPT's two values and our two theorems confirmed, the 1/24 conjecture refuted|owner decides on its place in the manuscript|
 |paused|X13, X15|agreed by the owner|–|
 
 How the long-term directions fit together and stay separately testable: [map](research/designs/LONG_TERM_MAP.md).
