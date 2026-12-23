@@ -48,6 +48,8 @@ The same table is computed for sequences and maps, as **exploration only**.
 Forecasts: .75, .55, .55 and .45 for the first four, which all happened; .25 for the fifth, which did not. Four of five leaned the right way.
 
 ## What this says, and what it does not
+> **Qualified by [OWN8](OWN8.md), after scoring.** Verdict 3 stands as registered (against no memory), but on numbers a *random* choice of the share does as well, so it shows no recognising. Verdict 5 had no positive control: a teacher's memory does not gain from its older part either, so in library order this test could not have shown accumulation.
+
 - **A learner's own proofs, stored as links, make later proofs easier here, if they get a quarter of the places and not half.** In OWN4 the same memory was no better than none or harmful, because it pushed resemblance out.
 - **Accumulation is not shown.** A learner that keeps only its latest 456 proofs does as well as one that keeps all 1,838. In the two exploratory fields the difference is +3 [−4, 10] and +34 [−7, 109]. What helps may simply be that *recent* proofs are about the same things. **So "each discovery makes the next one cheaper, more and more" is still not shown.**
 - The lead over no memory does not grow along the stream on numbers: 47, 39, 20 problems in the three thirds.

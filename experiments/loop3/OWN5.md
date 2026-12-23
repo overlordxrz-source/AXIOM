@@ -43,4 +43,14 @@ Read so far: with fixed equal shares, own memory hurts at small budgets and help
 
 **OWN6** ([sequences](../../results/LOOP3/own6_sequences_64.txt), [maps](../../results/LOOP3/own6_maps_64.txt)), bundle 64: the best of seven fixed mixtures *in hindsight* is a quarter of the places for own links, in both. The learner that chooses its share from its own found proofs, before trying: +28 [−5, 64] over none in sequences, +175 [41, 345] in maps; below the best fixed mixture by 4 and 5%.
 Confirmation with the share fixed beforehand: [OWN7](OWN7.md).
-**Forecasts.** OWN5: beyond above within in both (.7) yes; effort beats none, sequences (.45) yes, maps (.55) yes; noticing with both outcomes within 2% of the better arm (.8) yes; with its own outcome only (.6): not in every window, so no; beating both arms by 2% in either field (.15): yes in maps. OWN5b: own links beat none at 256 in both (.5) no, at 128 in both (.3) no. OWN6 at 64 only (sizes 128 and 256 were not completed for this summary): at least as good as none: yes in both; within 5% of the best mixture: sequences 4.4%, maps 5.1%, so just not in both.
+**Forecasts.** OWN5: beyond above within in both (.7) yes; effort beats none, sequences (.45) yes, maps (.55) yes; noticing with both outcomes within 2% of the better arm (.8) yes; with its own outcome only (.6): not in every window, so no; beating both arms by 2% in either field (.15): yes in maps. OWN5b: own links beat none at 256 in both (.5) no, at 128 in both (.3) no. OWN6, all six cases (first version of this summary had size 64 only):
+
+|own choice|sequences 64|128|256|maps 64|128|256|
+|---|---|---|---|---|---|---|
+|none|1,203|1,390|1,559|471|601|795|
+|own choice|1,231|1,463|1,657|646|986|1,465|
+|best fixed mixture in hindsight, always a quarter for links|1,287|1,510|1,670|681|1,117|1,511|
+|behind the best|4.4%|3.1%|0.8%|5.1%|11.7%|3.0%|
+|share given to memory|26%|17%|21%|16%|19%|23%|
+
+At least as good as none: yes in all six by count. Within 5% of the best mixture: four of six. **Missed and left out of the first version: "less memory in sequences than in maps at every size" (.8). It gave memory *more* room in sequences at 64, where memory helps less.** So its choice does not follow where memory pays. Random choice as a control: [OWN8](OWN8.md).
