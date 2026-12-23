@@ -1,0 +1,8 @@
+# OWN12: is help or harm visible in how near the nearest remembered problem is?
+*23 December 2026, ~03:25 GMT, written before the look. Exploratory; uses OWN11's stored outcomes (random order, stronger resemblance).*
+**The owner's question:** can the system recognise, before paying, whether its accumulated relationships will help or hurt? In library order it could not (X18: signals explained 3%). There, though, nearly every problem had close neighbours. In random order nearness varies.
+**Signal, free before any try:** the similarity v between the present problem and the nearest remembered one.
+**Part A, a look.** Gain of links over no memory by fifths of v, per field. How many problems does memory win, how many does it lose, and what would perfect foresight add to always using links?
+**Part B, a rule the learner could run.** Use links only if v is at least c. c is chosen from the past alone: from the past 1,000 problems the c with the best sum of outcomes. (It would need both outcomes on past problems. That is an idealisation in the rule's favour; if even this fails, no cheaper version is worth building.) Compared: always links; never; a random gate with the same share of use.
+**Forecasts.** Gain larger in the top fifth than in the bottom fifth, all three fields .75 · gain below zero in the bottom fifth in at least two fields .5 · the rule beats always-links with its interval in at least one field .2 · it beats the random gate in at least two fields .6.
+**If the rule does not beat always-links in any field:** foresight by nearness is worth nothing here, because harm is too rare or too small to be worth avoiding. The answer to the owner then is "recognisable or not, there is little to save".
