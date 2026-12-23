@@ -1,0 +1,29 @@
+library 42131 families {1: 12088, 3: 854, 0: 10780, 2: 18409} with >=2 needed facts, no near copy {0: 4205, 1: 6639, 2: 7921, 3: 199}
+new facts beyond N: X, L2, P, shared by L2 and X [1.49 3.51 3.69 0.05]
+('N',) 4750
+('X',) 4999
+('L2',) 5041
+('N', 'X') 5124
+('N', 'L2') 5392
+('X', 'L2') 5618
+('X', 'P') 5341
+('N', 'X', 'L2') 5700
+('N', 'X', 'P') 5439
+('N', 'X', 'L1') 5531
+closed by N, X or L2 minus N, X or P pooled: +1.46 [+1.16,+1.76] n 17828
+closed by N, X or L2 minus N, X or P numbers: +1.56 [+0.79,+2.39] n 3587
+closed by N, X or L2 minus N, X or P sequences: +1.37 [+0.90,+1.89] n 6358
+closed by N, X or L2 minus N, X or P maps: +1.50 [+1.01,+1.88] n 7883
+L2 - T pooled: +2.03 [+0.85,+3.15] n 3600
+L2 - T numbers: +2.50 [+1.02,+4.49] n 1200
+L2 - T sequences: +0.33 [-2.14,+2.69] n 1200
+L2 - T maps: +3.25 [+1.55,+4.71] n 1200
+L2 - N on the 1,200 pooled: +1.97 [+1.09,+3.03] n 3600
+L2 - N on the 1,200 numbers: +2.08 [+0.46,+4.61] n 1200
+L2 - N on the 1,200 sequences: +1.67 [+0.25,+3.31] n 1200
+L2 - N on the 1,200 maps: +2.17 [+0.63,+3.92] n 1200
+L2 - X on the 1,200 pooled: +0.22 [-0.89,+1.44] n 3600
+L2 - X on the 1,200 numbers: +0.83 [-0.88,+3.53] n 1200
+L2 - X on the 1,200 sequences: -0.92 [-2.98,+1.38] n 1200
+L2 - X on the 1,200 maps: +0.75 [-0.79,+2.49] n 1200
+second tries: M2 379 X2 348 either 625 B2 or X2 425 B2 or M2 506

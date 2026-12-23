@@ -20,3 +20,29 @@ Files resampled within fields, fields pooled, each field reported. If LIVE1's co
 |---|---|
 |experiments/loop3/foresee.py|1eb493b05e74bbd8a5f2174362b8797ea7f66582caecd902391e98b9f310f130|
 |experiments/loop3/live1.py|c7b4f7461a2cdbb7a3f528d95361ac2230d0c01ca06e86987b5fed9889e9e6fd|
+
+---
+# Outcome (added 23 December 2026, after LIVE1; everything above is the stamped text, git 7cabb8c)
+*Run once on LIVE1's raw outcomes. Status: computed, independent review pending.*
+
+**1. No by the rule. 2. No. 3. No.**
+
+|question|figure|per 100 [95%]|
+|---|---|---|
+|1|L2 − N, nearest end minus farthest|+2.67 [0.83, 4.75]|
+|1|L2 − X, the same|+1.48 [−1.75, 4.62]|
+| |X − N, the same (no memory in it)|+1.19 [−0.61, 3.15]|
+|2|switch − always memory|−0.01 [−0.10, 0.10]|
+|2|switch − never memory|+1.62 [1.02, 2.20]|
+|3|M2 − B2, nearest end minus farthest|+6.31 [2.24, 10.47]|
+|3|M2 − X2, the same|+1.79 [−2.85, 6.24]|
+
+L2 − N by fifths, farthest to nearest: +0.28 [−0.32, 0.85], +1.32, +1.54, +2.95, +2.08. By field the slope is +9.43 [5.15, 13.88] in numbers, +2.32 [0.40, 4.95] in maps, −0.71 [−3.46, 2.92] in sequences.
+
+**What this says.**
+- The learner can see beforehand where memory beats *plain resemblance*. That half of OWN12 now holds live, carried by numbers and maps. That the signal concerns *memory*, and not any second order, is not shown. The program's line "it foretells a second order without memory as well" says too much: that slope is not shown either.
+- **Acting on it saves nothing, for a simple reason: with a quarter of the places, memory does no visible harm even to the farthest fifth.** There is nothing to win by withholding it. Memory does lose 351 problems that resemblance alone closes; knowing them all beforehand would add 1.97 per 100. Nearness does not find them.
+- The signal does not show either where a second try with memory is worth more than a second try without.
+- Not excluded: another signal. By the rule none is tried on these data.
+
+**Forecasts.** 1: .45, no (slope of L2 − N alone .60, yes) · 2: .05, no · 3: .35, no · farthest fifth below 0 as a number .65, no (+0.28).

@@ -61,3 +61,54 @@ All positive results on own memory so far are replays: a problem counts as close
 |results/X18/record.npz|901a0b8bf2a20eb89614e80c49b9cc37cd884fb08bdf70a3b420370fe6791eba|
 |results/LOOP3/own4_engine.tsv.gz|96417314fda571665ef048db21cde9189c89215ea89214230a263b3308e47aa5|
 |results/LOOP3/own7_engine.tsv.gz|d5ea37c96a4072436a401a1525f0bb1b6b5c08abad0053cf05698b1570b0e943|
+
+---
+# Outcome (added 23 December 2026, after the run; everything above is the stamped text, git 0abb3e5)
+*Run 05:41 to 07:27 GMT, 119,569 tries, every stage complete. Raw outcomes committed (25653e5) before scoring; scored once (1f27fab). Status: computed, independent review pending.*
+
+**Verdict by the table: no more than a second order without memory was shown. No download, no claim for memory; X joins the rival from now on.**
+
+|per 100 problems, pooled|lead [95%]|only the first / only the second closes it|
+|---|---|---|
+|H − N (control)|**+11.47** [8.67, 14.47]|474 / 61|
+|L2 − N|**+1.63** [0.97, 2.22]|642 / 351|
+|**L2 − X**|**+0.24 [−0.86, 1.09]**|619 / 577|
+|X − N|+1.40 [0.92, 2.04]|374 / 125|
+|L2 − D (1,200 per field)|+4.67 [3.58, 5.83]|176 / 8|
+|D − N (1,200 per field)|−2.69 [−3.51, −1.83]|17 / 114|
+|L2 − P|+2.11 [1.75, 2.48]|515 / 139|
+|L2 − L1|+1.08 [0.71, 1.42]|410 / 218|
+|L1 − N|+0.56 [0.10, 1.02]|469 / 370|
+|T − N (1,200 per field)|−0.06 [−1.03, 1.12]|98 / 100|
+
+Closed, of 17,828: N 4,750, X 4,999, L1 4,849, L2 5,041, P 4,665.
+**By field, L2 − X:** numbers +1.42 [−0.29, 3.91], sequences −1.46 [−3.44, 0.32], maps +1.07 [0.12, 1.75]. The maps figure is one of three fields and carries no verdict.
+**Beside the verdict:** L2 − N stays above 0 without the largest files (+1.57), without repeated last names (+1.50), without the solver's own theorems (+1.66), with the strict leak filter (+1.12). L2 − X stays not shown in all four (−0.08 to +0.24).
+**Second try** (no verdict), of 6,543 failures: M2 379, X2 348, B2 158. M2 − B2 +3.38 [2.24, 4.51]; M2 − X2 +0.47 [−0.80, 1.58].
+
+## What this says, and what not
+1. **With the real engine the learner's own proofs help it close more new problems than plain resemblance does, and more of them help more** (none → one round → two rounds; an eighth → all). Earlier only replays said so. Links matter: the same proofs re-dealt among the problems do harm. As the rules say, D harms, so L2 above D says at least "unrelated facts cost places".
+2. **A second word order without any memory gains as much.** So there is no evidence that remembering is worth more than a second way of comparing statements. "Discovery gets progressively cheaper" is **not** shown: the lead over the strong rival is not shown, and growth was measured only against less memory. As the rules say, more proofs also means nearer proofs: this is look-up of neighbours, not structure.
+3. Not excluded: a lead over X of up to 1.1 per 100. Not shown either: that memory and X are equal.
+4. The human's facts add 11.5. Memory reaches about a seventh of that.
+
+## Seen afterwards (exploratory, chosen after the score; [after.txt](../../results/LOOP3/live1/after.txt))
+- Memory and X change different places and close different problems. Of the 16 facts X changes 1.5, L2 changes 3.5, and they share 0.05. Of the failures of N, M2 closes 379, X2 348, one of the two 625; the pair without memory, B2 or X2, 425. This suggests memory could add *on top of* X. It is not a result: any third, different order might do the same, and that control was not run.
+- The learner's own proofs are the better memory: L2 − T +2.03 [0.85, 3.15]. The human's facts are often of no use to this engine. Not foreseen, one look among several.
+- The engine's limit counts steps, not seconds, so the slower last stage of maps (62 instead of 41 ms) costs no proofs.
+
+## Forecasts scored
+|forecast|given|came|
+|---|---|---|
+|L2 − N above 0|.40|yes|
+|L2 − X above 0|.30|no|
+|own memory pays (N, X and D)|.22|no|
+|L2 − P above 0|.40|yes|
+|last row|.15|no|
+|closed for want of a lead|.35|no|
+|harm / undecided|.10 / .12|no / no|
+|H − N above 0|.98|yes|
+|T − N above 0|.55|no|
+|M2 above B2 / above X2|.65 / .45|yes / no|
+
+The row that came had no forecast of its own; mine imply about .10. I was too pessimistic about memory against resemblance and did not see that the rival would take the whole lead.
