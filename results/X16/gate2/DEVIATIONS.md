@@ -7,3 +7,5 @@
    - train16.py unchanged
    - g2.py unchanged
    - score_g2.py unchanged
+
+3. **Found in review.** The registration says the changed code reproduces X14's networks "bit for bit". `check` compares the two *functions* over 12 steps, not X14's saved networks. The reviewer's replay supports the intent. The registration's hash table omits `x14.py`, `test14.py`, `x12.py`, `align.py`; git shows them unchanged since registration. Hashes of all 18 networks: `../NETWORKS.sha256`, written after scoring.

@@ -1,5 +1,5 @@
-# X16, gate 2: practice on the changed populations does not bring the matching back
-*23 December 2026. [Registration](../../research/preregistrations/X16_G2.md), [scores](gate2/score.txt), [deviations](gate2/DEVIATIONS.md). Raw results were committed (ee58615) before scoring; code hashes match the registration. **Not yet independently reviewed.** Unfamiliar families are spent, so nothing here is a fresh confirmation.*
+# X16, gate 2: 16,000 steps of practice from a random start do not bring the matching back on unfamiliar families
+*23 December 2026. [Registration](../../research/preregistrations/X16_G2.md), [scores](gate2/score.txt), [deviations](gate2/DEVIATIONS.md). Raw results were committed (ee58615) before scoring; code hashes match the registration. **[Reviewed](../../research/reviews/REVIEW_X16_G2.md) the same day; numbers and verdicts stand, my interpretation was too strong and is corrected below.** Withdrawn: "practising with pairs pays off in one population only" (wrong for trained kinds), "easier even without practice" (true for one method only), "the leading explanation is not supported" (it was not tested). Unfamiliar families are spent, so nothing here is a fresh confirmation.*
 
 ## The registered questions
 |#|question|result|verdict by the fixed rule|
@@ -10,21 +10,21 @@
 |4|Was practice too short?|three times the steps: +0.7 [−0.2, +1.5]|not by 2 points or more|
 |5|Pairs, or only variety?|+2.2 [+0.7, +3.6]|unresolved|
 
-**What the verdict's name means.** "Cannot" is the registered label. What was shown: this network, trained this way for 16,000 steps (48,000 in the varied arm), did not learn it on three changed populations. It is not a statement about other networks, other training, or what is possible. By the registered table the cause lies in implementation, architecture or optimisation, and nothing follows about habit.
+**What the verdict's name means.** "Cannot" is the registered label. What was shown: from a random start, this network did not recover it in 16,000 steps on unfamiliar families in three changed populations (+1.2; a gain of 3 is not excluded). On trained kinds it recovered 28% (+4.8 [2.2, 7.6]). The 48,000-step arm practised ever-new populations, not these three. A reviewer's short runs from X14's weights did better than `spec` on trained kinds, so the starting point matters. By the registered table the cause lies in implementation, architecture or optimisation, and nothing follows about habit.
 
 ## What I take from it
-1. **The leading explanation from gate 0 is not supported.** I expected that the loss was mainly unfamiliarity (.55). A network that practised exactly there does no better there than one that never saw it.
-2. **After the fact, not registered: practising with pairs pays off in one population only.** On unfamiliar families the pair term is worth +12.3 [9.6, 15.3] points in the population X14 happened to use, +1.8 [0.6, 3.2] in the three others when practised there, and +2.2 [1.0, 3.3] on twelve fresh ones after varied practice ([figures](gate2/after.txt)). *Limit:* for the +1.8, the comparison network without pairs had practised on X14's population, not on the changed ones. For the +2.2 both sides had varied practice.
-3. **X14's population is easier even without practice.** A method that learns nothing beforehand (Gromov-Wasserstein) reaches 68 there and 55 to 56 on the three others.
-   So part of the "loss on a changed population" is that the other populations are harder for these methods, not that the network is out of its habit. How much, this design cannot say.
-4. **Rules on the *same* surface stay good everywhere** (near rules 84 to 86%). What is missing is the match *between* two surfaces.
-5. **Missing information does not explain it easily.** The idealised calculation made beforehand gives 95 to 98 for a reader who knows the population. It uses true, unbent attributes, so it is an upper bound for an easier task, not a proof that the network's task allows it.
+1. **The leading explanation from gate 0 was not tested.** I expected the loss to be mainly unfamiliarity (.55). `spec` barely learned to orient surfaces, even on its own population and trained kinds (a partner in a wrong turn scores 75, the true one 78; review, finding 2), so its failure says little about habit.
+2. **After the fact, not registered: on unfamiliar families, practising with pairs pays off strongly only for networks trained and tested on X14's population** (+12.3, against +1.8 [0.5, 3.2] on the changed ones and +2.2 [0.7, 3.6] on fresh ones). **On trained kinds it pays off everywhere** (+12.6 [8.0, 17.1] on the changed populations, +10.5 [6.3, 15.0] on fresh ones; checked from the raw files).
+3. **X14's population is easier for Gromov-Wasserstein** (68 against 55 to 56), which X14 had already found. Networks without pairs barely differ (+2.2 [−0.9, 5.2]). So the advantage is for methods that use orientation, not for all methods without practice.
+4. **Rules on the *same* surface stay good everywhere for networks that practised pairs** (near rules 84 to 86%; 79 to 80% without). What is missing is the match *between* two surfaces.
+5. **Missing information may be part of it.** The idealised calculation gives a reader who knows the population 95 to 98 without bends, 86 to 96 with moderate and 80 to 93 with stronger ones, against 99.8 at home.
+6. **The "price at home" is not a trade-off** between breadth and precision: it equals the whole gain from pairs, because `varied` hardly learned to orient.
 
 ## Consequence for X14 (closed; its files are not touched)
-X14's registered result stands as measured. Its *scope* is narrower than its wording suggests: the gain from pairs was shown in one population and, with the same training, does not appear at that size in three others.
+X14's registered result stands as measured. Its corrected reading already limits the matching gain to the one practised population. Gate 2 adds that the same training from a random start does not produce a gain of that size on unfamiliar families in three others.
 
 ## By the plan made before the result
-The [reassessment](../../research/assessments/2026-12-22_REASSESSMENT.md) said for "only part, or cannot be learned": *"this network or its reading of 64 numbers is the limit. Close the testbed."* I follow it: **the testbed of X9 to X16 closes here.** Nothing further is trained on it. A different network might do better, but it would answer a question about this toy world, not whether discovery gets cheaper.
+The [reassessment](../../research/assessments/2026-12-22_REASSESSMENT.md) said for "only part, or cannot be learned": close the testbed. The same section also grants every negative one rescue attempt at its likeliest cause; my first version left that out. The likeliest cause now is optimisation from a random start. The attempt is [registered](../../research/preregistrations/X16_RESCUE.md) and running (start from X14's networks, with a control for simply more steps). **After it the testbed of X9 to X16 closes, whatever comes out.** That is a choice of priority: a better network here would answer a question about this toy world, not whether discovery gets cheaper.
 
 ## Forecasts
 Happened: G3 (.50; empty, since it is half of almost nothing), G4 (.70), G5 (.55), G11 (.75). Did not happen: G1 (.55), G2 (.60), G6 (.45), G7 (.60), G9 (.50), G10 (.25). The two that carried the idea, G1 and G2, failed. Mean Brier score .214; always saying one half gives .250.
