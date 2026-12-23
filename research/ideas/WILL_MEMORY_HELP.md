@@ -1,4 +1,6 @@
 # Can a system see beforehand whether what it has accumulated will help or hurt?
+*Section 4 corrected after independent review, 23 December ([review](../reviews/REVIEW_HELP_OR_HURT.md)).*
+
 *Owner's question, 23 December 2026: "whether the system can autonomously recognize when accumulated relationships will help or hurt future discovery, before paying the cost of using them." Theory note, written before any test. Not reviewed. Elementary; parts are known (see the end).*
 
 ## 1. What foresight is worth: a ceiling
@@ -29,10 +31,10 @@ Relationships of the kind "problems like this one needed that fact" make a predi
 
 ## 4. What the counts said (added 23 December, after this note was written; under independent review)
 Sources: [X18](../../results/X18/READING.md), [gate C](../../experiments/loop3/GATE_C.md), [replay](../../experiments/loop3/OWN2.md), all on theorems of the Lean core library.
-- **Section 3 was wrong as a guess about usefulness.** Agreement among neighbours recognises *damaged* memory well, but says almost nothing about whether relationships will help on the next problem.
-- **"Is it sound?" and "will it help here?" are different questions.** Looking answered the first. Only outcomes said something about the second.
-- **Running beside has a price that section 1 hides.** A factor of two in tries is harmless when one can go on trying. With a fixed number of places it loses problems: a second share for an order that adds nothing cost 3 to 6 points. So with many relationships and a small budget, knowing which to use is worth more than section 1 suggests, and the protection "run everything" does not scale.
-- **What a loop remembers of its own is not what a teacher would tell it.** Links from human proofs paid for their places, links from its own did not.
+- **Section 3 was wrong as a guess about usefulness.** Agreement among neighbours recognises *noisy* memory well (.94) and coherent but wrong memory barely (.54 to .62), but says almost nothing about whether relationships will help on the next problem.
+- **"Is it sound?" and "will it help here?" are different questions.** Looking answered the first. Recent outcomes said a little about the second (11% of the variance), the signals almost nothing (3%).
+- **Running beside has a price that section 1 hides.** A factor of two in tries is harmless when one can go on trying. With a fixed number of places it loses problems: a quarter of the places left empty cost 3 to 6 points, while a second share for an order already present cost nothing. That "run everything" does not scale with many relationships is a conjecture; it was not counted.
+- **What a loop remembers of its own is not what a teacher would tell it.** Links from human proofs paid for their places; for links from its own this is open.
 
 ## Known work
 Learned knowledge that slows a problem solver is the *utility problem* (Minton 1988, explanation-based learning; the remedy was to estimate each rule's saving × frequency − cost of matching, from past use; COMPOSER made it statistical). Choosing a method per problem from features: algorithm selection and portfolios. Seeing negative transfer before training: transferability scores. Finding which stored fact a proof needs: premise selection. I found no statement of the bound in section 1; that is a weak sign, since it is a standard coding argument. Only search summaries were read.
