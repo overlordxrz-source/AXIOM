@@ -1,0 +1,29 @@
+maps, bundle 64, 3 random orders of meeting; closable problems 4248, scored 3163
+none              closed    471  thirds 14.9% 14.0% 15.8%  price 57.2 57.5 56.9  remembered 0
+links             closed    571  thirds 15.6% 17.5% 21.0%  price 56.6 55.7 54.3  remembered 1005
+latest            closed    573  thirds 15.6% 17.5% 21.2%  price 56.6 55.8 54.5  remembered 1007
+first third       closed    531  thirds 15.6% 16.8% 17.9%  price 56.6 56.0 55.7  remembered 313
+first two thirds  closed    564  thirds 15.6% 17.5% 20.3%  price 56.6 55.7 54.7  remembered 645
+re-dealt          closed    468  thirds 14.4% 14.0% 16.1%  price 57.5 57.6 57.0  remembered 898
+teacher all       closed   1081  thirds 30.9% 35.2% 36.5%  price 51.3 49.6 48.7  remembered 4248
+teacher latest    closed   1046  thirds 30.9% 34.2% 34.1%  price 51.3 50.2 50.2  remembered 4248
+remembered after the first third, per draw: [(292, 1418), (295, 1407), (353, 1395)]
+ALL, closed per 100 closable
+   links minus none: +3.15 [+0.59, +6.36]   per draw +1.68 +3.45 +4.33
+   links minus re-dealt: +3.24 [+1.48, +5.41]   per draw +2.24 +3.89 +3.57
+LAST THIRD, closed per 100 closable
+   links minus none: +5.21 [+1.40, +10.27]   per draw +3.98 +6.54 +5.12
+   links minus latest: -0.19 [-0.74, +0.45]   per draw -0.57 +0.09 -0.09
+   links minus first third: +3.06 [+0.90, +6.37]   per draw +3.32 +4.93 +0.95
+   links minus first two thirds: +0.66 [+0.19, +1.30]   per draw +0.66 +0.66 +0.66
+   first two thirds minus first third: +2.40 [+0.42, +5.74]   per draw +2.65 +4.27 +0.28
+   latest minus first third: +3.25 [+0.71, +6.90]   per draw +3.89 +4.83 +1.04
+   teacher all minus none: +20.66 [+12.12, +31.63]   per draw +20.57 +21.14 +20.28
+   teacher all minus teacher latest: +2.34 [+1.22, +3.80]   per draw +1.99 +2.27 +2.75
+LAST THIRD, price in places (lower is cheaper)
+   links minus none: -2.59 [-4.77, -0.76]   per draw -2.22 -3.18 -2.37
+   links minus latest: -0.20 [-0.62, +0.14]   per draw +0.13 -0.46 -0.26
+   links minus first third: -1.35 [-2.34, -0.55]   per draw -1.46 -2.06 -0.51
+   teacher all minus teacher latest: -1.50 [-2.50, -0.73]   per draw -1.17 -1.47 -1.86
+Coverage: how near is the nearest remembered problem (mean): links 0.573, latest 0.492, first third 0.466
+links - latest per 100: nearest equally near (1288 cases) -0.54; nearer with the larger stock (1877 cases) +0.05

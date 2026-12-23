@@ -8,3 +8,29 @@
 **Forecasts** (interval above zero, average of three draws): teacher all − latest in all three fields .85 · links − latest: numbers .6, sequences .7, maps .7 · lead over none larger in the last third than in the first, all three fields .65 · price in the last third lower for all than for first third, all three fields .65.
 **If links − latest is not above zero in at least two fields:** a larger stock of the same kind of experience does not make discovery easier here, with this memory. Then the live loop is dropped for this memory, not postponed.
 **What a yes would not show:** structure. Rival: *coverage*, a larger stock contains a nearer neighbour more often. That would be the known behaviour of nearest-neighbour memory. Checked by one more figure: does the gain vanish when the nearest remembered problem is equally near?
+
+---
+# Outcome (exploratory, not reviewed) · [numbers](../../results/LOOP3/own10_numbers.txt) · [sequences](../../results/LOOP3/own10_sequences.txt) · [maps](../../results/LOOP3/own10_maps.txt)
+Check passed: `none` closes 638, 1,202 and 471, as known.
+|closed, % of closable problems, mean of three draws|first third|second|last third|
+|---|---|---|---|
+|numbers, no memory|53.5|55.4|55.3|
+|**numbers, own links**|54.6|61.2|**66.9**|
+|sequences, no memory|56.4|53.4|54.6|
+|**sequences, own links**|55.4|56.3|**57.9**|
+|maps, no memory|14.9|14.0|15.8|
+|**maps, own links**|15.6|17.5|**21.0**|
+
+|last third, per 100 closable problems|numbers|sequences|maps|
+|---|---|---|---|
+|links − none|+11.7 [6.9, 17.6]|+3.3 [1.1, 5.7]|+5.2 [1.4, 10.3]|
+|links − first third|+6.9 [4.1, 9.9]|+2.4 [1.2, 3.9]|+3.1 [0.9, 6.4]|
+|**links − latest (amount alone)**|**+3.9 [2.0, 6.2]**|**+1.6 [0.6, 2.8]**|**−0.2 [−0.7, 0.5]**|
+|control: teacher all − teacher latest|+5.3 [2.9, 8.1]|+5.4 [4.1, 6.6]|+2.3 [1.2, 3.8]|
+|places used per problem, links − none|−7.6 [−10.8, −5.0]|−3.0 [−4.5, −1.7]|−2.6 [−4.8, −0.8]|
+
+**Reading.** When the problems come in no particular order, the lead of a learner with its own links over one without memory grows with the stock in all three fields. In numbers and sequences the *amount* itself does it; the test can see such an effect (control positive in all three). In maps the latest proofs do as well as all; what grows there may be which proofs it is able to find, not how many it keeps.
+**By the rule:** above zero in two fields of three, so the live loop is not dropped for this memory.
+**Forecasts.** Teacher all over latest in all three (.85) yes · links over latest: numbers (.6) yes, sequences (.7) yes, maps (.7) no · lead larger in the last third in all three (.65) yes · price lower for all than for first third in all three (.65) yes.
+**Coverage.** With the larger stock the nearest remembered problem is nearer (.76 against .66 in numbers). Where it is *not* nearer, the gain is smaller: +3.0 against +4.7, sequences +0.8 against +2.1 per 100. So most of it looks like what every memory of neighbours does: a larger stock holds a nearer neighbour more often. **No structure has been shown.**
+**Limits.** A replay. The order was changed twice (OWN9, OWN10) after library order showed nothing; the reason was measured each time and the forecasts came first, but this is exploration and needs a confirmation on problems nobody here has looked at. Price counts places only, not the reading of the growing memory. Three draws share the same problems; the intervals resample files.

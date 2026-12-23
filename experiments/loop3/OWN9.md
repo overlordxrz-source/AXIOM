@@ -1,4 +1,5 @@
 # OWN9: the same problems, no longer sorted by topic
+*The order used here turned out to be sorted by depth, not mixed. See the outcome, and [OWN10](OWN10.md).*
 *23 December 2026, ~03:00 GMT, written before the run. Exploratory.*
 **Why.** In library order everything relevant is recent, so a memory of the latest proofs is as good as all of it, even for a teacher (OWN8). A discoverer in the open does not meet problems sorted by topic. **Question: when topics are mixed, does the stock of own proofs help more the larger it is?**
 **Order.** A random order in which every theorem still comes after all facts its human proof needs. Two draws. Near copies are taken out of the stream completely (in a mixed order a copy could come *before* its original and give it away); they stay available as facts.
