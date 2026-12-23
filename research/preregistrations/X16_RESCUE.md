@@ -23,3 +23,7 @@ Also reported: trained kinds; the loss at home; the share kept by a partner in a
 |experiments/x16/g2.py|e6357e782dca2562e802a3cfc1b39e421f6ccd962c83e02acbfaa55bc842b734|
 |experiments/x16/score_g2.py|e4008a63cb6df0b7577da379c83940d5d4ea33d6b3fb5812d44f1e18f5e9f6e7|
 |experiments/x14/x14.py|19780dabe415d53642bbfa47d18b110d518e7be4256a96aaf5d0f3c90c990021|
+
+## Amendment, 23 December, ~02:55 GMT (first two networks still training, nothing evaluated)
+The final version of the review came after the stamp. It found that short practice on the changed population made warm networks *more* turn-blind than X14's were, and it now calls training from a random start "a likely cause", not the likeliest. The fixed verdicts, arms and forecasts stay. **Also reported, without a verdict:** the share of matching a partner in a wrong turn keeps (review, finding 2), and the total training loss of `spec`, `warm` and `cont` on identical batches.
+**Duration corrected:** about 175 s per 1,000 steps with two lanes and other work, so 4 to 5 hours, not 2.5.
