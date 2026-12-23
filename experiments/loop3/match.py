@@ -34,7 +34,7 @@ def align(a, b):   # a new, b old: votes old symbol -> new symbol; share of node
     for (o, w), c in v.most_common(): m.setdefault(o, w)
     return m, same / max(len(a), len(b))
 q = np.where((nd >= 2) & ~copy & (fam == g))[0][wk::nw]; has = nd > 0; norm = np.zeros(n)
-rng = np.random.default_rng(wk); cnt = np.zeros(n); last = np.zeros(n); out = {k: [] for k in ('M', 'same', 'wrong', 'other')}; ids, ex, na = [], [], []; mine = set(q.tolist())
+rng = np.random.default_rng(wk); cnt = np.zeros(n); last = np.zeros(n); out = {k: [] for k in ('M', 'same', 'wrong', 'other')}; ids, ex, na, exo = [], [], [], []; mine = set(q.tolist())
 def place(p, s, l): a = p > p[l]; e = p == p[l]; return a.sum() + (e & (s > s[l])).sum() + ((e & (s == s[l])).sum() + 1) / 2
 def propose(ls, j, m, w, i):
     for f in D[Dp[j]:Dp[j + 1]]:
@@ -54,6 +54,6 @@ for i in range(n):
                 if kind == 'other': propose(L['other'], j, m, w, i); continue
                 propose(L['M'], j, m, w, i); L['same'][D[Dp[j]:Dp[j + 1]]] += w; ks = list(m); propose(L['wrong'], j, dict(zip(ks, rng.permutation([m[k] for k in ks]).tolist())) if ks else m, w, i)
         for k in out: out[k] += [place(L[k], Cc, l) for l in D[Dp[i]:Dp[i + 1]]]
-        ids.append(i); v, _ = grp[SK[i]]; ex.append(np.searchsorted(v, i) > 0); na.append((L['M'] > 0).sum())
+        ids.append(i); v, _ = grp[SK[i]]; ex.append(np.searchsorted(v, i) > 0); na.append((L['M'] > 0).sum()); exo.append(bool((has[v[:np.searchsorted(v, i)]] & (fam[v[:np.searchsorted(v, i)]] != g)).any()))
     d = D[Dp[i]:Dp[i + 1]]; cnt[d] += 1; last[d] = i
-np.savez_compressed(f'{sys.argv[2]}_{g}_{wk}.npz', ids=np.array(ids), exact=np.array(ex), proposed=np.array(na), **{k: np.array(v) for k, v in out.items()}); print(g, wk, len(ids), 'problems')
+np.savez_compressed(f'{sys.argv[2]}_{g}_{wk}.npz', ids=np.array(ids), exact=np.array(ex), proposed=np.array(na), exo=np.array(exo), **{k: np.array(v) for k, v in out.items()}); print(g, wk, len(ids), 'problems')
