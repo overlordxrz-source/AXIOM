@@ -11,9 +11,9 @@
 - In library order nothing could show whether amount matters: not even a teacher's memory gained ([OWN8](../../experiments/loop3/OWN8.md)).
 
 ## Stage 0: does it hold with the real engine at all?
-**[LIVE1](../../experiments/loop3/LIVE1.md):** three real rounds on the known fields with 16 facts per try (at 64 there is little room, [ROOM](../../experiments/loop3/ROOM.md)), memory only from the learner's own live proofs, about 1 problem in 100 visible. If own memory does not pay there, this loop is closed for this kind of memory and nothing below happens.
+**[LIVE1](../../experiments/loop3/LIVE1.md):** three real rounds on the known fields with 16 facts per try (at 64 there is little room, [ROOM](../../experiments/loop3/ROOM.md)), memory only from the learner's own live proofs. The rivals are resemblance alone *and* a second resemblance order without memory. [Design-reviewed](../reviews/REVIEW_LIVE1_DESIGN.md) and stamped. What follows from each outcome stands in its table; everything below happens only on its **last row** (own memory pays, more of it pays more). An undecided result closes nothing and opens nothing.
 
-## Stage 1, only if LIVE1 says yes twice: confirm on problems nobody here has seen
+## Stage 1, only on the last row of LIVE1's table: confirm on problems nobody here has seen
 All three fields are used up. A Lean library not yet on this Mac is needed. **The download needs the owner's yes.**
 
 **Which one** (only public file lists and sizes were looked at, no statement read). *Batteries*, tag v4.38.0-rc1, the version of our Lean: 297 Lean files, 1.5 MB. Too small: with 2,194 scored problems the interval for "amount alone" was about ±0.8 per 100 at an effect of 1.0, so at least 2,000 scored closable problems are needed per field. *Mathlib*, same tag: 9,425 Lean files, 105 MB of text, of which `Mathlib/Order` 4 MB and `Mathlib/Algebra` 13 MB. **Proposal: Mathlib from its public repository at that tag, only `Order` and `Algebra` used, two fields.** To be measured before asking for more: how large the prebuilt files for these two folders are (the whole set is several GB; 55 GB are free here) and whether the engine's finishers keep their speed with it.
@@ -35,7 +35,7 @@ All three fields are used up. A Lean library not yet on this Mac is needed. **Th
 **Rough cost:** 1.4 s per bundle of 64 (gate R). Seven arms, 2,000 problems: of the order of 15 hours of computing, 8 on two lanes of the Mac, no money. To be measured on 200 problems first; there the replay's order of the arms must also hold live.
 
 ## Recognising help or harm before paying
-A damaged memory can be recognised beforehand (X18). Nearness of the nearest remembered problem tells, on average, where memory helps ([OWN12](../../experiments/loop3/OWN12.md)). But acting on it gains nothing over a fixed quarter ([OWN13](../../experiments/loop3/OWN13.md)), so no switch or dial is built in. Untested candidate for this loop: the small bundle as a probe (buy 64 only after seeing how 16 failed). It enters stage 2 as an extra arm only if a replay on the known fields shows a gain over a fixed rule first.
+A damaged memory can be recognised beforehand (X18). Nearness of the nearest remembered problem tells, on average, where memory helps ([OWN12](../../experiments/loop3/OWN12.md)). But acting on it gains nothing over a fixed quarter ([OWN13](../../experiments/loop3/OWN13.md)), so no switch or dial is built in. All of this is from replays; [FORESEE](../../experiments/loop3/FORESEE.md) asks it of LIVE1's real outcomes, with one question more: where a *second try* with memory is worth its price. Untested candidate for this loop: the small bundle as a probe (buy 64 only after seeing how 16 failed). It enters stage 2 as an extra arm only if a replay on the known fields shows a gain over a fixed rule first.
 
 ## The step after: structure, not coverage
 What was seen is what any memory of neighbours does. HRLR claims more: that *relations between* stored items save work. Test to design: at an equal number of stored entries, does a memory that merges its proofs into fewer general patterns beat one that keeps the raw proofs? Matching ([gate C](../../experiments/loop3/GATE_C.md)) and reduction ([gate R](../../experiments/loop3/GATE_R.md)) did not pay here, so this needs a new idea, not a larger run.
@@ -44,4 +44,4 @@ What was seen is what any memory of neighbours does. HRLR claims more: that *rel
 Human statements, one engine, facts supplied as true. Transfer between fields is not tested. That a growing memory of near neighbours helps is a known kind of effect; new would be the split into amount, nearness and links at fully charged cost.
 
 ## Gates, in order
-1. LIVE1: design review, stamp, owner's yes, run. 2. If yes twice: independent review of LIVE1. 3. Owner's yes to the download. 4. Stage 1. 5. Design review of stage 2 and the owner's yes to its Mac time.
+1. LIVE1: design review, stamp, run (free, about two hours of the Mac, within the owner's standing permission). 2. Independent review of LIVE1, whatever it says. The rest only on the last row of its table. 3. Owner's yes to the download. 4. Stage 1. 5. Design review of stage 2 and the owner's yes to its Mac time.
