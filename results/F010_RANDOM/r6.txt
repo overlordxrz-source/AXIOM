@@ -1,0 +1,11 @@
+(a) n=2, K=1: lower 0.8106, seen maximum 0.8116, upper bound 0.8356 of A*; below A*: True
+(a) n=3, K=2: lower 0.9319, seen maximum 0.9334, upper bound 0.9509 of A*; below A*: True
+(a) n=4, K=2: lower 0.9090, seen maximum 0.9109, upper bound 0.9384 of A*; below A*: True
+(a) n=4, K=3: lower 0.8959, seen maximum 0.8977, upper bound 0.9352 of A*; below A*: True
+(a) n=5, K=2: lower 0.8934, seen maximum 0.8949, upper bound 0.9204 of A*; below A*: True
+(a) n=5, K=3: lower 0.8629, seen maximum 0.8650, upper bound 0.9218 of A*; below A*: True
+(a) n=5, K=4: lower 0.9228, seen maximum 0.9262, upper bound 0.9668 of A*; below A*: True
+(b) coarser lists than r4; here R' decodes from the first bracket, so on the list of ones it pays nothing (the review spells R' out differently and needs a smaller share for K >= 4):
+n=4, K=2: best deterministic reader on 126 lists 1.00000 of A*, with 2% of R' 0.98667, with 2% of a reader that assumes nothing (last K positions) 1.04182
+n=5, K=4: best deterministic reader on 252 lists 0.97000 of A*, with 2% of R' 0.95060, with 2% of a reader that assumes nothing (last K positions) 0.97000
+n=6, K=4: best deterministic reader on 462 lists 0.97000 of A*, with 2% of R' 0.95060, with 2% of a reader that assumes nothing (last K positions) 0.98760
