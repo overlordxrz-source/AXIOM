@@ -45,7 +45,7 @@ The same table is computed for sequences and maps, as **exploration only**.
 |4. more experience makes the same later problems easier, and beats none|**YES**|last third: over first third +58 [9, 140], over none +20 [2, 43] (narrow)|
 |5. amount, not nearness|**NO**|over "latest" −3 [−16, 8]|
 
-All five forecasts leaned the right way (.75, .55, .55 yes; .45 for the fourth, which happened; .25 for the fifth, which did not).
+Forecasts: .75, .55, .55 and .45 for the first four, which all happened; .25 for the fifth, which did not. Four of five leaned the right way.
 
 ## What this says, and what it does not
 - **A learner's own proofs, stored as links, make later proofs easier here, if they get a quarter of the places and not half.** In OWN4 the same memory was no better than none or harmful, because it pushed resemblance out.

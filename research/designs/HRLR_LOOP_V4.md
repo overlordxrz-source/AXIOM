@@ -1,4 +1,11 @@
 # HRLR loop, version 4: the live loop (DRAFT, 23 December 2026, 02:25 GMT)
+> **What the counts decided (02:45 GMT; [OWN4](../../experiments/loop3/OWN4.md) to [OWN7](../../experiments/loop3/OWN7.md), under independent review).**
+> OWN4 with equal shares: own memory no better than none, so by the table below the loop was not to be built as drafted. OWN7, registered and confirmed on numbers: with *a quarter* of the places own links beat no memory, counts and re-dealt links, and more experience helps on the same later problems. But the latest proofs do as well as all proofs.
+> **So: build it, with these changes, and without the words "progressively cheaper".**
+> 1. Links get a quarter of the places, or the share the learner works out from its own proofs (OWN6). Equal shares are dropped.
+> 2. Arms: none; links ¼; own share; latest only; links re-dealt; links from all provable theorems (positive control); **practice**: the same total work, but a part of it spent on harder tries at problems already met and missed, because proofs beyond easy reach were worth most (OWN5). All work charged.
+> 3. **The question that is left, and the heart of HRLR:** is there any kind of memory for which *more* beats *latest*? If neither the live loop nor the practice arm shows that, this world gives "recent work helps nearby work" and nothing more.
+> 4. Seven arms on 2,000 problems, bundles 16 to 128: about 15 hours of computing, 8 on two lanes of the Mac, no money. **Not started: needs the independent review of OWN7, a review of this design, and the owner's yes.**
 *Written while OWN4's engine runs, before any of its outcomes was seen, so that what follows from each outcome is fixed. Not reviewed, nothing built, not registered.*
 
 ## Why a fourth version
