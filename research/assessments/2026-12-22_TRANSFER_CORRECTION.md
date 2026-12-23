@@ -1,6 +1,6 @@
 # ChatGPT's correction note: attack, reconciliation, and which strategies are worth keeping (22 December 2026)
 
-Material: [note](../external/transfer_correction_2026-12-22/AXIOM_transfer_correction.md) and [checker](../external/transfer_correction_2026-12-22/axiom_transfer_audit.py), stored unchanged. My own answer to the transfer question was [written and timestamped](../ideas/WHICH_OPTIMA_TRANSFER.md) before the zip was opened. The attack was written from the note's text before its checker was read or run. **Exploratory, toy-sized, not yet independently reviewed. No novelty claimed.**
+Material: [note](../external/transfer_correction_2026-12-22/AXIOM_transfer_correction.md) and [checker](../external/transfer_correction_2026-12-22/axiom_transfer_audit.py), stored unchanged. My own answer to the transfer question was [written and timestamped](../ideas/WHICH_OPTIMA_TRANSFER.md) before the zip was opened. The attack was written from the note's text before its checker was read or run. **Exploratory, toy-sized. Independently [reviewed](../reviews/REVIEW_X17_GATE_A.md) on 23 December: sections 1 and 2 stand; section 3 is true but restates definitions; the direction of section 4 stands, several sentences and intervals were replaced; section 5 rewritten. No novelty claimed.**
 
 ## In brief
 1. **The correction is right.** I could not break any proof or count in it. The replacement example holds, and all of its counts agree with my own code ([T1](../../results/TRANSFER/t1.txt)).

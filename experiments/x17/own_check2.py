@@ -1,4 +1,4 @@
-"""Own check of findings 1 and 3 of REVIEW_X17_GATE_A.md, own code on the saved raw counts. (own_check.py was stopped and gave no result.)"""
+"""Own check of finding 3 (first ten formulas) of REVIEW_X17_GATE_A.md, own code on the saved raw counts. (own_check.py was stopped and gave no result.)"""
 import pickle, glob, numpy as np
 S = [pickle.load(open(f, 'rb'))[0] for f in sorted(glob.glob('results/X17/gateA/seq_1?.pkl'))]; c = lambda x: np.minimum(np.asarray(x, float), 1e6)
 for order in ('columns in order of arrival',):

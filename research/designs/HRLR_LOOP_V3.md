@@ -1,16 +1,18 @@
 # The smallest complete HRLR loop, version 3: proving real theorems (23 December 2026)
 *Written 23 December 2026. Replaces [version 2](HRLR_LOOP_V1.md), withdrawn after [review](../reviews/REVIEW_LOOP_DESIGN.md). Owner's request: [22 December, point 3](../directives/2026-12-22_ROADMAP_APPROVED.md) and [23 December](../directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md).*
 
-## Status: NOT TO BE BUILT AS WRITTEN. The world stays, two of the three parts failed their counts (23 December)
+## Status: NOT TO BE BUILT AS WRITTEN. The world stays, two ways of using relationships failed their counts (23 December)
 |count, before building anything|result|
 |---|---|
 |is there room for the right facts?|**yes.** Numbers, all 4,205 problems: closed with the needed facts 46%, with no facts 25%, with either 52%. Sample of the other fields: 35 to 37% against 1 to 5% ([numbers](../../results/LOOP3/numbers_engine.tsv), [sample](../../results/LOOP3/room300.tsv))|
 |how large may a bundle be?|**larger than I wrote.** On the same 116 problems the engine closes 92% with 16 facts, 86% with 32, 78% with 64 ([full count](../../results/LOOP3/distract_full.tsv)). *Corrected: my first count was cut off by its own time limit and made it look as if 64 and 160 facts fail*|
-|**links, memory of its *own* proofs** (replay, numbers, bundle 64). ***WITHDRAWN the same hour, being rerun:*** *for 1,038 problems closed without any fact the replay stored the human proof's facts as own memory; see [OWN2](../../experiments/loop3/OWN2.md)*|~~**add nothing:** resemblance alone closes 1,438, with own use counts 1,565 (+127 [+37, +248]), with own links on top 1,552 (−13 [−53, +20]). With all human proofs as memory links add 50 [22, 87]~~ ([16](../../results/LOOP3/own_16.txt), [32](../../results/LOOP3/own_32.txt), [64](../../results/LOOP3/own_64.txt))|
+|**links, memory of its *own* proofs** ([corrected replay](../../experiments/loop3/OWN2.md), numbers, bundle 64, free closures left out)|**informative, but they do not pay for their places:** +127 [55, 216] problems over a dummy, +46 [−7, 100] over own use counts. With all human proofs as memory links do help: +50 [22, 84] over use counts. *(A first replay said "add nothing"; it was faulty and is withdrawn.)*|
 |**matching** (gate C)|**fails** in all three fields; nothing from other fields ([rule, prediction and reading](../../experiments/loop3/GATE_C.md))|
-|does experience pay more and more?|not seen: own use counts add 42, 75, 10 problems in the three thirds of the stream|
+|does experience pay more and more?|**no:** own experience is ahead of no experience by 56, 58 and 3 problems in the three thirds of the stream. With human memory the lead stays (85, 86, 82)|
 
-Forecasts of the replay: own use counts beat resemblance (.8) hit at 64, not clear at 16 and 32; own links add 10% (.35) missed; human memory closes 1.5 times as many (.5) missed, 1.09 times.
+Forecasts are scored in the replay's own file.
+"Closed" is the tactic's own word throughout; no finished proof was passed to the kernel yet.
+**Not in version 3 at all, and never counted: reduction** (turning a new problem into one already solved). The reviewer of version 2 recommended exactly that as the thing to be learned. So the loop idea as a whole has *not* been tested; two ways of using relationships as *pointers* have. **Next count, gate R:** how many problems of a field close when they are first rewritten through bridging facts (facts that mention symbols of both fields) and then handed the matching theorem of the older field, against the same bundle without the bridge and against wrong bridges.
 The replay is generous: a problem counts as closed when all needed facts stand in one bundle and the engine can close it with exactly those facts. One bundle per problem, equal shares, no real proof search.
 **Kind of negative:** these forms of relationship ("problems like this needed that", "same build, other symbols"), this engine, this library. No limit of principle.
 *Everything below is the design as first written; its numbers on bundles and room are superseded by this table.*
