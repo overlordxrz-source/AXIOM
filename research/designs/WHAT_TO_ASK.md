@@ -104,9 +104,11 @@ If questions are "any input one could type", all of them are available from the 
 |3,968|1,504|3,983|
 |14,880 (8 rules, every re-coding c·u+t)|1,580|14,900|
 |119,040 (64 rules, same)|1,900|119,200|
+|*no old rules, told only "it is a line"* (added later)|*2,938*|*1,860*|
 |*no old rules, forms its own*|*about 4,200*||
 |*fresh start*|*about 17,500*||
 
+- **Correction, same day ([derivation](DERIVATION_119040.md)):** more than half of the gain over 4,200 is the *form* of the rule, not the stored numbers. Told only "it is a line", a system needs 2,938. The numbers bring it to about 1,870 with 64 old rules, and to only 2,500 with 465. The calculation is about 110 link evaluations per question saved against that rival, not 50.
 - **So old rules pay even when nobody says which rule fits or how the names correspond,** as long as the right link is somewhere on a list that can be computed. The price is calculation: about 50 link evaluations per question saved in the longest list. Two assumptions carry this: we put the right link on the list, and one re-coding serves both halves of the key. With a separate re-coding for each half an old rule would say no more than "it is a line".
 - *Links that are half right* (one half of the key follows an old rule): with whole links only nothing is gained; with half links on the list the first three domains cost 513, 82 and 58 questions instead of about 1,450 each (reviewer's run, not rechecked). So links must be proposed in parts.
 - *What the old rule is worth is what we build in.* A run would confirm the arithmetic and nothing else. *(The nearest open variant, by the reviewer: the link must be written by the system from old rules and small steps, and the full list exceeds the calculation budget. Open is then the calculation bill.)* This holds for exact answers, one supplied language, and answers that can be checked. X1c shows where it changes: when a wrong answer is not noticed, false links become expensive.
