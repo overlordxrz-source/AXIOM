@@ -24,7 +24,7 @@ t0=time.time()
 if arm!='none':
     for i in range(u1):
         opt.zero_grad()
-        if arm in('step','scram','power')::
+        if arm in('step','scram','power'):
             o=net(xs,ks,8); loss=0; m=0
             for j in range(8): q=SIG[j]; w=ks>=q; loss=loss+ce(o[j][w],ans(xs[w],torch.full_like(xs[w],q*MULT%P)))*w.sum(); m+=w.sum()
             loss=loss/m

@@ -1,0 +1,12 @@
+found strategy: for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+formula g(x,g(y,x))
+self-applied, halves up to 1 words: 2 written, 2 read, 1 agree, tested 0, bill 1962
+self-applied, halves up to 2 words: 4 written, 4 read, 2 agree, tested 1, bill 43956
+self-applied, halves up to 3 words: 10 written, 10 read, 4 agree, tested 6, bill 246118
+self-applied, halves up to 4 words: 24 written, 24 read, 8 agree, tested 28, bill 1128784
+   strategy: for function x: T1[x]<-x; for values a,b: T2[a,g(a,g(b,a))]<-b; for function x: propose (x,T1[T2[x,t]])
+self-applied, halves up to 5 words: 66 written, 66 read, 18 agree, tested 29, bill 1143028  FOUND
+   strategy: for function x: T1[x]<-x; for values a,b: T2[a,g(a,g(b,a))]<-b; for function x: propose (x,T1[T2[x,t]])
+template with one hole: tried 43, bill 145107  FOUND
+   strategy: for function x: T1[x]<-x; for values a,b: T2[a,g(a,g(b,a))]<-b; for function x: propose (x,T1[T2[x,t]])
+blind listing in the family: tried 3451 up to size 8, bill 7575995  FOUND, not yet tried up to size 8: about 0

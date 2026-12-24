@@ -5,3 +5,15 @@
 3. **Three different winners over nine settings** (seed 11, `practice/map_seed11/`): all pairs, table of all pairs, both ends.
 4. **Learned weights of building blocks, on paper** (`boot_count.py`): after one earlier find (the big table) search from both ends comes 2.7 times earlier; ceiling, learned from the target itself, about 80 times. Forecast "at least 10 times" (.80) missed.
 **Next:** a builder that reuses whole pieces, not only weights, against that weight learner and blind listing; then register on new seeds.
+
+## 5. The find used on the search that found it (toy, `boot.cpp`, 5 formulas, practice)
+**Idea (mine, prior art not searched):** a strategy that writes a table and reads it is right when *what is written under* k(a,b) equals *what is asked for* e(PROBLEM(a,b),a). So "invent a strategy" is itself "find the pair", with PROBLEM = "is equal". The both-ends program found by listing can be run on it **unchanged**.
+**Test:** PROBLEM may not be used as a word, so every formula needs its own strategy. Calculations until a working strategy is found:
+|formula|find applied to itself|earlier find as a template with one gap|plain listing in the same family|
+|---|---|---|---|
+|3 words, 1 formula|0.054M|0.022M|0.58M|
+|5 words, 3 formulas|1.14 to 1.15M|0.15 to 0.21M|6.3 to 7.8M|
+|7 words, 1 formula|5.50M|0.83M|112M|
+
+**Reading:** the saving over listing grows with size (11, about 6, 20 times on these few formulas, not smooth). **The template learner is 2.5 to 8 times cheaper than the self-applied inventor in every case.** So this does not show that self-application is the better way to improve an inventor: here all strategies share one shape, and remembering the shape is enough.
+**Faults to repair before anything is registered:** (a) the full list of agreeing halves is made by direct comparison in the test program; the found strategy itself only returns the first partner. (b) That inventing can be written as "find the pair" was my doing, not the system's. (c) One domain kind, one family of strategies. (d) Merging halves that behave alike is a strong rival not yet built. (e) The bill of the first find (about 1.3 billion for listing 983,396 strategies) is not in the table.

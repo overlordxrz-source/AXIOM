@@ -5,25 +5,25 @@
 // Every strategy first has to solve a warm-up problem (12 functions, 3 targets); that is charged too.
 // Bill: 1 per word applied to one place, 1 per table write or read of one place; functions have 4 places; every proposal is checked by running PROBLEM forwards. No inverse, no "backwards".
 #include "strat.cpp"
-typedef uint32_t U;
+typedef uint32_t U;bool SW=true;vector<V>YL; // SW: may PROBLEM be used as a word? YL: a separate list for the second item, empty = the same list
 struct N1{int op,a,b;};                       // op 0 t, 1 a/x, 2 b/y, 3 f, 4 g, 5 PROBLEM, 6 read 1-key table a? (tab in c)
 struct Node{int op,a,b,tab,n,m;};
 struct Bank{vector<Node>e;vector<vector<int>>by;};  // by[size]
 Bank bank(vector<int>leaves,vector<pair<int,int>>tabs,int mx){Bank k;k.by.resize(mx+1);auto add=[&](Node x){k.by[x.n].push_back(k.e.size());k.e.push_back(x);};if(mx<1)return k;for(int l:leaves)add({l,0,0,0,1,1<<l});
  for(int n=2;n<=mx;n++){for(size_t z=0;z<k.by[n-1].size();z++){int i=k.by[n-1][z];int m=k.e[i].m;add({3,i,0,0,n,m});for(auto&t:tabs)if(t.first==1)add({6,i,0,t.second,n,m|8<<t.second});}
-  for(int p=1;p<n-1;p++)for(int i:vector<int>(k.by[p]))for(int j:vector<int>(k.by[n-1-p])){int m=k.e[i].m|k.e[j].m;add({4,i,j,0,n,m});add({5,i,j,0,n,m});for(auto&t:tabs)if(t.first==2)add({7,i,j,t.second,n,m|8<<t.second});}}return k;}
+  for(int p=1;p<n-1;p++)for(int i:vector<int>(k.by[p]))for(int j:vector<int>(k.by[n-1-p])){int m=k.e[i].m|k.e[j].m;add({4,i,j,0,n,m});if(SW)add({5,i,j,0,n,m});for(auto&t:tabs)if(t.first==2)add({7,i,j,t.second,n,m|8<<t.second});}}return k;}
 struct St{int kind,k1,k2,val;const Bank*bk;}; // kind 0 V1, 1 V2 one key, 2 V2 two keys, 3 L1, 4 L2
 struct Pg{St s[2];int ns;int end,e1,e2,t1,t2,flip;const Bank*eb;int size;}; // end 0 all pairs, 1 x loop + item, 2 two items, 3 pair table
 struct Run{const World&w;bool app;ll u=0,cap;vector<U>vt[2];int ar[2];unordered_map<V,vector<int>,H4>ct[2];Run(const World&W,bool A,ll c):w(W),app(A),cap(c){}
  U ev(const Bank&k,int i,U t,U a,U b){auto&e=k.e[i];if(e.op==0)return t;if(e.op==1)return a;if(e.op==2)return b;U x=ev(k,e.a,t,a,b),r=0;if(!x)return 0;if(e.op==3){while(x){int p=__builtin_ctz(x);x&=x-1;u++;r|=1u<<w.d.f[p];}return r;}if(e.op==6){while(x){int p=__builtin_ctz(x);x&=x-1;u++;r|=vt[e.tab][p];}return r;}
   U y=ev(k,e.b,t,a,b);while(x){int p=__builtin_ctz(x);x&=x-1;U z=y;while(z){int q=__builtin_ctz(z);z&=z-1;u++;if(e.op==4)r|=1u<<w.d.g[p][q];else if(e.op==5){ll zz=0;bool ok=true;r|=1u<<::ev(w,w.B,w.spec,p,q,nullptr,ok,zz);u+=zz-1;}else r|=vt[e.tab][p*P+q];}}return r;}
  template<class F>bool keys(const Bank&k,int i,const V*t,const V*a,const V*b,F fn){U s[4];for(int q=0;q<4;q++){s[q]=ev(k,i,t?1u<<(*t)[q]:0,a?1u<<(*a)[q]:0,b?1u<<(*b)[q]:0);if(!s[q])return false;}V v;for(U A=s[0];A;A&=A-1)for(U B=s[1];B;B&=B-1)for(U C=s[2];C;C&=C-1)for(U D=s[3];D;D&=D-1){v={(uint8_t)__builtin_ctz(A),(uint8_t)__builtin_ctz(B),(uint8_t)__builtin_ctz(C),(uint8_t)__builtin_ctz(D)};u+=4;if(fn(v))return true;if(u>cap)return false;}return false;}
- bool check(int x,int y,const V&t){bool ok=true;for(int q=0;q<4;q++){ll z=0;int r=::ev(w,w.B,w.spec,w.L[x][q],w.L[y][q],nullptr,ok,z);u+=z;if(r!=t[q])return false;}return true;}
+ bool check(int x,int y,const V&t){bool ok=true;for(int q=0;q<4;q++){ll z=0;int r=::ev(w,w.B,w.spec,w.L[x][q],(YL.empty()?w.L:YL)[y][q],nullptr,ok,z);u+=z;if(r!=t[q])return false;}return true;}
  // solves all targets? stops at the first miss or above the cap
  int go(const Pg&p){int N=w.L.size();for(int i=0;i<p.ns;i++){auto&s=p.s[i];ct[i].clear();auto put=[&](U&c,int v){u++;if(app)c|=1u<<v;else c=1u<<v;};
    if(s.kind==0){vt[i].assign(P,0);for(int a=0;a<P;a++){U k=ev(*s.bk,s.k1,0,1u<<a,0);while(k){int z=__builtin_ctz(k);k&=k-1;put(vt[i][z],a);}}}
    else if(s.kind<=2){vt[i].assign(s.kind==1?P:P*P,0);for(int a=0;a<P;a++)for(int b=0;b<P;b++){U k=ev(*s.bk,s.k1,0,1u<<a,1u<<b);U l=s.kind==2?ev(*s.bk,s.k2,0,1u<<a,1u<<b):1;for(U A=k;A;A&=A-1)for(U B=l;B;B&=B-1)put(vt[i][s.kind==2?__builtin_ctz(A)*P+__builtin_ctz(B):__builtin_ctz(A)],s.val?b:a);}}
-   else{auto st=[&](int id){return[&,id](const V&v){auto&c=ct[i][v];if(!app)c.clear();c.push_back(id);return false;};};for(int x=0;x<N;x++){if(s.kind==3)keys(*s.bk,s.k1,nullptr,&w.L[x],nullptr,st(x));else for(int y=0;y<N;y++)keys(*s.bk,s.k1,nullptr,&w.L[x],&w.L[y],st(x*N+y));if(u>cap)return 0;}}
+   else{auto st=[&](int id){return[&,id](const V&v){auto&c=ct[i][v];if(!app)c.clear();c.push_back(id);return false;};};const vector<V>&I=s.kind==3&&!YL.empty()&&p.end==1&&!p.flip?YL:w.L;for(int x=0;x<(int)I.size();x++){if(s.kind==3)keys(*s.bk,s.k1,nullptr,&I[x],nullptr,st(x));else for(int y=0;y<N;y++)keys(*s.bk,s.k1,nullptr,&w.L[x],&w.L[y],st(x*N+y));if(u>cap)return 0;}}
    if(u>cap)return 0;}
   int done=0;for(auto&t:w.T){bool h=false;if(p.end==0){for(int x=0;x<N&&!h&&u<=cap;x++)for(int y=0;y<N&&!h;y++)h=check(x,y,t);}
    else if(p.end==1){for(int x=0;x<N&&!h&&u<=cap;x++)h=keys(*p.eb,p.e1,&t,&w.L[x],nullptr,[&](const V&v){auto it=ct[p.t1].find(v);if(it==ct[p.t1].end())return false;for(int y:it->second)if(p.flip?check(y,x,t):check(x,y,t))return true;return false;});}
