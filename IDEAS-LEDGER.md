@@ -168,3 +168,6 @@ Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive pe
 
 ## Do learning histories leave different methods for the same task? 2026-12-24 (owner's question)
 [Answer](results/DING2/METHOD.md), registered (METHOD1) and reviewed. **Yes for the joining order of four symbols:** practice with the middle pair gives middle-first networks in 8 of 9, left practice in 0 of 7, equal accuracy, not forced by symmetry. After a change of practice all 6 networks with a clear route kept it (exploratory, weak pressure). Not shown: a price in steps, better transfer, a system choosing its own method.
+
+## Different inner forms of one solution: interchangeable, better for new tasks? 2026-12-25 (owner's question)
+[Answer](results/DING2/BLOCKS.md), BLOCK1 registered and reviewed. Form 4 learns a question that fits it far faster than form 3 (p = .00002). **"Learned at all" withdrawn** (a gentler step brings form 3 there too). Rival that wins: a plain table behind the answer. Lesson, second time after ORIGIN1: *before writing "never learns", tune the step size for the losing side.*

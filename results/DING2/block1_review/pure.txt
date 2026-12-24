@@ -1,0 +1,6 @@
+receiver output layer blocks {'3': 0.9619437570805576, "3'": 0.01320936929737608, '4': 0.007659483601795034, '5': 0.01718739002027126}
+donor class means blocks {'3': 0.00021, "3'": 0.00023, '4': 0.99856, '5': 0.001}
+as they are | right 0.715 | loss 1.206 (guessing 4.094)
+receiver output made pure 3 | right 0.023 | loss 4.096 (guessing 4.094)
+receiver pure 3, donor = pure block-4 class means | right 0.075 | loss 4.094 (guessing 4.094)
+control: donor = pure block-3 code of the receiver's own means | right 1.000 | loss 0.000 (guessing 4.094)

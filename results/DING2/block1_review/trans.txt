@@ -1,0 +1,36 @@
+== donor n_4_702.pt right 0.998 | receiver n_3_702.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 0.998
+   after step 0: share of receiver state a linear map predicts 0.124 | answer right 0.018
+   after step 1: share of receiver state a linear map predicts 0.075 | answer right 0.015
+   after step 2: share of receiver state a linear map predicts 0.020 | answer right 0.013
+   after step 3: share of receiver state a linear map predicts -0.000 | answer right 0.016
+   after step 0 affine translator trained on the answers: right 0.017
+   after step 0 curved translator trained on the answers: right 0.018
+   after step 2 affine translator trained on the answers: right 0.114
+   after step 2 curved translator trained on the answers: right 0.987
+   after step 3 affine translator trained on the answers: right 0.791
+   after step 3 curved translator trained on the answers: right 0.997
+== donor n_3_704.pt right 1.000 | receiver n_3_702.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 1.000
+   after step 0: share of receiver state a linear map predicts 0.794 | answer right 0.218
+   after step 1: share of receiver state a linear map predicts 0.745 | answer right 0.202
+   after step 2: share of receiver state a linear map predicts 0.781 | answer right 1.000
+   after step 3: share of receiver state a linear map predicts 0.622 | answer right 1.000
+   after step 0 affine translator trained on the answers: right 0.166
+   after step 0 curved translator trained on the answers: right 0.351
+   after step 2 affine translator trained on the answers: right 1.000
+   after step 2 curved translator trained on the answers: right 1.000
+   after step 3 affine translator trained on the answers: right 1.000
+   after step 3 curved translator trained on the answers: right 1.000
+== donor raw_1 right 0.019 | receiver n_3_702.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 0.019
+   after step 0: share of receiver state a linear map predicts 0.264 | answer right 0.021
+   after step 1: share of receiver state a linear map predicts 0.162 | answer right 0.018
+   after step 2: share of receiver state a linear map predicts 0.177 | answer right 0.020
+   after step 3: share of receiver state a linear map predicts 0.004 | answer right 0.016
+   after step 0 affine translator trained on the answers: right 0.017
+   after step 0 curved translator trained on the answers: right 0.016
+   after step 2 affine translator trained on the answers: right 0.017
+   after step 2 curved translator trained on the answers: right 0.016
+   after step 3 affine translator trained on the answers: right 0.015
+   after step 3 curved translator trained on the answers: right 0.014

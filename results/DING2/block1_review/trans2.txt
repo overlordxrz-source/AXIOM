@@ -1,0 +1,27 @@
+== donor n_3_702.pt right 1.000 | receiver n_4_702.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 1.000
+   after step 0: share of receiver state a linear map predicts 0.155 | answer right 0.018
+   after step 1: share of receiver state a linear map predicts 0.070 | answer right 0.016
+   after step 2: share of receiver state a linear map predicts 0.094 | answer right 0.016
+   after step 3: share of receiver state a linear map predicts 0.025 | answer right 0.022
+   after step 2 affine translator trained on the answers: right 0.030
+   after step 2 curved translator trained on the answers: right 1.000
+   after step 3 affine translator trained on the answers: right 0.720
+== donor x_3_left509.pt right 1.000 | receiver x_4_mid603.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 1.000
+   after step 0: share of receiver state a linear map predicts 0.134 | answer right 0.018
+   after step 1: share of receiver state a linear map predicts 0.038 | answer right 0.014
+   after step 2: share of receiver state a linear map predicts 0.067 | answer right 0.016
+   after step 3: share of receiver state a linear map predicts 0.044 | answer right 0.025
+   after step 2 affine translator trained on the answers: right 0.027
+   after step 2 curved translator trained on the answers: right 1.000
+   after step 3 affine translator trained on the answers: right 0.796
+== donor x_3_left509.pt right 1.000 | receiver x_3p_left501.pt
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 1.000
+   after step 0: share of receiver state a linear map predicts 0.087 | answer right 0.020
+   after step 1: share of receiver state a linear map predicts 0.043 | answer right 0.018
+   after step 2: share of receiver state a linear map predicts 0.016 | answer right 0.015
+   after step 3: share of receiver state a linear map predicts 0.003 | answer right 0.019
+   after step 2 affine translator trained on the answers: right 0.042
+   after step 2 curved translator trained on the answers: right 1.000
+   after step 3 affine translator trained on the answers: right 0.962

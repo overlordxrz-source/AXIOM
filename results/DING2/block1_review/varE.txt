@@ -1,0 +1,37 @@
+x_raw.pt 5pt scores_frozen | .95 after None | end 0.208 best 0.213 | final blocks {'3': 0.15, "3'": 0.15, '4': 0.28, '5': 0.42} | 18s
+x_raw.pt 5pt scores_all | .95 after None | end 0.206 best 0.22 | final blocks {'3': 0.16, "3'": 0.15, '4': 0.3, '5': 0.39} | 13s
+x_raw.pt 5pt mlp_frozen | .95 after None | end 0.2 best 0.219 | final blocks {'3': 0.15, "3'": 0.15, '4': 0.28, '5': 0.42} | 39s
+x_raw.pt 5pt mlp_all | .95 after None | end 0.207 best 0.218 | final blocks {'3': 0.08, "3'": 0.17, '4': 0.26, '5': 0.5} | 16s
+x_raw.pt 5pt mlp_all3 | .95 after None | end 0.207 best 0.219 | final blocks {'3': 0.18, "3'": 0.11, '4': 0.3, '5': 0.41} | 44s
+n_3_702.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.98} | 0s
+n_3_702.pt 5pt scores_all | .95 after 10 | end 0.998 best 0.998 | final blocks {'3': 0.98} | 0s
+n_3_702.pt 5pt mlp_frozen | .95 after 1230 | end 0.951 best 0.951 | final blocks {'3': 0.98} | 6s
+n_3_702.pt 5pt mlp_all | .95 after 920 | end 0.952 best 0.952 | final blocks {'3': 0.97} | 5s
+n_3_702.pt 5pt mlp_all3 | .95 after 690 | end 0.955 best 0.955 | final blocks {'3': 0.97} | 4s
+n_3_704.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.98} | 0s
+n_3_704.pt 5pt scores_all | .95 after 10 | end 0.998 best 0.998 | final blocks {'3': 0.98} | 0s
+n_3_704.pt 5pt mlp_frozen | .95 after 1270 | end 0.953 best 0.953 | final blocks {'3': 0.98} | 4s
+n_3_704.pt 5pt mlp_all | .95 after 550 | end 0.956 best 0.956 | final blocks {'3': 0.97} | 1s
+n_3_704.pt 5pt mlp_all3 | .95 after 790 | end 0.951 best 0.951 | final blocks {'3': 0.98} | 2s
+n_4_702.pt 5pt scores_frozen | .95 after 10 | end 0.998 best 0.998 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt scores_all | .95 after 10 | end 0.974 best 0.974 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt mlp_frozen | .95 after 220 | end 0.954 best 0.954 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt mlp_all | .95 after 90 | end 0.951 best 0.951 | final blocks {'4': 0.98} | 0s
+n_4_702.pt 5pt mlp_all3 | .95 after 210 | end 0.951 best 0.951 | final blocks {'4': 0.98} | 1s
+n_4_704.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'4': 0.97} | 0s
+n_4_704.pt 5pt scores_all | .95 after 10 | end 1.0 best 1.0 | final blocks {'4': 0.97} | 0s
+n_4_704.pt 5pt mlp_frozen | .95 after 110 | end 0.952 best 0.952 | final blocks {'4': 0.97} | 1s
+n_4_704.pt 5pt mlp_all | .95 after 40 | end 0.97 best 0.97 | final blocks {'4': 0.97} | 0s
+n_4_704.pt 5pt mlp_all3 | .95 after 80 | end 0.96 best 0.96 | final blocks {'4': 0.97} | 0s
+x_3_block1.pt 5pt s1d0L | .95 after 17590 | end 0.95 best 0.95 | final blocks {'3': 0.98} | 52s
+x_3_block1.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.99} | 0s
+x_3_block2.pt 5pt s1d0L | .95 after 7750 | end 0.951 best 0.951 | final blocks {'3': 0.96} | 12s
+x_3_block2.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.97} | 0s
+x_3_left509.pt 5pt s1d0L | .95 after 6980 | end 0.951 best 0.951 | final blocks {'3': 0.98} | 12s
+x_3_left509.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.99} | 0s
+x_3_left601.pt 5pt s1d0L | .95 after 16210 | end 0.951 best 0.951 | final blocks {'3': 0.98} | 26s
+x_3_left601.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.99} | 0s
+x_4_mid603.pt 5pt s1d0L | .95 after 60 | end 0.951 best 0.951 | final blocks {'4': 0.92} | 0s
+x_4_mid603.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'4': 0.87, '5': 0.07} | 0s
+x_4_left504.pt 5pt s1d0L | .95 after 3880 | end 0.951 best 0.951 | final blocks {'4': 0.98} | 6s
+x_4_left504.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'4': 0.99} | 0s

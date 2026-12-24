@@ -1,0 +1,18 @@
+== donor n_4_702.pt right 0.998 | receiver raw_1
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 0.019
+   after step 0: share of receiver state a linear map predicts 0.265 | answer right 0.017
+   after step 1: share of receiver state a linear map predicts 0.159 | answer right 0.016
+   after step 2: share of receiver state a linear map predicts 0.107 | answer right 0.016
+   after step 3: share of receiver state a linear map predicts 0.060 | answer right 0.020
+   after step 2 affine translator trained on the answers: right 0.089
+   after step 2 curved translator trained on the answers: right 0.995
+   after step 3 affine translator trained on the answers: right 0.832
+== donor n_3_702.pt right 1.000 | receiver raw_1
+   table of 60 after step 3 (donor answer -> receiver mean state -> receiver output): 0.019
+   after step 0: share of receiver state a linear map predicts 0.208 | answer right 0.017
+   after step 1: share of receiver state a linear map predicts 0.150 | answer right 0.020
+   after step 2: share of receiver state a linear map predicts 0.097 | answer right 0.017
+   after step 3: share of receiver state a linear map predicts 0.064 | answer right 0.019
+   after step 2 affine translator trained on the answers: right 0.032
+   after step 2 curved translator trained on the answers: right 1.000
+   after step 3 affine translator trained on the answers: right 0.743

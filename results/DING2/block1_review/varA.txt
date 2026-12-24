@@ -1,0 +1,28 @@
+n_3_702.pt 5pt random | .95 after None | end 0.596 best 0.612 | final blocks {'3': 0.91} | 7s
+n_3_702.pt 5pt decay0 | .95 after None | end 0.198 best 0.222 | final blocks {'3': 0.15, "3'": 0.16, '4': 0.27, '5': 0.43} | 5s
+n_3_702.pt 5pt s3 | .95 after None | end 0.207 best 0.22 | final blocks {'3': 0.17, "3'": 0.14, '4': 0.27, '5': 0.43} | 17s
+n_3_702.pt 5pt s1 | .95 after 9420 | end 0.953 best 0.953 | final blocks {'3': 0.96} | 19s
+n_3_702.pt 5pt s3d0 | .95 after None | end 0.2 best 0.223 | final blocks {'3': 0.14, "3'": 0.15, '4': 0.29, '5': 0.42} | 18s
+n_3_702.pt 5pt s1d0 | .95 after 8860 | end 0.951 best 0.951 | final blocks {'3': 0.97} | 23s
+n_3_702.pt 5pt layer | .95 after None | end 0.206 best 0.219 | final blocks {'3': 0.17, "3'": 0.16, '4': 0.25, '5': 0.42} | 22s
+n_3_702.pt 5pt layer3 | .95 after None | end 0.197 best 0.223 | final blocks {'3': 0.18, "3'": 0.14, '4': 0.3, '5': 0.38} | 30s
+n_3_702.pt 5pt short | .95 after None | end 0.602 best 0.608 | final blocks {"3'": 0.06, '4': 0.76, '5': 0.13} | 37s
+n_3_702.pt 5pt short3 | .95 after None | end 0.847 best 0.859 | final blocks {'3': 0.93} | 35s
+n_3_702.pt 5pt scores_frozen | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.98} | 0s
+n_3_702.pt 5pt scores_all | .95 after 10 | end 0.998 best 0.998 | final blocks {'3': 0.98} | 0s
+n_3_702.pt 5pt scores_all3 | .95 after 10 | end 1.0 best 1.0 | final blocks {'3': 0.98} | 0s
+n_3_702.pt 5pt fastout | .95 after None | end 0.198 best 0.221 | final blocks {'3': 0.19, "3'": 0.15, '4': 0.28, '5': 0.38} | 27s
+n_4_702.pt 5pt random | .95 after 210 | end 0.956 best 0.956 | final blocks {'4': 0.98} | 1s
+n_4_702.pt 5pt decay0 | .95 after 90 | end 0.959 best 0.959 | final blocks {'4': 0.98} | 0s
+n_4_702.pt 5pt s3 | .95 after 210 | end 0.955 best 0.955 | final blocks {'4': 0.98} | 0s
+n_4_702.pt 5pt s1 | .95 after 590 | end 0.951 best 0.951 | final blocks {'4': 0.98} | 2s
+n_4_702.pt 5pt s3d0 | .95 after 210 | end 0.952 best 0.952 | final blocks {'4': 0.98} | 1s
+n_4_702.pt 5pt s1d0 | .95 after 590 | end 0.952 best 0.952 | final blocks {'4': 0.98} | 2s
+n_4_702.pt 5pt layer | .95 after 9470 | end 0.955 best 0.955 | final blocks {'4': 0.94} | 26s
+n_4_702.pt 5pt layer3 | .95 after None | end 0.883 best 0.89 | final blocks {'4': 0.95} | 23s
+n_4_702.pt 5pt short | .95 after 130 | end 0.956 best 0.956 | final blocks {'4': 0.98} | 1s
+n_4_702.pt 5pt short3 | .95 after 290 | end 0.952 best 0.952 | final blocks {'4': 0.98} | 1s
+n_4_702.pt 5pt scores_frozen | .95 after 10 | end 0.998 best 0.998 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt scores_all | .95 after 10 | end 0.974 best 0.974 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt scores_all3 | .95 after 10 | end 0.992 best 0.992 | final blocks {'4': 0.99} | 0s
+n_4_702.pt 5pt fastout | .95 after 720 | end 0.953 best 0.953 | final blocks {'4': 0.98} | 2s

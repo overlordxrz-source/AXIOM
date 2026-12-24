@@ -1,4 +1,4 @@
-# AXIOM handoff, live (24 December 2026, about 23:30 EET)
+# AXIOM handoff, live (24 December 2026, 25 December, about 01:00 EET)
 
 ## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
 **The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
@@ -10,7 +10,8 @@
 - **Six steering questions:** [answers](research/assessments/2026-12-24_STEERING_QUESTIONS.md). Question 6 is open.
 - **DEPTH1** (Astra's order-blind question, [message](research/directives/2026-12-24_ORDER_BLIND_AND_DEPTH.md)): registered, run, reviewed, [reading](results/DING2/depth/READING.md). Bench: chains of 2 to 6 symbols from A5, `experiments/ding2/depth.py`. "Interchangeable pictures" withdrawn.
 - **METHOD1** (registered, reviewed, [reading](results/DING2/METHOD.md)): practice chooses the joining order (8 of 9 against 0 of 7); that the middle route needs more steps was not shown (forecast missed). The `used` test in `joins.py` misses products stored in a form that depends on the other symbols: hold those fixed.
-- **Next, in this order:** 1. on that bench: whether a system can *find* the arrangement that works beyond trained lengths, with a fixed left-to-right reader as the rival. 2. The owner's wipe test for "improving the finder", with peeling and a plain look-up as rivals. 3. The map of borders between best strategies for two kinds of problem (Vagalinski line), on paper.
+- **BLOCK1** (registered, reviewed, [reading](results/DING2/BLOCKS.md)): networks hold A5 in different building blocks; new questions that fit the block are learned far faster (not "only"); a 60-entry table beats both. B1b, B2 undecided. The starting block largely decides success on abcd (12, 7, 3 of 12): **control the block in every further run on this bench.**
+- **Next, in this order:** 0. on paper: can form beat a plain table when the new question is not known beforehand (many steps after the answer, answers too many for a table)? Stop if not. 1. on that bench, only if a count shows it can beat a fixed left-to-right reader: whether a system can *find* the arrangement that works beyond trained lengths, with a fixed left-to-right reader as the rival. 2. The owner's wipe test for "improving the finder", with peeling and a plain look-up as rivals. 3. The map of borders between best strategies for two kinds of problem (Vagalinski line), on paper.
 - **Tools:** `experiments/ding2/origin.py` (exchange weights and memory), `nudge.py` (nudge at any moment; `DOUBLE=1` for double precision), `tuned_check.py` (separate code). No job is running.
 
 ## Earlier: 24 December 2026, afternoon (superseded above where they differ)

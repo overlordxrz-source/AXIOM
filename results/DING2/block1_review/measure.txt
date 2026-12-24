@@ -1,0 +1,15 @@
+table is composition True
+right against left projector, largest difference 0.0
+odd conjugation keeps the table True | 3 -> 3' 0.0 | 4->4 0.0 | 5->5 0.0
+5pt classes 5 question goes to itself under the symmetry up to renaming False
+   = where g sends point [0]
+6pt classes 6 question goes to itself under the symmetry up to renaming False
+   = where g sends point []
+largest overlap of block functions 3/4, 3/5, 4/5 [2.236801274468979e-16, 2.73763328407679e-16, 4.1914486165916155e-16]
+n_3_702.pt right 1.000 | class means in {'3': 1.0} | share of the state's variance explained by g after steps 0..3 -0.00 -0.00 -0.00 0.35 | linear reader on final state, 12,000 examples {'5pt': 0.22, '6pt': 0.52} | codes ['3', '3', '3', '3']
+n_3_704.pt right 1.000 | class means in {'3': 0.99} | share of the state's variance explained by g after steps 0..3 -0.00 -0.00 -0.00 0.34 | linear reader on final state, 12,000 examples {'5pt': 0.21, '6pt': 0.46} | codes ['3', '3', '3', '3']
+n_3_710.pt right 1.000 | class means in {'3': 0.99, '5': 0.01} | share of the state's variance explained by g after steps 0..3 -0.00 0.00 0.00 0.30 | linear reader on final state, 12,000 examples {'5pt': 0.43, '6pt': 0.31} | codes ['3', '3', '3', '3']
+n_4_702.pt right 0.997 | class means in {'4': 1.0} | share of the state's variance explained by g after steps 0..3 0.00 0.00 0.01 0.44 | linear reader on final state, 12,000 examples {'5pt': 0.59, '6pt': 0.2} | codes ['4', '4', '4', '4']
+n_4_704.pt right 1.000 | class means in {'4': 0.99, '5': 0.01} | share of the state's variance explained by g after steps 0..3 -0.00 -0.00 0.01 0.30 | linear reader on final state, 12,000 examples {'5pt': 0.69, '6pt': 0.25} | codes ['4', '4', '4', '4']
+block_5_3_30000.pt right 1.000 | class means in {'5': 1.0} | share of the state's variance explained by g after steps 0..3 0.00 -0.00 -0.00 0.30 | linear reader on final state, 12,000 examples {'5pt': 0.21, '6pt': 0.53} | codes ['5', '5', '5', '5']
+w_ab+bc_611_3.pt right 1.000 | class means in {'3': 0.01, "3'": 0.41, '5': 0.58} | share of the state's variance explained by g after steps 0..3 -0.00 -0.00 0.40 0.93 | linear reader on final state, 12,000 examples {'5pt': 0.5, '6pt': 0.3} | codes ["3'", "3'", "3'", "3'"]
