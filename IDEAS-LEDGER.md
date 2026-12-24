@@ -134,6 +134,6 @@ Two ways with equal success (4.0 and 3.9 in 100) solve largely different problem
 |form|state on 24 December|what would test it|
 |---|---|---|
 |1|**exploratory evidence** from LIVE2: memory with cosine closes .87 more per 100 [0.38, 1.35] than the best two word orders (strict filter .58 [0.10, 1.00]). Seen after the verdict, on fields now used up. That *memory* is needed is not shown: no order without memory was as strong as cosine and as different from it. LIVE2's registered verdict on its own question (dropped) is unchanged|[outline of a confirmation](research/designs/COMPLEMENTARITY_CONFIRMATION.md)|
-|2|**negative for one implementation:** two failing descriptions combined, no better than a blind partner ([reading](results/NEVER/READING_RUNGS.md), section 2)|joint bundle against a blind partner of equal strength, same outline|
+|2|**undecided** (~~negative for one implementation~~: the control was more than twice as large, corrected after review). At equal size two failing descriptions combined beat blind partners clearly on machines not selected against them (+23.4 per 100 [12.9, 31.8]), undecided on the hard ones (+1.5 [−2.1, 5.2]). But more of *one* source often does as well, so "complementary parts" is not shown ([reading](results/NEVER/READING_RUNGS.md), section 2)|combination against a blind partner *of equal size* and against more of either source, pairs fixed beforehand; same outline|
 |3|**open,** never tested|only after 2 is shown somewhere|
 

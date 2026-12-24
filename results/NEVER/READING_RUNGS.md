@@ -36,7 +36,17 @@ So the middle step is not shown to be more than detail; **the last one clearly i
 |last 3 cells × blind partner|21, 20, 26|
 |one step further with a single rule (+ what is left behind, start state)|44|
 
-- **No.** Forecasts #37 (50%) and #38 (70%) both missed. Two failures together do solve machines neither solves, but a blind partner does it just as well: what helps is *more detail of any kind*, not that these two complement each other.
+> **Corrected on 24 December after [review](../../research/reviews/REVIEW_LIMIT_AND_RANDOM.md): the control was not of equal size, and the machines were chosen against one of the two parts.** The blind *partner* had 8 classes like "last 3 cells", but the finished *products* were more than twice as large. And the hard machines are those on which "last k cells" had already failed. Own recount, blind products at least as large ([output](pairs2.txt)):
+> |both parts fail on|product|blind, at least as large|difference per 100|last 5 cells alone|
+> |---|---|---|---|---|
+> |hard, 228: exits × last 3|25|21.5|+1.5 [−2.1, 5.2]|0 (by selection)|
+> |hard, 228: exits × last 4|40|28.7|+5.0 [−0.8, 10.5]|0|
+> |not selected, 5 to 7 classes, 167: × last 3|93|54|**+23.4 [12.9, 31.8]**|97|
+> |the same kind, 96: × last 4|62|39|**+24.3 [12.8, 34.7]**|26|
+>
+> **So: on machines not chosen against it, this pair beats a blind partner clearly; on the hard ones it is undecided.** It is still no proof that complementary *parts* are what helps: more of a single source often does as much (last 5 cells alone 97 against 93; for the other pair, exits asked at three places, 169 of the reviewer's 199 against 135). Exploratory; pairs were looked at afterwards.
+
+- ~~**No.**~~ (Withdrawn, see the box.) Forecasts #37 (50%) and #38 (70%) both missed as worded. Two failures together do solve machines neither solves. ~~A blind partner does it just as well: what helps is *more detail of any kind*, not that these two complement each other.~~
 - The 52% belong to the deeper rule, which asks for the exits at three places *while building*. Combining afterwards does not give that.
 - **Kind of negative:** one pair of descriptions, one way of combining (product). It says nothing about combining while building, or about choosing the partner for the machine at hand.
 
@@ -52,9 +62,10 @@ Forecast #39 and the stop rule ("at least 80% as many as the reaction rule at eq
 - **The rule as run had room for 200 classes, and that room limited it** ([k0c](k0c.txt)). Checked afterwards ([output](roomier.txt)): with room for 1,000 it proves 208 at 242,594 moves on average, random descriptions at that cost 187 (110 classes), that is .90. So the rule is better than luck when given room, by a tenth. The stop rule (80%) would have fired there too.
 - **So these machines are not hard in the sense needed.** Plain search failed because it goes through *small* descriptions first; larger ones that work are plentiful, and drawing blindly finds them. The reaction rule's success is nearly matched by luck.
 - **Stop: no learner is built on this world,** for capability 3 or 4. This overrides section 3 below.
-- *Not everything is luck:* on the 129 hard machines that windows leave, repeated blocks prove 101 at 235,309 moves on average, random 85 at 386,330, the reaction rule 84 at 118,845.
-- **Controls:** all 190 proofs confirmed by a separate checker; 0 of 172 stopping machines proved with 110 classes. **Five of the 342 leftovers do stop** (after 20,397 to 11,821,233 steps), found by running all of them for 50 million steps. None of the five was ever proved by any method. So 337, not 342, may never stop, and of the 17 that windows, blocks and the reaction rule leave, five stop.
-- **Lesson for the next world, to be checked first:** *how often does a blind candidate succeed, at full cost?* Where solutions are plentiful nothing about discovery can be learned.
+- *Not everything is luck:* on the 129 hard machines that windows leave, repeated blocks prove 101 at 235,309 moves on average, random 85 at 386,330, the reaction rule 84 at 118,845. At equal cost (reviewer) random proves 83 to the blocks' 101 (.82 [.69, .96]) and 80 to the rule's 84. With room for 1,000 classes the rule leads there by more (.85 [.74, .95]), so on these the 80% line is not safely met.
+- **Controls:** all 190 proofs confirmed by a separate checker; 0 of 172 stopping machines proved with 110 classes. **Five of the 342 leftovers do stop** (after 20,397 to 11,821,233 steps), found by running all of them for 50 million steps. None of the five was ever proved by any method. The other 337 never stop: the longest run of any five-state machine that stops is 47,176,870 steps, which is proven. So of the 342 only 337 could be proved, and of the 17 that windows, blocks and the reaction rule leave, five stop.
+- **Lesson for the next world, to be checked first:** *how often does a blind candidate succeed, at full cost?* ~~Where solutions are plentiful nothing about discovery can be learned.~~ (Too strong, next point.)
+- **Experience does lower the *typical* cost here** (reviewer; own recount, [output](redraw.txt)). Descriptions that worked on other branches prove 241 of 508 cases within 10,000 moves, slightly redrawn copies of them 229, fresh random ones 189, copies with shuffled arrows 158: +10.2 [5.5, 15.0] and +7.9 [3.9, 12.1] per 100. The median cost halves; the mean falls by about a tenth, the lead shrinks to 2 to 4 per 100 at 100,000 moves, and the learning (11 to 17 million moves) is not earned back. This is capability 1 or 2. *Right reading: luck nearly matches the rule we supplied, so we stop; whether a system could form such a rule is untested.*
 
 ## 3. What follows (before section 2b; superseded)
 Small machines can answer: *can a system form such a rule step by step at all, against blind descriptions at equal cost, and does practice on easy machines help?* ~~They cannot show a large saving from experience.~~ Open, see section 1. The weak point stays: whoever writes the language of rules already knows this rule. ~~Proposed remedy: have it written by someone who has seen only the problem.~~ That does not cure it: any fresh agent knows the textbook idea behind the rule. So: report how long the rule is in the chosen language, and how often blind search among rules finds it.
