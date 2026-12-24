@@ -13,7 +13,7 @@ Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engin
 |Ceiling for capability 4|**condition added:** "at most l bits" holds only if the newcomer is shown every solution. If it sees only its own finds, the limit covers what it observes, not what it solves; a simple newcomer finds its first solution after at most about 2^l problems. And counting tries alone cannot tell a representation from a search order|[note, 2b and 5b](research/foundations/H3/CARRIED_OVER.md)|
 |Laws of one operation|parked|[when experience can pay](research/assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md)|
 |Export for ChatGPT|built and tested; the owner passes it on. Rebuild: `python3 scripts/build_export_limit.py`|`exports/` (git-ignored), text in `research/exports/`|
-|Review of the new parts|REVIEWSTATE|[review](research/reviews/REVIEW_LIMIT_AND_RANDOM.md)|
+|Review of the new parts|**running** since about 02:10 local, 24 December; not citable as reviewed before it lands. If the file says "in progress" and no agent is running, start it again from [its brief](research/reviews/PROMPT_LIMIT_AND_RANDOM.md), with the opening document of the export, `observed.py` and `roomier.py` added|[review](research/reviews/REVIEW_LIMIT_AND_RANDOM.md)|
 |Forecasts|none of AXIOM's is open|`~/.agents/ledger/`|
 
 **Next, in this order:**
