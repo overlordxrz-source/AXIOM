@@ -18,7 +18,7 @@ K4={**K,'which symbol is first':lambda q:q[0]*60**3+pack(srt(q[1:])),'which is f
  'order inside each half, not which half is first':lambda q:pack(srt(np.stack([q[0]*60+q[1],q[2]*60+q[3]])))if False else np.minimum(q[0]*60+q[1],q[2]*60+q[3])*3600+np.maximum(q[0]*60+q[1],q[2]*60+q[3]),
  'order up to where the round starts':lambda q:np.minimum.reduce([pack(np.roll(q,i,0)) for i in range(4)])}
 if __name__=='__main__':
-    for w in ('a5','circle'):
+    for w in (sys.argv[1:] or ('a5','circle')):
         T=table(w).numpy()
         for k,D in ((2,K),(3,K),(4,K4)):
             for n,f in D.items(): a,b=ceil(T,k,f); print('%s | %d symbols | %s | %d of %d = %.4f'%(w,k,n,a,b,a/b),flush=True)

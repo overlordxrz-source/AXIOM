@@ -1,0 +1,15 @@
+a4z5 | 2 symbols | full order (control: 1) | 3600 of 3600 = 1.0000
+a4z5 | 2 symbols | nothing at all (control: 1/60) | 60 of 3600 = 0.0167
+a4z5 | 2 symbols | the set with repeats, no order | 2400 of 3600 = 0.6667
+a4z5 | 3 symbols | full order (control: 1) | 216000 of 216000 = 1.0000
+a4z5 | 3 symbols | nothing at all (control: 1/60) | 3600 of 216000 = 0.0167
+a4z5 | 3 symbols | the set with repeats, no order | 108000 of 216000 = 0.5000
+a4z5 | 4 symbols | full order (control: 1) | 12960000 of 12960000 = 1.0000
+a4z5 | 4 symbols | nothing at all (control: 1/60) | 216000 of 12960000 = 0.0167
+a4z5 | 4 symbols | the set with repeats, no order | 5272500 of 12960000 = 0.4068
+a4z5 | 4 symbols | which symbol is first | 6480000 of 12960000 = 0.5000
+a4z5 | 4 symbols | which is first and which is last | 8640000 of 12960000 = 0.6667
+a4z5 | 4 symbols | which two come first, not their order | 6240000 of 12960000 = 0.4815
+a4z5 | 4 symbols | order inside each half, not which half is first | 8640000 of 12960000 = 0.6667
+a4z5 | 4 symbols | order up to where the round starts | 7590000 of 12960000 = 0.5856
+separate check, 4,000 drawn questions: ceiling 0.1631, distinct answers among the 24 orders 15.19 on average

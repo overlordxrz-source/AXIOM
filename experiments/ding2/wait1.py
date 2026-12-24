@@ -6,6 +6,10 @@ import sys,itertools,torch
 from torch.nn.functional import cross_entropy as ce,embedding,linear
 torch.set_num_threads(1); N=60
 def table(w):
+    if w=='a4z5':   # order matters, but the group is solvable: even rearrangements of four things x addition mod 5
+        ev=lambda p:sum(p[i]>p[j] for i in range(4) for j in range(i+1,4))%2==0
+        G=[(p,z) for p in itertools.permutations(range(4)) if ev(p) for z in range(5)]; ix={g:i for i,g in enumerate(G)}
+        return torch.tensor([[ix[tuple(a[0][b[0][i]] for i in range(4)),(a[1]+b[1])%5] for b in G] for a in G])
     if w!='a5': return torch.tensor([[(a+b)%N for b in range(N)] for a in range(N)])
     ev=lambda p:sum(p[i]>p[j] for i in range(5) for j in range(i+1,5))%2==0
     G=[p for p in itertools.permutations(range(5)) if ev(p)]; ix={p:i for i,p in enumerate(G)}
