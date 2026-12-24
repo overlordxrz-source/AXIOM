@@ -28,7 +28,7 @@ def once_parts(seed,where='mixed',L=3,cap=15000):
 if __name__=='__main__':
     o=open(sys.argv[1],'a')
     for J in sys.argv[2:]:
-        kind,s,*z=J.split(':'); T,st,steps,end=once_parts(int(s),'mixed' if kind=='once' else kind[5:],*map(int,z)) if kind[:4]=='once' else MS.parts(kind,int(s)); g=torch.Generator().manual_seed(8); inv=(T==T[0,0]).nonzero()[:,1] if False else None
+        kind,s,*opts=J.split(':'); T,st,steps,end=once_parts(int(s),'mixed' if kind=='once' else kind[5:],*map(int,opts)) if kind[:4]=='once' else MS.parts(kind,int(s)); g=torch.Generator().manual_seed(8); inv=(T==T[0,0]).nonzero()[:,1] if False else None
         with torch.no_grad():
             Q=torch.randint(N,(60000,4),generator=g); q=torch.randint(N,(4000,4),generator=g); H,h=st(Q)[0],st(q)[0]; ans=prod(T,q,0,4)
             for i in range(len(steps)+1):
@@ -44,4 +44,4 @@ if __name__=='__main__':
                     ok=new!=yt; r.append('%s read %.2f used %.2f'%(n,(rd==yt).float().mean(),(end(z).argmax(1)==t)[ok].float().mean()))
                 z=h
                 for k in range(i,len(steps)): z=steps[k](z)
-                print(kind+(' loops %s updates %s'%tuple(z) if z else ''),s,'| step',i,'| right %.3f'%(end(z).argmax(1)==ans).float().mean(),'|',' | '.join(r),file=o,flush=True)
+                print(kind+(' loops %s updates %s'%tuple(opts) if opts else ''),s,'| step',i,'| right %.3f'%(end(z).argmax(1)==ans).float().mean(),'|',' | '.join(r),file=o,flush=True)

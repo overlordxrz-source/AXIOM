@@ -1,0 +1,13 @@
+# METHOD1: does practice choose the method, and does the method set the number of steps needed? (registered 24 December 2026, before any run on seeds 501 to 512)
+**Question** (owner's, [message](../directives/2026-12-24_ORDER_BLIND_AND_DEPTH.md)): do different learning histories lead to different inner ways to the *same* solution? With "which wave" the answer was forced by a symmetry of the task. Here it is not.
+**Task.** Four symbols a, b, c, d from A5, shown at once; answer a*b*c*d. Read-once network, one layer repeated. Half of every batch are four-symbol questions, the other half two-symbol questions at a fixed place: **left** (ab) or **middle** (bc). Everything else is equal: starting numbers, number of examples, updates (30,000), step .003, decay .1.
+**How the method is read.** Program `experiments/ding2/joins.py`: the inner state is moved from "product of this pair is g" to "is g'" (difference of mean states); *used* = share of answers that become the right answer for g'. *First join* = pair (ab, bc, cd) with used at least .5 at the earliest step. The test names planted methods correctly in 4 of 4 networks (1.00 against .00).
+**Seen before, exploratory (seeds 401 to 414, 15,000 updates).** Left or mixed practice: all solving networks join ab first, one of them ab and cd together. Middle practice: 2 of 4 solved, both join bc first, then one abc, the other bcd. Four-symbol questions alone: 0 of 4 learned.
+**Design.** 12 fresh starts x left or middle x three or two steps = 48 networks. *Solved* = at least .95 right.
+|rule||
+|---|---|
+|**M1** practice chooses the method|three steps; among solved networks, "bc first" more often after middle than after left practice; one-sided Fisher test, p at most .025; fewer than 4 solved on a side: undecided|
+|**M2** the method has a price|two steps; more solved after left than after middle practice; same test. *Reason:* ab and cd can be joined at the same time, then once more: two steps. With bc first, three joins must wait for each other|
+**Strongest ordinary explanations.** M1: the network was simply told to compute bc, so it is no surprise that bc is present; the finding is that it is *used* for the long question although ab with cd would be shorter. M2: middle practice may just be harder to learn from; then it should also solve less often with three steps. Reported beside M2.
+**Published nearby:** in-context lessons of subtasks change the mechanism ([2506.13253](https://arxiv.org/abs/2506.13253), search excerpt).
+**What it cannot show:** transfer to other tasks; that a system chooses a method itself; anything about large models. **Stop.** One run; a start that fails technically is repeated once.
