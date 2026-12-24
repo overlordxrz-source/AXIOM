@@ -17,6 +17,12 @@
 
 95% intervals: 50 to 540 questions ([table](keys.txt)). A fresh start costs the same in every world (exact: 17,396); the differences in that row are luck.
 
+> **Corrected again, later on 24 December** ([check of ChatGPT's bounds](../../research/assessments/2026-12-24_CHATGPT_PROOF_CHECK.md), [review](../../research/reviews/REVIEW_KEYS_BOUNDS.md)). The program and the table stay as they are; four statements change.
+> 1. **"Fresh start" was not played at its best.** Asking two bits of every key and then going through the 1,024 strings left costs 1,218 per domain, **14,616** per life instead of about 17,400. Against that, 5 words in the line world need 3.5 times fewer questions (not 4), 7 words in the square world 2.7 times fewer (not 3.2), and with re-dealt keys the rule-formers lose about **21%, not about 1%**. They could use the same shortcut, which was not built. The order of the arms stays.
+> 2. **"Exact: 17,396" and 17,424 elsewhere are both right, for different counts.** 17,396 leaves out the all-zero object (1 in 4,096); 17,424 counts it the way this program does.
+> 3. **The all-zero object never shows its key,** yet the program hands the key over. Size: about one question per life.
+> 4. **A floor for the line world:** without stored rules nobody can average below 2,471 questions per life there. It does not hold in the other worlds.
+
 **Added after review:** stored cases with equal differences, no rule formed: 5,650 to 5,800 in the line world if the arm learns its own trust, 4,780 to 4,900 with the best setting chosen in hindsight ([own check](keys_diff.txt): 4,807 to 4,878). Nothing gained for squares. *The learned version is the fair comparison (1.4 to 1.5 times as many questions as the rule-formers).* The hindsight settings pay for it elsewhere: 44,500 to 57,100 for squares and 33,500 to 39,800 when keys are re-dealt, where a fresh start needs 17,396 and the rule-formers lose about 1%.
 
 **What it shows**

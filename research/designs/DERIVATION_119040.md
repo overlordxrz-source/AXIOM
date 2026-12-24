@@ -59,8 +59,8 @@ Averages over the object and over ties are exact, over names and rules sampled (
 |8|14,880|1,599|1,411|63|13|16.8|17.42|
 |64|119,040|1,866|1,465|276|13|124.5|125.81|
 |465|864,900|2,500|1,432|942|13|900.7|902.0|
-|*none, form told*|–|2,938|1,452|1,361|13|–|–|
-|*none, fresh start*|–|17,424|1,452|1,452|1,452|–|–|
+|*none, form told (one strategy, not the optimum)*|–|2,938|1,452|1,361|13|–|–|
+|*none, fresh start (as played here; 14,616 is possible: two bits of every key, then the 1,024 strings left)*|–|17,424|1,452|1,452|1,452|–|–|
 |*none, forms its own rule from expressions of up to 5 words*|–|about 4,140 to 4,280|1,514|1,746|755|–|–|
 
 (The last line comes from other runs, 1,200 and 60 lives; that system also does not know that the rule is a line.)
