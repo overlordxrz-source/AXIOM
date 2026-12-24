@@ -1,0 +1,38 @@
+with practice: networks 24 sets 3 lucks 2 misses 2 of 144 median jump 700
+  shares: network 0.80 [90% 0.46, 0.97] question set 0.00 pairing 0.19 luck 0.01 | sd 0.93
+  only networks without a miss (22): network share 0.95
+  fast or slow (cut 2,500): network share 0.85, slow 0.10
+without practice: networks 24 sets 3 lucks 2 misses 0 of 144 median jump 3000
+  shares: network 0.70 [90% 0.47, 0.82] question set 0.00 pairing 0.21 luck 0.09 | sd 0.32
+  only networks without a miss (24): network share 0.70
+  fast or slow (cut 2,500): network share 0.52, slow 0.83
+least accuracy at the end of practice, over all networks: 1.000
+order of the networks, with against without practice: rank correlation 0.34 [90% 0.02, 0.58]
+practice changes the jump by a factor 0.29 (geometric mean), earlier in 22 of 24 networks
+visible at the start, with practice {'heldloss0': 0.3, 'margin0': -0.29, 'trainloss0': 0.26, 'norm0': -0.15, 'pupdates': 0.06} | largest by chance (95%) 0.49
+visible at the start, without practice {'heldloss0': 0.0, 'margin0': 0.17, 'trainloss0': 0.07, 'norm0': -0.07, 'pupdates': 0.0} | largest by chance (95%) 0.51
+| network | with | without |
+| 201 | 649 | 2961 |
+| 202 | 566 | 2617 |
+| 203 | 508 | 3176 |
+| 204 | 1692 | 4179 |
+| 205 | 491 | 3024 |
+| 206 | 1649 | 2693 |
+| 207 | 729 | 2623 |
+| 208 | 583 | 2596 |
+| 209 | 707 | 1747 |
+| 210 | 658 | 2711 |
+| 211 | 4481 | 3320 |
+| 212 | 4562 | 3201 |
+| 213 | 1148 | 3011 |
+| 214 | 500 | 2788 |
+| 215 | 683 | 3056 |
+| 216 | 690 | 3510 |
+| 217 | 708 | 3903 |
+| 218 | 840 | 3877 |
+| 219 | 700 | 3268 |
+| 220 | 1344 | 4178 |
+| 221 | 687 | 3135 |
+| 222 | 849 | 2690 |
+| 223 | 815 | 2357 |
+| 224 | 766 | 3747 |
