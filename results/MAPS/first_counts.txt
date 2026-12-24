@@ -1,0 +1,29 @@
+share of cells that are corridor (exactly two exits) | bill per question: plain, both ends, on the joined map | bill for joining | joining wins at ONE question | questions per map until it has paid back, against the better plain search (median map)
+20x20, extra openings 0   : corridor 80% | 705, 613, 206 | 1620 | 0.0% | 4.0 (answers differing from plain search: 0 of 1000)
+20x20, extra openings 0.02: corridor 76% | 689, 473, 220 | 1675 | 0.0% | 6.8 (answers differing from plain search: 0 of 1000)
+20x20, extra openings 0.1 : corridor 59% | 699, 396, 376 | 1928 | 0.0% | 148.8 (answers differing from plain search: 0 of 1000)
+20x20, extra openings 0.3 : corridor 28% | 824, 478, 763 | 2536 | 0.0% | inf (answers differing from plain search: 0 of 1000)
+40x40, extra openings 0   : corridor 80% | 2705, 2473, 767 | 6498 | 0.0% | 3.8 (answers differing from plain search: 0 of 1000)
+40x40, extra openings 0.02: corridor 75% | 2566, 1583, 758 | 6760 | 0.0% | 8.6 (answers differing from plain search: 0 of 1000)
+40x40, extra openings 0.1 : corridor 57% | 2837, 1605, 1534 | 7833 | 0.0% | 101.2 (answers differing from plain search: 0 of 1000)
+40x40, extra openings 0.3 : corridor 25% | 3197, 1962, 2962 | 10388 | 0.0% | inf (answers differing from plain search: 0 of 1000)
+== rules, seed 1
+coarse language: 30 rules in all | sound and useful on ordinary maps 7 (most only remove dead ends) | on maps without dead ends 2: [(('=', 2), [('join', ('+', 'a', 'b')), 'drop']), (('=', 3), [('join', ('+', 'a', 'b')), 'drop'])]
+fine language: 100000 blind draws | sound and useful on ordinary maps 451 of the first 8000 = 1 in 18 | on maps without dead ends 37 = 1 in 2703, of these cells with two exits only 11; examples [(('=', 2), [('link', 1, 0, ('max', 'b', ('+', 'a', 'b'))), 'drop', ('link', 2, 0, ('-', '0', ('+', 'a', 'b')))]), (('=', 3), [('join', ('+', 'b', ('max', '1', 'a'))), 'drop']), (('>', 3), [('join', ('+', '0', ('+', 'b', 'a'))), 'drop'])]
+maps without dead ends, cells: [17, 28, 38] of these two exits: [8, 13, 21]
+control, three rules known to be wrong accepted: 0 of 3; known right rule accepted on maps without dead ends: True
+== rules, seed 2
+coarse language: 30 rules in all | sound and useful on ordinary maps 7 (most only remove dead ends) | on maps without dead ends 2: [(('=', 2), [('join', ('+', 'a', 'b')), 'drop']), (('=', 3), [('join', ('+', 'a', 'b')), 'drop'])]
+fine language: 100000 blind draws | sound and useful on ordinary maps 437 of the first 8000 = 1 in 18 | on maps without dead ends 31 = 1 in 3226, of these cells with two exits only 5; examples [(('=', 2), [('join', ('+', 'b', 'a')), 'drop']), (('=', 3), [('join', ('+', ('min', 'a', '1'), ('+', 'b', '0'))), 'drop', 'drop']), (('=', 3), [('join', ('+', 'a', 'b')), 'drop'])]
+maps without dead ends, cells: [17, 28, 38] of these two exits: [8, 13, 21]
+control, three rules known to be wrong accepted: 0 of 3; known right rule accepted on maps without dead ends: True
+== rules, seed 3
+coarse language: 30 rules in all | sound and useful on ordinary maps 7 (most only remove dead ends) | on maps without dead ends 2: [(('=', 2), [('join', ('+', 'a', 'b')), 'drop']), (('=', 3), [('join', ('+', 'a', 'b')), 'drop'])]
+fine language: 100000 blind draws | sound and useful on ordinary maps 445 of the first 8000 = 1 in 18 | on maps without dead ends 29 = 1 in 3448, of these cells with two exits only 5; examples [(('=', 3), [('join', ('+', ('max', '0', 'b'), ('max', '0', '1'))), 'drop']), (('=', 3), [('join', ('max', ('+', 'b', 'a'), 'b')), 'drop', 'drop']), (('=', 3), [('join', ('+', '1', 'b')), 'drop', 'drop'])]
+maps without dead ends, cells: [17, 28, 38] of these two exits: [8, 13, 21]
+control, three rules known to be wrong accepted: 0 of 3; known right rule accepted on maps without dead ends: True
+== rules, seed 4
+coarse language: 30 rules in all | sound and useful on ordinary maps 7 (most only remove dead ends) | on maps without dead ends 2: [(('=', 2), [('join', ('+', 'a', 'b')), 'drop']), (('=', 3), [('join', ('+', 'a', 'b')), 'drop'])]
+fine language: 100000 blind draws | sound and useful on ordinary maps 472 of the first 8000 = 1 in 17 | on maps without dead ends 32 = 1 in 3125, of these cells with two exits only 6; examples [(('=', 3), [('join', ('max', ('+', '1', 'b'), '1')), ('link', 0, 0, 'b'), 'drop']), (('=', 3), [('join', ('+', ('*', 'b', '1'), '1')), ('link', 2, 3, '0'), 'drop']), (('=', 3), [('join', ('*', ('+', '1', 'b'), ('max', '1', '0'))), 'drop'])]
+maps without dead ends, cells: [17, 28, 38] of these two exits: [8, 13, 21]
+control, three rules known to be wrong accepted: 0 of 3; known right rule accepted on maps without dead ends: True

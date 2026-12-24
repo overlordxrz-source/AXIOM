@@ -1,6 +1,18 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## START HERE: 24 December 2026, early morning
+## START HERE: 24 December 2026, later the same night
+Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. The block below this one still holds, except where this one differs.
+
+**Newest message:** [outside review and four priorities](research/directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md). **Answered in** [the check](research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md): REVIEWLINE
+- Confirmed: the exact first-success formula (only for equal ways also best for all solves). Withdrawn: "more of one source does at least as well at equal size" (undecided). Outline of the fresh test amended, not registered, no download made.
+- Map experiment: not suitable as proposed (one question per map never pays; the language sets how hard the invention is). Requirements 11 and 12 added to [the list](research/designs/CONSTRUCTING_KINDS.md).
+- Toy test of "keep the builder, wipe what it built": 5.7 times better in one language, 7 times worse in another. Notation, not insight.
+
+**Next, in this order:** 1. the same swap with a builder that keeps *pieces* instead of word frequencies, both languages, practice charged (`experiments/maps/`, about a minute per run). Forecast first. Stop if its gain also changes sign with the spelling; then the question is whether a system can find the notation in which its experience transfers. 2. Points 1, 3, 4 and 5 of the block below.
+
+**New tool on this Mac:** SpannerCG, a local index of the code here (`spannercg.json`, `.spannercg/`). Database: `docker compose -f ~/.config/spannercg/local-db/compose.yaml up -d`, ready after 2 to 3 minutes. After changes: `spannercg sync --store-source`. It answers "who uses this", never "does this exist": made-up names also get results.
+
+## Earlier block: 24 December 2026, early morning
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
 
 **Governing messages, newest first:** [three forms of complementarity](research/directives/2026-12-24_THREE_FORMS_OF_COMPLEMENTARITY.md) (24 December: continue as planned, keep all registered verdicts, prepare an export for ChatGPT); [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their [four capabilities](research/directives/2026-12-23_FOUR_CAPABILITIES.md) ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs.

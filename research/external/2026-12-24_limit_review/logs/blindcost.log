@@ -1,0 +1,10 @@
+stopping machines tried 60 wrongly proved 0
+254 hard machines in 116 branches | moves per try, mean: {12: 98, 20: 124, 30: 150, 45: 189, 70: 244, 110: 331}
+budget per machine | ladder of the reaction rule | random 12 | random 20 | random 30 | random 45 | random 70 | random 110
+     3000 | 17 | 12 | 19 | 31 | 34 | 41 | 30
+    10000 | 56 | 33 | 56 | 62 | 81 | 82 | 91
+    30000 | 103 | 60 | 92 | 101 | 124 | 131 | 135
+   100000 | 164 | 81 | 119 | 135 | 144 | 159 | 164
+   300000 | 173 | 102 | 142 | 152 | 165 | 170 | 178
+  1000000 | 173 | 113 | 154 | 170 | 175 | 183 | 190
+equal mean cost 104750 moves per machine: ladder proves 173, random [87, 133, 147, 162, 170, 177]; size picked on the other half [110, 110]: 177 = 1.02 of the ladder [0.96, 1.09] | proved by random only 21, by either 194

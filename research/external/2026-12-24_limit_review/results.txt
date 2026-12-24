@@ -1,0 +1,21 @@
+B | mean first | P(hit by 400) | E solved | oracle | expected latent bit gap
+72 855.500000 0.373060 8.384877 40.000000 2076.203666
+360 135.500000 0.951389 136.321181 200.000000 832.130366
+720 45.500000 1.000000 355.500000 400.000000 262.928676
+7200 5.000000 1.000000 396.000000 400.000000 29.282431
+64800 1.000000 1.000000 400.000000 400.000000 6.491853
+all-miss exhaustive checks through horizon 5: 44 settings, 755788 allocation sequences (duplicates merged)
+greedy observation gap 0, per-round oracle advantage in world 1: 1/5
+overlap, greedy vs alternating mean first: 25/9 21/8
+LIVE2 net per 100, raw and strict: 0.8706868752015479 0.5804579168010319
+effect, nominal cases, files: 0.58 10248 524
+effect, nominal cases, files: 0.45 17024 870
+effect, nominal cases, files: 0.29 40991 2095
+subset cells n pair-only solo-only both neither | pair-smaller same larger
+open 3 167 10 42 83 32 | 163 1 3
+open 4 96 11 20 51 14 | 52 1 43
+hard 3 228 4 53 21 150 | 225 1 2
+hard 4 228 10 44 30 144 | 177 4 47
+redraw trials, distinct machines, capped mean saving: 508 254 5379.958661417323
+redraw total training, total saving over 508: 56588880 2733019
+blindcost over-cap successes by size: 0 0 0 0 0 0

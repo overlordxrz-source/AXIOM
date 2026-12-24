@@ -3,6 +3,15 @@
 
 **Which of the owner's four capabilities can this show?** Only 1 and 2: a known store used well, or a better search order. **Not 3, not 4.** It is worth doing because form 2 is a condition for form 3, and form 1 is the cheapest place to see whether the paths differ at all.
 
+> **Changes accepted after the outside review (24 December). They replace the text below where they differ; still an outline, nothing registered or run.**
+> 1. **D** is chosen and matched on separate calibration files, then frozen; closeness is measured there, never on the problems that are scored. A failed match means "not testable". Matching on problems solved *together with* cosine is not allowed: it would select the result.
+> 2. **One total bill per arm:** preparation, training, failed look-ups, checking proofs, time-outs and tuning are subtracted from the same budget; engine-only figures are shown beside it. All candidates for D count in the cost of the study.
+> 3. **Shuffled memory (Q)** is joined by an arm that only knows how often a fact was used, and one without a store. "Not better than Q" does not show "it is popularity"; that needs an equivalence margin fixed beforehand.
+> 4. **Form 2 is counted on all common problems:** the mixed try closes it, both full single tries fail, and the proof uses something only the one and something only the other source has. The subset where all fail is shown as a diagnostic only.
+> 5. **Used is not needed.** Each source's own facts are removed in turn, replaced by irrelevant ones, and the try repeated at equal work. Even that shows dependence at this budget only.
+> 6. **Above zero and worth having are two verdicts.** An interval such as [.05, .25] is "positive, below the practical threshold". Between them lies a named undecided zone. Main comparisons and the joint error rule are fixed first.
+> 7. The speed test of 200 problems measures speed, nothing else. Form 2 gets its own size calculation.
+
 ## 1. What is known, and the strongest other explanation
 - Known: memory with cosine closes 396 of 6,202, the best two word orders 342: +.87 per 100 [.38, 1.35], strict leak filter +.58 [.10, 1.00].
 - **Strongest other explanation: any second order that is good and different would do the same.** The rival B3 shares 2.9 of its 8 new facts with cosine, memory only .6. Being *different* is confounded with being *memory*.

@@ -10,3 +10,6 @@ results/*/net/
 
 # built by scripts/build_export_*.py
 /exports/
+
+# local code index (SpannerCG), rebuilt with: spannercg index --store-source
+.spannercg/
