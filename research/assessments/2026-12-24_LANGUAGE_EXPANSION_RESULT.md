@@ -34,6 +34,8 @@ Functions of one variable u in 0..30, calculation modulo 31. Words: u, the 31 nu
 **Search from both ends:** list expressions forwards with 80% of the total. For a function not in the list ask 12 places, then work backwards from these answers: undo φ, or subtract a listed function; each step costs one calculation, at most 10,000 per function. If a listed function appears, the expression is complete and is proposed. On noise it solved nothing. It wins at every hidden length tried (none, 5, 7, 9, 11, 13).
 **What remains for the helper:** on top of that search +0.47 [0.34, 0.60] at 11 words, failures 1.03 to 0.56 of 20; +0.58 at 9, +0.23 at 13, nothing where no helper exists. Close to the ceiling of 20, below or at the limit of 0.5.
 
+**What was learned, if not a reordering?** Mostly the hidden helper itself. In the 57 of 200 fields where it was among the system's own candidates, the lead over plain search is +1.79; in the other 143 it is +0.27 ± 0.26. Learned order alone does not help (16.00 against 16.62).
+
 **Recognition, 60 fields each:** common structure found in 60, 60, 54, 32 and 0 fields with 0, 3, 5, 7 and 10 of 10 tables noise. Limits fixed beforehand: 80% at 5 (met, 90%), 60% at 7 (**missed**, 53%).
 
 ## The five questions
@@ -41,7 +43,7 @@ Functions of one variable u in 0..30, calculation modulo 31. Words: u, the 31 nu
 - *Too little search:* provable only where a cheap test shows that the function lies inside the language.
 - *No structure:* never provable for one function, only "nothing found". Several functions that explain one another are evidence for structure.
 - *Complexity:* a helper is worth about three times the calculation of plain search at 11 words. That the effort grows more slowly with problem length was **not shown**.
-- *Three possibilities:* (1) better composition of old words won, by a supplied search method; (2) a new abstraction helps, but less; (3) not tested.
+- *Three possibilities:* (1) discovering useful compositions: **not shown**. What won is a better search *that we wrote*; the system discovers and reuses nothing there; (2) a new abstraction helps, but less; (3) not tested.
 
 ## What it means elsewhere (kept apart)
 - **Representation discovery:** works in a small supplied frame (one helper, one or two places, cut from solved expressions). No advantage over the strongest rival has been shown.
@@ -52,6 +54,8 @@ Functions of one variable u in 0..30, calculation modulo 31. Words: u, the 31 nu
 Search from both ends is a mandatory rival. This world is nearly solved by it, so enlarging it would teach little. Needed, and to be decided on paper first: a world where steps cannot simply be undone, or where problems are so long that both directions fail.
 
 ## Where to attack
-1. Is search from both ends fairly billed? Its lookup of a 12-place answer in the list is not counted (nor is any arm's comparison with the answers).
+1. Is search from both ends fairly billed? Its lookup of a 12-place answer in the list is not counted (nor is any arm's comparison with the answers); with its second index charged the reviewer gets 18.94 instead of 18.97.
+   *The backward work is paid for every test function, a helper once per field.* So the ranking is shown for 20 functions per field; with very many more it could turn, and that was not tested.
+   *My version sets aside 20 × 10,000 steps, so it uses the number of test functions, which the registered arms may not know.* This does not drive the result: with 1,000 steps per function it solves 18.73, and the reviewer's versions with a fixed limit and no such knowledge 18.59 to 18.95.
 2. Are 12 answers before the backward search fair, when the other arms propose after 6? All arms are scored by functions solved; the reviewer counts fewer questions in total for it (162 against 187 per field).
 3. Is there an even better rival without a helper, for example with learned order in the backward steps?

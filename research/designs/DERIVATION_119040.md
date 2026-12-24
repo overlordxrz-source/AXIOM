@@ -1,5 +1,11 @@
-# Derivation, version 2: 119,040 possible links, 12 domains, about 1,850 questions
-*For independent scrutiny. Self-contained: needs no other file. 24 December 2026. Version 2 replaces the version sent earlier the same day. One independent reviewer replayed version 1 with own code; the changes below were then checked again with a second program (section 11b).*
+# Derivation, version 3: 119,040 possible links, 12 domains, about 1,850 questions
+*For independent scrutiny. Self-contained: needs no other file. 24 December 2026. Version 3 replaces versions 1 and 2, sent earlier the same day. One independent reviewer replayed version 1 with own code; the changes below were then checked again with a second program (section 11b).*
+
+> **What changed since version 2 (24 December, later).** Points 1 and 2 are ChatGPT's corrections, both confirmed; it also supplied the two bounds in point 3.
+> 1. ~~"2,938 is the best possible for someone told only the form."~~ 2,935.05 is reachable. The optimum is not known.
+> 2. An all-zero object (1 in 4,096) never shows its key. The count here overlooks that; the effect is about one question per life.
+> 3. **New, proved by ChatGPT, checked by us and by a fresh reviewer:** without stored rules every learner needs at least 2,470.625 questions on average, and with the 64 rules 1,787.583 are enough. Averages, domains one at a time.
+> 4. A fresh start can be played better: 14,616 instead of 17,424.
 
 > **What changed since version 1.** The total stands. Five statements around it were wrong:
 > 1. ~~"More than half of the saving is the form of the rule."~~ It depends on the rival. The form is worth 1,200 to 1,340 questions against the system that forms its own rules from up to 5 words, but only 845 against the one with up to 7 words (3,783). The stored numbers are worth about 1,090 in both cases. *Roughly half each.*

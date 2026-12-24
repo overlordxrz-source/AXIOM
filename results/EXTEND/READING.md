@@ -16,7 +16,9 @@
 >
 > At 11 words the helper is 1.64 [1.35, 1.93] *behind*, although search from both ends uses less calculation (0.81 against 1.00 million). Reviewer, other fields and other code: 1.72 [1.49, 1.94].
 > **What is left for the helper:** added to the better search it still gains 0.47 [0.34, 0.60] at 11 words and cuts the failures from 1.03 to 0.56 of 20. The limit of 0.5 is not shown to be reached there.
-> **So the claim shrinks to:** *a system can form a useful abstraction from its own solved problems, and it beats all forward-searching rivals. Using the existing words better is worth more than the new word.*
+> **So the claim shrinks to:** *a system can form a useful abstraction from its own solved problems, and at 9 and 11 words it beats every registered rival at equal total. A better search that we supplied, using only the old words, is worth more.* (It loses to plain search with no helper or 5 words, misses the margin at 7 and 13, and only ties four times the calculation at 11.)
+> **Where the lead comes from:** +1.79 over plain search in the 57 fields where the hidden helper itself was among the candidates, +0.27 ± 0.26 in the other 143.
+> **Limit of the comparison:** backward work is paid per test function, a helper once per field. With many more than 20 functions the ranking could turn; not tested.
 > **My omission.** The same project had written down the night before that the strong rival is search from both ends ([check](../../research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md)). I did not carry it into this registration. It needs words that can be undone, which φ and + can; not every world allows that.
 
 *What follows is the first reading, with the sentences the review overturned struck through. The main test at W = 11 and the harder test functions were chosen after practice rounds.*
@@ -44,7 +46,7 @@
 - *~~Longer search does not replace a new word~~ Longer search does not replace a well chosen word:* without noise, four times the calculation with the first failed table as the word solves 4.97 against 18.57 ~~(2.65 against 12.40 with 5 noise tables)~~ *(with noise the first table is noise half the time, so that comparison was unfair)*. Storing all tables is about as good (11.93, interval of the difference includes 0).
 
 ## The three possibilities
-1. **Compositions and parts:** pay where the helper has one place (part 3: up to +4 functions over reordering). There plain storing of all solved tables does as well as anything cleverer, as said on paper.
+1. **Compositions and parts:** pay where the helper has one place (part 3: up to +4 functions over reordering). There plain storing of all solved tables does as well as anything cleverer, as said on paper. *(Part 3 was not reviewed and not compared with search from both ends. That search winning in part 2 is no evidence for this possibility either: we wrote it, the system did not discover it.)*
 2. **New abstractions:** ~~pay in the window above, by a factor, not in growth.~~ *help every forward search, but less than searching from both ends; on top of that a small gain remains.*
 3. **Improving the mechanism: not tested.** Room for it: a perfect choice among the same candidates would add at most about 1.0 function (part of that is automatic). The hidden helper itself is among the candidates in only 57 of 200 fields, and being told it adds 1.8. ~~*Finding better candidates has more room than choosing better.*~~ *That does not follow from these numbers (0.96 for choosing, 0.80 for the rest). A split test of the reviewer points the same way but is not decisive: honest choosing adds only 0.10 ± 0.29.*
 
