@@ -14,7 +14,12 @@
 |helper from a foreign field|74.58|+1.71 [1.33, 2.09]|
 
 1. **Does the word still help on top of the better search? Yes** (rule met against all three rivals). It leaves 3.72 instead of 4.33 to 4.91 functions unsolved, 14 to 24% fewer.
-2. **Through what? Order.** Expanded into old words, with the order kept, the helper loses 0.11 of its 1.20: **91% of the gain is trying the right things earlier, 9% is cheaper steps.** Caching hardly matters.
+2. **Through what? Mainly order** (registered rule met). How much depends on what the expanded arm may do and on the rival:
+   - against the learned order of old words, expanded arm *with* a cache: price 0.11 of 1.20, so 91% is trying the right things earlier;
+   - the same *without* a cache: price 0.30 of 1.20, so 75%;
+   - against the strongest rival, the richer order, with a cache: price 0.11 of 0.61, so 82%.
+   
+   ~~"Caching hardly matters."~~ *Withdrawn the same day, before review: the cache is worth 0.19 [0.09, 0.29], more than the price part that is left once it is there. Naming a pattern and remembering its results are two ways to get the same saving.*
 3. **Size:** 0.6 of 80 over the best rival, far below the margin of EXTEND1 (2 of 80). The 46% fewer failures of the earlier comparison do not hold up: there 19% of the calculation was left unused, and only the helper's side had also learned an order.
 4. **From experience in this field? Yes.**
 

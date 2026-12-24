@@ -1,0 +1,215 @@
+problem as a word 0, memory M 0, formula of 3 words: found 0 of 4, strategies tried 744, bill 0.28M
+problem as a word 0, memory M 1, formula of 3 words: found 4 of 4, strategies tried 615, bill 0.63M
+     1 x for a,b: M[b,g(a,b)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(x,y)
+     1 x for a,b: M[g(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(x,y)
+     1 x for a,b: M[g(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(y,x)
+     1 x for a,b: M[g(a,b),b]<-a; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(x,y)
+problem as a word 0, memory M 1, formula of 4 words: found 4 of 4, strategies tried 2384, bill 3.56M
+     1 x for a,b: M[a,g(b,a)]<-b; for y: C[y]<-y; for x: y<-C[M[f(x),t]]   for g(f(x),y)
+     1 x for a,b: M[b,g(b,a)]<-a; for y: C[f(y)]<-y; for x: y<-C[M[x,t]]   for g(f(y),x)
+     1 x for a,b: M[b,g(b,f(a))]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(x,f(y))
+     1 x for a,b: M[f(g(a,b)),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for f(g(y,x))
+problem as a word 0, memory M 1, formula of 5 words: found 4 of 4, strategies tried 6802, bill 13.29M
+     1 x for a,b: M[a,g(b,a)]<-b; for y: C[y]<-y; for x: y<-C[M[g(x,x),t]]   for g(g(y,x),x)
+     1 x for a,b: M[b,f(g(f(b),a))]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for f(g(y,f(x)))
+     1 x for a,b: M[b,g(g(a,b),b)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(g(x,x),y)
+     1 x for a,b: M[g(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,f(f(x))]]   for g(y,f(f(x)))
+problem as a word 1, memory M 0, formula of 3 words: found 0 of 4, strategies tried 2688, bill 1.15M
+problem as a word 1, memory M 1, formula of 3 words: found 4 of 4, strategies tried 1048, bill 0.81M
+     1 x for a,b: M[PROBLEM(a,b),b]<-a; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(y,x)
+     1 x for a,b: M[a,g(b,a)]<-b; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(x,y)
+     1 x for a,b: M[b,PROBLEM(a,b)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(y,x)
+     1 x for a,b: M[g(b,a),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(y,x)
+problem as a word 1, memory M 1, formula of 4 words: found 4 of 4, strategies tried 1536, bill 1.55M
+     1 x for a,b: M[PROBLEM(a,b),b]<-a; for y: C[y]<-y; for x: y<-C[M[t,x]]   for f(g(y,x))
+     1 x for a,b: M[PROBLEM(b,a),b]<-a; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(y,f(x))
+     1 x for a,b: M[a,PROBLEM(a,b)]<-b; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(f(x),y)
+     1 x for a,b: M[b,PROBLEM(b,a)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(f(y),x)
+problem as a word 1, memory M 1, formula of 5 words: found 4 of 4, strategies tried 1364, bill 1.31M
+     1 x for a,b: M[PROBLEM(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(x,g(y,y))
+     1 x for a,b: M[PROBLEM(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(y,g(x,y))
+     1 x for a,b: M[PROBLEM(b,a),b]<-a; for y: C[y]<-y; for x: y<-C[M[t,x]]   for g(g(y,x),y)
+     1 x for a,b: M[b,PROBLEM(b,a)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]   for g(g(y,x),y)
+WORLD run 0 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 0 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 0 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 0 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+TRANSFER run 0 tried 1472 bill 1.39M kind 0 words 3 solved 20 of 20 cost 738 all pairs 11947
+WORLD run 0 kind 0 words 5 y_determined 1 solved 5 of 5  f(g(x,f(y)))
+WORLD run 0 kind 0 words 5 y_determined 1 solved 5 of 5  f(g(f(y),x))
+WORLD run 0 kind 0 words 5 y_determined 1 solved 5 of 5  g(x,f(f(y)))
+WORLD run 0 kind 0 words 5 y_determined 1 solved 5 of 5  g(x,g(y,x))
+TRANSFER run 0 tried 1472 bill 1.39M kind 0 words 5 solved 20 of 20 cost 1120 all pairs 44558
+WORLD run 0 kind 0 words 7 y_determined 0 solved 0 of 5  f(g(g(f(y),y),x))
+WORLD run 0 kind 0 words 7 y_determined 1 solved 5 of 5  g(g(g(x,y),x),y)
+WORLD run 0 kind 0 words 7 y_determined 1 solved 5 of 5  f(g(f(f(y)),f(x)))
+WORLD run 0 kind 0 words 7 y_determined 0 solved 0 of 5  g(g(y,f(f(y))),x)
+TRANSFER run 0 tried 1472 bill 1.39M kind 0 words 7 solved 10 of 20 cost 1487 all pairs 83540
+WORLD run 0 kind 1 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 0 kind 1 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 0 kind 1 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 0 kind 1 words 3 y_determined 1 solved 5 of 5  g(x,y)
+TRANSFER run 0 tried 1472 bill 1.39M kind 1 words 3 solved 20 of 20 cost 847 all pairs 22869
+WORLD run 0 kind 1 words 5 y_determined 0 solved 0 of 5  g(y,g(y,x))
+WORLD run 0 kind 1 words 5 y_determined 0 solved 1 of 5  g(y,g(x,y))
+WORLD run 0 kind 1 words 5 y_determined 1 solved 5 of 5  g(f(f(x)),y)
+WORLD run 0 kind 1 words 5 y_determined 1 solved 5 of 5  f(g(x,f(y)))
+TRANSFER run 0 tried 1472 bill 1.39M kind 1 words 5 solved 11 of 20 cost 1195 all pairs 53382
+WORLD run 0 kind 1 words 7 y_determined 1 solved 5 of 5  g(f(y),f(g(x,x)))
+WORLD run 0 kind 1 words 7 y_determined 1 solved 5 of 5  g(g(x,f(x)),f(y))
+WORLD run 0 kind 1 words 7 y_determined 1 solved 5 of 5  f(g(g(x,f(x)),y))
+WORLD run 0 kind 1 words 7 y_determined 1 solved 5 of 5  g(f(y),f(g(x,x)))
+TRANSFER run 0 tried 1472 bill 1.39M kind 1 words 7 solved 20 of 20 cost 1423 all pairs 89852
+WORLD run 0 kind 2 words 3 y_determined 0 solved 1 of 5  g(y,x)
+WORLD run 0 kind 2 words 3 y_determined 0 solved 1 of 5  g(x,y)
+WORLD run 0 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 0 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+TRANSFER run 0 tried 1472 bill 1.39M kind 2 words 3 solved 2 of 20 cost 998 all pairs 20021
+WORLD run 0 kind 2 words 5 y_determined 0 solved 1 of 5  g(y,g(x,x))
+WORLD run 0 kind 2 words 5 y_determined 0 solved 0 of 5  g(y,g(x,x))
+WORLD run 0 kind 2 words 5 y_determined 0 solved 1 of 5  g(x,f(f(y)))
+WORLD run 0 kind 2 words 5 y_determined 0 solved 0 of 5  g(g(y,x),x)
+TRANSFER run 0 tried 1472 bill 1.39M kind 2 words 5 solved 2 of 20 cost 1254 all pairs 40069
+WORLD run 0 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(y,g(y,y)),x)
+WORLD run 0 kind 2 words 7 y_determined 0 solved 2 of 5  g(g(x,g(y,y)),y)
+WORLD run 0 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(f(f(y)),y),x)
+WORLD run 0 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(f(f(x)),y),y)
+TRANSFER run 0 tried 1472 bill 1.39M kind 2 words 7 solved 2 of 20 cost 1481 all pairs 72894
+WORLD run 1 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 1 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 1 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 1 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+TRANSFER run 1 tried 1374 bill 1.25M kind 0 words 3 solved 20 of 20 cost 777 all pairs 15895
+WORLD run 1 kind 0 words 5 y_determined 1 solved 0 of 5  g(x,g(x,y))
+WORLD run 1 kind 0 words 5 y_determined 1 solved 0 of 5  f(g(f(y),x))
+WORLD run 1 kind 0 words 5 y_determined 1 solved 0 of 5  g(g(y,y),x)
+WORLD run 1 kind 0 words 5 y_determined 1 solved 0 of 5  f(g(f(x),y))
+TRANSFER run 1 tried 1374 bill 1.25M kind 0 words 5 solved 0 of 20 cost 1307 all pairs 61722
+WORLD run 1 kind 0 words 7 y_determined 1 solved 0 of 5  g(g(x,g(x,y)),x)
+WORLD run 1 kind 0 words 7 y_determined 0 solved 0 of 5  f(g(g(x,f(y)),y))
+WORLD run 1 kind 0 words 7 y_determined 0 solved 0 of 5  f(g(x,g(f(y),y)))
+WORLD run 1 kind 0 words 7 y_determined 1 solved 0 of 5  f(f(g(x,f(f(y)))))
+TRANSFER run 1 tried 1374 bill 1.25M kind 0 words 7 solved 0 of 20 cost 1597 all pairs 90807
+WORLD run 1 kind 1 words 3 y_determined 1 solved 0 of 5  g(x,y)
+WORLD run 1 kind 1 words 3 y_determined 1 solved 0 of 5  g(x,y)
+WORLD run 1 kind 1 words 3 y_determined 1 solved 0 of 5  g(y,x)
+WORLD run 1 kind 1 words 3 y_determined 1 solved 0 of 5  g(y,x)
+TRANSFER run 1 tried 1374 bill 1.25M kind 1 words 3 solved 0 of 20 cost 1018 all pairs 20887
+WORLD run 1 kind 1 words 5 y_determined 1 solved 0 of 5  g(y,f(f(x)))
+WORLD run 1 kind 1 words 5 y_determined 1 solved 0 of 5  f(g(y,f(x)))
+WORLD run 1 kind 1 words 5 y_determined 1 solved 0 of 5  g(f(f(x)),y)
+WORLD run 1 kind 1 words 5 y_determined 1 solved 0 of 5  g(y,f(f(x)))
+TRANSFER run 1 tried 1374 bill 1.25M kind 1 words 5 solved 0 of 20 cost 1404 all pairs 71105
+WORLD run 1 kind 1 words 7 y_determined 1 solved 0 of 5  f(g(y,g(x,f(x))))
+WORLD run 1 kind 1 words 7 y_determined 1 solved 0 of 5  g(g(x,y),f(f(x)))
+WORLD run 1 kind 1 words 7 y_determined 0 solved 0 of 5  g(f(y),g(x,f(y)))
+WORLD run 1 kind 1 words 7 y_determined 0 solved 0 of 5  g(y,f(g(f(y),x)))
+TRANSFER run 1 tried 1374 bill 1.25M kind 1 words 7 solved 0 of 20 cost 1596 all pairs 72289
+WORLD run 1 kind 2 words 3 y_determined 0 solved 0 of 5  g(y,x)
+WORLD run 1 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 1 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 1 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+TRANSFER run 1 tried 1374 bill 1.25M kind 2 words 3 solved 0 of 20 cost 1017 all pairs 23081
+WORLD run 1 kind 2 words 5 y_determined 0 solved 0 of 5  f(f(g(x,y)))
+WORLD run 1 kind 2 words 5 y_determined 0 solved 0 of 5  f(g(y,f(x)))
+WORLD run 1 kind 2 words 5 y_determined 0 solved 0 of 5  g(f(y),f(x))
+WORLD run 1 kind 2 words 5 y_determined 0 solved 0 of 5  f(g(f(x),y))
+TRANSFER run 1 tried 1374 bill 1.25M kind 2 words 5 solved 0 of 20 cost 1402 all pairs 57037
+WORLD run 1 kind 2 words 7 y_determined 0 solved 0 of 5  f(f(f(g(y,f(x)))))
+WORLD run 1 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(x,f(x)),f(y))
+WORLD run 1 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(f(f(y)),y),x)
+WORLD run 1 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(x,f(f(x))),y)
+TRANSFER run 1 tried 1374 bill 1.25M kind 2 words 7 solved 0 of 20 cost 1642 all pairs 90963
+WORLD run 2 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+TRANSFER run 2 tried 1180 bill 1.01M kind 0 words 3 solved 20 of 20 cost 774 all pairs 15627
+WORLD run 2 kind 0 words 5 y_determined 1 solved 5 of 5  f(f(g(x,y)))
+WORLD run 2 kind 0 words 5 y_determined 1 solved 5 of 5  f(g(x,f(y)))
+WORLD run 2 kind 0 words 5 y_determined 1 solved 5 of 5  g(g(x,y),y)
+WORLD run 2 kind 0 words 5 y_determined 1 solved 5 of 5  f(g(y,f(x)))
+TRANSFER run 2 tried 1180 bill 1.01M kind 0 words 5 solved 20 of 20 cost 1129 all pairs 48483
+WORLD run 2 kind 0 words 7 y_determined 0 solved 1 of 5  f(g(x,g(f(y),y)))
+WORLD run 2 kind 0 words 7 y_determined 1 solved 5 of 5  g(f(g(x,x)),f(y))
+WORLD run 2 kind 0 words 7 y_determined 0 solved 4 of 5  f(g(f(y),g(y,x)))
+WORLD run 2 kind 0 words 7 y_determined 0 solved 2 of 5  g(f(f(g(y,x))),y)
+TRANSFER run 2 tried 1180 bill 1.01M kind 0 words 7 solved 12 of 20 cost 1448 all pairs 71218
+WORLD run 2 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 2 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+TRANSFER run 2 tried 1180 bill 1.01M kind 1 words 3 solved 20 of 20 cost 800 all pairs 18132
+WORLD run 2 kind 1 words 5 y_determined 1 solved 5 of 5  g(x,g(x,y))
+WORLD run 2 kind 1 words 5 y_determined 1 solved 5 of 5  g(g(x,y),x)
+WORLD run 2 kind 1 words 5 y_determined 0 solved 1 of 5  g(x,g(y,y))
+WORLD run 2 kind 1 words 5 y_determined 1 solved 5 of 5  g(f(f(y)),x)
+TRANSFER run 2 tried 1180 bill 1.01M kind 1 words 5 solved 16 of 20 cost 1120 all pairs 53190
+WORLD run 2 kind 1 words 7 y_determined 1 solved 5 of 5  g(x,f(g(y,f(x))))
+WORLD run 2 kind 1 words 7 y_determined 0 solved 1 of 5  g(g(y,f(f(y))),x)
+WORLD run 2 kind 1 words 7 y_determined 0 solved 0 of 5  g(f(g(f(x),y)),y)
+WORLD run 2 kind 1 words 7 y_determined 0 solved 0 of 5  g(f(g(f(y),x)),y)
+TRANSFER run 2 tried 1180 bill 1.01M kind 1 words 7 solved 6 of 20 cost 1559 all pairs 89536
+WORLD run 2 kind 2 words 3 y_determined 0 solved 2 of 5  g(y,x)
+WORLD run 2 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 2 kind 2 words 3 y_determined 0 solved 1 of 5  g(x,y)
+WORLD run 2 kind 2 words 3 y_determined 0 solved 0 of 5  g(y,x)
+TRANSFER run 2 tried 1180 bill 1.01M kind 2 words 3 solved 3 of 20 cost 986 all pairs 19282
+WORLD run 2 kind 2 words 5 y_determined 0 solved 0 of 5  g(g(x,x),y)
+WORLD run 2 kind 2 words 5 y_determined 0 solved 0 of 5  g(g(x,y),y)
+WORLD run 2 kind 2 words 5 y_determined 0 solved 1 of 5  g(f(f(x)),y)
+WORLD run 2 kind 2 words 5 y_determined 0 solved 1 of 5  f(g(y,f(x)))
+TRANSFER run 2 tried 1180 bill 1.01M kind 2 words 5 solved 2 of 20 cost 1274 all pairs 45764
+WORLD run 2 kind 2 words 7 y_determined 0 solved 1 of 5  g(f(g(f(y),y)),x)
+WORLD run 2 kind 2 words 7 y_determined 0 solved 1 of 5  f(g(f(f(f(y))),x))
+WORLD run 2 kind 2 words 7 y_determined 0 solved 0 of 5  g(x,g(y,g(y,x)))
+WORLD run 2 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(f(y),x),f(y))
+TRANSFER run 2 tried 1180 bill 1.01M kind 2 words 7 solved 2 of 20 cost 1585 all pairs 96330
+WORLD run 3 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 3 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 3 kind 0 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 3 kind 0 words 3 y_determined 1 solved 5 of 5  g(y,x)
+TRANSFER run 3 tried 951 bill 0.72M kind 0 words 3 solved 20 of 20 cost 766 all pairs 14776
+WORLD run 3 kind 0 words 5 y_determined 1 solved 5 of 5  g(x,f(f(y)))
+WORLD run 3 kind 0 words 5 y_determined 1 solved 5 of 5  g(x,g(y,y))
+WORLD run 3 kind 0 words 5 y_determined 1 solved 5 of 5  g(x,g(x,y))
+WORLD run 3 kind 0 words 5 y_determined 1 solved 5 of 5  g(g(x,x),y)
+TRANSFER run 3 tried 951 bill 0.72M kind 0 words 5 solved 20 of 20 cost 1042 all pairs 40472
+WORLD run 3 kind 0 words 7 y_determined 0 solved 2 of 5  g(f(y),g(f(x),y))
+WORLD run 3 kind 0 words 7 y_determined 0 solved 4 of 5  f(g(f(g(y,x)),y))
+WORLD run 3 kind 0 words 7 y_determined 1 solved 5 of 5  g(f(f(x)),g(y,y))
+WORLD run 3 kind 0 words 7 y_determined 1 solved 5 of 5  g(x,f(f(f(f(y)))))
+TRANSFER run 3 tried 951 bill 0.72M kind 0 words 7 solved 16 of 20 cost 1501 all pairs 89622
+WORLD run 3 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 3 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+WORLD run 3 kind 1 words 3 y_determined 1 solved 5 of 5  g(x,y)
+WORLD run 3 kind 1 words 3 y_determined 1 solved 5 of 5  g(y,x)
+TRANSFER run 3 tried 951 bill 0.72M kind 1 words 3 solved 20 of 20 cost 795 all pairs 17596
+WORLD run 3 kind 1 words 5 y_determined 1 solved 5 of 5  g(f(y),f(x))
+WORLD run 3 kind 1 words 5 y_determined 1 solved 5 of 5  g(f(y),f(x))
+WORLD run 3 kind 1 words 5 y_determined 0 solved 0 of 5  g(x,g(y,y))
+WORLD run 3 kind 1 words 5 y_determined 1 solved 5 of 5  f(g(y,f(x)))
+TRANSFER run 3 tried 951 bill 0.72M kind 1 words 5 solved 15 of 20 cost 1218 all pairs 57434
+WORLD run 3 kind 1 words 7 y_determined 0 solved 0 of 5  g(g(f(f(y)),y),x)
+WORLD run 3 kind 1 words 7 y_determined 0 solved 2 of 5  g(f(g(f(y),y)),x)
+WORLD run 3 kind 1 words 7 y_determined 1 solved 5 of 5  g(f(f(f(f(y)))),x)
+WORLD run 3 kind 1 words 7 y_determined 0 solved 0 of 5  f(g(y,g(f(y),x)))
+TRANSFER run 3 tried 951 bill 0.72M kind 1 words 7 solved 7 of 20 cost 1586 all pairs 105521
+WORLD run 3 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 3 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 3 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+WORLD run 3 kind 2 words 3 y_determined 0 solved 0 of 5  g(x,y)
+TRANSFER run 3 tried 951 bill 0.72M kind 2 words 3 solved 0 of 20 cost 1017 all pairs 21010
+WORLD run 3 kind 2 words 5 y_determined 0 solved 0 of 5  g(g(y,y),x)
+WORLD run 3 kind 2 words 5 y_determined 0 solved 2 of 5  f(g(f(x),y))
+WORLD run 3 kind 2 words 5 y_determined 0 solved 2 of 5  g(g(x,y),y)
+WORLD run 3 kind 2 words 5 y_determined 0 solved 2 of 5  f(g(f(x),y))
+TRANSFER run 3 tried 951 bill 0.72M kind 2 words 5 solved 6 of 20 cost 1241 all pairs 46383
+WORLD run 3 kind 2 words 7 y_determined 0 solved 0 of 5  g(f(f(g(x,y))),x)
+WORLD run 3 kind 2 words 7 y_determined 0 solved 1 of 5  g(g(y,y),g(y,x))
+WORLD run 3 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(x,y),g(x,y))
+WORLD run 3 kind 2 words 7 y_determined 0 solved 0 of 5  g(g(f(f(x)),y),x)
+TRANSFER run 3 tried 951 bill 0.72M kind 2 words 7 solved 1 of 20 cost 1496 all pairs 64474
+1 x for a,b: M[PROBLEM(a,b),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]
+1 x for a,b: M[PROBLEM(b,a),a]<-b; for y: C[y]<-y; for x: y<-C[M[t,x]]
+2 x for a,b: M[b,PROBLEM(b,a)]<-a; for y: C[y]<-y; for x: y<-C[M[x,t]]
