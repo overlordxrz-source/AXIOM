@@ -1,7 +1,7 @@
-# Review of EXTEND2 (24 December 2026): FIRST VERSION, attack runs still open
-*Independent reviewer. Scripts and outputs in the reviewer's scratch folder.*
-- All registered numbers in READING.md recomputed with my own script: they agree.
-- The fourth cell of the split is missing: without a cache and against the richer order, price is 0.30 of 0.61 (49%), order 51%.
-- Without a cache and against the learned order the price share is 0.251, just over the registered quarter.
-- The control without a hidden helper is at 80 of 80 for every arm and cannot show anything.
-- At 100,000 calculations the helper has no shown lead over any of the three rivals, not only over the richer order.
+# Review of EXTEND2 (24 December 2026): WORKING VERSION, attack runs still open
+*Second independent reviewer, continuing one who was cut off. Scripts and outputs: `/private/tmp/claude-501/s/578582102183/scratchpad/review_extend2/`.*
+- Recomputed: every registered number in READING.md agrees; the 300,000 run reproduces byte for byte.
+- Registered rules 1 to 4 are answered correctly as registered. "Mainly order" depends on the cache: without one the price part is 0.30 of 1.195 = 25.1%, just over the quarter; against the richer order 49%.
+- The 1,000,000 run has 100 fields, not the registered "same fields" (200); READING does not say so.
+- Without a hidden helper every arm is at 80 of 80: that control cannot show anything.
+- READING leaves out that in practice at 30,000 calculations the helper was far below plain search.

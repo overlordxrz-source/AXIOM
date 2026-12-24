@@ -7,6 +7,8 @@
 > 3. **New, proved by ChatGPT, checked by us and by a fresh reviewer:** without stored rules every learner needs at least 2,470.625 questions on average, and with the 64 rules 1,787.583 are enough. Averages, domains one at a time.
 > 4. A fresh start can be played better: 14,616 instead of 17,424.
 
+> 5. **Later the same day, after Astra's second reading** (wording only, no total changes): a solved domain shows its key *unless the object is all zeros* (section 1); the tables in section 8 give the cost of **approximate policies**, which overlook that case; the stored numbers add 3.86 bits if the 64 kinds are all different and **3.928 bits on average if they are drawn with replacement**, as they are here (recomputed: log₂930 − 6 + E[log₂(1 + Bin(63, 1/930))]); "about 260 calculations" counts chosen candidate operations only.
+
 > **What changed since version 1.** The total stands. Five statements around it were wrong:
 > 1. ~~"More than half of the saving is the form of the rule."~~ It depends on the rival. The form is worth 1,200 to 1,340 questions against the system that forms its own rules from up to 5 words, but only 845 against the one with up to 7 words (3,783). The stored numbers are worth about 1,090 in both cases. *Roughly half each.*
 > 2. ~~"The stored numbers add 2.86 bits."~~ It is **3.86 bits**: the form-only system had been told which name belongs to which half, the list had not.
@@ -20,7 +22,7 @@
 - **Old rules:** s stored pairs of lines, rule j sends (x₀, x₁) to (a₀x₀+b₀, a₁x₁+b₁) mod p, a₀, a₁ ≠ 0, drawn uniformly.
 - **A link** = (old rule j; which name is x₀, 2 ways; a re-coding x = c·u + t with c ≠ 0, *the same (c, t) for both halves*). There are L = s · 2 · 930 links. For s = 64: L = 119,040. The true key is given by one link, drawn uniformly from the list. **Assumptions that carry the result: the right link is on the list, and both halves share one re-coding.**
 - **Beliefs:** half on "no link, every key equally likely in every domain", half spread evenly over the L links. After a solved domain the key is known; links that predicted another key are dropped.
-- **Policy:** ask the key with most remaining weight at its next position. A "no" halves that key's weight. A solved domain always reveals the key, so no question is worth asking for the sake of later domains. *Assumption: the domains come one at a time.* If all 12 are visible at once, starting with a domain that shows two equal names is better (reviewer: 130 ± 42 questions in the third of lives that have one).
+- **Policy:** ask the key with most remaining weight at its next position. A "no" halves that key's weight. ~~A solved domain always reveals the key~~ *A solved domain reveals the key unless its object is all zeros (1 in 4,096; overlooked in the count)*, so no question is worth asking for the sake of later domains. *Assumption: the domains come one at a time.* If all 12 are visible at once, starting with a domain that shows two equal names is better (reviewer: 130 ± 42 questions in the third of lives that have one).
 
 ## 2. Cost of one domain
 Let R be the place of the first 1 in the object (0, 1, …): P(R = r) = 2^-(r+1); the last place takes the rest, including the all-zero object. Truncated at 12 places E[R] = 1 − 2^-11.
@@ -53,11 +55,12 @@ Each wrong survivor predicts the right key again with chance about 1/961, so abo
 
 **Normal form.** Re-code so that the first half becomes x itself: x = a₀(cu₀+t) + b₀. The rule (a₀,b₀,a₁,b₁) then reads (x, y) → (x, ρy + δ) with ρ = a₁/a₀ and δ = b₁ − ρb₀, whatever c and t are. So **a stored rule says exactly one thing: which of the 30 · 31 = 930 kinds (ρ, δ) it is.** The re-coding absorbs the rest. Pairs of lines (930²) correspond one to one to (kind, re-coding), 930 × 930. A single half is always free; what an old rule adds is only how the *two halves* go together.
 
-*In bits, like for like (matching not told in either case):* pairs of lines with matching 2·930² (20.72 bits), links 119,040 (16.86 bits). The numbers add **3.86 bits**, earned entirely in the second domain (1,361 → about 277).
+*In bits, like for like (matching not told in either case):* pairs of lines with matching 2·930² (20.72 bits), links 119,040 (16.86 bits). The numbers add **3.86 bits** *(64 different kinds; 3.928 on average for draws with replacement)*, earned entirely in the second domain (1,361 → about 277).
 
 *When the store grows.* All 930 kinds on the list = form-only, and the program gives 2,938 (told the matching) and 2,939 (not told). 465 *random* rules contain on average 930(1 − e^(−½)) ≈ 39% of the kinds, so they still exclude a lot: 2,350 ± 40 without weight on "no link", 2,525 ± 35 with half the weight. **So stored rules help only as long as they are few among the 930 kinds.**
 
 ## 8. Exact computation
+*All rows are costs of approximate policies: they treat an all-zero object as if its last place answered "yes".*
 Averages over the object and over ties are exact, over names and rules sampled (240 lives; 95% about ±35 to ±50):
 |old rules s|links|total|domain 1|domain 2|domain 3|links left after domain 1|formula, section 4|
 |---|---|---|---|---|---|---|---|

@@ -1,4 +1,4 @@
-"""Before the Ding II, pilot 2: every loop has equal weight in phase 1 (in pilot 1 rare loops had next to none); phase 1 runs until every loop is right on 99% (or PHASE1_UPDATES). A hidden rule f moves 59 opaque symbols round one cycle. Question: where is x after k moves?
+"""Before the Ding II, pilot 2: in phase 1 every loop j names f^j (step), f^SIG[j] (scram) or f^(7j) (power) for all 59 symbols, without being told k: same number of facts, same loops, same weight; phase 1 runs until every loop is right on 99% (or PHASE1_UPDATES). A hidden rule f moves 59 opaque symbols round one cycle. Question: where is x after k moves?
 Phase 1 (k<=8): 'step' shows every symbol on the way, one per loop; 'twin' gets the same 472 answers, unchained, in two loops, same number of updates and loops charged; 'none' skips it.
 'scram' gets the same answers in the same eight loops, but in a fixed scrambled order, so that no single step repeated gives them; 'power' steps with f^7 instead of f (same circle, wrong step).
 Phase 2: direct answers for some pairs with k>8, two loops only. Score: unseen pairs with k>8.
@@ -19,21 +19,21 @@ class Net(nn.Module):
 SIG=list(range(1,9)) if arm!='scram' else [4,7,1,8,3,6,2,5]; MULT=7 if arm=='power' else 1
 net=Net(); opt=torch.optim.AdamW(net.parameters(),lr=1e-3,weight_decay=wd,betas=(.9,.98)); ce=nn.CrossEntropyLoss()
 X,K=torch.meshgrid(torch.arange(P),torch.arange(1,P),indexing='ij'); X=X.flatten(); K=K.flatten(); lo=K<=8
-xs,ks=X[lo],K[lo]; hi=torch.where(~lo)[0]; hi=hi[torch.randperm(len(hi),generator=g)]; tr,te=hi[:direct],hi[direct:]
+xs,ks=X[lo],K[lo]; x1=torch.arange(P); k0=torch.zeros(P,dtype=torch.long); wd1=float(sys.argv[7]) if len(sys.argv)>7 else wd; hi=torch.where(~lo)[0]; hi=hi[torch.randperm(len(hi),generator=g)]; tr,te=hi[:direct],hi[direct:]
 t0=time.time()
+for z in opt.param_groups: z['weight_decay']=wd1
 if arm!='none':
     for i in range(u1):
         opt.zero_grad()
         if arm in('step','scram','power'):
-            o=net(xs,ks,8); loss=0; m=0
-            for j in range(8): q=SIG[j]; w=ks>=q; loss=loss+ce(o[j][w],ans(xs[w],torch.full_like(xs[w],q*MULT%P))); m+=1
-            loss=loss/m
-            if i%250==0:
-                acc=[(o[j].argmax(-1)[ks>=SIG[j]]==ans(xs[ks>=SIG[j]],torch.full_like(xs[ks>=SIG[j]],SIG[j]*MULT%P))).float().mean().item() for j in range(8)]
+            o=net(x1,k0,8); y=[ans(x1,torch.full_like(x1,SIG[j]*MULT%P)) for j in range(8)]; loss=sum(ce(o[j],y[j]) for j in range(8))/8
+            if i%100==0:
+                acc=[(o[j].argmax(-1)==y[j]).float().mean().item() for j in range(8)]
                 if min(acc)>=.99: break
         else: loss=ce(net(xs,ks,2)[-1],ans(xs,ks))
         loss.backward(); opt.step()
     with torch.no_grad(): p1=(net(xs,ks,2)[-1].argmax(-1)==ans(xs,ks)).float().mean().item(); print(f'phase1 {arm} seed {seed} updates {i} worst loop {min(acc) if arm in ("step","scram","power") else -1:.3f} loss {loss.item():.4f} two-loop accuracy on k<=8 {p1:.3f} time {time.time()-t0:.1f}s')
+for z in opt.param_groups: z['weight_decay']=wd
 xa=torch.cat([xs,X[tr]]); ka=torch.cat([ks,K[tr]]); hit=None
 for i in range(u2+1):
     if i%250==0:
