@@ -1,0 +1,19 @@
+block 3: solved 12 of 12
+   5pt step .001 learned 0 of 12, updates []
+   5pt step .003 learned 0 of 12, updates []
+   6pt step .001 learned 10 of 12, updates [410, 420, 450, 480, 490, 510, 580, 690, 900, 2510]
+   6pt step .003 learned 2 of 12, updates [1300, 2170]
+block 4: solved 7 of 12
+   5pt step .001 learned 7 of 7, updates [40, 50, 70, 70, 70, 90, 640]
+   5pt step .003 learned 7 of 7, updates [20, 30, 40, 60, 70, 70, 640]
+   6pt step .001 learned 3 of 7, updates [1120, 1210, 1410]
+   6pt step .003 learned 0 of 7, updates []
+block 5: solved 3 of 12
+   5pt step .001 learned 1 of 3, updates [1710]
+   5pt step .003 learned 0 of 3, updates []
+   6pt step .001 learned 3 of 3, updates [10, 980, 1440]
+   6pt step .003 learned 3 of 3, updates [10, 960, 1210]
+B1a 5pt: block 4 faster than block 3 (medians 70 and 3001, 3001 = never), p = 0.0000 -> YES
+B1b undecided (fewer than 4 solved)
+B2 undecided (fewer than 4 solved)
+No starting block is best for both new questions: not shown

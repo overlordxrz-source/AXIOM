@@ -12,7 +12,7 @@ def load(fs):
     R={}
     for f in fs:
         for l in open(f):
-            m=re.match(r'block (\d) seed (\d+) \| right (\S+) ',l); k=(m[1],int(m[2])); assert k not in R; R[k]=dict(right=float(m[3]),**{(t,s):(None if n=='None' else int(n)) for t,s,n in re.findall(r'(\dpt) step (\S+) after (\S+)',l)})
+            m=re.match(r'block (\d) seed (\d+) \| right (\S+) ',l); k=(m[1],int(m[2])); assert k not in R; R[k]=dict([('right',float(m[3]))]); R[k].update({(t,s):(None if n=='None' else int(n)) for t,s,n in re.findall(r'(\dpt) step (\S+) after (\S+)',l)})
     return R
 def read(R):
     assert len(R)==3*len(S),len(R); out=[]; ok={b:[R[b,s] for s in S if R[b,s]['right']>=.95] for b in '345'}
