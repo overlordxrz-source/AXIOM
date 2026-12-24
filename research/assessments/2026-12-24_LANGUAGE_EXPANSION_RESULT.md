@@ -34,7 +34,7 @@ Functions of one variable u in 0..30, calculation modulo 31. Words: u, the 31 nu
 **Search from both ends:** list expressions forwards with 80% of the total. For a function not in the list ask 12 places, then work backwards from these answers: undo φ, or subtract a listed function; each step costs one calculation, at most 10,000 per function. If a listed function appears, the expression is complete and is proposed. On noise it solved nothing. It wins at every hidden length tried (none, 5, 7, 9, 11, 13).
 **What remains for the helper:** on top of that search +0.47 [0.34, 0.60] at 11 words, failures 1.03 to 0.56 of 20; +0.58 at 9, +0.23 at 13, nothing where no helper exists. Close to the ceiling of 20, below or at the limit of 0.5.
 
-**What was learned, if not a reordering?** Mostly the hidden helper itself. In the 57 of 200 fields where it was among the system's own candidates, the lead over plain search is +1.79; in the other 143 it is +0.27 ± 0.26. Learned order alone does not help (16.00 against 16.62).
+**What was learned, if not a reordering?** ~~Mostly the hidden helper itself.~~ *(Withdrawn: this is a difference between two groups of fields, not a cause; EXTEND2 later showed the gain is mainly an order.)* In the 57 of 200 fields where it was among the system's own candidates, the lead over plain search is +1.79; in the other 143 it is +0.27 ± 0.26. Learned order alone does not help (16.00 against 16.62).
 
 **Recognition, 60 fields each:** common structure found in 60, 60, 54, 32 and 0 fields with 0, 3, 5, 7 and 10 of 10 tables noise. Limits fixed beforehand: 80% at 5 (met, 90%), 60% at 7 (**missed**, 53%).
 
