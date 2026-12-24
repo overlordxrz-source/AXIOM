@@ -15,6 +15,8 @@ Their idea: test the informative candidate b while in doubt; if world 1 has beco
 - **"For ever" hangs on the impossible answer** (they say so). **New, numeric:** if c is not impossible in world 1 but merely rare, 1 in 100, the best possible loss keeps growing, slowly: 1.61, 1.77, 1.97 after 1,000, 4,000, 16,000 problems. With 1 in 1,000: 1.30, 1.45, 1.55.
 - **For AXIOM:** it strengthens "choosing what to see closes the gap": asking well costs about one solution in all, asking badly one in ten for ever. It is about asking, not about inventing descriptions.
 
+**Extended the same day.** ChatGPT, through the owner: from 240 problems on, its strategy is within about 2.165 · 10⁻⁷ of the best. **Confirmed:** at most 2.1645 · 10⁻⁷ ([code](../../experiments/followup/horizon.py), [output](../../results/FOLLOWUP/horizon.txt)). The strategy's loss is exact, the best possible is floating point. It holds for every later horizon because the best possible loss never falls as problems are added. Closed; no more digits needed.
+
 ## 2. The four-letter example and the word test
 - **Confirmed:** abab takes three joins as a tree, two with a named part. All 254 two-letter strings up to length 7 agree with a second method. For aaabaab: 4 joins against 5 for both simple greedy orders; 4 of 14,400 programs, none with one changed word, one with two.
 - **Word test:** their dictionary is not on this Mac. On another list that is, 206,176 words of 4 to 16 letters: 25,425 become shorter by sharing, and the better of two greedy orders is best on **all 25,425.** Same verdict: **rejected.**
