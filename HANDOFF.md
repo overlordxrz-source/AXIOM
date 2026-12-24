@@ -1,4 +1,4 @@
-# AXIOM handoff, live (24 December 2026, about 19:50 EET)
+# AXIOM handoff, live (24 December 2026, about 19:35 EET)
 
 ## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
 **The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
