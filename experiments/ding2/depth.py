@@ -10,23 +10,24 @@ import sys,itertools,torch
 sys.path.insert(0,'experiments/ding2')
 from wait1 import table
 from torch.nn.functional import cross_entropy as ce,embedding,linear
-torch.set_num_threads(1); N=60
+import os
+torch.set_num_threads(1); N=60; H=int(os.environ.get('STATE','64'))   # size of the inner state (64 in all registered runs); only arms once/onceff may change it
 def build(arm,L,W,K,g):
     r=lambda *s,z=1.:(torch.randn(*s,generator=g)*z).requires_grad_(); u=lambda n,k:((torch.rand(n,k,generator=g)*2-1)/k**.5).requires_grad_()
     one=arm in('mark','sum','sumpos'); E=64 if arm in('sum','sumpos') else 64*K; read=0 if arm[:4]=='once' else E; kinds=L if arm in('ff','onceff') else 1
-    emb=r((1 if one else K)*(N+1),64); lay=[[u(W,64+read),r(W,z=.05),u(64,W),r(64,z=.03)] for _ in range(kinds)]; out=u(N,64); w=[emb]+[p for l in lay for p in l]+[out]; off=torch.zeros(K,dtype=torch.long) if one else torch.arange(K)*(N+1)
-    if arm[:4]=='once': inn=u(64,E); w.append(inn)
+    emb=r((1 if one else K)*(N+1),64); lay=[[u(W,H+read),r(W,z=.05),u(H,W),r(H,z=.03)] for _ in range(kinds)]; out=u(N,H); w=[emb]+[p for l in lay for p in l]+[out]; off=torch.zeros(K,dtype=torch.long) if one else torch.arange(K)*(N+1)
+    if arm[:4]=='once': inn=u(H,E); w.append(inn)
     if arm=='mark': mk=r(K,64); w.append(mk)
     if arm=='sumpos': mk=r(K,64); s1=u(W,128); s2=u(64,W); w+=[mk,s1,s2]
     def f(q,states=False):
         e=embedding(q+off,emb)
         if arm=='mark': e=e*(1+mk)+mk
         if arm=='sumpos': e=linear(torch.relu(linear(torch.cat([e,mk.expand(len(q),K,64)],2),s1)),s2)
-        e=e.sum(1) if arm in('sum','sumpos') else e.flatten(1); h=linear(e,inn) if arm[:4]=='once' else torch.zeros(len(q),64); S=[]
+        e=e.sum(1) if arm in('sum','sumpos') else e.flatten(1); h=linear(e,inn) if arm[:4]=='once' else torch.zeros(len(q),H); S=[]
         for i in range(L):
             a,b,c,d=lay[i%kinds]; h=h+linear(torch.relu(linear(h if arm[:4]=='once' else torch.cat([h,e],1),a,b)),c,d); S.append(h)
         o=linear(h,out); return (o,S) if states else o
-    m=L*(W*(64+read)+64*W)+64*N+(64*E if arm[:4]=='once' else 0)+(K*(128*W+W*64) if arm=='sumpos' else 0)
+    m=L*(W*(H+read)+H*W)+H*N+(H*E if arm[:4]=='once' else 0)+(K*(128*W+W*64) if arm=='sumpos' else 0)
     return w,f,m
 def asker(world,T,K,g):
     def ask(n,k):
@@ -58,4 +59,4 @@ if __name__=='__main__':
         with torch.no_grad():
             for k in range(2,K+1): q,y=ask(4000,k); acc.append((f(q).argmax(1)==y).float().mean().item())
         a,b,e=order_use(f,T,K,torch.Generator().manual_seed(5))
-        print(w,'| seed',s,'| decay',d,'| step',l,'| arm',arm,'| loops',L,'| width',W,'| updates',c,'| right',' '.join('%.3f'%x for x in acc),'| same after shuffle %.3f'%a,'| wrong but right for another order %.3f (chance %.3f)'%(b,e),'| mult per question %d, training %.1fe12'%(m,m*1024*cap*3/1e12),'| last length over time',*cu,file=o,flush=True)
+        print(w if H==64 else w+' state%d'%H,'| seed',s,'| decay',d,'| step',l,'| arm',arm,'| loops',L,'| width',W,'| updates',c,'| right',' '.join('%.3f'%x for x in acc),'| same after shuffle %.3f'%a,'| wrong but right for another order %.3f (chance %.3f)'%(b,e),'| mult per question %d, training %.1fe12'%(m,m*1024*cap*3/1e12),'| last length over time',*cu,file=o,flush=True)
