@@ -1,0 +1,9 @@
+200_4 {'both ends': 10} solves all new worlds [True, True, True, True, True, True, True, True, True, True] price ['0.051', '0.052', '0.046', '0.043', '0.053', '0.061', '0.067', '0.045', '0.049', '0.050']
+30_200 {'table of all pairs': 10} solves all new worlds [True, True, True, True, True, True, True, True, True, True] price ['0.076', '0.078', '0.083', '0.079', '0.077', '0.074', '0.079', '0.076', '0.077', '0.075']
+8_1 {'all pairs': 10} solves all new worlds [None, None, None, None, None, None, None, None, None, None] price ['1', '1', '1', '1', '1', '1', '1', '1', '1', '1']
+tied winners seed 101 8; tied winners seed 102 8; tied winners seed 103 8; tied winners seed 104 8; tied winners seed 105 8; tied winners seed 106 8; tied winners seed 107 8; tied winners seed 108 8; tied winners seed 109 8; tied winners seed 110 8; 
+outer 5 n 40 not found gap/join 0 0 median join/gap 0.179 join cheaper in 40 medians gap 282601 merge 527126 join 50606
+outer 3 n 40 not found gap/join 0 0 median join/gap 0.282 join cheaper in 40 medians gap 283818 merge 527930 join 80017
+outer 0 n 40 not found gap/join 0 0 median join/gap 52.220 join cheaper in 0 medians gap 313249 merge 556947 join 16466984
+outer -1 n 40 not found gap/join 0 0 median join/gap 43.141 join cheaper in 2 medians gap 303640 merge 541390 join 13677293
+even mix: gap alone 23.46M, join alone 426.31M, both in turn at most 28.48M

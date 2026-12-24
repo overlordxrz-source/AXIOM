@@ -1,0 +1,21 @@
+N 200 targets 4 append 1 seed 109 | all pairs 233771
+size 5: 0 strategies
+size 6: 0 strategies
+size 7: 3 strategies
+size 8: 7 strategies
+size 9: 38 strategies
+size 10: 130 strategies
+size 11: 578 strategies
+size 12: 2245 strategies
+size 13: 9635 strategies
+size 14: 40090 strategies
+size 15: 174056 strategies
+  TIE 11541 for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+  TIE 11541 for function x: T1[x]<-x; for values a,b: T2[b,PROBLEM(b,a)]<-a; for function x: propose (x,T1[T2[x,t]])
+  TIE 11541 for function x: T1[x]<-x; for values a,b: T2[PROBLEM(a,b),a]<-b; for function x: propose (x,T1[T2[t,x]])
+  TIE 11541 for function x: T1[x]<-x; for values a,b: T2[PROBLEM(b,a),b]<-a; for function x: propose (x,T1[T2[t,x]])
+  TIE 11541 for values a,b: T1[a,PROBLEM(a,b)]<-b; for function x: T2[x]<-x; for function x: propose (x,T2[T1[x,t]])
+  TIE 11541 for values a,b: T1[b,PROBLEM(b,a)]<-a; for function x: T2[x]<-x; for function x: propose (x,T2[T1[x,t]])
+  TIE 11541 for values a,b: T1[PROBLEM(a,b),a]<-b; for function x: T2[x]<-x; for function x: propose (x,T2[T1[t,x]])
+  TIE 11541 for values a,b: T1[PROBLEM(b,a),b]<-a; for function x: T2[x]<-x; for function x: propose (x,T2[T1[t,x]])
+size 16: 756613 strategies
