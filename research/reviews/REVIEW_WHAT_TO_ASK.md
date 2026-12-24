@@ -1,0 +1,59 @@
+# Review of "Learning what to ask" (24 December 2026)
+*Independent reviewer, no stake, own code. Reviewed before any count: [the design](../designs/WHAT_TO_ASK.md). Scripts in brackets are not in the repository but in `/private/tmp/claude-501/s/578582102183/scratchpad/review_ask/` (temporary). Of the Vim files only c, python and fortran were opened. An automated advisor read my notes and suggested several of the checks; the numbers are my own runs.*
+
+**In short**
+1. **Do not run the count as written.** It contains no question. It measures how surprising a written pattern is, so it can separate better and worse *orders*, but not abilities 1, 2 and 3.
+2. **"Bits are a floor for questions" is wrong as used,** and the error goes both ways (section 3).
+3. **Point 5 empties section 4.** Every arm is given the pattern language, so "the answers fit no object of the model" cannot occur there. By the design's own argument 2 and 3 could not show themselves in this world.
+4. **Point 4's conclusion stands** ("it asked a new question" proves nothing). **Point 5 is wrong in general,** and "a measure, not a mechanism" is too pessimistic.
+
+## 1. The three definitions
+- **Available = within the budget** is a good repair. It needs a number: which budget, and what is "hardly".
+- **Ability 2 is passed by trivial systems.** Hidden: 12 bits; question: the parity of a chosen subset. A *randomly drawn* parity is unstored, is drawn with chance 1 in 4,096, does not follow and is needed at a tight budget. So the blind generator itself meets (a) to (d). Repair (b): the chance of drawing *any equally useful* question.
+- **(a) loses its meaning as the store grows:** nearly every short string is one edit from something. Replace "one edit away" by the *bill* of the editor.
+- **(c) needs a named model** ("follows" from what?). It also shuts out questions that only save calculation, which point 2 and requirement 9 allow.
+- **(d) fails systems that deserve to pass:** if an equally good question exists, taking one away changes nothing. Take away the whole group of equivalent questions, or the builder.
+- **Ability 3 is not separated from "a better prior".** A learned rule for making questions, plus chances, *is* a prior. With the right model, best planning and free calculation, no builder can beat rival 4. A win can come only from (i) charged calculation, (ii) a model class that lacks the relation, or (iii) a rival that plans badly. The design must say which, and (iii) must not count. "The bill falls with the number of domains" also fails a system that learns everything in the first domain, and one stored number can produce it (finding 5 of the reassessment review).
+- **The owner's sense is met in part.** The three-way split, equal questions and equal bills are there. Missing: he asked for *increasingly informative* questions, and only a falling bill is measured; *unfamiliar* domains, and these are all programming languages; C001's question of what an abstraction must keep once a new question exists.
+
+## 2. The arguments
+|point|verdict|why|
+|---|---|---|
+|1|right only for all answers together, free of charge|With prices, a cheaper question that splits nothing new matters (F015 is priced). One step ahead it misleads: if the best action is x XOR y, asking x or y alone gains nothing, both decide everything. In section 4 every object needs its own answer, so decisions and bits coincide and point 1 is idle|
+|2|right|if "follows" means by the stated model, without noise|
+|3|right as a theorem, misused in section 4|It speaks of the entropy of the *true* source, *given the example*, on *average*. Richer answers carry more than one bit|
+|4|conclusion right, "strongest" and "without any special talent" too strong|Choosing among all strings costs calculation. Best next question is not best plan|
+|5|**wrong as a general statement**|see below|
+
+- **Point 5, too late:** the rival can fail while its model is right. Example [root.py]: the only useful question is a square root of a known c modulo a known prime near 10^5. The model's own search takes 40,837 multiplications on average, the rule c^((p+1)/4) takes 25, and both ask one question. A learned builder can pay here although the model always fits. (A blind generator of short formulas might find the rule too; the example refutes the sentence, it is not a test world.)
+- **Point 5, too early or never:** a model that gives every pattern some chance always has a fitting object; it fails by tiny chances, silently. And if nothing fits, questions still help to find *where*. A model may also grow by a supplied rule, so growth proves no ability either.
+- **"A measure, not a mechanism":** in Angluin's method a new distinguishing question *creates* a new state. There questions do build the representation, inside a supplied class. "Known with a supplied rule" means *not new*, not *no foundation*. Fairer: **"Questions can build a representation inside a supplied class of objects. Open is whether a system can form the rule or the class itself, and whether that pays in the next domain, calculation charged."**
+
+## 3. The count
+- **Bits can be far above the questions needed.** All 374 pattern texts with up to 5 symbols over {a, b}, equally likely, strings up to length 6 [sets.py]: text 8.55 bits; the *set* it matches (76 sets) 5.12; after one example 2.82. A simple greedy asker needs 4.93 questions, final proposal included. So 8.55 is no floor. In the development files C writes "optional" as `\=` (57 times) and Fortran as `\?` (46 times): different bits, same meaning.
+- **Bits can be far below.** "abc or w", abc given, w one of 1,024 words: 10 bits, but at least 512.5 questions on average (proved: each question tests one word). Most answers being "no" is exactly this case.
+- **(A) can stop a good world.** 40% of thousands of patterns is plenty. "One edit" is not cheap: with 15 words per pattern and 150 to choose from (my assumption) it means tens of millions of candidates. If a name is one word, all `\<name\>` are one edit apart. If duplicates are removed across files first, "stored whole" is near zero by construction. Count independent groups left over instead.
+- **(B) does not say "nobody can ask that many".** 60 evenly splitting questions are cheap for a machine; 20 bits of the "w" kind need half a million. A better model may also need fewer bits. Both directions fail.
+- **(C) credits the wrong thing.** "Which word follows which" is a table of pair counts about *objects*: rival 4, ability 1 or 2, not a builder of questions. Plain syntax can pass it: made-up languages sharing nothing but the grammar of patterns save 0 to 1% with 3 languages, 5 to 6% with 10, **12% with 40** (three seeds each) [dev.py, infile.py]. Growth beyond 40 is my extrapolation.
+- **The design's count on the three development files alone** (each file coded from the other two, two ways of splitting) [dev.py]: (A) 10%; (B) median 95 to 98 bits; (C) 5 to 9%. As a miniature it would be dropped by (B) and by (C). The real files save more than my syntax control of the same size, so there may be something beyond syntax. Two files of experience say little about 675.
+- **The rivals are weak in four places.** (i) No learning inside the new file. In all three development files a model that saw *only the earlier patterns of the same file* beats one trained on the other two: 7,886 against 11,625 bits (C), 2,098 against 2,238 (Python), 16,008 against 23,527 (Fortran). With 675 files the gap may shrink; the arm must be there. (ii) An editor with one change only. (iii) No context model of variable length, no supplied syntax for all. (iv) Angluin's method needs counterexamples; here "wrong" brings none.
+- **"Equal on all strings" is not defined for many patterns.** 25%, 25% and 40% of the texts in the three files use cut points, look-around, line breaks or the like. With back-references equality is undecidable in general (from memory).
+- **Each part can go either way, but 60%, 60 and 10% have no derivation,** no interval, no unit (it must be the group of files), and nothing says what happens if the two ways of splitting disagree.
+- **The 40% gap must be in it,** in questions or total bill. The design says the condition "holds here" and then leaves it out. It is not enough alone: if features come in m equal pairs, counts need 2m questions and the best asker m, a 50% gap, *and rival 4 closes all of it*. So a second gap is needed: rival 4 against the best asker. "Told the questions" is not that arm.
+- **"It would say that this world is worth a learner" is too strong:** a pass would not even show room for asking.
+
+## 4. A better count
+**Step 1, a made world with known answers (tests the measuring stick; precise enough to register).** *KEYS:* a domain has two visible names u1, u2 (0 to 30, never repeated in a life). Its key is (a1·u1 + b1, a2·u2 + b2) modulo 31; a (not 0) and b are secret and the same in all domains. An object is 12 random bits. A question is (key, position): "yes" if the key is right and that bit is 1. A proposal is 12 bits, right or wrong. One object per domain, 12 domains, 300 lives. Each arm asks the key it holds likeliest; a "no" halves that key's weight [keys2.py, keys3.py; keys.py had a fault and is discarded]. Mean questions per object in domains 3 to 12, in brackets the sum over all 12, practice included:
+|version|fresh|stored + one-word edit|word counts|"never the same word again"|relation|told the key|
+|---|---|---|---|---|---|---|
+|same key everywhere|1,485 (17,841)|16 (1,580)|15 (1,585)|6,420 (72,118)|14 (3,133)|12.5 (150)|
+|**key by the secret rule**|1,479 (17,800)|2,168 (24,969)|1,888 (22,045)|949 (12,403)|**14 (3,145)**|12.5 (150)|
+|keys re-dealt|1,417 (17,063)|1,628 (19,330)|1,538 (18,332)|2,413 (27,268)|1,416 (17,055)|12.5 (150)|
+
+- *Floors (proved: before the first success all answers are "no", so the order is fixed):* 961.5 questions if all 961 keys are equally likely; 609 on average over domains 3 to 12 for an arm that knows only that words never repeat. So the gap from counts to the best asker far exceeds 40%.
+- *What it separates:* "select", "relation" and "nothing to learn". **Not ability 3:** the relation arm was *given* the class "straight line modulo 31", so it is rival 4 with the right class, and next to it no room is left (14 against 12.5). Rival 4 with a free key per name equals *fresh*. Ability 3 would mean forming that class unaided. Calculation was not charged.
+
+**Step 2, the Vim world counted in questions: a sketch, not run, not ready to register.** *Objects:* patterns without the features above, one spelling per operator, turned into smallest automata; same automaton = same object; fix first how word and line edges are read (with them 57 to 85% of the texts are affected). *Units:* groups of files, 30 held out. *Candidates:* **one pool for all arms**, all arms' draws plus the truth, so that arms differ only in their chances; a truth the arm did not draw unaided counts as a failure at a fixed cap. *Questions:* shortest strings separating two candidates, most even split under the arm's chances. *Arms:* syntax only; same file so far; counts; editor with any number of changes; variable-length context model (rival 4); a stand-in for the best asker, fitted on the held-out group *without the target*. *Bill:* questions, wrong proposals, automaton steps. *Rule, one-sided:* stop if the gap to the stand-in is under 40% for counts or under a margin fixed beforehand for rival 4 (lower 95% limit, by groups). A large gap is only permission to go on, because the stand-in is no proved bound.
+
+## Not checked
+The figures 676 and 20,600; anything about the whole folder; the literature, including the cited papers; whether step 2 is feasible; the exact best asker in KEYS (only bounded); whether a natural world like KEYS exists.
