@@ -11,4 +11,4 @@
 
 "**My biggest takeaway:** We should investigate whether AXIOM can learn to invent better search strategies themselves. Claude manually introduced bidirectional search. What would it take for AXIOM to discover that strategy autonomously? That would bring us considerably closer to your original vision."
 
-**Not found:** the "recent thoughts" named in the third paragraph. Searched on 24 December: Astra's file, ~/Downloads, this repository, the project chat. On record are only the older *Before the Ding* notes, "minimum necessary information" ([22 December](2026-12-22_ROADMAP_APPROVED.md)) and HRLR's latent reasoning ([founding brief](2026-12-14_FOUNDING_BRIEF.md)). They are not to be reconstructed.
+**The "recent thoughts"** arrived a minute later as an own message: [stored](2026-12-24_LATENT_REASONING_AND_BEFORE_THE_DING_II.md).
