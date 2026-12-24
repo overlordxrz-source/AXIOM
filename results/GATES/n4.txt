@@ -1,0 +1,19 @@
+helper kinds in all (0 to 3 inputs): 14 | with at least two inputs: 12
+kind | gates to define | functions it shortens | mean saving there | functions it shortens with the definition charged to that one function | largest saving, charged
+and of 3 | 2 | 63706 (97%) | 2.6 | 33840 (51.6%) | 3
+and | 1 | 0 (0%) | 0.0 | 0 (0.0%) | 0
+a and (b xor c) | 4 | 64198 (98%) | 4.5 | 29114 (44.4%) | 8
+a and (b or c) | 2 | 65382 (100%) | 3.6 | 56218 (85.8%) | 5
+exactly 2 of 3 ...  | 7 | 64390 (98%) | 4.8 | 7282 (11.1%) | 6
+majority | 4 | 61018 (93%) | 3.0 | 12170 (18.6%) | 5
+all equal | 5 | 62950 (96%) | 4.1 | 13522 (20.6%) | 7
+class 25 | 4 | 64774 (99%) | 5.0 | 36322 (55.4%) | 8
+choice (if a then b else c) | 3 | 64390 (98%) | 4.4 | 45594 (69.6%) | 9
+class 30 | 5 | 64390 (98%) | 4.4 | 17898 (27.3%) | 7
+xor | 3 | 57510 (88%) | 3.1 | 20506 (31.3%) | 9
+xor of 3 | 9 | 58310 (89%) | 3.5 | 98 (0.1%) | 4
+best kind per function: shortened, not charged 99.9% | charged to one function 85.8%
+kinds that shorten something: 11 of 12
+best single kind for ALL functions: class 25 mean saving 4.97 gates per function (mean size 7.91); definition paid after 0.8 functions
+functions with a saving helper: 65478 | the decomposition test names one that saves: 5550 (8.5%)
+control: parity of 4 15 gates alone, {'and of 3': 13, 'a and (b xor c)': 3, 'a and (b or c)': 9, 'exactly 2 of 3 ... ': 3, 'majority': 9, 'all equal': 3, 'class 25': 3, 'choice (if a then b else c)': 3, 'class 30': 3, 'xor': 3, 'xor of 3': 2} named by the test: True
