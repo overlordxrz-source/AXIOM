@@ -1,0 +1,14 @@
+once-left loops 3 updates 30000 501 | step 0 | right 1.000 | ab read 0.03 used 0.00 | bc read 0.02 used 0.00 | cd read 0.03 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-left loops 3 updates 30000 501 | step 1 | right 1.000 | ab read 1.00 used 1.00 | bc read 0.02 used 0.00 | cd read 0.05 used 0.00 | abc read 0.03 used 0.00 | bcd read 0.02 used 0.00
+once-left loops 3 updates 30000 501 | step 2 | right 1.000 | ab read 0.73 used 0.00 | bc read 0.02 used 0.00 | cd read 0.06 used 0.00 | abc read 0.20 used 0.22 | bcd read 0.01 used 0.00
+once-left loops 3 updates 30000 501 | step 3 | right 1.000 | ab read 0.22 used 0.00 | bc read 0.02 used 0.00 | cd read 0.08 used 0.00 | abc read 0.21 used 0.00 | bcd read 0.02 used 0.00
+once-mid loops 3 updates 30000 501 | step 0 | right 1.000 | ab read 0.03 used 0.00 | bc read 0.03 used 0.00 | cd read 0.04 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-mid loops 3 updates 30000 501 | step 1 | right 1.000 | ab read 0.02 used 0.00 | bc read 0.97 used 1.00 | cd read 0.03 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.03 used 0.00
+once-mid loops 3 updates 30000 501 | step 2 | right 1.000 | ab read 0.03 used 0.00 | bc read 0.83 used 0.00 | cd read 0.03 used 0.00 | abc read 0.03 used 0.00 | bcd read 1.00 used 1.00
+once-mid loops 3 updates 30000 501 | step 3 | right 1.000 | ab read 0.02 used 0.00 | bc read 0.25 used 0.00 | cd read 0.02 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.99 used 0.00
+once-left loops 2 updates 30000 501 | step 0 | right 1.000 | ab read 0.03 used 0.00 | bc read 0.03 used 0.00 | cd read 0.03 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-left loops 2 updates 30000 501 | step 1 | right 1.000 | ab read 0.97 used 1.00 | bc read 0.02 used 0.00 | cd read 0.83 used 1.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-left loops 2 updates 30000 501 | step 2 | right 1.000 | ab read 1.00 used 0.01 | bc read 0.02 used 0.00 | cd read 0.85 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-mid loops 2 updates 30000 501 | step 0 | right 0.999 | ab read 0.03 used 0.00 | bc read 0.03 used 0.00 | cd read 0.03 used 0.00 | abc read 0.02 used 0.00 | bcd read 0.02 used 0.00
+once-mid loops 2 updates 30000 501 | step 1 | right 0.999 | ab read 0.04 used 0.00 | bc read 0.88 used 0.09 | cd read 0.02 used 0.00 | abc read 0.04 used 0.01 | bcd read 0.03 used 0.00
+once-mid loops 2 updates 30000 501 | step 2 | right 0.999 | ab read 0.02 used 0.00 | bc read 0.31 used 0.00 | cd read 0.02 used 0.00 | abc read 0.15 used 0.00 | bcd read 0.09 used 0.00
