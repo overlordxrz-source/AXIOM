@@ -1,10 +1,26 @@
-# AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
+# AXIOM handoff, live (24 December 2026, about 16:15 EET)
 
 ## WHO IS WORKING HERE (24 December 2026, from 15:41 EET)
 **The session "Project AXIOM research initiation" (first account) has taken over this folder,** by the owner's [message](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md). A session of the other account that wakes up by itself at 18:20: please do not write here; read this file first and ask the owner. Nothing of yours was lost: CROSS1 had finished (288 runs), its raw files and the reviewer's last wording on STRAT1 are committed.
 
 
-## START HERE: 24 December 2026, later the same night
+## START HERE: 24 December 2026, afternoon
+Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. **Governing message:** [cross-account continuation](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md) (up to four subagents, at most two heavy jobs **counting the reviewers' own**, no download, no paid computing, nothing leaves the machine). Before it: [latent reasoning and Before the Ding II](research/directives/2026-12-24_LATENT_REASONING_AND_BEFORE_THE_DING_II.md).
+
+**Finished since the block below was written (all reviewed unless marked):**
+|item|state|where|
+|---|---|---|
+|EXTEND2|a self-made helper adds a little to search from both ends, 51 to 91% of it is order; harm where nothing is to be found|[reading](results/EXTEND/helper_or_order/READING.md), [review](research/reviews/REVIEW_EXTEND2.md)|
+|Tree world (ChatGPT's proposal)|bounds hold as upper limits; it tests memory, not invention|[review](research/reviews/REVIEW_ASTRA_TREE_WORLD.md)|
+|STRAT1|listing 983,396 strategies finds search from both ends in 10 of 10 seeds; the supplied language holds the parts. "Self-use pays" **withdrawn** (a peeling rival wins 160 of 160)|[reading](results/STRAT/READING.md), [review](research/reviews/REVIEW_STRAT1.md)|
+|"Smallest sufficient structure", latent reasoning|assessment and prior art; systems A, B, C can only be told apart by growth of the work plus removal of parts|[assessment](research/assessments/2026-12-24_SMALLEST_SUFFICIENT_STRUCTURE.md), [prior art](research/prior_art/LATENT_REASONING.md)|
+|**CROSS1** (24 networks, "who decides when the jump comes?")|run by the other account, scored once by this one: **undecided on both main questions** (network share .80 [.46, .97] and .70 [.47, .82], the rule needs .50 at the lower end). *Review running, see below*|[reading](results/DING2/READING.md), [packet](research/reviews/PACKET_CROSS1.md)|
+
+**In work: Before the Ding II, what is inside the CROSS1 networks (exploratory, [note](results/DING2/inside/NOTE.md)).** In plain words: (a) after practice in steps of one, one single wave (3, 4 or 5 rounds along the circle) carries the answer in 24 of 24 networks; the same starts without practice use 3 to 7 waves from anywhere. (b) The later winner is already the strongest wave of the read-out table before the first direct question in 22 of 24. (c) When a practised network fails it is nearly right: 94% of its errors are one step off on the circle or on its wave. (d) Noise of one part in a million *before* practice moves the time of the 95% mark by up to seven times (4,300 to 600), the same noise *after* practice does not. So the time seems to be made during practice, not by the starting weights; which wave wins is partly in the start.
+**Next, in this order:** 1. act on the review of CROSS1 (`research/reviews/REVIEW_CROSS1.md`; if it is only a first version, the review was cut off and must be repeated). 2. Register the next test on fresh starts: start / practice / direct phase nested, contrast start share minus practice share; does the *content* of practice choose the wave (steps of seven must give wave 8, 9 or 26; scrambled; another circle)?; is the faint trace the cause (remove it, swap it)? 3. Then the owner's test: wipe everything found, does anything general remain that speeds up a new circle, and a different kind of structure?
+**Tools:** `experiments/ding2/grow.py` (same numbers as the registered `cross.py`, more options), `ding.cpp` (independent program, checked to 1e-14 against torch by `ding_check.py`), `many.py` (many networks at once on the GPU). **The Mac ran on battery and slowed down sixfold at 16:03; check `pmset -g batt` before timing anything.**
+
+## Earlier block: 24 December 2026, night (superseded above where they differ)
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. The block below this one still holds, except where this one differs.
 
 **Newest message:** [outside review and four priorities](research/directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md). **Answered in** [the check](research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md): [reviewed](research/reviews/REVIEW_OUTSIDE_CHECK.md) by a fresh agent and corrected the same night.
