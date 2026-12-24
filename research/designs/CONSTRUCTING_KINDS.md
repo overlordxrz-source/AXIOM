@@ -1,4 +1,8 @@
 # What it takes to test capabilities 3 and 4 (23 December 2026, evening)
+> **24 December: the small machines are closed for capability 3 too.** At equal cost, descriptions drawn blindly prove as many hard machines as our supplied rule (177 against 173 of 254, [reading, section 2b](../../results/NEVER/READING_RUNGS.md)). A learner there would be compared with luck that is already good enough. Three requirements are added to section 4:
+> 8. **Blind luck must fail.** Count first, at full cost, how often a randomly drawn description of any size works. This count takes minutes and would have saved the evening's other counts.
+> 9. **A question must tell more than right or wrong, or one operation must settle many candidates at once, or computing must be charged.** Otherwise a representation cannot be told from a search order ([why](../foundations/H3/CARRIED_OVER.md), section 5b).
+> 10. **Say whether the newcomer is shown solutions** or knows only what it finds itself. The possible advantage of experience differs enormously (same note, section 2b).
 *Status: a design argument with exploratory counts behind it. [Independently reviewed](../reviews/REVIEW_NEVER_AND_KINDS.md), corrections below. Nothing registered, no learner built. Follows the [reconciliation](../assessments/2026-12-23_RECONCILIATION.md).*
 
 **Answer first. The small machines cannot test capability 4: they have only three or four *kinds* of description, and capability 4 needs many. Capability 3 is *untested* there, not refuted.** ~~They are dropped as the main test for 3.~~
