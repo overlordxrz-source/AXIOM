@@ -44,7 +44,7 @@ So the middle step is not shown to be more than detail; **the last one clearly i
 > |not selected, 5 to 7 classes, 167: × last 3|93|54|**+23.4 [12.9, 31.8]**|97|
 > |the same kind, 96: × last 4|62|39|**+24.3 [12.8, 34.7]**|26|
 >
-> **So: on machines not chosen against it, this pair beats a blind partner clearly; on the hard ones it is undecided.** ~~**But the pair is not needed: more of *one* source does at least as well**~~ (own count, [output](pairs3.txt)). **Withdrawn on 24 December after the outside review:** the single source was much larger in three of the four rows; in the one row of similar size (54 and 56 classes) the counts are 11 only by the pair, 20 only by the single source, −9.4 per 100 [−25.3, 6.4], undecided ([own join](outside_pairs.txt)):
+> **So: on machines not chosen against it, this pair beats a blind partner clearly; on the hard ones it is undecided.** ~~**But the pair is not needed: more of *one* source does at least as well**~~ (own count, [output](pairs3.txt)). **Withdrawn on 24 December after the outside review:** the single source was larger in three of the four rows (much larger in two); in the one row of similar size (54 and 56 classes) the counts are 11 only by the pair, 20 only by the single source, −9.4 per 100 [−25.3, 6.4], undecided ([own join](outside_pairs.txt)):
 > |both parts fail on|pair|exits asked at two places|at three|last 5 cells|
 > |---|---|---|---|---|
 > |hard, 228 (× last 3 / × last 4)|25 / 40|74|107|0 / 0|

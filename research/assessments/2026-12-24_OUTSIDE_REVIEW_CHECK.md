@@ -1,12 +1,12 @@
 # The outside review checked, and its map experiment put to a first test (24 December 2026)
-*Asked for by the owner ([message](../directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md)). Checks [the review](../external/2026-12-24_limit_review/AXIOM-LIMIT-review.md) with own code; its scripts were read, not used. Exploratory, small worlds, no learner registered. **[Reviewed](../reviews/REVIEW_OUTSIDE_CHECK.md) by a fresh agent the same night: 1 to 3 upheld, one table in 4a wrong, 4b too strong; corrected below, and the main points recomputed with committed code.***
+*Asked for by the owner ([message](../directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md)). Checks [the review](../external/2026-12-24_limit_review/AXIOM-LIMIT-review.md) with own code; its scripts were read, not used. Exploratory, small worlds, no learner registered. **[Reviewed](../reviews/REVIEW_OUTSIDE_CHECK.md) by a fresh agent the same night: 1 to 3 upheld, one table in 4a wrong, 4b too strong; corrected below, and the main points recomputed with committed code. A second fresh check of the corrected text found one more counting error in 4b; corrected too.***
 
 **In short**
 1. **The exact first-success formula holds.** I could not break it. With ways of unequal *size* (number of candidates), the plan that finds the first solution soonest need not be the plan that solves most.
 2. **"Zero gap on what is observed, yet a growing deficit" is right, but it is a fault of the greedy newcomer,** not of having to find things by oneself. One that first tests the informative candidate loses roughly 5 to 12 solves in 4,000 problems, the greedy one 400.
-3. **Our sentence "more of one source does at least as well as the pair, at equal size" is withdrawn.** In the only comparison of similar size it is undecided; in the other three the single source was much larger.
+3. **Our sentence "more of one source does at least as well as the pair, at equal size" is withdrawn.** In the only comparison of similar size it is undecided; in the others the single source was larger (much larger in two, about a quarter in the third).
 4. **The map experiment cannot show capability 3 as proposed.** With one question per map the new representation never pays (with many it does), and how hard the "invention" is, is decided by whoever writes the language.
-5. **A first small test of "keep the builder, wipe what it built": experience carried over a useful part and a misleading part together.** What was practised about *actions* helped about 1.4 times in all three languages. What was practised about *conditions* helped 4 times or harmed 10 times, depending on spelling and bookkeeping. With practice charged it mostly did not pay.
+5. **A first small test of "keep the builder, wipe what it built": experience carried over a useful part and a misleading part together.** What was practised about *actions* helped about 1.4 times in all three languages. What was practised about *conditions* helped 1.8 times at best, for one rule in one language, and harmed more than 10 times in the others. With practice charged nothing was gained.
 
 ## 1. First success (priority 1)
 [Code](../../experiments/ladder/outside_check.py), [output](../../results/LADDER/outside_check.txt). The solver there knows nothing of blocks or schedules: it goes through *every set of candidates* and every state of belief, in exact fractions.
@@ -66,17 +66,22 @@ The world is the same in both rows. **The difficulty of the "invention" is set b
 **Taken apart after the review** ([code](../../experiments/maps/builder_grid.py), [output](../../results/MAPS/builder_grid_read.txt); 8 new seeds, 40,000 draws per cell; finds against a fresh builder):
 |what is kept from practice|full language|"at most / at least" instead of "< / >" (same base rate)|only "="|
 |---|---|---|---|
-|every word on its own|two-exit rule **6.3** [4.0, 11.3]|**.23** [.07, .46]|**.15** [.05, .26]|
-|condition and number as one pair|**.06** [.00, .25]|0 of 40,000 × 8|.08 [.03, .14]|
-|words of the *condition* only|4.5 [3.0, 8.1]|.09 [.00, .25]|.03 [.00, .09]|
-|words of the *actions* only|1.9 [1.0, 4.2]|1.5 [.9, 3.1]|1.4 [1.1, 1.8]|
-|**words of the actions only, all sound rules**|**1.45 [1.06, 1.93]**|**1.41 [1.17, 1.72]**|**1.38 [1.23, 1.59]**|
+|*two-exit rule, both spellings:* every word on its own|**2.5** [1.9, 3.6]|**.22** [.09, .38]|**.15** [.05, .26]|
+|condition and number as one pair|**.07** [.02, .14]|.04 [.00, .12]|.08 [.02, .14]|
+|words of the *condition* only|1.8 [1.4, 2.3]|.07 [.02, .14]|.03 [.00, .09]|
+|words of the *actions* only|1.35 [.8, 2.2]|1.5 [1.0, 2.3]|1.4 [1.1, 1.8]|
+|*all sound rules:* every word on its own|1.23 [1.00, 1.46]|.24 [.14, .35]|.14 [.08, .19]|
+|condition and number as one pair|.10 [.06, .16]|.08 [.03, .14]|.07 [.04, .10]|
+|words of the *condition* only|.84 [.67, 1.03]|.10 [.03, .20]|.07 [.04, .10]|
+|**words of the *actions* only**|**1.45 [1.07, 1.92]**|**1.41 [1.17, 1.72]**|**1.38 [1.23, 1.60]**|
 
-- **What was learned about *when* to act** (condition) helps or harms depending on accidents: a dead end can be spelled "fewer than **2** exits", corridors are "exactly **2**", and the builder treats sign and number as independent. Change either and the gain becomes a loss.
-- **What was learned about *what* to do** (actions) helps by about 1.4 in every language tried. Both kinds of rule end in taking the cell out. Whether that is content or just the shared word "drop" is open.
+> **Error found by a second check (24 December, morning), corrected here.** The two-exit rule had been counted only when spelled "exactly 2 exits". On the test maps no cell has fewer than 2, so "fewer than 3" is the same rule. Practice mostly *moved finds from one spelling to the other*. Withdrawn: ~~6.3 times~~ (2.5), ~~conditions help 4.5 times~~ (1.8), ~~2.7 times cheaper with practice charged~~ (about break-even). The 5.7 of the first result has the same fault; that run was not recounted. The 27 of 400,000 in 4a also counts one spelling; with both it is about 1 in 7,400.
+
+- **What was learned about *when* to act** (condition) helps only for one rule in one language, by accident: a dead end can be spelled "fewer than **2** exits", corridors are "exactly **2**", and the builder treats sign and number as independent. Change either and it does harm. Over all sound rules it helps nowhere.
+- **What was learned about *what* to do** (actions) helps by about 1.4 in every language tried, over all sound rules. Both kinds of rule end in taking the cell out. Whether that is content or just the shared word "drop" is open.
 - **Reading.** Experience came as a bundle: one part that the two kinds of problem share, one part that belongs to the old kind and misleads. The builder kept both. So the useful question is *whether a system can tell which part of its experience to carry over.* That is close to the owner's ideas I-4 and I-5.
-- **The bill.** Practice costs 4,000 draws. Until the first two-exit find: 7,000 draws against 18,800 in the full language, so 2.7 times, not 6. For all sound rules it never pays here (6,300 to 6,700 against 3,300 at best).
-- **Limits.** One toy, three small test maps shared by all seeds (so the intervals do not cover other maps), one simple builder, one direction, words chosen by the author. The two-exit rule was singled out after the first four seeds. By the four capabilities this reorders a search over programs: at most 2. No evidence for or against the owner's idea.
+- **The bill.** Practice costs 4,000 draws. Until the first two-exit find: 6,900 draws against 7,400 in the full language, about break-even, and a loss in the other two. For all sound rules it never pays here (5,200 to 6,300 for the actions against 1,600 to 3,300 for a fresh start).
+- **Limits.** The sizes depend on how many made-up uses each word starts with (reviewer: 20 instead of 5 give 4.1 and .33 where 5 give 4.9 and .08), and the pair builder starts with other numbers than the word builder, so only directions are safe; with "=" only the two are the same builder. One toy, three small test maps shared by all seeds (so the intervals do not cover other maps), one simple builder, one direction, words chosen by the author. The two-exit rule was singled out after the first four seeds. By the four capabilities this reorders a search over programs: at most 2. No evidence for or against the owner's idea.
 - **Forecasts.** #51 (all sound rules, practised above fresh) was scored a hit on four seeds, 1.39 [1.08, 1.66]; the repeat, 1.28 [.99, 1.65], meets its own stop condition, so it is not established. #52, #53, #57 yes; **#58 no** (actions alone help the *two-exit* rule in each language: only one interval of three is clearly above 1).
 
 ### 4c. What a decisive test needs, and the cheapest next step
