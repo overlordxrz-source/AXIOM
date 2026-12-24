@@ -27,5 +27,16 @@ Systems with a **known** answer: *fresh* (random order); *leftovers* (old chains
 *One change:* every problem of the renamed condition gets its **own** renaming, so luck averages out inside a life. Everything else stays: conditions, limit .7, reader, stop rule of 5 in 100. New random draws. Two harder systems are added: *names + shape* (true answer: shape) and *double* (random order, but rules out two possibilities per step: a finder that is only twice as good). If version 2 fails too, the device is dropped.
 **Forecasts:** all nine within the rule (.75).
 
-## 3. Second step, only if the device holds: a system that finds its own way of searching
+**Result of version 2: failed, the four-way device is dropped** ([output](../../results/WIPE/device2.txt), forecast missed). Eight of nine systems were named right in 97 to 100 lives; *names + shape* only in 46 (54 times "names"). Its habits about names mislead it so much in a renamed world that little of its true knowledge of the shape shows (cost .72 of chance, limit .7). *So one limit cannot take a mixed system apart into its sources.* No version 3.
+
+## 2b. What is left: one yes/no question, resting on the proof
+*Is any of the gain a better way of searching, and not a better order?* Ask only in the **flat** world. An order-only system, whatever it has learned, needs (M + 1)/2 steps on average there. Calculated, not tuned: the chance that it falls below .7 of that in the mean of 40 independent problems is given [here](../../results/WIPE/flat_numbers.txt) (4 in 10,000 or less). In version 2 no order-only system did so in 500 lives, and all 400 lives of systems with a better way did, down to a factor of two. *This use was picked after seeing the runs; the proof was written before.*
+**Limits.** It proves "more than one possibility ruled out per step", nothing about who found that way. It needs a world in which every solution can be made equally likely, and honest counting of steps: a system that hides work inside one "step" passes falsely.
+
+## 2c. Where our own best system stands (on paper)
+Listing 983,396 strategies found the search from both ends ([STRAT1](../../results/STRAT/READING.md), part A, 1.38 billion calculations, in a language that supplied the pieces).
+- **Wipe the solved chains, keep the way of searching:** the gain survives in the flat world, by the count above. It pays back after about 10,500 problems with chains of 6 parts, 165 with 8, 3 with 10 (*calculated; assumes one calculation = one step and that the find carries over unchanged to these chains*). This is no triumph over known methods: search from both ends is in every textbook, and whoever has it from the start pays nothing.
+- **Wipe the way of searching too:** nothing is left. The listing keeps no memory, so the next search for a way costs the same again. *The owner's question, taken at this level, is answered "no" for everything we have built so far.*
+
+## 3. Second step (not started; the condition "device holds" was not met, only 2b can be used)
 Rivals to be named in the registration: the best known method without memory at the same total bill (both ends, peeling, plain look-up), stored finds plus editing, and a fresh system given the bill of the practice. **Payback:** cost of finding the better way, divided by the saving per later problem, must be reached inside one life.

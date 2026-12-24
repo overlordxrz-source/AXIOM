@@ -1,0 +1,10 @@
+possibilities 262144 | flat-world check, mean rank of a fixed order over all chains / ((M+1)/2) = 1.0
+fresh             true answer none       named right  97 of 100 {'none': 97, 'leftovers': 3} | cost against chance:  old 1.023 [0.719, 1.373] new 0.992 [0.842, 1.189] renamed 0.996 [0.863, 1.154] flat 1.002 [0.872, 1.165]
+leftovers         true answer leftovers  named right 100 of 100 {'leftovers': 100} | cost against chance:  old 0.000 [0.000, 0.000] new 0.978 [0.816, 1.179] renamed 0.994 [0.863, 1.152] flat 1.002 [0.872, 1.165]
+names             true answer names      named right 100 of 100 {'names': 100} | cost against chance:  old 0.017 [0.004, 0.043] new 0.027 [0.011, 0.043] renamed 1.007 [0.842, 1.207] flat 1.006 [0.871, 1.170]
+shape             true answer shape      named right 100 of 100 {'shape': 100} | cost against chance:  old 0.279 [0.101, 0.492] new 0.315 [0.180, 0.544] renamed 0.327 [0.182, 0.510] flat 0.999 [0.878, 1.126]
+finder            true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.006 [0.005, 0.007] new 0.006 [0.005, 0.006] renamed 0.006 [0.006, 0.006] flat 0.006 [0.006, 0.006]
+names+finder      true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.004 [0.004, 0.004] new 0.004 [0.004, 0.004] renamed 0.006 [0.006, 0.006] flat 0.006 [0.006, 0.006]
+leftovers+finder  true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.000 [0.000, 0.000] new 0.006 [0.005, 0.006] renamed 0.006 [0.006, 0.006] flat 0.006 [0.006, 0.006]
+names+shape       true answer shape      named right  46 of 100 {'shape': 46, 'names': 54} | cost against chance:  old 0.022 [0.005, 0.057] new 0.032 [0.015, 0.053] renamed 0.719 [0.577, 0.904] flat 1.005 [0.869, 1.148]
+double            true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.512 [0.360, 0.686] new 0.496 [0.421, 0.594] renamed 0.498 [0.431, 0.577] flat 0.501 [0.436, 0.582]
