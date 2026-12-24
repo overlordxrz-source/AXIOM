@@ -1,0 +1,10 @@
+RUN words 11 outer 0 g(g(f(y),x),g(f(x),f(f(x)))) | gap 309987 pairs -250349635 merge 553228 join 18676394 | join K=g(g(f(b),a),g(f(a),f(f(a)))) E=t
+RUN words 11 outer 0 g(g(x,x),f(g(y,f(g(x,x))))) | gap 308095 pairs -248973843 merge 551834 join 15499983 | join K=g(g(a,a),f(g(b,f(g(a,a))))) E=t
+RUN words 11 outer 0 g(g(x,g(x,y)),g(x,g(x,x))) | gap 312815 pairs -249138713 merge 556168 join 13864582 | join K=g(g(a,g(a,b)),g(a,g(a,a))) E=t
+RUN words 11 outer 0 g(g(x,g(g(f(y),f(x)),x)),x) | gap 322257 pairs -248803331 merge 565733 join 16265149 | join K=g(g(a,g(g(f(b),f(a)),a)),a) E=t
+RUN words 11 outer 0 g(f(x),g(g(x,g(x,y)),f(x))) | gap 305077 pairs -250936905 merge 549715 join 21004843 | join K=g(f(a),g(g(a,g(a,b)),f(a))) E=t
+RUN words 11 outer 0 g(g(g(y,x),f(f(g(x,x)))),x) | gap 322993 pairs -249508259 merge 565896 join 16438944 | join K=g(g(g(b,a),f(f(g(a,a)))),a) E=t
+RUN words 11 outer 0 g(f(g(g(f(f(x)),x),f(x))),y) | gap 318594 pairs -248853688 merge 561801 join 12874762 | join K=g(f(g(g(f(f(a)),a),f(a))),b) E=t
+RUN words 11 outer 0 g(f(g(f(x),f(f(f(f(y)))))),x) | gap 318611 pairs -249283868 merge 562191 join 15067328 | join K=g(f(g(f(a),f(f(f(f(b)))))),a) E=t
+RUN words 11 outer 0 g(x,g(g(x,x),g(f(x),f(y)))) | gap 298946 pairs -251348011 merge 528025 join 19928744 | join K=g(a,g(g(a,a),g(f(a),f(b)))) E=t
+RUN words 11 outer 0 g(g(g(x,f(x)),x),f(g(y,x))) | gap 314573 pairs -249402982 merge 558656 join 17103544 | join K=g(g(g(a,f(a)),a),f(g(b,a))) E=t

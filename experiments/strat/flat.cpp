@@ -5,7 +5,7 @@
 // Every strategy first has to solve a warm-up problem (12 functions, 3 targets); that is charged too.
 // Bill: 1 per word applied to one place, 1 per table write or read of one place; functions have 4 places; every proposal is checked by running PROBLEM forwards. No inverse, no "backwards".
 #include "strat.cpp"
-typedef uint32_t U;bool SW=true;vector<V>YL; // SW: may PROBLEM be used as a word? YL: a separate list for the second item, empty = the same list
+typedef uint32_t U;bool SW=true;vector<pair<int,int>>*ALL=nullptr; /* if set, every checked pair is kept and the search goes on */ vector<V>YL; // SW: may PROBLEM be used as a word? YL: a separate list for the second item, empty = the same list
 struct N1{int op,a,b;};                       // op 0 t, 1 a/x, 2 b/y, 3 f, 4 g, 5 PROBLEM, 6 read 1-key table a? (tab in c)
 struct Node{int op,a,b,tab,n,m;};
 struct Bank{vector<Node>e;vector<vector<int>>by;};  // by[size]
@@ -26,7 +26,7 @@ struct Run{const World&w;bool app;ll u=0,cap;vector<U>vt[2];int ar[2];unordered_
    else{auto st=[&](int id){return[&,id](const V&v){auto&c=ct[i][v];if(!app)c.clear();c.push_back(id);return false;};};const vector<V>&I=s.kind==3&&!YL.empty()&&p.end==1&&!p.flip?YL:w.L;for(int x=0;x<(int)I.size();x++){if(s.kind==3)keys(*s.bk,s.k1,nullptr,&I[x],nullptr,st(x));else for(int y=0;y<N;y++)keys(*s.bk,s.k1,nullptr,&w.L[x],&w.L[y],st(x*N+y));if(u>cap)return 0;}}
    if(u>cap)return 0;}
   int done=0;for(auto&t:w.T){bool h=false;if(p.end==0){for(int x=0;x<N&&!h&&u<=cap;x++)for(int y=0;y<N&&!h;y++)h=check(x,y,t);}
-   else if(p.end==1){for(int x=0;x<N&&!h&&u<=cap;x++)h=keys(*p.eb,p.e1,&t,&w.L[x],nullptr,[&](const V&v){auto it=ct[p.t1].find(v);if(it==ct[p.t1].end())return false;for(int y:it->second)if(p.flip?check(y,x,t):check(x,y,t))return true;return false;});}
+   else if(p.end==1){for(int x=0;x<N&&!h&&u<=cap;x++)h=keys(*p.eb,p.e1,&t,&w.L[x],nullptr,[&](const V&v){auto it=ct[p.t1].find(v);if(it==ct[p.t1].end())return false;for(int y:it->second)if(p.flip?check(y,x,t):check(x,y,t)){if(!ALL)return true;ALL->push_back({x,y});}return false;});}
    else if(p.end==3)h=keys(*p.eb,p.e1,&t,nullptr,nullptr,[&](const V&v){auto it=ct[p.t1].find(v);if(it==ct[p.t1].end())return false;for(int y:it->second)if(check(y/N,y%N,t))return true;return false;});
    else h=keys(*p.eb,p.e1,&t,nullptr,nullptr,[&](const V&v){auto it=ct[p.t1].find(v);if(it==ct[p.t1].end())return false;return keys(*p.eb,p.e2,&t,nullptr,nullptr,[&](const V&v2){auto i2=ct[p.t2].find(v2);if(i2==ct[p.t2].end())return false;for(int x:it->second)for(int y:i2->second)if(check(x,y,t))return true;return false;});});
    if(!h||u>cap)return done;done++;}return done;}};
