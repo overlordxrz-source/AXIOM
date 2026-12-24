@@ -1,0 +1,209 @@
+
+== part 1, 0 of 10 training tables are noise, 60 fields
+random      solved  0.00 | wrong proposals 0 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +18.57 [+17.35, +19.78]
+first       solved  4.52 | wrong proposals 1 | questions 512 | calculations 1.00M, most 1.00M | rebased minus this +14.05 [+12.02, +16.08]
+best        solved 13.05 | wrong proposals 0 | questions 307 | calculations 1.00M, most 1.00M | rebased minus this +5.52 [+4.74, +6.30]
+rebased     solved 18.57 | wrong proposals 1 | questions 174 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+storeall    solved 17.17 | wrong proposals 1 | questions 208 | calculations 1.00M, most 1.00M | rebased minus this +1.40 [+0.27, +2.53]
+first_x4    solved  4.97 | wrong proposals 3 | questions 501 | calculations 4.00M, most 4.00M | rebased minus this +13.60 [+11.41, +15.79]
+told        solved 20.00 | wrong proposals 0 | questions 140 | calculations 1.00M, most 1.00M | rebased minus this -1.43 [-2.65, -0.22]
+verdict "common structure" in 60 of 60 ; word is phi itself in 55
+said "outside" before (line, short, long, noise) [0.    1.    0.998 1.   ] | "rule found" after [0.215 0.927 0.358 0.   ]
+
+== part 1, 3 of 10 training tables are noise, 60 fields
+random      solved  0.00 | wrong proposals 1 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +15.62 [+13.64, +17.59]
+first       solved  3.55 | wrong proposals 0 | questions 535 | calculations 1.00M, most 1.00M | rebased minus this +12.07 [+9.55, +14.59]
+best        solved 10.90 | wrong proposals 1 | questions 358 | calculations 1.00M, most 1.00M | rebased minus this +4.72 [+3.86, +5.57]
+rebased     solved 15.62 | wrong proposals 0 | questions 245 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+storeall    solved 15.33 | wrong proposals 1 | questions 252 | calculations 1.00M, most 1.00M | rebased minus this +0.28 [-1.71, +2.27]
+first_x4    solved  3.83 | wrong proposals 0 | questions 528 | calculations 4.00M, most 4.00M | rebased minus this +11.78 [+9.17, +14.40]
+told        solved 20.00 | wrong proposals 0 | questions 140 | calculations 1.00M, most 1.00M | rebased minus this -4.38 [-6.36, -2.41]
+verdict "common structure" in 60 of 60 ; word is phi itself in 45
+said "outside" before (line, short, long, noise) [0. 1. 1. 1.] | "rule found" after [0.185 0.792 0.295 0.   ]
+
+== part 1, 5 of 10 training tables are noise, 60 fields
+random      solved  0.00 | wrong proposals 1 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +12.40 [+10.17, +14.63]
+first       solved  2.38 | wrong proposals 5 | questions 563 | calculations 1.00M, most 1.00M | rebased minus this +10.02 [+7.41, +12.63]
+best        solved  9.58 | wrong proposals 2 | questions 390 | calculations 1.00M, most 1.00M | rebased minus this +2.82 [+2.01, +3.62]
+rebased     solved 12.40 | wrong proposals 2 | questions 322 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+storeall    solved 11.93 | wrong proposals 2 | questions 334 | calculations 1.00M, most 1.00M | rebased minus this +0.47 [-1.32, +2.25]
+first_x4    solved  2.65 | wrong proposals 5 | questions 556 | calculations 4.00M, most 4.00M | rebased minus this +9.75 [+7.04, +12.46]
+told        solved 20.00 | wrong proposals 0 | questions 140 | calculations 1.00M, most 1.00M | rebased minus this -7.60 [-9.83, -5.37]
+verdict "common structure" in 54 of 60 ; word is phi itself in 33
+said "outside" before (line, short, long, noise) [0.    0.993 0.998 1.   ] | "rule found" after [0.202 0.607 0.23  0.   ]
+
+== part 1, 7 of 10 training tables are noise, 60 fields
+random      solved  0.00 | wrong proposals 2 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +8.28 [+5.94, +10.63]
+first       solved  0.40 | wrong proposals 3 | questions 610 | calculations 1.00M, most 1.00M | rebased minus this +7.88 [+5.50, +10.26]
+best        solved  5.88 | wrong proposals 1 | questions 479 | calculations 1.00M, most 1.00M | rebased minus this +2.40 [+1.53, +3.27]
+rebased     solved  8.28 | wrong proposals 1 | questions 421 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+storeall    solved  7.65 | wrong proposals 2 | questions 436 | calculations 1.00M, most 1.00M | rebased minus this +0.63 [-0.71, +1.98]
+first_x4    solved  0.40 | wrong proposals 7 | questions 611 | calculations 4.00M, most 4.00M | rebased minus this +7.88 [+5.50, +10.26]
+told        solved 20.00 | wrong proposals 0 | questions 140 | calculations 1.00M, most 1.00M | rebased minus this -11.72 [-14.06, -9.37]
+verdict "common structure" in 32 of 60 ; word is phi itself in 22
+said "outside" before (line, short, long, noise) [0.    0.998 1.    1.   ] | "rule found" after [0.11  0.408 0.15  0.   ]
+
+== part 1, 10 of 10 training tables are noise, 60 fields
+random      solved  0.00 | wrong proposals 1 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+first       solved  0.00 | wrong proposals 2 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+best        solved  0.00 | wrong proposals 2 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+rebased     solved  0.00 | wrong proposals 1 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+storeall    solved  0.00 | wrong proposals 1 | questions 620 | calculations 1.00M, most 1.00M | rebased minus this +0.00 [+0.00, +0.00]
+first_x4    solved  0.00 | wrong proposals 4 | questions 620 | calculations 4.00M, most 4.00M | rebased minus this +0.00 [+0.00, +0.00]
+told        solved 20.00 | wrong proposals 0 | questions 140 | calculations 1.00M, most 1.00M | rebased minus this -20.00 [-20.00, -20.00]
+verdict "common structure" in 0 of 60 ; word is phi itself in 0
+said "outside" before (line, short, long, noise) [0.    0.998 0.997 0.998] | "rule found" after [0. 0. 0. 0.]
+
+== part 2, helper of 0 words, 60 fields
+plain       solved 19.43 | with helper 0.00, used twice 0.00, without 0.97 | wrong proposals 0 | questions 154 | calculations 1.00M, most 1.00M | effect minus this -0.88 [-1.11, -0.66]
+order       solved 18.82 | with helper 0.00, used twice 0.00, without 0.94 | wrong proposals 0 | questions 168 | calculations 1.00M, most 1.00M | effect minus this -0.27 [-0.41, -0.13]
+order_x4    solved 19.53 | with helper 0.00, used twice 0.00, without 0.98 | wrong proposals 0 | questions 151 | calculations 4.00M, most 4.00M | effect minus this -0.98 [-1.22, -0.75]
+storeall    solved 18.48 | with helper 0.00, used twice 0.00, without 0.92 | wrong proposals 0 | questions 176 | calculations 1.00M, most 1.00M | effect minus this +0.07 [+0.00, +0.13]
+besttable   solved 18.52 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 176 | calculations 1.00M, most 1.00M | effect minus this +0.03 [-0.06, +0.13]
+compress    solved 18.67 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 172 | calculations 1.00M, most 1.00M | effect minus this -0.12 [-0.23, -0.00]
+effect      solved 18.55 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 175 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 18.52 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 176 | calculations 1.00M, most 1.00M | effect minus this +0.03 [-0.06, +0.13]
+blind       solved 18.52 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 176 | calculations 1.00M, most 1.00M | effect minus this +0.03 [-0.06, +0.13]
+editor      solved 18.67 | with helper 0.00, used twice 0.00, without 0.93 | wrong proposals 0 | questions 172 | calculations 1.00M, most 1.00M | effect minus this -0.12 [-0.24, +0.01]
+cautious    solved 18.80 | with helper 0.00, used twice 0.00, without 0.94 | wrong proposals 0 | questions 169 | calculations 1.00M, most 1.00M | effect minus this -0.25 [-0.39, -0.11]
+effect chose {1: 11, 2: 49} (places); bits saved on training, quartiles [1.6 3.  4.1] ; at least 5 bits in 7
+
+== part 2, helper of 5 words, 60 fields
+plain       solved 19.55 | with helper 1.00, used twice 0.99, without 0.97 | wrong proposals 0 | questions 151 | calculations 1.00M, most 1.00M | effect minus this -0.28 [-0.42, -0.15]
+told        solved 19.28 | with helper 1.00, used twice 0.99, without 0.95 | wrong proposals 0 | questions 157 | calculations 1.00M, most 1.00M | effect minus this -0.02 [-0.05, +0.02]
+order       solved 19.32 | with helper 1.00, used twice 0.99, without 0.95 | wrong proposals 0 | questions 156 | calculations 1.00M, most 1.00M | effect minus this -0.05 [-0.12, +0.02]
+order_x4    solved 19.67 | with helper 1.00, used twice 0.99, without 0.98 | wrong proposals 0 | questions 148 | calculations 4.00M, most 4.00M | effect minus this -0.40 [-0.56, -0.24]
+storeall    solved 19.22 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 159 | calculations 1.00M, most 1.00M | effect minus this +0.05 [-0.01, +0.11]
+besttable   solved 19.22 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 159 | calculations 1.00M, most 1.00M | effect minus this +0.05 [-0.01, +0.11]
+compress    solved 19.28 | with helper 1.00, used twice 0.99, without 0.95 | wrong proposals 0 | questions 157 | calculations 1.00M, most 1.00M | effect minus this -0.02 [-0.07, +0.04]
+effect      solved 19.27 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 158 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 19.25 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 158 | calculations 1.00M, most 1.00M | effect minus this +0.02 [-0.06, +0.09]
+foreign     solved 19.25 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 158 | calculations 1.00M, most 1.00M | effect minus this +0.02 [-0.04, +0.07]
+blind       solved 19.23 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 0 | questions 158 | calculations 1.00M, most 1.00M | effect minus this +0.03 [-0.01, +0.08]
+editor      solved 19.32 | with helper 1.00, used twice 0.99, without 0.95 | wrong proposals 0 | questions 156 | calculations 1.00M, most 1.00M | effect minus this -0.05 [-0.14, +0.04]
+cautious    solved 19.33 | with helper 1.00, used twice 0.99, without 0.95 | wrong proposals 0 | questions 156 | calculations 1.00M, most 1.00M | effect minus this -0.07 [-0.13, -0.00]
+effect chose {1: 6, 2: 54} (places); bits saved on training, quartiles [1.1 2.7 4.1] ; at least 5 bits in 9
+RULE: FAIL, not beaten by the margin: plain, order, storeall, besttable, editor, compress, blind, foreign | abstraction rather than reuse of parts: NOT SHOWN
+
+== part 2, helper of 7 words, 60 fields
+plain       solved 18.55 | with helper 0.87, used twice 0.65, without 0.97 | wrong proposals 1 | questions 175 | calculations 1.00M, most 1.00M | effect minus this +0.37 [+0.02, +0.72]
+told        solved 19.20 | with helper 1.00, used twice 0.99, without 0.94 | wrong proposals 1 | questions 159 | calculations 1.00M, most 1.00M | effect minus this -0.28 [-0.49, -0.08]
+order       solved 18.17 | with helper 0.86, used twice 0.62, without 0.94 | wrong proposals 1 | questions 184 | calculations 1.00M, most 1.00M | effect minus this +0.75 [+0.43, +1.07]
+order_x4    solved 18.97 | with helper 0.90, used twice 0.73, without 0.98 | wrong proposals 1 | questions 165 | calculations 4.00M, most 4.00M | effect minus this -0.05 [-0.38, +0.28]
+storeall    solved 18.10 | with helper 0.86, used twice 0.64, without 0.93 | wrong proposals 1 | questions 186 | calculations 1.00M, most 1.00M | effect minus this +0.82 [+0.53, +1.11]
+besttable   solved 18.17 | with helper 0.87, used twice 0.66, without 0.93 | wrong proposals 1 | questions 184 | calculations 1.00M, most 1.00M | effect minus this +0.75 [+0.47, +1.03]
+compress    solved 18.40 | with helper 0.89, used twice 0.71, without 0.94 | wrong proposals 1 | questions 178 | calculations 1.00M, most 1.00M | effect minus this +0.52 [+0.24, +0.79]
+effect      solved 18.92 | with helper 0.96, used twice 0.90, without 0.93 | wrong proposals 1 | questions 166 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 18.27 | with helper 0.88, used twice 0.69, without 0.93 | wrong proposals 1 | questions 182 | calculations 1.00M, most 1.00M | effect minus this +0.65 [+0.36, +0.94]
+foreign     solved 18.03 | with helper 0.85, used twice 0.61, without 0.94 | wrong proposals 1 | questions 187 | calculations 1.00M, most 1.00M | effect minus this +0.88 [+0.57, +1.20]
+blind       solved 18.48 | with helper 0.91, used twice 0.75, without 0.94 | wrong proposals 1 | questions 176 | calculations 1.00M, most 1.00M | effect minus this +0.43 [+0.17, +0.69]
+editor      solved 18.08 | with helper 0.85, used twice 0.61, without 0.94 | wrong proposals 1 | questions 186 | calculations 1.00M, most 1.00M | effect minus this +0.83 [+0.53, +1.13]
+cautious    solved 18.82 | with helper 0.95, used twice 0.87, without 0.94 | wrong proposals 1 | questions 168 | calculations 1.00M, most 1.00M | effect minus this +0.10 [-0.06, +0.26]
+effect chose {1: 10, 2: 50} (places); bits saved on training, quartiles [ 4.5  7.4 15. ] ; at least 5 bits in 43
+RULE: FAIL, not beaten by the margin: plain, blind | abstraction rather than reuse of parts: NOT SHOWN
+
+== part 2, helper of 9 words, 60 fields
+plain       solved 17.07 | with helper 0.71, used twice 0.34, without 0.96 | wrong proposals 0 | questions 210 | calculations 1.00M, most 1.00M | effect minus this +1.15 [+0.61, +1.69]
+told        solved 19.23 | with helper 1.00, used twice 0.99, without 0.93 | wrong proposals 0 | questions 158 | calculations 1.00M, most 1.00M | effect minus this -1.02 [-1.40, -0.63]
+order       solved 16.35 | with helper 0.66, used twice 0.27, without 0.94 | wrong proposals 0 | questions 228 | calculations 1.00M, most 1.00M | effect minus this +1.87 [+1.32, +2.41]
+order_x4    solved 17.62 | with helper 0.76, used twice 0.43, without 0.97 | wrong proposals 0 | questions 197 | calculations 4.00M, most 4.00M | effect minus this +0.60 [+0.05, +1.15]
+storeall    solved 16.45 | with helper 0.69, used twice 0.31, without 0.93 | wrong proposals 1 | questions 225 | calculations 1.00M, most 1.00M | effect minus this +1.77 [+1.27, +2.26]
+besttable   solved 16.55 | with helper 0.69, used twice 0.35, without 0.93 | wrong proposals 1 | questions 223 | calculations 1.00M, most 1.00M | effect minus this +1.67 [+1.11, +2.22]
+compress    solved 16.78 | with helper 0.72, used twice 0.39, without 0.93 | wrong proposals 0 | questions 217 | calculations 1.00M, most 1.00M | effect minus this +1.43 [+0.90, +1.96]
+effect      solved 18.22 | with helper 0.88, used twice 0.72, without 0.93 | wrong proposals 0 | questions 183 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 16.92 | with helper 0.74, used twice 0.41, without 0.93 | wrong proposals 0 | questions 214 | calculations 1.00M, most 1.00M | effect minus this +1.30 [+0.79, +1.81]
+foreign     solved 16.13 | with helper 0.65, used twice 0.26, without 0.93 | wrong proposals 0 | questions 233 | calculations 1.00M, most 1.00M | effect minus this +2.08 [+1.53, +2.64]
+hindsight   solved 18.92 | with helper 0.95, used twice 0.89, without 0.94 | wrong proposals 0 | questions 166 | calculations 1.00M, most 1.00M | effect minus this -0.70 [-1.01, -0.39]
+blind       solved 16.65 | with helper 0.70, used twice 0.36, without 0.93 | wrong proposals 0 | questions 220 | calculations 1.00M, most 1.00M | effect minus this +1.57 [+1.01, +2.13]
+editor      solved 16.50 | with helper 0.68, used twice 0.29, without 0.93 | wrong proposals 0 | questions 224 | calculations 1.00M, most 1.00M | effect minus this +1.72 [+1.25, +2.19]
+cautious    solved 18.22 | with helper 0.88, used twice 0.71, without 0.93 | wrong proposals 0 | questions 183 | calculations 1.00M, most 1.00M | effect minus this +0.00 [-0.05, +0.05]
+effect chose {1: 12, 2: 48} (places); bits saved on training, quartiles [ 6.5 11.6 20.2] ; at least 5 bits in 50
+h itself among the candidates in 26 fields
+RULE: PASS | abstraction rather than reuse of parts: YES
+
+== part 2, helper of 11 words, 200 fields
+plain       solved 16.62 | with helper 0.63, used twice 0.32, without 0.97 | wrong proposals 2 | questions 221 | calculations 1.00M, most 1.00M | effect minus this +0.70 [+0.43, +0.98]
+told        solved 19.09 | with helper 0.99, used twice 0.98, without 0.93 | wrong proposals 1 | questions 162 | calculations 1.00M, most 1.00M | effect minus this -1.76 [-2.06, -1.47]
+order       solved 16.00 | with helper 0.59, used twice 0.30, without 0.94 | wrong proposals 2 | questions 236 | calculations 1.00M, most 1.00M | effect minus this +1.32 [+1.05, +1.60]
+order_x4    solved 17.36 | with helper 0.70, used twice 0.38, without 0.98 | wrong proposals 3 | questions 203 | calculations 4.00M, most 4.00M | effect minus this -0.04 [-0.31, +0.24]
+storeall    solved 15.93 | with helper 0.60, used twice 0.33, without 0.93 | wrong proposals 1 | questions 238 | calculations 1.00M, most 1.00M | effect minus this +1.41 [+1.15, +1.66]
+besttable   solved 15.93 | with helper 0.60, used twice 0.33, without 0.93 | wrong proposals 2 | questions 238 | calculations 1.00M, most 1.00M | effect minus this +1.41 [+1.14, +1.67]
+compress    solved 16.50 | with helper 0.67, used twice 0.41, without 0.93 | wrong proposals 1 | questions 224 | calculations 1.00M, most 1.00M | effect minus this +0.83 [+0.59, +1.07]
+effect      solved 17.33 | with helper 0.78, used twice 0.58, without 0.93 | wrong proposals 1 | questions 204 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 16.29 | with helper 0.65, used twice 0.39, without 0.93 | wrong proposals 2 | questions 229 | calculations 1.00M, most 1.00M | effect minus this +1.04 [+0.78, +1.31]
+foreign     solved 15.58 | with helper 0.56, used twice 0.29, without 0.93 | wrong proposals 1 | questions 246 | calculations 1.00M, most 1.00M | effect minus this +1.75 [+1.47, +2.03]
+hindsight   solved 18.29 | with helper 0.88, used twice 0.75, without 0.94 | wrong proposals 1 | questions 181 | calculations 1.00M, most 1.00M | effect minus this -0.96 [-1.15, -0.77]
+blind       solved 16.09 | with helper 0.62, used twice 0.35, without 0.93 | wrong proposals 2 | questions 234 | calculations 1.00M, most 1.00M | effect minus this +1.24 [+0.96, +1.52]
+editor      solved 16.14 | with helper 0.62, used twice 0.32, without 0.93 | wrong proposals 2 | questions 233 | calculations 1.00M, most 1.00M | effect minus this +1.20 [+0.95, +1.44]
+cautious    solved 17.25 | with helper 0.76, used twice 0.56, without 0.93 | wrong proposals 1 | questions 206 | calculations 1.00M, most 1.00M | effect minus this +0.09 [-0.01, +0.18]
+effect chose {1: 48, 2: 152} (places); bits saved on training, quartiles [ 6.4 11.5 19.6] ; at least 5 bits in 165
+h itself among the candidates in 57 fields
+RULE: PASS | abstraction rather than reuse of parts: YES
+
+== part 2, helper of 13 words, 60 fields
+plain       solved 15.33 | with helper 0.46, used twice 0.21, without 0.97 | wrong proposals 0 | questions 252 | calculations 1.00M, most 1.00M | effect minus this +0.35 [-0.08, +0.78]
+told        solved 19.08 | with helper 0.99, used twice 0.98, without 0.93 | wrong proposals 0 | questions 162 | calculations 1.00M, most 1.00M | effect minus this -3.40 [-4.11, -2.69]
+order       solved 14.92 | with helper 0.44, used twice 0.21, without 0.95 | wrong proposals 0 | questions 262 | calculations 1.00M, most 1.00M | effect minus this +0.77 [+0.34, +1.20]
+order_x4    solved 16.38 | with helper 0.57, used twice 0.25, without 0.98 | wrong proposals 1 | questions 227 | calculations 4.00M, most 4.00M | effect minus this -0.70 [-1.18, -0.22]
+storeall    solved 15.28 | with helper 0.51, used twice 0.26, without 0.93 | wrong proposals 2 | questions 253 | calculations 1.00M, most 1.00M | effect minus this +0.40 [-0.11, +0.91]
+besttable   solved 14.77 | with helper 0.45, used twice 0.21, without 0.93 | wrong proposals 1 | questions 266 | calculations 1.00M, most 1.00M | effect minus this +0.92 [+0.45, +1.39]
+compress    solved 14.92 | with helper 0.45, used twice 0.24, without 0.94 | wrong proposals 0 | questions 262 | calculations 1.00M, most 1.00M | effect minus this +0.77 [+0.36, +1.17]
+effect      solved 15.68 | with helper 0.56, used twice 0.39, without 0.93 | wrong proposals 0 | questions 244 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 15.17 | with helper 0.50, used twice 0.31, without 0.93 | wrong proposals 0 | questions 256 | calculations 1.00M, most 1.00M | effect minus this +0.52 [+0.21, +0.82]
+foreign     solved 14.47 | with helper 0.41, used twice 0.19, without 0.93 | wrong proposals 0 | questions 273 | calculations 1.00M, most 1.00M | effect minus this +1.22 [+0.79, +1.64]
+blind       solved 14.85 | with helper 0.46, used twice 0.27, without 0.93 | wrong proposals 0 | questions 264 | calculations 1.00M, most 1.00M | effect minus this +0.83 [+0.39, +1.28]
+editor      solved 14.93 | with helper 0.47, used twice 0.23, without 0.93 | wrong proposals 0 | questions 262 | calculations 1.00M, most 1.00M | effect minus this +0.75 [+0.43, +1.07]
+cautious    solved 15.82 | with helper 0.57, used twice 0.39, without 0.94 | wrong proposals 0 | questions 240 | calculations 1.00M, most 1.00M | effect minus this -0.13 [-0.23, -0.03]
+effect chose {1: 20, 2: 40} (places); bits saved on training, quartiles [ 4.8  8.  18. ] ; at least 5 bits in 43
+RULE: FAIL, not beaten by the margin: plain, storeall | abstraction rather than reuse of parts: NOT SHOWN
+
+== part 3, helper of 5 words, 60 fields
+plain       solved 17.32 | with helper 0.69, used twice 0.40, without 0.97 | wrong proposals 1 | questions 204 | calculations 1.00M, most 1.00M | effect minus this +1.15 [+0.62, +1.68]
+told        solved 19.20 | with helper 1.00, used twice 1.00, without 0.94 | wrong proposals 1 | questions 159 | calculations 1.00M, most 1.00M | effect minus this -0.73 [-1.05, -0.42]
+order       solved 16.83 | with helper 0.67, used twice 0.40, without 0.94 | wrong proposals 1 | questions 216 | calculations 1.00M, most 1.00M | effect minus this +1.63 [+1.13, +2.14]
+order_x4    solved 17.95 | with helper 0.75, used twice 0.53, without 0.98 | wrong proposals 2 | questions 189 | calculations 4.00M, most 4.00M | effect minus this +0.52 [+0.05, +0.99]
+storeall    solved 18.63 | with helper 0.93, used twice 0.87, without 0.93 | wrong proposals 2 | questions 173 | calculations 1.00M, most 1.00M | effect minus this -0.17 [-0.48, +0.14]
+besttable   solved 18.52 | with helper 0.91, used twice 0.85, without 0.93 | wrong proposals 2 | questions 176 | calculations 1.00M, most 1.00M | effect minus this -0.05 [-0.37, +0.27]
+compress    solved 18.28 | with helper 0.87, used twice 0.77, without 0.94 | wrong proposals 1 | questions 181 | calculations 1.00M, most 1.00M | effect minus this +0.18 [-0.21, +0.58]
+effect      solved 18.47 | with helper 0.90, used twice 0.83, without 0.93 | wrong proposals 1 | questions 177 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 18.58 | with helper 0.92, used twice 0.86, without 0.93 | wrong proposals 1 | questions 174 | calculations 1.00M, most 1.00M | effect minus this -0.12 [-0.34, +0.11]
+foreign     solved 16.82 | with helper 0.68, used twice 0.41, without 0.94 | wrong proposals 1 | questions 216 | calculations 1.00M, most 1.00M | effect minus this +1.65 [+1.15, +2.15]
+blind       solved 18.75 | with helper 0.94, used twice 0.90, without 0.93 | wrong proposals 1 | questions 170 | calculations 1.00M, most 1.00M | effect minus this -0.28 [-0.48, -0.09]
+editor      solved 16.88 | with helper 0.68, used twice 0.41, without 0.94 | wrong proposals 1 | questions 215 | calculations 1.00M, most 1.00M | effect minus this +1.58 [+1.09, +2.07]
+cautious    solved 18.45 | with helper 0.90, used twice 0.81, without 0.94 | wrong proposals 1 | questions 177 | calculations 1.00M, most 1.00M | effect minus this +0.02 [-0.15, +0.19]
+effect chose {1: 41, 2: 19} (places); bits saved on training, quartiles [ 5.3  7.6 13.6] ; at least 5 bits in 47
+RULE: FAIL, not beaten by the margin: storeall, besttable, compress, blind | abstraction rather than reuse of parts: NOT SHOWN
+
+== part 3, helper of 7 words, 60 fields
+plain       solved 16.08 | with helper 0.54, used twice 0.25, without 0.97 | wrong proposals 0 | questions 234 | calculations 1.00M, most 1.00M | effect minus this +1.93 [+1.34, +2.53]
+told        solved 19.18 | with helper 1.00, used twice 1.00, without 0.93 | wrong proposals 0 | questions 160 | calculations 1.00M, most 1.00M | effect minus this -1.17 [-1.68, -0.66]
+order       solved 15.82 | with helper 0.54, used twice 0.24, without 0.95 | wrong proposals 0 | questions 240 | calculations 1.00M, most 1.00M | effect minus this +2.20 [+1.65, +2.75]
+order_x4    solved 16.52 | with helper 0.58, used twice 0.27, without 0.98 | wrong proposals 0 | questions 224 | calculations 4.00M, most 4.00M | effect minus this +1.50 [+0.90, +2.10]
+storeall    solved 17.90 | with helper 0.83, used twice 0.72, without 0.93 | wrong proposals 0 | questions 190 | calculations 1.00M, most 1.00M | effect minus this +0.12 [-0.36, +0.59]
+besttable   solved 17.35 | with helper 0.76, used twice 0.61, without 0.93 | wrong proposals 0 | questions 204 | calculations 1.00M, most 1.00M | effect minus this +0.67 [+0.05, +1.28]
+compress    solved 16.60 | with helper 0.66, used twice 0.45, without 0.94 | wrong proposals 0 | questions 222 | calculations 1.00M, most 1.00M | effect minus this +1.42 [+0.81, +2.03]
+effect      solved 18.02 | with helper 0.84, used twice 0.74, without 0.94 | wrong proposals 0 | questions 188 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 18.50 | with helper 0.91, used twice 0.85, without 0.93 | wrong proposals 0 | questions 176 | calculations 1.00M, most 1.00M | effect minus this -0.48 [-0.89, -0.07]
+foreign     solved 15.52 | with helper 0.53, used twice 0.24, without 0.93 | wrong proposals 0 | questions 248 | calculations 1.00M, most 1.00M | effect minus this +2.50 [+1.98, +3.02]
+blind       solved 16.58 | with helper 0.67, used twice 0.46, without 0.93 | wrong proposals 0 | questions 222 | calculations 1.00M, most 1.00M | effect minus this +1.43 [+0.86, +2.00]
+editor      solved 15.78 | with helper 0.55, used twice 0.25, without 0.94 | wrong proposals 0 | questions 241 | calculations 1.00M, most 1.00M | effect minus this +2.23 [+1.71, +2.76]
+cautious    solved 18.07 | with helper 0.84, used twice 0.74, without 0.94 | wrong proposals 0 | questions 186 | calculations 1.00M, most 1.00M | effect minus this -0.05 [-0.12, +0.02]
+effect chose {1: 40, 2: 20} (places); bits saved on training, quartiles [ 5.9 12.2 18.1] ; at least 5 bits in 47
+RULE: FAIL, not beaten by the margin: storeall | abstraction rather than reuse of parts: NOT SHOWN
+
+== part 3, helper of 11 words, 60 fields
+plain       solved 14.50 | with helper 0.33, used twice 0.15, without 0.98 | wrong proposals 1 | questions 272 | calculations 1.00M, most 1.00M | effect minus this +3.35 [+2.61, +4.09]
+told        solved 19.32 | with helper 1.00, used twice 1.00, without 0.94 | wrong proposals 1 | questions 156 | calculations 1.00M, most 1.00M | effect minus this -1.47 [-2.21, -0.72]
+order       solved 14.00 | with helper 0.29, used twice 0.11, without 0.96 | wrong proposals 1 | questions 284 | calculations 1.00M, most 1.00M | effect minus this +3.85 [+3.11, +4.59]
+order_x4    solved 14.95 | with helper 0.38, used twice 0.18, without 0.98 | wrong proposals 1 | questions 261 | calculations 4.00M, most 4.00M | effect minus this +2.90 [+2.16, +3.64]
+storeall    solved 18.10 | with helper 0.84, used twice 0.77, without 0.95 | wrong proposals 1 | questions 186 | calculations 1.00M, most 1.00M | effect minus this -0.25 [-0.90, +0.40]
+besttable   solved 17.70 | with helper 0.79, used twice 0.74, without 0.94 | wrong proposals 1 | questions 195 | calculations 1.00M, most 1.00M | effect minus this +0.15 [-0.53, +0.83]
+compress    solved 15.60 | with helper 0.51, used twice 0.39, without 0.95 | wrong proposals 1 | questions 246 | calculations 1.00M, most 1.00M | effect minus this +2.25 [+1.49, +3.01]
+effect      solved 17.85 | with helper 0.81, used twice 0.75, without 0.94 | wrong proposals 1 | questions 192 | calculations 1.00M, most 1.00M | effect minus this +0.00 [+0.00, +0.00]
+effect_part solved 18.22 | with helper 0.86, used twice 0.80, without 0.94 | wrong proposals 1 | questions 183 | calculations 1.00M, most 1.00M | effect minus this -0.37 [-0.80, +0.07]
+foreign     solved 13.67 | with helper 0.27, used twice 0.12, without 0.94 | wrong proposals 2 | questions 292 | calculations 1.00M, most 1.00M | effect minus this +4.18 [+3.44, +4.93]
+blind       solved 14.15 | with helper 0.33, used twice 0.16, without 0.95 | wrong proposals 1 | questions 280 | calculations 1.00M, most 1.00M | effect minus this +3.70 [+2.98, +4.42]
+editor      solved 14.08 | with helper 0.31, used twice 0.15, without 0.95 | wrong proposals 1 | questions 282 | calculations 1.00M, most 1.00M | effect minus this +3.77 [+3.04, +4.49]
+cautious    solved 17.80 | with helper 0.80, used twice 0.74, without 0.94 | wrong proposals 1 | questions 193 | calculations 1.00M, most 1.00M | effect minus this +0.05 [-0.04, +0.14]
+effect chose {1: 44, 2: 16} (places); bits saved on training, quartiles [ 7.3 16.8 32.7] ; at least 5 bits in 51
+RULE: FAIL, not beaten by the margin: storeall, besttable | abstraction rather than reuse of parts: NOT SHOWN
