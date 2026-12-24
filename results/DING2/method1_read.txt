@@ -1,0 +1,6 @@
+practice left steps 3: solved 7 of 12 | first join among them {'ab': 6, 'ab+cd': 1} | right: 1.00 1.00 0.10 1.00 0.32 1.00 0.18 1.00 1.00 1.00 0.11 0.81
+practice left steps 2: solved 7 of 12 | first join among them {'ab+cd': 6, 'none': 1} | right: 1.00 0.27 0.99 1.00 0.20 1.00 0.20 1.00 1.00 1.00 0.26 0.69
+practice mid  steps 3: solved 9 of 12 | first join among them {'bc': 8, 'none': 1} | right: 1.00 0.21 1.00 1.00 1.00 1.00 0.33 1.00 1.00 1.00 0.23 1.00
+practice mid  steps 2: solved 6 of 12 | first join among them {'none': 6} | right: 1.00 1.00 0.14 1.00 1.00 0.93 0.07 1.00 1.00 0.64 0.02 0.94
+M1 three steps, middle first: 8 of 9 after middle practice, 0 of 7 after left practice -> p = 0.0007 -> YES
+M2 two steps are enough: 7 of 12 after left practice, 6 of 12 after middle practice, p = 0.5000 -> not shown
