@@ -1,0 +1,43 @@
+gap_out   rank correlation with the time 0.28 p 0.179
+gap_x     rank correlation with the time 0.39 p 0.056
+gap_xo    rank correlation with the time 0.31 p 0.140
+top_out   rank correlation with the time -0.12 p 0.588
+top_xo    rank correlation with the time 0.13 p 0.530
+neff_out  rank correlation with the time 0.24 p 0.255
+neff_xo   rank correlation with the time 0.09 p 0.689
+pupdates  rank correlation with the time nan p nan
+mean log2 time when the strongest wave of x and out agree 9.85 (13), disagree 9.72 (11)
+205 time   491 | gap out 0.04 x 0.01 xo 0.03 | top out 4.2 | strongest out 4 x 3
+214 time   500 | gap out 0.10 x 0.04 xo 0.06 | top out 3.3 | strongest out 4 x 3
+203 time   508 | gap out 0.14 x 0.01 xo 0.13 | top out 3.3 | strongest out 4 x 3
+202 time   566 | gap out 0.10 x 0.03 xo 0.01 | top out 3.3 | strongest out 4 x 3
+208 time   583 | gap out 0.32 x 0.02 xo 0.33 | top out 3.3 | strongest out 3 x 1
+201 time   649 | gap out 0.15 x 0.06 xo 0.27 | top out 3.4 | strongest out 3 x 3
+210 time   658 | gap out 0.05 x 0.14 xo 0.22 | top out 2.9 | strongest out 5 x 5
+215 time   683 | gap out 0.18 x 0.01 xo 0.19 | top out 3.6 | strongest out 4 x 4
+221 time   687 | gap out 0.25 x 0.28 xo 0.57 | top out 3.2 | strongest out 3 x 3
+216 time   690 | gap out 0.46 x 0.16 xo 0.66 | top out 3.8 | strongest out 3 x 3
+219 time   700 | gap out 0.32 x 0.08 xo 0.40 | top out 3.4 | strongest out 4 x 4
+209 time   707 | gap out 0.38 x 0.02 xo 0.45 | top out 3.8 | strongest out 4 x 4
+217 time   708 | gap out 0.13 x 0.03 xo 0.10 | top out 3.3 | strongest out 4 x 3
+207 time   729 | gap out 0.32 x 0.17 xo 0.67 | top out 4.0 | strongest out 4 x 4
+224 time   766 | gap out 0.33 x 0.05 xo 0.30 | top out 3.4 | strongest out 4 x 2
+223 time   815 | gap out 0.46 x 0.29 xo 0.78 | top out 3.8 | strongest out 3 x 3
+218 time   840 | gap out 0.08 x 0.00 xo 0.09 | top out 3.0 | strongest out 4 x 2
+222 time   849 | gap out 0.28 x 0.11 xo 0.55 | top out 3.3 | strongest out 3 x 3
+213 time  1148 | gap out 0.48 x 0.11 xo 0.38 | top out 4.0 | strongest out 4 x 2
+220 time  1344 | gap out 0.20 x 0.10 xo 0.30 | top out 3.3 | strongest out 4 x 4
+206 time  1649 | gap out 0.17 x 0.31 xo 0.14 | top out 3.3 | strongest out 4 x 2
+204 time  1692 | gap out 0.30 x 0.12 xo 0.42 | top out 3.6 | strongest out 3 x 3
+211 time  4481 | gap out 0.19 x 0.02 xo 0.17 | top out 3.1 | strongest out 3 x 2
+212 time  4562 | gap out 0.08 x 0.16 xo 0.24 | top out 3.1 | strongest out 3 x 3
+TWINS of 212
+1 ['600', '600'] practice 1200 | out 3/4: 1.01 x 3/4: 1.16 xo 3/4 1.18 norms x.weight 56.85 k.weight 54.60 a.weight 10.51 a.bias 0.80 b.weight 6.14 b.bias 0.29 out.weight 5.49
+2 ['600', '600'] practice 1300 | out 3/4: 1.00 x 3/4: 1.16 xo 3/4 1.16 norms x.weight 56.58 k.weight 54.05 a.weight 10.48 a.bias 0.78 b.weight 6.16 b.bias 0.29 out.weight 5.43
+3 ['650', '650'] practice 1200 | out 3/4: 1.09 x 3/4: 1.20 xo 3/4 1.32 norms x.weight 56.66 k.weight 54.59 a.weight 10.47 a.bias 0.79 b.weight 6.07 b.bias 0.28 out.weight 5.40
+4 ['650', '650'] practice 1400 | out 3/4: 1.06 x 3/4: 1.15 xo 3/4 1.22 norms x.weight 55.99 k.weight 53.52 a.weight 10.53 a.bias 0.78 b.weight 6.17 b.bias 0.28 out.weight 5.52
+5 ['550', '600'] practice 1200 | out 3/4: 1.13 x 3/4: 1.18 xo 3/4 1.34 norms x.weight 56.53 k.weight 54.60 a.weight 10.46 a.bias 0.79 b.weight 6.10 b.bias 0.28 out.weight 5.40
+6 ['1800', '1350'] practice 1200 | out 3/4: 1.03 x 3/4: 1.17 xo 3/4 1.21 norms x.weight 57.07 k.weight 54.61 a.weight 10.62 a.bias 0.79 b.weight 6.23 b.bias 0.28 out.weight 5.58
+7 ['none', '3450'] practice 1100 | out 3/4: 1.07 x 3/4: 1.18 xo 3/4 1.26 norms x.weight 57.11 k.weight 55.15 a.weight 10.62 a.bias 0.80 b.weight 6.20 b.bias 0.29 out.weight 5.44
+8 ['none', '3450'] practice 1100 | out 3/4: 1.12 x 3/4: 1.20 xo 3/4 1.33 norms x.weight 57.17 k.weight 55.15 a.weight 10.61 a.bias 0.80 b.weight 6.23 b.bias 0.28 out.weight 5.44
+9 ['none'] practice 1400 | out 3/4: 1.01 x 3/4: 1.17 xo 3/4 1.18 norms x.weight 55.97 k.weight 53.52 a.weight 10.55 a.bias 0.78 b.weight 6.16 b.bias 0.28 out.weight 5.57

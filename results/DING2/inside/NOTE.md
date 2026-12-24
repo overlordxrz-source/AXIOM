@@ -7,4 +7,16 @@ Each of the 48 networks of CROSS1 was replayed on question set 11, order 0 (same
 4. **"Jump" is too strong a word here.** Without practice accuracy climbs from 10% to 95% over about 1,700 updates.
 5. **No hidden full answer found.** Making the rows of the read-out table equally long, or keeping only its best plane, uncovers nothing in a stuck network and spoils a good one ([211](rep211.txt), [203](rep203.txt)).
 6. ~~**Rounding matters.** The same start, practice, questions and order, computed with another rounding, gave network 211 its 95% at about 1,900 instead of 3,350. So "same start" does not fix the time of the slow networks.~~ *Withdrawn as written: "about 1,900" was never measured (only 86% at 1,500 and 97% at 2,000 were seen), and the program was a different one.* What was then checked with the program of CROSS1 itself: see 7.
+7. **The time is made during practice, out of nothing visible.** Checked with the program of CROSS1 itself ([grow.py](../../../experiments/ding2/grow.py), raw lines in [noise/](noise) and [twins/](twins); question set 11, order 0). Random noise of one part in a million was put on all weights either *after* practice or *before* it. Everything else (start, circle, practice, questions, order) stayed the same.
+
+|network|time in CROSS1|noise after practice|noise before practice|
+|---|---|---|---|
+|203|550|550, 550|500, 500|
+|204|800|800|650|
+|206|1,650|1,600|3,600, 1,150|
+|211|3,350|3,100, 3,400|6,050, 850, 6,000|
+|212|4,300|4,000, 4,200|600, 600, 650, 650, 550, 1,800, none, none, none (within 8,000)|
+
+   So the state at the end of practice fixes the time, and that state cannot be foreseen from the start: practice enlarges a difference of one millionth until it decides between 600 and more than 8,000 updates. **For CROSS1 this means: "the network's share .80" is not the share of the starting weights.** It also holds these accidents of practice. How much is start and how much is accident needs fresh starts and repeated practice (next test). *Limits: five starts, picked because they were already known, two of them for being slow.*
 8. **Practice picks the family, the start picks the member.** In the starting weights, before any practice, networks that end with wave 4 already have more of wave 4 than of wave 3 than those that end with wave 3 (ranking .85, chance .50, p = .003; after practice .97). ([table](family.txt))
+9. **A slow network is not simply one in which two waves tie.** Idea: two nearly equal waves in the tables block each other, and that makes the network slow. Not seen. Over the 24 practised networks a larger gap between the strongest two goes, if anything, with a *longer* time (rank correlation .28 to .39, p .06 to .18), and among the nine twins of 212 the ratio of wave 3 to wave 4 is 1.00 to 1.13 in the fast ones and 1.01 to 1.12 in the slow ones. What separates fast from slow twins is therefore elsewhere (body, table of the step numbers, memory of the optimiser) or not visible in these sums. ([table](tie.txt))
