@@ -43,3 +43,8 @@ Listing 983,396 strategies found the search from both ends ([STRAT1](../../resul
 
 ## 3. Second step (not started; the condition "device holds" was not met, only 2b can be used)
 Rivals to be named in the registration: the best known method without memory at the same total bill (both ends, peeling, plain look-up), stored finds plus editing, and a fresh system given the bill of the practice. **Payback:** cost of finding the better way, divided by the saving per later problem, must be reached inside one life.
+
+## 4. Count before any learner: are there enough ways of searching to find? (fixed 25 December 2026 before the run; proposed by the reviewer)
+A better *finder of ways of searching* can only be shown where many different ones exist; the project's floor is 20 ([levels](CONSTRUCTING_KINDS.md)). Program of STRAT1 unchanged, all 983,396 strategies up to size 16. Settings: 8, 30, 100, 200 or 400 functions; 1, 4, 30, 200 or 1,000 questions; tables that keep all entries or only the last; one seed (201): 50 listings. The form of the problem varies only between the two practice worlds of a listing.
+*Counted:* different cheapest strategies by text, then by family (same tables, same ending). **Stop: fewer than 20 different families, then no learner is built in this language.** This is an upper bound for the stricter rule "neither solves the other's problems at ten times the price". It covers this grid and size only.
+**Forecasts:** stop (.93); at most 5 families (.75).
