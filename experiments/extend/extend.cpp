@@ -71,14 +71,18 @@ int main(int ac,char**av){int part=atoi(av[1]),W=atoi(av[2]),f0=atoi(av[3]),nf=a
     Lang M;M.given=false;M.one.push_back(w);List f=build(M,B-u);Score sc=score({&f},X,hX,o);
     // verdicts: 'rule found' or 'nothing found' for the training tables, 10 expressions too long for the budget (15 to 20 words) and 10 noise tables
     int ts=0,tn=0,lg=0,ns=0;int nf=0;for(int i=0;i<10;i++)nf+=f.find(T[i])>=0;for(int i=0;i<10;i++)if(nf>1&&f.find(T[i])>=0)(i<10&&hT[i]?ts:tn)++;for(int i=0;i<10;i++){F q;do{Ex e=draw(g,15+g()%6,0,.5,false);for(int x=0;x<P;x++)q[x]=ev(e,x,0,phi,H);}while(line(q));lg+=f.find(q)>=0;for(auto&v:q)v=g()%P;ns+=f.find(q)>=0;}
+    // verdict table: 10 true lines, 10 short expressions with phi, 10 long ones, 10 noise. before = 'outside' by unequal slopes on the first 4 asked places; after = listed in the extended language
+    int bef[4]={0,0,0,0},aft[4]={0,0,0,0};vector<char>dh;vector<F>sh;for(int i=0;i<10;i++)task(sh,dh,0);auto outside=[&](const F&q){auto sl=[&](int i,int j){int d=(o[i]-o[j]+P)%P,n=(q[o[i]]-q[o[j]]+P)%P,v=1;while(d*v%P!=1)v++;return n*v%P;};int a=sl(1,0);return sl(2,0)!=a||sl(3,0)!=a;};
+    for(int kd=0;kd<4;kd++)for(int i=0;i<10;i++){F q;if(kd==0){int a=1+g()%30,b=g()%P;for(int x=0;x<P;x++)q[x]=(a*x+b)%P;}else if(kd==1)q=sh[i];else if(kd==2)do{Ex e=draw(g,15+g()%6,0,.5,false);for(int x=0;x<P;x++)q[x]=ev(e,x,0,phi,H);}while(line(q));else for(auto&v:q)v=g()%P;bef[kd]+=outside(q);aft[kd]+=nf>1&&f.find(q)>=0;}
+    printf("%d %d %d verdicts outside line %d short %d long %d noise %d | rule found line %d short %d long %d noise %d\n",part,W,fd,bef[0],bef[1],bef[2],bef[3],aft[0],aft[1],aft[2],aft[3]);
     snprintf(note,200,"tables %d common %d is_phi %d | verdict rule: short %d of %d, noise %d of %d, long %d of 10, new noise %d of 10",hf,(int)(nf>1),(int)(w==phi),ts,10-W,tn,W,lg,ns);out("rebased",sc,u+f.used,note);}
    {Lang L;L.given=false;L.one=T;List l=build(L,B);out("storeall",score({&l},X,hX,o),l.used);} {Lang L;L.given=false;L.one.push_back(T[0]);List l=build(L,4*B);out("first_x4",score({&l},X,hX,o),l.used);} one("told",phi,0);fflush(stdout);continue;}
   // parts 2 and 3
   {List l=build(Lp,B);out("plain",score({&l},X,hX,o),l.used);} 
-  {Lang L=Lp;if(ar==1){F h;for(int x=0;x<P;x++)h[x]=H[x*P];L.one.push_back(h);}else L.two.push_back(H);List l=build(L,B);if(W)out("told",score({&l},X,hX,o),l.used);}
   // every arm below spends 2/5 of B on the plain list, keeps it, and learns the frequencies of the old words from the training tables found there
   List E=build(Lp,B*2/5);vector<int>tr;vector<ll>old(10,E.used);for(int i=0;i<10;i++){int k=E.find(T[i]);if(k>=0){tr.push_back(k);old[i]=E.e[k].pos;}}int trh=0;for(int i=0;i<10;i++)trh+=hT[i]>0&&E.find(T[i])>=0;
   Lang Lo=Lp;{double n[4]={1,1,1,1};auto go=[&](auto&self,int r)->void{const Ent&e=E.e[r];n[e.op==0?0:e.op==1?1:e.op==2?2:3]++;if(e.op>=2){self(self,e.a);if(e.op==2)self(self,e.b);}};for(int t:tr)go(go,t);double z=n[0]+n[1]+n[2]+n[3];for(int i=0;i<4;i++)Lo.pr[i]=n[i]/z;}
+  if(W){Lang L=Lo;if(ar==1){F h;for(int x=0;x<P;x++)h[x]=H[x*P];L.one.push_back(h);}else L.two.push_back(H);List l=build(L,B-E.used);out("told",score({&E,&l},X,hX,o),E.used+l.used);}
   {List l=build(Lo,B-E.used);snprintf(note,200,"share u %.2f number %.2f plus %.2f phi %.2f",Lo.pr[0],Lo.pr[1],Lo.pr[2],Lo.pr[3]);out("order",score({&E,&l},X,hX,o),E.used+l.used,note);} {List l=build(Lo,4*B-E.used);out("order_x4",score({&E,&l},X,hX,o),E.used+l.used);}
   {Lang L=Lo;for(auto&t:T)L.one.push_back(t);List l=build(L,B-E.used);out("storeall",score({&E,&l},X,hX,o),E.used+l.used);}
   {ll s=E.used;int bi=0;double bh=-1e9;for(int i=0;i<10;i++){Lang L=Lo;L.one.push_back(T[i]);double h=hits(L,3*c,T,s,old,i);if(h>bh){bh=h;bi=i;}}Lang L=Lo;L.one.push_back(T[bi]);List l=build(L,B-s);snprintf(note,200,"bits %.1f",bh);out("besttable",score({&E,&l},X,hX,o),s+l.used,note);}
@@ -86,6 +90,7 @@ int main(int ac,char**av){int part=atoi(av[1]),W=atoi(av[2]),f0=atoi(av[3]),nf=a
   if(C.empty()){List l=build(Lo,B-E.used);Score s=score({&E,&l},X,hX,o);out("compress",s,l.used,"none");out("effect",s,l.used,"none");}
   else{{List l=build(with(Lo,C[0]),B-ub);out("compress",score({&E,&l},X,hX,o),ub+l.used,note);}
    ll u=ub;double bh=-1e9;size_t bi=0;for(size_t i=0;i<C.size()&&u+3*c<B*3/5;i++){double h=hits(with(Lo,C[i]),3*c,T,u,old);if(h>bh){bh=h;bi=i;}}List l=build(with(Lo,C[bi]),B-u);snprintf(note,200,"explained %zu with_h %d cands %zu bits %.1f arity %d words %d",tr.size(),trh,C.size(),bh,C[bi].ar,C[bi].words);out("effect",score({&E,&l},X,hX,o),u+l.used,note);}
+  {ll u=ub;double bh=-1e9;int bi=-1;for(size_t i=0;i<C.size()&&u+3*c<B*3/5;i++)if(C[i].ar==1){double h=hits(with(Lo,C[i]),3*c,T,u,old);if(h>bh){bh=h;bi=i;}}List l=build(bi<0?Lo:with(Lo,C[bi]),B-u);snprintf(note,200,"bits %.1f",bh);out("effect_part",score({&E,&l},X,hX,o),u+l.used,note);}
   if(part>1&&W){G H2;Ex b;do{b=draw(g,W,ar,.6,true);for(int x=0;x<P;x++)for(int y=0;y<P;y++)H2[x*P+y]=ev(b,x,y,phi,H2);}while(cnt(b,10)<2||!cnt(b,0)||(ar==2&&!cnt(b,3))||flat(H2,ar));swap(H,H2);vector<F>T2;vector<char>h2;for(int i=0;i<10;i++)task(T2,h2,0);swap(H,H2);
    vector<int>t2;vector<ll>o2(10,E.used);for(int i=0;i<10;i++){int k=E.find(T2[i]);if(k>=0){t2.push_back(k);o2[i]=E.e[k].pos;}}ll u=E.used;vector<Cand>D=cands(E,t2,u);double bh=-1e9;size_t bi=0;for(size_t i=0;i<D.size()&&u+3*c<B*3/5;i++){double h=hits(with(Lo,D[i]),3*c,T2,u,o2);if(h>bh){bh=h;bi=i;}}
    List l=build(D.empty()?Lo:with(Lo,D[bi]),B-u);snprintf(note,200,"bits %.1f",bh);out("foreign",score({&E,&l},X,hX,o),u+l.used,note);}
