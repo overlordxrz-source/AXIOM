@@ -1,0 +1,50 @@
+w_left_509_3.pt right 1.000
+w_left_501_3.pt right 1.000
+w_mid_603_3.pt right 1.000
+block_5_3_30000.pt right 1.000
+subgroups 59 (must be 59) | orders [1, 2, 3, 4, 5, 6, 10, 12, 60]
+A order 2 left         n=40  table 0.49 pick 0.50 only w_left_509_3 0.32 only w_left_501_3 0.38 only w_mid_603_3 0.49 only block_5_3_30000 0.50 oracle 0.51 smooth 0.49 search 0.75
+A order 2 right        n=40  table 0.49 pick 0.49 only w_left_509_3 0.34 only w_left_501_3 0.39 only w_mid_603_3 0.49 only block_5_3_30000 0.49 oracle 0.50 smooth 0.49 search 0.76
+A order 3 left         n=40  table 0.49 pick 0.50 only w_left_509_3 0.35 only w_left_501_3 0.36 only w_mid_603_3 0.51 only block_5_3_30000 0.44 oracle 0.51 smooth 0.52 search 0.87
+A order 3 right        n=40  table 0.49 pick 0.51 only w_left_509_3 0.34 only w_left_501_3 0.38 only w_mid_603_3 0.52 only block_5_3_30000 0.45 oracle 0.52 smooth 0.52 search 0.86
+A order 4 left         n=40  table 0.50 pick 0.57 only w_left_509_3 0.23 only w_left_501_3 0.28 only w_mid_603_3 0.49 only block_5_3_30000 0.59 oracle 0.59 smooth 0.48 search 0.94
+A order 4 right        n=40  table 0.51 pick 0.50 only w_left_509_3 0.25 only w_left_501_3 0.28 only w_mid_603_3 0.50 only block_5_3_30000 0.51 oracle 0.52 smooth 0.49 search 0.93
+A order 5 left         n=40  table 0.50 pick 0.48 only w_left_509_3 0.45 only w_left_501_3 0.48 only w_mid_603_3 0.46 only block_5_3_30000 0.47 oracle 0.50 smooth 0.56 search 0.95
+A order 5 right        n=40  table 0.51 pick 0.49 only w_left_509_3 0.46 only w_left_501_3 0.49 only w_mid_603_3 0.47 only block_5_3_30000 0.42 oracle 0.51 smooth 0.56 search 0.98
+A order 6 left         n=40  table 0.51 pick 0.55 only w_left_509_3 0.24 only w_left_501_3 0.27 only w_mid_603_3 0.56 only block_5_3_30000 0.54 oracle 0.58 smooth 0.49 search 0.98
+A order 6 right        n=40  table 0.52 pick 0.63 only w_left_509_3 0.24 only w_left_501_3 0.26 only w_mid_603_3 0.64 only block_5_3_30000 0.49 oracle 0.64 smooth 0.49 search 0.98
+A order 10 left        n=40  table 0.55 pick 0.69 only w_left_509_3 0.30 only w_left_501_3 0.32 only w_mid_603_3 0.47 only block_5_3_30000 0.72 oracle 0.72 smooth 0.49 search 1.00
+A order 10 right       n=40  table 0.55 pick 0.99 only w_left_509_3 0.32 only w_left_501_3 0.31 only w_mid_603_3 0.47 only block_5_3_30000 0.99 oracle 0.99 smooth 0.50 search 1.00
+A order 12 left        n=40  table 0.57 pick 0.72 only w_left_509_3 0.26 only w_left_501_3 0.28 only w_mid_603_3 0.73 only block_5_3_30000 0.41 oracle 0.73 smooth 0.60 search 1.00
+A order 12 right       n=40  table 0.56 pick 0.72 only w_left_509_3 0.26 only w_left_501_3 0.28 only w_mid_603_3 0.73 only block_5_3_30000 0.42 oracle 0.73 smooth 0.57 search 1.00
+B block 3 no 0         n=40  table 0.61 pick 0.76 only w_left_509_3 0.79 only w_left_501_3 0.38 only w_mid_603_3 0.54 only block_5_3_30000 0.44 oracle 0.79 smooth 0.72 search 0.61
+B block 3 no 1         n=40  table 0.57 pick 0.69 only w_left_509_3 0.71 only w_left_501_3 0.37 only w_mid_603_3 0.48 only block_5_3_30000 0.46 oracle 0.71 smooth 0.67 search 0.57
+B block 3 no 2         n=40  table 0.61 pick 0.74 only w_left_509_3 0.76 only w_left_501_3 0.39 only w_mid_603_3 0.52 only block_5_3_30000 0.50 oracle 0.76 smooth 0.73 search 0.61
+B block 3 no 3         n=40  table 0.60 pick 0.79 only w_left_509_3 0.80 only w_left_501_3 0.37 only w_mid_603_3 0.52 only block_5_3_30000 0.45 oracle 0.80 smooth 0.71 search 0.60
+B block 4 no 0         n=40  table 0.59 pick 0.60 only w_left_509_3 0.38 only w_left_501_3 0.38 only w_mid_603_3 0.62 only block_5_3_30000 0.47 oracle 0.62 smooth 0.60 search 0.59
+B block 4 no 1         n=40  table 0.61 pick 0.60 only w_left_509_3 0.37 only w_left_501_3 0.39 only w_mid_603_3 0.59 only block_5_3_30000 0.49 oracle 0.59 smooth 0.60 search 0.61
+B block 4 no 2         n=40  table 0.63 pick 0.62 only w_left_509_3 0.36 only w_left_501_3 0.41 only w_mid_603_3 0.65 only block_5_3_30000 0.45 oracle 0.65 smooth 0.62 search 0.63
+B block 4 no 3         n=40  table 0.60 pick 0.66 only w_left_509_3 0.39 only w_left_501_3 0.38 only w_mid_603_3 0.69 only block_5_3_30000 0.47 oracle 0.69 smooth 0.60 search 0.60
+B block 5 no 0         n=40  table 0.59 pick 0.57 only w_left_509_3 0.39 only w_left_501_3 0.39 only w_mid_603_3 0.51 only block_5_3_30000 0.56 oracle 0.56 smooth 0.54 search 0.59
+B block 5 no 1         n=40  table 0.57 pick 0.57 only w_left_509_3 0.37 only w_left_501_3 0.41 only w_mid_603_3 0.50 only block_5_3_30000 0.58 oracle 0.58 smooth 0.54 search 0.57
+B block 5 no 2         n=40  table 0.59 pick 0.61 only w_left_509_3 0.37 only w_left_501_3 0.41 only w_mid_603_3 0.50 only block_5_3_30000 0.63 oracle 0.63 smooth 0.54 search 0.59
+B block 5 no 3         n=40  table 0.58 pick 0.63 only w_left_509_3 0.38 only w_left_501_3 0.38 only w_mid_603_3 0.50 only block_5_3_30000 0.65 oracle 0.65 smooth 0.54 search 0.58
+C shuffled order 10 left n=40  table 0.55 pick 0.52 only w_left_509_3 0.41 only w_left_501_3 0.47 only w_mid_603_3 0.53 only block_5_3_30000 0.49 oracle 0.54 smooth 0.57 search 0.55
+C shuffled order 10 right n=40  table 0.56 pick 0.53 only w_left_509_3 0.38 only w_left_501_3 0.42 only w_mid_603_3 0.52 only block_5_3_30000 0.51 oracle 0.54 smooth 0.57 search 0.56
+C shuffled order 12 left n=40  table 0.56 pick 0.54 only w_left_509_3 0.37 only w_left_501_3 0.41 only w_mid_603_3 0.52 only block_5_3_30000 0.53 oracle 0.55 smooth 0.55 search 0.56
+C shuffled order 12 right n=40  table 0.55 pick 0.54 only w_left_509_3 0.41 only w_left_501_3 0.44 only w_mid_603_3 0.53 only block_5_3_30000 0.51 oracle 0.54 smooth 0.58 search 0.55
+mean A n=10 table 0.218 pick 0.281 oracle 0.327 smooth 0.200 search 0.565 only w_left_509_3 0.208 only w_left_501_3 0.208 only w_mid_603_3 0.251 only block_5_3_30000 0.274
+mean A n=20 table 0.331 pick 0.420 oracle 0.458 smooth 0.322 search 0.783 only w_left_509_3 0.289 only w_left_501_3 0.295 only w_mid_603_3 0.371 only block_5_3_30000 0.401
+mean A n=40 table 0.517 pick 0.596 oracle 0.611 smooth 0.518 search 0.928 only w_left_509_3 0.312 only w_left_501_3 0.338 only w_mid_603_3 0.538 only block_5_3_30000 0.532
+mean A n=80 table 0.751 pick 0.781 oracle 0.755 smooth 0.759 search 0.987 only w_left_509_3 0.346 only w_left_501_3 0.388 only w_mid_603_3 0.697 only block_5_3_30000 0.585
+mean A n=160 table 0.934 pick 0.938 oracle 0.858 smooth 0.936 search 0.999 only w_left_509_3 0.417 only w_left_501_3 0.503 only w_mid_603_3 0.810 only block_5_3_30000 0.657
+mean B n=10 table 0.334 pick 0.349 oracle 0.419 smooth 0.345 search 0.334 only w_left_509_3 0.369 only w_left_501_3 0.309 only w_mid_603_3 0.329 only block_5_3_30000 0.324
+mean B n=20 table 0.435 pick 0.499 oracle 0.546 smooth 0.451 search 0.435 only w_left_509_3 0.453 only w_left_501_3 0.360 only w_mid_603_3 0.438 only block_5_3_30000 0.427
+mean B n=40 table 0.596 pick 0.654 oracle 0.669 smooth 0.618 search 0.596 only w_left_509_3 0.504 only w_left_501_3 0.389 only w_mid_603_3 0.553 only block_5_3_30000 0.512
+mean B n=80 table 0.794 pick 0.800 oracle 0.763 smooth 0.808 search 0.794 only w_left_509_3 0.548 only w_left_501_3 0.443 only w_mid_603_3 0.657 only block_5_3_30000 0.567
+mean B n=160 table 0.946 pick 0.946 oracle 0.832 smooth 0.947 search 0.946 only w_left_509_3 0.590 only w_left_501_3 0.511 only w_mid_603_3 0.759 only block_5_3_30000 0.612
+mean C n=10 table 0.283 pick 0.285 oracle 0.345 smooth 0.293 search 0.283 only w_left_509_3 0.305 only w_left_501_3 0.305 only w_mid_603_3 0.298 only block_5_3_30000 0.293
+mean C n=20 table 0.386 pick 0.388 oracle 0.434 smooth 0.393 search 0.386 only w_left_509_3 0.366 only w_left_501_3 0.370 only w_mid_603_3 0.401 only block_5_3_30000 0.406
+mean C n=40 table 0.555 pick 0.532 oracle 0.543 smooth 0.566 search 0.555 only w_left_509_3 0.392 only w_left_501_3 0.434 only w_mid_603_3 0.525 only block_5_3_30000 0.508
+mean C n=80 table 0.767 pick 0.764 oracle 0.640 smooth 0.773 search 0.767 only w_left_509_3 0.431 only w_left_501_3 0.481 only w_mid_603_3 0.636 only block_5_3_30000 0.565
+mean C n=160 table 0.935 pick 0.935 oracle 0.748 smooth 0.940 search 0.935 only w_left_509_3 0.469 only w_left_501_3 0.572 only w_mid_603_3 0.747 only block_5_3_30000 0.622
