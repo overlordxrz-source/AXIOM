@@ -1,0 +1,180 @@
+== random equal_words 400 fresh 38604 everything 14222 whole 13957 parts 13512 hedge 18921 edit 15924 editw 12016 wholemix 13189 partsmix 13671 editmix 14757 editwmix 8840 hedgewhole 16539 editwfloor 13513 R+whole 14002 R+parts 13557 R+edit 15969 R+editw 12061 R+wholemix 13234 R+editwmix 8885
+   replicate: parts/fresh 0.350 [0.344, 0.356] | parts/whole 0.968 [0.949, 0.987] | parts/edit 0.849 [0.823, 0.875] | everything/fresh 0.368 [0.366, 0.371] | hedge/fresh 0.490 [0.487, 0.493] | hedge/parts 1.400 [1.375, 1.425]
+   word-level edit: parts/editw 1.124 [1.093, 1.157] | whole/editw 1.161 [1.131, 1.192] | editw/edit 0.755 [0.737, 0.772]
+   use of single find + mix: parts/editwmix 1.529 [1.465, 1.595] | partsmix/editwmix 1.547 [1.495, 1.598] | wholemix/editwmix 1.492 [1.441, 1.540] | everything/editwmix 1.609 [1.554, 1.664] | parts/editmix 0.916 [0.883, 0.950] | wholemix/editmix 0.894 [0.872, 0.916]
+   replay: R+parts/parts 1.003 [1.003, 1.003] | parts/R+edit 0.846 [0.821, 0.872] | parts/R+editw 1.120 [1.089, 1.153] | R+parts/R+editw 1.124 [1.093, 1.157] | R+whole/R+editw 1.161 [1.130, 1.192] | R+parts/R+edit 0.849 [0.824, 0.875]
+   floor: editwfloor/editw 1.125 [1.117, 1.134] | hedgewhole/whole 1.185 [1.174, 1.196] | hedgewhole/fresh 0.428 [0.422, 0.435]
+      whole by position 3877 3936 1630 1367 1060 707 493 360 282 245
+      parts by position 3877 3936 1392 1052 1078 763 493 363 295 265
+      edit by position 3877 3936 2858 1929 1358 821 460 274 222 190
+      editw by position 3877 3936 1814 937 557 251 183 168 151 143
+      wholemix by position 3877 2255 1571 1347 1088 865 664 576 494 454
+      editwmix by position 3877 2030 654 526 411 297 258 260 274 252
+== random full_words 400 fresh 38547 everything 12305 whole 11602 parts 11680 hedge 16533 edit 13489 editw 11204 wholemix 10328 partsmix 11431 editmix 11029 editwmix 6998 hedgewhole 13654 editwfloor 12173 R+whole 11026 R+parts 11043 R+edit 14387 R+editw 10876 R+wholemix 9744 R+editwmix 6975
+   replicate: parts/fresh 0.303 [0.297, 0.309] | parts/whole 1.007 [0.989, 1.024] | parts/edit 0.866 [0.840, 0.893] | everything/fresh 0.319 [0.316, 0.322] | hedge/fresh 0.429 [0.425, 0.432] | hedge/parts 1.416 [1.390, 1.440]
+   word-level edit: parts/editw 1.042 [1.009, 1.077] | whole/editw 1.036 [1.008, 1.063] | editw/edit 0.831 [0.810, 0.851]
+   use of single find + mix: parts/editwmix 1.669 [1.597, 1.744] | partsmix/editwmix 1.633 [1.572, 1.698] | wholemix/editwmix 1.476 [1.420, 1.533] | everything/editwmix 1.758 [1.689, 1.832] | parts/editmix 1.059 [1.022, 1.097] | wholemix/editmix 0.936 [0.911, 0.963]
+   replay: R+parts/parts 0.945 [0.933, 0.957] | parts/R+edit 0.812 [0.697, 0.898] | parts/R+editw 1.074 [0.998, 1.135] | R+parts/R+editw 1.015 [0.942, 1.073] | R+whole/R+editw 1.014 [0.943, 1.066] | R+parts/R+edit 0.768 [0.660, 0.851]
+   floor: editwfloor/editw 1.086 [1.080, 1.094] | hedgewhole/whole 1.177 [1.170, 1.184] | hedgewhole/fresh 0.354 [0.348, 0.360]
+      whole by position 3872 3931 1302 812 543 382 250 204 161 146
+      parts by position 3872 3931 1310 658 591 485 286 234 163 149
+      edit by position 3872 3931 2171 1534 937 478 248 148 83 86
+      editw by position 3872 3931 1703 828 378 170 100 87 70 66
+      wholemix by position 3872 1781 1092 900 687 568 425 376 324 302
+      editwmix by position 3872 1413 454 302 194 167 168 152 155 120
+== random full_pair 400 fresh 38547 everything 12614 whole 12153 parts 12476 hedge 16842 edit 15053 editw 11488 wholemix 10986 partsmix 11884 editmix 12263 editwmix 7651 hedgewhole 14202 editwfloor 12399 R+whole 11604 R+parts 11826 R+edit 18699 R+editw 11642 R+wholemix 10403 R+editwmix 7628
+   replicate: parts/fresh 0.324 [0.317, 0.330] | parts/whole 1.027 [1.006, 1.048] | parts/edit 0.829 [0.800, 0.859] | everything/fresh 0.327 [0.324, 0.330] | hedge/fresh 0.437 [0.433, 0.440] | hedge/parts 1.350 [1.324, 1.375]
+   word-level edit: parts/editw 1.086 [1.035, 1.133] | whole/editw 1.058 [1.011, 1.099] | editw/edit 0.763 [0.734, 0.798]
+   use of single find + mix: parts/editwmix 1.631 [1.562, 1.700] | partsmix/editwmix 1.553 [1.498, 1.611] | wholemix/editwmix 1.436 [1.385, 1.488] | everything/editwmix 1.649 [1.587, 1.712] | parts/editmix 1.017 [0.980, 1.056] | wholemix/editmix 0.896 [0.873, 0.920]
+   replay: R+parts/parts 0.948 [0.935, 0.961] | parts/R+edit 0.667 [0.494, 0.829] | parts/R+editw 1.072 [0.922, 1.186] | R+parts/R+editw 1.016 [0.879, 1.124] | R+whole/R+editw 0.997 [0.867, 1.102] | R+parts/R+edit 0.632 [0.466, 0.785]
+   floor: editwfloor/editw 1.079 [1.044, 1.101] | hedgewhole/whole 1.169 [1.157, 1.180] | hedgewhole/fresh 0.368 [0.362, 0.375]
+      whole by position 3872 3931 1400 991 705 421 298 225 164 148
+      parts by position 3872 3931 1430 866 788 562 380 275 195 177
+      edit by position 3872 3931 2767 1792 1219 622 364 229 129 126
+      editw by position 3872 3931 1540 897 416 213 140 119 85 273
+      wholemix by position 3872 1998 1244 1006 770 607 459 395 325 311
+      editwmix by position 3872 1666 587 394 253 201 190 162 172 153
+== random wide_words 400 fresh 35436 everything 11031 whole 10193 parts 10213 hedge 14770 edit 11518 editw 9819 wholemix 8994 partsmix 10182 editmix 9609 editwmix 6131 hedgewhole 11742 editwfloor 10596 R+whole 9321 R+parts 9331 R+edit 12941 R+editw 10223 R+wholemix 8103 R+editwmix 6040
+   replicate: parts/fresh 0.288 [0.283, 0.293] | parts/whole 1.002 [0.987, 1.016] | parts/edit 0.887 [0.864, 0.910] | everything/fresh 0.311 [0.308, 0.315] | hedge/fresh 0.417 [0.413, 0.421] | hedge/parts 1.446 [1.425, 1.468]
+   word-level edit: parts/editw 1.040 [1.012, 1.069] | whole/editw 1.038 [1.012, 1.066] | editw/edit 0.852 [0.833, 0.873]
+   use of single find + mix: parts/editwmix 1.666 [1.594, 1.740] | partsmix/editwmix 1.661 [1.598, 1.724] | wholemix/editwmix 1.467 [1.414, 1.521] | everything/editwmix 1.799 [1.729, 1.871] | parts/editmix 1.063 [1.024, 1.103] | wholemix/editmix 0.936 [0.909, 0.963]
+   replay: R+parts/parts 0.914 [0.894, 0.934] | parts/R+edit 0.789 [0.635, 0.921] | parts/R+editw 0.999 [0.774, 1.179] | R+parts/R+editw 0.913 [0.707, 1.079] | R+whole/R+editw 0.912 [0.707, 1.074] | R+parts/R+edit 0.721 [0.578, 0.840]
+   floor: editwfloor/editw 1.079 [1.072, 1.087] | hedgewhole/whole 1.152 [1.143, 1.161] | hedgewhole/fresh 0.331 [0.326, 0.337]
+      whole by position 3576 3624 1137 626 382 312 182 150 109 94
+      parts by position 3576 3624 994 614 455 333 205 177 124 109
+      edit by position 3576 3624 1820 1111 599 366 173 111 74 64
+      editw by position 3576 3624 1461 583 254 118 66 54 43 38
+      wholemix by position 3576 1665 983 751 553 428 320 270 231 216
+      editwmix by position 3576 1263 395 247 198 111 113 80 70 77
+== random wide_pair 400 fresh 35436 everything 10799 whole 10360 parts 10521 hedge 14411 edit 12476 editw 9735 wholemix 9058 partsmix 10026 editmix 9987 editwmix 6403 hedgewhole 11951 editwfloor 10484 R+whole 9489 R+parts 9465 R+edit 13415 R+editw 10225 R+wholemix 8282 R+editwmix 6294
+   replicate: parts/fresh 0.297 [0.292, 0.303] | parts/whole 1.016 [0.998, 1.033] | parts/edit 0.843 [0.820, 0.867] | everything/fresh 0.305 [0.301, 0.309] | hedge/fresh 0.407 [0.402, 0.411] | hedge/parts 1.370 [1.346, 1.393]
+   word-level edit: parts/editw 1.081 [1.050, 1.111] | whole/editw 1.064 [1.036, 1.094] | editw/edit 0.780 [0.763, 0.798]
+   use of single find + mix: parts/editwmix 1.643 [1.570, 1.719] | partsmix/editwmix 1.566 [1.506, 1.628] | wholemix/editwmix 1.415 [1.361, 1.471] | everything/editwmix 1.686 [1.618, 1.754] | parts/editmix 1.053 [1.013, 1.096] | wholemix/editmix 0.907 [0.882, 0.933]
+   replay: R+parts/parts 0.900 [0.880, 0.920] | parts/R+edit 0.784 [0.633, 0.913] | parts/R+editw 1.029 [0.798, 1.216] | R+parts/R+editw 0.926 [0.721, 1.090] | R+whole/R+editw 0.928 [0.719, 1.092] | R+parts/R+edit 0.706 [0.570, 0.817]
+   floor: editwfloor/editw 1.077 [1.070, 1.084] | hedgewhole/whole 1.154 [1.142, 1.164] | hedgewhole/fresh 0.337 [0.331, 0.344]
+      whole by position 3576 3624 1137 721 415 327 201 151 112 97
+      parts by position 3576 3624 1115 655 504 367 242 186 133 120
+      edit by position 3576 3624 2237 1261 782 466 212 146 87 85
+      editw by position 3576 3624 1349 630 220 121 68 56 48 43
+      wholemix by position 3576 1709 999 741 564 429 323 274 225 217
+      editwmix by position 3576 1353 428 312 235 120 97 93 82 107
+== exits equal_words 400 fresh 38604 everything 13660 whole 12838 parts 13787 hedge 18568 edit 11453 editw 10747 wholemix 12381 partsmix 13030 editmix 10411 editwmix 8324 hedgewhole 15704 editwfloor 11777 R+whole 12883 R+parts 13832 R+edit 11498 R+editw 10792 R+wholemix 12426 R+editwmix 8369
+   replicate: parts/fresh 0.357 [0.352, 0.363] | parts/whole 1.074 [1.061, 1.086] | parts/edit 1.204 [1.149, 1.254] | everything/fresh 0.354 [0.350, 0.358] | hedge/fresh 0.481 [0.477, 0.485] | hedge/parts 1.347 [1.330, 1.364]
+   word-level edit: parts/editw 1.283 [1.218, 1.339] | whole/editw 1.195 [1.135, 1.247] | editw/edit 0.938 [0.921, 0.955]
+   use of single find + mix: parts/editwmix 1.656 [1.577, 1.740] | partsmix/editwmix 1.565 [1.499, 1.634] | wholemix/editwmix 1.487 [1.426, 1.551] | everything/editwmix 1.641 [1.569, 1.718] | parts/editmix 1.324 [1.263, 1.388] | wholemix/editmix 1.189 [1.141, 1.238]
+   replay: R+parts/parts 1.003 [1.003, 1.003] | parts/R+edit 1.199 [1.144, 1.249] | parts/R+editw 1.277 [1.214, 1.333] | R+parts/R+editw 1.282 [1.216, 1.337] | R+whole/R+editw 1.194 [1.134, 1.245] | R+parts/R+edit 1.203 [1.148, 1.253]
+   floor: editwfloor/editw 1.096 [1.050, 1.129] | hedgewhole/whole 1.223 [1.218, 1.229] | hedgewhole/fresh 0.407 [0.402, 0.412]
+      whole by position 3285 4281 1131 797 801 345 461 1190 340 207
+      parts by position 3285 4281 874 1241 1670 330 641 936 293 235
+      edit by position 3285 4281 1608 592 439 267 244 383 203 150
+      editw by position 3285 4281 1230 481 469 176 141 389 171 124
+      wholemix by position 3285 2135 1048 1072 1238 601 607 1361 643 390
+      editwmix by position 3285 2515 173 336 507 262 308 421 302 215
+== exits full_words 400 fresh 38547 everything 12311 whole 11139 parts 10750 hedge 16535 edit 12125 editw 10771 wholemix 9978 partsmix 11304 editmix 8762 editwmix 6675 hedgewhole 13251 editwfloor 11591 R+whole 10857 R+parts 10404 R+edit 11893 R+editw 10640 R+wholemix 9489 R+editwmix 6658
+   replicate: parts/fresh 0.279 [0.275, 0.283] | parts/whole 0.965 [0.950, 0.981] | parts/edit 0.887 [0.854, 0.918] | everything/fresh 0.319 [0.316, 0.322] | hedge/fresh 0.429 [0.426, 0.432] | hedge/parts 1.538 [1.516, 1.560]
+   word-level edit: parts/editw 0.998 [0.970, 1.027] | whole/editw 1.034 [1.008, 1.061] | editw/edit 0.888 [0.859, 0.916]
+   use of single find + mix: parts/editwmix 1.611 [1.538, 1.687] | partsmix/editwmix 1.694 [1.626, 1.766] | wholemix/editwmix 1.495 [1.437, 1.554] | everything/editwmix 1.844 [1.763, 1.927] | parts/editmix 1.227 [1.181, 1.273] | wholemix/editmix 1.139 [1.105, 1.174]
+   replay: R+parts/parts 0.968 [0.964, 0.971] | parts/R+edit 0.904 [0.870, 0.935] | parts/R+editw 1.010 [0.984, 1.038] | R+parts/R+editw 0.978 [0.951, 1.006] | R+whole/R+editw 1.020 [0.995, 1.046] | R+parts/R+edit 0.875 [0.843, 0.905]
+   floor: editwfloor/editw 1.076 [1.067, 1.084] | hedgewhole/whole 1.190 [1.181, 1.198] | hedgewhole/fresh 0.344 [0.338, 0.350]
+      whole by position 3282 4277 1506 635 437 265 191 246 177 122
+      parts by position 3282 4277 976 525 567 260 207 334 187 134
+      edit by position 3282 4277 2383 852 446 298 178 276 72 59
+      editw by position 3282 4277 1889 530 297 171 105 88 74 57
+      wholemix by position 3282 2149 1229 715 658 485 339 472 379 270
+      editwmix by position 3282 1945 190 155 244 207 136 216 176 124
+== exits full_pair 400 fresh 38547 everything 12213 whole 11724 parts 12087 hedge 16575 edit 12886 editw 10867 wholemix 10432 partsmix 11345 editmix 9219 editwmix 7192 hedgewhole 13957 editwfloor 11821 R+whole 11504 R+parts 11639 R+edit 12503 R+editw 10768 R+wholemix 9967 R+editwmix 7193
+   replicate: parts/fresh 0.314 [0.308, 0.319] | parts/whole 1.031 [1.012, 1.050] | parts/edit 0.938 [0.906, 0.971] | everything/fresh 0.317 [0.314, 0.320] | hedge/fresh 0.430 [0.426, 0.434] | hedge/parts 1.371 [1.348, 1.394]
+   word-level edit: parts/editw 1.112 [1.074, 1.149] | whole/editw 1.079 [1.043, 1.112] | editw/edit 0.843 [0.818, 0.872]
+   use of single find + mix: parts/editwmix 1.681 [1.602, 1.761] | partsmix/editwmix 1.577 [1.515, 1.641] | wholemix/editwmix 1.450 [1.393, 1.510] | everything/editwmix 1.698 [1.627, 1.772] | parts/editmix 1.311 [1.253, 1.370] | wholemix/editmix 1.132 [1.091, 1.174]
+   replay: R+parts/parts 0.963 [0.957, 0.968] | parts/R+edit 0.967 [0.937, 0.997] | parts/R+editw 1.122 [1.085, 1.159] | R+parts/R+editw 1.081 [1.044, 1.116] | R+whole/R+editw 1.068 [1.033, 1.101] | R+parts/R+edit 0.931 [0.902, 0.960]
+   floor: editwfloor/editw 1.088 [1.067, 1.101] | hedgewhole/whole 1.190 [1.182, 1.199] | hedgewhole/fresh 0.362 [0.356, 0.368]
+      whole by position 3282 4277 1310 773 622 297 288 534 209 132
+      parts by position 3282 4277 1168 792 843 290 340 713 231 150
+      edit by position 3282 4277 2734 950 577 420 249 176 122 98
+      editw by position 3282 4277 1697 574 432 186 106 130 108 75
+      wholemix by position 3282 2011 1025 852 876 488 421 764 433 279
+      editwmix by position 3282 2070 189 217 355 268 162 282 226 141
+== exits wide_words 400 fresh 35436 everything 10834 whole 9660 parts 9728 hedge 14661 edit 10490 editw 9802 wholemix 8591 partsmix 9872 editmix 7872 editwmix 5979 hedgewhole 11243 editwfloor 10332 R+whole 9268 R+parts 9238 R+edit 10313 R+editw 9882 R+wholemix 7771 R+editwmix 5945
+   replicate: parts/fresh 0.275 [0.269, 0.280] | parts/whole 1.007 [0.991, 1.022] | parts/edit 0.927 [0.887, 0.966] | everything/fresh 0.306 [0.302, 0.310] | hedge/fresh 0.414 [0.410, 0.418] | hedge/parts 1.507 [1.484, 1.531]
+   word-level edit: parts/editw 0.992 [0.944, 1.037] | whole/editw 0.986 [0.940, 1.027] | editw/edit 0.934 [0.901, 0.970]
+   use of single find + mix: parts/editwmix 1.627 [1.542, 1.712] | partsmix/editwmix 1.651 [1.574, 1.727] | wholemix/editwmix 1.437 [1.372, 1.502] | everything/editwmix 1.812 [1.725, 1.902] | parts/editmix 1.236 [1.186, 1.286] | wholemix/editmix 1.091 [1.056, 1.128]
+   replay: R+parts/parts 0.950 [0.944, 0.955] | parts/R+edit 0.943 [0.903, 0.981] | parts/R+editw 0.984 [0.897, 1.056] | R+parts/R+editw 0.935 [0.850, 1.003] | R+whole/R+editw 0.938 [0.856, 1.003] | R+parts/R+edit 0.896 [0.858, 0.933]
+   floor: editwfloor/editw 1.054 [1.020, 1.083] | hedgewhole/whole 1.164 [1.156, 1.172] | hedgewhole/fresh 0.317 [0.311, 0.323]
+      whole by position 3006 3929 1080 501 376 204 152 213 118 82
+      parts by position 3006 3929 730 503 598 229 199 297 142 97
+      edit by position 3006 3929 1835 571 506 236 119 112 109 68
+      editw by position 3006 3929 1498 460 503 118 63 102 85 40
+      wholemix by position 3006 1839 1042 609 568 393 300 369 272 192
+      editwmix by position 3006 1670 186 151 240 210 112 192 134 77
+== exits wide_pair 400 fresh 35436 everything 10497 whole 10009 parts 10277 hedge 14262 edit 11618 editw 9841 wholemix 8613 partsmix 9636 editmix 7991 editwmix 6001 hedgewhole 11655 editwfloor 10478 R+whole 9595 R+parts 9707 R+edit 11157 R+editw 9889 R+wholemix 7907 R+editwmix 5985
+   replicate: parts/fresh 0.290 [0.284, 0.296] | parts/whole 1.027 [1.007, 1.048] | parts/edit 0.885 [0.849, 0.920] | everything/fresh 0.296 [0.292, 0.300] | hedge/fresh 0.402 [0.398, 0.407] | hedge/parts 1.388 [1.363, 1.412]
+   word-level edit: parts/editw 1.044 [1.001, 1.086] | whole/editw 1.017 [0.978, 1.053] | editw/edit 0.847 [0.827, 0.867]
+   use of single find + mix: parts/editwmix 1.712 [1.624, 1.800] | partsmix/editwmix 1.606 [1.537, 1.676] | wholemix/editwmix 1.435 [1.374, 1.496] | everything/editwmix 1.749 [1.670, 1.828] | parts/editmix 1.286 [1.231, 1.342] | wholemix/editmix 1.078 [1.039, 1.117]
+   replay: R+parts/parts 0.945 [0.939, 0.950] | parts/R+edit 0.921 [0.887, 0.953] | parts/R+editw 1.039 [0.957, 1.106] | R+parts/R+editw 0.982 [0.903, 1.044] | R+whole/R+editw 0.970 [0.897, 1.029] | R+parts/R+edit 0.870 [0.838, 0.902]
+   floor: editwfloor/editw 1.065 [1.038, 1.083] | hedgewhole/whole 1.165 [1.154, 1.175] | hedgewhole/fresh 0.329 [0.322, 0.337]
+      whole by position 3006 3929 1150 600 439 223 183 266 126 88
+      parts by position 3006 3929 1057 586 581 238 210 405 159 107
+      edit by position 3006 3929 2463 828 592 336 155 133 94 82
+      editw by position 3006 3929 1511 528 436 159 66 97 63 46
+      wholemix by position 3006 1781 978 635 608 388 302 427 292 197
+      editwmix by position 3006 1706 177 171 271 191 111 161 130 78
+== goal equal_words 400 fresh 38604 everything 13652 whole 13170 parts 15001 hedge 18590 edit 15099 editw 10918 wholemix 12153 partsmix 12831 editmix 11813 editwmix 7589 hedgewhole 16106 editwfloor 12263 R+whole 13215 R+parts 15046 R+edit 15144 R+editw 10963 R+wholemix 12198 R+editwmix 7634
+   replicate: parts/fresh 0.389 [0.382, 0.395] | parts/whole 1.139 [1.123, 1.155] | parts/edit 0.993 [0.969, 1.019] | everything/fresh 0.354 [0.351, 0.357] | hedge/fresh 0.482 [0.478, 0.485] | hedge/parts 1.239 [1.220, 1.258]
+   word-level edit: parts/editw 1.374 [1.339, 1.409] | whole/editw 1.206 [1.179, 1.235] | editw/edit 0.723 [0.712, 0.734]
+   use of single find + mix: parts/editwmix 1.977 [1.880, 2.072] | partsmix/editwmix 1.691 [1.614, 1.765] | wholemix/editwmix 1.601 [1.533, 1.669] | everything/editwmix 1.799 [1.719, 1.880] | parts/editmix 1.270 [1.227, 1.313] | wholemix/editmix 1.029 [1.001, 1.056]
+   replay: R+parts/parts 1.003 [1.003, 1.003] | parts/R+edit 0.991 [0.966, 1.015] | parts/R+editw 1.368 [1.334, 1.402] | R+parts/R+editw 1.372 [1.338, 1.408] | R+whole/R+editw 1.205 [1.177, 1.234] | R+parts/R+edit 0.994 [0.969, 1.019]
+   floor: editwfloor/editw 1.123 [1.118, 1.129] | hedgewhole/whole 1.223 [1.215, 1.231] | hedgewhole/fresh 0.417 [0.412, 0.423]
+      whole by position 3916 3958 925 870 749 367 539 1222 368 257
+      parts by position 3916 3958 620 1482 1298 321 731 1995 398 281
+      edit by position 3916 3958 1885 1506 1107 254 509 1480 289 195
+      editw by position 3916 3958 1276 556 322 190 154 217 170 160
+      wholemix by position 3916 1388 902 1207 1088 588 662 1292 631 478
+      editwmix by position 3916 1133 230 485 363 313 246 360 285 258
+== goal full_words 400 fresh 38547 everything 11722 whole 11581 parts 12712 hedge 16186 edit 13181 editw 10388 wholemix 9673 partsmix 10700 editmix 9427 editwmix 6162 hedgewhole 13726 editwfloor 11143 R+whole 10201 R+parts 11079 R+edit 12092 R+editw 10144 R+wholemix 9037 R+editwmix 6131
+   replicate: parts/fresh 0.330 [0.324, 0.336] | parts/whole 1.098 [1.081, 1.116] | parts/edit 0.964 [0.940, 0.989] | everything/fresh 0.304 [0.301, 0.307] | hedge/fresh 0.420 [0.416, 0.423] | hedge/parts 1.273 [1.252, 1.294]
+   word-level edit: parts/editw 1.224 [1.181, 1.264] | whole/editw 1.115 [1.079, 1.148] | editw/edit 0.788 [0.775, 0.805]
+   use of single find + mix: parts/editwmix 2.063 [1.980, 2.147] | partsmix/editwmix 1.737 [1.674, 1.798] | wholemix/editwmix 1.570 [1.513, 1.626] | everything/editwmix 1.902 [1.831, 1.973] | parts/editmix 1.348 [1.307, 1.391] | wholemix/editmix 1.026 [0.999, 1.053]
+   replay: R+parts/parts 0.872 [0.851, 0.891] | parts/R+edit 1.051 [1.016, 1.085] | parts/R+editw 1.253 [0.961, 1.504] | R+parts/R+editw 1.092 [0.837, 1.308] | R+whole/R+editw 1.006 [0.773, 1.200] | R+parts/R+edit 0.916 [0.886, 0.946]
+   floor: editwfloor/editw 1.073 [1.053, 1.085] | hedgewhole/whole 1.185 [1.177, 1.193] | hedgewhole/fresh 0.356 [0.351, 0.361]
+      whole by position 3912 3950 650 649 556 191 366 932 220 154
+      parts by position 3912 3950 745 1004 884 204 438 1189 222 163
+      edit by position 3912 3950 1334 1256 803 84 383 1239 147 74
+      editw by position 3912 3950 1357 434 273 85 81 150 80 65
+      wholemix by position 3912 963 449 895 841 388 473 1011 427 314
+      editwmix by position 3912 752 89 232 303 184 148 261 166 115
+== goal full_pair 400 fresh 38547 everything 11917 whole 11651 parts 13479 hedge 16420 edit 14121 editw 10328 wholemix 10014 partsmix 10981 editmix 9705 editwmix 6447 hedgewhole 13947 editwfloor 11154 R+whole 10262 R+parts 11228 R+edit 12693 R+editw 9082 R+wholemix 9355 R+editwmix 6380
+   replicate: parts/fresh 0.350 [0.343, 0.356] | parts/whole 1.157 [1.139, 1.176] | parts/edit 0.955 [0.929, 0.980] | everything/fresh 0.309 [0.306, 0.312] | hedge/fresh 0.426 [0.422, 0.430] | hedge/parts 1.218 [1.198, 1.238]
+   word-level edit: parts/editw 1.305 [1.256, 1.350] | whole/editw 1.128 [1.087, 1.163] | editw/edit 0.731 [0.715, 0.751]
+   use of single find + mix: parts/editwmix 2.091 [2.005, 2.179] | partsmix/editwmix 1.703 [1.640, 1.766] | wholemix/editwmix 1.553 [1.497, 1.610] | everything/editwmix 1.849 [1.782, 1.917] | parts/editmix 1.389 [1.348, 1.430] | wholemix/editmix 1.032 [1.006, 1.056]
+   replay: R+parts/parts 0.833 [0.814, 0.852] | parts/R+edit 1.062 [1.023, 1.099] | parts/R+editw 1.484 [1.378, 1.577] | R+parts/R+editw 1.236 [1.148, 1.309] | R+whole/R+editw 1.130 [1.052, 1.193] | R+parts/R+edit 0.885 [0.853, 0.914]
+   floor: editwfloor/editw 1.080 [1.056, 1.095] | hedgewhole/whole 1.197 [1.189, 1.205] | hedgewhole/fresh 0.362 [0.357, 0.367]
+      whole by position 3912 3950 788 701 522 205 367 833 222 151
+      parts by position 3912 3950 683 1368 1045 254 482 1328 271 187
+      edit by position 3912 3950 1842 1424 911 168 416 1164 205 130
+      editw by position 3912 3950 1139 466 320 109 96 153 99 84
+      wholemix by position 3912 1168 641 923 806 389 478 955 424 318
+      editwmix by position 3912 858 115 263 303 221 186 254 195 141
+== goal wide_words 400 fresh 35436 everything 10436 whole 9951 parts 11240 hedge 14391 edit 11586 editw 9515 wholemix 8243 partsmix 9424 editmix 7789 editwmix 5277 hedgewhole 11711 editwfloor 10028 R+whole 7979 R+parts 8727 R+edit 10531 R+editw 7862 R+wholemix 7131 R+editwmix 5165
+   replicate: parts/fresh 0.317 [0.311, 0.324] | parts/whole 1.129 [1.111, 1.149] | parts/edit 0.970 [0.944, 0.996] | everything/fresh 0.294 [0.291, 0.298] | hedge/fresh 0.406 [0.402, 0.410] | hedge/parts 1.280 [1.260, 1.301]
+   word-level edit: parts/editw 1.181 [1.139, 1.222] | whole/editw 1.046 [1.011, 1.079] | editw/edit 0.821 [0.808, 0.838]
+   use of single find + mix: parts/editwmix 2.130 [2.040, 2.219] | partsmix/editwmix 1.786 [1.718, 1.856] | wholemix/editwmix 1.562 [1.501, 1.624] | everything/editwmix 1.978 [1.899, 2.056] | parts/editmix 1.443 [1.398, 1.489] | wholemix/editmix 1.058 [1.028, 1.089]
+   replay: R+parts/parts 0.776 [0.754, 0.798] | parts/R+edit 1.067 [0.954, 1.167] | parts/R+editw 1.430 [1.255, 1.571] | R+parts/R+editw 1.110 [0.977, 1.215] | R+whole/R+editw 1.015 [0.892, 1.110] | R+parts/R+edit 0.829 [0.737, 0.906]
+   floor: editwfloor/editw 1.054 [1.033, 1.070] | hedgewhole/whole 1.177 [1.169, 1.185] | hedgewhole/fresh 0.330 [0.325, 0.336]
+      whole by position 3609 3604 560 508 404 132 249 640 152 93
+      parts by position 3609 3604 626 905 771 177 319 926 183 119
+      edit by position 3609 3604 1188 1029 634 138 330 928 79 48
+      editw by position 3609 3604 1331 377 212 130 62 111 48 31
+      wholemix by position 3609 910 425 727 651 287 362 741 318 214
+      editwmix by position 3609 688 124 218 163 65 113 170 73 54
+== goal wide_pair 400 fresh 35436 everything 10260 whole 10060 parts 11694 hedge 14127 edit 12321 editw 9759 wholemix 8250 partsmix 9268 editmix 7884 editwmix 5470 hedgewhole 11821 editwfloor 9849 R+whole 8140 R+parts 8744 R+edit 10863 R+editw 8103 R+wholemix 7343 R+editwmix 5375
+   replicate: parts/fresh 0.330 [0.323, 0.338] | parts/whole 1.162 [1.140, 1.185] | parts/edit 0.949 [0.919, 0.979] | everything/fresh 0.290 [0.286, 0.293] | hedge/fresh 0.399 [0.394, 0.403] | hedge/parts 1.208 [1.186, 1.230]
+   word-level edit: parts/editw 1.198 [1.094, 1.281] | whole/editw 1.031 [0.941, 1.100] | editw/edit 0.792 [0.752, 0.854]
+   use of single find + mix: parts/editwmix 2.138 [2.033, 2.243] | partsmix/editwmix 1.694 [1.621, 1.768] | wholemix/editwmix 1.508 [1.443, 1.574] | everything/editwmix 1.876 [1.793, 1.957] | parts/editmix 1.483 [1.430, 1.538] | wholemix/editmix 1.046 [1.016, 1.077]
+   replay: R+parts/parts 0.748 [0.725, 0.771] | parts/R+edit 1.077 [0.966, 1.179] | parts/R+editw 1.443 [1.249, 1.623] | R+parts/R+editw 1.079 [0.933, 1.214] | R+whole/R+editw 1.005 [0.869, 1.130] | R+parts/R+edit 0.805 [0.721, 0.879]
+   floor: editwfloor/editw 1.009 [0.931, 1.064] | hedgewhole/whole 1.175 [1.166, 1.184] | hedgewhole/fresh 0.334 [0.328, 0.339]
+      whole by position 3609 3604 625 501 403 148 258 646 163 103
+      parts by position 3609 3604 650 1064 834 188 378 1024 207 136
+      edit by position 3609 3604 1700 1145 671 176 344 925 93 55
+      editw by position 3609 3604 1146 476 214 442 63 109 53 43
+      wholemix by position 3609 965 472 714 616 290 348 716 310 211
+      editwmix by position 3609 727 160 217 174 96 116 216 87 69

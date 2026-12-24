@@ -1,0 +1,13 @@
+equal words fresh 1 in [9, 4313, 4284, 3846, 4461, 4431, 3963, 4620, 4588, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.06640 drawn 0.06750 z +1.1 | target 1 exact 0.00909 drawn 0.00931 z +0.8 
+equal pair fresh 1 in [9, 4313, 4284, 3846, 4461, 4431, 3963, 4620, 4588, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.06640 drawn 0.06657 z +0.2 | target 1 exact 0.00909 drawn 0.00857 z -1.9 
+full words fresh 1 in [7, 4313, 4284, 3846, 4513, 4482, 3963, 4620, 4431, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.05416 drawn 0.05390 z -0.3 | target 1 exact 0.00629 drawn 0.00617 z -0.5 
+full pair fresh 1 in [7, 4313, 4284, 3846, 4513, 4482, 3963, 4620, 4431, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.06640 drawn 0.06675 z +0.3 | target 1 exact 0.00909 drawn 0.00936 z +1.0 
+wide words fresh 1 in [6, 3235, 3213, 2884, 4461, 4431, 3963, 4620, 4534, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.06080 drawn 0.06110 z +0.3 | target 1 exact 0.00811 drawn 0.00813 z +0.1 
+wide pair fresh 1 in [6, 3235, 3213, 2884, 4461, 4431, 3963, 4620, 4534, 4088]
+   mu=1 equals fresh, fine 0 True    mu=1 equals fresh, fine 1 True | target 2 exact 0.06814 drawn 0.06787 z -0.3 | target 1 exact 0.00979 drawn 0.01008 z +1.0 
+worst z 1.8919633512112488

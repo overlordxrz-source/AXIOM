@@ -25,4 +25,5 @@ Anything between: mixed, no claim. **Broken, nothing is read,** if in the scramb
 ---
 **Added after the run (24 December 2026); nothing above was changed.**
 - *Mistake in the registration:* with "=" as the only sign, the two ways of bookkeeping are the same, so there are **five distinct main cells, not six.** The answers are the same counted either way.
-- *A: yes. B: no, dropped. C: yes.* The rule for "broken" did not fire. It looked at one side only: in the scrambled control the self-chosen strengths made life 3 to 4 times *dearer* than starting fresh. Reading: [the check, 4d](../assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md).
+- *After [review](../reviews/REVIEW_MAPS1.md):* the arm *edit* was not "the strongest other explanation", as said above. It had to redraw a formula as a whole. An editor that changes single words beats *parts* in all five cells, so C is "yes" only against the registered arm and **no conclusion is drawn from it.**
+- *A: yes. B: no, dropped. C: yes as registered.* The rule for "broken" did not fire. It looked at one side only: in the scrambled control the self-chosen strengths made life 3 to 4 times *dearer* than starting fresh. Reading: [the check, 4d](../assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md).
