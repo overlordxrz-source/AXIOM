@@ -5,6 +5,8 @@
 
 > **Corrected the same night, four errors of mine.** (1) ~~Capability 3 is met without experience.~~ No: we supplied the rule, and by our own definition that does not count. (2) ~~K1 stops.~~ On the published figures K1 *passes*; K2 is undecided. (3) ~~Both worlds fail for the same reason.~~ They do not. (4) ~~No size limit was hit.~~ 85 of the 92 failures hit it. Baxter's theorem was also stated too broadly (section 4).
 
+> **24 December: the small machines are closed for capabilities 3 and 4.** At equal cost random descriptions prove as many hard machines as the reaction rule (177 against 173 of 254, [reading, section 2b](../../results/NEVER/READING_RUNGS.md)). Five of the 342 leftovers do stop; none was ever proved.
+
 ## 1. Small machines: the problem gives its description away (gate K0: stop)
 **Method, no memory, no named kind:** two stretches of tape count as the same if the machine *reacts* to them alike: entered in any state, it leaves in the same state, and what it leaves behind is again alike, down to a small depth. One representative per class gives a finite description; the unchanged checker then says whether it proves anything. Code `react.cpp`, `k0.py`; figures [k0](../../results/NEVER/k0.txt), [k0b](../../results/NEVER/k0b.txt).
 

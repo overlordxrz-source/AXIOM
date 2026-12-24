@@ -1,6 +1,8 @@
 # What can a better way of discovering save at most? (ceiling for the owner's capability 4)
 *23 December 2026, night. Elementary; known in substance (section 6). [Independently reviewed](../../reviews/REVIEW_CARRIED_OVER.md) the same night: proofs and numbers hold, three conclusions did not; corrected in place, old wording struck through ([own check](../../../results/LADDER/after_review.txt) of the review's figures: all match). Checks: [code](../../../experiments/ladder/ceiling.py), [output](../../../results/LADDER/ceiling.txt). Builds on [COST_OF_EXPERIENCE](COST_OF_EXPERIENCE.md), which already asked on 20 December "does discovery itself improve?" and named the test: a change of world.*
 
+> **Hidden assumption found on 24 December, after the review; neither of us had named it. Not reviewed.** Section 2 lets the newcomer *see every solution*, also those it did not find. If it sees only what it finds itself within a budget per problem, **the limit of ℓ bits does not hold** (section 2b): 6.5 bits carried over saved up to 2,128 bits. So the limit is one for *taught* newcomers. For newcomers who must discover by themselves, which is the case the founding idea is about, the advantage can last for up to about 2^ℓ *problems*. Points 1 and 4 below are to be read with that condition.
+
 **In short.** Wipe everything a system knows, keep only its improved way of discovering (length ℓ bits), and send it into a new field.
 1. Over the *whole* field, however long, it saves at most ℓ bits of surprise against a fresh learner that has the same language and mixes everything in it. **This does not limit the number of tries:** in made-up examples 10 bits saved gave 8, 12 and 20 doublings of tries, and in the flattest one 7.7 bits gave 53. And it holds for *anything* of ℓ bits, stored contents included; it is not special to capability 4.
 2. In *computing* it can save up to a factor 2^ℓ. ~~It is the only place where a large gain can come from.~~ (In section 4 the 9.9 bits of surprise *are* the factor 965.)
@@ -16,6 +18,21 @@ A *way of discovering* M is a program that, given what has been solved in this f
 *Proof.* The fresh learner mixes all ways of discovering M′ with weights 2^(−ℓ(M′)); these add up to at most 1. So it gives the sequence at least the probability 2^(−ℓ(M)) · M(S_1 … S_n). Take logarithms. ∎
 *Check of the code, no evidence (it tests an identity):* 4,000 random families, exceeded 0 times; the bound is reached (1.000 of it). Control, a fresh learner that does not have M in its language: exceeded 3,408 times.
 **Limits.** This is about surprise, not tries: for tries in total see the example in section 4. It is relative to the shared language. And the fresh learner's mixing is *not* charged here; that is section 3.
+
+## 2b. When the newcomer sees only what it finds itself
+On a problem it failed, a learner knows only that the candidates it tried were wrong. It has no S_k to learn from, so the step "mix, then update on S_1 … S_{k−1}" is not available, and the proof of section 2 says nothing.
+*Example, simulated* ([code](../../../experiments/ladder/unseen.py), [output](../../../results/LADDER/unseen.txt)): 90 ways = 6.5 bits, 720 candidates per way, 400 problems, newcomer with exact Bayes that learns from failures too.
+|tries allowed per problem|surprise saved, solutions shown|surprise saved, only own finds|solved by newcomer / with M|
+|---|---|---|---|
+|72|6.5|2,128|7.5 / 40|
+|360|6.5|800|139 / 200|
+|720|6.5|271|354 / 400|
+|7,200|6.5|29|396 / 400|
+|64,800 (enough for everything)|6.5|6.5|400 / 400|
+
+**What holds instead.** Let M solve a problem of the field from an empty history within the budget with probability at least q, independently for each problem. A newcomer that gives each problem's whole budget to one way of discovering, going through all ways of length up to ℓ(M) again and again, succeeds after at most 2^ℓ(M)/q problems on average.
+*Proof.* A prefix-free code has at most 2^ℓ words of length up to ℓ (Kraft). So M gets its turn once in every 2^ℓ problems, and each turn succeeds with probability at least q. ∎ (It must know a limit for the length; without one, rounds with growing limits cost a constant factor. This is an upper limit for the newcomer's delay; a cleverer one may be faster.)
+**Reading.** Shown the answers, a newcomer catches up after ℓ bits of surprise. Left to itself with a budget, it may need up to about 2^ℓ problems. At 10 bits that is about a thousand, at 30 bits a billion. *This is where experience can matter most, and it is a statement about budgets, not about information.*
 
 ## 3. Ceiling in computing
 **If a solution can be checked, a fresh learner finds it in at most 2^ℓ(M) times the time M needs** (plus the cost of switching): run every M′ with the share 2^(−ℓ(M′)) of the time. (Levin's search. M must *list* its candidates in order, the time includes the checks, and if a problem has several solutions each way must run on its own history.) So with the same language nothing is ever strictly unavailable, only too dear. "Previously unavailable" has to mean *beyond the budget before, within it afterwards*. This is the project's old distinction: representable, reachable, learned.
@@ -35,6 +52,17 @@ Surprise saved: 9.9 bits in every row, as section 2 says. ~~So capability 4 pays
 
 ## 5. Stairs
 Finding a mechanism of 30 bits: at once 5.4·10^8 tries; in three steps 1,536; with the middle step missing 524,800; in three steps with a choice that grows by one bit each time 3,584. Each step must be rewarded *by itself* on some problem that comes in time. This is one form in which "knowledge that builds on knowledge" can beat a single blind search, and also where it breaks: one missing rung. **It also breaks through false steps that are rewarded:** with f of them beside each true step, all followed, three rungs of 1,024 cost 3,072 tries at f = 0, 136,192 at f = 10, 11 million at f = 102. Reading a growing store is not charged here.
+
+## 5b. Better search order or better representation? What this framework can and cannot tell apart
+**If the only access to a problem is to test a candidate and hear right or wrong, and computing between tests is free, every solver is an order.** *Proof.* Until the first success all replies are "wrong". So the next candidate depends only on what the solver knew before, its random numbers and the number of tests made. That is an order of candidates. ∎
+So in such a world a "representation" can do nothing that an order could not do, and counting tries can never show capability 3 as distinct from 2. Sections 1 and 2 describe exactly such a world: M is a distribution over candidates. **The ceiling therefore says nothing about representation discovery as opposed to ordering.**
+A representation can do more than an order only where at least one of these holds, and a test for capability 3 has to show which:
+1. **Questions tell more than right or wrong** (the machine's reactions in gate K0, F010's readings).
+2. **One operation settles many candidates at once** (elimination for even/odd rules).
+3. **Computing is charged,** and the new description makes it cheaper, or brings into the budget what was beyond it.
+
+In a language that can express every program even this is again an order, one over programs (Levin's search). So the difference is relative to a language, a way of asking and a budget. It is not absolute.
+*Not reviewed.*
 
 ## 6. Known work
 - Section 2 is the standard bound for mixtures; section 3 is Levin's search. For transfer between tasks: [Mahmud and Ray 2007](https://papers.nips.cc/paper_files/paper/2007/hash/b83aac23b9528732c23cc7352950e880-Abstract.html) (search summary only). A system built on it: Schmidhuber's OOPS, 2004 (raw notes, not rechecked).

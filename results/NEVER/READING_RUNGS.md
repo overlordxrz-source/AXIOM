@@ -40,5 +40,20 @@ So the middle step is not shown to be more than detail; **the last one clearly i
 - The 52% belong to the deeper rule, which asks for the exits at three places *while building*. Combining afterwards does not give that.
 - **Kind of negative:** one pair of descriptions, one way of combining (product). It says nothing about combining while building, or about choosing the partner for the machine at hand.
 
-## 3. What follows
+## 2b. Random descriptions at full cost: the stop rule fires (24 December)
+Forecast #39 and the stop rule ("at least 80% as many as the reaction rule at equal cost: no learner on this world") were fixed before the run. A try: draw a description with K classes at random, run the unchanged checker, charge every move; sides alternate. [Output](blindcost.txt), [checks](blindcheck.txt), [stops](hardstop.txt).
+|moves allowed per machine|reaction rule|random, 30 classes|random, 110 classes|
+|---|---|---|---|
+|10,000|56|62|91|
+|100,000|164|135|164|
+|1,000,000|173|170|190|
+
+**At equal mean cost (104,750 moves) random descriptions prove 177 of the 254 hard machines, the reaction rule 173:** 1.02 [0.96, 1.09], branches resampled, size (110) chosen on the other half of the branches. 110 was the largest size in the grid; 180 and 250 classes do about as well (after the fact).
+- **So these machines are not hard in the sense needed.** Plain search failed because it goes through *small* descriptions first; larger ones that work are plentiful, and drawing blindly finds them. The reaction rule's success is matched by luck.
+- **Stop: no learner is built on this world,** for capability 3 or 4. This overrides section 3 below.
+- *Not everything is luck:* on the 129 hard machines that windows leave, repeated blocks prove 101 at 235,309 moves on average, random 85 at 386,330, the reaction rule 84 at 118,845.
+- **Controls:** all 190 proofs confirmed by a separate checker; 0 of 172 stopping machines proved with 110 classes. **Five of the 342 leftovers do stop** (after 20,397 to 11,821,233 steps), found by running all of them for 50 million steps. None of the five was ever proved by any method. So 337, not 342, may never stop, and of the 17 that windows, blocks and the reaction rule leave, five stop.
+- **Lesson for the next world, to be checked first:** *how often does a blind candidate succeed, at full cost?* Where solutions are plentiful nothing about discovery can be learned.
+
+## 3. What follows (before section 2b; superseded)
 Small machines can answer: *can a system form such a rule step by step at all, against blind descriptions at equal cost, and does practice on easy machines help?* ~~They cannot show a large saving from experience.~~ Open, see section 1. The weak point stays: whoever writes the language of rules already knows this rule. ~~Proposed remedy: have it written by someone who has seen only the problem.~~ That does not cure it: any fresh agent knows the textbook idea behind the rule. So: report how long the rule is in the chosen language, and how often blind search among rules finds it.

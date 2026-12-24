@@ -128,3 +128,12 @@ Readings and tests: [theory note](research/ideas/I2_I3_THEORY.md) (in progress).
 ## I-2, a data point from LIVE2: 2026-12-23
 Two ways with equal success (4.0 and 3.9 in 100) solve largely different problems (157 and 150 by one only). Running both beats two similar ways by .87 per 100 [0.38, 1.35]. This is diversification: no part of a failed attempt was used. Synthesis from failures stays untested.
 **First small count of synthesis, same night, exploratory:** two descriptions that both fail on 228 machines, combined, prove 25; with a *blind* partner of the same size 29 to 33. No synthesis shown for this pair and this way of combining ([reading](results/NEVER/READING_RUNGS.md)).
+
+## I-2, three forms kept apart: 2026-12-24
+**Owner, verbatim** ([message](research/directives/2026-12-24_THREE_FORMS_OF_COMPLEMENTARITY.md)): "1. Different pathways independently solve different problems. 2. Different pathways contain complementary partial information that can be combined to solve problems neither solves individually. 3. Combining those partial structures produces a reusable representation or reasoning mechanism that subsequently improves discovery on unfamiliar problems."
+|form|state on 24 December|what would test it|
+|---|---|---|
+|1|**exploratory evidence** from LIVE2: memory with cosine closes .87 more per 100 [0.38, 1.35] than the best two word orders (strict filter .58 [0.10, 1.00]). Seen after the verdict, on fields now used up. That *memory* is needed is not shown: no order without memory was as strong as cosine and as different from it. LIVE2's registered verdict on its own question (dropped) is unchanged|[outline of a confirmation](research/designs/COMPLEMENTARITY_CONFIRMATION.md)|
+|2|**negative for one implementation:** two failing descriptions combined, no better than a blind partner ([reading](results/NEVER/READING_RUNGS.md), section 2)|joint bundle against a blind partner of equal strength, same outline|
+|3|**open,** never tested|only after 2 is shown somewhere|
+
