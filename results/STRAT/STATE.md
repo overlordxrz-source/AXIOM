@@ -1,0 +1,7 @@
+# STRAT: state (24 December 2026, practice only, nothing registered, not reviewed)
+**Question:** can a system find search from both ends itself, and can earlier finds make the next find cheaper?
+1. **First language** (`strat.cpp`, `find.cpp`): the step where the two ends meet was built in. Only working backwards (writing a table) was found. *Told to the owner as a correction.* A table with one entry per place works in all 55 worlds with a single answer per question and fails in all 53 with several.
+2. **Flat language** (`flat.cpp`, separate count `flat_count.py`, equal at every size 7 to 16): no "backwards", no "meet"; all pairs and "one table of all pairs" are members. 983,396 strategies up to size 16. **Listing all of them finds search from both ends** (seed 1: 0.058 of the price of all pairs, all targets solved in new worlds of three kinds). Credit: the language and the listing, not a learner. The designer of the language knew the answer: table, look-up, PROBLEM as a word, loops over single values were supplied.
+3. **Three different winners over nine settings** (seed 11, `practice/map_seed11/`): all pairs, table of all pairs, both ends.
+4. **Learned weights of building blocks, on paper** (`boot_count.py`): after one earlier find (the big table) search from both ends comes 2.7 times earlier; ceiling, learned from the target itself, about 80 times. Forecast "at least 10 times" (.80) missed.
+**Next:** a builder that reuses whole pieces, not only weights, against that weight learner and blind listing; then register on new seeds.

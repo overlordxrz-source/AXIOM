@@ -1,11 +1,12 @@
 """Before the Ding II, pilot. A hidden rule f moves 59 opaque symbols round one cycle. Question: where is x after k moves?
 Phase 1 (k<=8): 'step' shows every symbol on the way, one per loop; 'twin' gets the same 472 answers, unchained, in two loops, same number of updates and loops charged; 'none' skips it.
+'scram' gets the same answers in the same eight loops, but in a fixed scrambled order, so that no single step repeated gives them; 'power' steps with f^7 instead of f (same circle, wrong step).
 Phase 2: direct answers for some pairs with k>8, two loops only. Score: unseen pairs with k>8.
 python3 pilot.py ARM SEED DIRECT PHASE1_UPDATES PHASE2_UPDATES [wd]"""
 import sys,time,torch,torch.nn as nn
 arm,seed,direct,u1,u2=sys.argv[1],*map(int,sys.argv[2:6]); wd=float(sys.argv[6]) if len(sys.argv)>6 else 1.0
 torch.set_num_threads(1); g=torch.Generator().manual_seed(seed); torch.manual_seed(seed)
-P=59; D=128; W=512
+P=59; D=64; W=256
 cyc=torch.randperm(P,generator=g); pos=torch.empty(P,dtype=torch.long); pos[cyc]=torch.arange(P)
 def ans(x,k): return cyc[(pos[x]+k)%P]
 class Net(nn.Module):
@@ -15,6 +16,7 @@ class Net(nn.Module):
         h=s.x(x); q=s.k(k); o=[]
         for _ in range(loops): h=h+s.b(torch.relu(s.a(torch.cat([h,q],-1)))); o.append(s.out(h))
         return o
+SIG=list(range(1,9)) if arm!='scram' else [4,7,1,8,3,6,2,5]; MULT=7 if arm=='power' else 1
 net=Net(); opt=torch.optim.AdamW(net.parameters(),lr=1e-3,weight_decay=wd,betas=(.9,.98)); ce=nn.CrossEntropyLoss()
 X,K=torch.meshgrid(torch.arange(P),torch.arange(1,P),indexing='ij'); X=X.flatten(); K=K.flatten(); lo=K<=8
 xs,ks=X[lo],K[lo]; hi=torch.where(~lo)[0]; hi=hi[torch.randperm(len(hi),generator=g)]; tr,te=hi[:direct],hi[direct:]
@@ -22,9 +24,9 @@ t0=time.time()
 if arm!='none':
     for i in range(u1):
         opt.zero_grad()
-        if arm=='step':
+        if arm in('step','scram','power')::
             o=net(xs,ks,8); loss=0; m=0
-            for j in range(8): w=ks>j; loss=loss+ce(o[j][w],ans(xs[w],torch.full_like(xs[w],j+1)))*w.sum(); m+=w.sum()
+            for j in range(8): q=SIG[j]; w=ks>=q; loss=loss+ce(o[j][w],ans(xs[w],torch.full_like(xs[w],q*MULT%P)))*w.sum(); m+=w.sum()
             loss=loss/m
         else: loss=ce(net(xs,ks,2)[-1],ans(xs,ks))
         loss.backward(); opt.step()
