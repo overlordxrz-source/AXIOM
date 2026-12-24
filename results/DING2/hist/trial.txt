@@ -1,0 +1,16 @@
+NET steps of 1 seed 1 updates 1100 wave 4 share 0.15
+NET steps of 1 seed 2 updates 1400 wave 4 share 0.14
+NET steps of 7 seed 1 updates 800 wave 8 share 0.10
+NET steps of 7 seed 2 updates 1000 wave 8 share 0.11
+SWAP donor 1 1 wave 4 receiver 1 2 wave 4 | no renaming 0.29 | predicted m 1: 0.29 | best m 1: 0.29 | mean of the other m 0.01 | untrained donor 0.00 | shuffled donor 0.00
+SWAP donor 1 1 wave 4 receiver 7 1 wave 8 | no renaming 0.00 | predicted m 29: 0.01 | best m 7: 0.42 | mean of the other m 0.02 | untrained donor 0.03 | shuffled donor 0.04
+SWAP donor 1 1 wave 4 receiver 7 2 wave 8 | no renaming 0.00 | predicted m 29: 0.00 | best m 7: 0.42 | mean of the other m 0.03 | untrained donor 0.08 | shuffled donor 0.02
+SWAP donor 1 2 wave 4 receiver 1 1 wave 4 | no renaming 0.57 | predicted m 1: 0.57 | best m 1: 0.57 | mean of the other m 0.02 | untrained donor 0.02 | shuffled donor 0.01
+SWAP donor 1 2 wave 4 receiver 7 1 wave 8 | no renaming 0.00 | predicted m 29: 0.03 | best m 7: 0.34 | mean of the other m 0.03 | untrained donor 0.03 | shuffled donor 0.00
+SWAP donor 1 2 wave 4 receiver 7 2 wave 8 | no renaming 0.00 | predicted m 29: 0.02 | best m 7: 0.15 | mean of the other m 0.02 | untrained donor 0.08 | shuffled donor 0.00
+SWAP donor 7 1 wave 8 receiver 1 1 wave 4 | no renaming 0.01 | predicted m 2: 0.01 | best m 17: 0.24 | mean of the other m 0.02 | untrained donor 0.00 | shuffled donor 0.02
+SWAP donor 7 1 wave 8 receiver 1 2 wave 4 | no renaming 0.00 | predicted m 2: 0.00 | best m 17: 0.23 | mean of the other m 0.02 | untrained donor 0.00 | shuffled donor 0.01
+SWAP donor 7 1 wave 8 receiver 7 2 wave 8 | no renaming 0.24 | predicted m 1: 0.24 | best m 1: 0.24 | mean of the other m 0.01 | untrained donor 0.00 | shuffled donor 0.04
+SWAP donor 7 2 wave 8 receiver 1 1 wave 4 | no renaming 0.00 | predicted m 2: 0.01 | best m 17: 0.34 | mean of the other m 0.03 | untrained donor 0.00 | shuffled donor 0.02
+SWAP donor 7 2 wave 8 receiver 1 2 wave 4 | no renaming 0.00 | predicted m 2: 0.00 | best m 17: 0.26 | mean of the other m 0.02 | untrained donor 0.00 | shuffled donor 0.00
+SWAP donor 7 2 wave 8 receiver 7 1 wave 8 | no renaming 0.40 | predicted m 1: 0.40 | best m 1: 0.40 | mean of the other m 0.01 | untrained donor 0.01 | shuffled donor 0.00

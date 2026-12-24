@@ -1,0 +1,15 @@
+R1 ('a5', 'rec', 1, 256, 15000) 4 symbols: median 0.081 [0.070, 0.110], solved (.95) 0 of 10 | 3 symbols median 0.982 | same after shuffle 0.13 | another order 0.24 chance 0.24 | mult per question 102144, training 4.7e12
+R3 ('a5', 'rec', 3, 256, 15000) 4 symbols: median 1.000 [0.197, 1.000], solved (.95) 6 of 10 | 3 symbols median 1.000 | same after shuffle 0.07 | another order 0.00 chance 0.00 | mult per question 298752, training 13.8e12
+F3 ('a5', 'ff', 3, 256, 15000) 4 symbols: median 1.000 [0.756, 1.000], solved (.95) 9 of 10 | 3 symbols median 1.000 | same after shuffle 0.07 | another order 0.00 chance 0.00 | mult per question 298752, training 13.8e12
+O3 ('a5', 'once', 3, 256, 15000) 4 symbols: median 1.000 [0.999, 1.000], solved (.95) 10 of 10 | 3 symbols median 1.000 | same after shuffle 0.07 | another order 0.00 chance 0.00 | mult per question 118528, training 5.5e12
+W1 ('a5', 'rec', 1, 768, 15000) 4 symbols: median 0.337 [0.181, 0.417], solved (.95) 0 of 10 | 3 symbols median 1.000 | same after shuffle 0.04 | another order 0.24 chance 0.24 | mult per question 298752, training 13.8e12
+L1 ('a5', 'rec', 1, 256, 45000) 4 symbols: median 0.094 [0.084, 0.125], solved (.95) 0 of 10 | 3 symbols median 0.996 | same after shuffle 0.10 | another order 0.25 chance 0.24 | mult per question 102144, training 14.1e12
+P1 ('a5', 'sumpos', 1, 256, 15000) 4 symbols: median 0.052 [0.023, 0.058], solved (.95) 0 of 10 | 3 symbols median 0.941 | same after shuffle 0.49 | another order 0.26 chance 0.24 | mult per question 249600, training 11.5e12
+P3 ('a5', 'sumpos', 3, 256, 15000) 4 symbols: median 0.821 [0.044, 1.000], solved (.95) 3 of 10 | 3 symbols median 0.998 | same after shuffle 0.07 | another order 0.26 chance 0.24 | mult per question 347904, training 16.0e12
+Z1 ('a4z5', 'rec', 1, 256, 15000) 4 symbols: median 0.860 [0.628, 0.987], solved (.95) 3 of 10 | 3 symbols median 1.000 | same after shuffle 0.31 | another order 0.90 chance 0.05 | mult per question 102144, training 4.7e12
+Z3 ('a4z5', 'rec', 3, 256, 15000) 4 symbols: median 1.000 [1.000, 1.000], solved (.95) 10 of 10 | 3 symbols median 1.000 | same after shuffle 0.31 | another order 0.00 chance 0.00 | mult per question 298752, training 13.8e12
+D1 depth beats width at equal calculation: R3 above W1 in 9 of 10, p = 0.0107 -> YES
+D2 also when the symbols are read only once: O3 above W1 in 10 of 10, p = 0.0010 -> YES
+D3 also with ordinary depth, no loop: F3 above W1 in 10 of 10, p = 0.0010 -> YES
+D4 not for lack of training: R3 above L1 in 10 of 10, p = 0.0010 -> YES
+secondary: loop above ordinary depth in 1 of 5
