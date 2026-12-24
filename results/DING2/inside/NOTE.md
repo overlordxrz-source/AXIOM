@@ -20,3 +20,20 @@ Each of the 48 networks of CROSS1 was replayed on question set 11, order 0 (same
    So the state at the end of practice fixes the time, and that state cannot be foreseen from the start: practice enlarges a difference of one millionth until it decides between 600 and more than 4,000 updates. **For CROSS1 this means: "the network's share .80" is not the share of the starting weights.** It also holds these accidents of practice. How much is start and how much is accident needs fresh starts and repeated practice (next test). *Limits: five starts, picked because they were already known, two of them for being slow.*
 8. **Practice picks the family, the start picks the member.** In the starting weights, before any practice, networks that end with wave 4 already have more of wave 4 than of wave 3 than those that end with wave 3 (ranking .85, chance .50, p = .003; after practice .97). ([table](family.txt))
 9. **A slow network is not simply one in which two waves tie.** Idea: two nearly equal waves in the tables block each other, and that makes the network slow. Not seen. Over the 24 practised networks a larger gap between the strongest two goes, if anything, with a *longer* time (rank correlation .28 to .39, p .06 to .18), and among the nine twins of 212 the ratio of wave 3 to wave 4 is 1.00 to 1.13 in the fast ones and 1.01 to 1.12 in the slow ones. What separates fast from slow twins is therefore elsewhere (body, table of the step numbers, memory of the optimiser) or not visible in these sums. ([table](tie.txt))
+
+# Added in the evening: when does a nudge matter, and does it fade? (exploratory, ten used starts 401 to 410, `nudge.py`)
+10. **Jolts.** While a network practises, its training jolts every 200 to 400 updates (the remembered squared gradients more than double within ten updates). The nudge of one part in a million shifts when the jolts come. ([lines](origin/nudge_time.txt))
+11. **No single sensitive moment was seen.** Two nudges per start at each moment, compared with no nudge:
+
+|nudge put on at update|change of the memory at the end (log2)|change of the time (log2, mean)|time changed at least twofold|
+|---|---|---|---|
+|0|2.18|.42|3 of 20|
+|100|1.71|.35|3|
+|300|1.50|.09|0|
+|500|1.15|.33|4|
+|700|.87|.12|1|
+|end of practice|.00|.00|0|
+
+   The effect on the memory falls steadily, as it must if a nudge needs time to grow. The times are too few to rank the moments. *Forecast "300 matters as much as 0" missed.*
+12. **When practice goes on for 1,000 updates more, the jolts stay just as sensitive (1.68) but it hardly matters any more:** no time changed twofold, 0 of 30 runs were slow ([lines](origin/nudge_late.txt)). Even with the memory wiped, ten of ten networks were faster than without the extra practice, 8 instead of 6 within 1,500 (`origin/late_wiped_*.txt`). So something in the weights does settle with longer practice, after every answer in practice is already right. *What settles was not looked at. The extra practice costs calculation too: 1,000 practice updates count as about 190 direct ones.*
+13. **Slow networks were mostly stopped long after the last jolt:** 20 of 38 states stopped more than 300 updates after it were slow, 13 of 92 stopped earlier. (States of the same start are not independent.)
