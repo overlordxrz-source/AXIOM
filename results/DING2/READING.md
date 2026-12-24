@@ -24,5 +24,23 @@ Small world: a hidden circle of 59 symbols, question "where is x after k steps?"
 *Replaced after review:* **What may be said.** The network's state holds the largest part in the estimates; at least half is not shown. No effect of the question set was seen; up to .18 is not excluded, and the sets overlapped by 68%. With practice, three quarters of the "fit" is one network. **With practice the .80 is not the starting weights:** repeated practice of the same starts splits it into about .43 start and .37 accident of the practice run (reviewer, exploratory). Without practice the start matters beyond doubt.
 **What may not be said.** That practice "sets" or "keeps" the order (Q3 not read). That the network "knows" anything before the first question: a head start is not a solution. That nothing shows beforehand: only five outer measures were tried.
 
-## What the accident of practice is: ORIGIN1 (registered, running)
-[Registration](../../research/preregistrations/ORIGIN1.md).
+## ORIGIN1: what the accident of practice is, and an ordinary repair (registered, run and scored once, 24 December 2026; **not yet reviewed**)
+[Registration](../../research/preregistrations/ORIGIN1.md) · [reader output](origin1_read.txt) · raw files `origin1/` (committed unread). 40 fresh starts, two practised twins each, 520 runs, no errors. "Slow" = later than 1,500 updates or never within 2,000.
+
+|what is done at the change from practice to direct questions|median time|slow|
+|---|---|---|
+|nothing (own memory of the optimiser)|750|17 of 80|
+|memory exchanged with the twin's|see Q1||
+|memory wiped (fresh optimiser)|never within 2,000|48 of 80|
+|memory set to size 6|750|1 of 80|
+|memory wiped, old weights once times .3|400|6 of 80|
+|memory wiped, weight decay 4 instead of 1|450|3 of 80|
+|*no practice at all*, weight decay 4|800|0 of 40|
+
+- **Q1, yes: the time follows the memory, not the weights,** in 9 of 9 starts whose twins differ at least twofold (p = .002).
+- **Q2, Q3, Q4, yes:** each repair removes most slow runs (p at most .0001).
+- **Q5, yes, but small:** with decay 4 on both sides and practice charged by calculation, practice is cheaper in 28 of 40 starts, by a factor of **1.10** only (p = .008). **Most of the "practice brings it forward 3.4 times" of CROSS1 was a badly set ordinary dial.** The decay was chosen on practised networks, so the unpractised ones may gain from their own best value; then practice may not pay at all.
+- Secondary: decay 4 is earlier than the memory repair (factor 1.50, 33 of 39 starts), not earlier than shrinking once (factor .91). Restarting with another twin after 1,000 updates costs more, all charged (mean 1,356 against 770).
+
+**In plain words.** During practice the training jolts now and then. A jolt leaves large remembered step sizes, and these hold the old weights still for a while, during which weight decay shrinks them. Whether practice happens to stop soon after a jolt decides whether a network is fast. A nudge of one part in a million only moves the jolts. **So the sensitivity is real and its cause is ordinary: optimiser memory and size of the weights.** No hidden understanding needs to be assumed.
+**What may not be said:** that nothing is learned in practice (which wave wins does follow its content, exploratory); that this holds for large models; that a system steered itself. The doses cost about 150 development runs, charged nowhere.
