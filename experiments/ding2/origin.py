@@ -7,7 +7,7 @@ RUN = weights,memory,transition,edit,set:order      for example  s1,s1,keep,-,11
               +N after the twin's number: practice went on for N more updates after the stop rule was met, for example s0+50
               L6 at the end: a chain of 6 loops in practice instead of 8 (s and p only), for example s0L6
   memory      state whose optimiser memory is used (same notation), or  0  = fresh optimiser
-  transition  keep: as in CROSS1 | vX: the remembered squared gradients are all multiplied by one factor, so that their size v (log2 of the root of their sum) becomes X | eX: fresh optimiser, but every remembered squared gradient starts at one and the same value, chosen so that the size is X, the tokens included | what is in the memory? all with total size X and no memory for the tokens of the direct questions: iX as vX, but the running mean of the gradients (m) is cleared; tX one value per table (its mean); uX one value for everything that practice used; hX the values of vX shuffled inside each table | gN: gentle, the step size of everything practice used (all but the tokens of the step numbers) grows evenly from 0 to full over the first N updates | fN: the same parts are frozen for the first N updates
+  transition  keep: as in CROSS1 | vX: the remembered squared gradients are all multiplied by one factor, so that their size v (log2 of the root of their sum) becomes X | eX: fresh optimiser, but every remembered squared gradient starts at one and the same value, chosen so that the size is X, the tokens included | what is in the memory? all with total size X and no memory for the tokens of the direct questions: iX as vX, but the running mean of the gradients (m) is cleared; tX one value per table (its mean); uX one value for everything that practice used; hX the values of vX shuffled inside each table | gN: gentle, the step size of everything practice used (all but the tokens of the step numbers) grows evenly from 0 to full over the first N updates | fN: the same parts are frozen for the first N updates | kNN: no hold, but the same parts are multiplied once by .NN | dN: weight decay N instead of 1 for everything | qX: as vX, but weight decay is off for the same parts in the first 500 updates (put in on 24 December, 18:40, by the second account)
   edit        - | remT: the strongest wave of the read-out table is taken out of the x- and read-out table | swT-13: its content is exchanged with wave 13 | sw13-20: two weak waves are exchanged (sham)
 Each practice is done once per call and kept in memory. One line per run; unseen questions are looked at every EVERY updates."""
 import sys,time,copy,math,torch,torch.nn as nn
@@ -62,9 +62,15 @@ def edit(sd,how):
 X,K=torch.meshgrid(torch.arange(P),torch.arange(1,P),indexing='ij'); X=X.flatten(); K=K.flatten(); LO=K<=8; Y=cyc[X]; ANS=cyc[(X+K)%P]
 def direct(run):
     wn,mn,tr,ed,dr=run.split(','); trn=tr; b2=.98; sp,lu=map(int,dr.split(':'))
+    WQ=tr[0]=='q'; tr='v'+tr[1:] if WQ else tr; SH=float('.'+tr[1:]) if tr[0]=='k' and tr[1:].isdigit() else 1.
     if tr[0]=='v' and 'b' in tr: tr,z=tr.split('b'); b2=float('.'+z)
-    A=practise(wn); sd={n:v.clone() for n,v in A['net'].items()}; top=edit(sd,ed); m=Net(); m.load_state_dict(sd); B=None if mn=='0' else practise(mn)
-    ps=dict(m.named_parameters()); op=torch.optim.AdamW([{'params':[ps['k.weight']]},{'params':[ps[n] for n in NAMES if n!='k.weight']}],lr=1e-3,weight_decay=1.,betas=(.9,b2)); order=['k.weight']+[n for n in NAMES if n!='k.weight']
+    A=practise(wn); sd={n:v.clone() for n,v in A['net'].items()}; top=edit(sd,ed); m=Net(); m.load_state_dict(sd)
+    if SH<1:
+        with torch.no_grad():
+            for n_,p_ in m.named_parameters():
+                if n_!='k.weight': p_.mul_(SH)
+    B=None if mn=='0' else practise(mn)
+    ps=dict(m.named_parameters()); op=torch.optim.AdamW([{'params':[ps['k.weight']]},{'params':[ps[n] for n in NAMES if n!='k.weight']}],lr=1e-3,weight_decay=float(tr[1:]) if tr[0]=='d' else 1.,betas=(.9,b2)); order=['k.weight']+[n for n in NAMES if n!='k.weight']
     if B and B['mem']:
         q=op.state_dict(); q['state']={i:copy.deepcopy(B['mem'][NAMES.index(n)]) for i,n in enumerate(order)}
         if tr[0]=='v':
@@ -94,6 +100,7 @@ def direct(run):
             if 95 in T: break
         if i==CAP: break
         j=torch.randperm(n,generator=gen)[:n//2]; op.zero_grad(set_to_none=True); ce(m(xa[j],ka[j],2)[-1],ya[j]).backward()
+        if WQ: op.param_groups[1]['weight_decay']=0. if i<500 else 1.
         if N:
             if tr[0]=='g': op.param_groups[1]['lr']=1e-3*min(1.,(i+1)/N)
             elif tr[0] in 'xy':
