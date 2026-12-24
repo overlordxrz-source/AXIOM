@@ -44,14 +44,14 @@ So the middle step is not shown to be more than detail; **the last one clearly i
 > |not selected, 5 to 7 classes, 167: × last 3|93|54|**+23.4 [12.9, 31.8]**|97|
 > |the same kind, 96: × last 4|62|39|**+24.3 [12.8, 34.7]**|26|
 >
-> **So: on machines not chosen against it, this pair beats a blind partner clearly; on the hard ones it is undecided.** **But the pair is not needed: more of *one* source does at least as well** (own count, [output](pairs3.txt)):
+> **So: on machines not chosen against it, this pair beats a blind partner clearly; on the hard ones it is undecided.** ~~**But the pair is not needed: more of *one* source does at least as well**~~ (own count, [output](pairs3.txt)). **Withdrawn on 24 December after the outside review:** the single source was much larger in three of the four rows; in the one row of similar size (54 and 56 classes) the counts are 11 only by the pair, 20 only by the single source, −9.4 per 100 [−25.3, 6.4], undecided ([own join](outside_pairs.txt)):
 > |both parts fail on|pair|exits asked at two places|at three|last 5 cells|
 > |---|---|---|---|---|
 > |hard, 228 (× last 3 / × last 4)|25 / 40|74|107|0 / 0|
 > |not selected, 167 (× last 3)|93 (35 classes)|125 (57)|151 (135)|97 (64)|
 > |not selected, 96 (× last 4)|62 (54 classes)|71 (56)|83 (130)|26 (64)|
 >
-> Apart from two hard machines, everything the pairs prove is also proved by one of these single sources. **State of form 2 here: combining beats adding random detail, and does not beat asking more of the better source. That complementary parts are what helps is not shown.** Exploratory; pairs and rivals were looked at afterwards.
+> Apart from two hard machines, everything the pairs prove is also proved by one of these single sources. **State of form 2 here: combining beats adding random detail on machines not selected against it. ~~and does not beat asking more of the better source.~~ Against more of one source *at equal size* it is open. That complementary parts are what helps is not shown.** Exploratory; pairs and rivals were looked at afterwards.
 
 - ~~**No.**~~ (Withdrawn, see the box.) Forecasts #37 (50%) and #38 (70%) both missed as worded (#38 speaks of a random *partner* of the same size, which it was; the products were not). Two failures together do solve machines neither solves. ~~A blind partner does it just as well: what helps is *more detail of any kind*, not that these two complement each other.~~
 - The 52% belong to the deeper rule, which asks for the exits at three places *while building*. Combining afterwards does not give that.

@@ -55,19 +55,41 @@ def ask(G, at, s, t):
             u += 1
             if d not in D: heapq.heappush(q, (l + w, d))
     return best, u + best
+def ask2(G, at, s, t):                                                                # the same map searched from both ends (reviewer's point: the rival was)
+    M, best, u = [{}, {}], 1e9, 2
+    for v, m in ((s, M[0]), (t, M[1])):
+        if v in G: m[v] = 0
+        else:
+            for c, l in at[v]: m[c] = min(l, m.get(c, 1e9)); u += 1
+    if s in at and t in at and {c for c, _ in at[s]} == {c for c, _ in at[t]}:
+        (a, x), (b, y) = at[s]; (e, z), (f, w) = at[t]
+        if x + y == z + w and a == e: best = abs(x - z)
+    q = [[(l, c) for c, l in m.items()] for m in M]; D = [{}, {}]
+    for c in M[0]:
+        if c in M[1]: best = min(best, M[0][c] + M[1][c])
+    for h in q: heapq.heapify(h)
+    while q[0] and q[1] and q[0][0][0] + q[1][0][0] < best:
+        k = q[1][0][0] < q[0][0][0]; l, c = heapq.heappop(q[k]); u += 1
+        if c in D[k]: continue
+        D[k][c] = l
+        for d, w in G[c].items():
+            u += 1; v = l + w
+            if v < M[k].get(d, 1e9): M[k][d] = v; heapq.heappush(q[k], (v, d))
+            if d in M[1 - k]: best = min(best, v + M[1 - k][d])
+    return best, u + best
 if sys.argv[1] == 'bill':
-    print('share of cells that are corridor (exactly two exits) | bill per question: plain, both ends, on the joined map | bill for joining | joining wins at ONE question | questions per map until it has paid back, against the better plain search (median map)')
+    print('share of cells that are corridor (exactly two exits) | bill per question: plain, both ends, joined map from one end, joined map from both ends | bill for joining | joining wins at ONE question | questions per map until it has paid back, against the better plain search (median map): joined map from one end / from both')
     for n in (20, 40):
         for loops in (0, .02, .1, .3):
             r = random.Random(f'{n}{loops}'); rows = []; wrong = asked = 0
             for _ in range(40):
-                A = maze(n, loops, r); G, at, u = join(A); C = list(A); a = b = c = 0; one = 0
+                A = maze(n, loops, r); G, at, u = join(A); C = list(A); a = b = c = e = 0; one = 0
                 for _ in range(25):
-                    s, t = r.sample(C, 2); x, p = flood(A, s, t); y, q = both(A, s, t); z, w = ask(G, at, s, t); asked += 1; assert x == y
-                    if x != z: wrong += 1; w = p
-                    a += p; b += q; c += w; one += w + u < min(p, q)
-                rows.append((len(at) / len(A), a / 25, b / 25, c / 25, u, one / 25, u / (min(a, b) / 25 - c / 25) if min(a, b) > c else float('inf')))
-            m = [st.median(x) for x in zip(*rows)]; print(f'{n}x{n}, extra openings {loops:<4}: corridor {m[0]:.0%} | {m[1]:.0f}, {m[2]:.0f}, {m[3]:.0f} | {m[4]:.0f} | {sum(x[5] for x in rows) / len(rows):.1%} | {m[6]:.1f} (answers differing from plain search: {wrong} of {asked})')
+                    s, t = r.sample(C, 2); x, p = flood(A, s, t); y, q = both(A, s, t); z, w = ask(G, at, s, t); z2, w2 = ask2(G, at, s, t); asked += 1; assert x == y
+                    wrong += (x != z) + (x != z2); e += w2
+                    a += p; b += q; c += w; one += min(w, w2) + u < min(p, q)
+                rows.append((len(at) / len(A), a / 25, b / 25, c / 25, u, one / 25, u / (min(a, b) / 25 - c / 25) if min(a, b) > c else float('inf'), e / 25, u / (min(a, b) / 25 - e / 25) if min(a, b) > e else float('inf')))
+            m = [st.median(x) for x in zip(*rows)]; print(f'{n}x{n}, extra openings {loops:<4}: corridor {m[0]:.0%} | {m[1]:.0f}, {m[2]:.0f}, {m[3]:.0f}, {m[7]:.0f} | {m[4]:.0f} | {sum(x[5] for x in rows) / len(rows):.1%} | {m[6]:.1f} / {m[8]:.1f} (wrong answers: {wrong} of {2 * asked})')
 else:
     seed(int(sys.argv[2]))
     ok, ck = [x for x in COARSE if good(x)], [x for x in COARSE if corridor(x)]; print(f'coarse language: {len(COARSE)} rules in all | sound and useful on ordinary maps {len(ok)} (most only remove dead ends) | on maps without dead ends {len(ck)}: {ck}')

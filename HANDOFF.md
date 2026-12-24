@@ -3,12 +3,12 @@
 ## START HERE: 24 December 2026, later the same night
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. The block below this one still holds, except where this one differs.
 
-**Newest message:** [outside review and four priorities](research/directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md). **Answered in** [the check](research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md): REVIEWLINE
-- Confirmed: the exact first-success formula (only for equal ways also best for all solves). Withdrawn: "more of one source does at least as well at equal size" (undecided). Outline of the fresh test amended, not registered, no download made.
-- Map experiment: not suitable as proposed (one question per map never pays; the language sets how hard the invention is). Requirements 11 and 12 added to [the list](research/designs/CONSTRUCTING_KINDS.md).
-- Toy test of "keep the builder, wipe what it built": 5.7 times better in one language, 7 times worse in another. Notation, not insight.
+**Newest message:** [outside review and four priorities](research/directives/2026-12-24_OUTSIDE_REVIEW_HANDOFF.md). **Answered in** [the check](research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md): [reviewed](research/reviews/REVIEW_OUTSIDE_CHECK.md) by a fresh agent and corrected the same night.
+- Confirmed: the exact first-success formula (best for all solves too if all ways have equally many candidates). Withdrawn: "more of one source does at least as well at equal size" (undecided). Outline of the fresh test amended, not registered, no download made.
+- Map experiment: not suitable as proposed (one question per map never pays, 4 to 44 do; the language sets how hard the invention is). Requirements 11 and 12 added to [the list](research/designs/CONSTRUCTING_KINDS.md).
+- Toy test of "keep the builder, wipe what it built", three languages: what was practised about *actions* helps about 1.4 times in each, what was practised about *conditions* helps 4 times or harms 10 times depending on spelling and bookkeeping. Practice charged, it mostly does not pay. ~~Notation, not insight~~ (too strong).
 
-**Next, in this order:** 1. the same swap with a builder that keeps *pieces* instead of word frequencies, both languages, practice charged (`experiments/maps/`, about a minute per run). Forecast first. Stop if its gain also changes sign with the spelling; then the question is whether a system can find the notation in which its experience transfers. 2. Points 1, 3, 4 and 5 of the block below.
+**Next, in this order:** 1. **Can a system tell which part of its experience to carry over?** Practise on two kinds of map rule, keep only what helped in both, test on a third; rivals: keep everything, keep a random half, fresh start with the same total draws (`experiments/maps/`, about a minute per run). First count whether enough kinds of rule exist there. Forecast first; the stop rule is in the check, 4c. 2. Points 1, 3, 4 and 5 of the block below.
 
 **New tool on this Mac:** SpannerCG, a local index of the code here (`spannercg.json`, `.spannercg/`). Database: `docker compose -f ~/.config/spannercg/local-db/compose.yaml up -d`, ready after 2 to 3 minutes. After changes: `spannercg sync --store-source`. It answers "who uses this", never "does this exist": made-up names also get results.
 
@@ -26,7 +26,7 @@ Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engin
 |Laws of one operation|parked|[when experience can pay](research/assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md)|
 |Export for ChatGPT|built and tested; the owner passes it on. Rebuild: `python3 scripts/build_export_limit.py`|`exports/` (git-ignored), text in `research/exports/`|
 |Review of the new parts|**done and worked in** (24 December); its main new figures recomputed with own code and reproduced (not recomputed: the example with 1,024 ways, blocks at equal cost; two details of the redraw test differ, see the reading). Worst error: the random control for "two failures combined" was more than twice as large as what it controlled. The *corrected* wording has not been reviewed again|[review](research/reviews/REVIEW_LIMIT_AND_RANDOM.md), [theory check](results/LADDER/after_review2.txt), [pairs](results/NEVER/pairs2.txt), [one source](results/NEVER/pairs3.txt), [redrawn](results/NEVER/redraw.txt)|
-|Combining two failing descriptions (form 2)|**not shown** (the old "negative" had a faulty control): better than random partners of equal size on machines not selected against the pair, undecided on hard ones; asking more of *one* source does at least as well|[reading, section 2](results/NEVER/READING_RUNGS.md)|
+|Combining two failing descriptions (form 2)|**not shown** (the old "negative" had a faulty control): better than random partners of equal size on machines not selected against the pair, undecided on hard ones; ~~asking more of *one* source does at least as well~~ (withdrawn: that source was larger, undecided at similar size)|[reading, section 2](results/NEVER/READING_RUNGS.md)|
 |Forecasts|none of AXIOM's is open|`~/.agents/ledger/`|
 
 **Next, in this order:**
