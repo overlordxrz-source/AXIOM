@@ -1,0 +1,14 @@
+exact loss after 120 problems 1.21749632 (world 0: 1.9006, world 1: 0.5344, each on its own) | my tail bound 9.02e-09 | total below 1.218: True
+after 2, 4, 8, 40: [0.3, 0.55931, 0.87856, 1.21578]
+best possible loss at 2 problems: 0.2
+best possible loss at 4 problems: 0.31245
+best possible loss at 8 problems: 0.50507
+best possible loss at 24 problems: 0.82601
+best possible loss at 60 problems: 1.09157
+best possible loss at 120 problems: 1.2174
+numeric, best possible loss, impossible answer kept   : {120: 1.2174, 1000: 1.2175, 4000: 1.2175, 16000: 1.2175}
+numeric, best possible loss, made merely rare (1 in 100): {120: 1.2871, 1000: 1.6061, 4000: 1.7664, 16000: 1.9708}
+simulated, 20,000 lives of 4,000 problems: loss 1.216 +- 0.011; worst life 15.6
+at 120 problems: this policy 1.2174963226, best possible 1.2174046059, difference 9.2e-05
+numeric, impossible answer made rare, best possible loss at 1,000 / 4,000 / 16,000 problems: {0.001: [1.2953, 1.4469, 1.5478], 0.01: [1.6061, 1.7664, 1.9708], 0.05: [1.8882, 2.2628, 2.6413]}
+same on a grid twice as fine, 1 in 100: {120: 1.2872, 1000: 1.6061, 4000: 1.7664}

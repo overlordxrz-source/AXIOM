@@ -1,0 +1,13 @@
+Verified by breadth-first search on 254 nonempty binary strings through length 7.
+ab 1 1
+aba 2 2
+abab 3 2
+aaaa 3 2
+Blind successes out of 36 programs: 1
+first misses of both greedy variants 7 4 ['aaabaab', 'aabaaab', 'bbabbba', 'bbbabba']
+example, optimum, BFS, greedy L/R aaabaab 4 4 5 5
+4 joins, exact blind 4 of 14400
+rewires: (changed tokens, successes, shell size) [(0, 0, 1), (1, 0, 20), (2, 1, 170), (3, 2, 800), (4, 1, 2273), (5, 0, 3980), (6, 0, 4180), (7, 0, 2400), (8, 0, 576)]
+Dictionary SHA-256 829a043cf078d1e80e886289a13823454977f442a239a859d2133ea61944aa60
+entries 60420 counts {'compressible': 5355, 'greedy_hits_first_saving': 5355, 'greedy_optimal': 5352, 'two_ties_optimal': 5355} savings {1: 4759, 2: 556, 3: 36, 4: 4}
+both greedy orders missed optimum 0 []
