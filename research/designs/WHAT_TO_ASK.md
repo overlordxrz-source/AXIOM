@@ -78,3 +78,28 @@ If questions are "any input one could type", all of them are available from the 
 - **What questions do not give:** the language in which rules are written, and the sign that it is too small. In the toy a system with too small a language notices that nothing fits, but not why. *This is where representation discovery proper starts.* A cheap first question for later: can a system tell "my language is too small" from "there is no rule here"?
 
 **The world of text patterns is parked, not dropped:** nothing was counted there, and the reviewer's better count is a sketch.
+
+## 6. The next step, checked before building: a second *kind* of domain (24 December, later the same morning)
+*Announced: a made world with two kinds of domain, roles not given, one misleading rule. **Not built: short arithmetic settles it.** Earlier work read first: [what foresight is worth](../ideas/WILL_MEMORY_HELP.md), [X1](../experiment_reports/X1.md) and [X1c](../experiment_reports/X1c.md) (false analogies), [X5](../experiment_reports/X5.md) (roles supplied), [X17 gate A](../../results/X17/gateA/READING.md).*
+
+**a) The made world is decided on paper.** A link to an old kind of domain = one stored rule × one way of matching roles × one way of re-coding the names. Every wrong link is a wrong key. With exact answers it is dropped after the first solved domain (it survives with chance 1 in 961). So only the first domain of the new kind matters ([count](../../results/ASK/two_kinds.txt), [code](../../experiments/ask/two_kinds.py), 2 × 3,000 lives; half the chances always stay with a fresh start):
+|links to try|one of them holds|all mislead|fresh start|
+|---|---|---|---|
+|2 (one rule, two ways to match two names)|17|1,450|1,440|
+|4 (a second, misleading rule)|26|1,490|1,460|
+|16 (8 rules)|62|1,510|1,460|
+|124|288|1,690|1,470|
+|496|770|1,590|1,420|
+|3,968|1,270|1,420|1,400|
+
+- *Unknown roles and a misleading rule cost little* as long as the list of links is much shorter than the list of keys (961). The harm is at most 16% in this table, and never more than about twice, because a fresh start runs beside it.
+- *What the old rule is worth is what we build in.* A run would confirm the arithmetic and nothing else. This holds for exact answers, one supplied language, and answers that can be checked. X1c shows where it changes: when a wrong answer is not noticed, false links become expensive.
+- **For HRLR:** proposing, testing and dropping a link is *cheap* here once links can be listed. The hard part is what makes the list: stripping two domains down so far that a short list of links contains the right one.
+
+**b) Is nature like that? One natural collection found, too small here.** macOS ships the rules by which the program `file` recognises file types: 19,348 questions of the form "look at this place, compare with that", in 329 files, collected by many people. **1,905 of them (10%) look at a place that is computed from an earlier answer, in 92 files.** So questions built from answers are common in at least one collection we did not write.
+- *Test before anything else: are there real files to ask?* Without them one would again measure the text of rules, the fault of section 4 and close to X17 gate A. Of the 42 families with pointer-like places ("read a number here, go there"), such a place changes the answer on real files of this Mac in **13**, with three or more samples in 10. By origin (ZIP; Windows programs; TIFF with JPEG; fonts; colour profiles; translation tables; old Macintosh files) that is about **seven independent lineages**. Our own floor for a claim about kinds is 20 to 31 ([design](CONSTRUCTING_KINDS.md)).
+- **Stop: parked. The rules were not read,** only counted, so the collection stays usable. The threshold comes from the earlier note and was not registered for this count.
+- *Limits:* up to 6 samples per file ending and folder; more files could add a few families. Grouping by origin was done by me from names alone. Even with files for all 42 families I would expect only 25 to 30 lineages (a guess).
+- *Recorded fault:* my first two versions reported 0 hits for every family. This Mac's `file` silently ignores the options `-m` and `-M`; a control on a Windows program showed it. Only the variable `MAGIC` works.
+
+**What follows.** Ability 3 can be neither confirmed nor refuted with what is on this Mac: in made worlds we build the answer in, and the one natural collection has too few lineages with files. What is open and does not depend on how *we* draw rules is the step before: **can a system notice that its language is too small, and enlarge it, calculation charged?** That is representation discovery proper (requirements 8 to 14 apply; [GATES1](../../results/GATES/READING.md) is the nearest earlier work).
