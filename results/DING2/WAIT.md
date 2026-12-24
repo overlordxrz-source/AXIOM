@@ -16,3 +16,6 @@ Table of 60 x 60 with opaque symbols, half of it seen. **Circle:** addition mod 
 - **Dropped by the rule fixed beforehand** (at its best setting the wait is under 2). *Forecasts: "A5 waits at least 3 times" (even odds) missed; "circle under 1.5" hit.*
 - **The wait is mostly a statement about memorising.** Two ways of training A5 get the unseen questions about equally early (300 and 380), but one waits 9.5 times and the other 1.4 times: the seen questions come at 40 or at 220. So "how long before the sudden success" says little about how hard the understanding is. *Known in kind (step size and decay decide whether there is a wait, [note](../../research/prior_art/JUMP_TIMING.md)).*
 - **A warning on tuning:** the setting that won the grid on two networks failed in six of ten new ones. Two networks per setting are too few near a cliff.
+
+## Candidate 2: chains of 2 to 4 symbols. Kept
+For A5 four symbols need more than one loop at this width, for the circle one is enough ([runs](wait2/)). It became DEPTH1: [reading](depth/READING.md).
