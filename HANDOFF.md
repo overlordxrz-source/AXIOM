@@ -1,8 +1,7 @@
 # AXIOM handoff, live (24 December 2026, about 16:15 EET)
 
-## WHO IS WORKING HERE (24 December 2026, from 15:41 EET)
-**The session "Project AXIOM research initiation" (first account) has taken over this folder,** by the owner's [message](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md). A session of the other account that wakes up by itself at 18:20: please do not write here; read this file first and ask the owner. Nothing of yours was lost: CROSS1 had finished (288 runs), its raw files and the reviewer's last wording on STRAT1 are committed.
-
+## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
+**The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
 
 ## START HERE: 24 December 2026, afternoon
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. **Governing message:** [cross-account continuation](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md) (up to four subagents, at most two heavy jobs **counting the reviewers' own**, no download, no paid computing, nothing leaves the machine). Before it: [latent reasoning and Before the Ding II](research/directives/2026-12-24_LATENT_REASONING_AND_BEFORE_THE_DING_II.md).
