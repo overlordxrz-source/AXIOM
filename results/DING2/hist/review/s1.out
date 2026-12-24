@@ -1,0 +1,28 @@
+replay: different practice 0.313 all pairs 0.318
+trained donor: right at loop 3 (read at once),4..8: [0.332, 0.346, 0.337, 0.314, 0.309, 0.283]
+trained donor: share of answers off by 0,1,2,3 native steps [0.318, 0.365, 0.096, 0.029] chance .017 .034 .034 .034
+CEILING self-swap held out 0.993 fitted on all, no hold-out, true state: 1.0
+NO DONOR: mean of the two neighbours 0.974  cubic from four neighbours 0.950
+donor table before any loop 0.028
+donor after loop 1 0.058
+donor after loop 2 0.154
+HAND single wave 1 right alignment 0.021 | wrong renaming r=2: 0.008 r=5: 0.004
+HAND single wave 3 right alignment 0.051 | wrong renaming r=2: 0.009 r=5: 0.004
+HAND single wave 4 right alignment 0.045 | wrong renaming r=2: 0.032 r=5: 0.005
+HAND single wave 5 right alignment 0.016 | wrong renaming r=2: 0.010 r=5: 0.023
+HAND waves 1..3 equal right alignment 0.169 | wrong renaming r=2: 0.008 r=5: 0.001
+HAND waves 1..5 equal right alignment 0.597 | wrong renaming r=2: 0.027 r=5: 0.001
+HAND waves 1..8 equal right alignment 0.852 | wrong renaming r=2: 0.312 r=5: 0.000
+HAND waves 1..10 equal right alignment 0.833 | wrong renaming r=2: 0.442 r=5: 0.003
+HAND waves 1..12 equal right alignment 0.795 | wrong renaming r=2: 0.602 r=5: 0.001
+HAND waves 1..15 equal right alignment 0.710 | wrong renaming r=2: 0.583 r=5: 0.018
+HAND waves 1..20 equal right alignment 0.450 | wrong renaming r=2: 0.374 r=5: 0.034
+HAND waves 1..25 equal right alignment 0.173 | wrong renaming r=2: 0.159 r=5: 0.040
+HAND waves 1..29 equal right alignment 0.008 | wrong renaming r=2: 0.012 r=5: 0.012
+HAND random smooth curve in 64 dims, width 1: 0.252
+HAND random smooth curve in 64 dims, width 2: 0.791
+HAND random smooth curve in 64 dims, width 3: 0.877
+HAND random smooth curve in 64 dims, width 4: 0.892
+HAND random smooth curve in 64 dims, width 6: 0.730
+random vectors 0.014
+sec 3.3486850261688232

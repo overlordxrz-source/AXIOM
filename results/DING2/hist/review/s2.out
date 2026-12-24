@@ -1,0 +1,45 @@
+author function replay 11 14 -> 11 11 m 1 0.38
+author function replay 11 14 -> 11 12 m 1 0.42
+author function replay 11 14 -> 7 14 m 6 0.36
+base 0.318
+shifted by 1 steps: trained 0.319
+shifted by 5 steps: trained 0.324
+shifted by 12 steps: trained 0.339
+shifted by 20 steps: trained 0.328
+shifted by 29 steps: trained 0.325
+shifted by 40 steps: trained 0.320
+reversed circle: trained 0.328  reversed and shifted by 12: 0.327
+donor after loop 0 0.028
+donor after loop 1 0.058
+donor after loop 2 0.154
+donor after loop 3 0.318
+donor after loop 4 0.417
+donor after loop 5 0.459
+donor after loop 6 0.477
+donor after loop 7 0.476
+donor after loop 8 0.478
+ridge 0.0001 trained 0.160
+ridge 0.001 trained 0.237
+ridge 0.01 trained 0.318
+ridge 0.03 trained 0.322
+ridge 0.1 trained 0.296
+ridge 0.3 trained 0.254
+ridge 1 trained 0.205
+map ('full',) trained 0.318 self 0.993 smooth curve 0.888
+map ('rank', 2) trained 0.057 self 0.111 smooth curve 0.107
+map ('rank', 4) trained 0.162 self 0.434 smooth curve 0.418
+map ('rank', 8) trained 0.304 self 0.945 smooth curve 0.846
+map ('rank', 16) trained 0.318 self 0.990 smooth curve 0.887
+map ('rank', 32) trained 0.318 self 0.993 smooth curve 0.888
+map ('rot',) trained 0.199 self 0.996 smooth curve 0.364
+LEAVE ONE OUT (own) different 0.351 all 0.357 smooth curve 0.957
+LEAVE ONE OUT (author function) different 0.353
+leave one out: mean gap between directions 0.080 worse direction 0.317
+power by native wave after loop 0 [0.04, 0.04, 0.05, 0.05, 0.04, 0.04, 0.03, 0.03, 0.04, 0.03, 0.03, 0.03] rest 0.54
+power by native wave after loop 1 [0.1, 0.12, 0.16, 0.15, 0.07, 0.05, 0.03, 0.02, 0.02, 0.02, 0.02, 0.02] rest 0.23
+power by native wave after loop 2 [0.12, 0.16, 0.22, 0.22, 0.08, 0.05, 0.02, 0.01, 0.01, 0.01, 0.01, 0.01] rest 0.09
+power by native wave after loop 3 [0.12, 0.16, 0.25, 0.25, 0.09, 0.05, 0.02, 0.01, 0.01, 0.0, 0.0, 0.0] rest 0.05
+power by native wave after loop 5 [0.1, 0.15, 0.27, 0.28, 0.09, 0.05, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0] rest 0.03
+power by native wave after loop 8 [0.07, 0.14, 0.28, 0.31, 0.09, 0.05, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0] rest 0.02
+receivers by donor seed equal start: 0.316 other start 0.312
+sec 21.94162893295288

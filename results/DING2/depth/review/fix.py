@@ -1,0 +1,10 @@
+p='research/reviews/REVIEW_DEPTH1.md'; t=open(p).read()
+def r(a,b):
+    global t; assert t.count(a)==1,(t.count(a),a); t=t.replace(a,b)
+r('RESULT_LINE\n','|one step, state 128, width 3072|826,880|.984|.604|.257|1 of 3|\n|for comparison: three loops reading again (R3)|298,752|.775|-|-|0 of 1|\n\nAlso tried on seed 301 (one step, state 64): width 2176 at steps .001 and .006 (.113, .546), 1536 at .006 (.578), 768 at .006 (.232).\n')
+r('|the same, step .002|298,752|.246|.950|.238|1 of 3|','|the same, step .002|298,752|.246|.950|.238|1 of 3, on the line|')
+r('- D1 to D4 survive as registered.','- **D1 is a win over the costly wide form only.** R3 against the read-once wide network at the same bill is open: on the one shared seed R3 *lost* (.775 against .974). The safe claim rests on O3, which does better on two seeds and far better on the third (.936 against .198) at 40% of that bill.\n- D1 to D4 survive as registered.')
+r('with luck of the seed. That is','with luck of the seed (1 of 3 at the registered step). That is')
+r('which does better on two seeds and far better on the third (.936 against .198)','which was better on all three seeds (1.000, 1.000, .936 against .974, .792, .198)')
+r('state 128, width 1008|298,496','inner state 128, width 1008|298,496')
+open(p,'w').write(t)

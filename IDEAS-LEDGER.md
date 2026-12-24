@@ -162,3 +162,6 @@ Made world, registered, reviewed: [result](research/assessments/2026-12-24_LANGU
 
 ## Tiny nudges and steering one's own learning: 2026-12-24 (owner and Astra)
 Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive period during learning when extremely small changes can determine which internal representations subsequently develop. If that holds, could we deliberately influence those early trajectories to make efficient representations emerge more reliably?" Outcome ([six answers](research/assessments/2026-12-24_STEERING_QUESTIONS.md), [ORIGIN1](results/DING2/READING.md), reviewed): the sensitivity is real, its cause ordinary (optimiser memory after jolts); no single sensitive period seen; ordinary tuning beats nudges, repairs and restarts. **Learning to steer oneself: not tested.**
+
+## Does an extra loop add reasoning, or only recover the order? 2026-12-24 (Astra, passed on by the owner)
+[Answer](results/DING2/depth/READING.md), registered (DEPTH1) and reviewed. Order-blind ceiling is .1637, not .0417, and one loop does use order. **Steps in a row are cheaper than width, not necessary.** Learning histories: "practice chooses the wave" is a renaming symmetry; **"interchangeable pictures" withdrawn** (an untrained smooth curve passes the same test better).

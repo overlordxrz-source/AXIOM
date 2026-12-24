@@ -1,4 +1,4 @@
-# AXIOM handoff, live (24 December 2026, about 19:35 EET)
+# AXIOM handoff, live (24 December 2026, about 22:20 EET)
 
 ## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
 **The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
@@ -8,7 +8,8 @@
 - **CROSS1:** undecided, [reviewed](research/reviews/REVIEW_CROSS1.md), reading corrected.
 - **ORIGIN1:** registered, run, [reviewed](research/reviews/REVIEW_ORIGIN1.md), corrected ([reading](results/DING2/READING.md)). Twin differences follow the optimiser's memory. **With tuned step size and decay this world is learned in about 70 updates without practice; practice does not pay.** Do not build further speed claims on it.
 - **Six steering questions:** [answers](research/assessments/2026-12-24_STEERING_QUESTIONS.md). Question 6 is open.
-- **Next, in this order:** 1. on paper plus one small count: a world where a *tuned* network still waits, or needs more loops for longer questions (systems A, B, C); stop if two candidates fail. 2. The owner's wipe test for "improving the finder", with peeling and a plain look-up as rivals. 3. The map of borders between best strategies for two kinds of problem (Vagalinski line), on paper.
+- **DEPTH1** (Astra's order-blind question, [message](research/directives/2026-12-24_ORDER_BLIND_AND_DEPTH.md)): registered, run, reviewed, [reading](results/DING2/depth/READING.md). Bench: chains of 2 to 6 symbols from A5, `experiments/ding2/depth.py`. "Interchangeable pictures" withdrawn.
+- **Next, in this order:** 1. on that bench: which arrangement (left to right or pairs) does a trained network use, tested by swapping partial products; then whether a system can *find* the arrangement that works beyond trained lengths, with a fixed left-to-right reader as the rival. 2. The owner's wipe test for "improving the finder", with peeling and a plain look-up as rivals. 3. The map of borders between best strategies for two kinds of problem (Vagalinski line), on paper.
 - **Tools:** `experiments/ding2/origin.py` (exchange weights and memory), `nudge.py` (nudge at any moment; `DOUBLE=1` for double precision), `tuned_check.py` (separate code). No job is running.
 
 ## Earlier: 24 December 2026, afternoon (superseded above where they differ)

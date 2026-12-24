@@ -1,0 +1,23 @@
+Counter({'SWAP': 132, 'TRANSFER': 36, 'NET': 12}) errors 0
+diff 96 hit 95 pred 0.335 median 0.33 min 0.18 max 0.51 none 0.007 other 0.012 untr 0.010 shuf 0.013 max none/untr/shuf 0.05 0.04 0.05
+same 36 hit 36 pred 0.353 median 0.35 min 0.20 max 0.51 none 0.353 other 0.011 untr 0.013 shuf 0.011 max none/untr/shuf 0.51 0.03 0.03
+[(7, 14, 9, 1, 12, 3, 0.0, 17, 0.18, 25, 0.2, 0.02, 0.0, 0.01)]
+(1, 1) 12 hit 12 pred 0.317 median 0.33 min 0.25 max 0.38 none 0.317 other 0.010 untr 0.013 shuf 0.008 max none/untr/shuf 0.38 0.03 0.03
+(1, 7) 16 hit 16 pred 0.319 median 0.31 min 0.24 max 0.45 none 0.006 other 0.012 untr 0.010 shuf 0.011 max none/untr/shuf 0.03 0.02 0.05
+(1, 11) 16 hit 16 pred 0.296 median 0.29 min 0.19 max 0.42 none 0.016 other 0.011 untr 0.007 shuf 0.011 max none/untr/shuf 0.04 0.01 0.04
+(7, 1) 16 hit 15 pred 0.331 median 0.34 min 0.18 max 0.51 none 0.003 other 0.012 untr 0.013 shuf 0.018 max none/untr/shuf 0.02 0.03 0.05
+(7, 7) 12 hit 12 pred 0.343 median 0.35 min 0.20 max 0.45 none 0.343 other 0.013 untr 0.010 shuf 0.017 max none/untr/shuf 0.45 0.02 0.03
+(7, 11) 16 hit 16 pred 0.345 median 0.33 min 0.22 max 0.49 none 0.002 other 0.011 untr 0.015 shuf 0.021 max none/untr/shuf 0.01 0.04 0.05
+(11, 1) 16 hit 16 pred 0.372 median 0.38 min 0.25 max 0.50 none 0.010 other 0.013 untr 0.010 shuf 0.009 max none/untr/shuf 0.05 0.02 0.04
+(11, 7) 16 hit 16 pred 0.345 median 0.36 min 0.21 max 0.45 none 0.004 other 0.013 untr 0.007 shuf 0.007 max none/untr/shuf 0.02 0.02 0.02
+(11, 11) 12 hit 12 pred 0.398 median 0.39 min 0.27 max 0.51 none 0.398 other 0.011 untr 0.015 shuf 0.007 max none/untr/shuf 0.51 0.02 0.02
+mean |A->B - B->A| 0.083 mean worse dir 0.298
+same strongest wave pairs 24 mean 0.343
+near 12 old size: practised median 435.0 scratch 975.0 practised faster 12 | best: practised 425.0 scratch 230.0 scratch <= 12 scratch < 11
+unrelated 24 old size: practised median 1130.0 scratch 975.0 practised faster 8 | best: practised 685.0 scratch 230.0 scratch <= 24 scratch < 24
+all scratch median old 975.0 best 230.0 cap 0
+best size index practised Counter({2: 20, 0: 9, 1: 7}) scratch Counter({2: 33, 1: 3})
+inv 7 17 inv 11 43
+7 [8, 9, 26]
+11 [11, 5, 21]
+NET ['NET steps of 1 seed 11 updates 1100 wave 3 share 0.11', 'NET steps of 1 seed 12 updates 1300 wave 3 share 0.13', 'NET steps of 1 seed 13 updates 800 wave 3 share 0.11', 'NET steps of 1 seed 14 updates 800 wave 5 share 0.12', 'NET steps of 7 seed 11 updates 1000 wave 8 share 0.13', 'NET steps of 7 seed 12 updates 1000 wave 9 share 0.13', 'NET steps of 7 seed 13 updates 1500 wave 9 share 0.13', 'NET steps of 7 seed 14 updates 1000 wave 9 share 0.11', 'NET steps of 11 seed 11 updates 1000 wave 5 share 0.13', 'NET steps of 11 seed 12 updates 1400 wave 11 share 0.11', 'NET steps of 11 seed 13 updates 900 wave 5 share 0.13', 'NET steps of 11 seed 14 updates 900 wave 5 share 0.12']
