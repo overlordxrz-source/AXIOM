@@ -48,6 +48,8 @@ From LIVE2's published intervals (error .25 per 100 at 6,202 problems and 317 fi
 |.45|about 17,000|
 |.30|about 38,000|
 
+*These errors come from comparing memory + cosine with cosine + B. A matched rival D that overlaps little with cosine will probably disagree with memory on more problems, so question 1b likely needs more than the table says. It is recomputed from the speed test.*
+
 **Plan for .45** (half of what was seen): 17,000 problems, seven to nine tries each, about 140,000 tries. LIVE2 ran 33,000 in 35 minutes on two lanes, so a few hours, free, *if* the engine is as fast on the new library. Mathlib's statements use more abstract structures, so the engine or the word orders may be unsuited there. Both are measured first on 200 problems that are thrown away afterwards.
 
 ## 6. Stop rules, before anything is run

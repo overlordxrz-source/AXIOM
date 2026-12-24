@@ -49,7 +49,8 @@ Forecast #39 and the stop rule ("at least 80% as many as the reaction rule at eq
 |1,000,000|173|170|190|
 
 **At equal mean cost (104,750 moves) random descriptions prove 177 of the 254 hard machines, the reaction rule 173:** 1.02 [0.96, 1.09], branches resampled, size (110) chosen on the other half of the branches. 110 was the largest size in the grid; 180 and 250 classes do about as well (after the fact).
-- **So these machines are not hard in the sense needed.** Plain search failed because it goes through *small* descriptions first; larger ones that work are plentiful, and drawing blindly finds them. The reaction rule's success is matched by luck.
+- **The rule as run had room for 200 classes, and that room limited it** ([k0c](k0c.txt)). Checked afterwards ([output](roomier.txt)): with room for 1,000 it proves 208 at 242,594 moves on average, random descriptions at that cost 187 (110 classes), that is .90. So the rule is better than luck when given room, by a tenth. The stop rule (80%) would have fired there too.
+- **So these machines are not hard in the sense needed.** Plain search failed because it goes through *small* descriptions first; larger ones that work are plentiful, and drawing blindly finds them. The reaction rule's success is nearly matched by luck.
 - **Stop: no learner is built on this world,** for capability 3 or 4. This overrides section 3 below.
 - *Not everything is luck:* on the 129 hard machines that windows leave, repeated blocks prove 101 at 235,309 moves on average, random 85 at 386,330, the reaction rule 84 at 118,845.
 - **Controls:** all 190 proofs confirmed by a separate checker; 0 of 172 stopping machines proved with 110 classes. **Five of the 342 leftovers do stop** (after 20,397 to 11,821,233 steps), found by running all of them for 50 million steps. None of the five was ever proved by any method. So 337, not 342, may never stop, and of the 17 that windows, blocks and the reaction rule leave, five stop.

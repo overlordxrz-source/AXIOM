@@ -27,8 +27,8 @@ This folder is about one theoretical piece: a system's stored contents are wiped
 
 **S3. The same limit when only own finds count, in the form that survives.** Let O_k be what the newcomer observes on problem k (a solution found, or "not among the candidates I tried"). For the newcomer's own policy: Σ log₂ 1/P_new(O_k | O_<k) − Σ log₂ 1/P_M(O_k | O_<k) ≤ ℓ(M).
 *Proof.* As S2: which candidates are tried is a function of the history, the same under both, and cancels. ∎
-**But S3 says nothing about the solutions the newcomer did not find, and so nothing about how many problems are solved.** A miss says very little. Simulated ([code](../../experiments/ladder/unseen.py), [output](../../results/LADDER/unseen.txt)): 90 ways (6.5 bits), 720 candidates per way, 400 problems. The surprise saved, counted over all solutions, is 6.5 bits if solutions are shown, and 2,128 / 800 / 271 / 29 bits at 72 / 360 / 720 / 7,200 tries per problem if only own finds count. The lead on *observations* stays below 6.492 bits in all of them ([check](../../results/LADDER/observed.txt)).
-*Until 24 December S2 was stated in the project without this condition. A reviewer had passed it.*
+**But S3 says nothing about the solutions the newcomer did not find, and so nothing about how many problems are solved.** A miss says very little. Simulated ([code](../../experiments/ladder/unseen.py), [output](../../results/LADDER/unseen.txt)): 90 ways (6.5 bits), 720 candidates per way, 400 problems. At 72 / 360 / 720 / 7,200 tries per problem a newcomer who sees only its own finds solves 7.5 / 139 / 354 / 396 of the 400, with M 40 / 200 / 400 / 400. Counted over all solutions, found or not, the surprise saved is then 2,128 / 800 / 271 / 29 bits, against 6.5 if solutions are shown: no paradox, about the same 6.5 bits are paid again on every problem until the first find. The lead on *observations* never exceeds 6.492 bits ([check](../../results/LADDER/observed.txt); its control exceeds the limit at 720 and 7,200 tries, but not at 72 and 360, where a newcomer without the right way never sees a contradiction).
+*Until 24 December S2 was stated in the project without this condition. The first review had passed it.*
 
 **S4. How long the newcomer may lag.** Let M solve each problem of the field, from an empty history and within the budget B, with probability at least q, independently for each problem. A newcomer that spends each problem's whole budget on one way, going round all ways of length up to ℓ(M), finds its first solution after at most 2^ℓ(M)/q problems on average.
 *Proof.* There are at most 2^ℓ code words of length up to ℓ (Kraft), so M has its turn once in every 2^ℓ problems, and each turn succeeds with probability at least q. ∎
@@ -39,7 +39,7 @@ So in a shared language nothing is ever strictly *unavailable*. "Previously unav
 
 **S6. Where search order and representation cannot be told apart.** If the only access to a problem is "test a candidate, hear right or wrong", and computing between tests is free, then every solver, however it represents things inside, is an order of candidates (which may depend on the problem's statement, on earlier knowledge and on random numbers).
 *Proof.* Until the first success every reply is "wrong". The next candidate therefore depends only on the things named and on the number of tests made. ∎
-**Consequence.** S1 to S5 describe such a world. In it, counting tries can never show capability 3 as distinct from capability 2. A representation can do more than an order only if (a) questions return more than right or wrong, or (b) one operation settles many candidates at once, or (c) computing is charged and the description makes it cheaper.
+**Consequence.** S1 to S4 describe such a world. In it, counting tries can never show capability 3 as distinct from capability 2. A representation can do more than an order only if (a) there are other questions than "is this candidate right?", for example about a whole set of candidates, or (b) computing is charged and the description makes it cheaper. S5 charges computing and so belongs to (b).
 
 **S7. What foresight can be worth.** k stores of knowledge each propose an order. A signal φ seen beforehand saves on average at most I(J; φ) ≤ log₂ k doublings of tries, where J is the store that finishes first; for "memory or none" at most a factor of two over running both. Proof in [WILL_MEMORY_HELP](../ideas/WILL_MEMORY_HELP.md), section 1.
 
@@ -49,9 +49,9 @@ So in a shared language nothing is ever strictly *unavailable*. "Previously unav
 |assumption|used in|if it fails|
 |---|---|---|
 |newcomer has the same language|S2 to S5|no limit at all; with a translator of c bits, ℓ + c|
-|newcomer is shown every solution|S2|only S3 is left; the advantage can last for up to about 2^ℓ problems|
+|newcomer is shown every solution|S2|only S3 is left; S4 bounds only how long one simple newcomer waits for its first solution|
 |mixing over all ways costs nothing|S2, S3|S5: up to a factor 2^ℓ in computing|
-|right or wrong is the only reply, computing is free|S1, S6|the limit is about the wrong thing; see (a) to (c)|
+|right or wrong about one candidate is the only reply, computing is free|S1 to S4, S6|the limit is about the wrong thing; see (a) and (b)|
 |solutions can be checked|S5|no such search|
 |"saving" means surprise (typical tries)|S1, S2|total tries can differ by any amount|
 |M is fixed during the field|S2|a kept part that grows: ℓ is its length at the end|
@@ -63,13 +63,13 @@ So in a shared language nothing is ever strictly *unavailable*. "Previously unav
 |LIVE2, pairs: memory + cosine closes .87 more per 100 [.38, 1.35] than the best two word orders (strict .58 [.10, 1.00])|**exploratory,** seen afterwards; form 1 only. No order without memory was tried that is as strong as cosine and as different from it. Capability 1 or 2, not 3|
 |Small machines that never stop: a supplied rule (group places by the machine's reaction) proves 250 of 342 leftovers|checked with a second program; the rule was *supplied*, so this is not capability 3|
 |Two failing descriptions combined|no better than one of them with a random partner of the same size: one negative for form 2, one implementation|
-|**Random** descriptions at equal cost|as good as the supplied rule (177 against 173 of 254; ratio 1.02 [.96, 1.09]). By a stop rule fixed beforehand no learner is built in this world|
+|**Random** descriptions at equal cost, on the 254 hardest|about as good as the supplied rule as it was run, with room for 200 classes (177 against 173; ratio 1.02 [.96, 1.09]); with room for 1,000 classes the rule is better, 208 against 187 (looked at afterwards). By a stop rule fixed beforehand no learner is built in this world. 5 of the 342 leftovers do stop; no method ever "proved" one of them|
 |Form 3, capabilities 3 and 4|**never shown here**|
 
 ## 6. Questions for you
 1. Is S2 right, is its condition complete, and is S3 the right repair? Is there a sharper statement for a newcomer who learns only from its own finds (a lower limit on its lag, not only S4's upper limit)?
 2. What exactly connects bits saved to computing saved? S1 speaks of typical tries, S5 of a worst factor. Is there a useful statement in between, for total cost under a budget?
-3. Is S6 right, and is its consequence fair? Are (a) to (c) complete? Which of them is the most promising place to test capability 3?
+3. Is S6 right, and is its consequence fair? Are (a) and (b) complete? Which of them is the most promising place to test capability 3?
 4. Does S5 make "a previously unavailable representation" a matter of budget only? Is there a stricter meaning that can still be tested?
 5. A system whose kept part grows without limit escapes the bounded saving. Is there a known result for how fast ℓ must grow for discovery to become *progressively* cheaper?
 6. Is the [outline of a fresh test](../designs/COMPLEMENTARITY_CONFIRMATION.md) for forms 1 and 2 fair to both sides? What is missing?
