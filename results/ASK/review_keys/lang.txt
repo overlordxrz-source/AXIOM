@@ -1,0 +1,17 @@
+1 expr 32 functions 32 combos None
+3 expr 3072 functions 122 combos 3072
+5 expr 589824 functions 1112 combos 23424
+7 expr 141557760 functions 4802 combos 258156
+combos to 5 26496 to 7 284652
+top 3 122 {'const': (31, np.float64(0.9541)), 'line': (90, np.float64(0.0457)), 'square': (1, np.float64(0.0002)), 'cube': (0, 0)}
+    line covered 0.097 median bits per half None uniform in class 9.86
+    square covered 0.001 median bits per half None uniform in class 9.86
+    cube covered 0.0 median bits per half None uniform in class 9.86
+top 5 1112 {'const': (31, np.float64(0.9399)), 'line': (930, np.float64(0.0596)), 'square': (90, np.float64(0.0003)), 'cube': (1, np.float64(0.0))}
+    line covered 1.0 median bits per half 16.75 uniform in class 9.86
+    square covered 0.097 median bits per half None uniform in class 9.86
+    cube covered 0.001 median bits per half None uniform in class 9.86
+top 7 4802 {'const': (31, np.float64(0.9262)), 'line': (930, np.float64(0.073)), 'square': (930, np.float64(0.0004)), 'cube': (90, np.float64(0.0))}
+    line covered 1.0 median bits per half 15.61 uniform in class 9.86
+    square covered 1.0 median bits per half 24.08 uniform in class 9.86
+    cube covered 0.097 median bits per half None uniform in class 9.86

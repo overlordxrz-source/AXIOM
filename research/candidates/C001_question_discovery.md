@@ -2,6 +2,8 @@
 
 **Status: candidate only, 2026-12-16.** Proposed by the owner after a 100-round philosophical debate with another agent. Not registered, not started. It must not interrupt F010. Nothing here is evidence.
 
+> **24 December 2026:** taken up again at the owner's request, with three abilities kept apart: [design, a toy result and what it means for HRLR](../designs/WHAT_TO_ASK.md).
+
 **Idea (owner's).** Treat an intelligence as (knowledge, reasoning mechanisms, recognizable questions, resources). Study the third component. Which questions does a system need in order to falsify a proposed structural correspondence, and how does finding a new distinguishing question change what an abstraction must retain?
 
 ## Existing AXIOM objects it touches
