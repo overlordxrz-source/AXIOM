@@ -87,3 +87,27 @@ The world is the same in both rows. **The difficulty of the "invention" is set b
 ### 4c. What a decisive test needs, and the cheapest next step
 Added to the [list of requirements](../designs/CONSTRUCTING_KINDS.md): **(11)** at least two languages *and* two ways of bookkeeping, frozen before training; a gain must hold in each; **(12)** several questions per object, with the break-even number stated first.
 **Next step, about a minute per run:** practise on *two* kinds of rule and carry over only what helped in both; test on a third. Rivals: carry over everything; carry over a random half; fresh with the same total number of draws. Fails if keeping the shared part does not beat both keeping everything and the fresh start with practice charged. It needs a third and fourth kind of rule on maps first, so count those before building.
+
+### 4d. Can a system tell which part of its experience to carry over? (MAPS1)
+**Not in this test. But carrying over experience *as a whole* paid for itself, practice included, for the first time in these map toys.** [Design and rules, committed before the run](../preregistrations/MAPS1.md), [figures](../../results/MAPS/carry.txt), [where the bill arises](../../results/MAPS/carry_where.txt), [every life](../../results/MAPS/carry_raw.txt.gz), [check of the arithmetic against real drawing](../../experiments/maps/test_carry.py). *Status: computed, not yet reviewed.*
+
+Ten kinds of rule in some order; each rule is wiped after it is found; the bill is every draw of the whole life. 200 lives per cell, main cells (random order), ratios of mean bills:
+|language, bookkeeping|parts / fresh|parts / whole|parts / edit|
+|---|---|---|---|
+|"=" (both ways identical)|.34 [.33, .35]|.97 [.95, 1.00]|.88 [.84, .92]|
+|full, words|.31 [.30, .32]|1.01 [.98, 1.05]|.86 [.82, .91]|
+|full, pair|.33 [.32, .34]|1.03 [1.00, 1.06]|.81 [.76, .85]|
+|wide, words|.29 [.28, .30]|1.01 [.98, 1.03]|.90 [.87, .94]|
+|wide, pair|.30 [.29, .32]|1.02 [.99, 1.05]|.84 [.80, .88]|
+
+*Whole*: one strength for all of its experience; *parts*: its own strength for each group of words; both chosen by the system from its own finds. *Edit*: keeps the old rules and changes places in them.
+
+1. **Experience pays (A, yes).** About 38,500 draws fresh, 10,400 to 13,300 with experience. Two thirds to four fifths of that bill is the first three kinds; the later ones become 10 to 30 times cheaper. Last night nothing was gained because there was only one kind to earn the practice back.
+2. **Telling the parts apart does not pay (B, no).** By the rule fixed beforehand this method is dropped, not tuned. When the kinds come in blocks with the same goal it is *worse* than one strength (1.10 to 1.19): with two or three similar finds it trusts too soon.
+3. **It cannot tell when to carry over nothing.** Control with private word names for each kind, so nothing is shared: *parts* costs 3 to 4 times as much as starting fresh, *whole* 2.5 to 4 times. Half fresh, half experience costs only 1.07 there, and gives up about 40% in the main cells.
+4. **More than edited old rules, in random order (C, yes).** Not robust: with the kinds in blocks, edited rules are level or better in some cells ("=", blocks by exits: 1.26 [1.23, 1.30]).
+5. **The room above is not known.** *Told* is about twice as cheap again, but it sees the answer; even in the control, where nothing can be learned, it halves the bill.
+
+**What this does not show.** Only draws are charged. I made the world: nine of the ten kinds are three numbers of exits times three goals, so later kinds are new *combinations* of parts already seen. The word groups are given. So this is reordering a search over a fixed language: capability 2 at most, no new representation. Every life has the same ten kinds; the intervals cover order and luck only.
+
+**What follows.** A learner that chooses its trust from two or three finds needs a floor under the damage. A mixture with a fresh start gives one by arithmetic (at most twice the draws). For the north star the open point stays the same: a world in which the language itself cannot say the answer within the size allowed.

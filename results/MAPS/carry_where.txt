@@ -1,0 +1,236 @@
+equal: words and pair give identical bills: False (arm half included)
+equal, every arm except half: False
+== equal words random
+   fresh      mean draws at kind 1..10: 3804 3800 3960 3892 3784 3832 3915 3642 4056 3919 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3804 2451 1796 1437 1063 925 773 657 626 548 | share of the bill at kinds 1-3: 0.57 | median life 13906
+   whole      mean draws at kind 1..10: 3804 3800 1671 1391 824 748 472 359 289 241 | share of the bill at kinds 1-3: 0.68 | median life 12779
+   parts      mean draws at kind 1..10: 3804 3800 1530 1124 927 668 487 369 288 259 | share of the bill at kinds 1-3: 0.69 | median life 12859
+   edit       mean draws at kind 1..10: 3804 3800 2642 1894 1196 695 357 279 193 176 | share of the bill at kinds 1-3: 0.68 | median life 14352
+   told       mean draws at kind 1..10: 3804 642 303 233 208 219 202 176 202 202 | share of the bill at kinds 1-3: 0.77 | median life 6177
+   parts/whole, kinds 3-5: 0.92 [0.84, 1.01]
+   parts/whole, kinds 6-10: 0.98 [0.90, 1.06]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal words exits
+   fresh      mean draws at kind 1..10: 3302 4303 4267 3131 4297 4271 3182 4293 4308 3251 | share of the bill at kinds 1-3: 0.31 | median life 38604
+   everything mean draws at kind 1..10: 3302 2667 1481 1080 1305 864 647 1027 722 449 | share of the bill at kinds 1-3: 0.55 | median life 13400
+   whole      mean draws at kind 1..10: 3302 4303 1107 752 787 327 479 1162 350 193 | share of the bill at kinds 1-3: 0.68 | median life 12681
+   parts      mean draws at kind 1..10: 3302 4303 893 1265 1654 323 681 906 284 226 | share of the bill at kinds 1-3: 0.61 | median life 13388
+   edit       mean draws at kind 1..10: 3302 4303 1578 539 269 242 183 148 232 161 | share of the bill at kinds 1-3: 0.84 | median life 10478
+   told       mean draws at kind 1..10: 3302 865 184 173 258 231 149 212 216 163 | share of the bill at kinds 1-3: 0.76 | median life 5843
+   parts/whole, kinds 3-5: 1.44 [1.36, 1.53]
+   parts/whole, kinds 6-10: 0.96 [0.92, 1.01]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal words goal
+   fresh      mean draws at kind 1..10: 3931 3969 3848 3628 3963 3912 3733 3829 3852 3940 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3931 2082 1293 1267 1183 818 761 959 690 558 | share of the bill at kinds 1-3: 0.54 | median life 13456
+   whole      mean draws at kind 1..10: 3931 3969 918 827 712 335 560 1137 356 250 | share of the bill at kinds 1-3: 0.68 | median life 13025
+   parts      mean draws at kind 1..10: 3931 3969 613 1533 1288 301 830 1957 401 276 | share of the bill at kinds 1-3: 0.56 | median life 14669
+   edit       mean draws at kind 1..10: 3931 3969 1847 1505 1080 299 576 1378 283 178 | share of the bill at kinds 1-3: 0.65 | median life 13698
+   told       mean draws at kind 1..10: 3931 430 136 188 274 236 173 195 211 209 | share of the bill at kinds 1-3: 0.75 | median life 6004
+   parts/whole, kinds 3-5: 1.40 [1.32, 1.49]
+   parts/whole, kinds 6-10: 1.43 [1.37, 1.49]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal words scrambled
+   fresh      mean draws at kind 1..10: 3804 3800 3960 3892 3784 3832 3915 3642 4056 3919 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3804 4202 4896 5495 4985 5602 5978 5137 6199 6149 | share of the bill at kinds 1-3: 0.25 | median life 52321
+   whole      mean draws at kind 1..10: 3804 3800 25297 28202 4953 4607 6488 8648 5147 4445 | share of the bill at kinds 1-3: 0.34 | median life 41267
+   parts      mean draws at kind 1..10: 3804 3800 22467 25722 19765 10527 12656 20743 17565 9576 | share of the bill at kinds 1-3: 0.21 | median life 92051
+   told       mean draws at kind 1..10: 3804 1607 1632 1721 1586 1857 1985 1784 2014 2029 | share of the bill at kinds 1-3: 0.35 | median life 20298
+   parts/whole, kinds 3-5: 1.16 [0.68, 2.65]
+   parts/whole, kinds 6-10: 2.42 [1.93, 3.09]
+   share of lives in which the bill is below fresh: everything 0.04 whole 0.04 parts 0.01
+== equal pair random
+   fresh      mean draws at kind 1..10: 3804 3800 3960 3892 3784 3832 3915 3642 4056 3919 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3804 2451 1796 1437 1063 925 773 657 626 548 | share of the bill at kinds 1-3: 0.57 | median life 13906
+   whole      mean draws at kind 1..10: 3804 3800 1671 1391 824 748 472 359 289 241 | share of the bill at kinds 1-3: 0.68 | median life 12779
+   parts      mean draws at kind 1..10: 3804 3800 1530 1124 927 668 487 369 288 259 | share of the bill at kinds 1-3: 0.69 | median life 12859
+   edit       mean draws at kind 1..10: 3804 3800 2642 1894 1196 695 357 279 193 176 | share of the bill at kinds 1-3: 0.68 | median life 14352
+   told       mean draws at kind 1..10: 3804 642 303 233 208 219 202 176 202 202 | share of the bill at kinds 1-3: 0.77 | median life 6177
+   parts/whole, kinds 3-5: 0.92 [0.85, 1.00]
+   parts/whole, kinds 6-10: 0.98 [0.91, 1.06]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal pair exits
+   fresh      mean draws at kind 1..10: 3302 4303 4267 3131 4297 4271 3182 4293 4308 3251 | share of the bill at kinds 1-3: 0.31 | median life 38604
+   everything mean draws at kind 1..10: 3302 2667 1481 1080 1305 864 647 1027 722 449 | share of the bill at kinds 1-3: 0.55 | median life 13400
+   whole      mean draws at kind 1..10: 3302 4303 1107 752 787 327 479 1162 350 193 | share of the bill at kinds 1-3: 0.68 | median life 12681
+   parts      mean draws at kind 1..10: 3302 4303 893 1265 1654 323 681 906 284 226 | share of the bill at kinds 1-3: 0.61 | median life 13388
+   edit       mean draws at kind 1..10: 3302 4303 1578 539 269 242 183 148 232 161 | share of the bill at kinds 1-3: 0.84 | median life 10478
+   told       mean draws at kind 1..10: 3302 865 184 173 258 231 149 212 216 163 | share of the bill at kinds 1-3: 0.76 | median life 5843
+   parts/whole, kinds 3-5: 1.44 [1.37, 1.52]
+   parts/whole, kinds 6-10: 0.96 [0.92, 1.01]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal pair goal
+   fresh      mean draws at kind 1..10: 3931 3969 3848 3628 3963 3912 3733 3829 3852 3940 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3931 2082 1293 1267 1183 818 761 959 690 558 | share of the bill at kinds 1-3: 0.54 | median life 13456
+   whole      mean draws at kind 1..10: 3931 3969 918 827 712 335 560 1137 356 250 | share of the bill at kinds 1-3: 0.68 | median life 13025
+   parts      mean draws at kind 1..10: 3931 3969 613 1533 1288 301 830 1957 401 276 | share of the bill at kinds 1-3: 0.56 | median life 14669
+   edit       mean draws at kind 1..10: 3931 3969 1847 1505 1080 299 576 1378 283 178 | share of the bill at kinds 1-3: 0.65 | median life 13698
+   told       mean draws at kind 1..10: 3931 430 136 188 274 236 173 196 211 209 | share of the bill at kinds 1-3: 0.75 | median life 6004
+   parts/whole, kinds 3-5: 1.40 [1.32, 1.49]
+   parts/whole, kinds 6-10: 1.43 [1.37, 1.49]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== equal pair scrambled
+   fresh      mean draws at kind 1..10: 3804 3800 3960 3892 3784 3832 3915 3642 4056 3919 | share of the bill at kinds 1-3: 0.30 | median life 38604
+   everything mean draws at kind 1..10: 3804 4202 4896 5495 4985 5602 5978 5137 6199 6149 | share of the bill at kinds 1-3: 0.25 | median life 52321
+   whole      mean draws at kind 1..10: 3804 3800 25297 28202 4953 4607 6488 8648 5147 4445 | share of the bill at kinds 1-3: 0.34 | median life 41267
+   parts      mean draws at kind 1..10: 3804 3800 22467 25722 19765 10527 12656 20743 17565 9576 | share of the bill at kinds 1-3: 0.21 | median life 92051
+   told       mean draws at kind 1..10: 3804 1607 1632 1721 1586 1857 1985 1785 2013 2028 | share of the bill at kinds 1-3: 0.35 | median life 20329
+   parts/whole, kinds 3-5: 1.16 [0.68, 2.67]
+   parts/whole, kinds 6-10: 2.42 [1.96, 3.07]
+   share of lives in which the bill is below fresh: everything 0.04 whole 0.04 parts 0.01
+== full words random
+   fresh      mean draws at kind 1..10: 3798 3791 3960 3887 3781 3823 3919 3636 4044 3908 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3798 2305 1584 1189 850 739 605 486 464 405 | share of the bill at kinds 1-3: 0.62 | median life 12336
+   whole      mean draws at kind 1..10: 3798 3791 1375 945 496 399 300 234 180 163 | share of the bill at kinds 1-3: 0.77 | median life 11349
+   parts      mean draws at kind 1..10: 3798 3791 1598 777 549 451 290 260 177 155 | share of the bill at kinds 1-3: 0.78 | median life 11231
+   edit       mean draws at kind 1..10: 3798 3791 2382 1731 941 481 226 204 100 75 | share of the bill at kinds 1-3: 0.73 | median life 12757
+   told       mean draws at kind 1..10: 3798 491 206 156 130 127 119 105 110 106 | share of the bill at kinds 1-3: 0.84 | median life 5463
+   parts/whole, kinds 3-5: 1.04 [0.92, 1.18]
+   parts/whole, kinds 6-10: 1.04 [0.94, 1.13]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== full words exits
+   fresh      mean draws at kind 1..10: 3296 4297 4258 3131 4297 4269 3173 4286 4297 3243 | share of the bill at kinds 1-3: 0.31 | median life 38548
+   everything mean draws at kind 1..10: 3296 2788 1754 930 964 772 492 558 483 338 | share of the bill at kinds 1-3: 0.63 | median life 12398
+   whole      mean draws at kind 1..10: 3296 4297 1508 660 468 277 231 288 192 127 | share of the bill at kinds 1-3: 0.80 | median life 10792
+   parts      mean draws at kind 1..10: 3296 4297 901 525 559 280 262 366 190 138 | share of the bill at kinds 1-3: 0.79 | median life 10612
+   edit       mean draws at kind 1..10: 3296 4297 2331 918 574 312 182 266 97 68 | share of the bill at kinds 1-3: 0.80 | median life 10433
+   told       mean draws at kind 1..10: 3296 706 195 131 172 155 108 116 112 86 | share of the bill at kinds 1-3: 0.83 | median life 5380
+   parts/whole, kinds 3-5: 0.75 [0.70, 0.81]
+   parts/whole, kinds 6-10: 1.11 [1.03, 1.19]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== full words goal
+   fresh      mean draws at kind 1..10: 3920 3964 3840 3635 3951 3902 3736 3819 3850 3932 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3920 1839 1003 1095 1033 673 591 807 542 416 | share of the bill at kinds 1-3: 0.57 | median life 11860
+   whole      mean draws at kind 1..10: 3920 3964 571 586 549 205 423 895 232 161 | share of the bill at kinds 1-3: 0.73 | median life 11533
+   parts      mean draws at kind 1..10: 3920 3964 687 1033 868 214 487 1118 229 160 | share of the bill at kinds 1-3: 0.68 | median life 12435
+   edit       mean draws at kind 1..10: 3920 3964 1042 1221 799 115 490 1173 140 81 | share of the bill at kinds 1-3: 0.69 | median life 12099
+   told       mean draws at kind 1..10: 3920 307 93 138 162 127 104 124 119 109 | share of the bill at kinds 1-3: 0.83 | median life 5247
+   parts/whole, kinds 3-5: 1.52 [1.41, 1.64]
+   parts/whole, kinds 6-10: 1.15 [1.08, 1.23]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== full words scrambled
+   fresh      mean draws at kind 1..10: 3798 3791 3960 3887 3781 3823 3919 3636 4044 3908 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3798 4475 4652 5282 4920 5608 5376 4998 5437 5908 | share of the bill at kinds 1-3: 0.26 | median life 49641
+   whole      mean draws at kind 1..10: 3798 3791 8575 34133 35674 44915 4704 5339 7412 6163 | share of the bill at kinds 1-3: 0.10 | median life 41404
+   parts      mean draws at kind 1..10: 3798 3791 17455 20691 21949 17912 14081 9974 8424 13840 | share of the bill at kinds 1-3: 0.19 | median life 89927
+   told       mean draws at kind 1..10: 3798 1681 1470 1727 1567 1737 1803 1717 1893 1977 | share of the bill at kinds 1-3: 0.36 | median life 18996
+   parts/whole, kinds 3-5: 0.77 [0.44, 1.80]
+   parts/whole, kinds 6-10: 0.94 [0.43, 2.50]
+   share of lives in which the bill is below fresh: everything 0.04 whole 0.07 parts 0.03
+== full pair random
+   fresh      mean draws at kind 1..10: 3798 3791 3960 3887 3781 3823 3919 3636 4044 3908 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3798 2388 1631 1282 879 741 608 490 470 415 | share of the bill at kinds 1-3: 0.62 | median life 12732
+   whole      mean draws at kind 1..10: 3798 3791 1507 1189 606 423 302 259 196 158 | share of the bill at kinds 1-3: 0.74 | median life 11813
+   parts      mean draws at kind 1..10: 3798 3791 1560 1103 674 574 357 315 213 181 | share of the bill at kinds 1-3: 0.73 | median life 11825
+   edit       mean draws at kind 1..10: 3798 3791 3038 2180 1090 737 368 271 169 126 | share of the bill at kinds 1-3: 0.68 | median life 14587
+   told       mean draws at kind 1..10: 3798 583 241 196 165 163 142 129 135 131 | share of the bill at kinds 1-3: 0.81 | median life 5779
+   parts/whole, kinds 3-5: 1.01 [0.92, 1.10]
+   parts/whole, kinds 6-10: 1.22 [1.11, 1.37]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 0.99
+== full pair exits
+   fresh      mean draws at kind 1..10: 3296 4297 4258 3131 4297 4269 3173 4286 4297 3243 | share of the bill at kinds 1-3: 0.31 | median life 38548
+   everything mean draws at kind 1..10: 3296 2556 1457 985 1089 763 553 750 555 359 | share of the bill at kinds 1-3: 0.59 | median life 12294
+   whole      mean draws at kind 1..10: 3296 4297 1253 811 637 301 328 590 225 141 | share of the bill at kinds 1-3: 0.74 | median life 11557
+   parts      mean draws at kind 1..10: 3296 4297 1090 913 796 297 406 800 246 163 | share of the bill at kinds 1-3: 0.71 | median life 12001
+   edit       mean draws at kind 1..10: 3296 4297 2699 997 836 450 253 514 147 114 | share of the bill at kinds 1-3: 0.76 | median life 13207
+   told       mean draws at kind 1..10: 3296 718 170 152 227 191 125 175 163 124 | share of the bill at kinds 1-3: 0.78 | median life 5561
+   parts/whole, kinds 3-5: 1.04 [0.96, 1.12]
+   parts/whole, kinds 6-10: 1.21 [1.11, 1.32]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 0.99
+== full pair goal
+   fresh      mean draws at kind 1..10: 3920 3964 3840 3635 3951 3902 3736 3819 3850 3932 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3920 1951 1130 1080 986 699 620 786 537 421 | share of the bill at kinds 1-3: 0.58 | median life 12205
+   whole      mean draws at kind 1..10: 3920 3964 732 673 504 238 400 791 226 156 | share of the bill at kinds 1-3: 0.74 | median life 11636
+   parts      mean draws at kind 1..10: 3920 3964 731 1384 979 259 556 1330 274 186 | share of the bill at kinds 1-3: 0.63 | median life 13342
+   edit       mean draws at kind 1..10: 3920 3964 1614 1299 890 233 868 1131 217 123 | share of the bill at kinds 1-3: 0.67 | median life 12781
+   told       mean draws at kind 1..10: 3920 355 114 144 191 167 115 134 134 134 | share of the bill at kinds 1-3: 0.81 | median life 5476
+   parts/whole, kinds 3-5: 1.62 [1.48, 1.78]
+   parts/whole, kinds 6-10: 1.44 [1.35, 1.54]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 0.99
+== full pair scrambled
+   fresh      mean draws at kind 1..10: 3798 3791 3960 3887 3781 3823 3919 3636 4044 3908 | share of the bill at kinds 1-3: 0.30 | median life 38548
+   everything mean draws at kind 1..10: 3798 4554 4736 5359 5300 5795 5662 5456 6146 6143 | share of the bill at kinds 1-3: 0.25 | median life 52415
+   whole      mean draws at kind 1..10: 3798 3791 7768 18699 41761 6507 4552 4342 5659 4900 | share of the bill at kinds 1-3: 0.15 | median life 41112
+   parts      mean draws at kind 1..10: 3798 3791 14032 19999 16500 12862 12678 9823 9005 11159 | share of the bill at kinds 1-3: 0.19 | median life 83873
+   told       mean draws at kind 1..10: 3798 1899 1550 1781 1701 1959 1925 1750 2014 2031 | share of the bill at kinds 1-3: 0.36 | median life 20590
+   parts/whole, kinds 3-5: 0.74 [0.36, 2.56]
+   parts/whole, kinds 6-10: 2.14 [1.83, 2.56]
+   share of lives in which the bill is below fresh: everything 0.03 whole 0.04 parts 0.04
+== wide words random
+   fresh      mean draws at kind 1..10: 3474 3513 3634 3537 3490 3541 3587 3309 3705 3644 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3474 2110 1424 1032 743 639 513 395 387 339 | share of the bill at kinds 1-3: 0.63 | median life 11165
+   whole      mean draws at kind 1..10: 3474 3513 1284 676 426 350 205 134 115 100 | share of the bill at kinds 1-3: 0.80 | median life 10069
+   parts      mean draws at kind 1..10: 3474 3513 1134 662 497 417 217 184 136 119 | share of the bill at kinds 1-3: 0.78 | median life 10159
+   edit       mean draws at kind 1..10: 3474 3513 1857 1176 568 380 165 147 86 100 | share of the bill at kinds 1-3: 0.77 | median life 10686
+   told       mean draws at kind 1..10: 3474 436 209 139 120 115 101 89 92 93 | share of the bill at kinds 1-3: 0.85 | median life 5154
+   parts/whole, kinds 3-5: 0.96 [0.87, 1.06]
+   parts/whole, kinds 6-10: 1.19 [1.09, 1.29]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== wide words exits
+   fresh      mean draws at kind 1..10: 3016 3907 3872 2827 3969 3947 2972 3961 3974 2991 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3016 2412 1449 805 880 666 427 520 427 294 | share of the bill at kinds 1-3: 0.63 | median life 10917
+   whole      mean draws at kind 1..10: 3016 3907 1094 499 410 224 186 267 133 91 | share of the bill at kinds 1-3: 0.82 | median life 9865
+   parts      mean draws at kind 1..10: 3016 3907 707 476 551 229 217 337 151 102 | share of the bill at kinds 1-3: 0.79 | median life 9775
+   edit       mean draws at kind 1..10: 3016 3907 1771 690 374 214 97 71 70 62 | share of the bill at kinds 1-3: 0.85 | median life 9979
+   told       mean draws at kind 1..10: 3016 614 168 112 165 148 96 114 105 82 | share of the bill at kinds 1-3: 0.82 | median life 4849
+   parts/whole, kinds 3-5: 0.87 [0.78, 0.97]
+   parts/whole, kinds 6-10: 1.15 [1.06, 1.25]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== wide words goal
+   fresh      mean draws at kind 1..10: 3579 3673 3501 3367 3631 3568 3467 3494 3545 3611 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3579 1711 916 978 895 553 517 659 444 339 | share of the bill at kinds 1-3: 0.59 | median life 10463
+   whole      mean draws at kind 1..10: 3579 3673 441 502 410 122 289 616 151 96 | share of the bill at kinds 1-3: 0.78 | median life 9908
+   parts      mean draws at kind 1..10: 3579 3673 548 989 769 164 374 850 166 113 | share of the bill at kinds 1-3: 0.69 | median life 10854
+   edit       mean draws at kind 1..10: 3579 3673 885 1110 647 91 360 881 87 38 | share of the bill at kinds 1-3: 0.72 | median life 10804
+   told       mean draws at kind 1..10: 3579 298 80 107 131 95 74 91 90 81 | share of the bill at kinds 1-3: 0.86 | median life 4789
+   parts/whole, kinds 3-5: 1.70 [1.55, 1.87]
+   parts/whole, kinds 6-10: 1.31 [1.23, 1.39]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 0.99
+== wide words scrambled
+   fresh      mean draws at kind 1..10: 3474 3513 3634 3537 3490 3541 3587 3309 3705 3644 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3474 4201 4383 5098 4805 5022 4809 4408 5073 5908 | share of the bill at kinds 1-3: 0.26 | median life 46866
+   whole      mean draws at kind 1..10: 3474 3513 9270 25094 49766 5606 4353 3910 4639 5134 | share of the bill at kinds 1-3: 0.14 | median life 38282
+   parts      mean draws at kind 1..10: 3474 3513 15253 22846 30547 28309 12304 11222 9774 17425 | share of the bill at kinds 1-3: 0.14 | median life 100854
+   told       mean draws at kind 1..10: 3474 1585 1428 1616 1435 1626 1637 1568 1729 1886 | share of the bill at kinds 1-3: 0.36 | median life 17544
+   parts/whole, kinds 3-5: 0.82 [0.39, 2.59]
+   parts/whole, kinds 6-10: 3.34 [2.67, 4.16]
+   share of lives in which the bill is below fresh: everything 0.04 whole 0.07 parts 0.02
+== wide pair random
+   fresh      mean draws at kind 1..10: 3474 3513 3634 3537 3490 3541 3587 3309 3705 3644 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3474 2086 1400 1028 714 609 484 382 364 326 | share of the bill at kinds 1-3: 0.64 | median life 10874
+   whole      mean draws at kind 1..10: 3474 3513 1293 809 453 417 202 161 126 110 | share of the bill at kinds 1-3: 0.78 | median life 10231
+   parts      mean draws at kind 1..10: 3474 3513 1220 730 515 567 293 195 142 129 | share of the bill at kinds 1-3: 0.76 | median life 10474
+   edit       mean draws at kind 1..10: 3474 3513 2357 1398 824 682 240 200 88 75 | share of the bill at kinds 1-3: 0.73 | median life 12043
+   told       mean draws at kind 1..10: 3474 461 207 141 122 118 101 85 86 95 | share of the bill at kinds 1-3: 0.85 | median life 5042
+   parts/whole, kinds 3-5: 0.96 [0.87, 1.08]
+   parts/whole, kinds 6-10: 1.30 [1.18, 1.44]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== wide pair exits
+   fresh      mean draws at kind 1..10: 3016 3907 3872 2827 3969 3947 2972 3961 3974 2991 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3016 2323 1355 787 880 641 428 518 409 270 | share of the bill at kinds 1-3: 0.63 | median life 10608
+   whole      mean draws at kind 1..10: 3016 3907 1178 553 458 237 217 304 139 89 | share of the bill at kinds 1-3: 0.80 | median life 10104
+   parts      mean draws at kind 1..10: 3016 3907 1020 597 598 234 276 402 157 106 | share of the bill at kinds 1-3: 0.77 | median life 10137
+   edit       mean draws at kind 1..10: 3016 3907 2629 882 998 380 165 84 77 67 | share of the bill at kinds 1-3: 0.78 | median life 10323
+   told       mean draws at kind 1..10: 3016 629 160 115 177 154 95 114 107 83 | share of the bill at kinds 1-3: 0.82 | median life 4891
+   parts/whole, kinds 3-5: 1.01 [0.92, 1.12]
+   parts/whole, kinds 6-10: 1.19 [1.07, 1.33]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 0.99
+== wide pair goal
+   fresh      mean draws at kind 1..10: 3579 3673 3501 3367 3631 3568 3467 3494 3545 3611 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3579 1713 912 924 827 523 480 588 402 305 | share of the bill at kinds 1-3: 0.61 | median life 10248
+   whole      mean draws at kind 1..10: 3579 3673 564 502 403 135 277 618 156 100 | share of the bill at kinds 1-3: 0.78 | median life 9956
+   parts      mean draws at kind 1..10: 3579 3673 629 1153 865 190 468 971 200 133 | share of the bill at kinds 1-3: 0.66 | median life 11586
+   edit       mean draws at kind 1..10: 3579 3673 1351 1067 611 124 408 876 101 51 | share of the bill at kinds 1-3: 0.73 | median life 10976
+   told       mean draws at kind 1..10: 3579 322 81 109 133 102 78 91 91 86 | share of the bill at kinds 1-3: 0.85 | median life 4810
+   parts/whole, kinds 3-5: 1.80 [1.62, 2.03]
+   parts/whole, kinds 6-10: 1.53 [1.41, 1.65]
+   share of lives in which the bill is below fresh: everything 1.00 whole 1.00 parts 1.00 edit 1.00
+== wide pair scrambled
+   fresh      mean draws at kind 1..10: 3474 3513 3634 3537 3490 3541 3587 3309 3705 3644 | share of the bill at kinds 1-3: 0.30 | median life 35436
+   everything mean draws at kind 1..10: 3474 4214 4487 5104 4598 5319 5121 5066 5377 5744 | share of the bill at kinds 1-3: 0.25 | median life 47838
+   whole      mean draws at kind 1..10: 3474 3513 10507 12540 41817 6075 4527 3879 4370 4586 | share of the bill at kinds 1-3: 0.18 | median life 38265
+   parts      mean draws at kind 1..10: 3474 3513 12972 27269 32994 31258 10170 9888 7475 10024 | share of the bill at kinds 1-3: 0.13 | median life 86168
+   told       mean draws at kind 1..10: 3474 1746 1516 1709 1542 1663 1673 1601 1792 1924 | share of the bill at kinds 1-3: 0.36 | median life 18301
+   parts/whole, kinds 3-5: 1.13 [0.75, 2.90]
+   parts/whole, kinds 6-10: 2.94 [2.34, 3.67]
+   share of lives in which the bill is below fresh: everything 0.04 whole 0.07 parts 0.03

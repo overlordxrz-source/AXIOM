@@ -21,3 +21,8 @@ Anything between: mixed, no claim. **Broken, nothing is read,** if in the scramb
 **Stop:** if B is no, this way of telling parts apart is dropped, not tuned.
 
 **What a yes would not mean.** I built the kinds so that "when" and "what" vary separately; that favours *parts*. The word groups are given, not found. By the four capabilities the learner reorders a search over programs, so at most 2, with an ingredient of 4 (which experience improves the *next* search). One small world.
+
+---
+**Added after the run (24 December 2026); nothing above was changed.**
+- *Mistake in the registration:* with "=" as the only sign, the two ways of bookkeeping are the same, so there are **five distinct main cells, not six.** The answers are the same counted either way.
+- *A: yes. B: no, dropped. C: yes.* The rule for "broken" did not fire. It looked at one side only: in the scrambled control the self-chosen strengths made life 3 to 4 times *dearer* than starting fresh. Reading: [the check, 4d](../assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md).
