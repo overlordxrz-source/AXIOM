@@ -1,17 +1,18 @@
 # The owner's wipe test: does a better way of finding remain after everything found is erased? (design, 25 December 2026)
 *Owner's words: "whether a system can retain an improved ability to discover abstractions after every previously discovered abstraction has been removed", all costs charged ([message](../directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md)). Earlier: MAPS1 (stored rules plus editing explained the saving; closed, not reopened), STRAT1 part B (withdrawn, peeling won).*
+*Reviewed by a fresh agent ([report](../reviews/REVIEW_WIPE.md), [programs](../../results/WIPE/review/)): procedure and numbers confirmed, several conclusions narrowed or withdrawn, marked below.*
 
 ## 1. The point of the design
-A gain on a new problem after the wipe can have **four sources**, and only the last is what the owner asks for:
+A gain on a new problem after the wipe can have ~~**four sources**, and only the last is what the owner asks for~~ *at least these four sources (the list is not complete: learning faster after the wipe, choosing a method by problem size, tuned settings and others are missing, and the owner's question also covers better discovery in a world **with** shape)*:
 |source|what survived|dies when|
 |---|---|---|
 |1. leftovers|the old finds, hidden in the kept state|the problem is new|
 |2. habits about names|"this building part is used often"|the parts get new names|
 |3. shape of the world|"solutions tend to repeat parts", true under any names|the new world has no such shape|
-|4. a better way of searching|fewer steps per possibility, or many possibilities ruled out at once|does not die: it needs only that solutions are built from parts|
+|4. a better way of searching|fewer steps per possibility, or many possibilities ruled out at once|~~does not die: it needs only that solutions are built from parts~~ *survives only if half-finished solutions can be compared; with yes/no checks of whole candidates the proof below rules it out*|
 
 So the test has four conditions after the wipe: **old** problems again, **new** problems in the same world, **renamed** world (parts exchanged, shape kept), **flat** world (new parts, every solution equally likely).
-**Proved, for the flat world:** if the solution is equally likely to be any of M possibilities and each step checks one of them, every order needs (M + 1)/2 steps on average, whatever was learned. *So a gain in the flat world cannot be a better order; it must come from checking more than one possibility per step.*
+**Proved, for the flat world:** if the solution is equally likely to be any of M possibilities and each step checks one of them, every order needs (M + 1)/2 steps on average, whatever was learned. ~~*So a gain in the flat world cannot be a better order; it must come from checking more than one possibility per step.*~~ *The proof needs: exactly one solution, equally likely given everything known (the problem's text included), independent problems, yes/no replies on whole candidates, steps of equal price. Outside these conditions the sentence is false: an order that reuses common beginnings costs .19 once calculations are charged, and with several fitting solutions a random order passed the limit in 17 of 20 lives (reviewer). The same proof already stood in our record (CARRIED_OVER.md, section 5b).*
 **Which level is wiped must be said.** If the better way of searching was itself found, it is an abstraction too. Wiping it as well moves the question one level up (what makes finding ways of searching cheaper?), with the same four conditions there. A claim always names the highest level wiped.
 
 ## 2. First step: is the measuring device right? (no learner yet)
@@ -29,14 +30,16 @@ Systems with a **known** answer: *fresh* (random order); *leftovers* (old chains
 
 **Result of version 2: failed, the four-way device is dropped** ([output](../../results/WIPE/device2.txt), forecast missed). Eight of nine systems were named right in 97 to 100 lives; *names + shape* only in 46 (54 times "names"). Its habits about names mislead it so much in a renamed world that little of its true knowledge of the shape shows (cost .72 of chance, limit .7). *So one limit cannot take a mixed system apart into its sources.* No version 3.
 
-## 2b. What is left: one yes/no question, resting on the proof
+## 2b. What is left: ~~one yes/no question, resting on the proof~~ *a control, not a pass mark*
+*After review:* **the flat world is a good control in which gains from order must vanish. It is the wrong pass mark for the owner's question:** in it no abstraction about which solutions occur exists, so a system that got better at discovering such abstractions would score nothing. Also: one order-only life of version 1 did fall below the limit (.681); the 500 and 400 lives share 100 problem sets; a gain smaller than about 1.6 times is often missed.
+
 *Is any of the gain a better way of searching, and not a better order?* Ask only in the **flat** world. An order-only system, whatever it has learned, needs (M + 1)/2 steps on average there. Calculated, not tuned: the chance that it falls below .7 of that in the mean of 40 independent problems is given [here](../../results/WIPE/flat_numbers.txt) (about 4.5 in 10,000; with 10 problems already 5 in 100). In version 2 no order-only system did so in 500 lives, and all 400 lives of systems with a better way did, down to a factor of two. *This use was picked after seeing the runs; the proof was written before.*
 **Limits.** It proves "more than one possibility ruled out per step", nothing about who found that way. It needs a world in which every solution can be made equally likely, and honest counting of steps: a system that hides work inside one "step" passes falsely.
 
 ## 2c. Where our own best system stands (on paper)
 Listing 983,396 strategies found the search from both ends ([STRAT1](../../results/STRAT/READING.md), part A, 1.38 billion calculations, in a language that supplied the pieces).
-- **Wipe the solved chains, keep the way of searching:** the gain survives in the flat world, by the count above. It pays back after about 10,500 problems with chains of 6 parts, 165 with 8, 3 with 10 (*calculated; assumes one calculation = one step and that the find carries over unchanged to these chains*). This is no triumph over known methods: search from both ends is in every textbook, and whoever has it from the start pays nothing.
-- **Wipe the way of searching too:** nothing is left. The listing keeps no memory, so the next search for a way costs the same again. *The owner's question, taken at this level, is answered "no" for everything we have built so far.*
+- **Wipe the solved chains, keep the way of searching:** the gain survives in the flat world, by the count above. It pays back after about ~~10,500~~ 10,600 problems with chains of 6 parts, 165 with 8, 3 with 10 *(for the textbook method; our find as written does not fit chains of functions, and the bill is in calculations, the saving in steps. In the find's own world: 38,000 to 64,000 questions)* (*calculated; assumes one calculation = one step and that the find carries over unchanged to these chains*). This is no triumph over known methods: search from both ends is in every textbook, and whoever has it from the start pays nothing.
+- **Wipe the way of searching too:** nothing is left. The listing keeps no memory, so the next search for a way costs the same again. ~~*The owner's question, taken at this level, is answered "no" for everything we have built so far.*~~ **At this level the question is untested: no system we built keeps anything there.** *One level lower, MAPS1 wiped its rules and kept word frequencies; later finds became cheaper, practice included (.29 to .34 of a fresh start), but editing stored rules did at least as well, and with new names it did harm.*
 
 ## 3. Second step (not started; the condition "device holds" was not met, only 2b can be used)
 Rivals to be named in the registration: the best known method without memory at the same total bill (both ends, peeling, plain look-up), stored finds plus editing, and a fresh system given the bill of the practice. **Payback:** cost of finding the better way, divided by the saving per later problem, must be reached inside one life.

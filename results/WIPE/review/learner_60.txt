@@ -1,0 +1,32 @@
+shaped carried / fresh, whole life of 40: 0.782 [0.527, 1.102]
+shaped mixture / fresh, whole life of 40: 0.783 [0.528, 1.103]
+   problems 1 to 1, cost against chance: fresh 1.0000 carried 0.6091 mixture 0.6091
+   problems 2 to 2, cost against chance: fresh 0.1220 carried 0.0863 mixture 0.0860
+   problems 3 to 4, cost against chance: fresh 0.0187 carried 0.0160 mixture 0.0162
+   problems 5 to 10, cost against chance: fresh 0.0469 carried 0.0504 mixture 0.0507
+   problems 11 to 40, cost against chance: fresh 0.0216 carried 0.0201 mixture 0.0201
+flat   carried / fresh, whole life of 40: 0.996 [0.984, 1.009]
+flat   mixture / fresh, whole life of 40: 0.991 [0.965, 1.016]
+   problems 1 to 1, cost against chance: fresh 1.0000 carried 1.2848 mixture 1.2848
+   problems 2 to 2, cost against chance: fresh 0.8599 carried 0.8896 mixture 0.8913
+   problems 3 to 4, cost against chance: fresh 0.9831 carried 0.9503 mixture 0.9586
+   problems 5 to 10, cost against chance: fresh 1.0263 carried 1.0089 mixture 0.9968
+   problems 11 to 40, cost against chance: fresh 1.0518 carried 1.0414 mixture 1.0365
+python3 learner.py 5  38.79s user 1.47s system 99% cpu 40.486 total
+shaped carried / fresh, whole life of 40: 0.612 [0.560, 0.667]
+shaped mixture / fresh, whole life of 40: 0.610 [0.559, 0.666]
+   problems 1 to 1, cost against chance: fresh 1.0000 carried 0.2628 mixture 0.2628
+   problems 2 to 2, cost against chance: fresh 0.1023 carried 0.0698 mixture 0.0667
+   problems 3 to 4, cost against chance: fresh 0.0514 carried 0.0427 mixture 0.0429
+   problems 5 to 10, cost against chance: fresh 0.0307 carried 0.0300 mixture 0.0300
+   problems 11 to 40, cost against chance: fresh 0.0242 carried 0.0232 mixture 0.0232
+flat   carried / fresh, whole life of 40: 1.007 [1.000, 1.015]
+flat   mixture / fresh, whole life of 40: 1.010 [0.997, 1.023]
+   problems 1 to 1, cost against chance: fresh 1.0000 carried 1.1607 mixture 1.1607
+   problems 2 to 2, cost against chance: fresh 1.1395 carried 1.1905 mixture 1.1829
+   problems 3 to 4, cost against chance: fresh 0.9549 carried 0.9207 mixture 0.9203
+   problems 5 to 10, cost against chance: fresh 1.0232 carried 1.0267 mixture 1.0267
+   problems 11 to 40, cost against chance: fresh 1.0102 carried 1.0145 mixture 1.0178
+python3 learner.py 60  479.60s user 13.12s system 99% cpu 8:13.51 total
+
+[exited with code 0]
