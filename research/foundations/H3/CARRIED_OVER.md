@@ -66,7 +66,7 @@ So in such a world a "representation" can do nothing that an order could not do,
 A representation can do more than an order only where at least one of these holds, and a test for capability 3 has to show which:
 1. **There are other questions than "is this candidate right?"** (the machine's reactions in gate K0, F010's readings, a question about a whole set of candidates).
 2. **Computing is charged,** and the new description makes it cheaper, or brings into the budget what was beyond it.
-3. **The new description contains candidates the old language cannot write** (at all, or within the size allowed). No reordering of the old candidates reaches them. This needs a restricted language, which every real learner has. (Added after review; I had claimed that the first two are all.)
+3. **The new description contains candidates the old language cannot write** (at all, or within the size allowed). No reordering of the old candidates reaches them. This needs a restricted language, which every real learner has. (Added after review; I had claimed that the first two are all.) **24 December:** never enough by itself: rivals may define new words too, and then find a short one blindly ([GATES1](../../../results/GATES/READING.md)).
 
 ~~3. One operation settles many candidates at once (elimination for even/odd rules).~~ Not a way of its own (24 December): if the operation asks the problem something, it is 1; if it is calculation, it helps only where calculation is charged, so it is 2.
 

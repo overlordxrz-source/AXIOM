@@ -1,0 +1,7 @@
+budget 11 | any order of answers, whatever its experience: 0.0107421875 | best without memory, questions allowed (non-adaptive number of readings): 0.0107421875 with 0 readings | knows its instruments: 1.0
+problems 20 learner total tests 22102.0 practice problems 14.6 | any order, any experience 10250.0
+problems 50 learner total tests 22716.0 practice problems 14.8 | any order, any experience 25625.0
+problems 100 learner total tests 23086.0 practice problems 14.7 | any order, any experience 51250.0
+problems 400 learner total tests 26332.0 practice problems 14.6 | any order, any experience 205000.0
+discrete logs, group order 1000002 | table 100000 steps once, then max steps 10 mean 5.55 | fresh, 100 steps per problem (50+50): solves 0.0025 | fresh needs up to 2002 steps
+python3 toy.py  2.59s user 0.03s system 99% cpu 2.636 total

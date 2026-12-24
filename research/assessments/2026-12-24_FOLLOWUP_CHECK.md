@@ -18,7 +18,7 @@ Their idea: test the informative candidate b while in doubt; if world 1 has beco
 ## 2. The four-letter example and the word test
 - **Confirmed:** abab takes three joins as a tree, two with a named part. All 254 two-letter strings up to length 7 agree with a second method. For aaabaab: 4 joins against 5 for both simple greedy orders; 4 of 14,400 programs, none with one changed word, one with two.
 - **Word test:** their dictionary is not on this Mac. On another list that is, 206,176 words of 4 to 16 letters: 25,425 become shorter by sharing, and the better of two greedy orders is best on **all 25,425.** Same verdict: **rejected.**
-- **New:** the reason is that words repeat little, not that sharing is easy. On two-letter strings both greedy orders miss the best more and more often: 8% at length 8, 18% at length 12. This does not reopen the world: whoever is allowed to name parts is searching in a fixed language ([GATES1](../../results/GATES/READING.md) came to the same obstacle the same morning).
+- **New:** the reason is that words repeat little, not that sharing is easy. On two-letter strings both greedy orders miss the best more and more often: 8% at length 8, 18% at length 12. This does not reopen the world: whoever is allowed to name parts is searching in a fixed language (with nothing but right or wrong to go by; same obstacle in [GATES1](../../results/GATES/READING.md)).
 
 ## 3. Their remarks on our text
 |remark|answer|

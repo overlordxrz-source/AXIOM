@@ -1,0 +1,46 @@
+(0) share of all functions writable within s gates: s, no helper, always c25, best of 12 per function
+3 1.9% 90.7% 96.2%
+4 5.0% 100.0% 100.0%
+5 13.0% 100.0% 100.0%
+6 26.3% 100.0% 100.0%
+(a) hidden helper k, 1000 problems with D[k]<=s<B; keep current helper until it fails, then next one not yet failed. unit = one search with one helper
+3 and3 problems 1920 other helpers also solving a problem 7.5, wasted searches in whole field 1.6 (max 8), last switch at problem 15, ends with the hidden one 26%
+3 a&(b^c) problems 28034 other helpers also solving a problem 4.2, wasted searches in whole field 5.5 (max 11), last switch at problem 28, ends with the hidden one 100%
+3 a&(b|c) problems 15200 other helpers also solving a problem 5.1, wasted searches in whole field 5.9 (max 11), last switch at problem 78, ends with the hidden one 100%
+3 ex2of3 problems 48594 other helpers also solving a problem 3.1, wasted searches in whole field 5.3 (max 11), last switch at problem 11, ends with the hidden one 100%
+3 maj problems 2776 other helpers also solving a problem 6.4, wasted searches in whole field 3.3 (max 10), last switch at problem 36, ends with the hidden one 50%
+3 alleq problems 13882 other helpers also solving a problem 4.6, wasted searches in whole field 5.6 (max 11), last switch at problem 12, ends with the hidden one 100%
+3 c25 problems 58210 other helpers also solving a problem 2.8, wasted searches in whole field 5.5 (max 11), last switch at problem 4, ends with the hidden one 100%
+3 choice problems 29370 other helpers also solving a problem 4.0, wasted searches in whole field 5.3 (max 11), last switch at problem 15, ends with the hidden one 100%
+3 c30 problems 25794 other helpers also solving a problem 4.2, wasted searches in whole field 5.5 (max 11), last switch at problem 28, ends with the hidden one 100%
+3 xor problems 1746 other helpers also solving a problem 7.9, wasted searches in whole field 0.8 (max 5), last switch at problem 5, ends with the hidden one 18%
+3 xor3 problems 2434 other helpers also solving a problem 7.2, wasted searches in whole field 2.3 (max 9), last switch at problem 22, ends with the hidden one 30%
+4 and3 problems 14560 other helpers also solving a problem 8.2, wasted searches in whole field 0.6 (max 4), last switch at problem 7, ends with the hidden one 13%
+4 a&(b^c) problems 60042 other helpers also solving a problem 6.1, wasted searches in whole field 2.1 (max 9), last switch at problem 11, ends with the hidden one 29%
+4 a&(b|c) problems 34872 other helpers also solving a problem 7.1, wasted searches in whole field 1.6 (max 8), last switch at problem 38, ends with the hidden one 26%
+4 ex2of3 problems 62234 other helpers also solving a problem 6.0, wasted searches in whole field 3.2 (max 10), last switch at problem 19, ends with the hidden one 48%
+4 maj problems 10040 other helpers also solving a problem 7.9, wasted searches in whole field 1.7 (max 7), last switch at problem 69, ends with the hidden one 24%
+4 alleq problems 47610 other helpers also solving a problem 6.6, wasted searches in whole field 2.1 (max 9), last switch at problem 27, ends with the hidden one 34%
+4 c25 problems 62234 other helpers also solving a problem 6.0, wasted searches in whole field 3.2 (max 10), last switch at problem 18, ends with the hidden one 52%
+4 choice problems 58058 other helpers also solving a problem 6.2, wasted searches in whole field 2.2 (max 9), last switch at problem 29, ends with the hidden one 31%
+4 c30 problems 59178 other helpers also solving a problem 6.1, wasted searches in whole field 2.3 (max 8), last switch at problem 14, ends with the hidden one 32%
+4 xor problems 10322 other helpers also solving a problem 8.8, wasted searches in whole field 0.7 (max 4), last switch at problem 6, ends with the hidden one 16%
+4 xor3 problems 16314 other helpers also solving a problem 7.8, wasted searches in whole field 1.1 (max 6), last switch at problem 18, ends with the hidden one 20%
+5 and3 problems 27984 other helpers also solving a problem 9.2, wasted searches in whole field 0.4 (max 3), last switch at problem 1, ends with the hidden one 10%
+5 a&(b^c) problems 56986 other helpers also solving a problem 8.2, wasted searches in whole field 1.0 (max 6), last switch at problem 29, ends with the hidden one 19%
+5 a&(b|c) problems 47912 other helpers also solving a problem 8.6, wasted searches in whole field 0.5 (max 4), last switch at problem 1, ends with the hidden one 15%
+5 ex2of3 problems 56986 other helpers also solving a problem 8.2, wasted searches in whole field 1.0 (max 6), last switch at problem 24, ends with the hidden one 20%
+5 maj problems 33472 other helpers also solving a problem 8.8, wasted searches in whole field 0.7 (max 5), last switch at problem 2, ends with the hidden one 13%
+5 alleq problems 56986 other helpers also solving a problem 8.2, wasted searches in whole field 0.9 (max 6), last switch at problem 27, ends with the hidden one 22%
+5 c25 problems 56986 other helpers also solving a problem 8.2, wasted searches in whole field 1.0 (max 6), last switch at problem 33, ends with the hidden one 16%
+5 choice problems 56954 other helpers also solving a problem 8.2, wasted searches in whole field 0.8 (max 5), last switch at problem 2, ends with the hidden one 13%
+5 c30 problems 56986 other helpers also solving a problem 8.2, wasted searches in whole field 1.1 (max 6), last switch at problem 34, ends with the hidden one 19%
+5 xor problems 29258 other helpers also solving a problem 9.1, wasted searches in whole field 0.5 (max 4), last switch at problem 2, ends with the hidden one 11%
+5 xor3 problems 46058 other helpers also solving a problem 8.6, wasted searches in whole field 0.8 (max 6), last switch at problem 38, ends with the hidden one 14%
+(b) N helpers, right one solves with q, wrong ones with r, one helper per problem. N q r | N/q | first find | known at 99%: best-guess-first, all in turn
+1024 0.5 0.05 | 2048.0 | 18.8 | 2030 14302
+1024 0.5 0.0001 | 2048.0 | 1435.6 | 1595 4506
+1024 0.5 0.25 | 2048.0 | 3.9 | 7028 67072
+1024 0.1 0.05 | 10240.0 | 22.0 | 60509 478174
+12 0.5 0.25 | 24.0 | 3.1 | 117 508
+perl -e 'alarm 110; exec @ARGV' python3 recog.py  16.75s user 0.10s system 99% cpu 16.886 total

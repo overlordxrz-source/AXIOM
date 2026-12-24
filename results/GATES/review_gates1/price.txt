@@ -1,0 +1,42 @@
+== price w1: mean 8.913 max 16 parity 16 missing []
+  and3     def  3 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -3
+  and      def  2 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -2
+  a&(b^c)  def  5 shortens  55590 84.8% mean saving(all) 2.363 charged   2434 3.7% tie 5.2% def-1: 8.9% max net 4
+  a&(b|c)  def  3 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -3
+  ex2of3   def  8 shortens  55478 84.7% mean saving(all) 2.731 charged    194 0.3% tie 1.0% def-1: 1.3% max net 3
+  maj      def  5 shortens  35858 54.7% mean saving(all) 1.105 charged      0 0.0% tie 1.2% def-1: 1.2% max net 0
+  alleq    def  6 shortens  56358 86.0% mean saving(all) 2.143 charged    194 0.3% tie 1.7% def-1: 2.0% max net 3
+  c25      def  5 shortens  60582 92.4% mean saving(all) 2.885 charged   4642 7.1% tie 12.5% def-1: 19.6% max net 4
+  choice   def  4 shortens  61254 93.5% mean saving(all) 2.164 charged   3690 5.6% tie 8.0% def-1: 13.6% max net 5
+  c30      def  6 shortens  55062 84.0% mean saving(all) 2.355 charged   1346 2.1% tie 2.2% def-1: 4.3% max net 4
+  xor      def  4 shortens  57510 87.8% mean saving(all) 2.705 charged   8490 13.0% tie 18.3% def-1: 31.3% max net 8
+  xor3     def 10 shortens  45878 70.0% mean saving(all) 1.957 charged      2 0.0% tie 0.1% def-1: 0.1% max net 1
+  best: uncharged 96.49% (63238) charged 12.95% (8490) with def-1 31.88%; without class 7: 12.95%; mean net saving when helper optional 0.249
+== price w0: mean 8.912 max 16 parity 16 missing []
+  and3     def  3 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -3
+  and      def  2 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -2
+  a&(b^c)  def  5 shortens  57510 87.8% mean saving(all) 2.705 charged   5210 7.9% tie 5.0% def-1: 13.0% max net 7
+  a&(b|c)  def  3 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -3
+  ex2of3   def  8 shortens  58694 89.6% mean saving(all) 3.243 charged    306 0.5% tie 2.3% def-1: 2.8% max net 4
+  maj      def  5 shortens  35858 54.7% mean saving(all) 1.105 charged      0 0.0% tie 1.2% def-1: 1.2% max net 0
+  alleq    def  6 shortens  56358 86.0% mean saving(all) 2.143 charged    194 0.3% tie 1.7% def-1: 2.0% max net 3
+  c25      def  5 shortens  61190 93.4% mean saving(all) 3.323 charged   8538 13.0% tie 14.4% def-1: 27.4% max net 7
+  choice   def  4 shortens  61254 93.5% mean saving(all) 2.164 charged   3690 5.6% tie 8.0% def-1: 13.6% max net 5
+  c30      def  6 shortens  57510 87.8% mean saving(all) 2.705 charged   1978 3.0% tie 4.9% def-1: 7.9% max net 6
+  xor      def  4 shortens  57510 87.8% mean saving(all) 2.705 charged   8490 13.0% tie 18.3% def-1: 31.3% max net 8
+  xor3     def 10 shortens  57510 87.8% mean saving(all) 2.705 charged      2 0.0% tie 0.1% def-1: 0.1% max net 2
+  best: uncharged 96.49% (63238) charged 13.39% (8778) with def-1 31.88%; without class 7: 13.39%; mean net saving when helper optional 0.254
+== price y: mean 16.825 max 31 parity 31 missing []
+  and3     def  5 shortens  60826 92.8% mean saving(all) 2.022 charged      0 0.0% tie 0.1% def-1: 0.1% max net 0
+  and      def  3 shortens      0 0.0% mean saving(all) 0.000 charged      0 0.0% tie 0.0% def-1: 0.0% max net -3
+  a&(b^c)  def  9 shortens  62758 95.8% mean saving(all) 6.623 charged  16106 24.6% tie 4.2% def-1: 28.8% max net 12
+  a&(b|c)  def  5 shortens  65382 99.8% mean saving(all) 3.632 charged   2642 4.0% tie 17.8% def-1: 21.8% max net 2
+  ex2of3   def 15 shortens  62758 95.8% mean saving(all) 7.360 charged   2066 3.2% tie 0.6% def-1: 3.7% max net 9
+  maj      def  9 shortens  54522 83.2% mean saving(all) 3.752 charged   2816 4.3% tie 5.0% def-1: 9.3% max net 5
+  alleq    def 11 shortens  62950 96.1% mean saving(all) 6.031 charged   5658 8.6% tie 2.2% def-1: 10.8% max net 10
+  c25      def  9 shortens  64390 98.3% mean saving(all) 7.800 charged  21370 32.6% tie 7.6% def-1: 40.2% max net 12
+  choice   def  7 shortens  64390 98.3% mean saving(all) 6.456 charged  21282 32.5% tie 12.0% def-1: 44.5% max net 14
+  c30      def 11 shortens  62822 95.9% mean saving(all) 6.533 charged   6442 9.8% tie 5.0% def-1: 14.8% max net 11
+  xor      def  7 shortens  57510 87.8% mean saving(all) 5.410 charged  20506 31.3% tie 0.0% def-1: 31.3% max net 17
+  xor3     def 19 shortens  56230 85.8% mean saving(all) 4.992 charged     66 0.1% tie 0.0% def-1: 0.1% max net 5
+  best: uncharged 99.91% (65478) charged 39.49% (25882) with def-1 48.18%; without class 7: 39.49%; mean net saving when helper optional 1.226
