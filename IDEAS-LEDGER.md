@@ -154,3 +154,11 @@ Same day, a second kind of domain (section 6 of the design): on paper old rules 
 
 ## Can a system extend its own language? 2026-12-24 (from ChatGPT's question, passed on by the owner)
 Made world, registered, reviewed: [result](research/assessments/2026-12-24_LANGUAGE_EXPANSION_RESULT.md). **Forms a useful abstraction itself: yes**, ahead of all rivals that search forwards (17.33 of 20 against 16.62). **Worth more than using the old words better: no**, search from both ends without a new word solves 18.97. **Notices a common structure outside its language:** 54 of 60 at half noise, 32 of 60 at 7 of 10 (limit missed). **"Too long" against "no rule" for one single problem:** looks the same. **A better discoverer: not tested.** Open lead: on top of the better search the helper still halves the failures (1.03 to 0.56).
+
+*Corrected the same day after EXTEND2 and its [review](research/reviews/REVIEW_EXTEND2.md):* on 200 fresh fields the gain on top of the better search is +0.61 of 80 over the strongest registered rival; 51 to 91% of it is order; an expanded searcher that keeps its by-products beats the helper; with nothing to find the helper loses 3.5 functions.
+
+## Can a system find its own search strategy, and get better at finding? 2026-12-24 (owner's question)
+[STRAT1](results/STRAT/READING.md), registered, [reviewed](research/reviews/REVIEW_STRAT1.md). **Finds search from both ends by listing: yes, 10 of 10,** in a language that already holds a table that can invert and a look-up that can join. **Uses the find to find faster: withdrawn.** **Learns the strategy from experience: not tested.**
+
+## Tiny nudges and steering one's own learning: 2026-12-24 (owner and Astra)
+Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive period during learning when extremely small changes can determine which internal representations subsequently develop. If that holds, could we deliberately influence those early trajectories to make efficient representations emerge more reliably?" Outcome: see [ORIGIN1](research/preregistrations/ORIGIN1.md) and [the reading](results/DING2/READING.md).

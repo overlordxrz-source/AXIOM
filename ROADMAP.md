@@ -1,4 +1,24 @@
 # Roadmap
+## Order from 24 December 2026, evening
+*Follows the owner's messages of 24 December ([latent reasoning](research/directives/2026-12-24_LATENT_REASONING_AND_BEFORE_THE_DING_II.md), [cross-account brief](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md), [taking over and steering](research/directives/2026-12-24_TAKEOVER_AND_STEERING.md)). The table of 22 December stays below; where they differ this one holds.*
+
+**Seven lines, each able to fail alone. None may borrow success from another.**
+|line|state today|what would count against it|next step|
+|---|---|---|---|
+|**Vagalinski Conjecture** (different problems share invariants that fix the best reasoning)|no evidence for or against. In one made world the best strategy changes with the size of the problem and with what is scarce, so "the best" needs a price list first|two kinds of problem with the same map of borders between best strategies, and no gain from carrying a strategy over|on paper: compute that map for two kinds of problem that look different|
+|**HRLR** (connected knowledge makes later finds cheaper)|not shown; memory pays only where the same thing recurs|a learner with stored links no cheaper than one with stored rules only, all charged|waits for a world in which links, not rules, recur|
+|**Finding representations**|a self-made helper gives a small real gain, half to nine tenths of it is better order; an expanded searcher that keeps its by-products does slightly better|that searcher wins again where helpers may be undone backwards|a world where a helper can be undone in one step|
+|**Finding algorithms**|listing 983,396 strategies finds search from both ends in 10 of 10 cases ([reviewed](results/STRAT/READING.md)); the language held the parts|the find disappears when a part must be built, not given|give the parts of the parts only|
+|**Improving the finder**|claim withdrawn: a plain peeling rival won 160 of 160|after everything found is wiped, no gain is left on a new kind of problem|the owner's wipe test, with peeling and a plain look-up as rivals|
+|**Efficient hidden reasoning** (systems A, B, C)|a test exists on paper: growth of the work with the size of the problem, then removal of the part that carries it|networks that need as many loops for long questions after practice as before|loops needed against length of the question, in the small circle world|
+|**Before the Ding / Answer Geometry**|[CROSS1](results/DING2/READING.md) undecided. Afterwards, exploratory: the moment depends on when practice is cut off, through the optimiser's memory and the size of the weights; [ORIGIN1](research/preregistrations/ORIGIN1.md) tests it|an ordinary setting removes the effect: then it is a matter of tuning, not of hidden understanding|ORIGIN1, then its review|
+|Failed attempts that complete each other|not shown; rests until a download is allowed|random partners of equal size do as well|owner's yes needed|
+
+**Steering one's own learning** (Astra, 24 December) is a question for "improving the finder", not a line of its own yet. First rival for any learned steering: one fixed ordinary setting, chosen once.
+
+---
+
+## Order of 22 December 2026
 *Current order, approved by the owner on 22 December 2026 with additions ([directive](research/directives/2026-12-22_ROADMAP_APPROVED.md)); help or hurt added on [23 December](research/directives/2026-12-23_RANDOM_READS_AND_HELP_OR_HURT.md). State: 23 December, evening. The version of 20 December is kept below.*
 
 |#|work|state|next|

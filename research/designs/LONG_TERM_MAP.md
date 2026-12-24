@@ -39,3 +39,9 @@ Nothing here changes the approved order: X16's reading, then the loop's first ga
 
 ## What would make this map wrong
 If two directions turn out to lower the *same* part of the bill by the same means, they are one direction and should be merged. If the parts of the bill cannot be measured separately in the first built loop, the common currency is only a picture.
+
+## Added 24 December 2026
+- **"One currency" needs a price list.** For the same 200 functions and 4 questions, trying all pairs wins memory and waiting time and search from both ends wins work ([assessment](../assessments/2026-12-24_SMALLEST_SUFFICIENT_STRUCTURE.md)). So no number names the best strategy until memory, work and waiting have prices.
+- **Candidate for what is shared between fields (conjecture):** not the best structure but the map of borders between best structures as prices change.
+- **Before the Ding, corrected:** in the small circle world what looked like a property of a network was partly the moment at which its practice was cut off. Any forecast from inside must beat that ordinary cause (optimiser memory, size of the weights) first.
+- **Recursive improvement:** its first concrete trial was withdrawn (STRAT1, part B). A separate test now has a rival: peeling, and a plain look-up.
