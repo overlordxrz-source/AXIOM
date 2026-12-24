@@ -1,0 +1,15 @@
+1. No newcomer can be much faster than the simple one. N ways with V candidates each; until the first find all replies are "wrong", so the tries are a fixed plan, and each planned try is right with prior probability 1/(N V).
+   N=90 q=0.1: lower limit N/(2q) = 450 problems; one way per problem, in turn 847; spread evenly 892
+   N=90 q=0.5: lower limit N/(2q) = 90 problems; one way per problem, in turn 134; spread evenly 181
+   N=1024 q=0.5: lower limit N/(2q) = 1024 problems; one way per problem, in turn 1539; spread evenly 2027
+2. Length not known. Rounds with limits 1, 2, 3, ... (round b costs 2^b problems) against drawing a way with probability 2^-length on each problem. Way of 6 bits:
+   q=0.1: rounds, mean of 10^6 lives 1.66e+17 (finite only if q > 1/2) | drawing: exact mean 2^6/q = 640
+   q=0.4: rounds, mean of 10^6 lives 4.85e+04 (finite only if q > 1/2) | drawing: exact mean 2^6/q = 160
+   q=0.6: rounds, mean of 10^6 lives 367 (finite only if q > 1/2) | drawing: exact mean 2^6/q = 107
+   q=0.9: rounds, mean of 10^6 lives 144 (finite only if q > 1/2) | drawing: exact mean 2^6/q = 71
+3. S7, the wrong wording. Four equally likely cases, tries of two stores (signal 0: (10, inf), (10.1, 10); signal 1: (inf, 10), (10, 10.1)).
+   store that is faster, by signal {0: [0, 1], 1: [1, 0]}: the signal says nothing about it. Store that ends the search under the best shares, by signal {0: [0, 0], 1: [1, 1]}: 1 bit. Saved 0.81 doublings. So the bound holds with the second meaning, not with the first.
+4. The control of observed.py with longer lives: a newcomer that lacks the right way; problems until its lead deficit passes the limit, misses only
+   72 tries per problem: passed in 40 of 40 lives, median problem 3802, right way ever tried: 0
+   360 tries per problem: passed in 40 of 40 lives, median problem 585, right way ever tried: 0
+5. Outline: problems for 90% power, strict measure (error .23): lead .29: 40953, .45: 17008; files if the error shrinks with files (317 for 6,202): 2093 and 869
