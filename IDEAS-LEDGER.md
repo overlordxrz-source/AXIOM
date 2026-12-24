@@ -171,3 +171,6 @@ Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive pe
 
 ## Different inner forms of one solution: interchangeable, better for new tasks? 2026-12-25 (owner's question)
 [Answer](results/DING2/BLOCKS.md), BLOCK1 registered and reviewed. Form 4 learns a question that fits it far faster than form 3 (p = .00002). **"Learned at all" withdrawn** (a gentler step brings form 3 there too). Rival that wins: a plain table behind the answer. Lesson, second time after ORIGIN1: *before writing "never learns", tune the step size for the losing side.*
+
+## Holding several forms of a solution and picking one. 2026-12-25
+[PICK](results/DING2/PICK.md): beats a table with few examples, but **one form with a curved reader beats it**. Closed for this bench. Reopen only with a form that loses information another form keeps.

@@ -9,16 +9,16 @@ A5 has four basic building blocks in which a complete solution can be written: 3
 ## 2. Can one network finish another's work? (exploratory)
 A linear map translates the inner state; it is fitted to the state itself or trained on the answers. 14 pairs of solving networks *(ordered pairs from only 6 networks, translated after steps 0 to 2, none in block 5)*: **3 of 3 pairs with the same block** work at least in part (.15, .21, .59 before the first step), ~~**0 of 11 with different blocks**~~ *0 of 6 with truly different blocks and 0 of 5 between 3 and 3'* (.02, chance). ~~Same route or different route (ab first, bc first) did not matter for this.~~ *3 and 3' are renamings of each other, so those five needed a second look, see 2b.* ~~For a least-squares linear map this is forced by mathematics (Schur's lemma).~~ *Forced only after the last step and for exactly pure, different blocks; here it is a measurement. A curved translator works after step 2 (.99 to 1.00), but equally well into an untrained network, so it says nothing about a shared form (reviewer).*
 
-### 2b. With the renaming applied (exploratory, after the review, not reviewed; [lines](carry/))
+### 2b. With the renaming applied (exploratory; reviewed later with [PICK](../../research/reviews/REVIEW_PICK.md); [lines](carry/))
 A5 has a symmetry that exchanges 3 and 3' and keeps 4 and 5. The receiver now sees symbols and answers renamed by it. Forecast beforehand (75%), met in every part:
 |pairs|best share right, plain|with renaming|
 |---|---|---|
-|3 against 3' (5 pairs)|.02|**.54 to 1.00, 5 of 5**|
-|truly different blocks (6)|.02|.02 to .03, 0 of 6|
+|3 against 3' (5 pairs)|.02|**~~.54~~ .47 to 1.00, 5 of 5** *(reviewer: 5 further pairs .16 to .71)*|
+|truly different blocks (6)|.02|.02 to .03, 0 of 6 *(4 further pairs at most .03)*|
 |same block 3, or same block 3' (controls, renaming is wrong here)|.99, 1.00|.03, .02|
 |same block 4 (renaming harmless)|.21|.21|
 
-**The route matters too, once the form is matched.** Right after the first step (trained map, block 3 or 3'): same route .89, .92, 1.00; different route .02, .05, .14, .23. That fits: after one step a left network holds ab, a middle network bc. *Seven pairs from four networks; the one same-route pair in block 4 gives only .07.*
+~~**The route matters too, once the form is matched.**~~ **Withdrawn:** *all different-route pairs shared one middle network. In 21 new pairs of the reviewer, same route gave .07 to .82 and different route .02 to .71.* First version: right after the first step (trained map, block 3 or 3'): same route .89, .92, 1.00; different route .02, .05, .14, .23. That fits: after one step a left network holds ab, a middle network bc. *Seven pairs from four networks; the one same-route pair in block 4 gives only .07.*
 
 ## 3. New questions (registered)
 The block was given at the start by projecting the starting codes; nothing was held fixed. All 36 networks kept it. New question **5pt**: where does g = abcd send one of 5 points (lives in block 4). **6pt**: one of 6 points (block 5). All weights free, new output layer.

@@ -1,0 +1,27 @@
+0 ['left_601_3', 'left_604_3', 'left_508_3', 'left_506_3'] A pick-best single -0.004 B -0.015
+1 ['left_605_3', 'mid_501_3', 'mid_512_3', 'left_501_3'] A pick-best single -0.001 B -0.009
+2 ['block_3_1', 'block_3_2', 'left_601_3', 'left_506_3'] A pick-best single -0.003 B -0.008
+3 ['left_510_3', 'mid_512_3', 'left_605_3', 'left_501_3'] A pick-best single -0.003 B -0.009
+4 ['left_509_3', 'left_506_3', 'left_604_3', 'left_601_3'] A pick-best single -0.004 B -0.011
+5 ['left_502_3', 'left_510_3', 'left_605_3', 'mid_501_3'] A pick-best single -0.004 B -0.006
+6 ['left_604_3', 'block_3_1', 'left_506_3', 'block_3_2'] A pick-best single -0.007 B -0.007
+7 ['left_510_3', 'mid_512_3', 'mid_501_3', 'left_501_3'] A pick-best single +0.034 B -0.009
+8 ['left_506_3', 'block_3_1', 'left_508_3', 'left_604_3'] A pick-best single -0.007 B -0.010
+9 ['left_510_3', 'left_501_3', 'left_502_3', 'mid_512_3'] A pick-best single +0.005 B -0.009
+10 ['left_508_3', 'left_509_3', 'left_601_3', 'left_506_3'] A pick-best single -0.004 B -0.005
+11 ['left_502_3', 'left_510_3', 'left_501_3', 'mid_512_3'] A pick-best single -0.003 B -0.005
+12 ['left_601_3', 'left_509_3', 'left_506_3', 'block_3_2'] A pick-best single -0.004 B -0.005
+13 ['mid_501_3', 'left_502_3', 'left_605_3', 'mid_512_3'] A pick-best single -0.006 B -0.009
+14 ['left_506_3', 'left_601_3', 'left_509_3', 'block_3_2'] A pick-best single -0.002 B -0.005
+15 ['left_605_3', 'left_510_3', 'mid_501_3', 'mid_512_3'] A pick-best single -0.002 B -0.008
+16 ['block_3_2', 'left_508_3', 'left_604_3', 'left_506_3'] A pick-best single -0.004 B -0.009
+17 ['mid_501_3', 'left_501_3', 'left_510_3', 'left_605_3'] A pick-best single -0.003 B -0.007
+18 ['block_3_1', 'left_509_3', 'left_506_3', 'left_604_3'] A pick-best single -0.001 B -0.010
+19 ['left_501_3', 'mid_501_3', 'mid_512_3', 'left_605_3'] A pick-best single -0.004 B -0.005
+mode same reps 20
+A table 0.519 pick 0.533 pick+m 0.542 1:0 0.524 1m:0 0.528 vote0 0.736 1:1 0.524 1m:1 0.528 vote1 0.739 1:2 0.523 1m:2 0.527 vote2 0.730 1:3 0.519 1m:3 0.524 vote3 0.734 blend equal+m 0.517 blendLOO+m 0.545
+  as is    pick minus best single position (1) +0.010 sd over reps 0.024 range -0.007..+0.070 | minus best single within each rep -0.001
+  remember pick minus best single position (1) +0.014 sd over reps 0.022 range -0.001..+0.070 | minus best single within each rep +0.004
+B table 0.592 pick 0.611 pick+m 0.624 1:0 0.609 1m:0 0.617 vote0 0.687 1:1 0.612 1m:1 0.620 vote1 0.686 1:2 0.603 1m:2 0.612 vote2 0.683 1:3 0.606 1m:3 0.615 vote3 0.686 blend equal+m 0.601 blendLOO+m 0.618
+  as is    pick minus best single position (1) -0.001 sd over reps 0.009 range -0.010..+0.024 | minus best single within each rep -0.008
+  remember pick minus best single position (1) +0.004 sd over reps 0.009 range -0.003..+0.029 | minus best single within each rep -0.002

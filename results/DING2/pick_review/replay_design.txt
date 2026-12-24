@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/578582102183/scratchpad/review_pick/pick_design.py", line 19, in <module>
+    K={b:PR[b]*N/D[b]**2 for b in D}; K['table']=I.clone(); SM=sum(PR[b]*N/D[b]**3 for b in D); SM/=SM[0,0]
+                                                                                                ^^^^^^^^^^^
+RuntimeError: unsupported operation: some elements of the input tensor and the written-to tensor refer to a single memory location. Please clone() the tensor before performing the operation.
+python3 $S/pick_design.py  1.47s user 0.08s system 97% cpu 1.590 total

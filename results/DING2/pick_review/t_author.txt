@@ -1,0 +1,19 @@
+0 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.025 B +0.015
+1 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.035 B +0.009
+2 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.026 B +0.006
+3 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.023 B +0.011
+4 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.023 B +0.015
+5 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.026 B +0.013
+6 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.024 B +0.005
+7 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.033 B +0.003
+8 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.028 B +0.004
+9 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.025 B +0.008
+10 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.027 B +0.017
+11 ['left_509_3', 'left_501_3', 'mid_603_3', 'block_5_3_30000'] A pick-best single +0.030 B +0.009
+mode author reps 12
+A table 0.519 pick 0.593 pick+m 0.605 1:0 0.516 1m:0 0.521 vote0 0.804 1:1 0.517 1m:1 0.522 vote1 0.775 1:2 0.553 1m:2 0.555 vote2 0.713 1:3 0.562 1m:3 0.569 vote3 0.658 blend equal+m 0.536 blendLOO+m 0.637
+  as is    pick minus best single position (3) +0.031 sd over reps 0.004 range +0.025..+0.038 | minus best single within each rep +0.027
+  remember pick minus best single position (3) +0.037 sd over reps 0.004 range +0.031..+0.045 | minus best single within each rep +0.035
+B table 0.591 pick 0.649 pick+m 0.672 1:0 0.639 1m:0 0.652 vote0 0.728 1:1 0.588 1m:1 0.591 vote1 0.682 1:2 0.593 1m:2 0.601 vote2 0.684 1:3 0.592 1m:3 0.600 vote3 0.628 blend equal+m 0.604 blendLOO+m 0.657
+  as is    pick minus best single position (0) +0.009 sd over reps 0.005 range +0.003..+0.017 | minus best single within each rep +0.009
+  remember pick minus best single position (0) +0.019 sd over reps 0.004 range +0.011..+0.026 | minus best single within each rep +0.019

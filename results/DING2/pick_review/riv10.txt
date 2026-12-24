@@ -1,0 +1,178 @@
+n 10 sets 6
+
+family A
+  table              0.217  set sd 0.001 | minus pick+m -0.114 (se 0.001)
+  tab_least          0.253  set sd 0.000 | minus pick+m -0.079 (se 0.001)
+  pick               0.331  set sd 0.003 | minus pick+m +0.000 (se 0.000)
+  pick+m             0.331  set sd 0.003 | minus pick+m +0.000 (se 0.000)
+  1:3                0.217  set sd 0.001 | minus pick+m -0.114 (se 0.001)
+  1m:3               0.217  set sd 0.001 | minus pick+m -0.114 (se 0.001)
+  only_m:3           0.207  set sd 0.000 | minus pick+m -0.124 (se 0.001)
+  1:3'               0.218  set sd 0.001 | minus pick+m -0.114 (se 0.001)
+  1m:3'              0.218  set sd 0.001 | minus pick+m -0.114 (se 0.001)
+  only_m:3'          0.208  set sd 0.001 | minus pick+m -0.123 (se 0.001)
+  1:4                0.282  set sd 0.002 | minus pick+m -0.050 (se 0.001)
+  1m:4               0.282  set sd 0.002 | minus pick+m -0.050 (se 0.001)
+  only_m:4           0.277  set sd 0.003 | minus pick+m -0.054 (se 0.002)
+  1:5                0.268  set sd 0.003 | minus pick+m -0.063 (se 0.001)
+  1m:5               0.268  set sd 0.003 | minus pick+m -0.063 (se 0.001)
+  only_m:5           0.277  set sd 0.001 | minus pick+m -0.054 (se 0.001)
+  pick_exactLOO+m    0.329  set sd 0.004 | minus pick+m -0.002 (se 0.001)
+  smooth             0.199  set sd 0.002 | minus pick+m -0.132 (se 0.002)
+  smooth+m           0.199  set sd 0.002 | minus pick+m -0.132 (se 0.002)
+  subset+m           0.315  set sd 0.002 | minus pick+m -0.016 (se 0.001)
+  blendLOO+m         0.324  set sd 0.002 | minus pick+m -0.007 (se 0.001)
+  blendMSE+m         0.330  set sd 0.003 | minus pick+m -0.002 (se 0.001)
+  blendEv+m          0.329  set sd 0.003 | minus pick+m -0.002 (se 0.001)
+  pickEv+m           0.342  set sd 0.003 | minus pick+m +0.011 (se 0.002)
+  classvote+m        0.399  set sd 0.004 | minus pick+m +0.068 (se 0.002)
+  vote_block3only+m  0.399  set sd 0.004 | minus pick+m +0.068 (se 0.002)
+
+family B
+  table              0.322  set sd 0.005 | minus pick+m -0.028 (se 0.001)
+  tab_least          0.324  set sd 0.005 | minus pick+m -0.027 (se 0.004)
+  pick               0.350  set sd 0.006 | minus pick+m +0.000 (se 0.000)
+  pick+m             0.350  set sd 0.006 | minus pick+m +0.000 (se 0.000)
+  1:3                0.338  set sd 0.007 | minus pick+m -0.012 (se 0.001)
+  1m:3               0.338  set sd 0.007 | minus pick+m -0.012 (se 0.001)
+  only_m:3           0.362  set sd 0.005 | minus pick+m +0.011 (se 0.001)
+  1:3'               0.320  set sd 0.006 | minus pick+m -0.031 (se 0.001)
+  1m:3'              0.320  set sd 0.006 | minus pick+m -0.031 (se 0.001)
+  only_m:3'          0.301  set sd 0.004 | minus pick+m -0.049 (se 0.002)
+  1:4                0.332  set sd 0.004 | minus pick+m -0.018 (se 0.001)
+  1m:4               0.332  set sd 0.004 | minus pick+m -0.018 (se 0.001)
+  only_m:4           0.338  set sd 0.003 | minus pick+m -0.013 (se 0.002)
+  1:5                0.329  set sd 0.004 | minus pick+m -0.021 (se 0.001)
+  1m:5               0.329  set sd 0.004 | minus pick+m -0.021 (se 0.001)
+  only_m:5           0.319  set sd 0.002 | minus pick+m -0.031 (se 0.003)
+  pick_exactLOO+m    0.360  set sd 0.005 | minus pick+m +0.010 (se 0.001)
+  smooth             0.330  set sd 0.007 | minus pick+m -0.021 (se 0.002)
+  smooth+m           0.330  set sd 0.007 | minus pick+m -0.021 (se 0.002)
+  subset+m           0.356  set sd 0.005 | minus pick+m +0.006 (se 0.001)
+  blendLOO+m         0.370  set sd 0.006 | minus pick+m +0.020 (se 0.001)
+  blendMSE+m         0.378  set sd 0.005 | minus pick+m +0.028 (se 0.001)
+  blendEv+m          0.381  set sd 0.006 | minus pick+m +0.031 (se 0.001)
+  pickEv+m           0.371  set sd 0.007 | minus pick+m +0.020 (se 0.001)
+  classvote+m        0.408  set sd 0.006 | minus pick+m +0.057 (se 0.001)
+  vote_block3only+m  0.408  set sd 0.006 | minus pick+m +0.057 (se 0.001)
+
+family M
+  table              0.316  set sd 0.005 | minus pick+m -0.005 (se 0.001)
+  tab_least          0.328  set sd 0.008 | minus pick+m +0.007 (se 0.005)
+  pick               0.322  set sd 0.004 | minus pick+m +0.000 (se 0.000)
+  pick+m             0.322  set sd 0.004 | minus pick+m +0.000 (se 0.000)
+  1:3                0.322  set sd 0.005 | minus pick+m +0.000 (se 0.002)
+  1m:3               0.322  set sd 0.005 | minus pick+m +0.000 (se 0.002)
+  only_m:3           0.344  set sd 0.012 | minus pick+m +0.022 (se 0.005)
+  1:3'               0.318  set sd 0.004 | minus pick+m -0.004 (se 0.001)
+  1m:3'              0.318  set sd 0.004 | minus pick+m -0.004 (se 0.001)
+  only_m:3'          0.324  set sd 0.003 | minus pick+m +0.002 (se 0.003)
+  1:4                0.320  set sd 0.007 | minus pick+m -0.002 (se 0.001)
+  1m:4               0.320  set sd 0.007 | minus pick+m -0.002 (se 0.001)
+  only_m:4           0.322  set sd 0.012 | minus pick+m +0.000 (se 0.003)
+  1:5                0.314  set sd 0.005 | minus pick+m -0.008 (se 0.001)
+  1m:5               0.314  set sd 0.005 | minus pick+m -0.008 (se 0.001)
+  only_m:5           0.299  set sd 0.010 | minus pick+m -0.023 (se 0.003)
+  pick_exactLOO+m    0.326  set sd 0.006 | minus pick+m +0.005 (se 0.001)
+  smooth             0.338  set sd 0.011 | minus pick+m +0.016 (se 0.005)
+  smooth+m           0.338  set sd 0.011 | minus pick+m +0.016 (se 0.005)
+  subset+m           0.328  set sd 0.007 | minus pick+m +0.006 (se 0.002)
+  blendLOO+m         0.334  set sd 0.007 | minus pick+m +0.012 (se 0.003)
+  blendMSE+m         0.336  set sd 0.009 | minus pick+m +0.015 (se 0.003)
+  blendEv+m          0.336  set sd 0.009 | minus pick+m +0.014 (se 0.003)
+  pickEv+m           0.323  set sd 0.008 | minus pick+m +0.001 (se 0.001)
+  classvote+m        0.346  set sd 0.008 | minus pick+m +0.024 (se 0.003)
+  vote_block3only+m  0.346  set sd 0.008 | minus pick+m +0.024 (se 0.003)
+
+family N
+  table              0.379  set sd 0.003 | minus pick+m -0.073 (se 0.003)
+  tab_least          0.255  set sd 0.004 | minus pick+m -0.197 (se 0.002)
+  pick               0.452  set sd 0.005 | minus pick+m +0.000 (se 0.000)
+  pick+m             0.452  set sd 0.005 | minus pick+m +0.000 (se 0.000)
+  1:3                0.377  set sd 0.003 | minus pick+m -0.075 (se 0.003)
+  1m:3               0.377  set sd 0.003 | minus pick+m -0.075 (se 0.003)
+  only_m:3           0.339  set sd 0.004 | minus pick+m -0.113 (se 0.003)
+  1:3'               0.375  set sd 0.003 | minus pick+m -0.077 (se 0.002)
+  1m:3'              0.375  set sd 0.003 | minus pick+m -0.077 (se 0.002)
+  only_m:3'          0.345  set sd 0.004 | minus pick+m -0.106 (se 0.003)
+  1:4                0.452  set sd 0.006 | minus pick+m +0.000 (se 0.003)
+  1m:4               0.452  set sd 0.006 | minus pick+m +0.000 (se 0.003)
+  only_m:4           0.458  set sd 0.004 | minus pick+m +0.006 (se 0.002)
+  1:5                0.389  set sd 0.004 | minus pick+m -0.063 (se 0.002)
+  1m:5               0.389  set sd 0.004 | minus pick+m -0.063 (se 0.002)
+  only_m:5           0.367  set sd 0.005 | minus pick+m -0.085 (se 0.003)
+  pick_exactLOO+m    0.456  set sd 0.005 | minus pick+m +0.004 (se 0.002)
+  smooth             0.362  set sd 0.003 | minus pick+m -0.090 (se 0.003)
+  smooth+m           0.362  set sd 0.003 | minus pick+m -0.090 (se 0.003)
+  subset+m           0.440  set sd 0.004 | minus pick+m -0.011 (se 0.002)
+  blendLOO+m         0.446  set sd 0.005 | minus pick+m -0.006 (se 0.003)
+  blendMSE+m         0.452  set sd 0.004 | minus pick+m -0.000 (se 0.002)
+  blendEv+m          0.454  set sd 0.005 | minus pick+m +0.002 (se 0.002)
+  pickEv+m           0.459  set sd 0.005 | minus pick+m +0.007 (se 0.002)
+  classvote+m        0.455  set sd 0.004 | minus pick+m +0.003 (se 0.001)
+  vote_block3only+m  0.455  set sd 0.004 | minus pick+m +0.003 (se 0.001)
+
+family C
+  table              0.285  set sd 0.000 | minus pick+m -0.007 (se 0.001)
+  tab_least          0.331  set sd 0.001 | minus pick+m +0.040 (se 0.001)
+  pick               0.292  set sd 0.002 | minus pick+m -0.000 (se 0.000)
+  pick+m             0.292  set sd 0.002 | minus pick+m +0.000 (se 0.000)
+  1:3                0.287  set sd 0.001 | minus pick+m -0.004 (se 0.001)
+  1m:3               0.287  set sd 0.002 | minus pick+m -0.004 (se 0.001)
+  only_m:3           0.300  set sd 0.008 | minus pick+m +0.008 (se 0.003)
+  1:3'               0.287  set sd 0.001 | minus pick+m -0.004 (se 0.001)
+  1m:3'              0.287  set sd 0.001 | minus pick+m -0.004 (se 0.001)
+  only_m:3'          0.306  set sd 0.005 | minus pick+m +0.015 (se 0.002)
+  1:4                0.287  set sd 0.002 | minus pick+m -0.005 (se 0.001)
+  1m:4               0.287  set sd 0.002 | minus pick+m -0.005 (se 0.001)
+  only_m:4           0.297  set sd 0.005 | minus pick+m +0.006 (se 0.002)
+  1:5                0.286  set sd 0.002 | minus pick+m -0.006 (se 0.001)
+  1m:5               0.286  set sd 0.002 | minus pick+m -0.006 (se 0.001)
+  only_m:5           0.291  set sd 0.005 | minus pick+m -0.000 (se 0.002)
+  pick_exactLOO+m    0.292  set sd 0.004 | minus pick+m +0.000 (se 0.001)
+  smooth             0.292  set sd 0.006 | minus pick+m +0.000 (se 0.002)
+  smooth+m           0.292  set sd 0.006 | minus pick+m +0.000 (se 0.002)
+  subset+m           0.293  set sd 0.003 | minus pick+m +0.001 (se 0.001)
+  blendLOO+m         0.294  set sd 0.003 | minus pick+m +0.002 (se 0.001)
+  blendMSE+m         0.293  set sd 0.003 | minus pick+m +0.002 (se 0.001)
+  blendEv+m          0.292  set sd 0.003 | minus pick+m +0.001 (se 0.001)
+  pickEv+m           0.291  set sd 0.004 | minus pick+m -0.000 (se 0.001)
+  classvote+m        0.307  set sd 0.006 | minus pick+m +0.015 (se 0.002)
+  vote_block3only+m  0.307  set sd 0.006 | minus pick+m +0.015 (se 0.002)
+
+by question type
+         table tab_least pick pick+m 1m:4 1m:5 1m:3 smooth+m subset+m blendLOO+m blendMSE+m blendEv+m classvote+m
+A2L      0.164     0.188 0.175  0.175 0.164 0.175 0.164    0.154    0.173      0.175      0.173     0.172       0.201
+A2R      0.165     0.188 0.176  0.176 0.165 0.177 0.164    0.155    0.173      0.173      0.174     0.173       0.201
+A3L      0.175     0.204 0.207  0.207 0.209 0.174 0.176    0.182    0.194      0.198      0.198     0.194       0.243
+A3R      0.178     0.205 0.208  0.208 0.211 0.177 0.178    0.184    0.199      0.200      0.199     0.197       0.244
+A4L      0.189     0.222 0.297  0.297 0.188 0.301 0.187    0.156    0.282      0.295      0.299     0.300       0.386
+A4R      0.190     0.223 0.300  0.300 0.190 0.303 0.188    0.157    0.280      0.295      0.293     0.297       0.384
+A5L      0.203     0.239 0.219  0.219 0.200 0.199 0.220    0.242    0.251      0.275      0.274     0.278       0.349
+A5R      0.201     0.237 0.221  0.221 0.199 0.198 0.218    0.238    0.257      0.270      0.269     0.267       0.339
+A6L      0.216     0.256 0.248  0.248 0.237 0.241 0.211    0.174    0.261      0.274      0.278     0.280       0.349
+A6R      0.215     0.255 0.251  0.251 0.240 0.240 0.211    0.171    0.265      0.281      0.287     0.293       0.353
+A10L     0.272     0.317 0.479  0.479 0.268 0.488 0.268    0.208    0.417      0.423      0.447     0.449       0.536
+A10R     0.271     0.316 0.474  0.474 0.267 0.487 0.268    0.204    0.407      0.410      0.431     0.426       0.536
+A12L     0.300     0.346 0.690  0.690 0.700 0.296 0.296    0.277    0.637      0.638      0.645     0.644       0.734
+A12R     0.300     0.345 0.694  0.694 0.705 0.295 0.294    0.280    0.621      0.627      0.648     0.642       0.732
+B3       0.331     0.315 0.364  0.364 0.326 0.324 0.382    0.400    0.382      0.424      0.439     0.443       0.474
+B4       0.320     0.327 0.348  0.348 0.359 0.315 0.318    0.312    0.351      0.357      0.361     0.364       0.393
+B5       0.315     0.329 0.338  0.338 0.311 0.347 0.314    0.278    0.336      0.330      0.335     0.337       0.356
+M        0.316     0.328 0.322  0.322 0.320 0.314 0.322    0.338    0.328      0.334      0.336     0.336       0.346
+Ncyc     0.370     0.184 0.373  0.373 0.368 0.363 0.380    0.405    0.383      0.390      0.393     0.390       0.372
+Nfix     0.441     0.199 0.440  0.440 0.459 0.424 0.441    0.448    0.442      0.442      0.438     0.441       0.403
+Nimg0    0.299     0.346 0.678  0.678 0.686 0.294 0.296    0.276    0.607      0.619      0.638     0.627       0.738
+Npair    0.217     0.256 0.250  0.250 0.243 0.244 0.210    0.174    0.263      0.284      0.286     0.286       0.352
+Nmax01   0.417     0.274 0.491  0.491 0.520 0.410 0.410    0.394    0.478      0.478      0.481     0.495       0.484
+Nsum     0.297     0.344 0.369  0.369 0.294 0.386 0.296    0.235    0.354      0.344      0.364     0.369       0.415
+Nexc     0.614     0.179 0.563  0.563 0.595 0.599 0.603    0.602    0.557      0.565      0.562     0.570       0.419
+C        0.285     0.331 0.292  0.292 0.287 0.286 0.287    0.292    0.293      0.294      0.293     0.292       0.307
+
+fixed blend (seen answers remembered), weights over 3,3',4,5
+A tuned on half the sets ((np.float64(0.0), np.float64(0.0), np.float64(0.5), np.float64(0.5)), 0.003) scores on the others 0.280 | hindsight best 0.279
+B tuned on half the sets ((np.float64(0.75), np.float64(0.0), np.float64(0.25), np.float64(0.0)), 0.03) scores on the others 0.372 | hindsight best 0.371
+M tuned on half the sets ((np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)), 0.3) scores on the others 0.355 | hindsight best 0.349
+N tuned on half the sets ((np.float64(0.0), np.float64(0.0), np.float64(1.0), np.float64(0.0)), 0.03) scores on the others 0.458 | hindsight best 0.458
+C tuned on half the sets ((np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(0.0)), 0.003) scores on the others 0.305 | hindsight best 0.307
+tuned on A and B together ((np.float64(0.0), np.float64(0.0), np.float64(1.0), np.float64(0.0)), 0.003) A 0.278 B 0.338
