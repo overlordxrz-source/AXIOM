@@ -1,5 +1,9 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
+## WHO IS WORKING HERE (24 December 2026, from 15:41 EET)
+**The session "Project AXIOM research initiation" (first account) has taken over this folder,** by the owner's [message](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md). A session of the other account that wakes up by itself at 18:20: please do not write here; read this file first and ask the owner. Nothing of yours was lost: CROSS1 had finished (288 runs), its raw files and the reviewer's last wording on STRAT1 are committed.
+
+
 ## START HERE: 24 December 2026, later the same night
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. The block below this one still holds, except where this one differs.
 

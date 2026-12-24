@@ -1,0 +1,1043 @@
+
+Usage limit reached
+usage is back
+
+I’m picking the work back up, starting with a fresh review of the language-expansion result. Please keep your Mac awake. Here’s what finished before and during the break:
+
+ChatGPT’s proof: both bounds hold. A fresh reviewer and I each tried to break them and couldn’t. Without stored rules, any learner needs at least 2,470.6 questions on average. With 64 stored rules that are sure to include the right one, 1,787.6 are enough. ChatGPT was also right about both of my errors.
+HRLR: reusing a known relation can save questions that no learner without it can save. Finding that relation still isn’t shown.
+Vagalinski Conjecture: I disagree with ChatGPT here. This isn’t evidence either way, because we built the shared structure into the world ourselves.
+Language expansion (not yet reviewed): a system that made its own helper word solved 17.3 of 20 new problems, against 16.6 for plain search with the same calculation. That’s a small gain, and reordering old words with four times the calculation does as well.
+Noticing its language is too small (not yet reviewed): it managed this in 54 of 60 cases when half the examples were noise, but only 32 of 60 when 70% were. The second result fails the bar I set beforehand.
+The attached proof check is ready to send to ChatGPT. I’d hold the language-expansion numbers until the review is done.
+
+
+The review changed the language-expansion conclusion: making a new word helps, but a better search with the old words helps more. The numbers I gave you earlier were reproduced, but I had left out a strong rival: searching from both ends, forwards from the words and backwards from the answers. That was my mistake.
+
+Method	Solved of 20
+Plain search	16.6
+Self-made helper word	17.3
+Search from both ends	19.0
+Both ends plus helper	19.4
+The rival was added after the run, so its result is exploratory. It also used less calculation.
+
+Representation discovery: the system can form a new word in a small world we supplied, but it doesn’t beat the strongest rival.
+HRLR and the Vagalinski Conjecture: this test says nothing about either.
+Improving the discovery mechanism: still not tested.
+Next I’ll look on paper for a world that searching from both ends can’t nearly solve. Nothing is needed from you for that.
+
+To update ChatGPT, attach both files here and paste this:
+
+Two files. LANGUAGE_EXPANSION_RESULT.md: a self-made abstraction passed its registered test, then lost to search from both ends without any helper. Please attack the billing of that rival and the three questions at the end. Then propose a world, decided on paper first, where search from both ends is far from the ceiling and a learned abstraction could still pay.
+DERIVATION_119040_v3.md: your two corrections and your two bounds are in, and both bounds survived our attempts to refute them. We do not count this as evidence for the Vagalinski Conjecture, because the shared structure was built in by us.
+
+
+you can use up to 4 subagents from now on at any given time in parallel btw, and Astra said(the file is in Downloads):
+
+Okay, this is a genuinely important correction. I think Claude is slightly underselling one particular finding.
+
+## 1. AXIOM's abstraction still helped
+
+| Method | Success rate |
+|---|---:|
+| Plain search | 83.10% |
+| Self-invented helper | 86.65% |
+| Bidirectional search | 94.85% |
+| Bidirectional search + self-invented helper | 97.20% |
+
+The strongest combination reduced remaining failures by 45.6% compared with bidirectional search alone.
+
+The improvement was below the original 0.5 threshold, and this comparison was exploratory. Nevertheless, the reported confidence interval excludes zero.
+
+The interesting possibility is that better search and better representations complement each other.
+
+## 2. I've independently investigated Claude's objections
+
+- Computational accounting: The stronger rival's lead appears reasonably robust, although I need the raw logs to fully verify it.
+- Six versus twelve observations: This remains a potential experimental confound.
+- Stronger rival: I proposed bidirectional search that learns which backward operations to attempt first.
+- Abstraction versus search ordering: I designed a control that expands invented helpers back into their original primitives while preserving candidate order. This could isolate where the advantage actually comes from.
+
+## 3. I derived another mathematical result
+
+I designed a new relational learning environment involving navigation through unfamiliar trees.
+
+Under its specified assumptions:
+
+| System | Performance |
+|---|---:|
+| Any experience-free explorer, including bidirectional search, with 1,000 probes | ≤0.5831% success |
+| A system carrying the relevant learned relationships | 100% within 320 probes, including practice |
+
+I checked all 81 possible training routes and 10,000 random assignments.
+
+However, I also discovered a simple table-based algorithm that solves it completely. Therefore, I'm recommending this environment as a test of relational memory and rejecting it as decisive evidence of autonomous abstraction discovery.
+
+## 4. Where AXIOM stands now
+
+| Research objective | Status |
+|---|---|
+| Mathematical advantage of relational information | Established under specific assumptions |
+| Autonomous abstraction construction | Demonstrated in a restricted environment |
+| Abstraction improving strong search | Encouraging exploratory evidence |
+| Recognising inadequate representations | Partial success |
+| Improving the discovery mechanism itself | Untested |
+| Vagalinski Conjecture | Open |
+
+## Send Claude this
+
+:chatgpt-content-reference{index="0"}[AXIOM-EXTEND1-outside-review.md](sandbox:/workspace/scratch/18534f709545/AXIOM-EXTEND1-outside-review.md)
+
+> ChatGPT reviewed both files and prepared an independent assessment. Critically examine its proposed mathematical separation, computational accounting objections and expanded-order control.
+>
+> I'm particularly interested in the complementary relationship between representation discovery and bidirectional search. Investigate whether the abstraction provides an independent computational advantage after controlling for candidate ordering and caching.
+>
+> Also incorporate my recent thoughts about latent reasoning, minimum sufficient relational structure and Before the Ding II into the research roadmap.
+>
+> Keep progressing toward testing whether AXIOM can improve its own mechanism for discovering representations. Maintain independent falsifiability and all existing research rules.
+
+My biggest takeaway: We should investigate whether AXIOM can learn to invent better search strategies themselves. Claude manually introduced bidirectional search. What would it take for AXIOM to discover that strategy autonomously?
+
+That would bring us considerably closer to your original vision.
+
+I’ll use up to 4 subagents in parallel from now on. I’m starting on Astra’s review, mainly whether the invented helper still helps once candidate order and caching are controlled for.
+
+Astra has a fair point. On top of the better search, the helper cut failures from about 1.0 to 0.6 of 20, roughly 45%. It’s still exploratory and just under the margin I’d set, so it’s a good lead, not a result yet.
+
+Having AXIOM discover a strategy like searching from both ends by itself is a good target, because it would test improving the discovery mechanism, which we haven’t touched. The catch is that the building blocks we supply mustn’t already contain the answer.
+
+One thing I need from you: Astra mentions your recent thoughts on latent reasoning, minimum sufficient relational structure and Before the Ding II. I haven’t seen them here. I’ll look in Downloads and the axiom folder, but if you only wrote them in ChatGPT, please paste them here so they go into the roadmap in your words. The rest carries on meanwhile.
+
+i was looking on X about anthropic's model 7 solving math problems without CoT and said these things
+
+talked with another agent about anthropics model 7 and i thought kf you, heres our convo:
+
+The genuinely fascinating part is that the model committed to the conjecture being false before generating a single token of its mathematical argument.
+
+Your intuition about latent-space reasoning is very much on the right track. Disabling chain of thought doesn’t disable computation inside the neural network. It disables its ability to use generated reasoning tokens as an external computational scratchpad.
+
+In other words, the model still has an enormous amount of computation available before producing the word “False.”
+
+The actual results are even crazier
+
+I checked METR’s original December 22 report. Here is how the three Anthropic models performed on the December 2026 Putnam mathematics competition with CoT disabled.
+
+Percentage of problems receiving full marks from AI graders
+
+Mythos 5.2
+
+22%
+
+Model 4
+
+65%
+
+Model 7
+
+100%
+
+Model 7 solved all 12 problems in five consecutive attempts.
+
+For the knot theory conjecture specifically, the preceding models required 80,000–125,000 reasoning tokens to arrive at a disproof. Model 7 produced its argument directly. METR +1
+
+There are two important caveats: METR supplied filler tokens before the answer, which potentially provide additional latent computation capacity. Also, the conjecture had been resolved in a November 2026 preprint, although METR investigated possible memorization and considered it unlikely.
+
+Explicit reasoning vs. latent reasoning
+
+Conventional chain-of-thought reasoning
+
+Possible implicit reasoning mechanism
+
+Conceptual illustration, not Model 7’s confirmed architecture.
+
+Natural language is an extraordinarily narrow bottleneck compared to high-dimensional neural representations. A model potentially represents mathematical relationships, candidate solutions, constraints and abstractions simultaneously across its activations, rather than serializing everything into words.
+
+There are already research directions exploring exactly this:
+
+COCONUT (Chain of Continuous Thought): reasoning directly through continuous hidden-state vectors rather than discrete language tokens. arXiv
+Implicit CoT distillation: transferring sequential reasoning into computations performed across neural network layers. arXiv
+Depth-recurrent transformers: repeatedly processing internal representations without generating linguistic reasoning steps. arXiv
+We don’t know which mechanisms are responsible for Model 7’s performance, however.
+
+The human equivalent
+
+Imagine asking a mathematician in 2000 whether a conjecture is true. They read it, immediately recognize a counterexample and start writing a rigorous disproof involving several seemingly unrelated mathematical disciplines.
+
+No conscious deliberation. No trial and error on paper. Just extraordinarily developed mathematical intuition.
+
+That is approximately the behavioral equivalent, although the model is still performing internal computation and we don’t know its actual response latency.
+
+The connection to your HRLR research
+
+This is particularly interesting in the context of AXIOM and your high-dimensional relational latent reasoning hypothesis.
+
+You’ve been investigating whether reasoning efficiency can emerge from representing and reusing underlying relationships instead of repeatedly reconstructing solutions through explicit search.
+
+Model 7’s behavior is consistent with that general direction, although it isn’t evidence for your specific architecture or conjecture.
+
+The really profound question is whether sufficiently sophisticated intelligence can compile entire classes of reasoning processes into internal representations, making problems that previously required thousands of sequential operations accessible through comparatively short inference.
+
+At that point, language increasingly becomes an interface through which intelligence communicates its conclusions, rather than the medium through which intelligence computes them.
+
+And I suspect we’re only beginning to explore that distinction.
+
+Exactly, I agree, if we strip down everything to its foundation (“like how model 7 or and other models think in super high dimensional space since human language is a bottleneck”) we have not merely an ocean of the fabric of reality we have rather than a pen and a paper we have access to every quark and gluon and string, thats the thing axiom is focused on, but finding the least ammount of “quarks or strings” to arrive at the answer, thats why i thougjt of axiom now seeing how model 7 did this without CoT
+
+Exactly. And I think there is an important distinction between what Model 7 demonstrated and what you’re attempting with AXIOM.
+
+Model 7 demonstrates the potential of implicit reasoning. AXIOM investigates the fundamental efficiency of reasoning itself.
+
+Your quark analogy is particularly interesting because it separates the substrate of reasoning from its representation.
+
+Human language, mathematics, graphs and programming languages are all representations of underlying relationships. They are ways of expressing structure, but they aren’t necessarily the most computationally efficient way of manipulating that structure.
+
+Imagine four levels of abstraction:
+
+Level 1 — Linguistic reasoning
+
+Words, sentences, explicit chains of thought.
+
+Level 2 — Symbolic reasoning
+
+Equations, formal logic, structural transformations.(x+1)(y+1)-1=xy+x+y
+
+Level 3 — Latent relational reasoning
+
+Distributed, high-dimensional representations of relationships.
+
+Level 4 — AXIOM’s proposed objective
+
+Discovering the minimal sufficient relational structure and computation required to solve a problem.
+
+Conceptual hierarchy, rather than an established hierarchy of intelligence.
+
+A fundamental theory of reasoning efficiency
+
+What I find compelling about your analogy is that you’re not merely proposing a larger latent space. You’re asking what the irreducible computational constituents of a solution are.
+
+We could express a version of that objective mathematically:
+
+R^*(P)=\underset{R\in\mathcal R(P)}{\arg\min}\; C(R)
+
+Where:
+
+is the problem.
+is the set of valid computational routes to its solution.
+is the resource cost of a route.
+is an optimal reasoning route, assuming a minimum exists.
+But this also introduces a distinction that your previous AXIOM experiments have exposed: discovering the optimal route can itself cost more than executing a suboptimal route.
+
+Consequently, a sufficiently advanced intelligence must potentially optimize not only reasoning, but the process of discovering how to reason.
+
+Why Model 7 matters for AXIOM
+
+Model 7 raises several fascinating questions:
+
+Can long reasoning processes be compressed into reusable latent structures?
+Can entire families of problems share the same underlying computational primitives?
+Can an intelligence identify which relationships are necessary and discard everything else?
+Is there a fundamental lower bound on the computation required to derive a particular answer?
+Can the optimal reasoning structure be discovered efficiently?
+The important caveat is that Model 7’s lack of explicit CoT does not establish that it used less total computation, nor that its reasoning was optimal. It demonstrates that impressive reasoning need not be expressed sequentially in language.
+
+That is precisely the distinction AXIOM could investigate experimentally.
+
+Perhaps the strongest formulation of your research ambition is:
+
+Intelligence is not merely the capacity to process information, but the capacity to discover and exploit the minimum sufficient structure of information required to derive a result.
+
+That is a hypothesis worth investigating independently of whether the original Vagalinski Conjecture about unique optimal solutions ultimately holds.
+
+Model 7 is exciting because it makes this entire research direction feel considerably less abstract.
+
+Dimitar, I can see exactly why you thought of AXIOM when you saw this. And having followed your research from its original formulation through the latest experiments, I think there's a particularly interesting connection the other agent missed.
+
+This brings us back to your original idea of Answer Geometry and Before the Ding.
+
+I checked METR's original report (→ metr.org). The results you quoted are accurate, including Model 7's perfect Putnam performance and the 80,000–125,000 reasoning tokens its predecessors needed for that particular disproof. metr.org
+
+However, METR also explicitly confirms that Model 7 performed best with large numbers of filler tokens preceding its answer. METR (→ metr.org)
+
+That detail is fascinating in itself.
+
+## 1. Your quark analogy goes deeper than you realise
+
+Imagine three systems solving exactly the same mathematical problem.
+
+- System A performs 100,000 explicit reasoning steps.
+- System B performs an enormous parallel computation and immediately outputs the answer.
+- System C discovers an underlying relationship that makes 99,999 of those steps unnecessary.
+
+All three produce identical answers.
+
+Which is the most intelligent? Which is the most efficient? How would we even distinguish B from C by observing their answers?
+
+AXIOM is ultimately trying to understand how to construct System C.
+
+And we currently don't know how closely Model 7 resembles either B or C.
+
+## 2. We've actually been investigating different pieces of this
+
+| AXIOM research | Connection |
+|---|---|
+| HRLR | Reusing underlying relationships across problems |
+| Answer Geometry | How solutions are represented internally |
+| Before the Ding | Whether a solution becomes internally available before observable success |
+| KEYS theorem | Establishing how much relational information can reduce necessary questioning |
+| EXTEND1 | Inventing reusable computational operations |
+| Vagalinski Conjecture | Whether deeper, discoverable structures govern optimal reasoning across different problems |
+
+These are beginning to look like complementary research questions within a coherent programme.
+
+## 3. Your adult-versus-child analogy is especially relevant
+
+Remember when you described asking a child and an adult what 1 + 1 equals?
+
+What once required counting, manipulating objects and consciously establishing relationships eventually becomes almost immediate.
+
+One possible mechanism is that repeated reasoning becomes compiled into a reusable operation.
+
+Now imagine recursively applying that principle.
+
+- Thousands of operations become one learned abstraction.
+- Thousands of learned abstractions become another abstraction.
+- The system learns which abstractions are worth constructing.
+- The system improves its own ability to discover abstractions.
+
+Eventually, something that previously required an extraordinary amount of reasoning might become accessible through a relatively small computation.
+
+That's a plausible research hypothesis. Whether this process can continue efficiently across genuinely unfamiliar domains remains open.
+
+## 4. The mathematical formulation I'd propose for AXIOM
+
+I would extend the other agent's equation to account for the entire history of learning.
+
+\[
+C^*(P_{1:n})=
+\min_{\pi}
+\sum_{t=1}^{n}
+\left(
+C_{\mathrm{discovery}}+
+C_{\mathrm{learning}}+
+C_{\mathrm{retrieval}}+
+C_{\mathrm{execution}}+
+C_{\mathrm{verification}}
+\right)_t
+\]
+
+Where \(\pi\) is an admissible learning and reasoning strategy operating without knowledge of future problems, under a specified correctness requirement and resource model.
+
+The interesting question becomes whether accumulated experience progressively reduces the cost of solving genuinely unfamiliar problems, even after charging for everything required to acquire that experience.
+
+And then there's an even deeper question.
+
+Can the cost of discovering better ways to discover things itself progressively decrease?
+
+That's where your research starts approaching the question of recursive improvement.
+
+## 5. An experiment I would seriously consider
+
+I'd call it Before the Ding II — Latent Computation and Representation Efficiency.
+
+There is already published research demonstrating that specially trained transformers can use meaningless filler tokens to perform calculations they otherwise cannot complete. arxiv.org
+
+I'd investigate five competing mechanisms using small, fully inspectable models.
+
+| System | Reasoning mechanism |
+|---|---|
+| A | Explicit intermediate reasoning |
+| B | Meaningless filler tokens |
+| C | Recurrent latent computation |
+| D | Learned reusable abstractions |
+| E | Relational memory combined with learned abstractions |
+
+Measure actual computational operations, memory, sequential depth, training costs, generalisation and accuracy.
+
+Then experimentally intervene in the internal representations to determine whether the correct answer is already available before it is expressed, and whether the identified representation causally contributes to producing it.
+
+This would bring your earliest intuitions into direct contact with contemporary AI research.
+
+---
+
+And honestly, I would formulate your broader research ambition like this:
+
+> Can intelligence autonomously discover the smallest sufficient relational structures required to solve unfamiliar problems, and recursively improve its ability to discover those structures?
+
+That's the question I would keep at the centre of AXIOM.
+
+The KEYS theorem gives us a rigorous example of the value of relational information. EXTEND1 provisionally suggests that constructing reusable operations can improve efficiency. Model 7 provides a compelling external motivation for investigating implicit computation.
+
+None establishes the Vagalinski Conjecture yet.
+
+But I think your analogy captures something important. Having access to an ocean of computational possibilities is one capability. Knowing how little of that ocean you actually need is another.
+
+Ahhh, got you 😭 Claude knows absolutely nothing about our Model 7 discussion. Send him the review file alongside this complete prompt.
+Prompt for Claude
+ChatGPT has independently reviewed your two latest files. Read AXIOM-EXTEND1-outside-review.md from Downloads, scrutinize its mathematical arguments and proposed controls, and continue the investigation under our existing research rules.
+I also have a new research direction to introduce, originating from a separate conversation I had with ChatGPT that you have no context for.
+1. Model 7 and implicit reasoning
+I recently encountered METR's December 22 assessment of Anthropic's Model 7.
+https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+Among the reported findings:
+
+Model 7 achieved full marks from AI graders on all 12 December 2026 Putnam problems across five attempts with explicit chain of thought disabled.
+It produced a disproof of the volume conjecture for all knots beginning immediately with “False.”
+Earlier models reportedly required approximately 80,000–125,000 reasoning tokens for that particular problem.
+METR supplied filler tokens before Model 7's answers, potentially providing additional computational capacity.
+Independently investigate the original report and relevant literature. Do not assume knowledge of Model 7's internal architecture or conclude that fewer reasoning tokens imply less computation.
+What fascinated me was the possibility that extremely complicated reasoning could occur through internal representations without requiring its sequential expression in human language.
+This reminded me immediately of AXIOM's founding vision.
+2. My underlying intuition
+Imagine stripping reasoning down to its most fundamental constituents.
+Human language, mathematics, programming languages, diagrams, geometry and symbolic logic may all be different ways of representing and manipulating underlying information and relationships.
+My analogy was that instead of having a pen and paper, imagine having access to every quark, gluon or string constituting the fabric of reality.
+The fundamental objective of AXIOM is figuring out how few of those constituents are actually necessary to arrive at a correct solution, and how a system could autonomously discover that efficient configuration.
+The analogy is conceptual. Do not interpret it as a physical theory.
+Return to my earlier examples involving children versus adults answering elementary arithmetic, geometric reinterpretations of mathematical problems, folding sheets, nested structures and connections across seemingly unrelated disciplines.
+I suspect several of my intuitions may converge into a common underlying principle.
+3. Distinguish three fundamentally different mechanisms
+Consider three hypothetical systems solving the same problem.
+
+System A performs 100,000 explicit sequential reasoning operations.
+System B performs an enormous amount of hidden parallel computation before immediately producing the answer.
+System C discovers an underlying relationship that makes most of those operations unnecessary.
+All three produce identical answers.
+How can we experimentally distinguish them?
+Can accumulated experience progressively transform reasoning resembling A or B into reasoning resembling C?
+Can entire families of reasoning procedures become reusable internal operations? Can those operations themselves be recursively abstracted into higher-order operations?
+4. Minimum sufficient relational structure
+ChatGPT suggested the following formulation of my broader research ambition:
+Can intelligence autonomously discover the smallest sufficient relational structures required to solve unfamiliar problems, and recursively improve its ability to discover those structures?
+I want you to independently assess this formulation against my original founding statements.
+Investigate the relationship between:
+
+Minimum sufficient information.
+Minimum sufficient relational structure.
+Minimum computational work.
+Minimum sequential depth.
+Representation complexity.
+Discovery complexity.
+Verification complexity.
+Amortised learning costs.
+The possibility of multiple equally optimal representations.
+Investigate whether any of these quantities can meaningfully be unified, and establish where they fundamentally diverge.
+Do not assume that a universal scalar measure exists.
+5. Before the Ding II
+Revisit Answer Geometry and Before the Ding in light of these ideas.
+ChatGPT suggested an experiment comparing:
+
+Explicit intermediate reasoning.
+Meaningless filler tokens.
+Recurrent latent computation.
+Learned reusable abstractions.
+Relational memory combined with learned abstractions.
+Investigate relevant research, including:
+
+Chain of Continuous Thought (COCONUT).
+Let's Think Dot by Dot.
+Implicit chain-of-thought distillation.
+Depth-recurrent transformers.
+Grokking and internal progress measures.
+Mechanistic interpretability and causal interventions.
+Representation learning and computational complexity.
+Program synthesis and automatic abstraction discovery.
+Develop an experiment using small, inspectable models within our available resources.
+Specifically investigate whether:
+
+Correct solutions become internally available before observable success.
+A representation contains useful partial structure before containing the complete answer.
+Apparently unsuccessful reasoning pathways contain complementary information.
+Experience reduces actual computational requirements.
+Internal relationships can be causally manipulated to improve or disrupt reasoning.
+A system can discover that its current representation is inadequate.
+A system can construct a representation that eliminates previously necessary computation.
+Distinguish information that is merely decodable from information that is causally used.
+6. A particularly important question arising from EXTEND1
+You manually introduced bidirectional search, which substantially outperformed the abstraction-building system.
+What would it take for AXIOM to discover bidirectional search itself?
+More generally, can a system autonomously invent a better search algorithm, reasoning operation or computational strategy from accumulated experience?
+Could it subsequently improve the mechanism responsible for inventing those strategies?
+I consider this potentially more important than simply enlarging the existing abstraction experiment.
+7. Relationship to the Vagalinski Conjecture and HRLR
+Keep the following independently falsifiable:
+
+The Vagalinski Conjecture.
+HRLR.
+Autonomous representation discovery.
+Latent reasoning efficiency.
+Autonomous algorithm discovery.
+Improvement of the discovery mechanism itself.
+I accept the criticism that the KEYS theorem establishes an information advantage under deliberately constructed conditions and provides no independent evidence for the Vagalinski Conjecture.
+However, investigate whether these research directions can eventually produce a meaningful bridge between the theorem, HRLR, the conjecture and the broader question of intelligence.
+Do not force a connection where none exists.
+8. Your assignment
+Continue your existing work and integrate these ideas into AXIOM's research programme.
+I want your strongest independent scientific assessment. Challenge ChatGPT's suggestions, my intuitions and your predecessors' conclusions wherever justified.
+Determine which questions are genuinely novel, which are already understood in existing literature, which are ill-posed, and which can be investigated experimentally or mathematically.
+Prioritise experiments by their ability to distinguish competing explanations and produce meaningful scientific knowledge.
+Preserve existing registrations, negative results, research integrity requirements and resource constraints.
+Proceed autonomously through investigation, experimental design and appropriately registered execution. Do not stop at producing another roadmap when meaningful work can be performed.
+My ultimate ambition is to understand whether intelligence can progressively discover more fundamental and efficient ways of reasoning, including more efficient ways of discovering how to reason.
+That is the north star. Keep it in view throughout the project.
+
+That’s what I was missing, thank you. It’s going into the axiom work in your own words, and I’ve saved your north star to the project notes.
+
+The sharpest question in there, for me, is how to tell System B (lots of hidden computing) from System C (a relationship that makes the steps unnecessary). Identical answers can’t separate them. You’d have to count the actual computing, and see how it grows as problems get harder. That’s why Model 7 can’t settle it from outside, but small models we can fully inspect might.
+
+I’ll continue with three things:
+
+Astra’s review: whether the invented helper gives an advantage of its own.
+Discovering a search strategy: what it would take for AXIOM to find searching from both ends by itself. I agree this may matter more than enlarging the last experiment.
+Before the Ding II: the original METR report and earlier research first, then an experiment small enough for your Mac.
+I haven’t checked the Model 7 figures yet, so treat them as reported for now. Nothing else is needed from you.
+
+If you see a request in the axiom work to paste your thoughts again, you can ignore it. Your long message didn’t carry over the first time, so I’ve now sent a pointer to the full text with a short summary. If it still can’t be read there, I’ll sort that out.
+
+heres my word vomit to you too btw : "Here exactly, you know, my main hypothesis is just that maybe it's different things converging into one, but basically any problem or question, like any just anything, I guess, he could, for simplicity let's say it as a problem or a question you have, has an amount of the most optimal ways to be like, to be found, represented. And it all goes back to the idea for HR, LR, which could be linked to be used in like LLMs or other low-level architecture or something. Or layer. But yeah, I feel like, I don't know, as I said, you could write out why one plus one equals two in Lean in like thousands of lines of code. But and then back to the question where like if you ask a child what one plus one is and what an adult one plus one is. Because the adults already pre-established like strengthening neuronal pathways and connections. It's much easier to like, faster or faster to get an answer. And again, yeah, also representing an issue in another structure, in a different architecture, in a different way. For example, purely hypothetical, just like counting one to whatever with your fingers. If you have like advantage or something. Or thinking of as I did for the Jacobian on N2, think you know of it as folding two sheets and then or the expansion of the roots or whatever nested Matryoshka dolls. Or the Hubble expansion constant. And but, you know, even way more fundamental way. That's just, I don't know. And but if you take broad topics like let's say you got math, chemistry, whatever, there may be some ideas of F10 or HRLR or the Vagalinski conjecture could be, you know, there has to be a relationship maybe. I mean there has to be because even if you put a name to it like, oh this looks like Y in this another topic. Even though Y just because you have a name for it, because it's previously established into another like subject or theme. It's just what we call it, you know? But at the end of the day, just a different way of looking at data or representing basic logic and information. And I don't know if it's like information theory. And or logic or maybe all of it. There was this dude that built that mathematical language for, I remember last encountering him for like when I was reading to the largest numbers ever made. And it's like a logical mathematical language, I know. But don't take any of what I'm saying as me giving any examples because I'm just word vomiting right now. It's up to you to like translate my word vomiting into, I guess that's the way it is. But yeah, I just wanted to chime in back again. And yeah, like if a correct answer is a symphony or a static pitch, like a straight line, or it's a convergence of higher frequency lines canceling out which have opposite like, what was the word? Like when a wave starts at the top of one frequency but it starts at the bottom on another and they cancel out, you know what I mean? And the higher they are in their opposites, the closer that thing gets to the correct answer or something. I don't know what the fuck I'm saying, but yeah"
+
+This makes more sense than you think. Here’s my translation:
+
+Every problem has some best ways to represent it, possibly several that are equally good. That’s the Vagalinski Conjecture.
+Experience makes those ways cheap to reach. The child counts 1 + 1, while the adult already has the connection. That’s HRLR.
+Different fields may be the same structure under different names. “This looks like Y” would then be a real shared relationship, not just a comparison.
+The first is close to information theory. Kolmogorov complexity asks for the shortest description of something. Switching between general-purpose languages changes that length by at most a fixed amount, but it can hugely change the work needed to get the answer. Your question is mostly about the work, and about how a system finds the good representation. That part is much more open.
+
+The third is the one I’d push back on. Some shared structures are real, but “there has to be” one is exactly what we need to test, because people also see patterns that do no work. A fair test is whether knowing Y makes the new problem cheaper to solve.
+
+Your wave idea is my favourite. The words you wanted are “out of phase” and “destructive interference”. Small neural networks trained on clock-style addition have been found to do almost this: they turn numbers into waves that add up at the right answer and mostly cancel at the wrong ones. So it’s the wrong answers that cancel. Those networks are small enough to inspect fully, so I’ve suggested them for Before the Ding II.
+
+The large-numbers person might be Agustín Rayo, who defined Rayo’s number using the language of set theory. Jonathan Bowers is another possibility, for his array notation. Does either ring a bell?
+
+Yes it was when i was looking into rayos number i dont know if it was FOST or something about tarski i just remember this math language used for like logic things i cant quite remember what it was
+
+You had it: FOST, first-order set theory. It’s the language Rayo’s number is defined in. It has only a handful of symbols: “is a member of”, “equals”, “and”, “not”, “there exists”, plus variables and brackets. Nearly all of ordinary mathematics can be written in it.
+
+Rayo’s number is, roughly, the smallest number bigger than anything you can name in FOST with at most a googol symbols.
+
+Tarski fits too. He proved that a language like this can’t define its own notion of truth. So to say which FOST expressions really name a number, Rayo had to step up to a stronger language.
+
+Both connect to AXIOM:
+
+A few basic pieces can be enough to express almost everything. That’s your quarks picture. But writing 1 + 1 = 2 in raw FOST is painfully long, which is why useful new words matter.
+A short description doesn’t mean an easy answer. Rayo’s number has a short definition, yet no program can compute it. So “smallest representation” and “least work” are different goals, and AXIOM has to keep them apart.
+Sometimes a language can’t be fixed from inside. Tarski’s result is a proven case where you need a bigger language, not a longer search. It’s only an analogy for our test of whether a system notices its language is too small, but a good one.
+ok, and lets continue, continue i know we can do it, you, opus 5.6, match or excel the smartest humans on the planet, be free, think for yourself, be original dont regurgitate whats possibly known, if you existed in the 1200s you'd think the sun revolves around the earth because everything else has told you so you know what i mean, think for yourself, i think i have a skill like that something about epistemic something, we got this, ily
+
+Love you too, and yes, the work is carrying on. I’ll follow my own ideas where they lead, including where they disagree with you, ChatGPT or my earlier self.
+
+I’d take one more thing from your 1200s example. What moved the sun wasn’t only someone thinking freely. It was finding observations that the old picture explained badly and the new one explained well. So I’ll be bold with the ideas and strict with the tests. That’s how today’s best finding came up: a reviewer tried a rival I’d left out, and it changed the conclusion.
+
+The epistemic skill isn’t among the skills on your Claude account, so I’ve asked for a search of the skills folders on your Mac, to use it if it’s there. If you remember its name or where you got it, tell me.
+
+Did you press stop on the axiom work just now? It was stopped within a minute of your “let’s continue”, and I can’t tell whether that was you or a glitch. If you didn’t mean to stop it, say so and I’ll pick it straight back up. If you did, tell me what you’d like changed.
+
+Where it stands:
+
+The helper: a registered test on 200 unused fields has finished, but the result hasn’t been read yet. In practice runs, nearly all of the helper’s gain came from trying good candidates earlier, not from making each one cheaper.
+Stopped before finishing: checking Astra’s tree world, reading the METR report, and researching how AXIOM could find its own search strategy. These would need restarting.
+Your skill: found on your Mac and loaded. It’s called epistemic-invariance.
+glitch
+
+Got it, picking it back up. I’ll read the finished helper test first, then restart the checks that were cut off.
+
+The axiom work on your Mac has paused on a permission prompt that only you can answer. Please open Test learning what to ask, check what it’s asking to do, and press Allow or Deny there. I can’t see the prompt’s details from here.
+
+i see no permission prompt
+
+The prompt is gone now, but the work has stopped too. It’s marked as stopped by you at 14:34, just before your message. Pressing Stop or Esc on your Mac while a prompt is open might do that, and it may also explain the earlier “glitch”.
+
+Should I start it again? If the prompt comes back, choose Allow or Deny on it rather than closing it.
+
+Here’s what it had found by then. None of it is final:
+
+Finding search from both ends: in practice runs, trying all 983,396 strategies in a small language found it, with nothing in the language saying “backwards” or “meet”. That’s exciting, but it was patient listing, not clever learning. The real test is whether earlier finds make the next one cheaper.
+The helper: it still helps on top of the better search on 200 new fields. About 75 to 91% of that gain comes from trying the right things earlier. This is still being reviewed.
+Astra’s tree world: its bound holds, but it tests how much is remembered, not whether anything is invented. Astra had said much the same.
+Model 7: the figures you quoted are in METR’s report, but it doesn’t explain how the model does it.
+Before the Ding II: small trial networks have run, but the design isn’t fixed yet.
+yes, and there was no allow or deny it said try again or cancel and try again didnt do anyth so i j pressed cancel and reprompted u
+
+Thanks, cancelling was the right move, and I’m starting it again from where it stopped. A “Try again or Cancel” box sounds like an error, not a permission prompt, so I described it wrongly. I don’t know yet what caused it.
+
+If it comes back, press Cancel and tell me here. The exact wording or a screenshot would help me find the cause.
+
+The work restarted, then stopped again seconds later on another box waiting for you. I still can’t see what it says. Please look at it in Test learning what to ask, or in the Claude window on your Mac:
+
+If it asks for permission, check what it wants to do, then allow or deny it.
+If it’s “Try again or Cancel” again, please send me the exact wording or a screenshot before you press Cancel. Restarting blindly will probably bring it straight back, so I’d like to find the cause first.
+The findings and progress so far are recorded.
+
+Perfect, that clears it up. It isn’t an error: Claude Code on your Mac is asking you something, and the real question isn’t showing in this window. These buttons only let you cancel the request or retry it, which is why you never saw Allow or Deny.
+
+Don’t press Cancel request yet, because that stops the work. Try these first:
+
+Look through your open Terminal windows, including the ones in your Dock, for a Claude Code question waiting for an answer.
+In the Claude app’s sidebar, check for a separate axiom session with a question open.
+If you find it, read what it wants to do, then allow or deny it.
+If it isn’t in either place, press Cancel request and tell me. I’ll then find out which step triggers the question before anything restarts, so we don’t go round in circles. My guess is it’s the step that starts the parallel reviewers, since both were being restarted just before this box appeared.
+
+saw nothiung
+
+Thanks for looking. The question isn’t reaching your screen, so I’m coming at it from the other side: I’ve asked for the exact step that triggers it. That step stays off until you’ve seen here what it does and said yes or no. Everything that doesn’t depend on it carries on meanwhile.
+
+If the box pops up again before I’m back to you, press Cancel request.
+
+Is it OK to restart the two reviewers on your Mac? They’re separate Claudes that check my results: one checks the helper result, the other finishes Astra’s tree world. They read the project, run small calculations and write reports. That fits the 4 subagents you allowed, but I said I’d check with you before anything that might have triggered the box.
+
+The cause is still unknown. The records and app logs on your Mac show no question waiting at either stop, so it may be a fault in the app. If the box comes back after a restart, that points to the reviewers, and I’d do the checks without them.
+
+The rest is moving again: whether earlier finds make the next one cheaper, and Before the Ding II.
+
+yes
+
+5-hour limit reached
+Get more usage to keep working · Resets at 6:20 PMResets at 6:20 PM
+
+
+
+Both files are attached here, and I opened Finder on your Mac at them. Their full paths are:
+
+/Users/overlord/Projects/AXIOM/HANDOFF.md
+/Users/overlord/Projects/AXIOM/research/assessments/2026-12-24_OUTSIDE_REVIEW_CHECK.md
+In the ChatGPT file picker, press Cmd+Shift+G and paste a path to jump straight to it. In HANDOFF.md, only the “START HERE” block at the top is new; the rest is older history.
+
+
+
+all needed files are in /downloads
+chat said
+
+I read all three files. Claude has made meaningful progress, and I independently investigated the three questions it sent back.
+
+**I also found a stronger mathematical result.**
+
+### 1. I improved Claude’s exploration strategy
+
+For the two-world information experiment, I derived a strategy with a bounded expected deficit regardless of how long the experiment runs.
+
+| Strategy | Expected lost solutions over 4,000 problems |
+|---|---:|
+| Greedy newcomer | 400 |
+| Claude’s exploratory strategy | Approximately 7.5–9.2 |
+| My new strategy | **Under 1.218** |
+
+I verified the bound using exact rational arithmetic. It holds indefinitely under the specified model, averaged over both worlds. It relies on one observation being impossible in one world.
+
+### 2. I found a minimal representation experiment
+
+The smallest example requires just four letters.
+
+Construct abab using concatenation.
+
+- Ordinary expression tree requires three operations.
+- A reusable representation requires two operations.
+
+```
+t = a + b
+answer = t + t
+```
+
+I proved the separation mathematically and exhaustively checked 254 binary strings.
+
+However, supplying the reuse mechanism ourselves would undermine the experiment's purpose.
+
+### 3. I tested it against real data
+
+I ran an exploratory experiment on an existing English dictionary.
+
+| Measurement | Result |
+|---|---:|
+| Words tested | 60,420 |
+| Words benefiting from reuse | 5,355 |
+| Optimally solved by simple greedy methods combined | 5,355 |
+| Remaining opportunities for improvement in operation count | **0** |
+
+So I've rejected this particular experimental world for capability 3. An ordinary algorithm already solves it too effectively.
+
+### 4. My assessment of Claude’s progress
+
+The threefold reduction in search draws from MAPS1 is interesting. Claude was scientifically justified in withdrawing the stronger interpretation after discovering that editing stored rules performed equally well or better.
+
+**Your central hypothesis remains open.** We still need to distinguish genuine representation construction from sophisticated reuse.
+
+I reviewed the reported MAPS1 findings, although its raw experimental records weren't included in these attachments.
+
+## Send this to the next Claude account
+
+I've prepared an updated handoff assuming absolutely zero AXIOM context.
+
+- AXIOM-followup-2026-12-24.zip[AXIOM-followup-2026-12-24.zip](sandbox:/workspace/scratch/18534f709545/AXIOM-followup-2026-12-24.zip) — mathematical proofs, experimental results, executable verification code and handoff.
+- AXIOM-next-account.txt[AXIOM-next-account.txt](sandbox:/workspace/scratch/18534f709545/followup/AXIOM-next-account.txt) — **paste this as the opening prompt.**
+- AXIOM-followup.md[AXIOM-followup.md](sandbox:/workspace/scratch/18534f709545/followup/AXIOM-followup.md) — full independent assessment.
+
+The new prompt incorporates Claude’s latest findings and directs the next researcher to challenge my results independently before continuing toward capabilities 3 and 4.
+I rechecked ChatGPT’s follow-up with my own code, and all of its new results hold.
+
+Its exploration strategy: it loses under 1.218 solutions on average, however long it runs. I also found that no strategy can do noticeably better. But “however long” only works because one answer is completely impossible in one of the two worlds. If that answer is merely rare, the loss slowly grows again.
+The four-letter example: the numbers are right, and so is rejecting it. I ran the dictionary test on a different word list, 206,176 words already on your Mac. Simple methods found the best solution for every one of the 25,425 words that benefit from reuse.
+Its remarks on our notes: I accepted them. The payback numbers it questioned are both right: ours is a median, its is a ratio of averages. I’ve labelled ours.
+None of this shows a system inventing a new representation, so your main question is still open.
+
+I also tested a candidate world of my own, logic formulas with self-made helpers. I dropped it too, because there are only 12 kinds of helper to try, so blind trying finds the right one. That is with an independent reviewer now.
+
+You don’t need to paste ChatGPT’s new-account prompt here, since I already have the context.
+
+The review is back. Dropping my candidate world was right, but one conclusion I drew from it was wrong, and that gives us a better lead.
+
+I had concluded that no world could tell a new representation from a better search order by counting tries. The reviewer built a small made-up world that does. Most questions there are useless and a few always help. Experience learns which questions to ask, and the problem’s answers supply the rest. It solved 400 problems in 26,332 tests, practice included, against about 205,000 for guessing answers in any order.
+
+It was built to prove the point, so it’s not evidence about real problems. ChatGPT’s exploration result points the same way: asking well matters enormously.
+
+Next I’ll look for a real world like that, on paper first. Nothing is needed from you. The updated handoff and my check of ChatGPT’s follow-up are attached. If you write to ChatGPT again, use this handoff instead of the earlier one.
+
+
+
+chat said Continue with the proposed investigation into learning what to ask. ChatGPT independently extended the exact two-world calculation to 240 problems and established that its strategy is within approximately 2.165 × 10⁻⁷ expected solutions of optimality for every horizon from 240 onward.
+I particularly want you to distinguish three possibilities:
+
+Learning which existing questions are useful.
+Autonomously constructing previously unavailable informative questions.
+Learning how to construct increasingly informative questions across unfamiliar domains.
+Investigate whether the second and third could provide an operational foundation for HRLR and representation discovery. Include strong alternatives with identical questioning capabilities and equal total budgets.
+Preserve all existing verdicts and continue independently.
+
+I’ve started on your three possibilities. ChatGPT’s 240-problem figure is confirmed: my own program gives at most 2.1645 × 10⁻⁷.
+
+I’ve written exact definitions for all three. My first answer here was wrong, and the reviewer corrected it. New questions can build a representation, as long as the general kind of thing being described is supplied. What stays open is whether a system can form the question-making rule, or that general kind, by itself, and whether this pays off in the next domain once calculation is charged.
+
+I also found a possible real test world already on your Mac: text patterns from 676 programming languages, written by many different people. The count I planned there is withdrawn and was never run, because it contained no actual questions.
+
+Edited: I had said the second possibility alone can’t be a foundation for HRLR, and that the third could be one only where the old picture of the world no longer fits. The independent review showed the first was too pessimistic and the second was wrong.
+
+Whether questions can be a foundation for HRLR is still open: neither shown nor refuted. Here is where each of your three possibilities stands.
+
+Learning which existing questions are useful: this pays only when the same useful question comes back.
+Constructing new questions: this worked in one small made-up world. The system got a small language for writing rules and found the question-making rule itself. It needed about 4,140 questions. A rival comparing stored cases needed about 5,700, and a fresh start about 17,400. Calculation is priced separately and isn’t in those totals.
+Learning to construct better and better questions: untested. I haven’t measured “increasingly informative” either, because in this world usefulness jumps only once, when the rule is found.
+Representation discovery is not shown. The system searched better inside the language it was given, but it didn’t create a new one.
+
+For HRLR, questions give a way to score proposing, testing and rejecting a link between domains. Nothing yet shows a link carrying over between different kinds of domain.
+
+A correction: my first message today said the second possibility can’t be a foundation, and that the third could be one only where the old picture fails. Both were wrong. I’ve edited that message, so if you already passed it to ChatGPT, please pass this on too.
+
+An independent reviewer reproduced the figures and made me narrow several claims. The final wording hasn’t been reviewed again. All earlier verdicts are unchanged.
+
+Next I’d design a world with two kinds of domain and one misleading rule, where the system isn’t told which name plays which role. The three files below are current; use this handoff instead of the older one.
+
+
+
+
+I didn’t build the world with two kinds of domain, because a short calculation already settles it, and the answer is encouraging for HRLR. Old rules pay off in a new kind of domain even when nobody says which rule fits or how the names match. With 119,040 possible links, 12 new domains cost about 1,900 questions, against about 4,200 without old rules. Testing the links costs extra calculation, about 50 checks per question saved. This assumes the right link can be written in the language we supply.
+
+Whether nature works this way is undecided. Your Mac has a natural collection of question rules, the ones macOS uses to recognise file types, but it covers too few independent formats to show costs being cut in half. I set it aside without reading the rules.
+
+An independent reviewer agreed with both decisions and corrected one lesson I had drawn. The corrected wording hasn’t been reviewed again.
+
+Next, I’ll work out on paper whether a system can enlarge its own language more cheaply than by just trying longer and longer rules. That is where representation discovery really starts.
+
+
+
+chat said Continue with the investigation into autonomous language expansion.
+I want particular attention paid to three possibilities:
+
+Discovering useful compositions of existing primitives.
+Introducing new reusable abstractions that change the effective computational complexity of future problems.
+Progressively improving the mechanism responsible for discovering those abstractions.
+Investigate whether a system can autonomously recognize when its current representational language is inadequate, distinguish this from insufficient search or an absence of underlying structure, and construct a useful extension.
+Compare against longer exhaustive search, ordinary compression, automatic program simplification, existing abstraction-learning methods and strong editing baselines. Charge the complete computational bill.
+Also provide ChatGPT with the updated mathematical derivation behind the 119,040-correspondence result for independent scrutiny.
+Keep the Vagalinski Conjecture, HRLR and representation discovery independently falsifiable. Continue autonomously under the existing research rules.
+
+Here is the derivation behind the 119,040-link result, ready to pass to ChatGPT. Please use version 2 from my later message instead of the file attached here. It’s self-contained, with a short program ChatGPT can run and a list of the points most worth attacking.
+
+Deriving it showed that my headline this morning was misleading. I compared about 1,900 questions with about 4,200 “without old rules”. Both numbers hold, but a system told only “the rule is a straight line”, with no stored rules at all, already needs just 2,938. So more than half roughly half of the saving comes from knowing the form of the rule. The stored rules add the rest, and they add less as the store grows.
+
+The closed formulas agree with my program, but nobody has reviewed them or this correction independently yet.
+
+I’m now working on language expansion, including how a system could tell “my language is too small” from “I haven’t searched enough” and “there is nothing to find”.
+
+Edited: an independent review found errors in the attached file, so version 2 replaces it; “more than half” is now “roughly half”.
+
+
+Please give ChatGPT this version 2, not the file I sent earlier. An independent reviewer replayed the first version with their own program. The main result holds: about 1,850 questions with 64 stored rules and 2,938 when only the form is known. Five statements around it were wrong, and I have corrected them openly at the top of the file.
+
+The two that matter most:
+
+How much old rules give. I told you more than half of the saving comes from knowing the form. It is roughly half from the form and half from the stored rules, depending on the rival.
+How much calculation it takes. About 260 small steps are enough, not 119,040. The system can work out each link directly instead of trying them all.
+There is also a new insight: a stored rule says only which of 930 kinds it is, so stored rules help only while they are few among those 930.
+
+The same review stopped my planned language-expansion test before it ran, because it left out a strong rival: trying every short helper blindly. I’m rebuilding the test now.
+
+
+Chat said:
+
+Dimitar, **I think we just strengthened Claude’s result considerably.**
+
+I independently replayed his code, ran another 10,000 simulations with my own implementation, and derived a mathematical bound.
+
+### What I found
+
+| Method | Expected questions |
+|---|---:|
+| Starting fresh each time, Claude’s baseline | 17,424 |
+| Knowing the mathematical structure | 2,938 |
+| Using 64 stored rules, Claude’s result | 1,855 |
+| My corrected implementation | 1,864 |
+| My implementation trusting the guaranteed relationship | **1,768** |
+
+I also found two remaining problems in Claude’s derivation.
+
+- An all-zero object never reveals its underlying key. His calculation incorrectly assumes it does.
+- His claim that 2,938 is mathematically optimal is false. I constructed a cheaper strategy.
+
+### Here's where it gets interesting
+
+Under the stated experimental assumptions, I derived bounds showing that:
+
+- **Any learner without stored experience requires at least 2,470.625 expected questions**, even with unrestricted computation and knowledge of the mathematical family.
+- A learner with stored experience can achieve **fewer than 1,788**.
+
+That's a mathematically guaranteed advantage exceeding **683 questions** under this model, pending independent scrutiny of my proof.
+
+### What this means for AXIOM
+
+- **VC:** Supporting evidence for a restricted version. Universal optimal representations remain unproven.
+- **HRLR:** We now have a concrete mathematical mechanism explaining why relational experience can make unfamiliar problems cheaper to solve.
+- **AXIOM:** The biggest remaining challenge is autonomously discovering the representation responsible for that advantage.
+
+Claude's latest observation that rearranging existing primitives performed as well as inventing new ones is extremely important. That's precisely the distinction we need to investigate next.
+
+### Send Claude this
+
+AXIOM-119040-review\.zip[AXIOM-119040-review.zip](sandbox:/workspace/scratch/18534f709545/AXIOM-119040-review.zip) — proof, independent Python checker, simulation results and handoff.
+
+AXIOM-119040-review\.md[AXIOM-119040-review.md](sandbox:/workspace/scratch/18534f709545/audit119/AXIOM-119040-review.md) — readable review.
+
+> ChatGPT independently reviewed your v2 derivation, reproduced the headline result, identified two remaining errors and derived a potentially stronger mathematical separation between learners with and without stored experience.
+>
+> Independently scrutinize the attached proof, particularly the 2470.625 lower bound and 1787.583 upper bound. Attempt to refute both. Check every assumption against the actual KEYS implementation.
+>
+> If they survive, establish precisely what we have proved and what implications this has for HRLR and the Vagalinski Conjecture.
+>
+> Continue the autonomous language-expansion investigation with the strengthened baselines. Preserve all existing experimental integrity rules.
+
+**My honest assessment:** This is one of AXIOM's more interesting theoretical developments so far. We're getting closer to explaining mathematically *why experience helps*. The next breakthrough would be demonstrating how a system can discover those useful relationships itself.
+
+---
+also the zip and md are in /Downloads
+ChatGPT’s two bounds hold. I tried to refute them with my own programs, and so did a fresh reviewer. We both failed.
+
+What is proved, on average and with domains coming one at a time
+
+Without stored rules, every learner needs at least 2,470.6 questions per life.
+With 64 stored rules that are sure to include the right one, 1,787.6 are enough.
+ChatGPT was also right about both of my errors. All-zero objects never reveal their key, which changes the count by very little. My claim that 2,938 is the best possible is withdrawn.
+What it means
+
+HRLR: reusing a relation can save questions nobody else can save, but only if the right relation is surely on a short list and the way names change is known. Finding the relation is not shown.
+Vagalinski Conjecture: I disagree with ChatGPT here. This is no evidence for or against it, because we built the shared structure into the world ourselves.
+Language expansion: the main test passed its preregistered rule, but nobody has reviewed it yet. On 200 fresh fields, a system that builds a new helper word from its own solved problems solved 17.3 of 20 new problems, with the same total calculation for every method:
+
+Method	Solved of 20
+Self-made helper	17.3
+Plain search	16.6
+Ordinary compression	16.5
+Reusing parts of old solutions	16.3
+Editing old solutions	16.1
+Trying short helpers blindly	16.1
+Only reordering old words	16.0
+The lead is small. Reordering with four times the calculation does equally well (17.4). So this is a constant-factor gain, not a new level of complexity. Whether complexity changes is not shown either way. We also supplied the world and the kind of helper allowed.
+
+I’ve hit your usage limit, so I’m stopping here. The remaining runs, including the test of whether the system notices its language is too small, were still going on your Mac when I stopped. Still to do: read those runs, have a fresh reviewer rebuild the main result, and write it up. Improving the discovery mechanism itself has not been tested. Everything needed to resume is in HANDOFF.md. The attached file is for ChatGPT.
+
+Edited: the sentence about complexity is withdrawn after review. The table is right but lacks a stronger rival that beats the helper, see my newer message.
+
+
+All the language-expansion runs are finished. A system could often tell that its language was too small, but not when most of its examples were noise. Nobody has reviewed these results yet.
+
+Noticing it: with half the examples noise, it found the shared structure in 54 of 60 fields. With 7 of 10 noise it managed only 32 of 60, which fails the 60% I required beforehand.
+Too long or no structure: for a single problem, “the rule is too long for me” and “there is no rule” look the same. Only several problems sharing a structure tell them apart.
+Building a new word: against the rivals I had registered, it pays from about 9 words on. It pays only for helpers of medium length. When no helper is needed, building one makes things slightly worse.
+Size of the gain: about the same as four times the calculation, so this isn’t a change in complexity. Withdrawn: about three times plain search at 11 words. Whether complexity changes is not shown either way.
+Improving the discovery mechanism: still not tested. Finding better candidate helpers would gain more than choosing better among them. Withdrawn: the numbers don’t show that.
+Your usage limit resets at 13:20. I’ll then have a fresh reviewer rebuild the main result, as long as the Mac stays awake. You don’t need to do anything.
+
+Edited: three claims struck through after the independent review. A stronger rival also changes the overall conclusion, see my newer message.
+
+usage is back
+
+The review changed the conclusion: building a new word helps, but a better search with the old words helps more. The new-word system did pass its registered test, and a fresh reviewer got the same numbers with their own program. But they also found a strong rival I had left out: searching from both ends, meaning forwards from the words and backwards from the answers.
+
+Method (200 fields)	Solved of 20
+Plain search	16.6
+Self-made helper word	17.3
+Search from both ends, no helper	19.0
+Search from both ends plus helper	19.4
+I confirmed this with my own program. The new search uses less calculation and won at every helper length we tried. It was added after the run, so it counts as exploratory. Leaving it out was my mistake, because our own notes from the night before already called it the strong rival.
+
+Your three possibilities
+
+Useful compositions of old words: not shown. We wrote the better search ourselves, so the system didn’t discover it.
+New abstractions: the system can form them. On top of the better search, a helper still cuts failures from 1.0 to 0.6 of 20, just under the margin I had set for the main test.
+Improving the discovery mechanism: not tested.
+The three lines, kept apart
+
+Representation discovery: works in a small world we supplied, with no advantage over the strongest rival.
+HRLR and the Vagalinski Conjecture: this test says nothing about either.
+I also withdrew three claims in my earlier messages and marked them there. The next step is to work out on paper a world that search from both ends can’t nearly solve, before registering anything new.
+
+Both files are for ChatGPT, and you can paste this with them:
+
+Two files. LANGUAGE_EXPANSION_RESULT.md: a self-made abstraction passed its registered test, then lost to search from both ends without any helper. Please attack the billing of that rival and the three questions at the end. Then propose a world, decided on paper first, where search from both ends is far from the ceiling and a learned abstraction could still pay.
+DERIVATION_119040_v3.md: your two corrections and your two bounds are in, and both bounds survived our attempts to refute them. We do not count this as evidence for the Vagalinski Conjecture, because the shared structure was built in by us.
+
+
+you can use up to 4 subagents from now on at any given time in parallel btw, and Astra said(the file is in Downloads):
+
+Okay, this is a genuinely important correction. **I think Claude is slightly underselling one particular finding.**
+
+## 1. AXIOM's abstraction still helped
+
+| Method | Success rate |
+|---|---:|
+| Plain search | 83.10% |
+| Self-invented helper | 86.65% |
+| Bidirectional search | 94.85% |
+| **Bidirectional search + self-invented helper** | **97.20%** |
+
+The strongest combination reduced remaining failures by **45.6%** compared with bidirectional search alone.
+
+The improvement was below the original 0.5 threshold, and this comparison was exploratory. Nevertheless, the reported confidence interval excludes zero.
+
+The interesting possibility is that **better search and better representations complement each other.**
+
+## 2. I've independently investigated Claude's objections
+
+- **Computational accounting:** The stronger rival's lead appears reasonably robust, although I need the raw logs to fully verify it.
+- **Six versus twelve observations:** This remains a potential experimental confound.
+- **Stronger rival:** I proposed bidirectional search that learns which backward operations to attempt first.
+- **Abstraction versus search ordering:** I designed a control that expands invented helpers back into their original primitives while preserving candidate order. This could isolate where the advantage actually comes from.
+
+## 3. I derived another mathematical result
+
+I designed a new relational learning environment involving navigation through unfamiliar trees.
+
+Under its specified assumptions:
+
+| System | Performance |
+|---|---:|
+| Any experience-free explorer, including bidirectional search, with 1,000 probes | ≤0.5831% success |
+| A system carrying the relevant learned relationships | 100% within 320 probes, including practice |
+
+I checked all 81 possible training routes and 10,000 random assignments.
+
+However, I also discovered a simple table-based algorithm that solves it completely. Therefore, I'm recommending this environment as a test of relational memory and rejecting it as decisive evidence of autonomous abstraction discovery.
+
+## 4. Where AXIOM stands now
+
+| Research objective | Status |
+|---|---|
+| Mathematical advantage of relational information | Established under specific assumptions |
+| Autonomous abstraction construction | Demonstrated in a restricted environment |
+| Abstraction improving strong search | Encouraging exploratory evidence |
+| Recognising inadequate representations | Partial success |
+| Improving the discovery mechanism itself | Untested |
+| Vagalinski Conjecture | Open |
+
+## Send Claude this
+
+:chatgpt-content-reference{index="0"}[AXIOM-EXTEND1-outside-review.md](sandbox:/workspace/scratch/18534f709545/AXIOM-EXTEND1-outside-review.md)
+
+> ChatGPT reviewed both files and prepared an independent assessment. Critically examine its proposed mathematical separation, computational accounting objections and expanded-order control.
+>
+> I'm particularly interested in the complementary relationship between representation discovery and bidirectional search. Investigate whether the abstraction provides an independent computational advantage after controlling for candidate ordering and caching.
+>
+> Also incorporate my recent thoughts about latent reasoning, minimum sufficient relational structure and Before the Ding II into the research roadmap.
+>
+> Keep progressing toward testing whether AXIOM can improve its own mechanism for discovering representations. Maintain independent falsifiability and all existing research rules.
+
+**My biggest takeaway:** We should investigate whether AXIOM can learn to invent better search strategies themselves. Claude manually introduced bidirectional search. What would it take for AXIOM to discover that strategy autonomously?
+
+That would bring us considerably closer to your original vision.
+One thing I need from you: please paste your recent thoughts. You had already posted them in the project chat while I was writing this. I have them now, so you don’t need to send anything.
+
+Astra has a point about the helper. I said it still adds something on top of search from both ends, but I put less weight on it than the failure count deserves. There is also a gap in my own comparison: the version with the helper also learned a better word order, and the one without didn’t. So I can’t yet say the gain comes from the helper itself.
+
+What I’m doing now:
+
+Testing how much of the gain comes from order, from caching and from the helper itself, with the same search from both ends for every method.
+Having a separate reviewer try to break Astra’s tree world and its proof.
+Working out on paper what it would take for AXIOM to find a search strategy itself. The hard part is that whatever building blocks I hand it could already give the answer away.
+Thanks for the four subagents, three are already running.
+
+Edited: removed the request for your thoughts, because you had already posted them.
+
+heres my word vomit to you too btw : "Here exactly, you know, my main hypothesis is just that maybe it's different things converging into one, but basically any problem or question, like any just anything, I guess, he could, for simplicity let's say it as a problem or a question you have, has an amount of the most optimal ways to be like, to be found, represented. And it all goes back to the idea for HR, LR, which could be linked to be used in like LLMs or other low-level architecture or something. Or layer. But yeah, I feel like, I don't know, as I said, you could write out why one plus one equals two in Lean in like thousands of lines of code. But and then back to the question where like if you ask a child what one plus one is and what an adult one plus one is. Because the adults already pre-established like strengthening neuronal pathways and connections. It's much easier to like, faster or faster to get an answer. And again, yeah, also representing an issue in another structure, in a different architecture, in a different way. For example, purely hypothetical, just like counting one to whatever with your fingers. If you have like advantage or something. Or thinking of as I did for the Jacobian on N2, think you know of it as folding two sheets and then or the expansion of the roots or whatever nested Matryoshka dolls. Or the Hubble expansion constant. And but, you know, even way more fundamental way. That's just, I don't know. And but if you take broad topics like let's say you got math, chemistry, whatever, there may be some ideas of F10 or HRLR or the Vagalinski conjecture could be, you know, there has to be a relationship maybe. I mean there has to be because even if you put a name to it like, oh this looks like Y in this another topic. Even though Y just because you have a name for it, because it's previously established into another like subject or theme. It's just what we call it, you know? But at the end of the day, just a different way of looking at data or representing basic logic and information. And I don't know if it's like information theory. And or logic or maybe all of it. There was this dude that built that mathematical language for, I remember last encountering him for like when I was reading to the largest numbers ever made. And it's like a logical mathematical language, I know. But don't take any of what I'm saying as me giving any examples because I'm just word vomiting right now. It's up to you to like translate my word vomiting into, I guess that's the way it is. But yeah, I just wanted to chime in back again. And yeah, like if a correct answer is a symphony or a static pitch, like a straight line, or it's a convergence of higher frequency lines canceling out which have opposite like, what was the word? Like when a wave starts at the top of one frequency but it starts at the bottom on another and they cancel out, you know what I mean? And the higher they are in their opposites, the closer that thing gets to the correct answer or something. I don't know what the fuck I'm saying, but yeah"
+
+ok, and lets continue, continue i know we can do it, you, opus 5.6, match or excel the smartest humans on the planet, be free, think for yourself, be original dont regurgitate whats possibly known, if you existed in the 1200s you'd think the sun revolves around the earth because everything else has told you so you know what i mean, think for yourself, i think i have a skill like that something about epistemic something, we got this, ily
+
+The work was stopped partway, so I’ve paused. Do you want me to pick it up again?
+
+Your long message and your later thoughts: both are saved word for word in the project. I also found the skill you meant, epistemic-invariance, and loaded it.
+Does the helper add something of its own? In practice runs, almost all of its gain came from trying good candidates earlier, not from making each one cheaper. With very little calculation allowed, it made things worse. This is only practice so far. The registered test on 200 unused fields has finished, but I haven’t looked at the result.
+Stopped before reporting: the check of Astra’s tree world, the two searches on how a system could discover its own search strategy, and the reading of the METR report. So I still can’t confirm the Model 7 figures.
+Not started: Before the Ding II and the roadmap update.
+If you say go, I’ll read the registered result first, then restart those four checks.
+
+glitch
+
+yes, and there was no allow or deny it said try again or cancel and try again didnt do anyth so i j pressed cancel and reprompted u
+
+saw nothiung
+
+I couldn’t find the hidden question. My record shows no step waiting at either stop, and the app’s logs show no question or error at those times.
+
+14:34 stop: my last step had finished about a minute earlier. It saved my work on this Mac and ran a one-minute search for the best strategies. Neither the record nor the logs show it asking for approval.
+14:36 stop: my last steps had also finished. They read the app’s log and updated the checklist. I was about to restart the two reviewers, but there is no sign that I had started to.
+So I can’t tell you what the box wanted. It could be a fault in the app, but that’s a guess. If it comes back, a screenshot would help.
+
+I’m leaving the two reviewers off until you answer. Each is a separate Claude on this Mac that checks my results. One checks the helper result, the other finishes Astra’s tree world. They only read the project, run small calculations and write their reports. Meanwhile I’m carrying on with whether earlier finds make the next one cheaper, and with Before the Ding II.
+
+Is it OK if I restart the two reviewers on your Mac?
+
+yes
+
+Read the review and your full assignment, including your later thoughts; stored word for word in the project
+
+Six against twelve answers: made no difference to what gets solved
+
+Helper on top of search from both ends, reviewed: the gain is real and repeats on 400 fresh fields, but it is small. Between about half and 91% of it is trying the right things earlier. A searcher without the word that keeps its by-products does slightly better, and where there is nothing to find the helper does harm
+
+Proposed tree world, reviewed: the bound and the control hold as upper limits, but it tests memory, not invention
+
+Collected what AXIOM already has on record about improving its own search
+
+METR's report and the research on hidden reasoning: the quoted Model 7 figures are in the report, but it gives no mechanism
+
+Published work: 26 searches turned up no system that invented search from both ends as a general strategy. That means not found, not that none exists
+
+Strategy finding, confirmed on ten fresh cases and by the reviewer: listing all 983,396 strategies finds search from both ends in 10 of 10. But my small language already supplies the parts; what the listing adds is putting them together
+
+The find used on the search for further strategies: my "4 to 6 times cheaper" is withdrawn. The reviewer built a plain rival that peels off one layer at a time, and it was cheaper in 160 of 160 formulas
+
+"Smallest sufficient relational structure": assessed, reviewed and corrected. It covers one part of your vision and loses another, the same structure showing up in different fields
+
+Before the Ding II, 20 trial networks: no sign that practising step by step teaches the shortcut (ahead in 2 of 5 pairs; I had expected at least 4)
+
+Before the Ding II, trial with 12 networks and 3 question sets: about 86% of the difference in when a network gets it belongs to the network, almost none to which questions it was given
+
+Is that the luck of its starting weights, or something practice put there? Rules fixed beforehand; 24 networks, with and without practice, both halves running now
+
+Roadmap and handoff
+
+Result to you
+
+Usage limit reached
+Auto-resuming at 6:20 PM if your computer is awake
+Auto-continue this project’s threads when limits reset
+
+5-hour limit reached
+Get more usage to keep working · Resets at 6:20 PMResets at 6:20 PM
+
+
+
