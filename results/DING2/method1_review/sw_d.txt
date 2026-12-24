@@ -1,0 +1,19 @@
+mid:604:3:left:15000 start acc4/ab/bc/cd 0.06 0.02 1.00 0.02 used1 ab 0.02 bc 0.05 cd 0.02
+mid:604:3:left:15000 start not solved, skipped
+left:604:3:mid:15000 start acc4/ab/bc/cd 1.00 1.00 0.02 0.01 used1 ab 1.00 bc 0.00 cd 0.01
+left:604:3:mid:15000 43 s 100:acc4/ab/bc/cd 0.97 1.00 0.44 0.01 used1 ab 0.97 bc 0.00 cd 0.02 || 500:acc4/ab/bc/cd 0.93 0.03 0.97 0.01 used1 ab 0.92 bc 0.00 cd 0.02 || 1000:acc4/ab/bc/cd 0.93 0.00 0.99 0.01 used1 ab 0.92 bc 0.00 cd 0.01 || 2000:acc4/ab/bc/cd 0.94 0.00 0.99 0.01 used1 ab 0.93 bc 0.00 cd 0.02 || 4000:acc4/ab/bc/cd 0.95 0.00 1.00 0.00 used1 ab 0.94 bc 0.00 cd 0.01 || 7000:acc4/ab/bc/cd 0.95 0.00 0.99 0.01 used1 ab 0.94 bc 0.00 cd 0.01 || 10000:acc4/ab/bc/cd 0.96 0.00 1.00 0.00 used1 ab 0.95 bc 0.00 cd 0.02 || 15000:acc4/ab/bc/cd 1.00 0.00 1.00 0.00 used1 ab 1.00 bc 0.00 cd 0.01
+mid:605:3:left:15000 start acc4/ab/bc/cd 0.39 0.02 1.00 0.01 used1 ab 0.01 bc 0.03 cd 0.01
+mid:605:3:left:15000 start not solved, skipped
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/578582102183/scratchpad/review_method/sw.py", line 6, in <module>
+    w=[x.clone().requires_grad_() for x in torch.load(OUT+'w_%s_%s_%d.pt'%(a,s,L))];
+                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/torch/serialization.py", line 1530, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/torch/serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/opt/homebrew/lib/python3.14/site-packages/torch/serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/claude-501/s/578582102183/scratchpad/review_method/w_left_605_3.pt'
