@@ -2,7 +2,8 @@
 For every step and every stretch (ab, bc, cd, abc, bcd):  read = a linear reader finds the stretch's product in the inner state (60 choices, fresh questions; a product is not readable from the symbols themselves by a linear reader: see step 0);
 used = the state is moved by (mean state with product g') - (mean state with product g) and the network goes on: share of answers that become the right answer for g'.
 Planted controls with KNOWN order from merge.py's layer: seq (ab, then abc) and tree (ab and cd).  STOP RULE, fixed beforehand: seq must show used >= .5 for ab at step 1 and abc at step 2 and <= .2 for cd and bc; tree >= .5 for ab and cd at step 1 and <= .2 for bc.  Otherwise the test is dropped and nothing is said about the free networks.
-python3 joins.py OUT once:SEED | seq:SEED | tree:SEED ..."""
+once-left, once-mid, once-right, once-only: practice with two-symbol questions at that place (or none) beside the four-symbol ones.
+python3 joins.py OUT once:SEED | once-mid:SEED[:LOOPS:UPDATES] | seq:SEED | tree:SEED ..."""
 import sys,torch; sys.path.insert(0,'experiments/ding2'); from depth import *
 import merge_state as MS
 SEG={'ab':(0,2),'bc':(1,3),'cd':(2,4),'abc':(0,3),'bcd':(1,4)}
@@ -10,15 +11,24 @@ def prod(T,q,i,j):
     y=q[:,i]
     for k in range(i+1,j): y=T[y,q[:,k]]
     return y
-def once_parts(seed):
-    f,w,m,ask,T,c=train('a5',seed,.1,.003,'once',3,256,15000); emb,(a,b,cc,d),out,inn=w[0],w[1:5],w[5],w[6]; off=torch.arange(4)*(N+1)
+def train_placed(seed,where,L=3,cap=15000,B=1024,lr=.003):
+    """half of every batch: short questions of two symbols at a fixed place (left ab, mid bc, right cd), the other places empty; half: four symbols.  only = four symbols only"""
+    g=torch.Generator().manual_seed(3*10**6+seed); T=table('a5'); w,f,m=build('once',L,256,4,g); opt=torch.optim.AdamW(w,lr=lr,weight_decay=.1,betas=(.9,.98)); at={'left':0,'mid':1,'right':2,'only':None}[where]
+    for n in range(1,cap+1):
+        q=torch.randint(N,(B,4),generator=g); y=prod(T,q,0,4)
+        if at is not None: h=B//2; y[:h]=T[q[:h,at],q[:h,at+1]]; e=torch.full((h,4),N); e[:,at:at+2]=q[:h,at:at+2]; q[:h]=e
+        for z in opt.param_groups: z['lr']=lr*min(1,(cap-n+1)/(cap*.3))
+        opt.zero_grad(); ce(f(q),y).backward(); opt.step()
+    return f,w,m,None,T,None
+def once_parts(seed,where='mixed',L=3,cap=15000):
+    f,w,m,ask,T,c=train('a5',seed,.1,.003,'once',3,256,15000) if where=='mixed' else train_placed(seed,where,L,cap); emb,(a,b,cc,d),out,inn=w[0],w[1:5],w[5],w[6]; off=torch.arange(4)*(N+1)
     st=lambda q:[linear(embedding(q+off,emb).flatten(1),inn)]
     step=lambda h:h+linear(torch.relu(linear(h,a,b)),cc,d)
-    return T,st,[step]*3,lambda h:linear(h,out)
+    return T,st,[step]*L,lambda h:linear(h,out)
 if __name__=='__main__':
     o=open(sys.argv[1],'a')
     for J in sys.argv[2:]:
-        kind,s=J.split(':'); T,st,steps,end=once_parts(int(s)) if kind=='once' else MS.parts(kind,int(s)); g=torch.Generator().manual_seed(8); inv=(T==T[0,0]).nonzero()[:,1] if False else None
+        kind,s,*z=J.split(':'); T,st,steps,end=once_parts(int(s),'mixed' if kind=='once' else kind[5:],*map(int,z)) if kind[:4]=='once' else MS.parts(kind,int(s)); g=torch.Generator().manual_seed(8); inv=(T==T[0,0]).nonzero()[:,1] if False else None
         with torch.no_grad():
             Q=torch.randint(N,(60000,4),generator=g); q=torch.randint(N,(4000,4),generator=g); H,h=st(Q)[0],st(q)[0]; ans=prod(T,q,0,4)
             for i in range(len(steps)+1):
@@ -34,4 +44,4 @@ if __name__=='__main__':
                     ok=new!=yt; r.append('%s read %.2f used %.2f'%(n,(rd==yt).float().mean(),(end(z).argmax(1)==t)[ok].float().mean()))
                 z=h
                 for k in range(i,len(steps)): z=steps[k](z)
-                print(kind,s,'| step',i,'| right %.3f'%(end(z).argmax(1)==ans).float().mean(),'|',' | '.join(r),file=o,flush=True)
+                print(kind+(' loops %s updates %s'%tuple(z) if z else ''),s,'| step',i,'| right %.3f'%(end(z).argmax(1)==ans).float().mean(),'|',' | '.join(r),file=o,flush=True)
