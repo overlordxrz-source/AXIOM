@@ -31,4 +31,6 @@ A language = basic words plus ways to combine them. Its *reach* = everything it 
 
 ## 4. The run
 **Withdrawn before running** (first version, see git history and the review): 30 tasks searched one by one, the calculation charged again for each; no rival that tries helpers blindly; ten chances to pass.
-**Now:** [EXTEND1, registration](../preregistrations/EXTEND1.md): every arm gets the same 10 examples and the same total of calculation, builds one language, and is scored on 20 new functions.
+**Outcome (24 December, reviewed): [result](../assessments/2026-12-24_LANGUAGE_EXPANSION_RESULT.md).** The self-made helper passes its registered test and loses to search from both ends without any helper.
+
+**The test:** [EXTEND1, registration](../preregistrations/EXTEND1.md): every arm gets the same 10 examples and the same total of calculation, builds one language, and is scored on 20 new functions.

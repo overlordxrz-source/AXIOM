@@ -1,0 +1,21 @@
+both_0_10000.txt fields 60 | differs from the registered files in 0 | fields with noise solved 0
+   plain 19.43 (calc mean 1.00M max 1.00M) both 20.00 (calc mean 0.80M max 0.80M) effect 18.55 (calc mean 1.00M max 1.00M) effect+both 19.98 (calc mean 0.80M max 0.81M)
+   effect - both -1.45 [-1.72, -1.18] | effect+both - both -0.02 [-0.05, +0.02] | unsolved 0.00 -> 0.02
+both_5_10000.txt fields 60 | differs from the registered files in 0 | fields with noise solved 0
+   plain 19.55 (calc mean 1.00M max 1.00M) both 20.00 (calc mean 0.80M max 0.80M) effect 19.27 (calc mean 1.00M max 1.00M) effect+both 20.00 (calc mean 0.80M max 0.80M)
+   effect - both -0.73 [-0.95, -0.52] | effect+both - both +0.00 [+0.00, +0.00] | unsolved 0.00 -> 0.00
+both_7_10000.txt fields 60 | differs from the registered files in 0 | fields with noise solved 0
+   plain 18.55 (calc mean 1.00M max 1.00M) both 19.92 (calc mean 0.80M max 0.81M) effect 18.92 (calc mean 1.00M max 1.00M) effect+both 19.98 (calc mean 0.80M max 0.81M)
+   effect - both -1.00 [-1.29, -0.71] | effect+both - both +0.07 [+0.00, +0.13] | unsolved 0.08 -> 0.02
+both_9_10000.txt fields 60 | differs from the registered files in 0 | fields with noise solved 0
+   plain 17.07 (calc mean 1.00M max 1.00M) both 19.07 (calc mean 0.81M max 0.85M) effect 18.22 (calc mean 1.00M max 1.00M) effect+both 19.65 (calc mean 0.80M max 0.84M)
+   effect - both -0.85 [-1.35, -0.35] | effect+both - both +0.58 [+0.32, +0.84] | unsolved 0.93 -> 0.35
+both_11_10000.txt fields 200 | differs from the registered files in 0 | fields with noise solved 0
+   plain 16.62 (calc mean 1.00M max 1.00M) both 18.97 (calc mean 0.81M max 0.86M) effect 17.33 (calc mean 1.00M max 1.00M) effect+both 19.44 (calc mean 0.81M max 0.86M)
+   effect - both -1.64 [-1.93, -1.35] | effect+both - both +0.47 [+0.34, +0.60] | unsolved 1.03 -> 0.56
+both_13_10000.txt fields 60 | differs from the registered files in 0 | fields with noise solved 0
+   plain 15.33 (calc mean 1.00M max 1.00M) both 18.60 (calc mean 0.82M max 0.85M) effect 15.68 (calc mean 1.00M max 1.00M) effect+both 18.83 (calc mean 0.81M max 0.86M)
+   effect - both -2.92 [-3.59, -2.24] | effect+both - both +0.23 [+0.02, +0.45] | unsolved 1.40 -> 1.17
+both_11_1000.txt fields 200 | differs from the registered files in 0 | fields with noise solved 0
+   plain 16.62 (calc mean 1.00M max 1.00M) both 18.73 (calc mean 0.98M max 0.99M) effect 17.33 (calc mean 1.00M max 1.00M) effect+both 19.23 (calc mean 0.98M max 0.99M)
+   effect - both -1.41 [-1.69, -1.12] | effect+both - both +0.49 [+0.34, +0.65] | unsolved 1.27 -> 0.77
