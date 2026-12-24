@@ -1,0 +1,16 @@
+circle | seed 1 | decay .1 | step .003 | loops 1 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay .1 | step .01 | loops 1 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.998
+circle | seed 1 | decay 1 | step .003 | loops 1 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.999
+circle | seed 1 | decay 1 | step .01 | loops 1 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.999
+circle | seed 1 | decay .1 | step .003 | loops 2 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay .1 | step .01 | loops 2 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay 1 | step .003 | loops 2 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.989
+circle | seed 1 | decay 1 | step .01 | loops 2 | updates 6000 | right for 2, 3, 4 symbols: 0.999 0.964 0.928
+circle | seed 1 | decay .1 | step .003 | loops 3 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay .1 | step .01 | loops 3 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.999
+circle | seed 1 | decay 1 | step .003 | loops 3 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 0.566
+circle | seed 1 | decay 1 | step .01 | loops 3 | updates 6000 | right for 2, 3, 4 symbols: 0.165 0.161 0.161
+circle | seed 1 | decay .1 | step .003 | loops 4 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay .1 | step .01 | loops 4 | updates 6000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+circle | seed 1 | decay 1 | step .003 | loops 4 | updates 6000 | right for 2, 3, 4 symbols: 1.000 0.999 0.690
+circle | seed 1 | decay 1 | step .01 | loops 4 | updates 6000 | right for 2, 3, 4 symbols: 0.165 0.174 0.159
