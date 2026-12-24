@@ -16,6 +16,7 @@
 >
 > At 11 words the helper is 1.64 [1.35, 1.93] *behind*, although search from both ends uses less calculation (0.81 against 1.00 million). Reviewer, other fields and other code: 1.72 [1.49, 1.94].
 > **What is left for the helper:** added to the better search it still gains 0.47 [0.34, 0.60] at 11 words and cuts the failures from 1.03 to 0.56 of 20. The limit of 0.5 is not shown to be reached there.
+> *Later the same day, [EXTEND2](helper_or_order/READING.md): with leftover calculation used and order learned on both sides, the helper's extra gain over search from both ends is real but smaller, and 91% of it is order.*
 > **So the claim shrinks to:** *a system can form a useful abstraction from its own solved problems, and at 9 and 11 words it beats every registered rival at equal total. A better search that we supplied, using only the old words, is worth more.* (It loses to plain search with no helper or 5 words, misses the margin at 7 and 13, and only ties four times the calculation at 11.)
 > **Where the lead comes from:** +1.79 over plain search in the 57 fields where the hidden helper itself was among the candidates, +0.27 ± 0.26 in the other 143.
 > **Limit of the comparison:** backward work is paid per test function, a helper once per field. With many more than 20 functions the ranking could turn; not tested.

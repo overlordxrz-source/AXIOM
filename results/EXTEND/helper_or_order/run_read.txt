@@ -1,0 +1,16 @@
+m300  fields 200, of 80
+   solved  plain 75.09(58.9) order 75.09(55.1) rich 75.67(56.5) helper 76.28(60.0) cached 76.17(59.6) uncached 75.98(59.0) part 75.56(56.6) foreign 74.58(54.3) | (listed) | wrong proposals per field 0.00
+   helper-order +1.20 [+0.84, +1.55] | price: helper-cached +0.11 [+0.04, +0.18] | order: cached-order +1.08 [+0.75, +1.42] 
+   helper-plain +1.20 [+0.79, +1.60] | helper-rich +0.61 [+0.29, +0.93] | rich-order +0.58 [+0.39, +0.78] | helper-foreign +1.71 [+1.33, +2.09] | cached-uncached +0.19 [+0.09, +0.29]
+m100  fields 200, of 80
+   solved  plain 73.34(50.3) order 73.25(47.1) rich 73.57(47.7) helper 73.58(49.3) cached 73.51(49.0) uncached 73.30(48.3) part 72.82(46.8) foreign 72.24(45.5) | (listed) | wrong proposals per field 0.00
+   helper-order +0.33 [-0.08, +0.74] | price: helper-cached +0.07 [+0.03, +0.12] | order: cached-order +0.26 [-0.15, +0.66] 
+   helper-plain +0.24 [-0.19, +0.67] | helper-rich +0.01 [-0.38, +0.41] | rich-order +0.32 [+0.13, +0.50] | helper-foreign +1.34 [+0.92, +1.77] | cached-uncached +0.21 [+0.12, +0.31]
+11_1000000_80_3000.txt  fields 100, of 80
+   solved  plain 76.33(65.1) order 76.39(63.2) rich 76.91(63.8) helper 77.70(67.4) cached 77.61(67.1) uncached 77.41(66.6) part 77.00(64.5) foreign 76.18(62.0) | (listed) | wrong proposals per field 0.00
+   helper-order +1.31 [+0.82, +1.80] | price: helper-cached +0.09 [-0.02, +0.20] | order: cached-order +1.22 [+0.74, +1.70] 
+   helper-plain +1.37 [+0.82, +1.92] | helper-rich +0.79 [+0.34, +1.24] | rich-order +0.52 [+0.28, +0.76] | helper-foreign +1.52 [+1.00, +2.04] | cached-uncached +0.20 [+0.09, +0.31]
+0_300000_80_3000.txt  fields 60, of 80
+   solved  plain 80.00(71.5) order 80.00(67.8) rich 80.00(68.1) helper 80.00(67.5) cached 80.00(67.5) uncached 80.00(67.3) part 80.00(67.5) | (listed) | wrong proposals per field 0.00
+   helper-order +0.00 [+0.00, +0.00] | price: helper-cached +0.00 [+0.00, +0.00] | order: cached-order +0.00 [+0.00, +0.00] 
+   helper-plain +0.00 [+0.00, +0.00] | helper-rich +0.00 [+0.00, +0.00] | rich-order +0.00 [+0.00, +0.00] | helper-foreign  | cached-uncached +0.00 [+0.00, +0.00]
