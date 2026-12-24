@@ -1,0 +1,8 @@
+possibilities 262144 | flat-world check, mean rank of a fixed order over all chains / ((M+1)/2) = 1.0
+fresh             true answer none       named right  97 of 100 {'none': 97, 'leftovers': 3} | cost against chance:  old 0.992 [0.729, 1.294] new 1.011 [0.865, 1.154] renamed 1.011 [0.848, 1.185] flat 0.979 [0.813, 1.145]
+leftovers         true answer leftovers  named right 100 of 100 {'leftovers': 100} | cost against chance:  old 0.000 [0.000, 0.000] new 0.992 [0.847, 1.140] renamed 1.009 [0.848, 1.181] flat 0.979 [0.813, 1.145]
+names             true answer names      named right  68 of 100 {'names': 68, 'shape': 31, 'finder': 1} | cost against chance:  old 0.017 [0.003, 0.056] new 0.026 [0.013, 0.046] renamed 1.035 [0.142, 1.862] flat 1.007 [0.871, 1.164]
+shape             true answer shape      named right 100 of 100 {'shape': 100} | cost against chance:  old 0.262 [0.126, 0.438] new 0.291 [0.191, 0.444] renamed 0.297 [0.177, 0.508] flat 0.993 [0.825, 1.131]
+finder            true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.006 [0.005, 0.006] new 0.006 [0.005, 0.006] renamed 0.006 [0.005, 0.006] flat 0.006 [0.006, 0.006]
+names+finder      true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.004 [0.004, 0.004] new 0.004 [0.004, 0.004] renamed 0.006 [0.005, 0.007] flat 0.006 [0.006, 0.006]
+leftovers+finder  true answer finder     named right 100 of 100 {'finder': 100} | cost against chance:  old 0.000 [0.000, 0.000] new 0.006 [0.005, 0.006] renamed 0.006 [0.005, 0.006] flat 0.006 [0.006, 0.006]

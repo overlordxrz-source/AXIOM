@@ -21,5 +21,11 @@ Systems with a **known** answer: *fresh* (random order); *leftovers* (old chains
 **Stop rule.** 100 lives per system. If any system is named wrongly in more than 5 of 100, the device is not used.
 **Forecasts:** all seven right within the rule (.55); the weak point will be *shape* (.6, if any fails).
 
+**Result of version 1: failed, not used** ([output](../../results/WIPE/device.txt), forecast missed). Six of seven systems were named right in 97 to 100 of 100 lives; *names* only in 68, taken for *shape* in 31 and for *finder* in 1. Cause: one renaming per life. In some lives the new names happen to fit the old habits (cost .14 to 1.86 of chance).
+
+### Version 2 (written after version 1, before its own run; the only revision allowed)
+*One change:* every problem of the renamed condition gets its **own** renaming, so luck averages out inside a life. Everything else stays: conditions, limit .7, reader, stop rule of 5 in 100. New random draws. Two harder systems are added: *names + shape* (true answer: shape) and *double* (random order, but rules out two possibilities per step: a finder that is only twice as good). If version 2 fails too, the device is dropped.
+**Forecasts:** all nine within the rule (.75).
+
 ## 3. Second step, only if the device holds: a system that finds its own way of searching
 Rivals to be named in the registration: the best known method without memory at the same total bill (both ends, peeling, plain look-up), stored finds plus editing, and a fresh system given the bill of the practice. **Payback:** cost of finding the better way, divided by the saving per later problem, must be reached inside one life.
