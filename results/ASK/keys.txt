@@ -1,0 +1,17 @@
+questions over 12 domains, practice included (mean, 95% interval)
+arm             constant             line           square             cube         re-dealt
+fresh       17241 +- 273     17239 +- 274     17234 +- 270     17221 +- 273     17726 +- 264
+same         1672 +-  80     27540 +- 270     20501 +- 274     15758 +- 245     21455 +- 287
+never      127517 +-  81     11925 +- 195     36599 +- 538     56193 +- 521     34561 +- 574
+rule3        1656 +-  80     15064 +- 401     17451 +- 272     17348 +- 275     17873 +- 264
+rule5        1667 +-  80      4140 +- 136     15294 +- 379     17375 +- 274     17918 +- 265
+rule7        1662 +-  81      3783 +- 127      5339 +- 159     15411 +- 359     17925 +- 263
+told          150 +-   0       150 +-   0       150 +-   0       150 +-   0       150 +-   0
+lives per cell 1200
+per domain line rule5 1514 1746 755 25 12 12 12 12 12 12 12 12
+per domain line rule7 1513 1747 408 16 12 12 12 12 12 12 12 12
+per domain square rule7 1516 1637 1028 846 222 14 12 12 12 12 12 12
+break-even: questions saved against the best arm that forms no rule / evaluations (each expression evaluated once per half and domain while it still fits)
+line rule5 saved 7785; expressions written out for both halves 1.19e+06: pays if one evaluation costs less than 1/152 of a question; if equal functions are merged first (1112 per half; making them is then the work, not counted): 1/0.29
+line rule7 saved 8141; expressions written out for both halves 2.84e+08: pays if one evaluation costs less than 1/34920 of a question; if equal functions are merged first (4802 per half; making them is then the work, not counted): 1/1.18
+square rule7 saved 11895; expressions written out for both halves 2.84e+08: pays if one evaluation costs less than 1/23902 of a question; if equal functions are merged first (4802 per half; making them is then the work, not counted): 1/0.81
