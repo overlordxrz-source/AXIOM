@@ -43,7 +43,7 @@ Each wrong survivor predicts the right key again with chance about 1/961, so abo
 
 ## 7. The comparison that was missing
 *Told only the form:* each half is one of 930 lines. First domain 1,452. Two names differ, so two keys differ in both halves: 30 × 30 = 900 keys left, 1,360.5. Two points fix a line: 12.5 from then on. **Total 1,452 + 1,360.5 + 125 = 2,937.6.**
-This is the best possible for someone who knows only that each half is a line (domains one at a time). Knowing in addition that both halves share a re-coding helps nothing without stored rules, because of the following.
+~~This is the best possible for someone who knows only that each half is a line (domains one at a time).~~ *Withdrawn 24 December (ChatGPT, confirmed): 2,935.05 is reachable; no learner without stored rules gets below 2,470.625 on average. Also, an all-zero object never shows its key, which the count here overlooked; harmless in size ([check](../assessments/2026-12-24_CHATGPT_PROOF_CHECK.md)).* Knowing in addition that both halves share a re-coding helps nothing without stored rules, because of the following.
 
 **Normal form.** Re-code so that the first half becomes x itself: x = a₀(cu₀+t) + b₀. The rule (a₀,b₀,a₁,b₁) then reads (x, y) → (x, ρy + δ) with ρ = a₁/a₀ and δ = b₁ − ρb₀, whatever c and t are. So **a stored rule says exactly one thing: which of the 30 · 31 = 930 kinds (ρ, δ) it is.** The re-coding absorbs the rest. Pairs of lines (930²) correspond one to one to (kind, re-coding), 930 × 930. A single half is always free; what an old rule adds is only how the *two halves* go together.
 
