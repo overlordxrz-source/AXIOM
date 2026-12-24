@@ -7,3 +7,6 @@ results/*/model_*.pt
 
 # trained networks stay outside git (hashes in NETWORKS.sha256); some were committed by mistake on 22 December and remain in history
 results/*/net/
+
+# built by scripts/build_export_*.py
+exports/

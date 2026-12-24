@@ -34,8 +34,8 @@ Every problem first gets the same first try (resemblance). Then each arm gets th
 
 ## 4. Problems
 - **Fresh domains are not available on this Mac.** Numbers, sequences and maps are used up; together they are 41,277 of the 42,131 theorems in our record of the local library. A newer version of the same library has new theorems, but in the same fields.
-- Needed: a library that has never been opened here for this purpose. Candidate: the community library Mathlib. **It needs a download of some gigabytes, so the owner's yes.** The exact size is stated before asking.
-- Fields are drawn by lot from the top folders with enough problems, *before* any statement is read. At least five fields, at least 300 files: most of the uncertainty comes from differences between files.
+- Needed: a library that has never been opened here for this purpose. Candidate: the community library Mathlib, tag v4.38.0-rc1, already looked at as a candidate in [loop version 4](HRLR_LOOP_V4.md) (file lists and sizes only: 9,425 files, 105 MB of text; the prebuilt files are several GB). It was on this Mac once for the F010 proof and was deleted on 20 December in the clean-up; its theorems were never used as problems. **It needs a new download, so the owner's yes.** The exact size is stated before asking.
+- Version 4 proposed two folders, `Order` and `Algebra`. For this question that is too few: fields are drawn by lot from the top folders with enough problems, *before* any statement is read. At least five fields, at least 300 files: most of the uncertainty comes from differences between files.
 - Only facts that stand earlier in the library are allowed. The strict leak filter is the main measure, not a side check.
 - No language model takes part, so nobody can remember these proofs.
 
@@ -48,7 +48,7 @@ From LIVE2's published intervals (error .25 per 100 at 6,202 problems and 317 fi
 |.45|about 17,000|
 |.30|about 38,000|
 
-**Plan for .45** (half of what was seen): 17,000 problems, seven to nine tries each, about 140,000 tries. LIVE2 ran 33,000 in 35 minutes on two lanes, so a few hours, free, *if* the engine is as fast on the new library. That is measured first on 200 problems that are thrown away afterwards.
+**Plan for .45** (half of what was seen): 17,000 problems, seven to nine tries each, about 140,000 tries. LIVE2 ran 33,000 in 35 minutes on two lanes, so a few hours, free, *if* the engine is as fast on the new library. Mathlib's statements use more abstract structures, so the engine or the word orders may be unsuited there. Both are measured first on 200 problems that are thrown away afterwards.
 
 ## 6. Stop rules, before anything is run
 1. Control H not above cosine: broken, nothing is read.
