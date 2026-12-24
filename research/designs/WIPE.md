@@ -48,3 +48,14 @@ Rivals to be named in the registration: the best known method without memory at 
 A better *finder of ways of searching* can only be shown where many different ones exist; the project's floor is 20 ([levels](CONSTRUCTING_KINDS.md)). Program of STRAT1 unchanged, all 983,396 strategies up to size 16. Settings: 8, 30, 100, 200 or 400 functions; 1, 4, 30, 200 or 1,000 questions; tables that keep all entries or only the last; one seed (201): 50 listings. The form of the problem varies only between the two practice worlds of a listing.
 *Counted:* different cheapest strategies by text, then by family (same tables, same ending). **Stop: fewer than 20 different families, then no learner is built in this language.** This is an upper bound for the stricter rule "neither solves the other's problems at ten times the price". It covers this grid and size only.
 **Forecasts:** stop (.93); at most 5 families (.75).
+
+**Result: 3 families, stop.** ([listings](../../results/WIPE/ways/), [count](../../results/WIPE/ways_read.txt), both forecasts met.) Search from both ends wins 28 of 50 settings (two mirror-image texts), one table of all pairs 14, trying all pairs 8. These are the three already on record; no new one appeared. *Exact for this grid, one seed and programs up to size 16; larger programs or other forms of problem could hold more.*
+
+## 5. Where the owner's question stands
+**Untested, and not testable in what we have.** To show that a finder of ways of searching gets better, there must be many ways to find; this language has three. No learner is built. The test needs, in this order:
+1. a field with at least 20 clearly different ways of solving (or kinds of description), **counted before** any learner; best one not made by us;
+2. a wipe that names its level, and learning allowed after it; what is measured is the bill for the *next* find;
+3. a world with shape as the main condition; flat and scrambled worlds as controls in which the gain must vanish;
+4. rivals: a fresh start with the same total bill, stored finds with word-by-word editing, a fresh start with one short hint, the best textbook method.
+
+*Reopen* when such a field is found. Candidates already refused: small machines (about four kinds), logic formulas (12, [GATES1](../../results/GATES/READING.md)), this language (three).

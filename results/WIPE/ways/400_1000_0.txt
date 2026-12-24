@@ -1,0 +1,25 @@
+N 400 targets 1000 append 0 seed 201 | all pairs 237694262
+size 5: 0 strategies
+size 6: 0 strategies
+size 7: 3 strategies
+size 8: 7 strategies
+  size 9, strategy no. 46, bill so far 240.9M, costs 3220000 (0.014 of all pairs): for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+size 9: 38 strategies
+size 10: 130 strategies
+size 11: 578 strategies
+size 12: 2245 strategies
+size 13: 9635 strategies
+size 14: 40090 strategies
+size 15: 174056 strategies
+  size 16, strategy no. 919979, bill so far 1815.8M, costs 3094245 (0.013 of all pairs): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+  size 16, strategy no. 920012, bill so far 1819.0M, costs 3044197 (0.013 of all pairs): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+size 16: 756613 strategies
+  new worlds, kind 0, formula 3 words: solved before the first miss 1000 of 1000, cost 0.020 of all pairs
+  new worlds, kind 0, formula 5 words: solved before the first miss 1000 of 1000, cost 0.006 of all pairs
+  new worlds, kind 0, formula 7 words: solved before the first miss 1000 of 1000, cost 0.005 of all pairs
+  new worlds, kind 1, formula 3 words: solved before the first miss 1000 of 1000, cost 0.019 of all pairs
+  new worlds, kind 1, formula 5 words: solved before the first miss 1000 of 1000, cost 0.010 of all pairs
+  new worlds, kind 1, formula 7 words: solved before the first miss 0 of 1000, cost 0.000 of all pairs
+  new worlds, kind 2, formula 3 words: solved before the first miss 0 of 1000, cost 0.000 of all pairs
+  new worlds, kind 2, formula 5 words: solved before the first miss 0 of 1000, cost 0.000 of all pairs
+  new worlds, kind 2, formula 7 words: solved before the first miss 0 of 1000, cost 0.000 of all pairs
