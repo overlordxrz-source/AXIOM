@@ -1,6 +1,31 @@
 # AXIOM handoff — live (2026-12-18 ~03:45 GMT, third account session, continued)
 
-## START HERE: 23 December 2026, night
+## START HERE: 24 December 2026, early morning
+Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
+
+**Governing messages, newest first:** [three forms of complementarity](research/directives/2026-12-24_THREE_FORMS_OF_COMPLEMENTARITY.md) (24 December: continue as planned, keep all registered verdicts, prepare an export for ChatGPT); [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their [four capabilities](research/directives/2026-12-23_FOUR_CAPABILITIES.md) ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs.
+
+|item|state|where|
+|---|---|---|
+|LIVE2|**done, reviewed: dropped.** Do not rerun or rescore. The three fields are used up. Its pair result is exploratory evidence for form 1 only|[text](experiments/loop3/LIVE2.md), [ledger I-2](IDEAS-LEDGER.md)|
+|Fresh test of forms 1 and 2|**outline only,** not registered. Needs a new library (Mathlib, several GB; it was here for F010 and was deleted on 20 December), so the owner's yes|[outline](research/designs/COMPLEMENTARITY_CONFIRMATION.md)|
+|Small machines that never stop|**closed for capabilities 3 and 4 by a stop rule fixed beforehand** (forecast #39, yes): random descriptions prove as many hard machines as our supplied rule at equal cost, 177 against 173 of 254. No learner is built there|[reading, 2b](results/NEVER/READING_RUNGS.md)|
+|Ceiling for capability 4|**condition added:** "at most l bits" holds only if the newcomer is shown every solution. If it sees only its own finds, the advantage can last up to about 2^l problems. And counting tries cannot tell a representation from a search order|[note, 2b and 5b](research/foundations/H3/CARRIED_OVER.md)|
+|Laws of one operation|parked|[when experience can pay](research/assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md)|
+|Export for ChatGPT|built and tested; the owner passes it on. Rebuild: `python3 scripts/build_export_limit.py`|`exports/` (git-ignored), text in `research/exports/`|
+|Review of the new parts|REVIEWSTATE|[review](research/reviews/REVIEW_LIMIT_AND_RANDOM.md)|
+|Forecasts|none of AXIOM's is open|`~/.agents/ledger/`|
+
+**Next, in this order:**
+1. **Find a world for capability 3.** Requirements: [the list in section 4](research/designs/CONSTRUCTING_KINDS.md) with the three added on 24 December. **First count for any candidate: how often does blind luck succeed, at full cost?** Idea not yet examined: worlds where one operation settles many candidates at once (even/odd rules and elimination), with the operation taken out of the starting set. Before that, search the repository (E001b, X6, F010 are neighbours).
+2. If ChatGPT's answer to the export arrives: treat it as a review, recompute, correct on the record.
+3. If the owner allows the download: build the matched rival D on the old fields first (bundles only), have the outline reviewed again, then register.
+4. Still open from the directive: phase 4 early signals (seen, predictive, causal); evidence ledgers since 15 December; raw literature notes unchecked except Hyperagents and Surina and others.
+5. Paused: X13, X15. Closed: X9 to X16, X17 gate A. Before the Ding once, later. The owner decides about the second F010 manuscript draft.
+
+Rebuildable inputs of the counts are in `scratch/never/` (git-ignored; copies of the needed ones are in the export): `count2.py 5 5 200 1 7 …` and `count2.py 5 5 800 2 7 …`, then `left7.py`, `gate1.py`, `gate1b.py`, `gate2.py`, `k0.py left`.
+
+## Resume here · 2026-12-23, night (superseded)
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. No engine or training job is running. This block replaces older "next steps" below.
 
 **Governing messages, newest first:** [handoff given by the owner](research/directives/2026-12-23_ACCOUNT_HANDOFF.txt) and their [message with the four capabilities](research/directives/2026-12-23_FOUR_CAPABILITIES.md) ([ledger I-6](IDEAS-LEDGER.md)); the [seven-phase directive](research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md) stays in force. No paid computing, no larger downloads, nothing unpublished leaves the machine without the owner's yes. At most 2 heavy jobs, at most 2 subagents.
