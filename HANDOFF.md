@@ -1,9 +1,17 @@
-# AXIOM handoff, live (24 December 2026, about 16:15 EET)
+# AXIOM handoff, live (24 December 2026, about 19:50 EET)
 
 ## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
 **The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
 
-## START HERE: 24 December 2026, afternoon
+## START HERE: 24 December 2026, evening
+**Governing messages:** [taking over and steering](research/directives/2026-12-24_TAKEOVER_AND_STEERING.md), then the [cross-account brief](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md); its limits stay (four subagents, two heavy jobs in all, no download, no paid computing, nothing leaves the machine). **Order of work:** [ROADMAP](ROADMAP.md), seven lines kept apart.
+- **CROSS1:** undecided, [reviewed](research/reviews/REVIEW_CROSS1.md), reading corrected.
+- **ORIGIN1:** registered, run, [reviewed](research/reviews/REVIEW_ORIGIN1.md), corrected ([reading](results/DING2/READING.md)). Twin differences follow the optimiser's memory. **With tuned step size and decay this world is learned in about 70 updates without practice; practice does not pay.** Do not build further speed claims on it.
+- **Six steering questions:** [answers](research/assessments/2026-12-24_STEERING_QUESTIONS.md). Question 6 is open.
+- **Next, in this order:** 1. on paper plus one small count: a world where a *tuned* network still waits, or needs more loops for longer questions (systems A, B, C); stop if two candidates fail. 2. The owner's wipe test for "improving the finder", with peeling and a plain look-up as rivals. 3. The map of borders between best strategies for two kinds of problem (Vagalinski line), on paper.
+- **Tools:** `experiments/ding2/origin.py` (exchange weights and memory), `nudge.py` (nudge at any moment; `DOUBLE=1` for double precision), `tuned_check.py` (separate code). No job is running.
+
+## Earlier: 24 December 2026, afternoon (superseded above where they differ)
 Repository `~/Projects/AXIOM`, branch `axiom/representation-discovery`. **Governing message:** [cross-account continuation](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md) (up to four subagents, at most two heavy jobs **counting the reviewers' own**, no download, no paid computing, nothing leaves the machine). Before it: [latent reasoning and Before the Ding II](research/directives/2026-12-24_LATENT_REASONING_AND_BEFORE_THE_DING_II.md).
 
 **Finished since the block below was written (all reviewed unless marked):**

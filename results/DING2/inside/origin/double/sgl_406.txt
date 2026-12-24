@@ -1,0 +1,10 @@
+PRACTICE start 406 state s0+1000 stopped 1800 v 5.06 distance_from_s0 0.000000 jolts 290,700,1150,1160,1630,1640
+ORIGIN start 406 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1800 plow 1.000 v 5.06 | t10 500 t50 550 t80 550 jump 650 end 0.960 | seen95 500 unseen_then 0.462 | left 1.00/0.58/0.26/0.26 | trace 3 (3:2.8,5:2.7,4:2.6,2:2.0) | waves 5:0.80,3:0.15,4:0.05,2:0.00 | time 1s
+PRACTICE start 407 state s0+1000 stopped 2000 v 5.33 distance_from_s0 0.000000 jolts 240,490,740,1040,1420,1850
+ORIGIN start 407 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2000 plow 1.000 v 5.33 | t10 450 t50 500 t80 550 jump 600 end 0.953 | seen95 500 unseen_then 0.757 | left 1.00/0.58/0.24/0.24 | trace 5 (5:3.4,4:2.8,3:2.5,2:2.0) | waves 5:0.84,4:0.13,2:0.02,3:0.01 | time 1s
+PRACTICE start 408 state s0+1000 stopped 2100 v 5.65 distance_from_s0 0.000000 jolts 250,610,980,990,1460,1930
+ORIGIN start 408 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2100 plow 1.000 v 5.65 | t10 550 t50 600 t80 700 jump 800 end 0.953 | seen95 550 unseen_then 0.326 | left 1.00/0.73/0.34/0.34 | trace 4 (4:3.2,3:2.7,5:2.5,2:2.5) | waves 4:0.88,3:0.08,2:0.03,5:0.00 | time 2s
+PRACTICE start 409 state s0+1000 stopped 2000 v 3.85 distance_from_s0 0.000000 jolts 220,230,540,910,1310,1750
+ORIGIN start 409 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2000 plow 1.000 v 3.85 | t10 450 t50 500 t80 650 jump 850 end 0.965 | seen95 450 unseen_then 0.351 | left 1.00/0.31/0.21/0.22 | trace 4 (4:2.8,2:2.4,6:2.3,3:2.2) | waves 4:0.89,2:0.05,3:0.04,6:0.01 | time 2s
+PRACTICE start 410 state s0+1000 stopped 2100 v 5.09 distance_from_s0 0.000000 jolts 270,620,990,1270,1280,1590,1970,1980
+ORIGIN start 410 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2100 plow 1.000 v 5.09 | t10 450 t50 450 t80 500 jump 500 end 0.967 | seen95 450 unseen_then 0.599 | left 1.00/0.57/0.26/0.26 | trace 4 (4:3.8,5:3.7,2:2.2,3:1.8) | waves 5:0.61,4:0.38,2:0.01,15:0.00 | time 1s

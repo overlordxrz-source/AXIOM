@@ -1,0 +1,40 @@
+PRACTICE start 401 state s0 stopped 1100 v 3.40 distance_from_s0 0.000000 jolts 160,450,820
+ORIGIN start 401 weights s0 memory s0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1100 plow 1.000 v 3.40 | t10 350 t50 400 t80 500 jump none end 0.849 | seen95 400 unseen_then 0.616 | left 1.00/0.32/0.23/0.24 | trace 3 (3:3.8,4:3.0,2:2.3,1:2.2) | waves 3:0.53,4:0.45,12:0.00,8:0.00 | time 10s
+PRACTICE start 401 state s1@0 stopped 1100 v 2.29 distance_from_s0 0.036726 jolts 350,720
+ORIGIN start 401 weights s1@0 memory s1@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1100 plow 1.000 v 2.29 | t10 300 t50 400 t80 none jump none end 0.761 | seen95 350 unseen_then 0.396 | left 1.00/0.21/0.21/0.13 | trace 3 (3:3.7,4:3.1,2:2.2,1:2.1) | waves 3:0.57,4:0.41,25:0.00,9:0.00 | time 11s
+PRACTICE start 401 state s2@0 stopped 1000 v 1.74 distance_from_s0 0.037201 jolts 290,640
+ORIGIN start 401 weights s2@0 memory s2@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1000 plow 1.000 v 1.74 | t10 300 t50 500 t80 none jump none end 0.727 | seen95 350 unseen_then 0.331 | left 1.00/0.19/0.19/0.13 | trace 3 (3:3.6,4:3.1,2:2.3,1:2.1) | waves 4:0.51,3:0.46,26:0.01,8:0.00 | time 10s
+PRACTICE start 401 state s0+1000 stopped 2100 v 1.81 distance_from_s0 0.099638 jolts 160,450,820,1260,1710
+ORIGIN start 401 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2100 plow 1.000 v 1.81 | t10 300 t50 350 t80 450 jump 600 end 0.955 | seen95 350 unseen_then 0.603 | left 1.00/0.17/0.17/0.12 | trace 3 (3:3.4,4:3.3,2:1.9,1:1.8) | waves 4:0.78,3:0.22,8:0.00,5:0.00 | time 4s
+PRACTICE start 402 state s0 stopped 900 v 1.67 distance_from_s0 0.000000 jolts 230,540
+ORIGIN start 402 weights s0 memory s0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 900 plow 1.000 v 1.67 | t10 300 t50 400 t80 650 jump 1100 end 0.953 | seen95 300 unseen_then 0.177 | left 1.00/0.20/0.19/0.13 | trace 4 (4:4.1,2:2.7,1:2.3,3:2.2) | waves 4:0.93,2:0.03,3:0.03,1:0.01 | time 7s
+PRACTICE start 402 state s1@0 stopped 1100 v 2.74 distance_from_s0 0.038326 jolts 220,470,790
+ORIGIN start 402 weights s1@0 memory s1@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1100 plow 1.000 v 2.74 | t10 350 t50 400 t80 600 jump 950 end 0.952 | seen95 350 unseen_then 0.347 | left 1.00/0.25/0.20/0.18 | trace 4 (4:4.2,2:2.8,1:2.3,3:2.1) | waves 4:0.93,2:0.03,3:0.02,1:0.01 | time 6s
+PRACTICE start 402 state s2@0 stopped 1100 v 2.95 distance_from_s0 0.039114 jolts 220,500,510,820
+ORIGIN start 402 weights s2@0 memory s2@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1100 plow 1.000 v 2.95 | t10 350 t50 400 t80 600 jump 950 end 0.954 | seen95 400 unseen_then 0.512 | left 1.00/0.26/0.21/0.18 | trace 4 (4:4.1,2:2.7,1:2.4,3:2.1) | waves 4:0.93,2:0.03,3:0.02,1:0.01 | time 6s
+PRACTICE start 402 state s0+1000 stopped 1900 v 6.86 distance_from_s0 0.095618 jolts 230,540,950,1430,1440,1860
+ORIGIN start 402 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1900 plow 0.949 v 6.86 | t10 550 t50 650 t80 700 jump 1000 end 0.960 | seen95 650 unseen_then 0.741 | left 0.99/0.88/0.47/0.37 | trace 4 (4:4.8,2:2.3,3:2.1,1:1.9) | waves 4:0.93,2:0.05,1:0.01,3:0.01 | time 7s
+PRACTICE start 403 state s0 stopped 700 v 1.66 distance_from_s0 0.000000 jolts 390
+ORIGIN start 403 weights s0 memory s0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 700 plow 1.000 v 1.66 | t10 300 t50 350 t80 500 jump 600 end 0.972 | seen95 300 unseen_then 0.213 | left 1.00/0.19/0.17/0.18 | trace 4 (4:3.5,5:2.4,2:2.3,3:2.3) | waves 4:0.88,5:0.11,3:0.00,15:0.00 | time 3s
+PRACTICE start 403 state s1@0 stopped 700 v 1.69 distance_from_s0 0.031799 jolts 290
+ORIGIN start 403 weights s1@0 memory s1@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 700 plow 1.000 v 1.69 | t10 300 t50 350 t80 450 jump 600 end 0.975 | seen95 300 unseen_then 0.263 | left 1.00/0.17/0.17/0.18 | trace 4 (4:3.6,5:2.5,2:2.2,3:2.2) | waves 4:0.87,5:0.13,3:0.00,12:0.00 | time 4s
+PRACTICE start 403 state s2@0 stopped 900 v 5.25 distance_from_s0 0.038322 jolts 170,470,800
+ORIGIN start 403 weights s2@0 memory s2@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 900 plow 1.000 v 5.25 | t10 450 t50 550 t80 650 jump 1000 end 0.957 | seen95 500 unseen_then 0.432 | left 1.00/0.60/0.30/0.27 | trace 4 (4:3.7,5:2.6,3:2.3,2:2.1) | waves 4:0.90,5:0.07,1:0.02,3:0.00 | time 7s
+PRACTICE start 403 state s0+1000 stopped 1700 v 6.06 distance_from_s0 0.098876 jolts 390,720,1130,1580
+ORIGIN start 403 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1700 plow 1.000 v 6.06 | t10 500 t50 550 t80 550 jump 600 end 0.994 | seen95 550 unseen_then 0.931 | left 1.00/0.70/0.30/0.26 | trace 4 (4:3.8,5:2.9,3:2.1,2:2.0) | waves 4:0.87,5:0.13,8:0.00,1:0.00 | time 3s
+PRACTICE start 404 state s0 stopped 1700 v 2.68 distance_from_s0 0.000000 jolts 220,570,960,1360
+ORIGIN start 404 weights s0 memory s0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1700 plow 1.000 v 2.68 | t10 350 t50 400 t80 500 jump 700 end 0.955 | seen95 400 unseen_then 0.555 | left 1.00/0.25/0.20/0.19 | trace 3 (3:3.2,4:2.9,2:2.6,5:2.3) | waves 4:0.92,3:0.04,2:0.03,8:0.00 | time 4s
+PRACTICE start 404 state s1@0 stopped 1800 v 1.63 distance_from_s0 0.042070 jolts 200,540,970,1390
+ORIGIN start 404 weights s1@0 memory s1@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1800 plow 1.000 v 1.63 | t10 300 t50 400 t80 550 jump 800 end 0.955 | seen95 350 unseen_then 0.481 | left 1.00/0.18/0.18/0.12 | trace 3 (3:3.1,4:3.0,2:2.6,5:2.2) | waves 4:0.93,3:0.03,2:0.03,1:0.01 | time 5s
+PRACTICE start 404 state s2@0 stopped 1800 v 6.24 distance_from_s0 0.039761 jolts 200,540,550,880,1270,1680
+ORIGIN start 404 weights s2@0 memory s2@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1800 plow 1.000 v 6.24 | t10 550 t50 600 t80 650 jump 750 end 0.962 | seen95 600 unseen_then 0.712 | left 1.00/0.83/0.42/0.33 | trace 3 (3:3.0,4:2.9,2:2.5,5:2.3) | waves 4:0.87,2:0.07,3:0.06,8:0.00 | time 4s
+PRACTICE start 404 state s0+1000 stopped 2700 v 1.98 distance_from_s0 0.094743 jolts 220,570,960,1360,1800,2280
+ORIGIN start 404 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 2700 plow 1.000 v 1.98 | t10 350 t50 400 t80 500 jump 750 end 0.960 | seen95 350 unseen_then 0.402 | left 1.00/0.18/0.17/0.13 | trace 4 (4:3.0,3:2.9,5:2.6,2:2.2) | waves 4:0.93,2:0.04,3:0.03,1:0.00 | time 5s
+PRACTICE start 405 state s0 stopped 800 v 1.93 distance_from_s0 0.000000 jolts 220,510
+ORIGIN start 405 weights s0 memory s0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 800 plow 1.000 v 1.93 | t10 350 t50 450 t80 650 jump 900 end 0.954 | seen95 350 unseen_then 0.288 | left 1.00/0.22/0.18/0.14 | trace 5 (5:3.5,3:2.6,4:2.5,2:2.4) | waves 5:0.87,4:0.08,3:0.04,2:0.00 | time 6s
+PRACTICE start 405 state s1@0 stopped 1000 v 2.53 distance_from_s0 0.036034 jolts 380,710
+ORIGIN start 405 weights s1@0 memory s1@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1000 plow 1.000 v 2.53 | t10 350 t50 400 t80 550 jump 750 end 0.959 | seen95 350 unseen_then 0.309 | left 1.00/0.24/0.21/0.20 | trace 5 (5:3.5,4:2.8,3:2.6,2:2.4) | waves 5:0.85,4:0.12,3:0.03,2:0.00 | time 5s
+PRACTICE start 405 state s2@0 stopped 700 v 1.39 distance_from_s0 0.032061 jolts 350
+ORIGIN start 405 weights s2@0 memory s2@0 transition keep edit - split 11 luck 0 cap 2000 | pupdates 700 plow 1.000 v 1.39 | t10 350 t50 500 t80 700 jump 950 end 0.956 | seen95 300 unseen_then 0.083 | left 1.00/0.19/0.17/0.15 | trace 5 (5:3.4,3:2.7,4:2.6,2:2.4) | waves 5:0.87,4:0.08,3:0.04,10:0.00 | time 5s
+PRACTICE start 405 state s0+1000 stopped 1800 v 3.51 distance_from_s0 0.098606 jolts 220,510,830,1190,1590
+ORIGIN start 405 weights s0+1000 memory s0+1000 transition keep edit - split 11 luck 0 cap 2000 | pupdates 1800 plow 1.000 v 3.51 | t10 350 t50 450 t80 550 jump 700 end 0.951 | seen95 400 unseen_then 0.461 | left 1.00/0.33/0.22/0.22 | trace 5 (5:4.3,4:2.7,3:2.4,2:2.1) | waves 5:0.87,4:0.10,3:0.03,2:0.00 | time 5s

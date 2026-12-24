@@ -73,3 +73,8 @@
 3. **Handed-over structure.** Compare practice with equal exposure on shuffled answers, a related but wrong task, and a size-matched random or un-jumped donor.
 
 Any forecast must also beat held-out loss so far and memorisation time, on new starts and new sets.
+
+## Added 24 December 2026, evening (search excerpts only, S)
+- **Loss spikes of Adam-type optimisers** late in training, tied to the jump ("slingshot"): https://arxiv.org/abs/2206.04817. Closest to our jolts. A 2026 preprint blames low precision and reports none in double precision: https://arxiv.org/abs/2605.06152. In our world they stay.
+- **Settings decide whether there is a wait at all:** phase diagrams with a region of "comprehension", seen and unseen questions learned together, set by step size, batch and starting size: https://arxiv.org/abs/2205.10343. So our finding that a larger step size removes the wait is **known in kind**.
+- Not found: exchanging the optimiser's memory between twins (one search and the reviewer's recall; this does not show that it is new).

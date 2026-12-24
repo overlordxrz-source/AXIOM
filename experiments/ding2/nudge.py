@@ -12,6 +12,8 @@ RUN = weights,memory,transition,edit,set:order      for example  s1,s1,keep,-,11
   edit        - | remT: the strongest wave of the read-out table is taken out of the x- and read-out table | swT-13: its content is exchanged with wave 13 | sw13-20: two weak waves are exchanged (sham)
 Each practice is done once per call and kept in memory. One line per run; unseen questions are looked at every EVERY updates."""
 import sys,time,copy,math,torch,torch.nn as nn
+import os
+DB=bool(os.environ.get('DOUBLE'))   # double precision, from the same single-precision starting numbers
 S=int(sys.argv[1]); RUNS=sys.argv[2].split(); OUT=sys.argv[3]; CAP=int(sys.argv[4]) if len(sys.argv)>4 else 8000; EV=int(sys.argv[5]) if len(sys.argv)>5 else 50
 torch.set_num_threads(1); P,D,W=59,64,256; ce=nn.CrossEntropyLoss(); NAMES=['x.weight','k.weight','a.weight','a.bias','b.weight','b.bias','out.weight']
 g=torch.Generator().manual_seed(S); cyc=torch.randperm(P,generator=g); inv=lambda c:torch.empty(P,dtype=torch.long).scatter_(0,c,torch.arange(P)); pos=inv(cyc)
@@ -24,18 +26,19 @@ class Net(nn.Module):
         return o
 adam=lambda ps,wd:torch.optim.AdamW(ps,lr=1e-3,weight_decay=wd,betas=(.9,.98)); x1=torch.arange(P); k0=torch.zeros(P,dtype=torch.long); KEPT={}
 FR=torch.arange(1,30).float()*2*math.pi/P; t_=torch.arange(P).float(); BX=torch.stack([torch.cos(FR[:,None]*t_),torch.sin(FR[:,None]*t_)],1); BX=BX/BX.norm(dim=-1,keepdim=True)
-power=lambda M:(BX@M[cyc]).pow(2).sum((1,2))
+power=lambda M:(BX@M[cyc].float()).pow(2).sum((1,2))
 LIVE={}
 def nudge(net,tw):
     r=torch.Generator().manual_seed(31337+tw)
     with torch.no_grad():
-        for p in net.parameters(): p.add_(1e-6*p.std()*torch.randn(p.shape,generator=r))
+        for p in net.parameters(): p.add_(1e-6*p.std()*torch.randn(p.shape,generator=r).to(p.dtype))
 def practise(name):
     """practised state: weights, memory of the optimiser per table, number of updates, targets of practice, share right in the worst loop, size of the remembered gradients"""
     if name in KEPT: return KEPT[name]
     base,more=(name.split('+')+['0'])[:2]; more=int(more); kind,tw=base[0],int(base[1:].split('L')[0].split('@')[0]); AT=base.split('@')[1] if '@' in base else '0'; NL=int(base.split('L')[1]) if 'L' in base else 8
     if base not in LIVE or LIVE[base]['extra']>more:
         torch.manual_seed(S); net=Net()
+        if DB: net=net.double()
         if tw and AT=='0': nudge(net,tw)
         sig=[4,7,1,8,3,6,2,5] if kind=='c' else list(range(1,NL+1)); mu=7 if kind=='p' else 1; c=torch.randperm(P,generator=torch.Generator().manual_seed(500000+S)) if kind=='o' else cyc; q=inv(c)
         LIVE[base]=dict(net=net,opt=adam(net.parameters(),.1),y=[c[(q+j*mu)%P] for j in sig],n=0,extra=None)
@@ -74,7 +77,7 @@ def direct(run):
     wn,mn,tr,ed,dr=run.split(','); trn=tr; b2=.98; sp,lu=map(int,dr.split(':'))
     WQ=tr[0]=='q'; tr='v'+tr[1:] if WQ else tr; SH=float('.'+tr[1:]) if tr[0]=='k' and tr[1:].isdigit() else 1.
     if tr[0]=='v' and 'b' in tr: tr,z=tr.split('b'); b2=float('.'+z)
-    A=practise(wn); sd={n:v.clone() for n,v in A['net'].items()}; top=edit(sd,ed); m=Net(); m.load_state_dict(sd)
+    A=practise(wn); sd={n:v.clone() for n,v in A['net'].items()}; top=edit(sd,ed); m=Net().to(next(iter(sd.values())).dtype); m.load_state_dict(sd)
     if SH<1:
         with torch.no_grad():
             for n_,p_ in m.named_parameters():

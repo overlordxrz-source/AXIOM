@@ -1,0 +1,21 @@
+Written before any own run on 601+ (24 Dec 2026, reviewer).
+P1 best unpractised dial (grid wd 2,4,8,16 x lr 1,2,3e-3) beats d4 by 1.3x or more on 601-610: .75
+P2 on fresh starts, both sides with own best dial, charged .191: practice NOT cheaper with 95% interval above 1: .75
+P3 uncharged practice still faster with own best dials: .75
+P4 unpractised wd 1 on fresh starts: geometric mean above 1,800: .8
+P5 q6 (hold, decay off 500 updates) removes the rescue in at least 70% of slow-under-keep, fast-under-v6 runs: .65
+P6 jumps of v follow loss jolts within a few updates: .9
+P7 shrinking once by the factor really reached during the hold (fresh optimiser) rescues at most half: .55
+Selection rule for 601-610: per side, dial with the smallest geometric mean time (cap 2000 counted as 2000), provided it reaches 95% in at least 9 of 10; ties: smaller lr. If best is at the edge of the grid, extend one step. Then frozen for 611-630.
+Question set 31 (new) for all 601+ runs. Practice per start: twin s1, as in Q5.
+Grid changed after start 601 (wd 16 dead on both sides, best at the edge of step size): wd 1,2,4 x lr 3,6,10e-3 plus d2 d4 d8 d4r2, looks every 25, both sides; practised side also with practice itself at 3 times the step size.
+Best at the edge again (lr 10e-3, wd 2). Extension on 601-610: d3 d6 (step size unchanged), d2r10 d4r10 d1r20 d2r20 d1r30, looks every 10; practice at step size x1, x3 and x10, its stop looked at every 20.
+FROZEN before any run on 611-630 (selection: smallest charged geometric mean on 601-610):
+ decay only, step size 1e-3: unpractised wd 6 (555), practised wd 4 (602 charged)
+ decay and step size, practice as registered: unpractised wd 2 lr .02 (76), practised wd 2 lr .01 (324 charged)
+ everything free, practice's step size too: practised wd 1 lr .02 after practice at lr .01 (163 charged)
+ plus the registered pair d4/d4, and n0,0,keep and s1,s1,keep to cap 8000 (what the 3.4 was made of). Set 31, looks every 10.
+ Expectation: d6 against practised d4 charged: factor practice .85 to 1.05; tuned step size: practice loses by 2 or more (.9).
+ Secondary: unpractised wd 6 on 501-540, set 21, looks every 50, against the committed practised d4 runs.
+Prediction P3 (uncharged practice still faster with own best dials) MISSED on 601-610.
+Extra chance for practice: own memory kept, decay 2,4,6 at step size 1e-3, on 601-610; the best one, if below 602 charged, goes to 611-630.

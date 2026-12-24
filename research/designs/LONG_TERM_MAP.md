@@ -45,3 +45,4 @@ If two directions turn out to lower the *same* part of the bill by the same mean
 - **Candidate for what is shared between fields (conjecture):** not the best structure but the map of borders between best structures as prices change.
 - **Before the Ding, corrected:** in the small circle world what looked like a property of a network was partly the moment at which its practice was cut off. Any forecast from inside must beat that ordinary cause (optimiser memory, size of the weights) first.
 - **Recursive improvement:** its first concrete trial was withdrawn (STRAT1, part B). A separate test now has a rival: peeling, and a plain look-up.
+- **Outcome of ORIGIN1:** the ordinary cause was enough, and tuned settings remove most of the wait. A world without a wait cannot test "understanding before success".
