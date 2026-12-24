@@ -1,0 +1,13 @@
+N 200 targets 4 append 1 seed 1 | all pairs 196587
+  size 16, strategy no. 693524, bill so far 253.2M, costs 13662 (0.069 of all pairs): for function x: T1[x]<-x; for values a,b: T2[PROBLEM(a,b),b]<-a; for function x: propose (T1[T2[t,x]],x)
+  size 16, strategy no. 741592, bill so far 289.9M, costs 11474 (0.058 of all pairs): for values a,b: T1[b,PROBLEM(b,a)]<-a; for function x: T2[x]<-x; for function x: propose (x,T2[T1[x,t]])
+size 16: 756613 strategies
+  new worlds, kind 0, formula 3 words: solved before the first miss 16 of 16, cost 0.090 of all pairs
+  new worlds, kind 0, formula 5 words: solved before the first miss 16 of 16, cost 0.037 of all pairs
+  new worlds, kind 0, formula 7 words: solved before the first miss 16 of 16, cost 0.031 of all pairs
+  new worlds, kind 1, formula 3 words: solved before the first miss 16 of 16, cost 0.085 of all pairs
+  new worlds, kind 1, formula 5 words: solved before the first miss 16 of 16, cost 0.042 of all pairs
+  new worlds, kind 1, formula 7 words: solved before the first miss 16 of 16, cost 0.031 of all pairs
+  new worlds, kind 2, formula 3 words: solved before the first miss 16 of 16, cost 0.063 of all pairs
+  new worlds, kind 2, formula 5 words: solved before the first miss 16 of 16, cost 0.031 of all pairs
+  new worlds, kind 2, formula 7 words: solved before the first miss 16 of 16, cost 0.033 of all pairs
