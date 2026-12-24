@@ -27,7 +27,7 @@ Among all 983,396 strategies up to size 16, on one practice problem, **exactly 8
 |quantity|related to|parts company when|
 |---|---|---|
 |least information|a lower bound on questions asked|work is charged: same bits, N² or N|
-|least structure|depends on the *set of questions* to be answered and on the memory limit|a new question arrives; tree world: full table 51 bits, best code found 40, proven floor 13, truth undecided|
+|least structure|depends on the *set of questions* to be answered and on the memory limit|a new question arrives; tree world at 1,000 probes and full success ([review](../reviews/REVIEW_ASTRA_TREE_WORLD.md)): full table 51 bits, 47 proved enough, a 40-bit code found but its worst case only searched, proven floor 14, truth undecided; with more probes fewer bits suffice, so it is a curve, not one structure|
 |least work and least waiting time|equal for one processor|many processors: all pairs wins time, loses work|
 |size of the description|cost of finding it by blind listing, at most about 2^size times the cost of a test|experience changes the order in which things are tried|
 |cost of finding|must be shared over later uses|few uses: the first find cost about 1.3 billion calculations and saves about 23,000 per question at N = 200, so about 58,000 questions to earn it back; with larger N far fewer, because the saving grows with N² and the finding does not|
