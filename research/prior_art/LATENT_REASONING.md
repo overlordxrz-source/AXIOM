@@ -107,3 +107,9 @@ A fixed network does the same arithmetic on every input of one length. Its run t
 
 ## Not done
 Most papers were read as abstracts. Theorem conditions were not checked in full texts. The disproof itself was not checked. Program synthesis and library learning are in [X8](X8_LIBRARY_LEARNING.md) and [X9](X9_HIGHER_ORDER_LIBRARIES.md). This file has not been independently reviewed.
+
+## Added 24 December: copying a network to see when the jump is decided (three searches, listings and their summaries only)
+- **The method is known.** Copies of one checkpoint continued with different random draws have been used to study how stable training is. Neighbours: [two-phase learning dynamics](https://arxiv.org/html/2505.13900v1) (tiny changes matter early, less later), [latent state models of training](https://arxiv.org/abs/2308.09543) (seeds take different paths, with detours).
+- **Forecasting the jump is known:** [from the loss curve](https://arxiv.org/abs/2306.13253), [from dropout variance, embeddings and sparsity](https://arxiv.org/abs/2507.11645); starting scale and weight decay set the delay.
+- **Not found:** copies used to measure at which update the *time of the jump* is settled, and that compared with what is visible by then. Not found in one search is not "new".
+- **Self-use of a found strategy** (STRAT): nearest are [STOP](https://arxiv.org/abs/2310.02304) (a language model's improver applied to itself) and DreamCoder's loop. No case found in which a *found* two-ended search was run on the search for strategies. One search.

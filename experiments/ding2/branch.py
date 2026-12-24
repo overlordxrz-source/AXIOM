@@ -1,0 +1,42 @@
+"""BRANCH: when is the moment of the jump decided? Copies of one network continue from update U with different random draws. If copies of one trunk jump at the same time and different trunks do not, the moment is settled at U.
+python3 branch.py TRUNK U BRANCHES [CAP] [P1]   prints one line per branch with the visible state at U and the update of the jump (95% on unseen k>8), counted from the start.
+Task as in pilot2.py (arm step). Random draws = which half of the training answers each update sees."""
+import sys,time,copy,torch,torch.nn as nn
+trunk,U,B=map(int,sys.argv[1:4]); CAP=int(sys.argv[4]) if len(sys.argv)>4 else 8000; practice=int(sys.argv[5]) if len(sys.argv)>5 else 1
+torch.set_num_threads(1); g=torch.Generator().manual_seed(trunk); torch.manual_seed(trunk)
+P=59; D=64; W=256; ce=nn.CrossEntropyLoss()
+cyc=torch.randperm(P,generator=g); pos=torch.empty(P,dtype=torch.long); pos[cyc]=torch.arange(P)
+def ans(x,k): return cyc[(pos[x]+k)%P]
+class Net(nn.Module):
+    def __init__(s):
+        super().__init__(); s.x=nn.Embedding(P,D); s.k=nn.Embedding(P,D); s.a=nn.Linear(2*D,W); s.b=nn.Linear(W,D); s.out=nn.Linear(D,P,bias=False)
+    def forward(s,x,k,loops):
+        h=s.x(x); q=s.k(k); o=[]
+        for _ in range(loops): h=h+s.b(torch.relu(s.a(torch.cat([h,q],-1)))); o.append(s.out(h))
+        return o
+net=Net(); opt=torch.optim.AdamW(net.parameters(),lr=1e-3,weight_decay=.1,betas=(.9,.98))
+X,K=torch.meshgrid(torch.arange(P),torch.arange(1,P),indexing='ij'); X=X.flatten(); K=K.flatten(); lo=K<=8
+hi=torch.where(~lo)[0]; hi=hi[torch.randperm(len(hi),generator=g)]; tr,te=hi[:1200],hi[1200:]
+x1=torch.arange(P); k0=torch.zeros(P,dtype=torch.long)
+if practice:
+    for i in range(5000):
+        o=net(x1,k0,8); y=[ans(x1,torch.full_like(x1,j+1)) for j in range(8)]
+        if i%100==0 and min((o[j].argmax(-1)==y[j]).float().mean().item() for j in range(8))>=.99: break
+        opt.zero_grad(); (sum(ce(o[j],y[j]) for j in range(8))/8).backward(); opt.step()
+xa=torch.cat([X[lo],X[tr]]); ka=torch.cat([K[lo],K[tr]]); ya=ans(xa,ka); xt,kt=X[te],K[te]; yt=ans(xt,kt); n=len(xa)
+for z in opt.param_groups: z['weight_decay']=1.
+def see(m):
+    with torch.no_grad():
+        o=m(xt,kt,2)[-1]; r=m(xa,ka,2)[-1]; c=o.gather(1,yt[:,None])[:,0]; mg=(c-o.scatter(1,yt[:,None],-1e9).max(1).values).mean().item()
+        return (o.argmax(-1)==yt).float().mean().item(),ce(o,yt).item(),mg,ce(r,ya).item(),sum(p.pow(2).sum().item() for p in m.parameters())**.5
+def go(m,op,a,b,gen,stop):
+    for i in range(a,b):
+        if stop and i%50==0 and see(m)[0]>=.95: return i
+        j=torch.randperm(n,generator=gen)[:n//2]; op.zero_grad(); ce(m(xa[j],ka[j],2)[-1],ya[j]).backward(); op.step()
+    return None
+gen=torch.Generator().manual_seed(10**6+trunk); early=go(net,opt,0,U,gen,True)
+if early is not None: print(f'TRUNK {trunk} U {U} already jumped at {early}'); sys.exit()
+v=see(net); s0=copy.deepcopy(net.state_dict()); o0=copy.deepcopy(opt.state_dict())
+for b in range(B):
+    t0=time.time(); m=Net(); m.load_state_dict(s0); op=torch.optim.AdamW(m.parameters(),lr=1e-3,betas=(.9,.98)); op.load_state_dict(copy.deepcopy(o0)); t=go(m,op,U,CAP,torch.Generator().manual_seed(1000*trunk+b),True)
+    print('TRUNK %d U %d branch %d unseen %.3f heldloss %.3f margin %.3f trainloss %.4f norm %.2f | jump %s time %.0fs'%(trunk,U,b,*v,t if t is not None else 'none',time.time()-t0),flush=True)
