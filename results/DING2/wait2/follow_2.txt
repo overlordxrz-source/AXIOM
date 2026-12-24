@@ -1,0 +1,5 @@
+a5 | width 256 | seed 2 | decay .1 | step .003 | loops 3 | updates 15000 | right for 2, 3, 4 symbols: 1.000 1.000 1.000
+a5 | width 768 | seed 2 | decay .1 | step .003 | loops 1 | updates 15000 | right for 2, 3, 4 symbols: 1.000 0.999 0.536
+a5 | width 256 | seed 2 | decay .1 | step .003 | loops 1 | updates 15000 | right for 2, 3, 4 symbols: 1.000 0.996 0.115
+a5 | width 256 | seed 2 | decay .1 | step .003 | loops 2 | updates 15000 | right for 2, 3, 4 symbols: 1.000 1.000 0.500
+a5 | width 256 | seed 2 | decay .1 | step .003 | loops 4 | updates 15000 | right for 2, 3, 4 symbols: 1.000 1.000 0.967
