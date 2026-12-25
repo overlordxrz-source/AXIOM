@@ -45,7 +45,7 @@ How the long-term directions fit together and stay separately testable: [map](re
 
 ## The two questions everything serves
 1. **Vagalinski Conjecture (H1-F):** do structurally different problems share discoverable invariants that determine optimal reasoning?
-2. **HRLR:** can a system gather connected knowledge across domains so that each further discovery gets cheaper?
+2. **HRLR:** can a system hold a space of topics and structures, beside the space it uses for words, in which things from different fields are linked by how they are built, and find answers through those links? *(Owner's correction, 25 December. Before: ~~can a system gather connected knowledge across domains so that each further discovery gets cheaper?~~ That is a possible consequence.)*
 
 **Where they stand: neither has been shown.** X10 to X14 all use *one* problem type (three hidden attributes and a ranking rule) seen through different surfaces. They bear on one ingredient: seeing the same thing through different representations.
 
