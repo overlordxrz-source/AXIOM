@@ -1,9 +1,20 @@
-# AXIOM handoff, live (25 December 2026, about 04:30 EET)
+# AXIOM handoff, live (25 December 2026, about 05:10 EET)
 
 ## WHO IS WORKING HERE (25 December 2026, from 04:20 EET)
 **The session "Project AXIOM research initiation" (first account) is the one writer here,** by the owner's word of 25 December, 04:17: "You are now the designated primary account", because the other account is out of usage ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). **The session "Install SpannerCG code graphs" (other account): if you wake up by yourself, please do not write, commit or start runs here. Read this and ask the owner.** Everything you had was committed (last commit fffb2ac, 04:12); your last subagent review (`REVIEW_BORDERS_LAWS.md`) left no file and is being repeated by a fresh reviewer. ~~24 December, 18:25: the other session is the one writer.~~
 
-## START HERE: 24 December 2026, evening
+## START HERE: 25 December 2026, morning
+**Governing message:** [primary account, wipe test, Astra's questions](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md). Limits unchanged (four subagents, two heavy programs on the whole machine, no download, no paid computing, nothing leaves the machine; the ZIP for Astra is local).
+|line|state|where|
+|---|---|---|
+|**Wipe test**|**untested.** Six fields counted, none reaches 20 different methods (last: LIFT 13/1/19, SymPy's equation methods 17). WIPE1, a narrower test, is written and **parked: do not run it without the owner's word**, its field failed the gate. Do not count a seventh field just to get one through|[WIPE, section 7](research/designs/WIPE.md), [LIFT](research/designs/LIFT.md), [STOCKS](research/designs/STOCKS.md), [WIPE1](research/designs/WIPE1.md)|
+|**A: routes and transfer**|pilot passed 4 of 4: the order of practice alone sets the first join, at equal form, start, exposure and accuracy. **ROUTE1 registered (4f6e828), running** as `experiments/ding2/run_route1.sh a 11 14` and `b 15 18` through `scratch/heavy.sh`; output `results/DING2/route1/`, networks `scratch/route1_net/`. Score **once** when both `.done` files exist: join the two parts, then `route_score.py NETS MOVES 3000 ab/dab=.003,ab/dbc=.003,ab/dac=.003,bc/dab=.003,bc/dbc=.003,bc/dac=.003`|[ROUTE](research/designs/ROUTE.md), [ROUTE1](research/preregistrations/ROUTE1.md)|
+|**B: cheap arrangements**|ARRANGE1 registered, run once, all rules met (18 of 22), blind companions 17|[reading](results/ARRANGE/READING.md)|
+|**C: same map of methods**|evaluated on paper: trivial with shared laws or a known translation, open otherwise; numbers of the map are far stronger evidence than its shape|[SAME_MAP](research/designs/SAME_MAP.md)|
+|Review of BORDERS, WIPE 4 and 6|done, twelve sentences corrected|[review](research/reviews/REVIEW_BORDERS_LAWS.md)|
+|ZIP for Astra|`python3 scripts/build_export_astra.py` writes `exports/` and `~/Downloads/AXIOM_FOR_ASTRA_2026-12-25.zip`; start page [ASTRA_START_HERE](research/exports/ASTRA_START_HERE.md)|rebuild after every change|
+
+## Earlier: 24 December 2026, evening (superseded above where they differ)
 **Governing messages:** [taking over and steering](research/directives/2026-12-24_TAKEOVER_AND_STEERING.md), then the [cross-account brief](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md); its limits stay (four subagents, two heavy jobs in all, no download, no paid computing, nothing leaves the machine). **Order of work:** [ROADMAP](ROADMAP.md), seven lines kept apart.
 - **CROSS1:** undecided, [reviewed](research/reviews/REVIEW_CROSS1.md), reading corrected.
 - **ORIGIN1:** registered, run, [reviewed](research/reviews/REVIEW_ORIGIN1.md), corrected ([reading](results/DING2/READING.md)). Twin differences follow the optimiser's memory. **With tuned step size and decay this world is learned in about 70 updates without practice; practice does not pay.** Do not build further speed claims on it.

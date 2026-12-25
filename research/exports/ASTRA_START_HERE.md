@@ -17,15 +17,15 @@
 |STRAT1|registered, reviewed|listing 983,396 small strategies finds search from both ends in 10 of 10 seeds; the language held the parts. "The find speeds up its own search" *withdrawn*|[reading](results/STRAT/READING.md), [review](research/reviews/REVIEW_STRAT1.md)|
 
 ## 2. The wipe test: where it stands
-*Question of the owner: can a system keep an improved ability to discover useful methods after everything it discovered is erased, all costs charged?* **Untested so far.** [Design](research/designs/WIPE.md), [review](research/reviews/REVIEW_WIPE.md).
+*Question of the owner: can a system keep an improved ability to discover useful methods after everything it discovered is erased, all costs charged?* **Untested so far.** [Design and table of counts](research/designs/WIPE.md) (section 7), [review](research/reviews/REVIEW_WIPE.md).
 - A measuring device that should name the source of a gain (leftovers, names, shape of the world, better search) failed twice on systems with known answer and is dropped.
-- Count 1: our strategy language shows only 3 different cheapest strategies in 50 settings, floor 20: stop. *A fresh review of this count is running.*
-- Count 2: laws of one operation (public data, teorth/equational_theories): 10 ways of refuting by the registered rule, so stop; 33 if hand-made proofs are not merged. Undecided in substance.
+- The test needs a field with at least 20 really different methods, counted before any learner is built. **Six fields counted, all below 20:** search strategies in our own language 3, small machines about 4, logic formulas 12, laws of one operation 10 (8 with mirror images), companions for loops 13 / 1 / 19 ([LIFT](research/designs/LIFT.md)), SymPy's methods for differential equations 17 ([gate K3](research/designs/STOCKS.md)). "Different" is defined a little differently in each.
+- A narrower design in the loop field, [WIPE1](research/designs/WIPE1.md), separates the five levels (solutions, operations, order of trying, mechanism, carry-over to other families). It is **parked unrun**, because the field failed the gate fixed for it. *An attack on this design would help most.*
 
 ## 3. Your three questions of 25 December
-- **A, routes and transfer:** open. Nothing here has tested transfer by *route*; in BLOCK1 and in the reviewer's pairs the form was not held fixed.
-- **B, finding a cheap arrangement:** so far only a [count on paper](research/designs/FIND_ARRANGEMENT.md): no gain in total work, 63 against 6 steps in a row for 64 symbols. Your objection, that steps in a row are a resource of their own, is accepted.
-- **C, same map of cheapest methods in different fields:** [count on paper](research/designs/BORDERS.md): with three winning methods two unrelated cost tables agree in shape in 28% of pairs, so agreement would mean nothing; about six are needed.
+- **A, routes and transfer:** @@A@@
+- **B, finding a cheap arrangement:** [ARRANGE1](results/ARRANGE/READING.md), registered, run once, @@BR@@: from lists of at most 8 items a small search finds for 18 of 22 textbook loops (Farzan and Nicolet 2017) which values two pieces must hand over and how to join them; right on lists of 4,096 items, 12 rounds of joining instead of 4,096 steps in a row. Total work rises 1.3 to 3 times. Blindly drawn extra values do nearly as well (17 of 22), and the frame "cut, read separately, combine" was supplied. A rediscovery, not a learner.
+- **C, same map of cheapest methods in different fields:** [evaluation](research/designs/SAME_MAP.md), @@CR@@. With the same laws and the same goal the maps agree for a trivial reason, and likewise under a cheap translation both ways. Only agreement without either would be a discovery. Shape alone proves little (28% by chance with three winning methods); if the *numbers* of the map are compared, three winners are enough (at most about 1% by chance). Not testable with what we have: no second problem with three winners.
 
 ## 4. Not shown anywhere here
 A system that chooses its own route, form or arrangement; carried-over ability to find *new kinds* of method; any evidence for or against the Vagalinski Conjecture; anything about large models; a single sensitive period (sensitivity is real, its cause is ordinary; "learning to steer oneself" is untested).
