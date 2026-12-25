@@ -1,0 +1,7 @@
+rows with the same decision, rule, tried sets and long tests: 26 of 26
+22 loops                         22 loops | registered  10458.9M | late   6664.6M | saved 36.3%
+26 with controls                 26 loops | registered  11657.7M | late   7699.8M | saved 34.0%
+  found, no companion needed     11 loops | registered   3331.4M | late     16.2M | saved 99.5%
+  found, companion needed         7 loops | registered   1316.2M | late   1316.2M | saved 0.0%
+  refused                         4 loops | registered   5811.3M | late   5332.2M | saved 8.2%
+  hamming alone                   1 loops | registered   1215.8M | late      1.1M | saved 99.9%
