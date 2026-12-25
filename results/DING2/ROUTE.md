@@ -14,7 +14,7 @@ At the end all 16 networks are 1.000 right, .98 to 1.00 of the final form is blo
 |registered tasks, other questions (reviewer)|7 of 8|.0078|1.9|
 
 ~~So with form, start, amount of practice and accuracy held equal, what a network practised first, visible in its first join, changes how fast it learns something new.~~
-**With the same start, amount of practice, accuracy and building block, the order of practice changes how fast a network learns these tasks.** *"Form held equal" said too much: the answer explains .32 of the final state's variance in arm bc and .57 in arm ab, and arm bc is easier to change in general (reviewer). The mirrored tasks use the same 16 networks, so they are no independent repetition; there the whole effect comes from bcd.*
+**With the same start, amount of practice, accuracy and building block, the order of practice changes how fast a network learns these tasks.** *"Form held equal" said too much: the answer explains .32 of the final state's variance in arm bc and .57 in arm ab, and arm bc is easier to change in general (reviewer). The mirrored tasks use the same 16 networks, so they are no independent repetition; there the whole effect comes from bcd. Read at every update instead of every tenth, the mirrored p is .0117, not .0078; so forecast #225 ("at most .01") came true only because of the coarse reading.*
 *Two notes on the rule and the run:* the registration allowed as few as 6 usable pairs, but then the smallest possible p is 1/64 and the rule could not have been met (Astra); all 8 were usable. The first half was once started and stopped by me within seconds, to free a computing slot; no network had been trained and nothing was seen.
 
 **The effect is lopsided** (looked at after the result).
