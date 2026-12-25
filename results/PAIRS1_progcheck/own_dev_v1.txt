@@ -1,0 +1,36 @@
+== old helper, same values, helper-free loops: 1 1 0
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 345969, loops 2017 (of them helper-free 0), with numbers beyond 127 bits 81
+exact part only. labels among loops that do not grow: nothing 276, one 505, pair 534, no pair 353; grows 349 (these would be: nothing 125, one 112, pair 71, none 41); growth undecided (pruned, below limit) 61
+== old helper, same values, helper-free loops: 1 1 1
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 358284, loops 2032 (of them helper-free 91), with numbers beyond 127 bits 85
+exact part only. labels among loops that do not grow: nothing 280, one 506, pair 537, no pair 353; grows 356 (these would be: nothing 129, one 114, pair 71, none 42); growth undecided (pruned, below limit) 61
+== old helper, same values, helper-free loops: 1 1 2
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 358284, loops 1941 (of them helper-free 0), with numbers beyond 127 bits 85
+exact part only. labels among loops that do not grow: nothing 238, one 479, pair 532, no pair 353; grows 339 (these would be: nothing 117, one 110, pair 71, none 41); growth undecided (pruned, below limit) 61
+== old helper, same values, helper-free loops: 1 0 0
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 345969, loops 1029 (of them helper-free 0), with numbers beyond 127 bits 8
+exact part only. labels among loops that do not grow: nothing 53, one 239, pair 329, no pair 288; grows 120 (these would be: nothing 7, one 40, pair 36, none 37); growth undecided (pruned, below limit) 33
+== old helper, same values, helper-free loops: 1 0 1
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 358284, loops 1034 (of them helper-free 39), with numbers beyond 127 bits 9
+exact part only. labels among loops that do not grow: nothing 53, one 240, pair 332, no pair 288; grows 121 (these would be: nothing 7, one 40, pair 36, none 38); growth undecided (pruned, below limit) 33
+== old helper, same values, helper-free loops: 0 1 0
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 345969, loops 1512 (of them helper-free 0), with numbers beyond 127 bits 74
+exact part only. labels among loops that do not grow: nothing 246, one 381, pair 304, no pair 258; grows 323 (these would be: nothing 159, one 108, pair 13, none 43); growth undecided (pruned, below limit) 54
+== old helper, same values, helper-free loops: 0 1 1
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 358284, loops 1512 (of them helper-free 91), with numbers beyond 127 bits 74
+exact part only. labels among loops that do not grow: nothing 246, one 381, pair 304, no pair 258; grows 323 (these would be: nothing 159, one 108, pair 13, none 43); growth undecided (pruned, below limit) 54
+../../scratch/heavy.sh own ./runall.sh  123.44s user 3.68s system 71% cpu 2:56.66 total

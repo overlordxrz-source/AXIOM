@@ -1,0 +1,15 @@
+column products, logarithms: ['2.6e-15', '1.8e-15', '3.6e-15', '2.7e-15', '2.7e-15', '1.8e-15']
+W = 8, columns of both tables with geometric mean 1
+  target (1.561386e+09, 3.572414e-12, 0.01774857)  (1.126442, 529077.6, 0.01774857)  (5.685658e-10, 529076.9, 3174.483)
+  donor  (447.181, 0.04400398, 1311740)  (916.3042, 516.4355, 2.905858e-13)  (2.44049e-06, 0.04400398, 2623480)
+  W  8 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 1.8e-06 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 8.674e+06 at prices 2957 : 1 : 1.008 (side of the range) | bound e^(2W) = 8.89e+06
+column products, logarithms: ['3.1e-15', '3.6e-15', '1.8e-15', '3.6e-15', '2.7e-15', '0.0e+00']
+W = 12, columns of both tables with geometric mean 1
+  target (1.226896e+12, 1.724735e-14, 0.004678482)  (0.3029387, 7614454, 0.004678482)  (2.690529e-12, 7614454, 45686.73)
+  donor  (438.9118, 0.04284614, 6.973415e+07)  (910.5446, 544.7241, 1.028203e-16)  (2.502197e-06, 0.04284614, 1.394683e+08)
+  W 12 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 6.7e-08 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 2.575e+10 at prices 1.608e+05 : 1 : 1.012 (side of the range) | bound e^(2W) = 2.65e+10
+column products, logarithms: ['3.6e-15', '0.0e+00', '1.8e-15', '3.6e-15', '3.6e-15', '7.1e-15']
+W = 16, columns of both tables with geometric mean 1
+  target (9.640603e+14, 8.326938e-17, 0.001233235)  (0.0814824, 1.095866e+08, 0.001233235)  (1.27301e-14, 1.095866e+08, 657519.4)
+  donor  (430.7952, 0.04171876, 3.707174e+09)  (904.9509, 574.5624, 3.638178e-20)  (2.565099e-06, 0.04171876, 7.414349e+09)
+  W 16 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 1.5e-09 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 7.646e+13 at prices 8.744e+06 : 1 : 1.016 (side of the range) | bound e^(2W) = 7.9e+13

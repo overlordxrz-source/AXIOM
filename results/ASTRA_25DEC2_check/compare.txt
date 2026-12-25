@@ -1,0 +1,4 @@
+pairs 400 | exact_loss.py against own method, different results: largest loss 0 , same map yes/no 0 , loss inside the hexagon 0
+ pairs by kind and same map: {('small whole numbers', True): 20, ('small whole numbers', False): 60, ('with a double row and a method that only ties', True): 40, ('with a double row and a method that only ties', False): 40, ('spread1', True): 20, ('spread1', False): 60, ('spread3', True): 20, ('spread3', False): 60, ('trade', True): 20, ('trade', False): 60}
+exact_loss.loss on Astra's first pair (costs of zero): ZeroDivisionError
+python3 results/ASTRA_25DEC2_check/maps.py compare 80  2.61s user 0.08s system 88% cpu 3.035 total

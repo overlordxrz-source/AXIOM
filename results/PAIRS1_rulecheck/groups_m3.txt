@@ -1,0 +1,12 @@
+loops that need a pair 329 | different sets of valid pairs 156 | largest group of loops with the same set 22
+dev | companions 33, pairs 528 | loops 1013: nothing extra 51, one companion 237, a pair 329, no listed pair 288, answer grows 108
+A  foreign loops, no pair works for two of them: at least 13 (at most 13.0) | asks 20: not met
+B  anchor number: 4 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.01810 | asks below .01: not met
+D  rescued by a pair 329 of 725 that nothing smaller solves (45.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 4 | tries until the first valid pair, drawn without putting back, mean over loops 94; with putting back 139; 1/chance 55 | valid pairs per loop, smallest 1, middle 7, largest 56
+beside: the companion that helps most loops takes part in a valid pair of 73% of them and is needed in every valid pair of 3% | loops with one companion needed in every valid pair: 29%
+share 1.0: anchor number (4, 4), fewest pairs (13, 13), fewest companions with a full pair (10, 10) (found, certified)
+share 0.9: anchor number (2, 2), fewest pairs (5, 5), fewest companions with a full pair (6, 6) (found, certified)
+largest foreign choice, exact (found, upper bound) (13, 13) | no common companion (4, 4)

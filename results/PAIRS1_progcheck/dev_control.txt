@@ -1,0 +1,40 @@
+family dev: lists 4094, pieces compared exactly 504 (3 to 8 items), long pieces 7500 | companions allowed 33 (largest value after 64 items 129), left out because they grow 117 (smallest 1e+09) | pairs 528
+companion v<-2v+x (packs the list)             wanted grows        got grows        ok
+companion v<-v+x                               wanted fine         got fine         ok
+answer v<-2v+x                                 wanted grows        got grows        ok
+answer v<-v+x                                  wanted fine         got fine         ok
+answer v<-v+h*h, h<-h+x                        wanted fine         got fine         ok
+answer v<-h+x, h<-h*x from 1                   wanted fine         got fine         ok
+sum                                            wanted nothing      got nothing      ok  singles 0 pairs 0
+largest item                                   wanted nothing      got nothing      ok  singles 0 pairs 0
+best sum of a beginning                        wanted nothing      got nothing      ok  singles 0 pairs 0
+is the last item equal to the first?           wanted one          got one          ok  singles 2 pairs 0
+is twice the sum equal to the length?          wanted pair         got pair         ok  singles 0 pairs 6 e.g. v=0; v<-add(v,x)  WITH  v=0; v<-add(v,1)
+second item from the end                       wanted nothing      got nothing      ok  singles 0 pairs 0
+largest = smallest?                            wanted one          got one          ok  singles 11 pairs 0
+largest + smallest = 1?                        wanted one          got one          ok  singles 11 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+companions complete by themselves: 11 of 33
+planted pairs 178: missed 0 | labels nothing 30 one 62 pair 86 not solvable 0
+short way against trying all pairs one by one: 25 loops, different 0
+all controls passed
+./pairs dev control  10.13s user 0.24s system 75% cpu 13.700 total

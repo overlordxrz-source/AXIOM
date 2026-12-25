@@ -1,0 +1,18 @@
+loops 22 | same decision 22 | same number of sets tried 22
+sum of the bills 10458.9 -> 6664.6 million | saved 36.2782%
+rounding of the printed bills (.05M each, worst case): saved between 36.261% and 36.295%
+found only with a companion 7 ['mts', 'is-sorted', 'atoi', 'balanced', '0*1*', 'count-1s', '0after1'] | bill 1316.2 -> 1316.2
+found without 11 bill 3331.4 -> 16.2 saved 99.5%
+missed 4 bill 5811.3 -> 5332.2 saved 8.2%
+without hamming, saved 27.9%
+
+pairs of 290: 41905 | loops 200 types 20 | helpers used 21
+two types share a pair: False | two types share a helper: True (all of them)
+chance of a random pair, each loop: 1/41905 = 0.002386% | smallest set of helpers touching a valid pair of every loop: 1 (helper 0)
+share rescued needs the number of unsolved loops u: 200/(200+u) at least 10% as long as u <= 1800
+
+2,000 random lists of loops: mean tries below 1/mean chance: with putting back 0 | without putting back 96 | without putting back, below (M+1)/(M*mean chance+1): 0
+mean chance .039, 290 companions: 1/p = 25.6 (with putting back, lower bound) | without putting back lower bound 23.6
+check M 6 k 1 7/2 7/2
+check M 6 k 2 7/3 7/3
+check M 7 k 3 2 2

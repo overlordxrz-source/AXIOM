@@ -1,0 +1,27 @@
+dev_count.txt | companions 33, pairs 528 | loops 1013: nothing extra 51, one companion 237, a pair 329, no listed pair 288, answer grows 108
+A  foreign loops, no pair works for two of them: at least 13 (at most 13.0) | asks 20: not met
+B  anchor number: 4 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.01810 | asks below .01: not met
+D  rescued by a pair 329 of 725 that nothing smaller solves (45.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 4 | tries until the first valid pair, drawn without putting back, mean over loops 94; with putting back 139; 1/chance 55 | valid pairs per loop, smallest 1, middle 7, largest 56
+beside: the companion that helps most loops takes part in a valid pair of 73% of them and is needed in every valid pair of 3% | loops with one companion needed in every valid pair: 29%
+anchors:
+   239 loops could use it,   10 cannot do without | v=1; v<-add(mul(v,x),x)
+   194 loops could use it,   44 cannot do without | v=0; v<-add(v,x)
+   140 loops could use it,    4 cannot do without | v=0; v<-add(v,1)
+    87 loops could use it,   34 cannot do without | v=none; v<-eq(eq(v,x),x)
+pairs that passed the exact test and fell on long lists: 2 | fewest repeated value sets among 7,500 long pieces for any accepted loop 3322
+examples of loops foreign to each other:
+  h=0; h<-x | v=0; v<-eq(add(v,h),x)   needs   v=0; v<-add(v,x)   with   v=1; v<-add(mul(v,x),x)   (1 valid pairs)
+  h=0; h<-add(h,1) | v=0; v<-mul(eq(v,x),h)   needs   v=0; v<-add(v,1)   with   v=1; v<-max(eq(v,x),x)   (1 valid pairs)
+  h=0; h<-x | v=0; v<-max(add(x,h),v)   needs   v=0; v<-x   with   v=none; v<-eq(eq(v,x),x)   (1 valid pairs)
+  h=1; h<-mul(h,x) | v=0; v<-eq(add(v,x),h)   needs   v=0; v<-add(v,x)   with   v=0; v<-add(eq(v,x),v)   (1 valid pairs)
+  h=0; h<-add(h,x) | v=0; v<-eq(mul(x,h),v)   needs   v=0; v<-add(v,x)   with   v=0; v<-max(eq(v,x),x)   (2 valid pairs)
+  h=0; h<-eq(h,0) | v=0; v<-mul(max(v,h),x)   needs   v=0; v<-add(v,1)   with   v=0; v<-add(mul(v,x),x)   (2 valid pairs)
+  h=0; h<-add(x,1) | v=1; v<-add(eq(v,x),h)   needs   v=0; v<-x   with   v=0; v<-add(add(v,x),1)   (3 valid pairs)
+  h=0; h<-x | v=0; v<-add(eq(v,h),1)   needs   v=0; v<-x   with   v=0; v<-add(eq(x,0),v)   (4 valid pairs)
+  h=none; h<-max(h,x) | v=0; v<-add(max(v,x),h)   needs   v=0; v<-add(v,1)   with   v=0; v<-add(max(v,x),1)   (5 valid pairs)
+  h=none; h<-eq(h,x) | v=none; v<-max(add(v,x),h)   needs   v=0; v<-add(v,x)   with   v=none; v<-max(add(v,x),0)   (5 valid pairs)
+  h=none; h<-eq(h,none) | v=0; v<-add(eq(v,h),x)   needs   v=0; v<-add(v,x)   with   v=1; v<-add(eq(v,0),x)   (6 valid pairs)
+  h=0; h<-add(h,x) | v=0; v<-add(v,h)   needs   v=0; v<-add(v,x)   with   v=0; v<-add(v,1)   (6 valid pairs)

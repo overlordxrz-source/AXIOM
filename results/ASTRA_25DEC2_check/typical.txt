@@ -1,0 +1,4 @@
+spread1  W  8 pairs with 231 equal winners 150 (of 5175 tried) | largest extra cost inside the range: median 1.9%, 95% of pairs below 5%, largest 19%
+spread3  W 16 pairs with 231 equal winners 150 (of 1375 tried) | largest extra cost inside the range: median 3.2%, 95% of pairs below 16%, largest 29%
+trade    W 12 pairs with 231 equal winners 150 (of 1016 tried) | largest extra cost inside the range: median 3.1%, 95% of pairs below 11%, largest 24%
+scratch/heavy.sh chk timeout 100 python3 results/ASTRA_25DEC2_check/typical.p  1.50s user 1.59s system 4% cpu 1:08.40 total

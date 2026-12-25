@@ -1,0 +1,22 @@
+table                                            built as  draft  without B | proposed loops      a  19 pairs  19 parts | tau
+T1 one pair serves 181 of 200 loops              poor      PASS   pass      | FAIL       200     20         1        11 | 20
+T2 one pair serves 4,981 of 5,000                poor      PASS   pass      | FAIL      5000     20         1        11 | 20
+T3 hub in 1,000 loops, 50 partners, 19 others    hub       PASS   pass      | PASS      1019     69       639       659 | 20
+T4 8 companions serve 280, 13 others             poor      PASS   pass      | FAIL       293     41       103         8 | 20
+T5 star, 20 partners x 10                        hub       FAIL   pass      | FAIL       200     20        10        20 | 1
+T6 star, 150 partners x 2                        hub       FAIL   pass      | PASS       300    150       262       264 | 1
+T7 all pairs of 15 companions x 2                few parts FAIL   pass      | FAIL       210    105       172         0 | 14
+T8 all pairs of 21 companions                    good      PASS   pass      | FAIL       210    210       191        39 | 20
+T9 10 triangles x 7                              good      PASS   pass      | FAIL       210     30        77        84 | 20
+T10 10 blocks, pairs shared crosswise            10 kinds  FAIL   fail      | FAIL       210     10         7        84 | 20
+T11 25 separate pairs x 10 (their control)       good      PASS   pass      | FAIL       250     25        60       160 | 25
+T12 20 foreign loops behind 190 decoys           a = 20    FAIL   fail      | FAIL       210     20         1        66 | 20
+T13 25 separate pairs x 20 and 250 easy loops    good      FAIL   fail      | PASS       500     25       120       320 | 25
+T14 the same without the easy loops              good      PASS   pass      | PASS       500     25       120       320 | 25
+T15 T14 among 5,000 unsolved loops               good      FAIL   fail      | PASS       500     25       120       320 | 25
+T16 10 pairs serve 1,000 loops, 10 others        poor      PASS   pass      | FAIL      1010     20         1       110 | 20
+T17 28 pairs out of 8 companions x 10            poor      FAIL   pass      | FAIL       280     28        90         0 | 7
+T18 25 versions of A with 25 versions of B x 20  poor      PASS   pass      | FAIL       500      1         0         0 | 1
+T19 one pair serves 5,000, 25 other pairs x 20   good      PASS   pass      | PASS      5500     26       140       340 | 26
+T20 one pair serves 5,000, 40 odd loops          poor      PASS   pass      | FAIL      5040     41        22        32 | 41
+perl -e 'alarm 60; exec @ARGV' python3 -B proposal.py  12.05s user 1.22s system 26% cpu 50.829 total

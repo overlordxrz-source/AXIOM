@@ -1,0 +1,178 @@
+
+### T1 one pair serves 181 loops, 19 further loops with a pair of their own
+T1 one pair serves 181 loops, 19 further loops with a pair of their own | companions 167, pairs 13861 | loops 1900: nothing extra 0, one companion 0, a pair 200, no listed pair 1700, answer grows 0
+A  foreign loops, no pair works for two of them: at least 20 (at most 20.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 200 of 1900 that nothing smaller solves (10.5%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 20 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 90% of them and is needed in every valid pair of 90% | loops with one companion needed in every valid pair: 100%
+   mine: s 20 | a 20 | tau 20 | E 20 | W 40 || for 90% of the loops: tau 1 | E 1 | W 2
+   mine: the most useful pair serves 90.5% of the loops, the most useful companion takes part in 90.5%
+
+### T2 one pair serves 4,981 loops, 19 further loops
+T2 one pair serves 4,981 loops, 19 further loops | companions 167, pairs 13861 | loops 7000: nothing extra 0, one companion 0, a pair 5000, no listed pair 2000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 20 (at most 20.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 5000 of 7000 that nothing smaller solves (71.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 20 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 100% of them and is needed in every valid pair of 100% | loops with one companion needed in every valid pair: 100%
+   mine: s 20 | a 20 | tau 20 | E 20 | W 40 || for 90% of the loops: tau 1 | E 1 | W 2
+   mine: the most useful pair serves 99.6% of the loops, the most useful companion takes part in 99.6%
+
+### T3 one hub in 1,000 loops with 50 partners, 19 further loops without it
+T3 one hub in 1,000 loops with 50 partners, 19 further loops without it | companions 167, pairs 13861 | loops 2019: nothing extra 0, one companion 0, a pair 1019, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 69 (at most 69.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 1019 of 2019 that nothing smaller solves (50.5%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 20 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 98% of them and is needed in every valid pair of 98% | loops with one companion needed in every valid pair: 100%
+   mine: s 20 | a 69 | tau 20 | E 69 | W 89 || for 90% of the loops: tau 1 | E 46 | W 47
+   mine: the most useful pair serves 2.0% of the loops, the most useful companion takes part in 98.1%
+
+### T4 8 companions serve 280 loops, 13 further loops
+T4 8 companions serve 280 loops, 13 further loops | companions 167, pairs 13861 | loops 1293: nothing extra 0, one companion 0, a pair 293, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 41 (at most 41.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 293 of 1293 that nothing smaller solves (22.7%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 17 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 24% of them and is needed in every valid pair of 24% | loops with one companion needed in every valid pair: 100%
+   mine: s 17 | a 41 | tau 20 | E 41 | W 34 || for 90% of the loops: tau 6 | E 27 | W 8
+   mine: the most useful pair serves 3.4% of the loops, the most useful companion takes part in 23.9%
+
+### T5 star: one hub, 20 partners, 10 loops each
+T5 star: one hub, 20 partners, 10 loops each | companions 167, pairs 13861 | loops 1200: nothing extra 0, one companion 0, a pair 200, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 20 (at most 20.0) | asks 20: met
+B  anchor number: 1 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 200 of 1200 that nothing smaller solves (16.7%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 1 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 100% of them and is needed in every valid pair of 100% | loops with one companion needed in every valid pair: 100%
+   mine: s 1 | a 20 | tau 1 | E 20 | W 21 || for 90% of the loops: tau 1 | E 18 | W 19
+   mine: the most useful pair serves 5.0% of the loops, the most useful companion takes part in 100.0%
+
+### T6 star: one hub, 150 partners, 2 loops each
+T6 star: one hub, 150 partners, 2 loops each | companions 167, pairs 13861 | loops 1300: nothing extra 0, one companion 0, a pair 300, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 150 (at most 150.0) | asks 20: met
+B  anchor number: 1 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 300 of 1300 that nothing smaller solves (23.1%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 1 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 100% of them and is needed in every valid pair of 100% | loops with one companion needed in every valid pair: 100%
+   mine: s 1 | a 150 | tau 1 | E 150 | W 151 || for 90% of the loops: tau 1 | E 135 | W 136
+   mine: the most useful pair serves 0.7% of the loops, the most useful companion takes part in 100.0%
+
+### T7 all 105 pairs of 15 companions, 2 loops each
+T7 all 105 pairs of 15 companions, 2 loops each | companions 167, pairs 13861 | loops 1210: nothing extra 0, one companion 0, a pair 210, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 105 (at most 105.0) | asks 20: met
+B  anchor number: 14 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 210 of 1210 that nothing smaller solves (17.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 7 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 13% of them and is needed in every valid pair of 13% | loops with one companion needed in every valid pair: 100%
+   mine: s 7 | a 105 | tau 14 | E 105 | W 15 || for 90% of the loops: tau 10 | E 95 | W 15
+   mine: the most useful pair serves 1.0% of the loops, the most useful companion takes part in 13.3%
+
+### T8 all 210 pairs of 21 companions, 1 loop each
+T8 all 210 pairs of 21 companions, 1 loop each | companions 167, pairs 13861 | loops 1210: nothing extra 0, one companion 0, a pair 210, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 210 (at most 210.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 210 of 1210 that nothing smaller solves (17.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 10 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 10% of them and is needed in every valid pair of 10% | loops with one companion needed in every valid pair: 100%
+   mine: s 10 | a 210 | tau 20 | E 210 | W 21 || for 90% of the loops: tau 14 | E 189 | W 20
+   mine: the most useful pair serves 0.5% of the loops, the most useful companion takes part in 9.5%
+
+### T9 10 triangles of companions, 7 loops per pair
+T9 10 triangles of companions, 7 loops per pair | companions 167, pairs 13861 | loops 1210: nothing extra 0, one companion 0, a pair 210, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 30 (at most 30.0) | asks 20: met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 210 of 1210 that nothing smaller solves (17.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 10 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 7% of them and is needed in every valid pair of 7% | loops with one companion needed in every valid pair: 100%
+   mine: s 10 | a 30 | tau 20 | E 30 | W 30 || for 90% of the loops: tau 17 | E 27 | W 27
+   mine: the most useful pair serves 3.3% of the loops, the most useful companion takes part in 6.7%
+
+### T10 10 blocks of 3 loops that share pairs crosswise
+T10 10 blocks of 3 loops that share pairs crosswise | companions 167, pairs 13861 | loops 1210: nothing extra 0, one companion 0, a pair 210, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 10 (at most 15.0) | asks 20: not met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00014 | asks below .01: met
+D  rescued by a pair 210 of 1210 that nothing smaller solves (17.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 10 | tries until the first valid pair, drawn without putting back, mean over loops 4621; with putting back 6930; 1/chance 6931 | valid pairs per loop, smallest 2, middle 2, largest 2
+beside: the companion that helps most loops takes part in a valid pair of 7% of them and is needed in every valid pair of 0% | loops with one companion needed in every valid pair: 0%
+   mine: s 10 | a 10 | tau 20 | E 20 | W 40 || for 90% of the loops: tau 17 | E 17 | W 34
+   mine: the most useful pair serves 6.7% of the loops, the most useful companion takes part in 6.7%
+
+### T11 own positive control: 25 separate pairs, 10 loops each
+T11 own positive control: 25 separate pairs, 10 loops each | companions 167, pairs 13861 | loops 1250: nothing extra 0, one companion 0, a pair 250, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 25 (at most 25.0) | asks 20: met
+B  anchor number: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 250 of 1250 that nothing smaller solves (20.0%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 25 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 4% of them and is needed in every valid pair of 4% | loops with one companion needed in every valid pair: 100%
+   mine: s 25 | a 25 | tau 25 | E 25 | W 50 || for 90% of the loops: tau 23 | E 23 | W 46
+   mine: the most useful pair serves 4.0% of the loops, the most useful companion takes part in 4.0%
+
+### T12 20 foreign loops hidden behind 190 decoys
+T12 20 foreign loops hidden behind 190 decoys | companions 167, pairs 13861 | loops 1210: nothing extra 0, one companion 0, a pair 210, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 10 (at most 20.0) | asks 20: not met
+B  anchor number: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00017 | asks below .01: met
+D  rescued by a pair 210 of 1210 that nothing smaller solves (17.4%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 15 | tries until the first valid pair, drawn without putting back, mean over loops 4369; with putting back 6490; 1/chance 5822 | valid pairs per loop, smallest 2, middle 2, largest 6
+beside: the companion that helps most loops takes part in a valid pair of 10% of them and is needed in every valid pair of 0% | loops with one companion needed in every valid pair: 0%
+   mine: s 20 | a 20 | tau 20 | E 20 | W 40 || for 90% of the loops: tau 14 | E 14 | W 28
+   mine: the most useful pair serves 9.5% of the loops, the most useful companion takes part in 9.5%
+
+### T13 25 separate pairs x 20 loops, and 250 easy loops (4% of all pairs fit)
+T13 25 separate pairs x 20 loops, and 250 easy loops (4% of all pairs fit) | companions 167, pairs 13861 | loops 1750: nothing extra 0, one companion 0, a pair 750, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 26 (at most 28.4) | asks 20: met
+B  anchor number: 26 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.01337 | asks below .01: not met
+D  rescued by a pair 750 of 1750 that nothing smaller solves (42.9%) | asks 10% and 200 loops: met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 26 | tries until the first valid pair, drawn without putting back, mean over loops 4629; with putting back 9249; 1/chance 75 | valid pairs per loop, smallest 1, middle 1, largest 554
+beside: the companion that helps most loops takes part in a valid pair of 33% of them and is needed in every valid pair of 0% | loops with one companion needed in every valid pair: 67%
+   mine: the most useful pair serves 11.7% of the loops, the most useful companion takes part in 33.3%
+
+### T14 the 25 separate pairs x 20 loops alone
+T14 the 25 separate pairs x 20 loops alone | companions 167, pairs 13861 | loops 1500: nothing extra 0, one companion 0, a pair 500, no listed pair 1000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 25 (at most 25.0) | asks 20: met
+B  anchor number: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 1500 that nothing smaller solves (33.3%) | asks 10% and 200 loops: met
+RULE PAIRS1: PASS   (without B, the draft of 05:56: pass)
+beside: loops that share no companion at all, at least 25 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 4% of them and is needed in every valid pair of 4% | loops with one companion needed in every valid pair: 100%
+   mine: the most useful pair serves 4.0% of the loops, the most useful companion takes part in 4.0%
+
+### T15 D: 25 separate pairs x 20 loops among 5,000 loops without a listed pair
+T15 D: 25 separate pairs x 20 loops among 5,000 loops without a listed pair | companions 167, pairs 13861 | loops 5500: nothing extra 0, one companion 0, a pair 500, no listed pair 5000, answer grows 0
+A  foreign loops, no pair works for two of them: at least 25 (at most 25.0) | asks 20: met
+B  anchor number: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 5500 that nothing smaller solves (9.1%) | asks 10% and 200 loops: not met
+RULE PAIRS1: FAIL   (without B, the draft of 05:56: fail)
+beside: loops that share no companion at all, at least 25 | tries until the first valid pair, drawn without putting back, mean over loops 6931; with putting back 13861; 1/chance 13861 | valid pairs per loop, smallest 1, middle 1, largest 1
+beside: the companion that helps most loops takes part in a valid pair of 4% of them and is needed in every valid pair of 4% | loops with one companion needed in every valid pair: 100%
+   mine: the most useful pair serves 4.0% of the loops, the most useful companion takes part in 4.0%
+python3 -B tables.py  11.93s user 0.70s system 87% cpu 14.483 total

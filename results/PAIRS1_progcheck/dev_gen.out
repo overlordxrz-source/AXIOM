@@ -1,0 +1,4 @@
+helper-free running values: different on all lists up to 11: 156; different values on lists 3..8: 91; helpers (<=1 word): 39
+companions: constants left out 20, grow 19, kept (different partitions of lists 3..8) 33, by value 69, bound with largest item differs for 0, undecided 0; pairs 528
+programs 345969, loops 2017 (of them helper-free 0), with numbers beyond 127 bits 81
+GENONLY=1 ./own auMq 0,1 3 8 8 3 1 1 0  11.85s user 0.26s system 86% cpu 14.074 total

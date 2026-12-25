@@ -1,0 +1,15 @@
+Astra's sets ('abdc', 'cdba') ('adbc', 'cbda') | same letters at the same places True | neighbours that differ (set 1 minus set 2) {'ab': 1, 'ad': -1, 'ba': 1, 'bc': -1, 'cb': -1, 'cd': 1, 'da': -1, 'dc': 1}
+  practised neighbours of abcd (ab bc cd): set 1 ['ab', 'cd'] set 2 ['bc'] | place of ab in set 1 [0] place of bc in set 2 [2]
+four letters, no cd in either set, 1 words a side: designs 0
+four letters, no cd in either set, 2 words a side: designs 0
+four letters, no cd in either set, 3 words a side: designs 4
+    ('adcb', 'cabd', 'dbac') ('adbc', 'cbad', 'dacb') {'ab': 1, 'ad': -1, 'bc': -1, 'bd': 1, 'ca': 1, 'cb': -1, 'da': -1, 'dc': 1} | neighbours that differ 8 | pair at the same place False
+    ('abdc', 'bdca', 'dacb') ('adcb', 'badc', 'dbca') {'ab': 1, 'ac': 1, 'ad': -2, 'ba': -1, 'bc': -1, 'bd': 2, 'da': 1, 'db': -1} | neighbours that differ 10 | pair at the same place False
+    ('acbd', 'bdca', 'dcab') ('adcb', 'bcad', 'dcba') {'ab': 1, 'ac': 1, 'ad': -2, 'ba': -1, 'bc': -1, 'bd': 2, 'ca': 1, 'cb': -1} | neighbours that differ 10 | pair at the same place False
+four letters, no cd in either set, 4 words a side: designs 36
+    ('adcb', 'badc', 'cabd', 'dbac') ('adbc', 'badc', 'cbad', 'dacb') {'ab': 1, 'ad': -1, 'bc': -1, 'bd': 1, 'ca': 1, 'cb': -1, 'da': -1, 'dc': 1} | neighbours that differ 8 | pair at the same place False
+    ('acbd', 'adcb', 'cabd', 'dbac') ('acbd', 'adbc', 'cbad', 'dacb') {'ab': 1, 'ad': -1, 'bc': -1, 'bd': 1, 'ca': 1, 'cb': -1, 'da': -1, 'dc': 1} | neighbours that differ 8 | pair at the same place False
+    ('adcb', 'bdac', 'cabd', 'dbac') ('adbc', 'bdac', 'cbad', 'dacb') {'ab': 1, 'ad': -1, 'bc': -1, 'bd': 1, 'ca': 1, 'cb': -1, 'da': -1, 'dc': 1} | neighbours that differ 8 | pair at the same place False
+three letters, the letter left out held fixed:
+   c left out ('abd', 'dab', 'bda') ('adb', 'dba', 'bad') same letters at the same places True | ab 2 0 bc 0 0 cd 0 0 | differ {'ab': 2, 'ad': -2, 'ba': -2, 'bd': 2, 'da': 2, 'db': -2}
+   a left out ('bcd', 'dbc', 'cdb') ('cbd', 'dcb', 'bdc') same letters at the same places True | ab 0 0 bc 2 0 cd 2 0 | differ {'bc': 2, 'bd': -2, 'cb': -2, 'cd': 2, 'db': 2, 'dc': -2}

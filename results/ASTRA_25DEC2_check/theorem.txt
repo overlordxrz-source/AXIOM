@@ -1,0 +1,11 @@
+all 3 x 3 tables with costs 0 to 2 | every method wins on an open region                  tables   2829, maps   1069 | same map but criterion says no: 0 | criterion says yes but another map: 0
+all 3 x 3 tables with costs 0 to 2 | every method wins at least on a stretch              tables   7437, maps   1789 | same map but criterion says no: 9 | criterion says yes but another map: 0
+all 3 x 3 tables with costs 0 to 2 | every method wins somewhere (single points allowed)  tables  13683, maps   2275 | same map but criterion says no: 9 | criterion says yes but another map: 148
+all 3 x 3 tables with costs 0 to 2 | no condition                                         tables  19683, maps   2497 | same map but criterion says no: 9 | criterion says yes but another map: 202
+40,000 random 4 x 3 tables, costs 0 to 3 | every method wins on an open region                  tables   1639, maps   1625 | same map but criterion says no: 0 | criterion says yes but another map: 0
+40,000 random 4 x 3 tables, costs 0 to 3 | every method wins at least on a stretch              tables   5313, maps   5143 | same map but criterion says no: 44 | criterion says yes but another map: 0
+40,000 random 4 x 3 tables, costs 0 to 3 | every method wins somewhere (single points allowed)  tables  13819, maps  11242 | same map but criterion says no: 88 | criterion says yes but another map: 778
+40,000 random 4 x 3 tables, costs 0 to 3 | no condition                                         tables  40000, maps  24120 | same map but criterion says no: 116 | criterion says yes but another map: 2554
+four regions in one point: {(1, 1, 1): [0, 1, 2, 3]} neighbours [(0, 2), (0, 3), (1, 2), (1, 3)]
+  second table [(20, 20, 20), (24, 18, 18), (23, 17, 20), (21, 21, 18)] same map True | opposite pair 0,1: difference (-2, 0, 2) against (-4, 2, 2) (not proportional, share only the point)
+timeout 100 python3 results/ASTRA_25DEC2_check/maps.py theorem  31.16s user 0.67s system 86% cpu 36.757 total

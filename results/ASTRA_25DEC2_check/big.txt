@@ -1,0 +1,48 @@
+near the bound, W = 8
+  target (2951.148, 3.354626e-08, 3.354626e-08)  (2.129068e-06, 1, 3.354626e-08)  (3.354626e-08, 0.9999988, 0.006000034)
+  donor  (0.0003409067, 3.354626e-08, 1)  (0.0006985409, 0.0003937026, 3.354626e-08)  (3.354626e-08, 3.354626e-08, 2)
+  W  8 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 1.8e-06 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 8.674e+06 at prices 2957 : 1 : 1.008 (side of the range) | bound e^(2W) = 8.89e+06
+near the bound, W = 12
+  target (161127.2, 6.144212e-10, 6.144212e-10)  (3.978469e-08, 1, 6.144212e-10)  (6.144212e-10, 1, 0.006000001)
+  donor  (6.294072e-06, 6.144212e-10, 1)  (1.305737e-05, 7.811439e-06, 6.144212e-10)  (6.144212e-10, 6.144212e-10, 2)
+  W 12 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 6.7e-08 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 2.575e+10 at prices 1.608e+05 : 1 : 1.012 (side of the range) | bound e^(2W) = 2.65e+10
+near the bound, W = 16
+  target (8797249, 1.125352e-11, 1.125352e-11)  (7.435437e-10, 1, 1.125352e-11)  (1.125352e-11, 1, 0.006)
+  donor  (1.162058e-07, 1.125352e-11, 1)  (2.44108e-07, 1.549866e-07, 1.125344e-11)  (1.125352e-11, 1.125352e-11, 2)
+  W 16 | 231 prices: another winner at 0, wins [1, 229, 1], smallest lead of a winner 1.5e-09 | largest extra cost: hexagon of exact_loss.py 0.000e+00 | whole range of the 231 prices 7.646e+13 at prices 8.745e+06 : 1 : 1.016 (side of the range) | bound e^(2W) = 7.9e+13
+strip, W = 8, middle prices of rows 0 to 0 (every second)
+  target (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (40.4473, 1.125352e-09, 1.125352e-09)
+  donor  (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (2.041986e-05, 0.3685661, 0.4501639)
+  W  8 | 231 prices: another winner at 0, wins [110, 120, 1], smallest lead of a winner 3.8e-07 | largest extra cost: hexagon of exact_loss.py 2.690e+03 | whole range of the 231 prices 1.173e+05 at prices 2660 : 1.121 : 1 (side of the range) | bound e^(2W) = 8.89e+06
+strip, W = 8, middle prices of rows 0 to 4 (every second)
+  target (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (0.2294399, 0.5402373, 0.1940873)
+  donor  (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (2.041986e-05, 0.36858, 0.4501432)
+  W  8 | 231 prices: another winner at 0, wins [110, 118, 3], smallest lead of a winner 8.3e-07 | largest extra cost: hexagon of exact_loss.py 1.516e+01 | whole range of the 231 prices 665 at prices 2660 : 1.121 : 1 (side of the range) | bound e^(2W) = 8.89e+06
+strip, W = 8, middle prices of rows 0 to 8 (every second)
+  target (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (0.02080724, 0.5401789, 0.1941744)
+  donor  (1.125352e-09, 1.125352e-09, 1)  (1.125352e-09, 0.8187308, 1.125352e-09)  (2.041986e-05, 0.3687331, 0.4499148)
+  W  8 | 231 prices: another winner at 0, wins [110, 116, 5], smallest lead of a winner 8.3e-07 | largest extra cost: hexagon of exact_loss.py 1.281e+00 | whole range of the 231 prices 60.21 at prices 2660 : 1.121 : 1 (side of the range) | bound e^(2W) = 8.89e+06
+strip, W = 12, middle prices of rows 0 to 0 (every second)
+  target (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (257.2376, 3.775135e-13, 3.775135e-13)
+  donor  (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (6.174131e-07, 0.3152607, 0.4255575)
+  W 12 | 231 prices: another winner at 0, wins [110, 120, 1], smallest lead of a winner 3.0e-09 | largest extra cost: hexagon of exact_loss.py 1.400e+05 | whole range of the 231 prices 3.943e+07 at prices 1.359e+05 : 1.197 : 1 (side of the range) | bound e^(2W) = 2.65e+10
+strip, W = 12, middle prices of rows 0 to 4 (every second)
+  target (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (0.5278162, 0.4585605, 0.1644861)
+  donor  (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (6.174131e-07, 0.3152609, 0.4255572)
+  W 12 | 231 prices: another winner at 0, wins [110, 118, 3], smallest lead of a winner 5.1e-09 | largest extra cost: hexagon of exact_loss.py 2.871e+02 | whole range of the 231 prices 8.09e+04 at prices 1.359e+05 : 1.197 : 1 (side of the range) | bound e^(2W) = 2.65e+10
+strip, W = 12, middle prices of rows 0 to 8 (every second)
+  target (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (0.0144217, 0.4585585, 0.1644897)
+  donor  (3.775135e-13, 3.775135e-13, 1)  (3.775135e-13, 0.7408182, 3.775135e-13)  (6.174131e-07, 0.3152669, 0.4255463)
+  W 12 | 231 prices: another winner at 0, wins [110, 116, 5], smallest lead of a winner 5.1e-09 | largest extra cost: hexagon of exact_loss.py 7.690e+00 | whole range of the 231 prices 2210 at prices 1.359e+05 : 1.197 : 1 (side of the range) | bound e^(2W) = 2.65e+10
+strip, W = 16, middle prices of rows 0 to 0 (every second)
+  target (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (1635.984, 1.266417e-16, 1.266417e-16)
+  donor  (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (1.656796e-08, 0.2690077, 0.4013123)
+  W 16 | 231 prices: another winner at 0, wins [110, 120, 1], smallest lead of a winner 1.9e-11 | largest extra cost: hexagon of exact_loss.py 7.274e+06 | whole range of the 231 prices 1.313e+10 at prices 6.913e+06 : 1.285 : 1 (side of the range) | bound e^(2W) = 7.9e+13
+strip, W = 16, middle prices of rows 0 to 4 (every second)
+  target (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (1.070337, 0.3872426, 0.1382231)
+  donor  (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (1.656796e-08, 0.2690077, 0.4013123)
+  W 16 | 231 prices: another winner at 0, wins [110, 118, 3], smallest lead of a winner 2.8e-11 | largest extra cost: hexagon of exact_loss.py 4.759e+03 | whole range of the 231 prices 8.587e+06 at prices 6.913e+06 : 1.285 : 1 (side of the range) | bound e^(2W) = 7.9e+13
+strip, W = 16, middle prices of rows 0 to 8 (every second)
+  target (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (0.008808594, 0.3872426, 0.1382233)
+  donor  (1.266417e-16, 1.266417e-16, 1)  (1.266417e-16, 0.67032, 1.266417e-16)  (1.656796e-08, 0.2690079, 0.4013118)
+  W 16 | 231 prices: another winner at 0, wins [110, 116, 5], smallest lead of a winner 2.8e-11 | largest extra cost: hexagon of exact_loss.py 3.895e+01 | whole range of the 231 prices 7.067e+04 at prices 6.913e+06 : 1.285 : 1 (side of the range) | bound e^(2W) = 7.9e+13

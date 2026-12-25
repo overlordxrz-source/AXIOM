@@ -1,0 +1,3 @@
+family dev: lists 4094, pieces compared exactly 504 (3 to 8 items), long pieces 7500 | companions allowed 33 (largest value after 64 items 129), left out because they grow 117 (smallest 1e+09) | pairs 528
+dev | tried 345852 | dropped because a value passes 10^6 on a list of up to 8 items: 610 | distinct answers on lists of 3 to 8 items: 1913, of them constant 9, equal to a loop without helper 68, left 1836 | the same counted up to renaming of the answers: 1002, of them renamings of a loop without helper 20
+classes whose members part on lists of 9 to 11 items: 0

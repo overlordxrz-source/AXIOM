@@ -1,0 +1,3 @@
+family dev: lists 4094, pieces compared exactly 504 (3 to 8 items), long pieces 7500 | companions allowed 33 (largest value after 64 items 129), left out because they grow 117 (smallest 1e+09) | pairs 528
+loops tried 345852, different (old list, the empty list counted) 2896, different on lists of at least 3 items 1013
+perl -e 'alarm 18; exec @ARGV'  dev gen  5.22s user 0.08s system 90% cpu 5.877 total

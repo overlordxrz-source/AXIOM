@@ -15,6 +15,11 @@
 |**Astra's v2 points**|checked twice, records corrected ([answer](research/assessments/2026-12-25_ASTRA_REVIEW_V2_ANSWER.md)); the part about the count is still empty|add the count to the answer, tell the owner, ready-to-paste text for Astra|
 |**Join or history?**|proposed, needs training and so the owner's yes|after the findings are with the owner|
 
+**Stopped at 07:26, 25 December, usage limit of this account. Unfinished pieces, in order:**
+1. *Checks of the counting rule.* The three checkers were stopped. [Rule check](research/reviews/CHECK_PAIRS1_RULE.md): unfinished draft, but it already says **do not register this wording**: a poor field can pass (one pair serves 4,981 of 5,000 loops), B does not do its job and should be reported, not bind; the number of parts could bind instead; the text must name renamed answers, dropped loops, order of labels, undecided bounds. [Program check](research/reviews/CHECK_PAIRS1_PROGRAM.md): no report yet, own program and development outputs in `results/PAIRS1_progcheck/`. [Astra check](research/reviews/CHECK_ASTRA_25DEC_V2.md): text complete as far as it can be seen, its author gave no final word. Rewrite rule and program (start from `scratch/pairs_new/`), let a fresh agent finish both checks, then register, commit, count once.
+2. *Blind exam of this memory.* Questions, key, marking notes and the takers' instructions lie in `~/.claude/projects/-Users-overlord-Projects-AXIOM/exam_key/`; the main session must not read them. One "before" taker has finished (`taker_k.json` there, not graded, 32 tool calls; the map was not in its context, but a memory line about HRLR was, which touches question 1 in both groups). Planned: two takers per group, so one "before" and two "after" are missing. Two copies of the project: commit a40c336 (before) and bac2155 (after), without the closed files. Start the "before" takers while `CLAUDE.md` of this folder is set aside, and put it back at once. Grade blind, without the "source" field. Takers must not see the key folder.
+3. *Astra's answer:* add the count when there is one.
+
 **Waiting for the owner:** the second F010 manuscript draft; any training; downloads (test of complementary failures); the stopped line "learning to discover".
 
 ## Tools

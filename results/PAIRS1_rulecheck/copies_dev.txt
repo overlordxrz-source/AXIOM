@@ -1,0 +1,15 @@
+family dev: lists 4094, pieces compared exactly 504 (3 to 8 items), long pieces 7500 | companions allowed 33 (largest value after 64 items 129), left out because they grow 117 (smallest 1e+09) | pairs 528
+pairs 528, different as information on lists of 3 to 11 items 436, largest group of equal pairs 9 | pairs in which one companion already decides the other 21
+near copies: each guesses the other's value right on at least 100% of all lists: 0 of the companion pairs, groups left 33 of 33
+near copies: each guesses the other's value right on at least 99% of all lists: 15 of the companion pairs, groups left 23 of 33
+near copies: each guesses the other's value right on at least 95% of all lists: 20 of the companion pairs, groups left 21 of 33
+near copies: each guesses the other's value right on at least 90% of all lists: 20 of the companion pairs, groups left 21 of 33
+near copies: each guesses the other's value right on at least 80% of all lists: 30 of the companion pairs, groups left 18 of 33
+  0.9980  v=0; v<-add(mul(v,x),x)   ~   v=1; v<-add(mul(v,x),x)
+  0.9978  v=1; v<-mul(v,x)   ~   v=0; v<-max(v,x)
+  0.9978  v=1; v<-mul(v,x)   ~   v=none; v<-max(eq(v,x),v)
+  0.9978  v=0; v<-add(mul(v,x),x)   ~   v=0; v<-add(mul(v,x),1)
+  0.9978  v=1; v<-add(mul(v,x),x)   ~   v=0; v<-add(mul(v,x),1)
+  0.9978  v=1; v<-add(eq(v,x),x)   ~   v=none; v<-add(eq(v,x),x)
+  0.9978  v=0; v<-add(eq(v,x),1)   ~   v=none; v<-add(eq(v,x),1)
+  0.9978  v=0; v<-add(eq(v,x),1)   ~   v=none; v<-eq(mul(v,x),0)
