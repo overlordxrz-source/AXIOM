@@ -1,0 +1,19 @@
+=== LAST
+a. full simulation, 120 kinds x 8 x 4 answers, spread 10:  {('same', 0): (0.0, 0.94), ('same', 0.05): (0.81, 0.01), ('same', 0.07): (0.99, 0.0), ('wider', 0): (0.0, 0.92), ('wider', 0.05): (0.82, 0.0), ('wider', 0.07): (0.99, 0.0)} (pass, stop)
+b. T5 first part without picking, spread 10, two arms disagree on 30%: 60 x 8: lead 6.5 pass 0.37, lead 13 pass 0.99, useless stopped 0.66 ; 120 x 8: lead 6.5 pass 0.78, lead 13 pass 1.00, useless stopped 0.90 ; 160 x 8: lead 6.5 pass 0.91, lead 13 pass 1.00, useless stopped 0.96
+c. T3 fields as given, starts vary 15, 8 fields in turn, 200 kinds x 8: 5 starts: pass at 10 0.63, stop when useless 0.27 ; 10 starts: pass at 10 0.89, stop when useless 0.43 ; 20 starts: pass at 10 0.99, stop when useless 0.60
+d. COST. Speeds ASSUMED, nothing run: writing 60 tokens/s (ceiling = memory speed 153 GB/s over 2.35 GB model file = 65), reading 1,500 tokens/s; an answer 300 (short) to 2,000 tokens (model that thinks aloud)
+    pilot 5 arms x 100 : 500 answers, 1 to 5 h
+    ceiling test 4 arms x 120 x 8 : 3,840 answers, 5 to 36 h
+    ceiling test 4 arms x 100 x 8 x 4 : 12,800 answers, 18 to 119 h
+    T1 9 arms x 960 x 1 : 8,640 answers, 12 to 80 h
+    T1 9 arms x 960 x 4 : 34,560 answers, 48 to 320 h
+    T5 first part, 8 answers x 960, no picking : 7,680 answers, 11 to 71 h
+    T5 picking when 1 in 10 needs both (320 picked) : 187,000 answers, 260 to 1731 h
+    T2 200 questions x 150 candidates = 30,000 readings of 600 tokens: 3 h
+    T2 600 questions x 150 candidates = 90,000 readings of 600 tokens: 10 h
+    T3 4 trained arms x 8 fields in turn x 5 starts = 160 trainings (+ 24 for tuning, 6 settings each): 31 to 184 h at 10 to 60 minutes each
+    T3 7 trained arms x 8 fields in turn x 5 starts = 280 trainings (+ 42 for tuning, 6 settings each): 54 to 322 h at 10 to 60 minutes each
+    T3 4 trained arms x 1 fields in turn x 5 starts = 20 trainings (+ 24 for tuning, 6 settings each): 7 to 44 h at 10 to 60 minutes each
+    T3 7 trained arms x 1 fields in turn x 5 starts = 35 trainings (+ 42 for tuning, 6 settings each): 13 to 77 h at 10 to 60 minutes each
+    T4 2 arms (address, method name only) x 5 starts = 10 trainings of the 3B solver at 4 to 8 h: 40 to 80 h

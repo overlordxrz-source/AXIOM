@@ -1,0 +1,26 @@
+T4. 600 problems, solver changes its answer by itself in some runs (noise .10 = one run in ten answered at random)
+ noise 0.00
+   reads nothing of any address (reads the text itself)    as printed: 1 follows no, 2 "nothing changes" yes                  | with numbers: follow 0, still 0, roles 0, emptied 0 -> idle
+   words only                                              as printed: 1 follows no, 2 "nothing changes" yes                  | with numbers: follow 0, still 0, roles 0, emptied 0 -> idle
+   spare                                                   as printed: 1 follows no, 2 "nothing changes" yes                  | with numbers: follow 0, still 0, roles 0, emptied 100 -> spare
+   method from build address, roles from words             as printed: 1 follows yes, 2 "nothing changes" yes                 | with numbers: follow 100, still 0, roles 0, emptied 100 -> method label travels
+   two labels: method and order of roles                   as printed: 1 follows yes, 2 "nothing changes" yes                 | with numbers: follow 100, still 0, roles 100, emptied 100 -> PASS method and roles
+   build address only blurs the method in 1 of 5           as printed: 1 follows in part, 2 "nothing changes" yes             | with numbers: follow 17, still 0, roles 0, emptied 19 -> method label travels
+ noise 0.10
+   reads nothing of any address (reads the text itself)    as printed: 1 follows no, 2 "nothing changes" no (18% change)      | with numbers: follow 0, still 1, roles -0, emptied -0 -> idle
+   words only                                              as printed: 1 follows no, 2 "nothing changes" no (17% change)      | with numbers: follow 1, still 2, roles -0, emptied -0 -> idle
+   spare                                                   as printed: 1 follows no, 2 "nothing changes" no (15% change)      | with numbers: follow -1, still -2, roles 0, emptied 89 -> spare
+   method from build address, roles from words             as printed: 1 follows in part, 2 "nothing changes" no (17% change) | with numbers: follow 90, still -1, roles 0, emptied 86 -> method label travels
+   two labels: method and order of roles                   as printed: 1 follows in part, 2 "nothing changes" no (18% change) | with numbers: follow 89, still -2, roles 89, emptied 92 -> PASS method and roles
+   build address only blurs the method in 1 of 5           as printed: 1 follows in part, 2 "nothing changes" no (16% change) | with numbers: follow 21, still -0, roles 1, emptied 18 -> method label travels
+The first and second solver give the same outcome "idle": a solver that reads no address at all cannot be told from an idle build address without a control address it must follow.
+
+A+ and the rule "fewest shared words": pool of 150 = 1 true, x random (matched in shared words), rest false (more shared words); first 10
+   49 random: rule finds 0.20, lot 0.07: an A+ that learned only this rule leads A0 and A by 13 points -> "the demands without pairs fail", though nothing shows that build can be learned here
+   99 random: rule finds 0.10, lot 0.07: an A+ that learned only this rule leads A0 and A by 3 points
+   140 random: rule finds 0.07, lot 0.07: an A+ that learned only this rule leads A0 and A by 0 points
+
+Condition 2. Quantities that enter the printed rules of T1, T3, T4, T5: solved, found, swap results. None is a wrong acceptance.
+   wrong acceptances 0%, everything else good: "supported in this small form" = True
+   wrong acceptances 50%, everything else good: "supported in this small form" = True
+   wrong acceptances 100%, everything else good: "supported in this small form" = True

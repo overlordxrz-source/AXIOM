@@ -1,0 +1,4 @@
+address holds nothing: follow 0, still -1 | exchange all roles (address of an obeying space is unchanged): -0 -> no verdict / idle | given and sought exchanged: 0 -> no verdict / idle | one relation turned round: 0 -> no verdict / idle
+address holds the method's name: follow 90, still 3 | exchange all roles (address of an obeying space is unchanged): 0 -> undecided | given and sought exchanged: 0 -> undecided | one relation turned round: 1 -> undecided
+address holds two labels: method and what is asked: follow 87, still -2 | exchange all roles (address of an obeying space is unchanged): 0 -> label | given and sought exchanged: 90 -> pass | one relation turned round: -0 -> label
+address holds method and the relations: follow 89, still -2 | exchange all roles (address of an obeying space is unchanged): -1 -> label | given and sought exchanged: 87 -> pass | one relation turned round: 91 -> pass

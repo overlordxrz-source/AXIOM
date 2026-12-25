@@ -1,0 +1,45 @@
+T1: 177147 outcomes, with two verdicts at once 0
+    undecided: 150009
+    stop: 20577
+    open pass: 4212
+    pass: 2349
+T2: 24 outcomes, with two verdicts at once 0
+    no verdict: 12
+    undecided: 7
+    pass: 4
+    stop: 1
+T3: 13122 outcomes, with two verdicts at once 0
+    undecided: 3888
+    ordinary training is enough: 2916
+    no verdict: 2916
+    stop: learning unnecessary: 648
+    stop: any second training: 648
+    stop: ready-made address: 648
+    stop: any second training & learning unnecessary: 324
+    stop: ready-made address & learning unnecessary: 324
+    stop: any second training & ready-made address: 324
+    stop: any second training & ready-made address & learning unnecessary: 162
+    stop: demands fail: 162
+    map without shown use: 108
+    pass: 54
+T4: 162 outcomes, with two verdicts at once 0
+    no verdict: 72
+    undecided: 70
+    pass: 9
+    a method label travels: 9
+    spare: 1
+    stop: idle: 1
+T5 first part: 729 outcomes, with two verdicts at once 0
+    undecided: 515
+    stop: 211
+    helps: 3
+T5 second part: 729 outcomes, with two verdicts at once 0
+    stop: 633
+    undecided: 95
+    pass: 1
+T1 in a made-up model, 120 kinds x 8 problems, kinds differ by 10 points
+    package leads by 5, far alone by 2, shuffled 0; four answers -> {'pass': '86%', 'third version would pass': '88%', 'undecided': '5%', 'open pass': '2%', 'stop': '7%'}
+    the same, one answer -> {'open pass': '4%', 'third version would pass': '42%', 'undecided': '54%', 'pass': '38%', 'stop': '4%'}
+    package leads by 10, far alone by 5; four answers -> {'pass': '100%', 'third version would pass': '100%'}
+    all useless, near relative helps by 10; four answers -> {'stop': '98%', 'third version would pass': '1%', 'open pass': '0%', 'undecided': '1%', 'pass': '0%'}
+    only extra text helps: package and shuffled one lead by 12 -> {'open pass': '96%', 'third version would pass': '100%', 'pass': '4%'}

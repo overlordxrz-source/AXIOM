@@ -1,0 +1,6 @@
+1280 small problems (3 things, 3 worded relations), 18 different builds after renaming
+  break = leave one relation out: 3840 breaks, 0 (0%) are undone by a renaming, so one demand says stay and the other says move
+  break = give one relation another word from the list: 11520 breaks, 3024 (26%) are undone by a renaming, so one demand says stay and the other says move
+  break = turn one relation round: 2304 breaks, 480 (21%) are undone by a renaming, so one demand says stay and the other says move
+T4.3 read as "two things exchange all their roles": 3840 exchanges, address unchanged in 3840 (100%) for every address that keeps demand 1
+T4.3 read as "given and sought exchanged, relations stay": 7680 exchanges, address may stay (symmetry) in 0 (0%); the others are different builds

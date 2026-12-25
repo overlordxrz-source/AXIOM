@@ -1,0 +1,15 @@
+=== REPAIR
+interval over kinds and starts only, but fields really are a sample; no lead on average over ALL fields: passes one rival / all five
+   fields vary  0, 8 fields: 120 x 8 0.025 / 0.000 ; 200 x 8 0.024 / 0.000
+   fields vary  0, 12 fields: 120 x 8 0.023 / 0.000 ; 200 x 8 0.024 / 0.000
+   fields vary  5, 8 fields: 120 x 8 0.067 / 0.003 ; 200 x 8 0.087 / 0.005
+   fields vary  5, 12 fields: 120 x 8 0.055 / 0.002 ; 200 x 8 0.069 / 0.003
+   fields vary 10, 8 fields: 120 x 8 0.159 / 0.017 ; 200 x 8 0.195 / 0.024
+   fields vary 10, 12 fields: 120 x 8 0.123 / 0.009 ; 200 x 8 0.165 / 0.017
+odds for T3 finding with the repaired rule (lead averaged over the 8 fields), 5 starts:
+   starts vary  3, 120 x 8: belief -5 +- 10: 0.15; 0 +- 10: 0.29; +5 +- 10: 0.47
+   starts vary  3, 200 x 8: belief -5 +- 10: 0.17; 0 +- 10: 0.33; +5 +- 10: 0.52
+   starts vary 15, 120 x 8: belief -5 +- 10: 0.08; 0 +- 10: 0.18; +5 +- 10: 0.33
+   starts vary 15, 200 x 8: belief -5 +- 10: 0.09; 0 +- 10: 0.20; +5 +- 10: 0.35
+   interval over fields as a sample, 8 fields, 200 x 8, starts 3, belief -5 +- 10: 0.05
+   interval over fields as a sample, 24 fields, 200 x 8, starts 3, belief -5 +- 10: 0.12

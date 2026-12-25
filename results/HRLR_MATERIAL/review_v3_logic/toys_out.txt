@@ -1,0 +1,54 @@
+=== T1. 120 kinds x 8 problems, spread of an arm's effect between kinds 10 points, common difficulty per problem
+  a) nothing 45; random, false and every far form 55; near 62: any example helps, the far one as much as any
+     PASS 0.01 | STOP 0.70 | STOP_smallest_upper_end 0.70 | far_above_nothing 1.00 | link_enough 0.87 | link_and_stop 0.62 | pass_and_label_ok 0.00 | gain_over_nothing 10.11
+  b) all useless (45), near 52: does the reading "the link is enough" fire together with a stop?
+     PASS 0.00 | STOP 0.81 | STOP_smallest_upper_end 0.81 | far_above_nothing 0.03 | link_enough 0.86 | link_and_stop 0.72 | pass_and_label_ok 0.00 | gain_over_nothing -0.05
+  c) any list of the problem's own quantities helps by 12, content of the pairs is irrelevant, the far example adds nothing
+     PASS 1.00 | STOP 0.00 | STOP_smallest_upper_end 0.00 | far_above_nothing 0.02 | link_enough 0.84 | link_and_stop 0.00 | pass_and_label_ok 0.03 | gain_over_nothing -0.02
+  d) control: the content of the pairs helps by 12, shuffled does not
+     PASS 1.00 | STOP 0.00 | STOP_smallest_upper_end 0.00 | far_above_nothing 0.02 | link_enough 0.89 | link_and_stop 0.00 | pass_and_label_ok 1.00 | gain_over_nothing -0.07
+  e) control: the far example alone helps by 12, the dictionary changes nothing (case withdrawn as a stop in section 12)
+     PASS 1.00 | STOP 0.00 | STOP_smallest_upper_end 0.00 | far_above_nothing 1.00 | link_enough 0.00 | link_and_stop 0.00 | pass_and_label_ok 1.00 | gain_over_nothing 12.03
+  f) one measured outcome: toughest rival 45, dictionary alone 46.5, package 48.5, all +-2.5: pass; package minus dictionary (-0.5, 4.5) = "the link is enough"; dictionary against its rival (-1, 4): not shown to help
+=== Pilot: 100 problems. Can it show the spread between kinds (0 against 10 points)? Does it say yes?
+  12 kinds x 8: estimated spread, middle 80%: true 0 -> 0 to 14; true 10 -> 0 to 19; a true spread of 10 told from 0 in 0.19
+  25 kinds x 4: estimated spread, middle 80%: true 0 -> 0 to 17; true 10 -> 0 to 21; a true spread of 10 told from 0 in 0.14
+  50 kinds x 2: estimated spread, middle 80%: true 0 -> 0 to 21; true 10 -> 0 to 25; a true spread of 10 told from 0 in 0.08
+  near relative truly +7: "yes" in 0.29 (problems counted as independent), 0.19 (interval over 12 kinds)
+  near relative truly +15: "yes" in 0.77 (problems counted as independent), 0.63 (interval over 12 kinds)
+=== T2. pool 150; address and reader scores normal, true one higher by 2.0 / 3.5 (the numbers of the earlier check)
+  a) first  1: address 0.28 reading 0.79 chance 0.01: E -0.354 +- 0.034 -> pass
+  a) first  5: address 0.55 reading 0.94 chance 0.03: E -0.212 +- 0.033 -> pass
+  a) first 10: address 0.68 reading 0.97 chance 0.07: E -0.111 +- 0.030 -> pass
+  a) first 30: address 0.87 reading 1.00 chance 0.20: E +0.037 +- 0.021 -> stop
+  a) first 50: address 0.94 reading 1.00 chance 0.33: E +0.075 +- 0.015 -> stop
+  b) reader says "none" below -9.0: finds 0.97, wrong acceptances 1.00; address never says none: finds 0.69, wrong acceptances 1.00; E -0.11 -> pass
+  b) reader says "none" below  3.0: finds 0.75, wrong acceptances 0.19; address never says none: finds 0.69, wrong acceptances 1.00; E +0.08 -> stop
+  b) reader says "none" below  3.5: finds 0.52, wrong acceptances 0.03; address never says none: finds 0.69, wrong acceptances 1.00; E +0.26 -> stop
+  b) reader says "none" below  4.0: finds 0.31, wrong acceptances 0.00; address never says none: finds 0.69, wrong acceptances 1.00; E +0.42 -> stop
+  c) both poor, first 10 of 150, chance .07, 1,000 questions: address 0.18 reading 0.15 -> stop 0.87, pass 0.00
+  c) both poor, first 10 of 150, chance .07, 1,000 questions: address 0.30 reading 0.30 -> stop 0.71, pass 0.00
+  c) both poor, first 10 of 150, chance .07, 1,000 questions: address 0.40 reading 0.40 -> stop 0.92, pass 0.00
+  d) address .30, reading .30, hand-made address by build .90: same stop, although an address by build finds three times as much
+=== T3. intervals: A is truly no better than A0 over kinds of build, but the gain differs between kinds by 10 points
+  20 kinds, 5 left-out fields that hold the same kinds, 5 starts: "A beats A0" falsely in 0.34 (cells field x start), 0.19 (fields), 0.04 (kinds), 0.04 (fields AND kinds both above 0); should be .025
+  120 kinds, 5 left-out fields that hold the same kinds, 5 starts: "A beats A0" falsely in 0.25 (cells field x start), 0.09 (fields), 0.12 (kinds), 0.07 (fields AND kinds both above 0); should be .025
+=== T5, first part
+  a) piece 1 alone solves half of the tries, piece 2 is useless; 1,000 candidates: 63 problems survive the picking, helps 0.84, stop 0.00
+  a) the same with 10% instead of a half; 1,000 candidates: 20 problems survive the picking, helps 0.15, stop 0.03
+  a) the same with 10%; 20,000 candidates: 408 problems survive the picking, helps 0.96, stop 0.00
+     without picking, either-of-two: both 0.75, one try each 0.50, two tries with piece 1 alone 0.75
+  b) piece 1 works only beside ANY second text (.7; alone .1), piece 2 is useless; "wrong pair" read as two wrong pieces: 417 problems survive the picking, helps 1.00, stop 0.00
+  b) the same, "wrong pair" read as piece 1 with a wrong partner: 417 problems survive the picking, helps 0.02, stop 0.72
+  c) no soup anywhere: every try solves 30%, whatever is handed over; 1000 candidates: 26 problems survive the picking, helps 0.00, stop 0.15
+  c) no soup anywhere: every try solves 30%, whatever is handed over; 10000 candidates: 254 problems survive the picking, helps 0.00, stop 0.39
+  d) one problem in 50 truly needs both pieces (.9 against .02), the rest solves .02 whatever is given; 1,000 candidates: 18 problems survive the picking, helps 1.00, stop 0.00
+  d) every problem truly needs both; 1,000 candidates: 861 problems survive the picking, helps 1.00, stop 0.00
+=== T5 first part again with the replacement rule: rivals, each with two tries: piece 1, piece 2, piece 1 with a wrong partner, piece 2 with a wrong partner, nothing
+  (a first replacement gave the two wrong-partner pairs one try each: "piece 1 beside any second text" then still passed, 1.00; withdrawn)
+  piece 1 does all the work (.5): 63 survive, helps 0.01, stop 0.17
+  piece 1 does all the work (.1), 20,000 candidates: 409 survive, helps 0.01, stop 0.60
+  piece 1 beside any second text (.7): 417 survive, helps 0.03, stop 0.72
+  control: truly needs both (.9 against .02): 861 survive, helps 1.00, stop 0.00
+  control: truly needs both, weaker (.5 against .1): 266 survive, helps 1.00, stop 0.00
+=== T2 e) an address that knows nothing: chance .33, address .33, reading .37, 2,000 questions: stop 0.00, pass 0.65

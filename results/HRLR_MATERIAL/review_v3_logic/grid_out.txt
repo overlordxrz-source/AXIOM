@@ -1,0 +1,39 @@
+--- T1 (nothing, random, false, far alone, package, shuffled, dictionary alone, near)
+h=1.5: 390625 outcomes; none of the named verdicts 0; two or more at once 0; pass 61875, stop 82305, undecided 246445
+     reading "the link is enough": 250000; of these with a stop 55440; with a pass but dictionary alone not above 0 against its rivals 0
+     stop although a far form lies above 0 against NOTHING by 5 or more (lower end): 14865
+     pass although package not above shuffled and far alone not above its rivals: 10375
+     far relative alone above 0 against all three, yet no pass: 38750, of these stop 720
+h=3.0: 390625 outcomes; none of the named verdicts 0; two or more at once 0; pass 56875, stop 63705, undecided 270045
+     reading "the link is enough": 250000; of these with a stop 42590; with a pass but dictionary alone not above 0 against its rivals 0
+     stop although a far form lies above 0 against NOTHING by 5 or more (lower end): 8540
+     pass although package not above shuffled and far alone not above its rivals: 9775
+     far relative alone above 0 against all three, yet no pass: 38750, of these stop 0
+h=6.0: 390625 outcomes; none of the named verdicts 0; two or more at once 0; pass 40625, stop 21300, undecided 328700
+     reading "the link is enough": 140625; of these with a stop 5820; with a pass but dictionary alone not above 0 against its rivals 0
+     stop although a far form lies above 0 against NOTHING by 5 or more (lower end): 0
+     pass although package not above shuffled and far alone not above its rivals: 6675
+     far relative alone above 0 against all three, yet no pass: 32250, of these stop 0
+--- T2 (chance, three ordinary addresses, reading); h = half width of E and of reading minus chance
+one address: 16807 outcomes; none of the named verdicts 0; two or more at once 0; no verdict 9604, pass 4361, stop 2303, undecided 539
+three addresses, each read as "the address": 16807 outcomes; none of the named verdicts 0; two or more at once 3510; no verdict 9604, pass 6227, stop 4469, undecided 17
+     both at once: "pass" and "stop": 3510
+--- T3, finding (A0, A, C, F1, F2, F1+F2, A+) x solving (above all / not)
+h=1.5: 156250 outcomes; none of the named verdicts 0; two or more at once 15340; pass 6495, stop demands fail 27500, stop any training 20000, stop learning unnecessary 38600, no verdict 72500, undecided 6495
+     both at once: "stop any training" and "stop learning unnecessary": 15340
+     finds best of all but does not solve better -> called undecided: 6495; "no verdict" although A0 already finds as much as the best of all: 31250
+h=3.0: 156250 outcomes; none of the named verdicts 0; two or more at once 11830; pass 6340, stop demands fail 23750, stop any training 16250, stop learning unnecessary 32750, no verdict 78750, undecided 10240
+     both at once: "stop any training" and "stop learning unnecessary": 11830
+     finds best of all but does not solve better -> called undecided: 6340; "no verdict" although A0 already finds as much as the best of all: 31250
+h=6.0: 156250 outcomes; none of the named verdicts 0; two or more at once 1220; pass 5280, stop demands fail 6250, stop any training 2500, stop learning unnecessary 6100, no verdict 93750, undecided 43590
+     both at once: "stop any training" and "stop learning unnecessary": 1220
+     finds best of all but does not solve better -> called undecided: 5280; "no verdict" although A0 already finds as much as the best of all: 31250
+--- T4: swap 1 (follows/changes otherwise/nothing), 2 (still/moves), 3 (as predicted/otherwise/nothing), words emptied (changes/nothing)
+   {'carries structure': 2, 'method label travels': 4, 'nothing named': 28, 'spare': 1, 'idle (stop)': 1}
+   not named, among them: roles follow but method does not: 8
+--- T5 first part (both x2, one try each, wrong pair x2, nothing x2)
+h=4: 1296 outcomes; none of the named verdicts 0; two or more at once 0; helps 218, stop 1071, undecided 7
+--- T5 second part (find both: links, address, common; use both: the same)
+   pass 729, not pass 14896; of these a lead is ruled out (ends below 5 against some rival) 14725, for which the text has no stop
+--- What follows? T1 x T2 outcomes, does the text say whether T3 is run?
+   T1 has 3 outcomes, T2 has 4: 12 combinations. Text (section 9, point 3): "T3 to T5 only if T1 and T2 leave something for a new space to do".

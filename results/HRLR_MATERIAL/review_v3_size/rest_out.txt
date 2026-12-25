@@ -1,0 +1,25 @@
+1. PILOT, about 100 problems. Can it show the spread between kinds? estimate = sqrt(variance between kind means - what chance alone gives), 0 if negative; 5th, 50th, 95th percentile
+   20 kinds x 5: true  0: 0/0/18 ; true  5: 0/2/19 ; true 10: 0/9/22 ; true 20: 0/19/31 || gain 7 seen at spread 0/10/20: 0.24/0.22/0.16; gain 15: 0.80/0.73/0.56
+   12 kinds x 8: true  0: 0/0/16 ; true  5: 0/1/18 ; true 10: 0/9/21 ; true 20: 0/19/32 || gain 7 seen at spread 0/10/20: 0.23/0.18/0.13; gain 15: 0.75/0.64/0.42
+   50 kinds x 2: true  0: 0/0/23 ; true  5: 0/2/23 ; true 10: 0/9/25 ; true 20: 0/19/32 || gain 7 seen at spread 0/10/20: 0.26/0.25/0.21; gain 15: 0.83/0.80/0.71
+   60 kinds x 8: true  0: 0/0/11 ; true  5: 0/5/12 ; true 10: 0/10/16 ; true 20: 14/20/25 || gain 7 seen at spread 0/10/20: 0.82/0.71/0.50; gain 15: 1.00/1.00/0.99
+   120 kinds x 8: true  0: 0/0/9 ; true  5: 0/5/10 ; true 10: 3/10/14 ; true 20: 16/20/24 || gain 7 seen at spread 0/10/20: 0.98/0.95/0.80; gain 15: 1.00/1.00/1.00
+2. CEILING TEST: nothing, random, near relative, method in one sentence. Ends if neither beats the tougher of nothing and random and BOTH end below 5. Spread 10.
+   60 kinds x 8, 1 tries, 1920 answers: ends when nothing helps 0.39 ; ends although both help by 5 0.006, by 10 0.000 ; seen to help at 5 0.46, at 10 0.98
+   60 kinds x 8, 4 tries, 7680 answers: ends when nothing helps 0.60 ; ends although both help by 5 0.005, by 10 0.000 ; seen to help at 5 0.71, at 10 1.00
+   80 kinds x 8, 4 tries, 10240 answers: ends when nothing helps 0.79 ; ends although both help by 5 0.005, by 10 0.000 ; seen to help at 5 0.85, at 10 1.00
+   100 kinds x 8, 4 tries, 12800 answers: ends when nothing helps 0.87 ; ends although both help by 5 0.004, by 10 0.000 ; seen to help at 5 0.93, at 10 1.00
+   120 kinds x 8, 1 tries, 3840 answers: ends when nothing helps 0.75 ; ends although both help by 5 0.005, by 10 0.000 ; seen to help at 5 0.81, at 10 1.00
+   120 kinds x 8, 4 tries, 15360 answers: ends when nothing helps 0.93 ; ends although both help by 5 0.006, by 10 0.000 ; seen to help at 5 0.96, at 10 1.00
+   160 kinds x 8, 1 tries, 5120 answers: ends when nothing helps 0.88 ; ends although both help by 5 0.007, by 10 0.000 ; seen to help at 5 0.91, at 10 1.00
+   200 kinds x 8, 1 tries, 6400 answers: ends when nothing helps 0.95 ; ends although both help by 5 0.005, by 10 0.000 ; seen to help at 5 0.97, at 10 1.00
+3. ODDS = belief about the true lead over the toughest rival x computed chance
+   T1, 120 x 8, 1 tries, belief 1 +- 4 (reviewer 3): 0.19; 2 +- 4: 0.25; 3 +- 5: 0.36; truly ahead by more than 0 under 1 +- 4: 0.60
+   T1, 120 x 8, 4 tries, belief 1 +- 4 (reviewer 3): 0.26; 2 +- 4: 0.34; 3 +- 5: 0.45; truly ahead by more than 0 under 1 +- 4: 0.60
+   T3 finding, 8 fields, belief about A minus toughest of five -5 +- 10: 0.064; 0 +- 10: 0.125; +5 +- 10: 0.222; (truly ahead: 0.31, .50, 0.69)
+   T3 finding, 12 fields, belief about A minus toughest of five -5 +- 10: 0.100; 0 +- 10: 0.184; +5 +- 10: 0.307; (truly ahead: 0.31, .50, 0.69)
+4. FIELDS needed for 8 in 10, five rivals, finding, starts 3, 960 questions:
+   fields vary  5, turn: lead 5 over 40, lead 10 9, lead 15 5
+   fields vary  5, split: lead 5 over 40, lead 10 20, lead 15 5
+   fields vary 10, turn: lead 5 over 40, lead 10 24, lead 15 10
+   fields vary 10, split: lead 5 over 40, lead 10 over 40, lead 15 11

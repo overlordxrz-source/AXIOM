@@ -1,0 +1,28 @@
+T1: none 0, two at once 0; pass, relative or link shown to matter 0.084, pass, open whether only extra text helped 0.022, stop 0.116, undecided 0.778
+   "the link is enough" together with a stop: 0 ; without the dictionary helping: 0 ; reachable: True
+T2: none 0, two at once 0; no verdict 0.567, pass 0.254, stop 0.102, undecided 0.076
+   stop with the address finding half or less: 0
+T3: none 0, two at once 0; pass 0.035, map without shown use 0.035, stop (any of four) 0.254, no verdict 0.566, undecided 0.111
+   stop 1 with any other: 0 ; two or three of stops 2 to 4 together (all are named): 88504 ; stop 4 alone: 17118
+   rejecting holds with A accepting half or more of the false ones: 0 ; reachable: True
+T4: none 0, two at once 0; pass 0.043, method label travels 0.015, spare 0.003, stop (idle) 0.001, no verdict (control address not followed) 0.425, undecided 0.513
+T5 first part: none 0, two at once 0; helps 0.100, stop 0.586, undecided 0.314
+T5 second part: none 0, two at once 0; pass 0.029, stop 0.945, undecided 0.026
+"supported" in 0 of 1000000 random outcomes (drawn independently); expected about 0.08
+What follows T1 x T2 with row 13:
+   pass | pass -> T3 may be run
+   pass | stop -> T3 may be run (for solving and rejecting; finding needs no second space)
+   pass | undecided -> more material or another solver first
+   pass | no verdict -> more material or another solver first
+   open pass | pass -> more material or another solver first
+   open pass | stop -> more material or another solver first
+   open pass | undecided -> more material or another solver first
+   open pass | no verdict -> more material or another solver first
+   stop | pass -> T3 may be run
+   stop | stop -> T3 may be run (for solving and rejecting; finding needs no second space)
+   stop | undecided -> more material or another solver first
+   stop | no verdict -> more material or another solver first
+   undecided | pass -> more material or another solver first
+   undecided | stop -> more material or another solver first
+   undecided | undecided -> more material or another solver first
+   undecided | no verdict -> more material or another solver first

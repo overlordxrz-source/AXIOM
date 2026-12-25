@@ -1,0 +1,25 @@
+T4. Read as rates with margins (mine): "follows"/"changes as predicted" = more often than under the same swap with a random third address, interval above 0;
+    "stays still" = changes at most 5 points more often than running the same thing twice (interval ends below 5). Noise floor q = share that changes when nothing is swapped. Rates differ by 10 between kinds, by 5 between 5 starts (for stays still: by 3 and 1); same pairs of problems in every start.
+    20 kinds x 4 pairs: follows when true excess is 20: 0.99, 10: 0.58, 0: 0.01 | stays still when nothing moves, floor .05: 0.65, floor .15: 0.31, floor .30: 0.19 | called still although it moves by 10 (floor .15): 0.00
+    40 kinds x 4 pairs: follows when true excess is 20: 1.00, 10: 0.74, 0: 0.01 | stays still when nothing moves, floor .05: 0.90, floor .15: 0.62, floor .30: 0.45 | called still although it moves by 10 (floor .15): 0.00
+    60 kinds x 4 pairs: follows when true excess is 20: 1.00, 10: 0.82, 0: 0.01 | stays still when nothing moves, floor .05: 0.97, floor .15: 0.78, floor .30: 0.60 | called still although it moves by 10 (floor .15): 0.00
+    60 kinds x 8 pairs: follows when true excess is 20: 1.00, 10: 0.87, 0: 0.01 | stays still when nothing moves, floor .05: 1.00, floor .15: 0.94, floor .30: 0.87 | called still although it moves by 10 (floor .15): 0.00
+    120 kinds x 4 pairs: follows when true excess is 20: 1.00, 10: 0.88, 0: 0.01 | stays still when nothing moves, floor .05: 1.00, floor .15: 0.94, floor .30: 0.87 | called still although it moves by 10 (floor .15): 0.00
+    120 kinds x 8 pairs: follows when true excess is 20: 1.00, 10: 0.90, 0: 0.01 | stays still when nothing moves, floor .05: 1.00, floor .15: 0.99, floor .30: 0.98 | called still although it moves by 10 (floor .15): 0.00
+T5 first part, picking. A share J of the problems truly needs both: both .60 solved, one piece .10, nothing .05; the rest are solved at one own rate whatever is handed over (Beta .5,.7). Pick: 5 runs, both right >=3, each single piece never right.
+    J 0.00: picked  0.2%, truly needing both among them 0.00; fresh runs: both two tries 0.39, one try each 0.39, nothing two tries 0.39, lead 0; screened for 320 picked: 207,120 (3,106,796 answers), for 960 picked: 621,359 (9,320,388 answers); joining lifts ALL problems by 0.0 points
+    J 0.02: picked  0.6%, truly needing both among them 0.77; fresh runs: both two tries 0.74, one try each 0.24, nothing two tries 0.17, lead 50; screened for 320 picked: 51,220 (768,307 answers), for 960 picked: 153,661 (2,304,922 answers); joining lifts ALL problems by 1.3 points
+    J 0.05: picked  1.4%, truly needing both among them 0.89; fresh runs: both two tries 0.79, one try each 0.21, nothing two tries 0.13, lead 58; screened for 320 picked: 23,214 (348,205 answers), for 960 picked: 69,641 (1,044,614 answers); joining lifts ALL problems by 3.2 points
+    J 0.10: picked  2.6%, truly needing both among them 0.95; fresh runs: both two tries 0.82, one try each 0.20, nothing two tries 0.11, lead 62; screened for 320 picked: 12,447 (186,698 answers), for 960 picked: 37,340 (560,093 answers); joining lifts ALL problems by 6.5 points
+    J 0.20: picked  4.9%, truly needing both among them 0.97; fresh runs: both two tries 0.83, one try each 0.20, nothing two tries 0.10, lead 63; screened for 320 picked: 6,475 (97,122 answers), for 960 picked: 19,424 (291,365 answers); joining lifts ALL problems by 13.0 points
+T5 first part, gate after picking, three rivals, spread 15 between kinds, dis .40:
+    20 x 4: pass at lead 10 0.05, 20 0.44, 40 1.00 | useless stopped 0.16
+    40 x 4: pass at lead 10 0.18, 20 0.87, 40 1.00 | useless stopped 0.28
+    40 x 8: pass at lead 10 0.38, 20 0.99, 40 1.00 | useless stopped 0.38
+    80 x 8: pass at lead 10 0.80, 20 1.00, 40 1.00 | useless stopped 0.62
+    120 x 8: pass at lead 10 0.95, 20 1.00, 40 1.00 | useless stopped 0.77
+    160 x 8: pass at lead 10 0.99, 20 1.00, 40 1.00 | useless stopped 0.86
+T5 second part. Both pieces must be found: product of two finding rates (independent). Joined pair worth 40 points once found. Rivals: best ordinary address, always-the-most-common; pass = finds both more often AND solves more often, against both rivals
+    each piece found 0.35 against 0.25: 40 x 8: 0.09 ; 120 x 8: 0.68 ; 240 x 8: 0.97 ; 480 x 8: 1.00  (lead in finding both 6, in solving 2.4 points)
+    each piece found 0.50 against 0.35: 40 x 8: 0.63 ; 120 x 8: 1.00 ; 240 x 8: 1.00 ; 480 x 8: 1.00  (lead in finding both 13, in solving 5.1 points)
+    each piece found 0.70 against 0.50: 40 x 8: 0.98 ; 120 x 8: 1.00 ; 240 x 8: 1.00 ; 480 x 8: 1.00  (lead in finding both 24, in solving 9.6 points)

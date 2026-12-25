@@ -1,0 +1,38 @@
+CONTROL one comparison, no true lead, passes (should be .025); start spread 3 / 15, field spread 10, 8 fields
+  turn  starts  3: cells 0.190 | fields 0.027 | both 0.026
+  turn  starts 15: cells 0.077 | fields 0.028 | both 0.011
+  split starts  3: cells 0.210 | fields 0.036 | both 0.024
+  split starts 15: cells 0.260 | fields 0.203 | both 0.026
+FINDING. A better than EVERY rival by the stated lead. columns: lead 5 | 10 | 15 ; first against 4 rivals (A0,C,F1,F2), then against 5 (also F1+F2)
+  turn  fields vary  5, starts  3,  5 fields: one rival 0.28 | 0.74 | 0.97 ;; 4 rivals 0.04 | 0.45 | 0.90 ;; 5 rivals 0.03 | 0.39 | 0.89
+  turn  fields vary  5, starts  3,  8 fields: one rival 0.42 | 0.93 | 1.00 ;; 4 rivals 0.13 | 0.81 | 1.00 ;; 5 rivals 0.10 | 0.78 | 1.00
+  turn  fields vary  5, starts  3, 12 fields: one rival 0.53 | 0.98 | 1.00 ;; 4 rivals 0.23 | 0.94 | 1.00 ;; 5 rivals 0.19 | 0.93 | 1.00
+  turn  fields vary  5, starts  3, 20 fields: one rival 0.65 | 0.99 | 1.00 ;; 4 rivals 0.35 | 0.98 | 1.00 ;; 5 rivals 0.31 | 0.98 | 1.00
+  turn  fields vary  5, starts 15,  5 fields: one rival 0.12 | 0.32 | 0.63 ;; 4 rivals 0.01 | 0.11 | 0.38 ;; 5 rivals 0.01 | 0.10 | 0.37
+  turn  fields vary  5, starts 15,  8 fields: one rival 0.19 | 0.54 | 0.87 ;; 4 rivals 0.05 | 0.33 | 0.77 ;; 5 rivals 0.04 | 0.31 | 0.76
+  turn  fields vary  5, starts 15, 12 fields: one rival 0.26 | 0.74 | 0.97 ;; 4 rivals 0.09 | 0.55 | 0.94 ;; 5 rivals 0.08 | 0.54 | 0.94
+  turn  fields vary  5, starts 15, 20 fields: one rival 0.38 | 0.90 | 1.00 ;; 4 rivals 0.15 | 0.82 | 0.99 ;; 5 rivals 0.14 | 0.81 | 0.99
+  turn  fields vary 10, starts  3,  5 fields: one rival 0.13 | 0.35 | 0.64 ;; 4 rivals 0.01 | 0.07 | 0.31 ;; 5 rivals 0.00 | 0.05 | 0.26
+  turn  fields vary 10, starts  3,  8 fields: one rival 0.20 | 0.59 | 0.90 ;; 4 rivals 0.02 | 0.27 | 0.73 ;; 5 rivals 0.02 | 0.23 | 0.70
+  turn  fields vary 10, starts  3, 12 fields: one rival 0.29 | 0.78 | 0.98 ;; 4 rivals 0.05 | 0.51 | 0.93 ;; 5 rivals 0.04 | 0.46 | 0.92
+  turn  fields vary 10, starts  3, 20 fields: one rival 0.40 | 0.91 | 1.00 ;; 4 rivals 0.12 | 0.77 | 1.00 ;; 5 rivals 0.09 | 0.74 | 0.99
+  turn  fields vary 10, starts 15,  5 fields: one rival 0.09 | 0.22 | 0.43 ;; 4 rivals 0.01 | 0.04 | 0.16 ;; 5 rivals 0.00 | 0.03 | 0.14
+  turn  fields vary 10, starts 15,  8 fields: one rival 0.13 | 0.38 | 0.71 ;; 4 rivals 0.02 | 0.14 | 0.47 ;; 5 rivals 0.01 | 0.12 | 0.45
+  turn  fields vary 10, starts 15, 12 fields: one rival 0.19 | 0.56 | 0.89 ;; 4 rivals 0.04 | 0.30 | 0.77 ;; 5 rivals 0.03 | 0.28 | 0.76
+  turn  fields vary 10, starts 15, 20 fields: one rival 0.28 | 0.77 | 0.98 ;; 4 rivals 0.07 | 0.59 | 0.96 ;; 5 rivals 0.06 | 0.56 | 0.95
+  split fields vary  5, starts  3,  5 fields: one rival 0.25 | 0.71 | 0.96 ;; 4 rivals 0.05 | 0.44 | 0.90 ;; 5 rivals 0.04 | 0.40 | 0.89
+  split fields vary  5, starts  3,  8 fields: one rival 0.31 | 0.83 | 0.99 ;; 4 rivals 0.09 | 0.66 | 0.98 ;; 5 rivals 0.08 | 0.64 | 0.98
+  split fields vary  5, starts  3, 12 fields: one rival 0.36 | 0.89 | 1.00 ;; 4 rivals 0.14 | 0.78 | 0.99 ;; 5 rivals 0.12 | 0.77 | 0.99
+  split fields vary  5, starts  3, 20 fields: one rival 0.39 | 0.90 | 1.00 ;; 4 rivals 0.17 | 0.82 | 0.99 ;; 5 rivals 0.15 | 0.81 | 0.99
+  split fields vary  5, starts 15,  5 fields: one rival 0.06 | 0.13 | 0.23 ;; 4 rivals 0.01 | 0.03 | 0.08 ;; 5 rivals 0.01 | 0.03 | 0.08
+  split fields vary  5, starts 15,  8 fields: one rival 0.06 | 0.14 | 0.24 ;; 4 rivals 0.01 | 0.03 | 0.09 ;; 5 rivals 0.01 | 0.03 | 0.09
+  split fields vary  5, starts 15, 12 fields: one rival 0.06 | 0.13 | 0.24 ;; 4 rivals 0.01 | 0.03 | 0.08 ;; 5 rivals 0.01 | 0.03 | 0.08
+  split fields vary  5, starts 15, 20 fields: one rival 0.06 | 0.14 | 0.23 ;; 4 rivals 0.01 | 0.03 | 0.08 ;; 5 rivals 0.01 | 0.03 | 0.08
+  split fields vary 10, starts  3,  5 fields: one rival 0.13 | 0.36 | 0.65 ;; 4 rivals 0.01 | 0.08 | 0.33 ;; 5 rivals 0.01 | 0.06 | 0.28
+  split fields vary 10, starts  3,  8 fields: one rival 0.18 | 0.55 | 0.87 ;; 4 rivals 0.03 | 0.25 | 0.69 ;; 5 rivals 0.02 | 0.21 | 0.66
+  split fields vary 10, starts  3, 12 fields: one rival 0.23 | 0.67 | 0.95 ;; 4 rivals 0.05 | 0.41 | 0.88 ;; 5 rivals 0.04 | 0.38 | 0.87
+  split fields vary 10, starts  3, 20 fields: one rival 0.29 | 0.80 | 0.98 ;; 4 rivals 0.09 | 0.61 | 0.97 ;; 5 rivals 0.08 | 0.59 | 0.97
+  split fields vary 10, starts 15,  5 fields: one rival 0.06 | 0.13 | 0.22 ;; 4 rivals 0.00 | 0.02 | 0.07 ;; 5 rivals 0.00 | 0.02 | 0.07
+  split fields vary 10, starts 15,  8 fields: one rival 0.06 | 0.13 | 0.23 ;; 4 rivals 0.01 | 0.03 | 0.08 ;; 5 rivals 0.01 | 0.03 | 0.08
+  split fields vary 10, starts 15, 12 fields: one rival 0.06 | 0.14 | 0.25 ;; 4 rivals 0.01 | 0.03 | 0.09 ;; 5 rivals 0.01 | 0.03 | 0.09
+  split fields vary 10, starts 15, 20 fields: one rival 0.07 | 0.13 | 0.26 ;; 4 rivals 0.01 | 0.03 | 0.09 ;; 5 rivals 0.01 | 0.03 | 0.09
