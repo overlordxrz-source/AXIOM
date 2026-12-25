@@ -19,7 +19,7 @@
 
 **Forecasts** (ledger): some single source passes with 120 kinds .06 · some single source has 20 kinds that pass all four points .30 · the best source by numbers is dressed-up templates, not natural fields .65.
 
-## 2. Answer (25 December, 22:45)
+## 2. Answer (25 December, 22:31)
 **No source was found that documents even one kind meeting all four points.** Two readers searched the six families ([A to C](sources/ABC.md), [D to F](sources/DEF.md)); a third agent opened the five strongest sources again and tried to knock them down ([check](sources/CHECK.md)). One of the five, OptiBench (Wang et al.), stayed closed to programs; by the numbers in a search summary it has 16 classes, so it could overturn "not one kind" but could not serve T1 or T3.
 
 **Why they fail, always in one of three ways:**
