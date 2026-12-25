@@ -1,0 +1,36 @@
+A. smallest bill strictly above x, all routes of 1..3 steps, steps n<=M, M = [6, 12, 24, 36]
+  2-1/n  x=0    ['1', '1', '1', '1'] settled
+  2-1/n  x=1    ['3/2', '3/2', '3/2', '3/2'] settled
+  2-1/n  x=3/2  ['5/3', '5/3', '5/3', '5/3'] settled
+  2-1/n  x=2    ['5/2', '5/2', '5/2', '5/2'] settled
+  2-1/n  x=5/2  ['8/3', '8/3', '8/3', '8/3'] settled
+  2-1/n  x=3    ['19/6', '19/6', '19/6', '19/6'] settled
+  2-1/n  x=4    ['25/6', '25/6', '25/6', '25/6'] settled
+  1+1/n  x=0    ['7/6', '13/12', '25/24', '37/36'] still falling
+  1+1/n  x=1    ['7/6', '13/12', '25/24', '37/36'] still falling
+  1+1/n  x=3/2  ['2', '2', '2', '2'] settled
+  1+1/n  x=2    ['7/3', '13/6', '25/12', '37/18'] still falling
+  1+1/n  x=5/2  ['38/15', '38/15', '38/15', '91/36'] still falling
+  1+1/n  x=3    ['19/6', '37/12', '73/24', '109/36'] still falling
+  1+1/n  x=4    ['121/30', '121/30', '121/30', '145/36'] still falling
+B. question 'single steps only': cheapest at cut-off M
+   2-1/n ['1', '1', '1', '1']
+   1+1/n ['7/6', '13/12', '25/24', '37/36']
+C. number of routes (order counted) with one fixed bill, over ALL n, by number of steps 1..5
+   2-1/n bill 3: [0, 1, 1, 0, 0], up to 3 steps 2; brute force at M=[6, 12, 24, 36]: [2, 2, 2, 2]
+   2-1/n bill 5: [0, 0, 10, 6, 1], up to 3 steps 10; brute force at M=[6, 12, 24, 36]: [10, 10, 10, 10]
+   2-1/n bill 7/2: [0, 3, 3, 0, 0], up to 3 steps 6; brute force at M=[6, 12, 24, 36]: [6, 6, 6, 6]
+   1+1/n bill 3: [0, 1, 0, 0, 0], up to 3 steps 1; brute force at M=[6, 12, 24, 36]: [1, 1, 1, 1]
+   1+1/n bill 4: [0, 1, 10, 0, 0], up to 3 steps 11; brute force at M=[6, 12, 24, 36]: [11, 11, 11, 11]
+D. search in order of bill, prices 2-1/n: routes cheaper than 5/2 at cut-off M: [7, 13, 25, 37] ; cheaper than 2: [6, 12, 24, 36]
+E. free step s: routes s^j valid for all j: number with bill 0 for j<=J: [(5, 5), (50, 50), (500, 500)]
+F. order only: steps a,b (price 1 each, or 1 and 3/2), all 2-step routes
+   {'a': '1', 'b': '1'} least 2 N = 4 ; routes using a and b once: N = 2
+   {'a': '1', 'b': '3/2'} least 2 N = 1 ; routes using a and b once: N = 2
+G. programs over {A,H}, run left to right, stop at first H: programs with running time exactly 1, length<=L:
+  time 1: [(2, 3), (4, 15), (8, 255), (12, 4095)] ; length+time = 5: [(4, 10), (8, 10), (12, 10)]
+H. closed range [0,1]: bill 1+x, valid only x>0: ['2', '11/10', '101/100', '1001/1000'] (least value 1 is never valid)
+   bill 2-x for x<1, 2 at x=1 (read left to right it only jumps UP), all valid: ['11/10', '101/100', '1001/1000', '10001/10000'] at 1: 2
+I. bill = dearest step: set of bills equals set of prices: True ; a, aa, aaa ... all cost p(a), so N is infinite
+J. empty route valid, no free step, prices 2-1/n: bill 0, other routes with bill 0: 0
+asserts passed
