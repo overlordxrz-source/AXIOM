@@ -1,0 +1,60 @@
+
+######## line search
+--- learning sklearn.linear_model._glm._newton_solver.NewtonSolver.check_convergence
+  Check for convergence. Sets self.converged. Newton solver for GLMs. This class implements Newton/2nd-order optimization routines for GLMs. Each Newton iteration aims at finding the Newton step which is done by the inner solver. With Hessian H, gradient g and c [...] ent g and Hessian H: g = X.T @ loss.gradient + l2_reg_strength * coef H = X.T @ diag(loss.hessian) @ X + l2_reg_strength * identity Backtracking line search updates coef = coef_old + t * coef_newton for some t in (0, 1]. This is a base class, actual implementations (child classes) may deviate from t
+--- economics statsmodels.stats.correlation_tools._nmono_linesearch
+  Implements the non-monotone line search of Grippo et al. (1986), as described in Birgin, Martinez and Raydan (2013). Parameters ---------- obj : real-valued function The objective function, to be minimized grad : vector-valued function The gradient of the obje [...] Implements the non-monotone line search of Grippo et al. (1986), as described in Birgin, Martinez and Raydan (2013). Parameters ---------- obj : real-valued function The objective fun
+
+######## Huber
+--- learning sklearn.linear_model._huber._huber_loss_and_gradient
+  Returns the Huber loss and the gradient. Parameters ---------- w : ndarray, shape (n_features + 1,) or (n_features + 2,) Feature vector. w[:n_features] gives the coefficients w[-1] gives the scale factor and if the intercept is fit w[-2] gives the intercept fa [...] Returns the Huber loss and the gradient. Parameters ---------- w : ndarray, shape (n_features + 1,) or (n_features + 2,) Feature vector. w[:n_features] gives the 
+--- economics statsmodels.robust.norms.HuberT.psi
+  The psi function for Huber's t estimator The analytic derivative of rho Parameters ---------- z : array_like 1d array Returns ------- psi : ndarray psi(z) = z for \|z\| <= t psi(z) = sign(z)*t for \|z\| > t [...] The psi function for Huber's t estimator The analytic derivative of rho Parameters ---------- z : array_like 1d array Returns ------- psi : ndarray psi(z) = z for \|z\| <=
+
+######## autocorrelation
+--- sound librosa.core.spectrum.fmt
+  Fast Mellin transform (FMT) The Mellin of a signal `y` is performed by interpolating `y` on an exponential time axis, applying a polynomial window, and then taking the discrete Fourier transform. When the Mellin parameter (beta) is 1/2, it is also known as the [...]  >>> ax[1].set(xlabel='scale coefficients', title='Scale transform magnitude') >>> ax[1].legend() >>> # Plot the scale transform of an onset strength autocorrelation >>> y, sr = librosa.load(librosa.ex('choice')) >>> odf = librosa.onset.onset_strength(y=y, sr=sr) >>> # Auto-correlate with up to 10 s
+--- economics statsmodels.tsa.stattools.acf
+  Calculate the autocorrelation function. Parameters ---------- x : array_like The time series data. adjusted : bool, default False If True, then denominators for autocovariance are n-k, otherwise n. nlags : int, optional Number of lags to return autocorrelation [...] Calculate the autocorrelation function. Parameters ---------- x : array_like The time series data. adjusted : bool, default False If True, then denominators for aut
+
+######## Monte Carlo
+--- learning sklearn.kernel_approximation.RBFSampler.__sklearn_tags__
+  Approximate an RBF kernel feature map using random Fourier features. It implements a variant of Random Kitchen Sinks.[1] Read more in the :ref:`User Guide <rbf_kernel_approx>`. Parameters ---------- gamma : 'scale' or float, default=1.0 Parameter of RBF kernel [...] n_features * X.var()) as value of gamma. .. versionadded:: 1.2 The option `"scale"` was added in 1.2. n_components : int, default=100 Number of Monte Carlo samples per original feature. Equals the dimensionality of the computed feature space. random_state : int, RandomState instance or None, default
+--- economics statsmodels.tsa.vector_ar.irf.IRAnalysis.cum_errband_mc
+  IRF Monte Carlo integrated error bands of cumulative effect [...] IRF Monte Carlo integrated error bands of cumulative effect
+
+######## coordinate descent
+--- economics statsmodels.regression.mixed_linear_model.MixedLM.fit_regularized
+  Fit a model in which the fixed effects parameters are penalized. The dependence parameters are held fixed at their estimated values in the unpenalized model. Parameters ---------- method : str of Penalty object Method for regularization. If a string, must be ' [...] ovariance structure is not updated as the fixed effects parameters are varied. The algorithm used here for L1 regularization is a"shooting" or cyclic coordinate descent algorithm. If method is 'l1', then `fe_pen` and `cov_pen` are used to obtain the covariance structure, but are ignored during the L
+--- learning sklearn.linear_model._coordinate_descent.enet_path
+  Compute elastic net path with coordinate descent. The elastic net optimization function varies for mono and multi-outputs. For mono-output tasks it is:: 1 / (2 * n_samples) * ||y - Xw||^2_2 + alpha * l1_ratio * ||w||_1 + 0.5 * alpha * (1 - l1_ratio) * ||w||^2_ [...] Compute elastic net path with coordinate descent. The elastic net optimization function varies for mono and multi-outputs. For mono-output tasks it is:: 1 / (2 * n_samples) * ||y -
+
+######## steady state
+--- signals scipy.signal._signaltools.sosfilt_zi
+  Construct initial conditions for sosfilt for step response steady-state. Compute an initial state `zi` for the `sosfilt` function that corresponds to the steady state of the step response. A typical use of this function is to set the initial state so that the  [...] Construct initial conditions for sosfilt for step response steady-state. Compute an initial state `zi` for the `sosfilt` function that corresponds to the steady state of the step response. A typical use of thi
+--- learning sklearn.semi_supervised._label_propagation.LabelPropagation.__init__
+  Label Propagation classifier. Read more in the :ref:`User Guide <label_propagation>`. Parameters ---------- kernel : {'knn', 'rbf'} or callable, default='rbf' String identifier for kernel function to use or the kernel function itself. Only 'rbf' and 'knn' stri [...] : int, default=1000 Change maximum number of iterations allowed. tol : float, default=1e-3 Convergence tolerance: threshold to consider the system at steady state. n_jobs : int, default=None The number of parallel jobs to run. ``None`` means 1 unless in a :obj:`joblib.parallel_backend` context. ``-1
+
+######## cross validation
+--- learning sklearn.calibration.CalibratedClassifierCV.__init__
+  Calibrate probabilities using isotonic, sigmoid, or temperature scaling. This class uses cross-validation to both estimate the parameters of a classifier and subsequently calibrate a classifier. With `ensemble=True`, for each cv split it fits a copy of the bas [...] Calibrate probabilities using isotonic, sigmoid, or temperature scaling. This class uses cross-validation to both estimate the parameters of a classifier and subsequently calibrate a classifier. With `ensemble=True`, for each cv split it fits a 
+--- chemistry rdkit.ML.Neural.CrossValidate.CrossValidationDriver
+  **Arguments** - examples: the full set of examples - attrs: a list of attributes to consider in the tree building *This argument is ignored* - nPossibleVals: a list of the number of possible values each variable can adopt *This argument is ignored* - holdOutFr [...]  None, one hidden layer containing the same number of nodes as the input layer will be used **Returns** a 2-tuple containing: 1) the net 2) the cross-validation error of the net **Note** At the moment, this is specific to nets with only one output
+
+######## Euler
+--- neuroscience brian2.stateupdaters.explicit.ExplicitStateUpdater._non_stochastic_part
+  An object that can be used for defining state updaters via a simple description (see below). Resulting instances can be passed to the ``method`` argument of the `NeuronGroup` constructor. As other state updater functions the `ExplicitStateUpdater` objects are  [...] states and discrete times, ``x_new = x + dt*f(x, t)`` is therefore understood as :math:`x_{i+1} = x_i + dt f(x_i, t_i)`, yielding the correct forward Euler integration. If the integrator has to refer to the time at the end of the timestep, simply use ``t + dt`` instead of ``t``. See also -------- eu
+--- sound librosa.util.utils.phasor
+  Construct a complex phasor representation from angles. When `mag` is not provided, this is equivalent to: z = np.cos(angles) + 1j * np.sin(angles) or by Euler's formula: z = np.exp(1j * angles) When `mag` is provided, this is equivalent to: z = mag * np.exp(1j [...] struct a complex phasor representation from angles. When `mag` is not provided, this is equivalent to: z = np.cos(angles) + 1j * np.sin(angles) or by Euler's formula: z = np.exp(1j * angles) When `mag` is provided, this is equivalent to: z = mag * np.exp(1j * angles) This function should be more eff
+
+######## Newton
+--- signals scipy.signal._filter_design.besselap
+  Return (z,p,k) for analog prototype of an Nth-order Bessel filter. Parameters ---------- N : int The order of the filter. norm : {'phase', 'delay', 'mag'}, optional Frequency normalization: ``phase`` The filter is normalized such that the phase response reache [...] n Methods for Finding all Zeros of a Polynomial Simultaneously", Mathematics of Computation, Vol. 27, No. 122, April 1973 .. [5] Ehrlich, "A modified Newton method for polynomials", Communications of the ACM, Vol. 10, Issue 2, pp. 107-108, Feb. 1967, :doi:`10.1145/363067.363115`. .. [6] Miller and B
+--- mechanics mujoco.mjx.third_party.mujoco_warp._src.solver._cholesky_factorize_solve
+  Cholesky factorize ctx.h and form the Newton search direction. If skip_unchanged is True (blocked path only), worlds where no constraints changed reuse the cached factorization in hfactor instead of refactorizing. [...] Cholesky factorize ctx.h and form the Newton search direction. If skip_unchanged is True (blocked path only), worlds where no constraints changed reuse the cached factorization in hfactor 
+
+######## breadth first
+--- learning sklearn.neighbors._kde.KernelDensity.__init__
+  Kernel Density Estimation. Read more in the :ref:`User Guide <kernel_density>`. Parameters ---------- bandwidth : float or {"scott", "silverman"}, default=1.0 The bandwidth of the kernel. If bandwidth is a float, it defines the bandwidth of the kernel. If band [...] o faster execution. rtol : float, default=0 The desired relative tolerance of the result. A larger tolerance will generally lead to faster execution. breadth_first : bool, default=True If true (default), use a breadth-first approach to the problem. Otherwise use a depth-first approach. leaf_size : i
+--- physics sympy.physics.quantum.identitysearch.bfs_identity_search
+  Constructs a set of gate identities from the list of possible gates. Performs a breadth first search over the space of gate identities. This allows the finding of the shortest gate identities first. Parameters ========== gate_list : list, Gate A list of Gates  [...] Constructs a set of gate identities from the list of possible gates. Performs a breadth first search over the space of gate identities. This allows the finding of the shortest gate identities first. Parameters ========== gate_list

@@ -1,0 +1,39 @@
+Judged by the agent that made the counts, one judge, not blind. "Good" = really different fields AND really the same build (the same relations hold for the same reason).
+CODE, same routine called (code_eye.txt): 0 of 10 good
+ brentq     random graph from a kernel / fit of a gamma distribution          no: both need the zero of some function
+ beta       pitch tracking / random numbers                                   no
+ interp     histogram equalisation / mean score curve                         no
+ BSpline    spline features / sum of uniform variables                        no
+ boxcox     exponential smoothing / power transformer                         same build, but statistics twice
+ fft        density from characteristic function / polynomial sketch          no
+ interp1d   harmonics of a sound / trapped particles                          no
+ mode       most frequent value / descriptive statistics                      same build, but statistics twice
+ root_scalar fit of a von Mises distribution / wrapper                        no
+ rankdata   ranking score / midranks                                          no
+NAMED METHOD (named_eye.txt): 1 of 10 good
+ line search        generalised linear model / correlation matrix             same method, statistics twice
+ Huber              regression loss / robust norm                             same, statistics twice
+ autocorrelation    only mentioned in an example on one side                  no
+ Monte Carlo        random features / error bands                             no: "draw at random" only
+ coordinate descent penalised regression / penalised regression               same problem, statistics twice
+ steady state       start value of a digital filter / label spreading         GOOD: both are the rest point of a linear step x -> Ax + b
+ cross validation   calibration / neural net in a chemistry package           same, machine learning twice
+ Euler              Euler's step for equations / Euler's formula e^(ix)       no: false friend
+ Newton             cited title / search direction                            no
+ breadth first      tree of data points / search for gate identities          no: same order of visiting, different task
+FORMULAS (formulas_count.txt): all 10 linking forms judged, 1 good
+ products  x/r^2: field of a charge / heat flow from a point source           GOOD: something spreads evenly over a sphere
+ products  the other five (xy, x/y, x, xyz/u, xy/z)                           no: "proportional to" only
+ others    1/sqrt(1-v^2) twice: mass, charge density                          same law (relativity), not two fields
+ others    1/(1+x) twice: Doppler, dielectric, elasticity; gas, moving charge no: accident of algebra
+LEAN, same statement shape (shapes_eye.txt): 3 of 10 good, and "different field" only in the sense of different data types of one library
+ contains / any_or         membership survives a union                         same, both containers
+ then / dand               first part of a conjunction                        copy of one text (names translated)
+ isNe_then / isEmpty       map that turns joining into or / and               GOOD
+ suffix / sub_lt_sub       adding the same on both sides keeps the order      GOOD
+ ofBitVec_pow / natAbs_pow map that respects powers                           same, numbers twice
+ cpop / wp_mono            a step that keeps the order                        GOOD, but very general
+ toArray_append / join     f(x) + y = f(x + g y)                              no: accident of notation
+ Equiv.inner / prefix      A implies B                                        no
+ Perm / Equiv              sameness read off the list                         same, containers twice
+ reverse / natAdd          two maps may be swapped                            no: too general

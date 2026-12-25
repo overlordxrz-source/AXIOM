@@ -1,0 +1,277 @@
+
+######## scipy.optimize.brentq
+--- networks networkx.generators.random_graphs.random_kernel_graph (networkx/generators/random_graphs.py:1313)
+Returns an random graph based on the specified kernel.
+
+The algorithm chooses each of the $[n(n-1)]/2$ possible edges with
+probability specified by a kernel $\kappa(x,y)$ [1]_.  The kernel
+$\kappa(x,y)$ must be a symmetric (in $x,y$), non-negative,
+bounded function.
+
+Parameters
+----------
+n : int
+    The number of nodes
+kernel_integral : function
+    Function that returns the definite integral of the kernel $\kappa(x
+--- probability scipy.stats._continuous_distns.gamma_gen.fit (scipy/stats/_continuous_distns.py:3687)
+A gamma continuous random variable.
+
+%(before_notes)s
+
+See Also
+--------
+erlang, expon
+
+Notes
+-----
+The probability density function for `gamma` is:
+
+.. math::
+
+    f(x, a) = \frac{x^{a-1} e^{-x}}{\Gamma(a)}
+
+for :math:`x \ge 0`, :math:`a > 0`. Here :math:`\Gamma(a)` refers to the
+gamma function.
+
+`gamma` takes ``a`` as a shape parameter for :math:`a`.
+
+When :math:`a` is an integer, `gamma` reduces to the Erlang
+dist
+
+######## scipy.stats.beta
+--- sound librosa.core.pitch.pyin (librosa/core/pitch.py:652)
+Fundamental frequency (F0) estimation using probabilistic YIN (pYIN).
+
+pYIN [#]_ is a modificatin of the YIN algorithm [#]_ for fundamental frequency (F0) estimation.
+In the first step of pYIN, F0 candidates and their probabilities are computed using the YIN algorithm.
+In the second step, Viterbi decoding is used to estimate the most likely F0 sequence and voicing flags.
+
+.. [#] Mauch, Matthias, and Simon Dixon.
+    
+--- economics statsmodels.distributions.bernstein.BernsteinDistribution.rvs (statsmodels/distributions/bernstein.py:175)
+Generate random numbers from distribution.
+
+Parameters
+----------
+nobs : int
+    Number of random observations to generate.
+
+######## numpy.interp
+--- images skimage.exposure.exposure.equalize_hist (skimage/exposure/exposure.py:359)
+Return image after histogram equalization.
+
+Parameters
+----------
+image : array
+    Image array.
+nbins : int, optional
+    Number of bins for image histogram. Note: this argument is
+    ignored for integer images, for which each integer is its own
+    bin.
+mask : ndarray of bools or 0s and 1s, optional
+    Array of same shape as `image`. Only points at which mask == True
+    are used for the equalization, which is ap
+--- learning sklearn.model_selection._classification_threshold._mean_interpolated_score (sklearn/model_selection/_classification_threshold.py:471)
+Compute the mean interpolated score across folds by defining common thresholds.
+
+Parameters
+----------
+target_thresholds : ndarray of shape (thresholds,)
+    The thresholds to use to compute the mean score.
+
+cv_thresholds : ndarray of shape (n_folds, thresholds_fold)
+    The thresholds used to compute the scores for each fold.
+
+cv_scores : ndarray of shape (n_folds, thresholds_fold)
+    The scores computed for each t
+
+######## scipy.interpolate.BSpline
+--- learning sklearn.preprocessing._polynomial.SplineTransformer.transform (sklearn/preprocessing/_polynomial.py:981)
+Transform each feature data to B-splines.
+
+Parameters
+----------
+X : array-like of shape (n_samples, n_features)
+    The data to transform.
+
+Returns
+-------
+XBS : {ndarray, sparse matrix} of shape (n_samples, n_features * n_splines)
+    The matrix of features, where n_splines is the number of bases
+    elements of the B-splines, n_knots + degree - 1.
+--- probability scipy.stats._continuous_distns.irwinhall_gen._cardbspl (scipy/stats/_continuous_distns.py:9489)
+An Irwin-Hall (Uniform Sum) continuous random variable.
+
+An `Irwin-Hall <https://en.wikipedia.org/wiki/Irwin-Hall_distribution/>`_
+continuous random variable is the sum of :math:`n` independent
+standard uniform random variables [1]_ [2]_.
+
+%(before_notes)s
+
+Notes
+-----
+Applications include `Rao's Spacing Test
+<https://jammalam.faculty.pstat.ucsb.edu/html/favorite/test.htm>`_,
+a more powerful alternative to the Raylei
+
+######## scipy.stats.boxcox
+--- economics statsmodels.tsa.holtwinters.model.ExponentialSmoothing._boxcox (statsmodels/tsa/holtwinters/model.py:325)
+Holt Winter's Exponential Smoothing
+
+Parameters
+----------
+endog : array_like
+    The time series to model.
+trend : {"add", "mul", "additive", "multiplicative", None}, optional
+    Type of trend component.
+damped_trend : bool, optional
+    Should the trend component be damped.
+seasonal : {"add", "mul", "additive", "multiplicative", None}, optional
+    Type of seasonal component.
+seasonal_periods : int, optional
+    T
+--- learning sklearn.preprocessing._data.PowerTransformer._box_cox_optimize (sklearn/preprocessing/_data.py:3599)
+Find and return optimal lambda parameter of the Box-Cox transform by
+MLE, for observed data x.
+
+We here use scipy builtins which uses the brent optimizer.
+
+######## scipy.fft.fft
+--- probability scipy.stats._levy_stable.pdf_from_cf_with_fft (scipy/stats/_levy_stable/__init__.py:1174)
+Calculates pdf from characteristic function.
+
+Uses fast Fourier transform with Newton-Cotes integration following [WZ].
+Defaults to using Simpson's method (3-point Newton-Cotes integration).
+
+Parameters
+----------
+cf : callable
+    Single argument function from float -> complex expressing a
+    characteristic function for some distribution.
+h : Optional[float]
+    Step size for Newton-Cotes integration. Default: 0.01
+--- learning sklearn.kernel_approximation.PolynomialCountSketch.transform (sklearn/kernel_approximation.py:180)
+Generate the feature map approximation for X.
+
+Parameters
+----------
+X : {array-like}, shape (n_samples, n_features)
+    New data, where `n_samples` is the number of samples
+    and `n_features` is the number of features.
+
+Returns
+-------
+X_new : array-like, shape (n_samples, n_components)
+    Returns the instance itself.
+
+######## scipy.interpolate.interp1d
+--- sound librosa.core.harmonic.interp_harmonics (librosa/core/harmonic.py:138)
+Compute the energy at harmonics of time-frequency representation.
+
+Given a frequency-based energy representation such as a spectrogram
+or tempogram, this function computes the energy at the chosen harmonics
+of the frequency axis.  (See examples below.)
+The resulting harmonic array can then be used as input to a salience
+computation.
+
+Parameters
+----------
+x : np.ndarray
+    The input energy
+freqs : np.ndarray, shape=
+--- plasma simsopt.mhd.bootstrap.compute_trapped_fraction (simsopt/mhd/bootstrap.py:27)
+Compute the effective fraction of trapped particles, which enters
+several formulae for neoclassical transport, as well as several
+quantities that go into its calculation.  The input data can be
+provided on a uniform grid of arbitrary toroidal and poloidal
+angles that need not be straight-field-line angles.
+
+The trapped fraction ``f_t`` has a standard definition in neoclassical theory:
+
+.. math::
+    f_t = 1 - \frac{3
+
+######## scipy.stats.mode
+--- learning sklearn.impute._base._most_frequent (sklearn/impute/_base.py:57)
+Compute the most frequent value in a 1d array extended with
+[extra_value] * n_repeat, where extra_value is assumed to be not part
+of the array.
+--- economics statsmodels.stats.descriptivestats.Description.numeric (statsmodels/stats/descriptivestats.py:379)
+Descriptive statistics for numeric data
+
+Returns
+-------
+DataFrame
+    The statistics of the numeric columns
+
+######## scipy.optimize.root_scalar
+--- probability scipy.stats._continuous_distns.vonmises_gen.fit (scipy/stats/_continuous_distns.py:11301)
+A Von Mises continuous random variable.
+
+%(before_notes)s
+
+See Also
+--------
+scipy.stats.vonmises_fisher : Von-Mises Fisher distribution on a
+                              hypersphere
+
+Notes
+-----
+The probability density function for `vonmises` and `vonmises_line` is:
+
+.. math::
+
+    f(x, \kappa) = \frac{ \exp(\kappa \cos(x)) }{ 2 \pi I_0(\kappa) }
+
+for :math:`-\pi \le x \le \pi`, :math:`\kappa \ge 0`. :math:`I_0` is
+--- plasma desc.backend.root_scalar (desc/backend.py:958)
+Find x where fun(x, *args) == 0.
+
+Parameters
+----------
+fun : callable
+    Function to find the root of. Should have a signature of the form
+    fun(x, *args)- > float.
+x0 : float
+    Initial guess for the root.
+jac : callable
+    Jacobian of fun, should have a signature of the form jac(x, *args) -> float.
+    Defaults to using jax.jacfwd
+args : tuple, optional
+    Additional arguments to pass to fun and jac.
+tol : f
+
+######## scipy.stats.rankdata
+--- learning sklearn.metrics._ranking.label_ranking_average_precision_score (sklearn/metrics/_ranking.py:1421)
+Compute ranking-based average precision.
+
+Label ranking average precision (LRAP) is the average over each ground
+truth label assigned to each sample, of the ratio of true vs. total
+labels with lower score.
+
+This metric is used in multilabel ranking problem, where the goal
+is to give better rank to the labels associated to each sample.
+
+The obtained score is always strictly greater than 0 and
+the best value is 1.
+
+Rea
+--- economics statsmodels.stats.nonparametric.rankdata_2samp (statsmodels/stats/nonparametric.py:25)
+Compute midranks for two samples
+
+Parameters
+----------
+x1, x2 : array_like
+    Original data for two samples that will be converted to midranks.
+
+Returns
+-------
+rank1 : ndarray
+    Midranks of the first sample in the pooled sample.
+rank2 : ndarray
+    Midranks of the second sample in the pooled sample.
+ranki1 : ndarray
+    Internal midranks of the first sample.
+ranki2 : ndarray
+    Internal midranks of the second s

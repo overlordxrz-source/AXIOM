@@ -1,0 +1,10 @@
+routines linking 2 or more fields 57 | after merging near-copies by hand (list FAM) 33 | functions with a method call 720
+raw cross-field pairs 2306
+biggest routines hold [('scipy.stats.norm', 23), ('scipy.optimize.minimize', 13), ('scipy.stats.chi2', 11), ('numpy.interp', 7)] percent of them
+routines per field {'economics': 33, 'probability': 21, 'learning': 20, 'images': 18, 'plasma': 17, 'sound': 14, 'astronomy': 13, 'signals': 10, 'networks': 7, 'biology': 2, 'neuroscience': 2, 'chemistry': 1, 'mechanics': 1}
+median overlap: true 0.028, random same two fields with other routines 0.015, random any documented 0.005
+tell-tale by shared words: against functions with other routines 0.64, against any documented 0.73, routine words removed 0.61
+contrast: true pairs (one per routine) with at least one false partner of equal or higher overlap among functions with other routines: 55 of 57, median number of such partners 123
+control, routines dealt again at random: 98 link 2 or more fields (real: 57)
+functions that join 2 or more different methods 115, from 2 or more library areas 45 [('economics', 28), ('images', 4), ('sound', 3), ('learning', 3), ('probability', 3), ('plasma', 2), ('astronomy', 1), ('signals', 1)]
+different combinations of areas: 85

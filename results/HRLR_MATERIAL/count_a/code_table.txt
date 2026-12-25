@@ -1,0 +1,105 @@
+files that could not be parsed: 0
+{'files': 3028, 'functions': 38729, 'documented': 29399, 'too short a description': 9330, 'skipped files': 2240}
+field: documented functions, of these with a call to a general method routine
+astronomy        4622     24
+biology          3637      4
+chemistry        2309      2
+economics        4054    339
+images            822     99
+learning         3192     50
+mechanics        1156      1
+networks         1555     20
+neuroscience     2535      4
+plasma           2353     48
+probability      2471     67
+signals           383     31
+sound             310     31
+
+method: routines called at all 185, called from at least 2 fields 57, at least 3 fields 22
+  numpy.interp                                  8 fields astronomy:6 biology:1 economics:2 images:2 learning:2 plasma:2 probability:3 signals:2
+  numpy.convolve                                6 fields astronomy:1 images:2 neuroscience:1 probability:1 signals:3 sound:1
+  scipy.fft.fft                                 5 fields economics:1 learning:1 plasma:4 probability:2 signals:10
+  scipy.fft.ifft                                5 fields economics:1 learning:1 plasma:4 probability:2 signals:7
+  scipy.interpolate.interp1d                    5 fields economics:6 learning:2 plasma:5 probability:2 sound:3
+  scipy.optimize.minimize_scalar                5 fields astronomy:1 learning:1 plasma:1 probability:1 signals:1
+  heapq                                         4 fields biology:2 images:2 learning:5 networks:12
+  numpy.polyfit                                 4 fields astronomy:1 plasma:1 probability:1 sound:1
+  scipy.integrate.quad                          4 fields astronomy:1 economics:3 plasma:2 probability:13
+  scipy.optimize.brentq                         4 fields astronomy:1 economics:13 networks:1 probability:5
+  scipy.optimize.least_squares                  4 fields astronomy:1 economics:2 mechanics:1 plasma:5
+  scipy.optimize.minimize                       4 fields economics:9 learning:10 plasma:10 probability:1
+  scipy.stats.norm                              4 fields astronomy:2 economics:88 images:1 learning:3
+  numpy.roots                                   3 fields economics:6 plasma:1 signals:2
+  scipy.interpolate.BSpline                     3 fields astronomy:1 learning:2 probability:1
+  scipy.optimize.fmin                           3 fields astronomy:2 economics:11 probability:1
+  scipy.optimize.leastsq                        3 fields astronomy:2 economics:3 images:1
+  scipy.optimize.newton                         3 fields plasma:1 probability:1 signals:2
+  scipy.optimize.root                           3 fields economics:1 plasma:2 probability:1
+  scipy.signal.convolve                         3 fields economics:4 images:1 sound:1
+  scipy.stats.chi2                              3 fields astronomy:1 economics:82 learning:2
+  scipy.stats.f                                 3 fields economics:27 images:1 learning:1
+  bisect                                        2 fields chemistry:2 networks:2
+  numpy.correlate                               2 fields economics:1 signals:1
+  numpy.gradient                                2 fields images:7 sound:2
+  scipy.csgraph.minimum_spanning_tree           2 fields learning:2 probability:1
+  scipy.csgraph.shortest_path                   2 fields images:1 learning:1
+  scipy.fft.fftn                                2 fields economics:2 images:5
+  scipy.fft.ifftn                               2 fields economics:2 images:7
+  scipy.fft.irfft                               2 fields economics:1 signals:5
+  scipy.interpolate.InterpolatedUnivariateSpline 2 fields plasma:5 probability:2
+  scipy.interpolate.RectBivariateSpline         2 fields images:1 plasma:1
+  scipy.ndimage.convolve                        2 fields images:12 sound:2
+  scipy.ndimage.maximum_filter1d                2 fields images:1 sound:2
+  scipy.ndimage.median_filter                   2 fields images:4 sound:1
+  scipy.optimize.LinearConstraint               2 fields plasma:3 probability:1
+  scipy.optimize.brent                          2 fields economics:2 probability:3
+  scipy.optimize.fmin_l_bfgs_b                  2 fields economics:1 sound:1
+  scipy.optimize.fmin_slsqp                     2 fields astronomy:1 economics:1
+  scipy.optimize.fminbound                      2 fields economics:2 probability:1
+  scipy.optimize.fsolve                         2 fields economics:1 probability:4
+  scipy.optimize.linear_sum_assignment          2 fields learning:1 networks:2
+  scipy.optimize.linprog                        2 fields learning:1 networks:1
+  scipy.optimize.nnls                           2 fields learning:1 sound:1
+  scipy.optimize.root_scalar                    2 fields plasma:2 probability:10
+  scipy.signal.fftconvolve                      2 fields economics:1 images:1
+  scipy.signal.get_window                       2 fields images:1 sound:1
+  scipy.signal.lfilter                          2 fields economics:8 sound:5
+  scipy.signal.resample                         2 fields neuroscience:2 sound:1
+  scipy.stats.bernoulli                         2 fields economics:1 networks:1
+  scipy.stats.beta                              2 fields economics:5 sound:1
+  scipy.stats.boxcox                            2 fields economics:5 learning:1
+  scipy.stats.mode                              2 fields economics:1 learning:2
+  scipy.stats.pearsonr                          2 fields images:1 networks:1
+  scipy.stats.rankdata                          2 fields economics:1 learning:3
+  scipy.stats.scoreatpercentile                 2 fields economics:3 signals:1
+  scipy.stats.truncnorm                         2 fields learning:1 plasma:1
+
+special: routines called at all 97, called from at least 2 fields 28, at least 3 fields 6
+  scipy.special.comb                            5 fields astronomy:1 economics:5 learning:4 probability:5 signals:2
+  scipy.special.gammaln                         4 fields astronomy:1 economics:13 learning:3 probability:40
+  scipy.special.binom                           3 fields learning:2 probability:6 signals:1
+  scipy.special.digamma                         3 fields economics:4 learning:4 probability:7
+  scipy.special.factorial                       3 fields astronomy:2 economics:6 plasma:1
+  scipy.special.logsumexp                       3 fields economics:2 learning:1 probability:8
+  scipy.special.beta                            2 fields economics:1 probability:16
+  scipy.special.betainc                         2 fields economics:1 probability:5
+  scipy.special.betaincinv                      2 fields astronomy:1 probability:1
+  scipy.special.betaln                          2 fields learning:1 probability:13
+  scipy.special.chdtrc                          2 fields learning:1 probability:1
+  scipy.special.ellipk                          2 fields plasma:3 signals:4
+  scipy.special.erf                             2 fields learning:1 probability:5
+  scipy.special.erfinv                          2 fields astronomy:2 probability:1
+  scipy.special.expit                           2 fields learning:5 probability:9
+  scipy.special.fdtrc                           2 fields learning:1 probability:3
+  scipy.special.gamma                           2 fields learning:2 probability:18
+  scipy.special.gammainc                        2 fields learning:1 probability:15
+  scipy.special.gammaincinv                     2 fields astronomy:1 probability:13
+  scipy.special.hyp2f1                          2 fields economics:1 probability:2
+  scipy.special.inv_boxcox                      2 fields economics:2 probability:1
+  scipy.special.kv                              2 fields learning:1 probability:4
+  scipy.special.kve                             2 fields probability:1 signals:1
+  scipy.special.lambertw                        2 fields probability:2 signals:1
+  scipy.special.polygamma                       2 fields economics:3 probability:1
+  scipy.special.stdtrit                         2 fields mechanics:1 probability:2
+  scipy.special.xlogy                           2 fields learning:5 probability:23
+  scipy.special.zeta                            2 fields networks:1 probability:6

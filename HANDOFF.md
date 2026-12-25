@@ -12,7 +12,7 @@
 
 |work|state|next step|
 |---|---|---|
-|**Loop count, PAIRS1**|**final:** [recounted by a fresh agent](research/reviews/REVIEW_PAIRS1.md). A 54, C .10%, D 29.0%, N1 138 met; **N2 52 of 100, not met: outcome 2, no pass, no learner.** Never run the count again. [Where the 19 blocks come from](results/PAIRS1/blocks/READING.md): mostly our language and a definition of mine|**the owner decides** whether the loop field closes for good for the wipe test (my advice: yes; keep the table as a test bench for instruments)|
+|**Loop count, PAIRS1**|**final:** [recounted by a fresh agent](research/reviews/REVIEW_PAIRS1.md). A 54, C .10%, D 29.0%, N1 138 met; **N2 52 of 100, not met: outcome 2, no pass, no learner.** Never run the count again. [Where the 19 blocks come from](results/PAIRS1/blocks/READING.md): largely the simplest formulas of our language; whether that is the language or nature is open|**the owner decides** whether the loop field closes for good for the wipe test (my advice: yes; keep the table as a test bench for instruments)|
 |**HRLR**|[assessment](research/assessments/hrlr/ASSESSMENT.md), [own record](research/assessments/hrlr/OWN_RECORD.md), [literature](research/assessments/hrlr/LITERATURE.md), [material](research/assessments/hrlr/MATERIAL.md); reviews: [citations](research/reviews/REVIEW_HRLR_CITATIONS.md), [definitions, N, blocks](research/reviews/REVIEW_VC_HRLR_TEXTS_AND_BLOCKS.md), [test design](research/reviews/REVIEW_HRLR_TESTS.md)|**in work:** material count and a reviewer of the test designs are running; then sections 8, 9 and 12 of the assessment are filled and the report goes to the owner|
 |**Join or history?**|proposed (128 short transfers), needs training and so the owner's yes|after the owner's answer on the above|
 

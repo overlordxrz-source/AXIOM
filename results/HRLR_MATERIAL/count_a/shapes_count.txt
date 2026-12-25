@@ -1,0 +1,312 @@
+theorems kept 34504 dropped (reserved, other or machine-made) 23574 {'maps and sets': 11607, 'sequences': 8755, 'machine words': 6962, 'numbers': 3974, 'program logic': 1172, 'truth values': 867, 'optional values': 710, 'order': 457}
+control, must be the same shape: Nat.add_assoc and List.append_assoc True | must differ: Nat.add_assoc and Nat.add_comm True
+shapes with at least 0 symbols: 15775, in 2 or more fields 475, in 3 or more 136
+shapes with at least 4 symbols: 12994, in 2 or more fields 199, in 3 or more 41
+shapes with at least 5 symbols: 10816, in 2 or more fields 72, in 3 or more 13
+shapes with at least 7 symbols: 6865, in 2 or more fields 13, in 3 or more 1
+shapes with at least 9 symbols: 4184, in 2 or more fields 2, in 3 or more 0
+shapes with at least 12 symbols: 2030, in 2 or more fields 1, in 3 or more 0
+of the 199 shapes with at least 4 symbols: some cross-field pair carries the very same last name 43, every cross-field pair shares a name word 71
+field sets [('machine words + numbers', 31), ('optional values + sequences', 28), ('machine words + sequences', 20), ('maps and sets + sequences', 16), ('numbers + sequences', 15), ('order + truth values', 12), ('numbers + program logic', 9), ('maps and sets + optional values', 6)]
+tell-tale by shared name words 0.70; true pairs with no shared name word 54%, random pairs 92%
+contrast: drawn pairs with a false partner (other shape, other field) sharing at least as many name words: 190 of 199
+
+of the classes below, laws (not mere operations): 32 ; with 3 or more fields 18 : LawfulBEq LawfulMonad LawfulMonadAttach LawfulMonadLift Lean.Grind.NoNatZeroDivisors ReflBEq Std.Antisymm Std.Associative Std.Asymm Std.Commutative Std.IdempotentOp Std.Irrefl Std.IsLinearOrder Std.IsLinearPreorder Std.IsPartialOrder Std.IsPreorder Std.LawfulCommIdentity Std.LawfulIdentity Std.LawfulOrderBEq Std.LawfulOrderLT Std.LawfulOrderLeftLeaningMax Std.LawfulOrderLeftLeaningMin Std.LawfulOrderMax Std.LawfulOrderMin Std.LawfulOrderOrd Std.MaxEqOr Std.MinEqOr Std.Refl Std.Total Std.Trichotomous Trans WeaklyLawfulMonadAttach
+declared laws and structures (classes) with instances in 2 or more fields: 96 of 227
+  BEq                                    truth values:3 sequences:5 numbers:5 order:6 optional values:1 maps and sets:10 machine words:1
+  Inhabited                              truth values:18 program logic:8 numbers:9 sequences:6 order:1 machine words:10 maps and sets:11
+  Decidable                              truth values:23 optional values:7 numbers:20 sequences:48 machine words:48 order:2 maps and sets:17
+  Trans                                  truth values:1 numbers:8 order:4 sequences:17 optional values:1 maps and sets:7 program logic:2
+  LE                                     optional values:2 numbers:3 sequences:4 machine words:8 truth values:1 order:7 program logic:1
+  Std.LawfulIdentity                     truth values:7 numbers:10 sequences:1 optional values:3 order:1 machine words:11
+  LawfulBEq                              truth values:2 optional values:3 sequences:3 numbers:2 order:3 maps and sets:3
+  ReflBEq                                truth values:2 optional values:3 sequences:3 numbers:2 order:1 maps and sets:3
+  LT                                     optional values:2 numbers:3 sequences:4 machine words:8 truth values:1 order:6
+  Std.Associative                        truth values:5 numbers:16 sequences:1 order:5 optional values:2 machine words:55
+  Repr                                   sequences:4 program logic:1 numbers:3 order:1 machine words:8 maps and sets:9
+  Std.Commutative                        truth values:5 numbers:15 optional values:1 machine words:55 order:1
+  Subsingleton                           truth values:9 program logic:1 numbers:2 machine words:1 optional values:1
+  Max                                    optional values:2 numbers:4 truth values:1 order:6 machine words:10
+  Min                                    optional values:2 numbers:3 truth values:1 order:5 machine words:10
+  Std.IdempotentOp                       truth values:4 order:3 numbers:8 optional values:3 machine words:22
+  Coe                                    truth values:2 sequences:1 optional values:1 numbers:1 maps and sets:17
+  Std.IsLinearOrder                      order:8 numbers:4 optional values:1 machine words:11 sequences:3
+  Std.LawfulOrderLT                      order:7 numbers:4 optional values:1 machine words:11 sequences:3
+  Monad                                  program logic:9 optional values:1 sequences:3 numbers:1
+  Std.Antisymm                           numbers:2 order:7 sequences:1 optional values:1
+  ToString                               program logic:1 machine words:14 numbers:1 sequences:3
+  Std.LinearOrderPackage                 order:2 machine words:6 sequences:4 numbers:2
+  Setoid                                 truth values:1 sequences:1 maps and sets:1
+  ForIn                                  program logic:2 sequences:11 maps and sets:10
+  OfNat                                  program logic:1 numbers:4 machine words:11
+  Mul                                    numbers:4 machine words:11 sequences:1
+  Add                                    numbers:4 machine words:11 sequences:1
+  Neg                                    numbers:4 machine words:11 sequences:1
+  Sub                                    numbers:4 machine words:11 sequences:1
+  Membership                             sequences:13 optional values:1 maps and sets:10
+  GetElem                                sequences:7 machine words:1 maps and sets:1
+  ForM                                   sequences:10 optional values:1 maps and sets:9
+  Std.IsPreorder                         order:5 optional values:1 numbers:1
+  Std.IsPartialOrder                     order:4 optional values:1 numbers:1
+  Std.IsLinearPreorder                   order:7 optional values:1 numbers:1
+  Std.LawfulOrderMin                     order:7 numbers:1 optional values:1
+  Std.LawfulOrderMax                     order:7 numbers:1 optional values:1
+  Std.Refl                               order:3 optional values:1 sequences:3
+  Std.Total                              order:7 optional values:1 sequences:3
+  Hashable                               sequences:1 machine words:16 numbers:1
+  Ord                                    order:30 sequences:1 optional values:1
+  Std.LawfulOrderOrd                     numbers:2 order:6 sequences:3
+  Nonempty                               truth values:10 sequences:3
+  CoeTail                                truth values:1 numbers:1
+  OrElse                                 program logic:1 optional values:1
+  MonadAttach                            program logic:11 optional values:1
+  WeaklyLawfulMonadAttach                program logic:8 optional values:1
+  LawfulMonadAttach                      program logic:7 optional values:2
+  MonadLift                              program logic:7 sequences:2
+  MonadExceptOf                          program logic:8 optional values:1
+  Alternative                            optional values:1 program logic:4
+  Functor                                optional values:1 sequences:4
+  Std.Trichotomous                       numbers:1 order:4
+  IntCast                                numbers:4 machine words:1
+  NatCast                                numbers:4 machine words:1
+  EmptyCollection                        sequences:5 maps and sets:10
+  XorOp                                  numbers:2 machine words:11
+  ShiftLeft                              numbers:2 machine words:10
+  AndOp                                  numbers:2 machine words:11
+  OrOp                                   numbers:2 machine words:11
+  ShiftRight                             numbers:2 machine words:10
+  Div                                    numbers:3 machine words:11
+  Mod                                    numbers:2 machine words:11
+  HAppend                                sequences:2 machine words:1
+  ForIn'                                 sequences:20 optional values:1
+  LawfulMonad                            program logic:14 sequences:3
+  LawfulMonadLift                        program logic:8 sequences:2
+  Std.MaxEqOr                            order:3 optional values:1
+  Std.MinEqOr                            order:3 optional values:1
+  Std.LawfulOrderBEq                     order:9 numbers:1
+  Std.Asymm                              order:4 sequences:4
+  Std.LawfulOrderLeftLeaningMax          order:5 numbers:1
+  Std.LawfulOrderLeftLeaningMin          order:6 numbers:1
+  Std.Irrefl                             order:3 sequences:3
+  Std.LawfulCommIdentity                 numbers:2 machine words:44
+  HShiftRight                            numbers:3 machine words:2
+  Complement                             numbers:1 machine words:11
+  HShiftLeft                             numbers:3 machine words:2
+  Pow                                    machine words:11 numbers:3
+  WellFoundedRelation                    sequences:3 program logic:1
+  Std.Iterators.Finite                   sequences:21 maps and sets:3
+  Std.IteratorLoop                       sequences:21 maps and sets:3
+  Std.Iterator                           sequences:22 maps and sets:3
+  Std.ToIterator                         sequences:5 maps and sets:28
+  Std.Slice.Self                         sequences:1 maps and sets:1
+  Std.Roc.Sliceable                      sequences:4 maps and sets:11
+  Std.Rii.Sliceable                      sequences:4 maps and sets:11
+  Std.Rio.Sliceable                      sequences:4 maps and sets:11
+  Std.Rcc.Sliceable                      sequences:4 maps and sets:11
+  Std.Rci.Sliceable                      sequences:4 maps and sets:11
+  Std.Roo.Sliceable                      sequences:4 maps and sets:11
+  Std.Rco.Sliceable                      sequences:4 maps and sets:11
+  Std.Ric.Sliceable                      sequences:4 maps and sets:11
+  Std.Roi.Sliceable                      sequences:4 maps and sets:11
+  Lean.Grind.NoNatZeroDivisors           sequences:1 numbers:1
+
+all shapes in 2 or more fields:
+   T>T>T>(Eq (c0 (c0 b2 b1) b0) (c0 b2 (c0 b1 b0)))  |  truth values: Bool.and_assoc ; numbers: Nat.add_assoc ; sequences: List.append_assoc ; order: Ordering.then_assoc ; machine words: BitVec.mul_assoc
+   (Eq (c0 (c1 b1 b0)) (c2 (c0 b1) (c0 b0)))  |  sequences: List.length_append ; optional values: Option.isSome_min ; order: Ordering.isNe_then ; machine words: BitVec.msb_xor ; maps and sets: Std.Internal.List.isEmpty_insertListConst
+   (Eq (c0 (c1 b1 b0)) (c1 (c0 b1) (c0 b0)))  |  numbers: Int.neg_add ; optional values: Option.join_max ; sequences: List.flatten_append ; machine words: BitVec.toFin_umod ; program logic: Std.Do.ExceptConds.snd_imp
+   (Iff (Eq (c0 b1 b0) c1) (c2 b1 b0))  |  sequences: List.isPrefixOf_iff_prefix ; order: compareOfLessAndEq_eq_lt ; numbers: Nat.compare_eq_lt ; machine words: BitVec.ule_iff_le ; maps and sets: Std.DTreeMap.contains_iff_mem
+   (Eq c0 c1)  |  truth values: Thunk.fn_eq_fnImpl ; numbers: Nat.iterate_eq_iterateTR ; sequences: List.leftpad_eq_leftpadTR ; machine words: BitVec.clz_eq_clzFast
+   T>T>(Eq (c0 (c1 b1) b0) (c1 (c0 b1 b0)))  |  numbers: Nat.succ_add ; truth values: Bool.not_xor ; sequences: List.toArray_appendList ; machine words: BitVec.neg_mul
+   (Iff (c0 (c1 b1) (c1 b0)) (c0 b1 b0))  |  numbers: Nat.succ_le_succ_iff ; optional values: Option.some_lt_some ; sequences: List.reverse_sublist ; machine words: UInt16.ofFin_lt_iff_lt
+   T>T>(Eq (c0 (c1 b1) (c1 b0)) (c0 b1 b0))  |  numbers: Nat.succ_sub_succ ; truth values: Bool.not_xor_not ; sequences: List.beq_toArray ; machine words: BitVec.neg_mul_neg
+   (Eq (c0 (c1)) c2)  |  optional values: Option.isNone_none ; sequences: List.and_nil ; maps and sets: Std.DTreeMap.Internal.Cell.contains_empty
+   ((c0 b1 b0))>(c0 (c1 b2) (c1 b1))  |  numbers: Nat.succ_lt_succ ; sequences: List.IsInfix.reverse ; machine words: Int16.toNatClampNeg_le
+   T>T>T>(Eq (c0 b2 (c1 b1 b0)) (c1 (c0 b2 b1) (c0 b2 b0)))  |  numbers: Nat.mul_add ; truth values: Bool.and_xor_distrib_left ; optional values: Sum.comp_elim
+   T>T>(Eq (c0 b1 (c1 b0)) (c1 (c0 b1 b0)))  |  numbers: Nat.add_succ ; truth values: Bool.bne_not ; machine words: BitVec.mul_neg
+   ((c0 b1 b0))>T>(c0 (c1 b3 b0) (c1 b2 b0))  |  numbers: Nat.sub_le_sub_right ; sequences: List.Sublist.append_right ; maps and sets: Std.DTreeMap.Equiv.constInsertManyIfNewUnit_list
+   T>T>T>(Eq (c0 (c1 b2 b1) b0) (c1 (c0 b2 b0) (c0 b1 b0)))  |  numbers: Nat.sub_mul ; truth values: Bool.and_xor_distrib_right ; machine words: BitVec.sshiftRight_or_distrib
+   ((c0 b3 b2))>((c0 b2 b1))>(c0 (c1 b5 b3) (c1 b4 b2))  |  numbers: Nat.add_lt_add ; sequences: List.Sublist.append ; program logic: Std.Do.SPred.and_mono
+   (Iff (c0 (c1 b1) b0) (c0 b1 (c2 b0)))  |  numbers: Nat.pred_le_iff ; optional values: Option.join_le ; machine words: BitVec.ofFin_le
+   ((c0 b1 b0))>T>(c0 (c1 b0 b3) (c1 b0 b2))  |  numbers: Nat.add_lt_add_left ; sequences: List.Sublist.append_left ; maps and sets: Std.DTreeMap.Equiv.filter
+   ((Eq (c0 (c1 b1) (c1 b0)) c2))>(Ne b2 b1)  |  numbers: Int.ne_of_toNat_beq_eq_false ; machine words: BitVec.ne_of_toNat_beq_eq_false ; sequences: ByteArray.Internal.ne_of_size_beq_false
+   (Eq (c0 (c1) (c1)) c2)  |  sequences: List.beq_nil_nil ; optional values: Option.none_beq_none ; order: List.compare_nil_nil
+   T>(Eq (c0 (c1 b0)) (c1 (c2 b0)))  |  program logic: ExceptT.run_pure ; numbers: Fin.succ_last ; sequences: List.pop_toArray
+   T>T>(Eq (c0 (c1 b1 b0)) (c2 (c0 b1) (c0 b0)))  |  truth values: Bool.not_and ; numbers: Int.ofNat_tdiv ; machine words: BitVec.toInt_srem
+   (Eq (c0 c1) (c2 L))  |  truth values: Bool.toNat_false ; sequences: ByteArray.size_empty ; machine words: BitVec.ofBool_true
+   (Iff (Eq (c0 b1 b0) c1) (And (Eq b1 c1) (Eq b0 c1)))  |  truth values: Bool.or_eq_false_iff ; sequences: ByteArray.append_eq_empty_iff ; order: Ordering.then_eq_eq
+   (Iff (c0 (c1 b2 b1) b0) (And (c0 b2 b0) (c0 b1 b0)))  |  numbers: Nat.max_lt ; order: Std.max_lt_iff ; sequences: List.append_subset
+   T>T>(Eq (c0 (c1 b1 b0)) (c1 (c0 b1) (c0 b0)))  |  numbers: Int.natCast_ediv ; order: Ordering.swap_then ; machine words: BitVec.toNat_and
+   (Eq (c0 (c1 b1) (c1 b0)) (c0 b1 b0))  |  optional values: Option.some_beq_some ; machine words: BitVec.compare_toNat ; sequences: ByteArray.compare_data_data
+   (Eq (c0 b0 (c1 b1)) (c1 (c2 b0 b1)))  |  optional values: Option.or_some ; numbers: Fin.natAdd_last ; sequences: List.map_ofFn
+   (Eq (c0 b1 (c1 b0)) (c1 (c0 b1 b0)))  |  sequences: List.map_dropLast ; numbers: Fin.natAdd_castSucc ; machine words: BitVec.ofInt_neg
+   (Eq (c0 b2 (c1 b1 b0)) (c1 (c0 b2 b1) (c0 b2 b0)))  |  sequences: List.map_append ; numbers: Nat.and_xor_distrib_left ; machine words: BitVec.mul_add
+   (Eq (c0 (c1 b0)) (c1 (c2 b0)))  |  sequences: List.tail_reverse ; machine words: BitVec.not_ofBool ; optional values: Option.unattach_some
+   (Eq (c0 (c1 b3 b1) (c1 b2 b0)) (c2 (c0 b3 b2) (c0 b1 b0)))  |  sequences: List.cons_beq_cons ; order: List.compare_cons_cons ; machine words: BitVec.compare_append_append
+   (Iff (Eq (c0 b1 b0) c1) (c2 b0 b1))  |  sequences: List.elem_iff ; numbers: Nat.compare_eq_gt ; order: Std.compare_eq_gt
+   (Eq (c0 (c1 b0)) (c1 (c0 b0)))  |  sequences: List.unattach_reverse ; machine words: BitVec.ofFin_neg ; maps and sets: Std.Internal.List.reverse_keys
+   (Eq (c0 (c1 b1 b0)) (c1 (c0 b1) b0))  |  sequences: Array.toList_appendList ; machine words: BitVec.not_xor_left ; numbers: Dyadic.neg_ofIntWithPrec
+   (Eq (c0 (c1 b0)) (c2 (c0 b0)))  |  sequences: Array.toList_pop ; optional values: Option.toList_unattach ; maps and sets: Std.DTreeMap.Internal.Impl.toListModel_reverse
+   T>(Eq (c0 (c1 b0)) (c2 (c0 b0)))  |  numbers: Fin.rev_castSucc ; machine words: BitVec.toFin_not ; sequences: Vector.toArray_reverse
+   (Eq (c0 (c1 b0 b1)) (c2 b0 (c0 b1)))  |  sequences: List.head?_modifyHead ; optional values: Option.toList_filter ; maps and sets: Std.TreeSet.toList_filter
+   (Eq (c0 c1) (c2))  |  sequences: ByteArray.toList_empty ; optional values: Option.throw_eq_none ; machine words: Std.Tactic.BVDecide.BVUnOp.eval_cpop
+   (Eq (c0 b2 (c1 b1 b0)) (c0 (c0 b2 b1) b0))  |  numbers: Int.pow_mul ; machine words: BitVec.sshiftRight_add ; maps and sets: Std.DTreeMap.Const.insertMany_append
+   (Iff (Eq (c0 (c1 b1 b0)) c2) (c3 b1 b0))  |  numbers: Nat.isLE_compare ; order: Std.isLE_compare ; sequences: Array.isSome_idxOf?
+   ((Eq (c0 b1) (c0 b0)))>((Eq (c1 b2) (c1 b1)))>(Eq b3 b2)  |  numbers: Rat.ext ; sequences: Std.Iterators.Types.Flatten.ext ; program logic: List.Cursor.ext
+   (Eq (c0 b0 (c1)) c2)  |  optional values: Option.any_none ; maps and sets: Std.Internal.List.containsKey_nil
+   (Eq (c0 (c1 b1) (c1 b0)) (c1 (c0 b1 b0)))  |  optional values: Option.min_some_some ; numbers: Int.ofNat_ediv_ofNat
+   (Eq (c0 (c1 b0)) c2)  |  optional values: Option.isSome_some ; sequences: Std.PRange.UpwardEnumerable.isSome_succ?
+   (T>(b4 b2))>(Eq (c0 b0 (c1)) (c2 (c1)))  |  optional values: Option.mapM_none ; sequences: List.mapM_nil
+   ((Eq b1 c0))>((Eq (b1 b0) c0))>(Eq (c1 b3 b2) c0)  |  truth values: Bool.dand_eq_true_of_eq_true ; order: Ordering.dthen_eq_eq_of_eq_eq
+   (Eq (c0 c1) c2)  |  truth values: Bool.not_false ; order: Ordering.isGE_eq
+   (Eq (c0 c1 b0) (b0 (c2)))  |  truth values: Bool.true_dand ; order: Ordering.eq_dthen
+   ((Eq b3 b2))>(((Eq b3 c0))>(Eq (b3 (c1 b0 (c2 b1))) (b2 b0)))>(Eq (c3 b5 b3) (c3 b4 b2))  |  truth values: Bool.dand_congr ; order: Ordering.dthen_congr
+   (Iff (Eq (c0 b1 b0) c1) (Exists (fun (Eq (b1 b0) c1))))  |  truth values: Bool.dand_eq_true_iff ; order: Ordering.dthen_eq_eq
+   (Eq (c0 c1 b0) c1)  |  truth values: Bool.false_dand ; order: Ordering.lt_dthen
+   T>T>(Eq (Eq (c0 (c1 b1 b0)) c2) (Not (Eq b1 b0)))  |  truth values: Bool.not_beq_to_not_eq ; numbers: Nat.not_beq_eq_true_eq
+   ((Eq b1 c0))>((Eq b1 c0))>(Eq (c1 b3 b2) c0)  |  truth values: Bool.and_eq_true_of_eq_true ; order: Ordering.then_eq_eq_of_eq_eq
+   ((Eq (c0 b1 b0) c1))>(Eq b1 c1)  |  truth values: Bool.right_eq_true_of_and_eq_true ; order: Ordering.right_eq_eq_of_then_eq_eq
+   ((Eq (c0 b1 b0) c1))>(Eq b2 c1)  |  truth values: Bool.left_eq_true_of_dand_eq_true ; order: Ordering.left_eq_eq_of_dthen_eq_eq
+   ((Eq (c0 b1 b0) c1))>(Eq (b1 (c2 b0)) c1)  |  truth values: Bool.right_eq_true_of_dand_eq_true ; order: Ordering.right_eq_eq_of_dthen_eq_eq
+   (Iff (c0 (c1 b0 b2) (c1 b0 b1)) (c0 b2 b1))  |  numbers: Nat.add_le_add_iff_left ; sequences: List.prefix_self_append_iff
+   T>T>T>(Eq (c0 (c0 b2 b1) b0) (c0 b2 (c1 b1 b0)))  |  numbers: Nat.sub_sub ; machine words: BitVec.sub_sub
+   ((c0 b3 b1))>((c0 b3 b1))>(c0 (c1 b5 b4) (c1 b3 b2))  |  numbers: Nat.mul_le_mul ; program logic: Std.Do.SPred.imp_congr
+   (Iff (c0 b1 (c1 b0)) (c0 (c2 b1) b0))  |  numbers: Nat.lt_pred_iff ; machine words: BitVec.le_ofFin
+   T>T>T>(Eq (c0 b2 (c1 b1 b0)) (c0 (c0 b2 b1) b0))  |  numbers: Nat.sub_add_eq ; machine words: BitVec.shiftLeft_add
+   T>T>T>(Eq (c0 b2 (c0 b1 b0)) (c0 b1 (c0 b2 b0)))  |  numbers: Nat.add_left_comm ; truth values: Bool.and_left_comm
+   ((c0 (c1 b2 b1) (c1 b2 b0)))>(c0 b2 b1)  |  numbers: Nat.le_of_add_le_add_left ; sequences: List.le_of_cons_le_cons
+   T>T>(Eq (c0 b1 (c1 b0 (c2 L))) (c3 (c0 b1 b0) b1))  |  numbers: Nat.pow_add_one ; machine words: UInt64.pow_succ
+   T>((c0 b2 b1))>(c0 (c1 b3 b1) (c1 b2 b1))  |  numbers: Nat.mul_le_mul_right ; sequences: List.Perm.append_right
+   ((c0 (c1 b1) (c1 b0)))>(c0 b2 b1)  |  numbers: Nat.lt_of_succ_lt_succ ; program logic: Std.WP.ToEStack.le_of_toEStack_le
+   T>T>T>(Eq (c0 (c0 b2 b1) b0) (c0 (c0 b2 b0) b1))  |  numbers: Nat.add_right_comm ; truth values: Bool.and_right_comm
+   T>((c0 b2 b1))>(c0 (c1 b1 b3) (c1 b1 b2))  |  numbers: Nat.mul_le_mul_left ; sequences: List.filter_subset
+   (Iff (c0 (c1 b2 b0) (c1 b1 b0)) (c0 b2 b1))  |  numbers: Nat.add_le_add_iff_right ; sequences: List.suffix_append_self_iff
+   ((Eq (c0 (c1 (c2 b1)) (c1 (c2 b0))) c3))>(Ne b2 b1)  |  numbers: Int.ne_of_neg_toNat_beq_eq_false ; machine words: Int32.ne_of_toNat_beq_eq_false
+   (Eq (c0 (c1) b0) c2)  |  sequences: List.all_nil ; maps and sets: Std.DTreeMap.contains_emptyc
+   (Eq (c0 (c1 b1 b0)) (c2 b1 (c0 b0)))  |  sequences: List.flatten_cons ; program logic: Std.Do.SPred.conjunction_cons
+   (Eq (c0 (c1) (c2 b1 b0)) c3)  |  sequences: List.beq_nil_cons ; order: List.compare_nil_cons
+   (Eq (c0 (c1 b1 b0) (c2)) c3)  |  sequences: List.beq_cons_nil ; order: List.compare_cons_nil
+   (Eq (c0 (c1 (c2 b1 b0))) (c3 (c0 (c1 b1)) (c0 (c1 b0))))  |  sequences: ByteArray.toList_data_append' ; machine words: BitVec.toNat_cpop_append
+   (Eq (c0 (c1 b1 b0)) (c2 (c0 b1) b0))  |  sequences: ByteArray.data_push ; machine words: BitVec.neg_add
+   T>T>(Eq (c0 b1 b0) (c1 b1 (c2 (c3 L) b0)))  |  numbers: Nat.shiftRight_eq_div_pow ; machine words: UInt16.sub_eq_add_mul
+   (Eq (c0 b0 b1) (c1 (fun (c2 b0)) (c3 b0 b1)))  |  sequences: Array.findIdx?_eq_map_findFinIdx?_val ; maps and sets: Std.Internal.List.getKey?_eq_getEntry?
+   T>T>(Eq (c0 (c1 b1 b0)) (c0 (b0 (c0 b1))))  |  program logic: Id.run_bind ; numbers: Lean.Runtime.Big.Res.bind_get
+   T>T>(Eq (c0 (c1 b1) b0) (c1 (c2 b1 b0)))  |  program logic: StateT.run_pure ; sequences: List.eraseIdxIfInBounds_toArray
+   T>T>T>(Eq (c0 (c1 b2 b1) b0) (c1 b2 (c0 b1 b0)))  |  program logic: ReaderT.run_map ; numbers: Int.add_sub_assoc
+   (Eq (c0 (c1 b1)) (c2 (c3 b1)))  |  program logic: ExceptT.run_throw ; maps and sets: Std.DTreeMap.isSome_minKey?_eq_not_isEmpty
+   ((c0 b2 b1))>((c0 b3 b1))>(c0 b4 (c1 b3 b2))  |  numbers: Nat.dvd_add ; program logic: Std.Do.SPred.and_intro
+   ((Eq (c0 b1 b2) (c0 b0 b2)))>((Eq (c1 b2 b3) (c1 b1 b3)))>(Eq b3 b2)  |  truth values: Bool.and_or_inj_right ; numbers: Nat.ext_div_mod
+   (Iff (Eq (c0 b0) (c1 L)) (Eq b0 c2))  |  truth values: Bool.toNat_eq_one ; sequences: ByteArray.size_eq_zero_iff
+   ((Eq b0 c0))>(Ne b1 c1)  |  truth values: ne_true_of_eq_false ; order: Ordering.ne_eq_of_eq_gt
+   (Eq (c0 b1 b0) (c0 (c1 b1) (c1 b0)))  |  truth values: Subtype.beq_iff ; order: List.compare_eq_compare_toArray
+   (Iff (c0 b2 (c1 b1 b0)) (And (c0 b2 b1) (c0 b2 b0)))  |  numbers: Nat.lt_min ; order: Std.le_min_iff
+   ((c0 b2 b0))>((c0 b2 b1))>(c0 (c1 b4 b3) b2)  |  numbers: Nat.max_le_of_le_of_le ; program logic: Std.Do.SPred.or_elim
+   T>T>(Eq (c0 (c1 b1 b0)) (c1 (c0 b1) b0))  |  numbers: Int.neg_mul_eq_neg_mul ; machine words: BitVec.toNat_ushiftRight
+   T>T>T>(Eq (c0 (c1 b2 b0) (c1 b1 b0)) (c0 b2 b1))  |  numbers: Int.subNatNat_add_add ; machine words: Std.Tactic.BVDecide.Frontend.Normalize.BitVec.xor_left_inj
+   T>T>(Eq (c0 (c1 b1) (c1 b0)) (c1 (c0 b1 b0)))  |  numbers: Int.ofNat_add_ofNat ; sequences: List.append_toArray
+   (Eq (c0 (c1 (c2 L))) (c2 L))  |  numbers: Int.neg_ofNat_zero ; machine words: UInt16.not_neg_one
+   T>(Eq (c0 b0) (c1 (c0 (c2 L)) b0))  |  numbers: Int.neg_eq_neg_one_mul ; machine words: UInt16.neg_eq_neg_one_mul
+   T>T>(Eq (c0 (c1 b1) b0) (c0 b1 (c1 b0)))  |  numbers: Int.neg_mul_comm ; machine words: BitVec.neg_mul_comm
+   ((c0 b2 (c1 b1 b0)))>(c0 (c2 b3 b2) b1)  |  numbers: Int.sub_left_le_of_le_add ; program logic: Std.Do.SPred.imp_elim
+   T>(Iff (c0 (c1 b2 b0) (c1 b1 b0)) (c0 b2 b1))  |  numbers: Int.add_le_add_iff_right ; sequences: List.append_sublist_append_right
+   (Eq (c0 (c1 (c2 L))) (c1 (c2 L)))  |  numbers: Int.sign_neg_one ; machine words: UInt8.ofInt_neg_one
+   ((c0 (c1 L) b0))>((c0 b1 b2))>(Eq (c2 (c3 b3 b2)) (c3 (c2 b3) (c2 b2)))  |  numbers: Int.natAbs_sub_of_nonneg_of_le ; machine words: ISize.toNatClampNeg_sub_of_le
+   T>(Eq (c0 (c1 b0)) (c1 (c0 b0)))  |  numbers: Int.sign_neg ; machine words: UInt64.toUInt8_neg
+   T>(Eq (c0 (c1 b0)) (c2 b0 (c3 L)))  |  numbers: Int.ofNat_toNat ; machine words: UInt64.toUInt64_toUInt32
+   T>(Eq (c0 (c1 b0) (c2 L)) (c1 b0))  |  numbers: Int.ofNat_max_zero ; machine words: UInt32.toUInt64_mod_4294967296
+   ((c0 (c1 b2 b1) b0))>(c0 b3 (c2 b2 b1))  |  numbers: Int.le_add_of_sub_left_le ; program logic: Std.Do.SPred.imp_intro
+   T>T>(Eq (c0 (c1 b1) (c1 b0)) (c1 (c2 b1 b0)))  |  numbers: Int.neg_min_neg ; sequences: List.zip_toArray
+   T>(Iff (c0 (c1 b0 b2) (c1 b0 b1)) (c0 b2 b1))  |  numbers: Int.add_lt_add_iff_left ; sequences: List.append_sublist_append_left
+   T>((c0 (c1 L) b0))>(c0 (c2 b2 b1) b1)  |  numbers: Int.emod_lt_of_pos ; machine words: BitVec.umod_lt
+   (Iff (Eq (c0 b1 b0) (c1 L)) (And (Eq b1 (c1 L)) (Eq b0 (c1 L))))  |  numbers: Nat.gcd_eq_zero_iff ; machine words: UInt64.or_eq_zero_iff
+   T>((c0 b2 b1))>(c1 (c2 b1 b3) (c2 b1 b2))  |  numbers: Nat.pow_dvd_pow ; sequences: List.IsSuffix.count_le
+   (Iff (c0 (c1 b2 b1) (c1 b2 b0)) (c0 b1 b0))  |  numbers: Nat.add_lt_add_iff_left ; sequences: List.cons_sublist_cons
+   ((c0 b2 b1))>(c0 (c1 b3 b1) (c1 b2 b1))  |  numbers: Nat.div_le_div_right ; program logic: Std.Do.SPred.or_congr_l
+   (T>(b3 c0))>(Eq (c1 (c2) b0) (c3 c4))  |  sequences: List.forM_nil ; optional values: Option.forM_none
+   (Iff (Eq (c0 b0) c1) (Eq b0 (c2)))  |  optional values: Option.isNone_iff_eq_none ; sequences: List.isEmpty_iff
+   ((Eq (c0 b0) c1))>(Eq b1 (c2))  |  optional values: Option.eq_none_of_isNone ; sequences: List.nil_of_isEmpty
+   (Eq (c0 (c1 b0) b1) (c0 b0 (fun (c0 b0 b2))))  |  optional values: Option.bind_join ; sequences: List.all_flatten
+   (Eq (c0 (c1 b0 b2 b1)) (c2 (c0 b2) (c0 b1)))  |  optional values: Option.isSome_merge ; sequences: Array.size_zipWith
+   ((Eq (c0 (c1 b1 b0)) c2))>(Eq (c0 b2) c2)  |  optional values: Option.isSome_of_isSome_bind ; order: Ordering.isGE_left_of_isGE_then
+   (Eq (c0 (c0 b0)) (c0 (c1 (c0) b0)))  |  optional values: Option.join_join ; sequences: List.flatten_flatten
+   (Iff (Eq (c0 b1 b0) (c1)) (And (Eq b1 (c1)) (Eq b0 (c1))))  |  optional values: Option.or_eq_none_iff ; sequences: List.append_eq_nil_iff
+   (Eq (c0 (c1 b1) b0) (c1 (c0 b1 (c2 b0))))  |  optional values: Option.min_join_left ; sequences: Array.toArray_append
+   ((Eq (c0 b1) c1))>(Eq (c2 b2 b1) b1)  |  optional values: Option.or_of_isNone ; maps and sets: Std.Internal.List.maxKeyD_eq_fallback
+   (Eq (c0 (fun c1)) (c2))  |  optional values: Option.guard_true ; sequences: List.countP_true
+   (Iff (Eq (c0 b0) c1) (Ne b0 (c2)))  |  optional values: Option.isSome_iff_ne_none ; sequences: List.isEmpty_eq_false_iff
+   ((Eq (c0 b0 b2) c1))>(Eq (c0 b1 (c2 b3 b2)) c1)  |  optional values: Option.any_or_of_any_left ; maps and sets: Std.Internal.List.contains_insertList_of_left
+   (Iff (c0 (c1) b0) (Eq (c2 b0) c3))  |  optional values: Option.none_lt ; maps and sets: Std.DTreeMap.Internal.Impl.empty_equiv_iff_isEmpty
+   (Eq (c0 b1 b0) (c1 b0 (c2 (c3) b1)))  |  optional values: Option.map_eq_bind ; sequences: Std.Iterators.PostconditionT.map_eq_pure_bind
+   (Eq (c0 (c1 b0)) (c2 (c0) b0))  |  optional values: Option.isSome_join ; sequences: List.unzip_fst
+   (Iff (Eq (c0 b1 b0) (c1)) (Or (Eq b1 (c1)) (Eq b0 (c1))))  |  optional values: Option.min_eq_none_iff ; sequences: List.zip_eq_nil_iff
+   (Eq (c0 (c1 b1 b0)) (c2 (fun (c3 (b2 b0))) b0))  |  optional values: Option.isNone_filter ; sequences: List.length_filterMap_eq_countP
+   (Eq (c0 (c0 b2 b1) b0) (c0 b2 (c0 b1 b0)))  |  optional values: Option.or_assoc ; sequences: Array.append_assoc
+   (Eq (c0 (c1 b1 b0) b2) (c2 (c0 b1 b2) (c0 b0 b2)))  |  sequences: List.any_append ; machine words: BitVec.getMsbD_and
+   (Eq (c0 (c1 b0)) (c2 b0 (c3 L)))  |  sequences: List.head?_tail ; machine words: BitVec.msb_reverse
+   T>T>(Eq (c0 b2 (c1 b1 b0)) (c1 (c0 b2 b1) (c0 b2 b0)))  |  sequences: List.filter_append ; machine words: BitVec.ofNat_add
+   (Eq (c0 b1 b0) (c1 (c2 b1 b0) (c3 b1 b0)))  |  sequences: List.splitAt_eq ; machine words: BitVec.sle_eq_slt_or_eq
+   ((c0 b1 b0))>(c1 (c2 b2) (c2 b1))  |  sequences: List.Sublist.length_le ; maps and sets: Std.DTreeMap.Internal.Impl.Equiv.impl
+   (Eq (c0 b2 (c1 b1 b0)) (c2 (c0 b2 b1) (c0 b2 b0)))  |  sequences: List.countP_append ; machine words: BitVec.pow_add
+   (Eq (c0 b0) (c1 (c2) (c3 b0)))  |  sequences: List.countP_eq_length_filter' ; maps and sets: Std.DTreeMap.Internal.Impl.minKey?_eq_minEntry?_map_fst
+   (Eq (c0 b0 (c1 b1)) (c0 b0 (c2 (c3 b1))))  |  sequences: List.filter_wfParam ; optional values: Option.map_wfParam
+   ((Eq b1 b0))>(Eq (c0 b2) (c1 (fun (c2 (c3 b0) (c4 b1 b0))) (c0 b1)))  |  sequences: List.attach_congr ; optional values: Option.attach_congr
+   (T>((b4 b0))>(Eq (b3 (c0 b1 b0)) (b2 b1)))>(Eq (c1 b2 b3) (c1 b1 (c2 b3)))  |  sequences: List.flatMap_subtype ; optional values: Option.map_subtype
+   (T>((b4 b0))>(Eq (b3 (c0 b1 b0)) (b2 b1)))>(Eq (c1 b3 b2) (c1 (c2 b3) b1))  |  sequences: List.any_subtype ; optional values: Option.bind_subtype
+   (T>((b4 b0))>(Eq (b3 (c0 b1 b0)) (b2 b1)))>(Eq (c1 (c2 b2 b3)) (c2 b1 (c1 b3)))  |  sequences: List.unattach_filter ; optional values: Option.unattach_filter
+   (Eq (c0 b0 (c1 b1)) (c0 (fun (c2 (fun b5) b0 (fun (fun (c3 b1 b3 (c3 b0 c4 (b3 (c5 b1)))))  |  sequences: List.map_unattach ; optional values: Option.map_unattach
+   (Eq (c0 b0 (c1 b1)) (c1 (c0 (fun (c2 (fun c3) b0 (fun (fun (c4 b1 b3 (c4 b0 c5 (b3 (c6 b1)  |  sequences: List.filter_unattach ; optional values: Option.filter_unattach
+   (Eq (c0 (c1 b1) b0) (c0 (c2 (c3 b1)) b0))  |  sequences: List.all_wfParam ; optional values: Option.bind_wfParam
+   (T>(b4 (c0 b2)))>(Eq (c1 b0 (c2)) (c3 (c2)))  |  sequences: List.flatMapM_nil ; optional values: Option.bindM_none
+   ((c0 b1 b0))>T>(Eq (c1 (c2 b1 b0)) (c1 b0))  |  numbers: Fin.val_castLE ; machine words: BitVec.toNat_setWidth'
+   (Eq (c0 (c1 L)) (c2 (c3)))  |  numbers: Fin.castAdd_zero ; sequences: Array.finRange_zero
+   (Iff (c0 b1 b0) (c0 (c1 b1) (c1 b0)))  |  numbers: Fin.le_def ; machine words: BitVec.le_def
+   ((c0 b0 b1))>(Eq (c1 (c2 b2 b1)) (c2 (c1 b2) (c1 b1)))  |  numbers: Fin.sub_val_of_le ; machine words: BitVec.toNat_sub_of_le
+   (Eq (c0 (c1 b2 b1 b0)) (c1 b2 (c0 b1) (c0 b0)))  |  sequences: List.tail_zipWith ; machine words: Std.Tactic.BVDecide.Normalize.UInt32.toBitVec_cond
+   (Eq (c0 b0 (c1 b2 b1)) (c2 (c0 b0 b2) (c0 b0 b1)))  |  sequences: List.lookup_append ; maps and sets: Std.Internal.List.containsKey_append
+   T>T>(c0 (c1 (c2 b1 b0)) (c1 b1))  |  sequences: List.length_eraseIdx_le ; numbers: Int.natAbs_ediv_le_natAbs
+   T>T>(Eq (c0 (c1 b1) (c1 b0)) (c2 b1 b0))  |  sequences: List.isPrefixOf_toArray ; numbers: Int.gcd_natCast_natCast
+   T>T>(T>T>(b7 (c0 b5)))>(Eq (c1 (c2 b2) b1 b0) (c1 b2 b1 b0))  |  sequences: List.forIn_toArray ; optional values: Option.forIn_toList
+   ((c0 b2 b0))>(Eq (c1 (c2 b3)) c3)  |  sequences: List.isSome_max?_of_mem ; maps and sets: Std.DTreeMap.isSome_maxKey?_of_mem
+   (Eq (c0 (c1 b2 b1) b0) (c1 (c0 b2 b0) (c0 b1 b0)))  |  numbers: Int.mul_pow ; machine words: BitVec.shiftLeft_add_distrib
+   T>T>(Eq (c0 (c1 b1) b0) (c2 (c3 (Eq b0 (c4 L))) b1))  |  numbers: Nat.testBit_bool_toNat ; machine words: BitVec.getLsbD_ofBool
+   (Eq (c0 b0) (c1 (c2 b0 c3)))  |  order: Ordering.isGE_eq_not_beq_lt ; sequences: Array.iter_eq_toIter_iterM
+   (Eq (c0 b0) (c1 (c2 b0) (c3 b0)))  |  order: Ordering.isLE_eq_isLT_or_isEq ; sequences: Subarray.size_eq
+   (Iff (Eq (c0 (c1 b1 b0)) c2) (c3 b0 b1))  |  numbers: Nat.isGE_compare ; order: Std.isGE_compare
+   T>T>(Eq (c0 b1 (c1 b0)) (c2 b1 (c1 b0)))  |  numbers: Int.tdiv_sign ; machine words: BitVec.ofInt_ofNat
+   (Iff (Eq (c0 b0) (c1 L)) (c2 b0 (c1 L)))  |  numbers: Int.toNat_eq_zero ; machine words: Int16.toNatClampNeg_eq_zero_iff
+   T>(Eq (c0 (c1 b0) (c2 b0) (c3 b0)) b0)  |  numbers: Rat.normalize_self ; machine words: ISize.ofIntLE_toInt
+   T>(Eq (c0 b0) (c1 (c2 b0) (c3 L)))  |  numbers: Int.not_eq_neg_sub_one ; machine words: UInt16.not_eq_neg_sub
+   T>T>T>T>(Eq (c0 (c1 b3 b1) (c1 b2 b0)) (c1 (c0 b3 b2) (c2 b1 b0)))  |  numbers: Int.shiftLeft_mul_shiftLeft ; machine words: BitVec.concat_xor_concat
+   (Eq (c0 (c1 b1 b0)) (c2 (c3) (c1 (c0 b0) (c0 b1))))  |  machine words: BitVec.reverse_append ; sequences: Vector.reverse_append
+   (Eq (c0 b1 b0) (c1 (c2 (c3 b1) (c3 b0))))  |  machine words: BitVec.ult_eq_decide ; sequences: Std.Iter.append_eq_toIter_append_toIterM
+   (Iff (Eq (c0 b1 b0) c1) (c2 (c3 b1) (c3 b0)))  |  machine words: BitVec.sle_iff_toInt_le ; numbers: Dyadic.blt_iff_toRat
+   ((c0 b0 b3))>(Iff (Eq (c1 b2 b1 b0) b3) (Eq (c2 b2 b1) (c3 b3)))  |  machine words: BitVec.getElem_eq_iff ; sequences: Vector.getElem_eq_iff
+   (Iff (c0 (c1 b3 b1) (c1 b2 b0)) (Or (c2 b3 b2) (And (Eq b3 b2) (c0 b1 b0))))  |  machine words: BitVec.append_le_append_iff ; sequences: List.cons_le_cons_iff
+   (Eq (c0 (c0 b2 b1) b0) (c1 (c2) (c0 b2 (c0 b1 b0))))  |  machine words: BitVec.append_assoc ; sequences: Vector.append_assoc
+   (Eq (c0 (c1 b3 b1) (c1 b2 b0)) (c1 (c0 b3 b2) (c0 b1 b0)))  |  machine words: BitVec.or_append ; sequences: Vector.zip_append
+   (Eq (c0 b2 (c0 b1 b0)) (c1 (c2) (c0 (c0 b2 b1) b0)))  |  machine words: BitVec.append_assoc' ; sequences: Vector.append_assoc_symm
+   (Eq (c0 (c1 b0 b1)) (c2 (c0 b0) b1))  |  machine words: BitVec.toNat_shiftLeftZeroExtend ; sequences: Subarray.size_drop
+   ((c0 b1 b0))>(c0 (c1 b4 b3 b2) (c1 b4 b3 b1))  |  machine words: BitVec.cpopNatRec_le_of_acc_le ; program logic: Std.WP.WP.wp_mono_epost
+   ((Eq (c0 b0) c1))>(Eq (c2 b1) (c3 (c4 b1)))  |  machine words: BitVec.toInt_eq_toNat_of_msb ; maps and sets: Std.Internal.List.minKey?_eq_some_minKey!
+   ((c0 b0 b2))>(Eq (c1 b2 b1) (c2 (c3 b2 b1 b0)))  |  machine words: BitVec.getElem?_eq_getElem ; sequences: Vector.getElem?_eq_getElem
+   ((c0 b2 b1))>(c0 (c1 b4 b3 b1) (c1 b4 b2 b1))  |  machine words: BitVec.cpopNatRec_le_of_pos_le ; program logic: Std.WP.WP.wp_mono_post
+   (Eq (c0 (c1 b0)) (c2 (c3 (c4 L) b0)))  |  machine words: BitVec.msb_intMin ; sequences: Nat.toList_ric_eq_toList_rcc
+   (Iff (c0 (c1 b3 b1) (c1 b2 b0)) (Or (c0 b3 b2) (And (Eq b3 b2) (c0 b1 b0))))  |  machine words: BitVec.append_lt_append_iff ; sequences: List.cons_lt_cons_iff
+   T>(c0 (c1 b0) c2)  |  machine words: UInt8.toNat_lt_size ; numbers: Lean.Runtime.Big.BigNat.n_lt_size
+   (Eq (c0 (c1 b0)) (c2 c3 b0))  |  machine words: UInt32.toFin.ofNat ; sequences: Std.Iter.toIterM_empty
+   (Eq (c0 b0) (c1 (c2 (c3 L) b0)))  |  numbers: Nat.toString_eq_ofList_toDigits ; sequences: Array.range_eq_toArray_rco
+   (Eq (c0 (c1 b0)) (c2 (c3 L) b0))  |  numbers: Nat.toList_repr ; machine words: Int8.toBitVec_ofNat'
+   ((c0 b1 b0))>(c0 (c1 b3 b2) (c1 b3 b1))  |  sequences: List.append_left_lt ; program logic: Std.Do.SPred.and_mono_r
+   (Eq (c0 (c1) (c2)) (c3))  |  sequences: Std.Iter.toIter_comp_toIterM ; maps and sets: Std.Internal.List.Prod.fst_comp_toSigma
+   (Iff (c0 b1 b0) (c1 (c2 b1) (c2 b0)))  |  sequences: Std.Iter.isPlausibleIndirectSuccessor_iff_isPlausibleIndirectSuccessor_toIterM ; maps and sets: Std.DTreeMap.Internal.Impl.equiv_iff_toListModel_perm
+   T>T>(Eq (c0 (fun (b1 (c1 b0))) (c2 b1)) (c0 b0 b1))  |  sequences: Array.attach_map_val ; optional values: Option.attach_map_val
+   (Eq (c0 (c1 b0 b1)) (c2 b0 (c0 b1) (c3 L) (c4 (c0 b1))))  |  optional values: Option.toArray_filter ; maps and sets: Std.TreeSet.toArray_filter
+   (Eq (c0 (c1) (c2 b0)) (c3 b0))  |  sequences: Std.IterM.reverse_toListRev ; maps and sets: Std.DTreeMap.Internal.Impl.Const.map_fst_toList_eq_keys
+   (Eq (c0 b0) (c1 (c2 (c3 b0))))  |  sequences: Std.Iter.toListRev_eq_toListRev_toIterM ; maps and sets: Std.DTreeMap.Internal.Impl.keysArray_eq_toArray_keys
+   (Eq (c0 (c1 b0)) (c2 (c3 b0)))  |  sequences: Std.IterM.toList_toIter ; maps and sets: Std.Internal.List.isSome_minKey?_eq_not_isEmpty
+   (Eq (c0 (c1 b0 b2)) (c2 b0 (c0 b2)))  |  sequences: Std.Iter.toList_filterMap ; maps and sets: Std.ExtTreeSet.toList_filter
+   (Eq (c0 b1 b0) (c1 (fun (c2 b0)) (c3 b1 b0)))  |  sequences: Array.idxOf?_eq_map_finIdxOf?_val ; maps and sets: Std.DTreeMap.Internal.Impl.keyAtIdx?_eq_entryAtIdx?
+   (c0 (c1 b0) (c2 (c3 b0)))  |  sequences: Subarray.size_le_array_size ; maps and sets: ByteSlice.size_le_size_byteArray
+   T>(c0 (c1 b0) (c2 (c3 b0)))  |  sequences: Std.Slice.Internal.SubarrayData.stop_le_array_size ; maps and sets: Std.Slice.Internal.ByteSliceData.stop_le_size_byteArray
+   ((c0 (c1 b1) (c1 b0)))>(c2 b2 b1)  |  sequences: List.Perm.of_toArray_perm ; maps and sets: Std.DTreeMap.Internal.Impl.Const.Equiv.of_keysArray_perm
+   (Iff (Eq (c0 b0) (c1)) (Eq (c2 b0) c3))  |  optional values: Sum.getLeft?_eq_none_iff ; maps and sets: Std.Internal.List.maxKey?_eq_none_iff_isEmpty
+   (Iff (Eq b1 b0) (And (Eq (c0 b1) (c0 b0)) (Eq (c1 b1) (c1 b0))))  |  sequences: Std.Iterators.Types.Flatten.ext_iff ; program logic: List.Cursor.ext_iff

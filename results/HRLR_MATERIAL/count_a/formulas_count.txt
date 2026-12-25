@@ -1,0 +1,122 @@
+formulas read 120 failed 0 []
+fields {'probability': 3, 'mechanics': 14, 'gravitation': 1, 'relativity': 6, 'oscillation': 2, 'electricity': 22, 'optics': 4, 'waves': 3, 'radiation': 6, 'quantum': 16, 'gases and heat': 11, 'sound': 1, 'magnetism': 9, 'elasticity': 2, 'bonus': 20}
+plain products 38 others 82
+
+plain products, same powers up to renaming: 18 forms, linking 2 or more fields 6, cross-field pairs 29
+
+other formulas, exactly the same form up to renaming (constants ignored): 74 forms, linking 2 or more fields 4, cross-field pairs 7
+
+other formulas, same form after the standard tests (power laws, rescalings and x+-y taken out): 58 forms, linking 2 or more fields 6, cross-field pairs 30
+
+other formulas, same outer form when every product of variables is one hole: 54 forms, linking 2 or more fields 6, cross-field pairs 42
+
+--- EXACT
+ * (x^2 + 1)^-1/2 y
+      feynman-i.10.7   relativity      m_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)                   m_0 v
+      feynman-i.48.2   relativity      m * 2.99792458e8 ** 2 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2) m v
+      feynman-ii.13.23 electricity     rho_c_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               rho_c_0 v
+ * (x^2 + 1)^-1/2 x y
+      feynman-i.15.10  relativity      m_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               m_0 v
+      feynman-ii.13.34 electricity     rho_c_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)           rho_c_0 v
+ * (x + 1)^-1 y
+      feynman-i.34.10  radiation       omega_0 / (1 - v / 2.99792458e8)                             omega_0 v
+      feynman-ii.10.9  electricity     sigma_den / 8.854e-12 * 1 / (1 + chi)                        sigma_den chi
+      feynman-ii.38.14 elasticity      Y / (2 * (1 + sigma))                                        Y sigma
+ * (x + 1)^-1 y^-1 z
+      feynman-i.43.43  gases and heat  1 / (gamma - 1) * 1.380649e-23 * v / A                       gamma v A
+      feynman-ii.21.32 electricity     q / (4 * pi * 8.854e-12 * r * (1 - v / 2.99792458e8))        q r v
+
+--- REDUCED
+ * (x^2 + 1)^1/2
+      feynman-i.8.14   mechanics       sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)                        x2 x1 y2 y1
+      feynman-ii.6.15a electricity     p_d / (4 * pi * 8.854e-12) * 3 * z / r ** 5 * sqrt(x ** 2 +  p_d z r x y
+      feynman-ii.24.17 electricity     sqrt(omega ** 2 / 2.99792458e8 ** 2 - pi ** 2 / d ** 2)      omega d
+ * (x^2 + 1)^-1/2
+      feynman-i.10.7   relativity      m_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)                   m_0 v
+      feynman-i.48.2   relativity      m * 2.99792458e8 ** 2 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2) m v
+      feynman-ii.13.23 electricity     rho_c_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               rho_c_0 v
+ * (x + 1)
+      feynman-i.11.19  mechanics       x1 * y1 + x2 * y2 + x3 * y3                                  x1 y1 x2 y2 x3 y3
+      feynman-ii.36.38 magnetism       mom * H / (1.380649e-23 * T) + (mom * alpha) / (8.854e-12 *  mom H T alpha M
+      feynman-ii.37.1  magnetism       mom * (1 + chi) * B                                          mom chi B
+      feynman-bonus.18 bonus           3 / (8 * pi * 6.67430e-11) * (2.99792458e8 ** 2 * k_f / r ** k_f r H_G
+ * (x^2 + 1)^-1/2 x
+      feynman-i.15.10  relativity      m_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               m_0 v
+      feynman-ii.13.34 electricity     rho_c_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)           rho_c_0 v
+ * (x + 1)^-1
+      feynman-i.27.6   optics          1 / (1 / d1 + n / d2)                                        d1 n d2
+      feynman-i.34.10  radiation       omega_0 / (1 - v / 2.99792458e8)                             omega_0 v
+      feynman-i.39.11  gases and heat  1 / (gamma - 1) * pr * V                                     gamma pr V
+      feynman-i.43.43  gases and heat  1 / (gamma - 1) * 1.380649e-23 * v / A                       gamma v A
+      feynman-ii.10.9  electricity     sigma_den / 8.854e-12 * 1 / (1 + chi)                        sigma_den chi
+      feynman-ii.21.32 electricity     q / (4 * pi * 8.854e-12 * r * (1 - v / 2.99792458e8))        q r v
+      feynman-ii.38.14 elasticity      Y / (2 * (1 + sigma))                                        Y sigma
+ * (cos(x) y + 1)
+      feynman-ii.11.17 electricity     n_0 * (1 + p_d * Ef * cos(theta) / (1.380649e-23 * T))       n_0 p_d Ef theta T
+      feynman-iii.17.37 quantum         beta * (1 + alpha * cos(theta))                              beta alpha theta
+
+--- HOLES
+ * exp(_)
+      feynman-i.6.20   probability     exp(-(theta / sigma) ** 2 / 2) / (sqrt(2 * pi) * sigma)      theta sigma
+      feynman-i.6.20a  probability     exp(-theta ** 2 / 2) / sqrt(2 * pi)                          theta
+      feynman-i.40.1   gases and heat  n_0 * exp(-m * 9.80665 * x / (1.380649e-23 * T))             n_0 m x T
+ * (_ + 1)^-1/2
+      feynman-i.10.7   relativity      m_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)                   m_0 v
+      feynman-i.15.10  relativity      m_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               m_0 v
+      feynman-i.48.2   relativity      m * 2.99792458e8 ** 2 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2) m v
+      feynman-ii.13.23 electricity     rho_c_0 / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)               rho_c_0 v
+      feynman-ii.13.34 electricity     rho_c_0 * v / sqrt(1 - v ** 2 / 2.99792458e8 ** 2)           rho_c_0 v
+ * (_ + _)
+      feynman-i.13.12  mechanics       6.67430e-11 * m1 * m2 * (1 / r2 - 1 / r1)                    m1 m2 r2 r1
+      feynman-i.24.6   oscillation     1 / 2 * m * (omega ** 2 + omega_0 ** 2) * 1 / 2 * x ** 2     m omega omega_0 x
+      feynman-ii.2.42  gases and heat  kappa * (T2 - T1) * A / d                                    kappa T2 T1 A d
+      feynman-ii.36.38 magnetism       mom * H / (1.380649e-23 * T) + (mom * alpha) / (8.854e-12 *  mom H T alpha M
+      feynman-bonus.9  bonus           -32/5 * 6.67430e-11 ** 4 / 2.99792458e8 ** 5 * (m1 * m2) **  m1 m2 r
+      feynman-bonus.18 bonus           3 / (8 * pi * 6.67430e-11) * (2.99792458e8 ** 2 * k_f / r ** k_f r H_G
+ * (_ + _)^-1
+      feynman-i.27.6   optics          1 / (1 / d1 + n / d2)                                        d1 n d2
+      feynman-ii.11.3  electricity     q * Ef / (m * (omega_0 ** 2 - omega ** 2))                   q Ef m omega_0 omega
+ * (_ + 1)^-1
+      feynman-i.34.10  radiation       omega_0 / (1 - v / 2.99792458e8)                             omega_0 v
+      feynman-i.39.11  gases and heat  1 / (gamma - 1) * pr * V                                     gamma pr V
+      feynman-i.43.43  gases and heat  1 / (gamma - 1) * 1.380649e-23 * v / A                       gamma v A
+      feynman-ii.10.9  electricity     sigma_den / 8.854e-12 * 1 / (1 + chi)                        sigma_den chi
+      feynman-ii.11.27 electricity     n * alpha / (1 - (n * alpha / 3)) * 8.854e-12 * Ef           n alpha Ef
+      feynman-ii.21.32 electricity     q / (4 * pi * 8.854e-12 * r * (1 - v / 2.99792458e8))        q r v
+      feynman-ii.38.14 elasticity      Y / (2 * (1 + sigma))                                        Y sigma
+ * (exp(_) + 1)^-1
+      feynman-i.41.16  gases and heat  6.626e-34 / (2 * pi) * omega ** 3 / (pi ** 2 * 2.99792458e8  omega T
+      feynman-iii.4.32 quantum         1 / (exp((6.626e-34 / (2 * pi)) * omega / (1.380649e-23 * T) omega T
+      feynman-iii.4.33 quantum         (6.626e-34 / (2 * pi)) * omega / (exp((6.626e-34 / (2 * pi)) omega T
+
+--- PRODUCTS
+ * x y
+      feynman-i.12.1   mechanics       mu * Nn                                                      mu Nn
+      feynman-i.12.5   mechanics       q2 * Ef                                                      q2 Ef
+      feynman-i.14.3   mechanics       9.8066 * m * z                                               m z
+      feynman-i.39.10  gases and heat  3 / 2 * pr * V                                               pr V
+      feynman-i.43.31  gases and heat  mob * 1.380649e-23 * T                                       mob T
+      feynman-iii.7.38 quantum         2 * mom * B / (6.626e-34 / (2 * pi))                         mom B
+ * x^-2 y
+      feynman-i.12.4   mechanics       q1 * r / (4 * pi * 8.854e-12 * r ** 3)                       q1 r
+      feynman-ii.3.24  gases and heat  Pwr / (4 * pi * r ** 2)                                      Pwr r
+ * x^-1 y
+      feynman-i.25.13  electricity     q / C                                                        q C
+      feynman-ii.4.23  electricity     q / (4 * pi * 8.854e-12 * r)                                 q r
+      feynman-ii.13.17 electricity     1 / (4 * pi * 8.854e-12 * 2.99792458e8 ** 2) * 2 * I / r     I r
+      feynman-ii.34.29a magnetism       q * 6.626e-34 / (4 * pi * m)                                 q m
+ * x
+      feynman-i.29.4   waves           omega / 2.99792458e8                                         omega
+      feynman-i.34.27  radiation       (6.626e-34 / (2 * pi)) * omega                               omega
+      feynman-iii.12.43 quantum         n * (6.626e-34 / (2 * pi))                                   n
+ * x^-1 y z u
+      feynman-i.34.8   radiation       q * v * B / p                                                q v B p
+      feynman-i.43.16  gases and heat  mu_drift * q * Volt / d                                      mu_drift q Volt d
+      feynman-ii.34.11 magnetism       g_ * q * B / (2 * m)                                         g_ q B m
+      feynman-ii.38.3  elasticity      Y * A * x / d                                                Y A x d
+      feynman-iii.21.20 quantum         -rho_c_0 * q * A_vec / m                                     rho_c_0 q A_vec m
+ * x^-1 y z
+      feynman-i.39.22  gases and heat  n * 1.380649e-23 * T / V                                     n T V
+      feynman-ii.34.2a magnetism       q * v / (2 * pi * r)                                         q v r
+shared letters, tell-tale 0.73 (true pairs 7, all cross-field pairs 6373)
+shared letters, tell-tale 0.57 (true pairs 42, all cross-field pairs 6373)

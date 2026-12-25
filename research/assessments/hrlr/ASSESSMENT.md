@@ -5,7 +5,7 @@
 1. **HRLR can be tested, in parts.** For one part, *sorting* things from different fields by kinship instead of by topic, others showed in 2026 that ordinary means go a long way: an ordinary embedding, given the right examples, learns to find "ideas usable from another topic", also for areas left out of the training. (That is thinner than "built alike": a cited paper on another topic for which a language model found two matching objects and one shared relation.) Repeating that would be the easier substitute question.
 2. **What nobody was found to have joined** is the heart of the idea: links that nobody supplied, between far fields, that are really *used* to solve a checkable problem; pieces from *several* fields; and false links thrown out. The nearest case is a [2026 system for biomedicine](https://arxiv.org/abs/2605.11258): an ordinary prompted model finds the far field itself, and four of its ideas were built and scored on outside tests, some with the best results. It has no step that rejects, and no test that the analogy made the gain.
 3. **The first test needs no training:** hand the right far relative over and see whether it helps at all. If it does not, looking for single far relatives is not worth it for that solver and material. The layer (b) and the soup (c) stay open: handing over one relative as text does not test them.
-4. @SHORT@
+4. **There is not enough natural material on this Mac for a fair test** (section 8). The first step is therefore neither a model nor training but finding problems from different fields that really are built alike, marked by someone else.
 
 ## 2. The claim, taken apart so that each part can fail alone
 The owner's picture: a space for topics and structures, on top of or below the space for words, in which everything is linked by how it functions, so that a problem can be seen in the form in which it is easiest and the answer found from a soup of many fields. Three readings ([ledger](../../../IDEAS-LEDGER.md)) and two conditions that hold for each:
@@ -95,7 +95,24 @@ Our own record points the same way: on small machines a rule that uses only the 
 Two outcomes must be kept apart: *"such a space exists"* and *"such a space must be added"*. If an ordinary model already sorts by build, HRLR is right as a description and unnecessary as a new part.
 
 ## 8. Material: is there enough for a fair test?
-@MATERIAL@
+**No, not on this Mac.** Counted on 25 December, read-only, rule fixed before the count ([MATERIAL](MATERIAL.md)). Asked for: 240 independent structures that link really different fields; 50 for a pilot.
+|source|links by the makers' own record|really alike, by eye|left|
+|---|---|---|---|
+|science packages, both call the same routine|57|0 of 10|about 0|
+|science packages, both name the same method|69|1 of 10|about 7|
+|120 physics formulas, same form after renaming|10|1 of 10|1|
+|Lean core library, same statement without names|199|3 of 10|about 60 (13 to 130), all inside one library|
+
+**What went wrong is a finding of its own: the same tool is not the same build.** Tuning a pitch tracker and drawing random numbers both call the same distribution, and nothing else connects them. A record of "both use X" is therefore a poor answer key, also for the published data sets that rest on such records.
+*Checks:* the formula count was repeated by me with another method, same result (6 and 4 linking forms, [output](../../../results/HRLR_MATERIAL/crosscheck/formulas_sympy.txt)). The eye check is one judge, not blind, ten pairs per source.
+
+**Where enough could be found (each needs the owner's yes, because it is a download):**
+|source|for|against|my odds for 240|
+|---|---|---|---|
+|**[OEIS](https://oeis.org/)**, entries with their comments|the same numbers counted in different settings, noted by thousands of outside contributors; a machine can check; false relatives occur by nature (lists that agree at first and part later); "work out the next numbers" is a problem with a sure answer|only things that can be counted, so mostly mathematics, chemistry, physics of lattices, computing; same numbers are not yet the same build; where it applies, the address by behaviour finds the link without learning (so it can feed T1, T2 and T5, less T3); holds reserved fields, needs a blind filter|.35|
+|Mathlib, the large Lean library|laws declared by its makers across mathematics|mathematics only; several GB; kept unopened here for another test|.45|
+|[TheoremQA](https://huggingface.co/datasets/TIGER-Lab/TheoremQA), 800 questions, 5 MB|solvable, several sciences|350 theorems in all; its page shows no label for theorem or field|.03|
+|pairs marked by people outside this project|exactly the thing needed|work of others, not a file|–|
 
 ## 9. Odds and recommendation
 *My judgement, not computed; each line supposes that enough material is there.*
@@ -112,7 +129,11 @@ Two outcomes must be kept apart: *"such a space exists"* and *"such a space must
 
 These are low because each step has a strong rival that others have seen win. They are odds for *this* small form. They say nothing about a large model with such a space.
 
-@RECOMMEND@
+**Recommendation: material first, no test yet, no training.**
+1. *Smallest useful step:* a sample of about 200 OEIS entries, under 2 MB. Count, by a rule fixed beforehand, how many carry two descriptions from different fields that are really built alike. If the share, carried over to the whole collection, does not reach 240 independent structures after the check by eye, this source is dropped. *Needs the owner's yes.*
+2. *If it passes:* T1 on it, with a language model that is good enough to use examples at all. The only general one on this Mac is small (3B); a better one is a larger download or paid use, again the owner's decision.
+3. *T2 beside it,* since both need no training. T3 to T5 only if T1 or T2 leaves something for a new space to do.
+4. *If no source passes:* HRLR in the owner's sense cannot be tested fairly here now. Then that is the result, and the next step is people who mark pairs, not a made-up world.
 
 ## 10. Three hypotheses, no borrowing
 |outcome|HRLR|Vagalinski Conjecture|learning to discover better|

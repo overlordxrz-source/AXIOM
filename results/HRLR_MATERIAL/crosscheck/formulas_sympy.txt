@@ -1,0 +1,9 @@
+failed feynman-i.30.5 lambda / (n * sin(theta)) SympifyError("could not parse 'lambda / (n * sin(theta))'", TokenError('Starred 
+formulas 119 failed 1
+plain products 38 forms 18 linking two or more fields 6
+others 81 forms 74 linking two or more fields 4
+    [('feynman-i.10.7', 'relativity'), ('feynman-i.48.2', 'relativity'), ('feynman-ii.13.23', 'electricity')]
+    [('feynman-i.15.10', 'relativity'), ('feynman-ii.13.34', 'electricity')]
+    [('feynman-i.34.10', 'radiation'), ('feynman-ii.10.9', 'electricity'), ('feynman-ii.38.14', 'elasticity')]
+    [('feynman-i.43.43', 'gases and heat'), ('feynman-ii.21.32', 'electricity')]
+python3 -B results/HRLR_MATERIAL/crosscheck/formulas_sympy.py  26.79s user 0.38s system 93% cpu 29.073 total
