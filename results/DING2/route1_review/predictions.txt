@@ -1,0 +1,18 @@
+Forecasts of the reviewer, written before any run of his (own folder, not the shared ledger: no existing file may be changed).
+P1  replay of all 32 main runs with data seed 21 gives the same update counts: .9 (same machine, same library)
+P2  data seed 22, 32 main runs at .003: mean I positive with sign-flip p at most .05: .9; at least 7 of 8 positive: .75
+P3  same test, arm bc faster than arm ab on dbc in at least 7 of 8: .85; arm ab faster than arm bc on dab in at least 6 of 8: .45
+P4  arm ab after learning dbc: the join after step 1 is (db), read by averaging, at least .5 in at least 5 of 8: .5
+P5  networks with both practices from the start (no order): at least 3 with ab first and at least 3 with bc first out of 12: .5
+P6  if P5 holds: D = log t(dab) - log t(dbc) is larger in the bc-first group (mean difference positive): .75; rank test p at most .05: .4
+    Rule fixed now: ab-first = move number ab at least .5 and bc below .2, bc-first the reverse (as registered); right at least .95; block share at least .8; fewer than 3 in a group: undecided.
+P7  mirrored tasks checked at every update: I positive in at least 7 of 8: .7
+P8  own answers called twice: at least .99 for all 16 networks and three tasks: .9
+06:06, after reading measure.txt (seeds 11 to 18) and tune.txt, before measuring the second join in seeds 1 to 4 and before any transfer of the networks without order (31 to 40; the four older ones 611 to 614 were read before):
+P9  Seen, not predicted: within arm bc the second join separates the time for dab completely (abc clean and at least as strong as bcd after step 2: seeds 11, 13, 14, 15 need 90 to 410; bcd stronger: 12, 16, 17, 18 need 670 to 1,150).
+    Forecast for arm bc of seeds 1 to 4: the two networks with the larger (bcd - abc) also need longer for dab relative to dbc: .6
+P10 networks without order: those with bc first and abc at least as strong as bcd after step 2 learn dab faster than those with bcd stronger: .65
+06:16, after reading the transfers of no-order seeds 31 to 34 (bc first, a*(bc) second, yet dbc took 1090, 140, 740 updates against 80 to 190 in arm bc of ROUTE1).  Those networks differ from ROUTE1 in two things: no order of practice, and 15,000 instead of 30,000 updates.
+Control: arm bc of route.py (order bc, ab, both) with 15,000 updates (phase 5,000) from the SAME starts as the no-order networks that joined bc first.  Same start, same length, same first join, different history.
+P11 median time for dbc is smaller in arm bc than in the no-order twin: .65; in every pair: .3.  Rule: exact sign-flip test on log(time no order / time arm bc), mean of data seeds 21 and 22, all pairs whose arm-bc network passes the registered join rule.
+    If it holds: the head start on dbc goes with the history beyond the first (and second) join.  If both are slow: length of training decides.

@@ -1,0 +1,6 @@
+ab first {33: -0.97, 611: -0.97, 613: -0.73} | bc first {31: -1.24, 32: 0.31, 34: 0.38, 35: 0.97, 36: 0.34, 37: 0.94, 38: 0.02, 612: 0.43} | 614 (unclear) 0.05
+first join, same (no) order: difference 1.16, 4 of 165 arrangements, p 0.0242
+only networks that meet the block rule (612 is block 3 prime): difference 1.24, 2 of 9 arrangements, p 0.2222
+twin test dbc, all | ordered faster 6 of 7 | factor, geometric mean 2.04, median 1.39 | p 0.0234
+twin test dbc, without 31, 34 (the slow ones that suggested the test) | ordered faster 4 of 5 | factor, geometric mean 1.21, median 1.29 | p 0.0938
+twin test dbc, only pairs whose times I had not seen (35-38) | ordered faster 3 of 4 | factor, geometric mean 1.20, median 1.34 | p 0.1250

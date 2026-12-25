@@ -14,7 +14,7 @@
 |5. Search 31.64% cheaper|**right as an effect, misleading as one number**|36.3% on our Mac, same 26 decisions. 99.5% on finds that need no companion, 0 on the seven that do|
 |5. Bills differ between Linux and Mac|**right**, cause not isolated here either|one row (max-block-1) differs; the shuffle of the C++ library is a guess|
 
-**What would change our mind.** *ROUTE1:* a run in which the first join is disturbed selectively and the head start stays; then the join is only a trace of practice. *Search:* a change that makes the seven finds with a companion cheaper. *Same map:* two problems without shared laws whose borders agree by the exact criterion.
+**What would change our mind.** *ROUTE1:* a run in which the first join is disturbed selectively and the head start stays; then the join is only a trace of practice. The registered result is in and [reviewed](../reviews/REVIEW_ROUTE1.md): rule met, 8 of 8 pairs, p = .0039; it rests mainly on the twins that practised bc first, and join or history stays open. *Search:* a change that makes the seven finds with a companion cheaper. *Same map:* two problems without shared laws whose borders agree by the exact criterion.
 
 **Where we disagree.** "HRLR has considerably stronger experimental support than VC" goes too far. What is shown: in small networks practice shapes the inner form, and the inner form shapes how fast a fitting task is learned. HRLR claims that *connected* knowledge makes later finds cheaper; that was tested on its own and not shown ([roadmap](../../ROADMAP.md)). Both lines are open.
 

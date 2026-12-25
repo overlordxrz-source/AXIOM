@@ -1,16 +1,21 @@
-# ROUTE1: networks equal in form and accuracy, different in their first join, learn new tasks at different speed (25 December 2026)
-*Question A of Astra. [Registered before](../../research/preregistrations/ROUTE1.md) · [design, pilot, tuning](../../research/designs/ROUTE.md) · [score](route1/score.txt) · [side numbers](route1/extra.txt) · raw `route1/`. Run once. **Not yet reviewed.***
+# ROUTE1: networks with equal accuracy and the same building block, but another order of practice and another first join, learn new tasks at different speed (25 December 2026)
+*Question A of Astra. [Registered before](../../research/preregistrations/ROUTE1.md) · [design, pilot, tuning](../../research/designs/ROUTE.md) · [score](route1/score.txt) · [side numbers](route1/extra.txt) · raw `route1/`. Run once. **[Reviewed](../../research/reviews/REVIEW_ROUTE1.md): the registered result stands (replayed, other thresholds, other questions); two conclusions did not and are struck through below.***
 
-**The pairs.** Eight pairs of networks compute a·b·c·d in the group A5 (60 elements, order matters). The two networks of a pair start from the same numbers with their codes in the same form (building block 3) and get the same amount of every kind of practice. Only the order differs: arm *ab* practises the short questions ab first, arm *bc* the questions bc first. The last third is the same for both.
+**In one sentence (reviewer):** in 8 of 8 pairs the twin that practised bc first learned d·(bc) faster (2.7 times); the reverse advantage for d·(ab) is not shown on its own (1.5 times, 6 of 8, p = .09).
+
+**The pairs.** Eight pairs of networks compute a·b·c·d in the group A5 (60 elements, order matters). The two networks of a pair start from the same numbers with their codes in the same form (building block 3) and get the same amount of every kind of practice. Only the order differs *(the short examples are drawn afresh in each phase, so the two arms do not see one bank in reverse order; each of the 3,600 pairs comes about 1,420 times per phase, the counts differ by 1.5% of the rows; Astra, checked)*: arm *ab* practises the short questions ab first, arm *bc* the questions bc first. The last third is the same for both.
 At the end all 16 networks are 1.000 right, .98 to 1.00 of the final form is block 3, and both answer all short questions. But in 8 of 8 pairs arm ab joins ab first and arm bc joins bc first.
 
-**The registered result: rule A1 is met.** New tasks: dab = d·(ab) fits arm ab, dbc = d·(bc) fits arm bc. The number I adds up how much longer each arm needs for the other arm's task; differences in ease between tasks and between arms cancel.
-|tasks|I positive|p (exact, one-sided)|factor per arm|
+**The registered result: rule A1 is met.** New tasks: dab = d·(ab) fits arm ab, dbc = d·(bc) fits arm bc. The number I adds up how much longer each arm needs for the other arm's task; differences in ease between tasks and between arms cancel *as far as they multiply the time*.
+|tasks|I positive|p (exact, one-sided)|~~factor per arm~~ I split evenly over both arms (not the effect in each arm)|
 |---|---|---|---|
 |**d in front: dab, dbc (registered)**|**8 of 8**|**.0039**|**1.9**|
 |d at the end: abd, bcd (exploratory, odds written before)|7 of 8|.0078|1.6|
+|registered tasks, other questions (reviewer)|7 of 8|.0078|1.9|
 
-So with form, start, amount of practice and accuracy held equal, **what a network practised first, visible in its first join, changes how fast it learns something new.**
+~~So with form, start, amount of practice and accuracy held equal, what a network practised first, visible in its first join, changes how fast it learns something new.~~
+**With the same start, amount of practice, accuracy and building block, the order of practice changes how fast a network learns these tasks.** *"Form held equal" said too much: the answer explains .32 of the final state's variance in arm bc and .57 in arm ab, and arm bc is easier to change in general (reviewer). The mirrored tasks use the same 16 networks, so they are no independent repetition; there the whole effect comes from bcd.*
+*Two notes on the rule and the run:* the registration allowed as few as 6 usable pairs, but then the smallest possible p is 1/64 and the rule could not have been met (Astra); all 8 were usable. The first half was once started and stopped by me within seconds, to free a computing slot; no network had been trained and nothing was seen.
 
 **The effect is lopsided** (looked at after the result).
 |median updates to .95 right|arm ab|arm bc|untrained start|
@@ -22,13 +27,15 @@ So with form, start, amount of practice and accuracy held equal, **what a networ
 |bcd|55|**20**|–|
 
 - Arm bc learns its own task 4 times faster than the other one. Arm ab shows no such difference with d in front (faster in 4 of 8), and a small one with d at the end (1.3 times). "Every route favours its own tasks" is therefore *not* shown for arm ab alone.
-- Arm bc is also better at most other new tasks. *A guess, not tested:* its route a·(bc) joins once on the left and once on the right, the route (ab)c·d only ever adds on the right.
-- **Old routes persist.** On the task that does not fit, 15 of 16 networks reach .95 without forming the needed product after the first step. They solve the new task along the old route. In arm ab this costs no more time than an untrained start would take (a quarter of it), so an unfitting route is mostly still a head start.
+- ~~Arm bc is also better at most other new tasks. *A guess, not tested:* its route a·(bc) joins once on the left and once on the right, the route (ab)c·d only ever adds on the right.~~ Arm bc is also faster on dac (6 of 8), equal on abd and slower on dab. *Only 4 of its 8 networks build a·(bc) cleanly in step 2 (reviewer), so my guess has no ground.*
+- ~~**Old routes persist.** On the task that does not fit, 15 of 16 networks reach .95 without forming the needed product after the first step. They solve the new task along the old route. In arm ab this costs no more time than an untrained start would take (a quarter of it), so an unfitting route is mostly still a head start.~~
+  **Withdrawn.** 15 of 16 networks do reach .95 without the needed product after the first step, but that is no sign of an old route: 12 of 16 untrained starts do the same, and arm bc builds the product one step later (8 of 8). Arm ab needs only a quarter of an untrained start's time on dbc; arm bc on dab is slower than an untrained start in 4 of 8, arm ab on dac in 5 of 8.
+- **Unseen combinations.** Training and test questions come from the same pool, so part of the test had been seen. For short runs most of the unseen part must still be right: with a share c of triples seen and r right, at least (r - c)/(1 - c). Above .62 in 27 of the 32 registered runs, .92 or more in all 32 mirrored ones, nothing shown in the 5 runs of 670 updates or more ([check](../../research/reviews/CHECK_ASTRA_25DEC.md)).
 - With step .001 the interaction is the same (factor 2.2, 8 of 8).
 
 **What it does not show.**
-1. *That the join causes it.* The arms differ in what they practised first. The first join is the visible trace of that. Other traces of the same history could do the work.
-2. *That any of this training is needed.* Both networks answer short questions already. Asked twice in a row, first ab and then d with the answer, they solve dab, dbc and dac at once with no training (1.000, [output](route/call.txt)). A system that may call itself beats every route here.
+1. *That the join causes it.* The arms differ in what they practised first. The first join is the visible trace of that. Other traces of the same history could do the work. *The reviewer looked and could not decide; there are weak exploratory signs both ways.* For the route: networks that practised both pairs from the start and happened to join bc first are relatively faster on dbc than those that join ab first (3 against 8 networks, p = .024, only one of the three with a clean form). For the history: with the first join bc in both, the twin practised in order is faster on dbc in 6 of 7 (p = .023, carried by two slow networks).
+2. *That any of this training is needed.* Both networks answer short questions already. Asked twice in a row, first ab and then d with the answer, they solve dab, dbc and dac at once with no training (1.000, [output](route/call.txt) for pilot seed 1; the reviewer found 1.000 on all 16 networks). A system that may call itself beats every route here. *The one who asks must know the rule; trying all 64 three-letter words found it from at most 3 examples in 200 draws, which makes this rival stronger (reviewer).*
 3. Anything about other groups, other forms, large models, or a system that chooses its own route.
 
 **Forecasts:** #220 A1 (.88) yes; #221 arm bc faster on its own task in at least 6 of 8 (.9) yes, exactly 6; #222 the same for arm ab (.35) no; #223 the unfitting task slower than from an untrained start in both arms (.4) no; #224, #225 mirrored tasks (.8, .45) yes, yes.

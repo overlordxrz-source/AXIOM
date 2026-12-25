@@ -13,3 +13,6 @@ results/*/net/
 
 # local code index (SpannerCG), rebuilt with: spannercg index --store-source
 .spannercg/
+
+# weights kept by reviewers, can be retrained
+results/DING2/route1_review/**/*.pt

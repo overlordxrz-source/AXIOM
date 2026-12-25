@@ -1,0 +1,12 @@
+pairs [31, 32, 34, 35, 36, 37, 38] | bc arm not usable: []
+seed 31 | dbc ordered [140, 150] no order [1090, 980] | dab ordered [450, 260] no order [300, 300]
+seed 32 | dbc ordered [110, 100] no order [140, 120] | dab ordered [140, 380] no order [120, 260]
+seed 34 | dbc ordered [100, 100] no order [740, 910] | dab ordered [100, 230] no order [1330, 1090]
+seed 35 | dbc ordered [110, 130] no order [170, 140] | dab ordered [370, 240] no order [150, 1100]
+seed 36 | dbc ordered [150, 150] no order [130, 110] | dab ordered [270, 180] no order [140, 200]
+seed 37 | dbc ordered [90, 90] no order [130, 120] | dab ordered [150, 230] no order [240, 430]
+seed 38 | dbc ordered [100, 90] no order [110, 170] | dab ordered [1010, 760] no order [130, 150]
+dbc: no order / ordered (P11)                  mean 0.71 exp(median/2) 1.18 exp(median) 1.39 | + 6 0 0 - 1 | sign-flip p 0.0234 | 1.96 0.21 2.10 0.25 -0.23 0.33 0.37
+dab: no order / ordered                        mean 0.06 exp(median/2) 0.94 exp(median) 0.88 | + 3 0 0 - 4 | sign-flip p 0.4062 | -0.13 -0.27 2.07 0.31 -0.28 0.55 -1.84
+dab/dbc ordered                                mean 0.90 exp(median/2) 1.48 exp(median) 2.20 | + 7 0 0 - 0 | sign-flip p 0.0078 | 0.86 0.79 0.42 0.91 0.39 0.72 2.22
+dab/dbc no order                               mean 0.25 exp(median/2) 1.18 exp(median) 1.40 | + 6 0 0 - 1 | sign-flip p 0.1641 | -1.24 0.31 0.38 0.97 0.34 0.94 0.02
