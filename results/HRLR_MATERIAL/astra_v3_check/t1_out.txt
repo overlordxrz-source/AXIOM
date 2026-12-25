@@ -1,0 +1,22 @@
+share of problems where two equal arms disagree 0.26
+columns: pass | stop as written (bundle only) | stop, both far arms must end below 5 | stop, also the dictionary alone | near relative seen
+ 20 kinds x 47 problems, spread  0, true lead   0: 0.00 | 0.93 | 0.90 | 0.86 | 0.97
+ 20 kinds x 47 problems, spread  0, true lead   5: 0.62 | 0.07 | 0.02 | 0.01 | 0.97
+ 20 kinds x 47 problems, spread  0, true lead  10: 1.00 | 0.00 | 0.00 | 0.00 | 0.98
+ 20 kinds x 47 problems, spread 10, true lead   0: 0.01 | 0.52 | 0.43 | 0.37 | 0.97
+ 20 kinds x 47 problems, spread 10, true lead   5: 0.24 | 0.05 | 0.02 | 0.01 | 0.97
+ 20 kinds x 47 problems, spread 10, true lead  10: 0.88 | 0.00 | 0.00 | 0.00 | 0.97
+ 20 kinds x 47 problems, spread  5, true lead   0: 0.00 | 0.82 | 0.73 | 0.66 | 0.98
+ 20 kinds x 47 problems, spread  5, true lead   5: 0.44 | 0.06 | 0.02 | 0.01 | 0.98
+ 20 kinds x 47 problems, spread  5, true lead  10: 1.00 | 0.00 | 0.00 | 0.00 | 0.98
+ 60 kinds x 16 problems, spread 10, true lead   0: 0.00 | 0.82 | 0.73 | 0.69 | 0.99
+ 60 kinds x 16 problems, spread 10, true lead   5: 0.47 | 0.06 | 0.02 | 0.01 | 0.99
+ 60 kinds x 16 problems, spread 10, true lead  10: 0.99 | 0.00 | 0.00 | 0.00 | 0.98
+120 kinds x  8 problems, spread 10, true lead   0: 0.00 | 0.90 | 0.83 | 0.78 | 0.99
+120 kinds x  8 problems, spread 10, true lead   5: 0.55 | 0.05 | 0.01 | 0.01 | 0.99
+120 kinds x  8 problems, spread 10, true lead  10: 1.00 | 0.00 | 0.00 | 0.00 | 0.99
+240 kinds x  4 problems, spread 10, true lead   0: 0.00 | 0.93 | 0.89 | 0.85 | 0.99
+240 kinds x  4 problems, spread 10, true lead   5: 0.64 | 0.06 | 0.02 | 0.01 | 0.99
+240 kinds x  4 problems, spread 10, true lead  10: 1.00 | 0.00 | 0.00 | 0.00 | 0.98
+Astra's case: bundle useless, far relative alone truly gains 14 points; 240 kinds x 4, spread 10
+   0.00 | 0.93 | 0.00 | 0.00 | 0.99

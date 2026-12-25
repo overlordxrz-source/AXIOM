@@ -1,0 +1,23 @@
+T3 solving. nothing 45, random 45, false relative 35, far relative 45: T1 stops (far lead over toughest rival 0)
+  A hands over the far one in 80%, A0 in 20%: A 43, A0 37, nothing 45 -> A beats A0 by 6 and is 2 worse than handing over nothing
+  far relative: +30 for a recognisable fifth of the problems, -7.5 for the rest: mean 0.0 ; handed over only to that fifth: 6.0
+T4. solver kinds x swaps. A problem has a method m and a role r (which quantity goes where); answer = (m,r). word address w and build address b each hold (m,r)
+  idle: reads words only                               {'other method: method follows': 'no', 'same build, other field: still': 'yes', 'same method, roles exchanged: role follows': 'no', 'nothing moves': 'yes', 'moves once words are emptied': 'no'}
+  backup: words, build only if words are empty         {'other method: method follows': 'no', 'same build, other field: still': 'yes', 'same method, roles exchanged: role follows': 'no', 'nothing moves': 'yes', 'moves once words are emptied': 'yes'}
+  one-bit: method from build address, role from words  {'other method: method follows': 'yes', 'same build, other field: still': 'yes', 'same method, roles exchanged: role follows': 'no', 'nothing moves': 'no', 'moves once words are emptied': 'yes'}
+  carries method and role                              {'other method: method follows': 'yes', 'same build, other field: still': 'yes', 'same method, roles exchanged: role follows': 'yes', 'nothing moves': 'no', 'moves once words are emptied': 'yes'}
+T5. one try with each single piece, solved if either is right (1-(1-q)^2), against the better single piece q
+  single 0.50 -> either 0.7500
+  single 0.30 -> either 0.5100
+  single 0.10 -> either 0.1900
+  single 0.05 -> either 0.0975
+  a problem solved 30% of the time whatever is handed over survives the picking "both right, each alone wrong" with
+    1 runs, both right at least 1, each alone never: 0.1470
+    3 runs, both right at least 2, each alone never: 0.0254
+    5 runs, both right at least 3, each alone never: 0.0046
+T1 repaired: 10000 cases, two outcomes at once 0, none 0, {'pass': 3000, 'stop': 81, 'undecided': 6919}
+T2 repaired: 100 cases, two outcomes at once 0, none 0, {'pass': 3, 'stop': 9, 'no verdict (reading not above chance)': 70, 'undecided': 18}
+T2 as written: 60 cases, two outcomes at once 21, none 0, {'pass': 10, 'stop': 20, 'otherwise': 51}
+T3 repaired: 15552 cases, two outcomes at once 0, none 0, {'pass': 972, 'stop': 6588, 'no verdict': 3888, 'undecided': 4104}
+T3 as written, precise tie and mere imprecision both called "unnecessary": A-A0 (2,8), A-F1 (-3,2) and (-15,20) both stop
+T5 first part repaired (b = both, two tries, against toughest of: one try each / wrong pair / nothing): 10 cases, two outcomes at once 0, none 0, {'helps': 3, 'stop': 3, 'undecided': 4}

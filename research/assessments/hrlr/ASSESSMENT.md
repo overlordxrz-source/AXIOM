@@ -33,37 +33,60 @@ In November 2026 a machine-checked proof of the Riemann hypothesis was released;
 - In the loop field PAIRS1 few building blocks serve most problems, [largely because the simplest formulas do](../../../results/PAIRS1/blocks/READING.md): the 19 shortest, picked blind, serve 84%, the best 19 serve 97%. A lesson for every test below: *"take the simplest" is a rival of its own.* It has an exact answer key, so it can test *instruments*. It is one field made by us, so it says nothing about HRLR.
 
 ## 5. The tests, in the order in which they can stop the line
-*Second version, after the [design review](../../reviews/REVIEW_HRLR_TESTS.md). The first one (commit 1135155) could hardly pass T1, stopped it too easily, left open what the main comparison of T3 means, and could pass T4 by construction. What changed is listed in section 12.*
+*Third version, 25 December, evening. [Astra's review](../../external/astra_2026-12-25_v3/AXIOM-v3-outside-review.md) broke rules in all five; a fresh agent [checked every point](../../reviews/CHECK_ASTRA_25DEC_V3.md) and found five more. What changed: section 12. Paper only.*
 
-"Points" = problems solved per 100, checked by a machine. **Far relative** = other field, few shared words, same build according to someone else's record. **False relative** = many shared words, different build. **Near relative** = same field, same method. **Dictionary** = a list of which name here plays the part of which name there, nothing else. "Above 0" always means: the whole 95% interval of the difference.
+**Words.** "Points" = problems solved per 100, checked by a machine. **Far relative** = other field, few shared words, same build according to someone else's record. **False relative** = many shared words, different build. **Near relative** = same field, same method. **Dictionary** = a list of which thing here plays the part of which thing there. *It is written by someone who has not seen the solution, names all quantities and no method.* "**Above 0**" = the whole 95% interval of the difference. "**Below 5**" = its upper end is under 5 points. **Toughest rival** = the best of *nothing, random example, false relative*. Every rule has three outcomes; what is neither pass nor stop is **undecided**.
 
-**Step 0, material** (section 8). **Step 1, a pilot with about 100 problems:** nothing · random example · near relative · the right method named in one sentence. It can say *yes, this solver uses examples*, not *no*: with 100 problems a true gain of 15 points is seen in about 8 of 10 cases, one of 7 points in only 1 of 4. Without a yes, another solver or other material first; that is no verdict on HRLR.
+**Step 0, material** (section 8). **Step 1, a pilot with about 100 problems:** nothing · random example · near relative · the right method named in one sentence · *far relative (only to see how much its effect differs between kinds of build)*. It can say *yes, this solver uses examples*, not *no*: a true gain of 15 points is seen in about 8 of 10 cases, one of 7 points in 1 of 4. Without a yes: another solver or other material first; no verdict on HRLR.
 
-|test|question|what is compared|passes if|stops if|otherwise|training|
-|---|---|---|---|---|---|---|
-|**T1 Handed over**|is there anything to gain?|same solver, equal length, every example correct. Nothing · random · false relative · **far relative** · far with dictionary · far with the *same dictionary, pairs shuffled* · dictionary alone · the method in one sentence · near relative (control)|the far relative *with* dictionary (the one main comparison) lies above 0 against nothing, random and false relative; without dictionary is reported beside it. *The other arms explain a result, they decide nothing*|not passed, the near relative beats the random example, *and* the far relative's interval against its toughest rival (nothing, random or false relative) ends below 5 points|undecided|none|
-|**T2 Ordinary address**|does an ordinary space already find it?|rank the far relative among false and random ones by: shared words · shared words after the model has written an imagined answer · vectors of ready models · the *same* model reading each pair (its cost charged). *Apart from these:* two hand-made addresses, by build and by behaviour|reading finds more, and the interval of the ratio address : reading lies below .8|that interval lies above .8: for (a) no second space is needed here|undecided; or reading fails as well: this model does not see the kinship|none|
-|**T3 Learned without pairs**|section 6: do two demands, without any pair, give an address that finds and helps on fields never seen? *Second question:* must it be a separate place?|section 6|A beats ordinary training (A0) *and* both hand-made codes, in finding and in solving|*either* A+ (with supplied pairs) beats A0 and A does not: the demands without pairs fail; *or* A beats A0 but not F1 or F2: learning is unnecessary|**no verdict** if neither A nor A+ beats A0; everything else undecided|yes, small|
-|**T4 Swap**|does the answer really come through it?|only for a solver that reads the address itself while solving (if the address merely looks up examples, a swap swaps the examples, and any index would pass). Exchange the build address of two problems with different methods. Controls: only the word address; an empty address; *two problems of the same build from different fields, where the swap must change nothing*|the method follows the build address and the last control stays still|nothing changes: the space is idle|undecided|yes: T3 trains an address, not a solver that reads it|
-|**T5 Soup**|can pieces from two fields be joined?|Problems that need both pieces, *picked on separate, repeated runs* (with one try each, about 15% look so by luck). *First, without any space:* hand over both pieces, each alone, a wrong pair. *Then* finding: links against the best ordinary address (which may search again after its first piece), against "always the most common pieces", equal number of tries, false pieces mixed in|links find *and use* both more often|both pieces together do not help even when handed over|undecided|first part none|
+### T1 · Handed over: is there anything to gain? (no training)
+*Same solver, equal length, every example correct:* nothing · random · false relative · far relative · far with dictionary (the **package**) · package with the dictionary's pairs shuffled · dictionary alone · method in one sentence · near relative.
+- **Pass:** the package lies above 0 against nothing, random and false relative.
+- **Stop:** not passed, the near relative beats the random example, *and* each of three forms (package, far relative alone, dictionary alone) ends below 5 against its toughest rival.
+- **Read, but decides nothing:** *package minus dictionary alone.* Above 0: the example itself adds something. Not above 0 and below 5: the link is enough, a result of its own. The shuffled dictionary shows whether its content is used. If the method in one sentence does as well, the name of the method helped, not the relative.
+- **A pass** says that a far relative *or its dictionary*, handed over, can help this solver. It shows no space. **A stop** says that no large *average* gain over handing over nothing is to be expected. A system that picks *where* a relative helps, or avoids false ones, can still gain. (b) and (c) stay open.
+- *The far example must not hold the answer:* a program that only copies from it must score 0.
 
-**How T1 is read.** The shuffled dictionary only shows whether the *content* of the dictionary is used. It is no rival, because it holds the far relative too: if the relative helps and the dictionary is ignored, both arms do equally well. A pass whose interval also ends below 5 points is called "a small gain, shown". A pass shows that a far relative, handed over, can help this solver; it shows no space. If the *method in one sentence* does as well, the name of the method helped and not the relative. If the *dictionary alone* does as well as the far relative with it, and the shuffled one does not, then the link itself is enough: a result of its own, not a failure. A stop ends the search for *single* relatives handed over *as text*, not (b) and not (c); but then T3 cannot pass on *solving* either, as long as its finds are handed over as text.
-**The far example must not hold the answer.** A program that only copies from it must score 0.
-**Why the near relative is a must.** Inside mathematics the comparison has been made: examples with the same solution graph beat look-alikes and random ones (34.3, 27.6 and 18.6% for a very small model; 74.4, 72.8 and 66.3% for a large one, [graph-based retrieval](https://arxiv.org/abs/2411.16454)). In [another study](https://arxiv.org/abs/2606.13680) good examples made a solver *worse* (43.3 to 37.7) until it was trained to use them (47.4). For *far* relatives no such comparison was found, in few searches. That is the gap T1 fills.
-**Rejecting** is reported already in T2: how often does the false relative rank above the true one?
+### T2 · Ordinary address: does an ordinary space already find it? (no training)
+*Find the far relative in a pool by:* shared words · shared words after the model has written an imagined answer · vectors of ready models · the *same* model reading each pair, its cost charged. Reported apart: two hand-made addresses, by build and by behaviour.
+- **The pool:** 150 candidates, all from fields other than the question's, alike in length and way of writing; the random ones also match the true one in shared words. The size is fixed, because the verdict hangs on it: the same two instruments give "stop" with 30 candidates and "pass" with 1,000 (checker's model).
+- **Rejecting:** in a fifth of the questions the true one is taken out. Every way may answer "none". Wrong acceptances are reported beside finding.
+- **Chance** = the better of drawing lots and the blind rule "fewest shared words". *Reading not above chance: no verdict.* Else E = (address − chance) − .8 × (reading − chance).
+- **Pass:** the interval of E lies below 0: the ordinary address misses much of what the model sees when it reads. **Stop:** it lies above 0: for (a) no second space is needed here, at this pool size.
 
-**Size, and what a small test cannot say.** T1 has to beat three rivals at once *and* the near relative must be seen to help before it may stop. Simulated with exactly this rule (three equally strong rivals that solve 45%, a near relative that truly gains 7 points, 20,000 draws; the reviewer's model of a solver, [output](../../../results/HRLR_MATERIAL/crosscheck/t1_rule.txt)); "disagree" = share of problems that one of two arms solves and the other does not:
-|problems|disagree|half-width of one interval|passes if the true lead is 5|7|10|stops if the far relative is useless|stops by mistake at a true lead of 5|
-|---|---|---|---|---|---|---|---|
-|235|30%|7.0 points|9%|25%|63%|23%|3%|
-|390|50%|7.0|10%|25%|62%|23%|2%|
-|940|30%|3.5|62%|94%|100%|92%|6%|
-|1,560|50%|3.5|62%|94%|100%|93%|5%|
+### T3 · Learned without pairs (small training; needs the owner's yes)
+Arms in section 6. *Can demands without any pair give an address that finds and helps on fields never seen?*
+- **Pass:** A beats A0, C and each hand-made code, in finding and in solving; in solving it also beats *handing over nothing* (else it may only do less harm).
+- **Stop, in finding,** with three different meanings: *the demands without pairs fail*, if A+ beats A0 and A, A does not beat A0, and A − A0 ends below 5 · *any second training does it*, if A beats A0 but not C, and A − C ends below 5 · *learning is unnecessary*, if A beats A0 but not a hand-made code, and that difference ends below 5.
+- **No verdict** if neither A nor A+ beats A0.
+- Second question, reported apart: must it be a separate place (B against A)? Also apart: kinds of build that occur in the training fields, and kinds that do not.
 
-In all other cases the answer is "undecided". So with 235 problems T1 mostly ends undecided; a fair T1 needs about 1,000. *Kinds* of structure count, not pairs: at least 20 kinds, none over 10%, intervals over kinds. If the lead differs between kinds by 10 points, 20 kinds see a true lead of 5 in only 57% of cases, however many problems there are. Several tries per problem. All to be fixed in a registration.
+### T4 · Swap: does the answer come through it, and what travels? (training of a solver that reads the address; needs the owner's yes)
+*Only for a solver that reads the address itself while solving; handed-over examples stay the same in every swap.*
+1. Exchange the build address of two problems with different methods. 2. Exchange it between two problems of the *same* build from different fields: nothing may change. 3. Same method, **two roles exchanged:** the intermediate step must change as predicted.
+- **It is used:** 1 follows and 2 stays still. *That alone is called "a method label travels"; one bit of address can do it, and an address holding only the method's name is run beside.* **It carries structure, reading (b):** 3 holds as well.
+- **Stop:** nothing changes, *also with the word address emptied:* idle. If something changes only then, the space is a spare, not idle.
+
+### T5 · Soup: can pieces from two fields be joined?
+*Problems that need both pieces, picked on separate, repeated runs (with one try each, about 15% look so by luck).*
+- **First part, no space, no training:** both pieces, two tries · one try with each piece · a wrong pair, two tries · nothing, two tries. Solved = either try is right. **Helps:** both pieces above 0 against all of them. **Stop:** not so, and below 5 against the toughest.
+- **Second part, only after T3:** links against the best ordinary address (which may search again after its first piece) and against "always the most common pieces"; equal number of tries, false pieces mixed in. **Pass:** links find *and use* both more often.
+- Where a machine can vary a piece, a sample is crossed (two versions of each piece): the right answer must change with either. Reported, no gate.
+
+### Why the near relative is a must
+Inside mathematics the comparison has been made: examples with the same solution graph beat look-alikes and random ones (34.3, 27.6 and 18.6% for a very small model; 74.4, 72.8 and 66.3% for a large one, [graph-based retrieval](https://arxiv.org/abs/2411.16454)). In [another study](https://arxiv.org/abs/2606.13680) good examples made a solver *worse* (43.3 to 37.7) until it was trained to use them (47.4). For *far* relatives no such comparison was found, in few searches. That is the gap T1 fills.
+
+### Size: kinds of build count more than problems
+The interval must run over *kinds* of build, not over single problems, because problems of one kind rise and fall together. If the gain differs between kinds by 10 points (an assumption; the pilot shall show it), the checker's model of T1 gives:
+|kinds|problems|passes if the true lead is 5 points|a useless relative is stopped, with the stop rule above|
+|---|---|---|---|
+|20|940|24%|37%|
+|120|960|55%|78%|
+
+~~At least 20 kinds~~ **At least 120 kinds with about 8 problems each.** ~~The earlier size table (62% and 92% with 940 problems)~~ took every problem as independent and was too friendly ([output](../../../results/HRLR_MATERIAL/crosscheck/t1_rule.txt), kept).
 
 ## 6. T3: how can a space learn build without being told the pairs?
-This is the owner's demand of mid-December ("even if the explicit correspondence between those domains was never taught"). Candidate: the build address is trained by two demands only: *rename everything, the address must stay; break one relation, the address must move.* No pair from two fields is ever shown. **The first demand is not new:** computer code has been treated so since 2020 ([ContraCode](https://arxiv.org/abs/2007.04973)), and school mathematics too, with solving as the measure ([graph-based retrieval](https://arxiv.org/abs/2411.16454): 37.1 with renamed and reworded copies, 33.7 untrained, 39.2 with labels). In ContraCode's own test renaming mattered least of its changes, a warning. What was not found is the use across *far fields*; the search was short.
+This is the owner's demand of mid-December ("even if the explicit correspondence between those domains was never taught"). Candidate: the build address is trained by two demands only: *rename everything, the address must stay; break one relation, the address must move.* "Everything" = the words for things *and* for relations, replaced from one list used for all fields; how well the field can still be guessed afterwards is reported. (If renaming stays inside each field, both demands can be met while the fields lie shifted against each other: Astra's example.) No pair from two fields is ever shown. **The first demand is not new:** computer code has been treated so since 2020 ([ContraCode](https://arxiv.org/abs/2007.04973)), and school mathematics too, with solving as the measure ([graph-based retrieval](https://arxiv.org/abs/2411.16454): 37.1 with renamed and reworded copies, 33.7 untrained, 39.2 with labels). In ContraCode's own test renaming mattered least of its changes, a warning. What was not found is the use across *far fields*; the search was short.
 **The main question is the two demands, not the place.** "One address against two" has no fixed meaning until it is said what trains the word part and which part is asked. With made-up vectors the reviewer got any result wanted: one address better (.93 against .81), much worse (.01) or equal (.81), depending only on that reading. So:
 |arm|what it is|answers|
 |---|---|---|
@@ -72,9 +95,10 @@ This is the owner's demand of mid-December ("even if the explicit correspondence
 |B|the same demands and total size, the read-outs fixed to two separate halves: word address and build address|second question: must it be a separate place? *I expect no difference*|
 |C|A with the relations scrambled|"any second training helps"|
 |A+, B+|A and B trained *with* supplied pairs|upper mark, and the second question once more|
-|F1|hand-made code: names off, relations as a graph, compared by degree of likeness, no learning|"no learning needed". *Perfectly trained, the two demands only rebuild F1.* A learned address can win only by a sensible "nearly alike", which neither demand teaches|
+|F1|hand-made code: names off, relations as a graph, compared by degree of likeness, no learning|"no learning needed". ~~Perfectly trained, the two demands only rebuild F1.~~ *Wrong (checker):* one bit, "is the number of relations odd?", meets both demands when breaking means leaving one relation out, and then many different builds share an address. So the demands do not say what keeps different builds apart; that has to be added (for example: different problems of one field must stay apart)|
 |F2|address by behaviour, see below|the same|
-|G|ordinary address trained on supplied pairs, then a model that reads the shortlist, cost charged|the strongest rival in the literature notes|
+|F1 + F2|both hand-made codes joined|the strongest hand-made one|
+|G|ordinary address trained on supplied pairs, then a model that reads the shortlist, cost charged|the strongest rival in the literature notes; an upper mark, *because a reader is otherwise given to every arm or to none:* a poorer address with a reader beats a better one without|
 
 At least 5 starts per arm, intervals over starts and left-out fields, step size and decay tuned for every arm in the same way. Whole fields are left out, not single problems.
 **Hand-made addresses are not "ordinary".** If F1 or F2 wins, storing by build *works* and only the learning is unnecessary: that supports (a) and speaks against a learned space. They are never judged against an answer key made in the same way ("same form", "same numbers"), because then they *are* the key.
@@ -105,7 +129,7 @@ Our own record points the same way: on small machines a rule that uses only the 
 Two outcomes must be kept apart: *"such a space exists"* and *"such a space must be added"*. If an ordinary model already sorts by build, HRLR is right as a description and unnecessary as a new part.
 
 ## 8. Material: is there enough for a fair test?
-**No, not on this Mac.** Counted on 25 December, read-only, rule fixed before the count ([MATERIAL](MATERIAL.md)). Asked for: 240 independent structures that link really different fields; 50 for a first look. *(240 was sized for one rival. By the later rule of section 5 that buys a T1 which mostly ends undecided; a fair one needs about 1,000 problems, several per structure allowed if intervals run over structures. So the gap is larger still.)*
+**No, not on this Mac.** Counted on 25 December, read-only, rule fixed before the count ([MATERIAL](MATERIAL.md)). Asked for: 240 independent structures that link really different fields; 50 for a first look. *(240 was sized for one rival. By the later rule of section 5 a fair T1 needs at least 120 different* kinds *of build and about 1,000 problems. So the gap is larger still.)*
 |source|links by the makers' own record|really alike, by eye|left (95% range)|
 |---|---|---|---|
 |science packages, both call the same routine|51|0 of 9|0 (0 to 17)|
@@ -140,10 +164,10 @@ The Lean rows sit inside one library, and its "fields" are data types. Outside L
 |T5, both pieces found and used by links|.15|.03|.04|
 |all four, T1, T3 (first question), T4 and T5: "HRLR supported in this small form"|.03 *(without T4)*|under .01 *(without T4)*|under .01|
 
-These are low because each step has a strong rival that others have seen win. They are odds for *this* small form. They say nothing about a large model with such a space, and nothing about whether far relatives matter to people.
+These are low because each step has a strong rival that others have seen win. *In the third version T1 and T3 are harder to pass, so the odds for them are rather lower than in the table; not computed.* They are odds for *this* small form. They say nothing about a large model with such a space, and nothing about whether far relatives matter to people.
 
 **Recommendation: material first, no test yet, no training.**
-1. *Smallest useful step:* look into OEIS. A list of field words is fixed beforehand (chemistry, physics, biology, computing …; reserved fields shut out blindly), the site's own search says how many entries name two of them, and 200 of those entries are drawn and read, a few megabytes at most. Entries found × share that is really alike = structures. **What the numbers mean:** under 240 structures the source is dropped; from 240 a T1 with several problems per structure can be planned, but mostly large gains would be seen; about 1,000 are needed for a T1 that can also say no (my odds for that: .2). The rule is fixed before the first look. A sample from *all* entries would decide nothing, because 240 is a tiny part of the collection *(reviewer)*. *Needs the owner's yes.*
+1. *Smallest useful step:* look into OEIS. **Allowed by the owner on 25 December, 17:13; rule and result: [OEIS1](../../preregistrations/OEIS1.md).** ~~The site's own search says how many entries name two fields~~ (closed to programs by the site's rules; a random draw is used instead).
 2. *If it passes:* the pilot, then T1 and T2 together, with a language model that is good enough to use examples at all. The only general one on this Mac is small (3B); a better one is a larger download or paid use, again the owner's decision.
 3. On OEIS the far example must not hold the asked numbers (section 5). T3 to T5 only if T1 and T2 leave something for a new space to do.
 4. *If no source passes:* HRLR in the owner's sense cannot be tested fairly here now. Then that is the result, and the next step is people who mark pairs, not a made-up world.
@@ -152,9 +176,9 @@ These are low because each step has a strong rival that others have seen win. Th
 |outcome|HRLR|Vagalinski Conjecture|learning to discover better|
 |---|---|---|---|
 |T1 stops|no use of single far relatives shown for this solver and material; not refuted elsewhere|nothing|nothing|
-|T1 passes|a far relative, handed over, can help here; no space shown|nothing: it helps, not that it is *best*|nothing|
+|T1 passes|a far relative or its dictionary, handed over, can help here; no space shown|nothing: it helps, not that it is *best*|nothing|
 |T2: the ordinary space already has the map|sorting half of (a) true as a description; a separate space not needed for it|nothing: the record put the shared build in, T2 did not find it|nothing|
-|T3 passes, T4 idle|(a) supported, (b) not|nothing|nothing|
+|T3 passes, T4 idle or only a method label travels|(a) supported, (b) not|nothing|nothing|
 |T1, T3, T4 and T5 all pass|supported in this small form|nothing about N or about best ways|nothing: no wipe, no second round|
 |all fail|this small form not supported|nothing|nothing|
 |VC false, first half (no best way)|untouched: links can help without any best way existing|refuted in that half|untouched|
@@ -178,4 +202,5 @@ These are low because each step has a strong rival that others have seen win. Th
 
 **What changed in the tests:** a pilot before T1; T1 passes by intervals instead of a 5-point bar and has a third outcome, "undecided"; the two arms that could not be built (random and false relative *with* a dictionary) are gone, a shuffled dictionary is added as an explanation only; "method in one sentence" added; T2's stop and pass can no longer both be true; T3 asks first about the two demands and only then about the separate place, with graded hand-made codes and a reading model as rivals; T4 only counts if the address itself is read; T5 begins with a part that needs no space.
 **Corrected once more before the report (an adviser's reading):** the shuffled dictionary had been made a rival, so that T1 could stop although the far relative helps; T3's stop and "no verdict" overlapped; T4 needs training of its own; T5 lacked the separate picking of problems; "supported" had two meanings. *My own find in the same pass:* a pilot of 100 problems cannot say that a solver is unable to use examples.
-**Open:** nobody has checked this second version afresh. The eye check of the material is one judge. No human expert has seen any of it.
+**Third version (25 December, 17:30), after Astra's review of the package v3 and its [check](../../reviews/CHECK_ASTRA_25DEC_V3.md)** (18 points: 9 right, 7 partly right, 2 already in our text). *From Astra:* T1 names the form that may stop the line; "T3 cannot pass on solving" withdrawn; T2 lets every way answer "none"; "not shown to be better" is no longer read as "equally good" in T3; T4 separates a method label from structure; T5 compares with two separate tries. *Found by the checker, missed by Astra and me:* kinds, not problems, decide the size of T1 (20 are far too few); the two demands of T3 do not rebuild F1; T2's verdict hangs on the size of the pool; T3 never compared with handing over nothing; nobody had said who writes the dictionaries. *Not followed:* a crossing of both pieces as a gate in T5 and balanced words among true links in T2 (it contradicts what a far relative is).
+**Open:** nobody has checked this third version afresh; T3 has become harder to pass, and its chance has not been computed. The eye check of the material is one judge. No human expert has seen any of it.

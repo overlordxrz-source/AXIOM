@@ -1,0 +1,21 @@
+A. rule "take the one with the fewest shared words"; false relatives always share more than the true one (text, section 7 row 5)
+  9 false, 0 random, random ones share as few as the far one: right 1.00, chance 0.10
+  5 false, 4 random, random ones share as few as the far one: right 0.20, chance 0.10
+  5 false, 4 random, random ones share fewer still: right 0.05, chance 0.10
+  3 false, 6 random, random ones share as few as the far one: right 0.14, chance 0.10
+  3 false, 6 random, random ones share fewer still: right 0.03, chance 0.10
+B. raw ratio address : reading against the ratio of what each finds beyond chance
+  chance 0.10 address 0.10 reading 0.11: raw 0.91, beyond chance 0.00
+  chance 0.33 address 0.33 reading 0.41: raw 0.80, beyond chance 0.00
+  chance 0.35 address 0.42 reading 0.50: raw 0.84, beyond chance 0.47
+  chance 0.07 address 0.26 reading 0.81: raw 0.32, beyond chance 0.26
+  chance 0.10 address 0.50 reading 0.60: raw 0.83, beyond chance 0.80
+C. the same two instruments, first 10 of pools of different size (scores normal, true one higher by d)
+  pool     30: address 0.94 reading 1.00 raw 0.94 beyond chance 0.90
+  pool    150: address 0.68 reading 0.97 raw 0.70 beyond chance 0.68
+  pool   1000: address 0.37 reading 0.87 raw 0.42 beyond chance 0.41
+  pool  10000: address 0.14 reading 0.65 raw 0.21 beyond chance 0.21
+  pool 100000: address 0.04 reading 0.41 raw 0.10 beyond chance 0.10
+D. rule in the text, both verdicts true at once? chance .35 (first 10 of 28), address .35 and reading .36, n questions, independent
+  n 400: stop 0.53, stop although reading is not shown above chance 0.53
+  n 2000: stop 1.00, stop although reading is not shown above chance 0.85
