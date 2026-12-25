@@ -45,7 +45,15 @@ In November 2026 a machine-checked proof of the Riemann hypothesis was released;
 
 **Why the near relative is a must.** Inside mathematics the comparison has been made: examples with the same solution graph beat look-alikes and random ones (34.3, 27.6 and 18.6% for a very small model; 74.4, 72.8 and 66.3% for a large one, [graph-based retrieval](https://arxiv.org/abs/2411.16454)). In [another study](https://arxiv.org/abs/2606.13680) good examples made a solver *worse* (43.3 to 37.7) until it was trained to use them (47.4). For *far* relatives no such comparison was found, in few searches. That is the gap T1 fills.
 **The dictionary can give the answer away.** So: it is made by a fixed program from the outside record, not by a person or a model that knows the solution; it holds names only, no step; every arm gets one of equal length; the arm "dictionary alone" must not beat "nothing".
-**Size.** To see one method beat another by 10 points (80% chance, 5% error) takes about 235 independent problems if the two disagree on 30% of them, about 390 if on 50%; for 5 points about 1,560 at 50%. *Kinds* of structure count, not pairs: at least 20 kinds, none over 10%, intervals over kinds. My judgement, to be fixed in a registration.
+**Size, and what a small test cannot say.** Counted in independent problems, at 5% error; "disagree" = share of problems that one of the two methods solves and the other does not.
+|problems|disagree|half-width of the interval|a true lead of 5 points is seen in|a true lead of 10 points|
+|---|---|---|---|---|
+|235|30%|7.0 points|29%|81%|
+|390|50%|7.0|29%|81%|
+|940|30%|3.5|80%|100%|
+|1,560|50%|3.5|80%|100%|
+
+So with 235 to 390 problems only a lead of 7 points or more counts, and a true lead of 5 is missed seven times in ten: a "no" of that size means *no large gain*, nothing more. The far relative must also beat several arms at once, which lowers the chance further. *Kinds* of structure count, not pairs: at least 20 kinds, none over 10%, intervals over kinds, which makes them wider still. My judgement, to be fixed in a registration.
 
 ## 6. T3: how can a space learn build without being told the pairs?
 This is the owner's demand of mid-December ("even if the explicit correspondence between those domains was never taught"). Candidate: the build address is trained by two demands only: *rename everything, the address must stay; break one relation, the address must move.* No pair from two fields is ever shown. **The first demand is not new:** computer code has been treated so since 2020 ([ContraCode](https://arxiv.org/abs/2007.04973)), and school mathematics too, with solving as the measure ([graph-based retrieval](https://arxiv.org/abs/2411.16454): 37.1 with renamed and reworded copies, 33.7 untrained, 39.2 with labels). In ContraCode's own test renaming mattered least of its changes, a warning. What was not found is the use across *far fields*; the search was short.
@@ -90,7 +98,21 @@ Two outcomes must be kept apart: *"such a space exists"* and *"such a space must
 @MATERIAL@
 
 ## 9. Odds and recommendation
-@ODDS@
+*My judgement, not computed; each line supposes that enough material is there.*
+|test|odds|
+|---|---|
+|T1: the far relative *with* dictionary helps by at least 5 points, all controls beaten|.25|
+|T1: it helps by as much *without* a dictionary|.10|
+|T2: an ordinary address without training finds at least 80% of what reading finds|.30|
+|T3: a separate space beats one space with the same training, fields never seen, in *finding*|.20|
+|T3: the same, in finding *and* solving|.08|
+|T4, if T3 passes: the answer follows the build address|.50|
+|T5: links find and use two pieces from two fields more often than ordinary addresses|.15|
+|all of T1, T3 and T5, so HRLR supported in a small form|about .03|
+
+These are low because each step has a strong rival that others have seen win. They are odds for *this* small form. They say nothing about a large model with such a space.
+
+@RECOMMEND@
 
 ## 10. Three hypotheses, no borrowing
 |outcome|HRLR|Vagalinski Conjecture|learning to discover better|
