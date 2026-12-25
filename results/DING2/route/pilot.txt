@@ -1,0 +1,8 @@
+arm ab seed 1 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.99 3':0.00 4:0.00 5:0.00 | first join avg/move ab 1.00/1.00 bc 0.02/0.00 cd 0.12/0.00
+arm bc seed 1 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.98 3':0.00 4:0.00 5:0.01 | first join avg/move ab 0.01/0.00 bc 1.00/1.00 cd 0.01/0.00
+arm ab seed 2 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.99 3':0.00 4:0.00 5:0.00 | first join avg/move ab 1.00/1.00 bc 0.01/0.00 cd 0.00/0.00
+arm bc seed 2 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.99 3':0.00 4:0.00 5:0.01 | first join avg/move ab 0.03/0.00 bc 1.00/1.00 cd 0.02/0.00
+arm ab seed 3 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:1.00 3':0.00 4:0.00 5:0.00 | first join avg/move ab 1.00/1.00 bc 0.03/0.00 cd 0.02/0.00
+arm bc seed 3 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.99 3':0.00 4:0.00 5:0.00 | first join avg/move ab 0.01/0.00 bc 1.00/1.00 cd 0.02/0.00
+arm ab seed 4 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:1.00 3':0.00 4:0.00 5:0.00 | first join avg/move ab 1.00/1.00 bc 0.00/0.00 cd 0.04/0.00
+arm bc seed 4 phase 10000 block 3 | right 1.000 | short ab 1.00 bc 1.00 | blocks 3:0.99 3':0.00 4:0.00 5:0.00 | first join avg/move ab 0.01/0.00 bc 1.00/1.00 cd 0.01/0.00
