@@ -1,0 +1,6 @@
+formula reads the last item, own value IS the last item                    last item usable 132 of 134 = 98.5%
+formula reads the last item, own value is something else                   last item usable 1089 of 1303 = 83.6%
+formula does not read the last item, own value IS the last item            last item usable 74 of 74 = 100.0%
+formula does not read the last item, own value is something else           last item usable 142 of 197 = 72.1%
+1437 formulas read the last item; 1437 loops can use it as a block; both at once: 1221 | expected if unrelated: 1209
+answer formula never reads its own earlier value: 747 | of all 7595 loops: 2268

@@ -1,0 +1,10 @@
+kinds of own value 23 | largest holds 264 of 1708 = 15.5%
+pair {own value, last item} exactly, own value not the last item: 709 of 1500 = 47.3% | of all rescued: 41.5%
+the 19 shortest: v=0; v<-x | v=0; v<-add(v,x) | v=0; v<-add(v,1) | v=0; v<-max(v,x) | v=0; v<-max(x,0) | v=0; v<-max(x,1) | v=0; v<-min(v,x) | v=0; v<-min(x,0) | v=0; v<-min(x,1) | v=none; v<-els(v,x) | v=0; v<-mul(x,x) | v=0; v<-eq(v,x) | v=0; v<-eq(v,0) | v=0; v<-eq(x,0) | v=0; v<-eq(x,1) | v=0; v<-add(add(v,x),1) | v=0; v<-add(max(x,0),v) | v=0; v<-add(max(x,1),v) | v=0; v<-add(min(v,x),1)
+best 19 found: v=0; v<-x | v=0; v<-add(v,x) | v=0; v<-add(v,1) | v=0; v<-max(v,x) | v=0; v<-min(v,x) | v=none; v<-els(v,x) | v=0; v<-eq(v,x) | v=0; v<-add(add(v,x),1) | v=0; v<-add(max(x,0),v) | v=0; v<-add(max(x,1),v) | v=0; v<-add(min(x,0),v) | v=0; v<-add(min(x,1),v) | v=0; v<-add(mul(x,x),v) | v=0; v<-add(eq(x,0),v) | v=0; v<-add(eq(x,1),v) | v=1; v<-max(min(v,x),0) | v=0; v<-min(mul(v,v),x) | v=0; v<-min(eq(v,0),x) | v=0; v<-eq(min(x,0),v)
+in both: 10
+   textbook value sum              in my best 19: True | in the 19 shortest: True
+   textbook value smallest         in my best 19: True | in the 19 shortest: True
+   textbook value length           in my best 19: True | in the 19 shortest: True
+   textbook value number of zeros  in my best 19: True | in the 19 shortest: False
+   textbook value first item       in my best 19: True | in the 19 shortest: True

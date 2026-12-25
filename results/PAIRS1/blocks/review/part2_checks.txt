@@ -1,0 +1,14 @@
+(a) different plans for the first 1 tries: 2, all with expected cost {'2'}
+(a) different plans for the first 3 tries: 8, all with expected cost {'2'}
+(a) different plans for the first 6 tries: 64, all with expected cost {'2'}
+(b) at most 0 coins: cheapest valid route costs 100 = 100.00000; limit 36, never reached (needs exactly 2/3)
+(b) at most 1 coins: cheapest valid route costs 103/2 = 51.50000; limit 36, never reached (needs exactly 2/3)
+(b) at most 2 coins: cheapest valid route costs 103/2 = 51.50000; limit 36, never reached (needs exactly 2/3)
+(b) at most 3 coins: cheapest valid route costs 319/8 = 39.87500; limit 36, never reached (needs exactly 2/3)
+(b) at most 4 coins: cheapest valid route costs 319/8 = 39.87500; limit 36, never reached (needs exactly 2/3)
+(b) at most 5 coins: cheapest valid route costs 1183/32 = 36.96875; limit 36, never reached (needs exactly 2/3)
+(b) at most 6 coins: cheapest valid route costs 1183/32 = 36.96875; limit 36, never reached (needs exactly 2/3)
+(b) at most 7 coins: cheapest valid route costs 4639/128 = 36.24219; limit 36, never reached (needs exactly 2/3)
+(c) cost of pressing button k = 1, 10, 100, 1000: [2.0, 1.1, 1.01, 1.001] -> no smallest
+(d) bill = largest step: routes "go" + n idle steps cost {1} for every n -> infinitely many cheapest
+(control) 1 to 7 with +1 and *2: least cost and all cheapest routes (4, ['++*+', '*+*+']) | with a second name d for *2: (4, ['++*+', '++d+', '*+*+', '*+d+', 'd+*+', 'd+d+'])
