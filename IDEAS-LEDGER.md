@@ -190,3 +190,9 @@ Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive pe
 
 ## Do networks with different joining routes learn new tasks at different speed? 2026-12-25 (Astra's question A, passed on by the owner)
 [ROUTE1](results/DING2/ROUTE.md), registered, [reviewed](research/reviews/REVIEW_ROUTE1.md). **Yes for the order of practice** (8 of 8 pairs, p = .0039), with start, amount of practice, accuracy and building block equal; mostly through the twins that practised the middle pair first. **That the first join itself does it: open.** "Old routes persist" **withdrawn**: untrained networks show the same sign. Rival that wins: asking the network its own short question twice.
+
+## HRLR in the owner's own picture: 2026-12-25 (owner, correcting me)
+Words: "hrlr is like a latent space but for topics, which is basically an llm architecture VC but for llms on top or below their latent space just for words, it connects topics so data and structure like how VC is about can be found interconnected answer from a soup of various different areas of science and logic yk(llm is jut an example in reality it can be about anyth)"
+Readings: (a) *A map of structures:* problems from different fields get a place by how they are built, not by their words; neighbours share a method. (b) *A layer in a model:* a second space beside the word space that reads from it and writes back to it, learned, and really used for the answer. (c) *A meeting place:* the answer needs pieces from several fields, found by their links in that space.
+What went wrong: the roadmap line had shrunk HRLR to "later finds get cheaper". That is a consequence and an easier question. The project's own definition ([HYPOTHESES, H3](HYPOTHESES.md)) was closer to the owner's words all along.
+Test: none chosen. Nothing is trained before the owner has the findings on Astra's review and the count. Outcome: untested.

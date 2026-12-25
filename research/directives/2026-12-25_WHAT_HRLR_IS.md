@@ -1,0 +1,3 @@
+# Owner corrects my description of HRLR (25 December 2026, about 07:10 EET)
+**I had written** (answer to "tldr eli5 …"): "a mind that connects what it learns, so each new discovery gets cheaper."
+**Owner, complete and verbatim:** "hrlr isnt that, hrlr is like a latent space but for topics, which is basically an llm architecture VC but for llms on top or below their latent space just for words, it connects topics so data and structure  like how VC is about can be found interconnected answer from a soup of various different areas of science and logic yk(llm is jut an example in reality it can be about anyth)"
