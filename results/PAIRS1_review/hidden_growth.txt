@@ -1,0 +1,10 @@
+labels 0 to 3 that grow on such a list {3: 37, 2: 4}
+{3: [240, 440, 441, 525, 588, 693, 1377, 1611, 2125, 2369, 2576, 2987], 2: [582, 583, 642, 7225]}
+240 h=0; h<-x | v=0; v<-mul(min(v,x),h)
+440 h=1; h<-x | v=0; v<-mul(min(v,x),h)
+441 h=1; h<-x | v=1; v<-mul(min(v,x),h)
+525 h=none; h<-x | v=0; v<-mul(min(v,x),h)
+582 h=1; h<-0 | v=1; v<-min(mul(v,x),h)
+583 h=1; h<-0 | v=none; v<-min(mul(v,x),h)
+642 h=none; h<-0 | v=1; v<-min(mul(v,x),h)
+7225 h=1; h<-eq(x,0) | v=none; v<-min(mul(v,x),h)

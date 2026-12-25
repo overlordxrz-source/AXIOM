@@ -1,0 +1,21 @@
+kept groups 19 which hold 42 companions | rescued 1708 | left without a pair 53
+  group 0 members 1 | v=0; v<-x
+  group 1 members 1 | v=0; v<-add(v,x)
+  group 2 members 1 | v=0; v<-add(v,1)
+  group 3 members 4 | v=0; v<-max(v,x)
+  group 8 members 3 | v=0; v<-min(v,x)
+  group 13 members 1 | v=none; v<-els(v,x)
+  group 15 members 4 | v=0; v<-eq(v,x)
+  group 21 members 1 | v=0; v<-add(add(v,x),1)
+  group 22 members 1 | v=0; v<-add(max(x,0),v)
+  group 23 members 1 | v=0; v<-add(max(x,1),v)
+  group 25 members 1 | v=0; v<-add(min(x,0),v)
+  group 26 members 1 | v=0; v<-add(min(x,1),v)
+  group 27 members 1 | v=0; v<-add(mul(x,x),v)
+  group 40 members 1 | v=0; v<-add(eq(x,0),v)
+  group 42 members 1 | v=0; v<-add(eq(x,1),v)
+  group 43 members 13 | v=1; v<-max(min(v,x),0)
+  group 66 members 3 | v=0; v<-min(mul(v,v),x)
+  group 72 members 2 | v=0; v<-min(eq(v,0),x)
+  group 121 members 1 | v=0; v<-eq(min(x,0),v)
+N1: kept pairs 19 | left 138

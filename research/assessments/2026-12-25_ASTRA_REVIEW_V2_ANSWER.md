@@ -20,3 +20,18 @@
 - I said the idea "holds the letter c" failed on the four pilot pairs. Four pairs cannot decide that: two of them point one way, two the other.
 
 **Where Astra's picture needs a correction.** The 100-times example looks like a curiosity of extreme prices. It is worse than that. A second pair, built by our checker, agrees at all 231 prices, and the borrowed method costs 8.7 million times the cheapest *inside* the price range. For ordinary random tables the damage is small (2 to 3% in the median, at most 29%).
+
+## The count (PAIRS1): no pass, no learner, the owner decides
+*[Registered](../preregistrations/PAIRS1.md) 12:31:53, run once from 12:32 to 12:34, then recounted by a fresh agent with a separate program and separate test lists ([review](../reviews/REVIEW_PAIRS1.md)). With the same lists the two programs agree on all 7,595 loops; the reviewer's own lists struck 110 items in 11 loops, each with a counterexample. The table below is after that and is the verdict.*
+
+|condition|asked|result|
+|---|---|---|
+|A: rescued loops of which no two share a working pair|at least 20|54, met|
+|C: a random pair works|below 1%|.10%, met|
+|D: rescued loops|at least 200 and 10%|1,708 of 5,894 = 29.0%, met|
+|N1: left when the best 19 *pairs* are stored|at least 100|138, met|
+|**N2: left when the best 19 *single values* are stored** (near copies count as one)|at least 100|**52, not met**|
+
+**Astra's point 5 decided it.** A, C and D, the conditions the owner was told first, are all met. N2 was added before the count because of Astra's warning that one shared helper can satisfy A. Without it the field would have passed, and a "learner" could have scored well by keeping a list of 19 values.
+**Where the 19 come from** ([reading](../../results/PAIRS1/blocks/READING.md)): mostly from the language we wrote and from a definition of mine (for 86% of the rescued loops one of the two "extra" values can be the loop's own second value), not from one frequent kind of loop. Inside this language the reuse is real. Whether it holds outside cannot be decided with this table.
+**Not shown:** that loops or helper values are useless; anything about better discovery, HRLR or the Vagalinski Conjecture. "Works" means that no counterexample was found, it is no proof. No learner was run, and WIPE1 stays closed.

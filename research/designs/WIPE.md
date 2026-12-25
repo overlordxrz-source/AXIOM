@@ -88,6 +88,7 @@ A better *finder of ways of searching* can only be shown where many different on
 |laws of one operation|10 by the rule (8 with mirror images)|20|
 |companions for loops|13, 1, 19 in a sample of 2,000; **15, 1, 26 on the full lists** (review)|20 in two families, and luck under .05|
 |solving differential equations, stock made by others ([gate K3](STOCKS.md), 05:00)|17|20|
+|**pairs of companions for loops, whole wide family** ([PAIRS1](../preregistrations/PAIRS1.md), registered, counted once 12:32, [recounted](../reviews/REVIEW_PAIRS1.md))|54 foreign loops, luck .1%; **but the best 19 single companions serve all but 52 of 1,708 loops, 100 had to be left**|no pass, no learner; the owner decides whether the field closes for good|
 
 **So the owner's question is still untested. No field passed its gate, for different reasons:** the gate was out of reach, the sample or the examples were few, or luck was too high.
 ~~The reason is always the same: a language small enough to be searched completely holds few really different methods (five of five fields; an observation, not a theorem; "kinds" is counted differently in each field). A field with many kinds needs a language too large to list. Then nobody can count the kinds beforehand by listing, and the floor must be shown another way, for example from a stock of methods found by others.~~

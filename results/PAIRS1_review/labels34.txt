@@ -1,0 +1,37 @@
+grows: 1191 {'adds more than 20 doublings between item 128 and 256': 1022, 'at most 20 doublings': 62, 'passes only on another list': 107}
+   (9, 130, 'h=0; h<-x | v=0; v<-max(mul(v,v),h)')
+   (9, 131, 'h=0; h<-x | v=1; v<-max(mul(v,v),h)')
+   ('no growth list passes 10^12', 194, 'h=0; h<-x | v=0; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 195, 'h=0; h<-x | v=1; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 198, 'h=0; h<-x | v=none; v<-min(mul(v,h),1)')
+   ('no growth list passes 10^12', 199, 'h=0; h<-x | v=0; v<-min(mul(v,h),h)')
+   ('no growth list passes 10^12', 241, 'h=0; h<-x | v=0; v<-mul(min(v,h),x)')
+   ('no growth list passes 10^12', 416, 'h=1; h<-x | v=1; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 417, 'h=1; h<-x | v=none; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 419, 'h=1; h<-x | v=1; v<-min(mul(v,h),h)')
+   ('no growth list passes 10^12', 442, 'h=1; h<-x | v=1; v<-mul(min(v,1),h)')
+   ('no growth list passes 10^12', 444, 'h=1; h<-x | v=1; v<-mul(min(v,h),x)')
+   (9, 497, 'h=none; h<-x | v=none; v<-max(mul(v,v),h)')
+   ('no growth list passes 10^12', 509, 'h=none; h<-x | v=1; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 510, 'h=none; h<-x | v=none; v<-min(mul(v,x),h)')
+   (9, 518, 'h=none; h<-x | v=none; v<-els(mul(v,v),h)')
+   ('no growth list passes 10^12', 742, 'h=none; h<-1 | v=1; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 743, 'h=none; h<-1 | v=none; v<-min(mul(v,x),h)')
+   ('no growth list passes 10^12', 746, 'h=none; h<-1 | v=none; v<-mul(min(v,h),x)')
+   (9, 790, 'h=1; h<-add(h,h) | v=0; v<-add(mul(v,h),x)')
+   (9, 791, 'h=1; h<-add(h,h) | v=1; v<-add(mul(v,h),x)')
+   (9, 808, 'h=1; h<-add(h,h) | v=0; v<-max(mul(v,h),x)')
+   (9, 809, 'h=1; h<-add(h,h) | v=none; v<-max(mul(v,h),x)')
+   (9, 821, 'h=1; h<-add(h,h) | v=0; v<-min(mul(v,h),x)')
+   (9, 822, 'h=1; h<-add(h,h) | v=1; v<-min(mul(v,h),x)')
+D: 10% needs the total to stay at or under 17080; it is 5894. Even if all 1757 loops of label 0 and 1 were hopeless it would be 22.3%
+no listed pair 1989 h=none; h<-add(x,x) | v=0; v<-add(eq(v,x),h) | pairs my lists do not refute 0 []
+no listed pair 6418 h=none; h<-eq(h,x) | v=0; v<-eq(v,h) | pairs my lists do not refute 0 []
+no listed pair 1130 h=0; h<-add(h,x) | v=none; v<-eq(add(v,h),x) | pairs my lists do not refute 0 []
+no listed pair 3397 h=1; h<-max(x,0) | v=0; v<-eq(min(v,x),h) | pairs my lists do not refute 0 []
+no listed pair 1745 h=0; h<-add(x,x) | v=0; v<-add(eq(v,h),x) | pairs my lists do not refute 0 []
+no listed pair 6078 h=0; h<-eq(h,x) | v=1; v<-max(add(x,h),v) | pairs my lists do not refute 0 []
+no listed pair 5662 h=0; h<-mul(x,x) | v=0; v<-add(min(v,1),h) | pairs my lists do not refute 0 []
+no listed pair 5921 h=1; h<-mul(x,x) | v=0; v<-min(mul(x,h),v) | pairs my lists do not refute 0 []
+no listed pair 6927 h=none; h<-eq(h,0) | v=0; v<-max(min(x,h),v) | pairs my lists do not refute 0 []
+no listed pair 4771 h=0; h<-min(x,1) | v=0; v<-mul(add(v,h),h) | pairs my lists do not refute 0 []

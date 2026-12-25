@@ -1,0 +1,117 @@
+pieces 10863 evaluator agrees with own_check on 40 loops
+control: both ways equal on 12 of 12 loops
+control against the table: compared 9142 different 0
+label 4, no witness on a growth list 107
+  loop 194 h=0; h<-x | v=0; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 195 h=0; h<-x | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 198 h=0; h<-x | v=none; v<-min(mul(v,h),1) | only together with a further piece | no listed pair
+  loop 199 h=0; h<-x | v=0; v<-min(mul(v,h),h) | only together with a further piece | no listed pair
+  loop 241 h=0; h<-x | v=0; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 416 h=1; h<-x | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 417 h=1; h<-x | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 419 h=1; h<-x | v=1; v<-min(mul(v,h),h) | only together with a further piece | no listed pair
+  loop 442 h=1; h<-x | v=1; v<-mul(min(v,1),h) | only together with a further piece | no listed pair
+  loop 444 h=1; h<-x | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 509 h=none; h<-x | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 510 h=none; h<-x | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 742 h=none; h<-1 | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 743 h=none; h<-1 | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 746 h=none; h<-1 | v=none; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 1058 h=0; h<-add(h,x) | v=0; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1059 h=0; h<-add(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1103 h=0; h<-add(h,x) | v=0; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 1378 h=1; h<-add(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1379 h=1; h<-add(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1432 h=1; h<-add(h,x) | v=0; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 1433 h=1; h<-add(h,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 1678 h=1; h<-add(h,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1679 h=1; h<-add(h,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1693 h=1; h<-add(h,1) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 1824 h=0; h<-add(x,x) | v=none; v<-min(mul(v,h),1) | long piece or list of up to 8 alone | no listed pair
+  loop 1825 h=0; h<-add(x,x) | v=0; v<-min(mul(v,h),h) | long piece or list of up to 8 alone | no listed pair
+  loop 1847 h=0; h<-add(x,x) | v=0; v<-mul(min(v,x),h) | only together with a further piece | no listed pair
+  loop 1943 h=1; h<-add(x,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 1945 h=1; h<-add(x,x) | v=1; v<-min(mul(v,h),h) | long piece or list of up to 8 alone | no listed pair
+  loop 1962 h=1; h<-add(x,x) | v=0; v<-mul(min(v,x),h) | only together with a further piece | no listed pair
+  loop 1963 h=1; h<-add(x,x) | v=1; v<-mul(min(v,x),h) | only together with a further piece | no listed pair
+  loop 1964 h=1; h<-add(x,x) | v=1; v<-mul(min(v,1),h) | long piece or list of up to 8 alone | no listed pair
+  loop 1966 h=1; h<-add(x,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 2007 h=none; h<-add(x,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2013 h=none; h<-add(x,x) | v=0; v<-mul(min(v,x),h) | long piece or list of up to 8 alone | no listed pair
+  loop 2268 h=1; h<-add(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2269 h=1; h<-add(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2287 h=1; h<-add(x,1) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 2325 h=none; h<-add(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2326 h=none; h<-add(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2334 h=none; h<-add(x,1) | v=none; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 2408 h=1; h<-add(1,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2409 h=1; h<-add(1,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2422 h=1; h<-add(1,1) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 2436 h=none; h<-add(1,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2786 h=1; h<-max(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2787 h=1; h<-max(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2988 h=none; h<-max(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 2989 h=none; h<-max(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3033 h=none; h<-max(h,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 3369 h=1; h<-max(x,0) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3370 h=1; h<-max(x,0) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3384 h=1; h<-max(x,0) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 3439 h=none; h<-max(x,0) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3440 h=none; h<-max(x,0) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3450 h=none; h<-max(x,0) | v=none; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 3661 h=1; h<-max(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3662 h=1; h<-max(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3674 h=1; h<-max(x,1) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 3716 h=none; h<-max(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3717 h=none; h<-max(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3728 h=none; h<-max(x,1) | v=none; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 3821 h=0; h<-min(h,x) | v=0; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3822 h=0; h<-min(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 3841 h=0; h<-min(h,x) | v=0; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 4023 h=1; h<-min(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4024 h=1; h<-min(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4067 h=1; h<-min(h,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 4274 h=none; h<-min(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4275 h=none; h<-min(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4311 h=none; h<-min(h,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 4462 h=0; h<-min(x,0) | v=0; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4463 h=0; h<-min(x,0) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4568 h=1; h<-min(x,0) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4569 h=1; h<-min(x,0) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4624 h=none; h<-min(x,0) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4754 h=0; h<-min(x,1) | v=0; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4755 h=0; h<-min(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4891 h=1; h<-min(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4892 h=1; h<-min(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4911 h=1; h<-min(x,1) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 4966 h=none; h<-min(x,1) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 4967 h=none; h<-min(x,1) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5116 h=none; h<-els(h,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5117 h=none; h<-els(h,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5159 h=none; h<-els(h,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 5537 h=1; h<-mul(h,x) | v=0; v<-mul(eq(v,x),h) | no witness | a pair, but none inside the 19
+  loop 5538 h=1; h<-mul(h,x) | v=1; v<-mul(eq(v,x),h) | no witness | no listed pair
+  loop 5918 h=1; h<-mul(x,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5919 h=1; h<-mul(x,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5938 h=1; h<-mul(x,x) | v=1; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 5988 h=none; h<-mul(x,x) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 5989 h=none; h<-mul(x,x) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 6000 h=none; h<-mul(x,x) | v=none; v<-mul(min(v,h),x) | only together with a further piece | no listed pair
+  loop 6041 h=0; h<-eq(h,x) | v=0; v<-add(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 6094 h=0; h<-eq(h,x) | v=0; v<-max(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 6142 h=0; h<-eq(h,x) | v=0; v<-mul(add(v,h),x) | only together with a further piece | no listed pair
+  loop 6146 h=0; h<-eq(h,x) | v=0; v<-mul(max(v,h),x) | only together with a further piece | no listed pair
+  loop 6483 h=none; h<-eq(h,x) | v=0; v<-max(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 6532 h=none; h<-eq(h,x) | v=0; v<-mul(max(v,h),x) | only together with a further piece | no listed pair
+  loop 6990 h=none; h<-eq(h,none) | v=1; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 6991 h=none; h<-eq(h,none) | v=none; v<-min(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 7045 h=0; h<-eq(x,0) | v=0; v<-add(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 7088 h=0; h<-eq(x,0) | v=0; v<-max(mul(v,x),h) | only together with a further piece | no listed pair
+  loop 7120 h=0; h<-eq(x,0) | v=0; v<-mul(add(v,h),x) | only together with a further piece | no listed pair
+  loop 7123 h=0; h<-eq(x,0) | v=0; v<-mul(max(v,h),x) | only together with a further piece | no listed pair
+where the witness is {'only together with a further piece': 100, 'long piece or list of up to 8 alone': 5, 'no witness': 2}
+   ('long piece or list of up to 8 alone', 'no listed pair') 5
+   ('no witness', 'a pair, but none inside the 19') 1
+   ('no witness', 'no listed pair') 1
+   ('only together with a further piece', 'no listed pair') 100
+could be added to the 52 left over by the best 19: 1 [(5537, 'h=1; h<-mul(h,x) | v=0; v<-mul(eq(v,x),h)', 'no witness')]

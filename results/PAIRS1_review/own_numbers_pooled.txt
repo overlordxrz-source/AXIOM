@@ -1,0 +1,9 @@
+loops 7595 labels {0: 961, 1: 796, 2: 1708, 3: 2939, 4: 1191} | companions 147 pairs 10731 groups 90
+C exact 18500/18328548 = 0.001009 below 1/100: True
+D exact 1708/5894 = 0.2898 | at least 10%: True | at least 200: True
+A lower bound (loops checked two by two) 54 | upper bound (weights on pairs, exact) 54 (54.000)
+N1 lower bound 138 (weights, exact) | upper bound 138 (own choice of 19 pairs) | pairs of groups in use 1069
+N2 lower bound 30 (weights, exact) | upper bound 53 (own choice of 19 companions) | groups in use 84
+choice N1 [(0, 13), (0, 1), (0, 3), (0, 8), (0, 2), (0, 27), (0, 22), (0, 40), (0, 25), (2, 13), (15, 15), (1, 13), (0, 21), (1, 2), (38, 39), (2, 8), (3, 8), (6, 42), (0, 43)]
+choice N2 [0, 1, 2, 3, 8, 13, 15, 21, 22, 23, 25, 26, 27, 40, 42, 43, 66, 72, 121]
+foreign loops found [27, 37, 157, 278, 346, 550, 582, 666, 707, 855, 1649, 2027, 2170, 2171, 2378, 2580, 2586, 2588, 2717, 2732, 2869, 2874, 2942, 2950, 3071, 3239, 3267, 3383, 3462, 3594, 3769, 3894, 4001, 4116, 4151, 4269, 4273, 4310, 4533, 4589, 4645, 4998, 5021, 5052, 5101, 5541, 5572, 5617, 6018, 6255, 6588, 6964, 7006, 7205]

@@ -1,0 +1,31 @@
+707 h=0; h<-1 | v=1; v<-eq(add(x,h),v) 
+   pair 3 100 | v=0; v<-max(v,x) | v=1; v<-eq(add(x,1),v) | compared 15981 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 15 fell []
+1089 h=0; h<-add(h,x) | v=0; v<-mul(add(x,h),h) 
+   pair 0 1 | v=0; v<-x | v=0; v<-add(v,x) | compared 14925 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 1 fell []
+1174 h=0; h<-add(h,x) | v=0; v<-eq(max(0,h),h) 
+   pair 0 1 | v=0; v<-x | v=0; v<-add(v,x) | compared 14925 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 1 fell []
+2218 h=0; h<-add(x,1) | v=0; v<-eq(eq(v,h),x) 
+   pair 0 27 | v=0; v<-x | v=0; v<-add(mul(x,x),v) | compared 14489 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 3 fell []
+3981 h=1; h<-min(h,x) | v=0; v<-max(add(h,h),x) 
+   pair 0 10 | v=0; v<-x | v=none; v<-min(v,x) | compared 15943 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 8 fell []
+4246 h=none; h<-min(h,x) | v=0; v<-max(mul(h,h),v) 
+   pair 25 68 | v=0; v<-add(min(x,0),v) | v=none; v<-min(mul(v,v),x) | compared 15538 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 10 fell []
+4942 h=none; h<-min(x,1) | v=0; v<-add(min(x,h),v) 
+   pair 12 13 | v=0; v<-min(x,1) | v=none; v<-els(v,x) | compared 14416 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 2 fell []
+7001 h=none; h<-eq(h,none) | v=0; v<-mul(eq(v,h),x) 
+   pair 77 85 | v=none; v<-els(v,eq(x,0)) | v=1; v<-mul(eq(v,0),x) | compared 15956 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 12 fell []
+7007 h=none; h<-eq(h,none) | v=1; v<-eq(max(x,h),v) 
+   pair 4 114 | v=1; v<-max(v,x) | v=1; v<-eq(max(x,0),v) | compared 15988 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 9 fell []
+7313 h=0; h<-eq(x,1) | v=none; v<-add(els(v,x),h) 
+   pair 42 76 | v=0; v<-add(eq(x,1),v) | v=none; v<-els(v,mul(x,x)) | compared 15412 | contradiction None 
+   nothing needed refuted True | single companions not refuted [] (of 147, 0 needed long lists) | listed pairs 11 fell []
+python3 -B ten_loops.py  46.92s user 0.34s system 99% cpu 47.553 total

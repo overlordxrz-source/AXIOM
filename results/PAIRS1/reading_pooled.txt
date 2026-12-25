@@ -1,0 +1,47 @@
+results/PAIRS1/recount_0.pooled.txt results/PAIRS1/recount_1.pooled.txt | companions 147 in 90 groups, pairs 10731 | loops 7651: nothing extra 961, one companion 796, a pair 1708, no listed pair 2939, answer grows 1191 (and 56 that explode on short lists)
+A  foreign loops, no pair works for two of them: 54 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00101 | asks below .01: met
+D  rescued by a pair 1708 of 5894 (rescued + no listed pair + grows + explodes; 29.0%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 138 | asks 100: met | the best choice found serves 92%
+N2 the best 19 companions kept, rescued loops left: 52 | asks 100: not met | the best choice found serves 97%
+RULE PAIRS1: OUTCOME 2, NO PASS and no learner; the owner decides about the field (fewer than 100 loops are left after the best 19) | not met: N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 14 | loops that share no companion at all 14
+beside: the most useful companion takes part in a valid pair of 84% of the rescued loops and is needed in every valid pair of 18%; the most useful pair serves 27%; loops with a companion they cannot do without 50%
+beside: tries until the first valid pair, without putting back, mean over loops 2252 (blind; 1 divided by the mean chance would say 991) | valid pairs per loop, smallest 1, middle 4, largest 369 | rescued loops for which fewer than 1% of all pairs are valid 1704
+beside, no rule: the nearly constant companions kept apart (102 groups): N1 139, N2 58
+beside, no rule: near copies already at 90% (71 groups): N1 122, N2 35
+beside, no rule: without the 107 loops that are a helper-free loop up to renaming (11 of them rescued):
+    without them | companions 147 in 90 groups, pairs 10731 | loops 7544: nothing extra 920, one companion 759, a pair 1697, no listed pair 2937, answer grows 1175 (and 56 that explode on short lists)
+    A  foreign loops, no pair works for two of them: 54 | asks 20: met
+    C  a random pair works for a loop that needs one with chance 0.00100 | asks below .01: met
+    D  rescued by a pair 1697 of 5865 (rescued + no listed pair + grows + explodes; 28.9%) | asks 10% and 200 loops: met
+    N1 the best 19 pairs kept, rescued loops left without a valid pair: 130 | asks 100: met | the best choice found serves 92%
+    N2 the best 19 companions kept, rescued loops left: 50 | asks 100: not met | the best choice found serves 97%
+    the rule would say: OUTCOME 2, NO PASS and no learner; the owner decides about the field (fewer than 100 loops are left after the best 19) | not met: N2
+the 12 most useful companions:
+  1437 rescued loops could use it,  299 cannot do without | v=0; v<-x
+   593 rescued loops could use it,    0 cannot do without | v=0; v<-min(x,1)
+   584 rescued loops could use it,  193 cannot do without | v=none; v<-els(v,x)
+   523 rescued loops could use it,    0 cannot do without | v=0; v<-mul(x,x)
+   522 rescued loops could use it,    0 cannot do without | v=0; v<-max(x,0)
+   443 rescued loops could use it,    0 cannot do without | v=0; v<-min(eq(x,1),x)
+   365 rescued loops could use it,  305 cannot do without | v=0; v<-add(v,x)
+   313 rescued loops could use it,    0 cannot do without | v=0; v<-add(eq(x,0),x)
+   265 rescued loops could use it,    4 cannot do without | v=0; v<-add(min(v,x),1)
+   227 rescued loops could use it,   17 cannot do without | v=none; v<-max(v,x)
+   226 rescued loops could use it,   20 cannot do without | v=0; v<-add(v,1)
+   224 rescued loops could use it,    0 cannot do without | v=0; v<-eq(x,0)
+pairs that passed the exact test and fell on long lists: at least 110 | fewest repeated value sets among 7,500 long pieces for any rescued loop 1957
+examples of foreign loops:
+  h=0; h<-x | v=0; v<-add(max(x,h),v)   needs   v=0; v<-x   with   v=none; v<-els(v,x)   (1 valid pairs)
+  h=none; h<-min(h,x) | v=0; v<-min(add(x,h),1)   needs   v=0; v<-x   with   v=none; v<-min(v,x)   (1 valid pairs)
+  h=1; h<-min(h,x) | v=0; v<-eq(eq(x,1),h)   needs   v=0; v<-x   with   v=0; v<-add(min(x,0),v)   (1 valid pairs)
+  h=1; h<-eq(h,x) | v=0; v<-add(eq(v,h),v)   needs   v=0; v<-x   with   v=0; v<-add(eq(x,0),v)   (1 valid pairs)
+  h=none; h<-els(h,x) | v=1; v<-max(add(x,h),v)   needs   v=none; v<-max(v,x)   with   v=none; v<-els(v,x)   (1 valid pairs)
+  h=0; h<-x | v=0; v<-add(max(v,0),h)   needs   v=0; v<-x   with   v=0; v<-add(v,x)   (1 valid pairs)
+  h=0; h<-x | v=none; v<-eq(eq(v,x),h)   needs   v=0; v<-x   with   v=1; v<-eq(eq(v,x),x)   (1 valid pairs)
+  h=none; h<-els(h,x) | v=0; v<-add(max(v,h),x)   needs   v=0; v<-add(v,x)   with   v=none; v<-els(v,x)   (1 valid pairs)
+  h=0; h<-add(1,1) | v=0; v<-mul(eq(v,x),h)   needs   v=0; v<-eq(add(v,v),x)   with   v=1; v<-eq(add(v,v),x)   (1 valid pairs)
+  h=none; h<-els(h,x) | v=1; v<-min(add(x,h),v)   needs   v=none; v<-min(v,x)   with   v=none; v<-els(v,x)   (1 valid pairs)
+  h=0; h<-x | v=0; v<-max(eq(v,h),h)   needs   v=0; v<-x   with   v=0; v<-add(mul(x,x),v)   (1 valid pairs)
+  h=0; h<-add(x,1) | v=0; v<-eq(add(v,h),x)   needs   v=0; v<-add(min(v,x),1)   with   v=0; v<-add(mul(x,x),v)   (1 valid pairs)
