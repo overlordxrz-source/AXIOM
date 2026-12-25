@@ -17,3 +17,7 @@ Then step sizes are tuned per arm and task on these four seeds, and the test is 
 
 **Result of the pilot, 04:58: go on, 4 of 4 seeds** ([output](../../results/DING2/route/pilot.txt)). All eight networks: 1.000 right, .98 to 1.00 in block 3, and the first join is the one practised **first** (move number 1.00 for the own pair, .00 for the other). So the order of practice alone sets the route, although the last third of the practice is the same for both and both answer all short questions. *Forecast .5: came true, more cleanly than I thought.*
 **A rival without any training** ([output](../../results/DING2/route/call.txt), seed 1): both networks already answer short questions. Asking for ab first and then for d(ab) gives all three new tasks 1.000 right at once. So whatever ROUTE1 finds is about how fast the *weights* learn, not about what a system could do that may call itself twice.
+
+## After ROUTE1: the same question with d at the end (05:57, written before this run; exploratory, networks of ROUTE1)
+In ROUTE1 all tasks put d in front. The route (ab)c·d only ever adds symbols on the right, the route a·(bc) also adds one on the left, so tasks with d in front may suit arm bc in general. Check: **abd** = (ab)d fits arm ab, **bcd** = (bc)d fits arm bc. Same networks, step .003, cap 3,000. Same number I = [log t(ab, bcd) - log t(ab, abd)] + [log t(bc, abd) - log t(bc, bcd)].
+**Forecasts:** mean of I positive (.8); p at most .01 (.45). If I is not positive, ROUTE1's result holds only for tasks with d in front, and the reading says so.
