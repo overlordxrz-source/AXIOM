@@ -18,3 +18,34 @@
 **What it can end in:** a source to ask the owner about (a download needs a yes), or "none found by this search". Not found is not the same as not there.
 
 **Forecasts** (ledger): some single source passes with 120 kinds .06 · some single source has 20 kinds that pass all four points .30 · the best source by numbers is dressed-up templates, not natural fields .65.
+
+## 2. Answer (25 December, 22:45)
+**No source was found that documents even one kind meeting all four points.** Two readers searched the six families ([A to C](sources/ABC.md), [D to F](sources/DEF.md)); a third agent opened the five strongest sources again and tried to knock them down ([check](sources/CHECK.md)). One of the five, OptiBench (Wang et al.), stayed closed to programs; by the numbers in a search summary it has 16 classes, so it could overturn "not one kind" but could not serve T1 or T3.
+
+**Why they fail, always in one of three ways:**
+|way|examples|what is missing|
+|---|---|---|
+|many kinds with a true record of the build, but the "fields" are stories written around one template|NLCO (43 kinds, a language model writes the stories), OptMATH (about 50), CLadder (graph and question recorded, stories by people)|real fields; also no record of the field. This is rival 6: we would test costumes|
+|real fields, but the label marks a tool or topic|TheoremQA (354 theorems, each filed once), MIPLIB-NL|same build. In MIPLIB-NL's largest class, "assignment", a resting state of a gene network stands beside choosing depots|
+|built alike on purpose, but inside one field, or not to be solved|physics problem banks (26 banks, 10 to 48 problems each), sorting studies with 5 causal forms in 5 fields|a second field, or an answer to check|
+
+**So nobody seems to have made what HRLR needs:** problems with answers, from fields that are really different, linked by how they are built. That is a gap worth naming, and it is only "not found": one evening, web pages only, some pages closed.
+
+**Forecasts scored:** 120 kinds (.06): no. 20 kinds (.30): no. Best source by number is dressed-up templates (.65): yes.
+
+## 3. My own rule was tighter than the test needs
+*Found after the search, so it changes nothing in section 2.* I had asked for 8 problems per kind because T1 was sized that way. The size reviewer's model, run for other shapes ([shape.txt](../../../results/HRLR_MATERIAL/rules_v4/shape.txt), four answers per problem, spread between kinds *assumed* at 10 points, not reviewed):
+|problems per kind|kinds needed to see a lead of 5 points in 8 of 10 cases|a lead of 7|to stop a useless relative|
+|---|---|---|---|
+|8|120|60 to 80|100|
+|4|200|100|140|
+|2|320 to 360|180|220 to 240|
+|1|600 to 800|320 to 340|450|
+
+**One problem with one far relative is already usable.** What T1 needs at least is about 450 *different* linked pairs, or about 250 kinds with two problems each. For the search that means: a source must be judged by how many different builds it links, not by how many problems stand under each. T3 has not been recomputed for this.
+*It does not rescue a source of section 2:* those with one to five problems per kind (Logical Isomer Sets, IsoSci) are written by language models, and the test for statistics has one field.
+
+## 4. What follows
+1. **OEIS stays the best lead.** Its links are written by many outside people, one or two per entry, which fits the last rows of the table. It is paused, not decided.
+2. **CLadder** (6.5 MB, MIT licence) could serve as a small trial of the *instruments* with costumes. Not proposed now: it cannot answer the question, and an easier substitute is what the owner has warned against.
+3. **If OEIS fails too:** people who know two fields write down pairs. About 450 pairs, each with a checkable answer and a note of what plays the part of what. That is real work for others, not a download.

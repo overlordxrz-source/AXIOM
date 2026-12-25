@@ -1,0 +1,35 @@
+T2, chance 8
+  ROOM IS THERE: reader 81, address 26 (published)               pass=100% stop=0% no verdict=0% undecided=0% (of it: hand-made address wins 0%)
+  ROOM: reader 60, address 35                                    pass=100% stop=0% no verdict=0% undecided=0% (of it: hand-made address wins 0%)
+  ROOM, weak reader 40, address 20                               pass=93% stop=0% no verdict=6% undecided=0% (of it: hand-made address wins 0%)
+  ROOM, weak reader 32, address 15                               pass=22% stop=0% no verdict=78% undecided=0% (of it: hand-made address wins 0%)
+  NO ROOM: reader 70, address 70, three hand-made at 60          pass=0% stop=98% no verdict=0% undecided=2% (of it: hand-made address wins 0%)
+  NO ROOM: reader 70, address 70, hand-made at 70 each           pass=0% stop=93% no verdict=0% undecided=7% (of it: hand-made address wins 5%)
+  NO ROOM: reader 70, address 64 (nine tenths)                   pass=0% stop=54% no verdict=0% undecided=46% (of it: hand-made address wins 0%)
+  NO ROOM: reader 55, address 55                                 pass=0% stop=30% no verdict=0% undecided=70% (of it: hand-made address wins 0%)
+  NO ROOM: reader 48, address 48                                 pass=0% stop=1% no verdict=0% undecided=99% (of it: hand-made address wins 0%)
+  BUILD WINS: reader 70, address 70, one hand-made at 85         pass=0% stop=0% no verdict=0% undecided=100% (of it: hand-made address wins 98%)
+  BUILD WINS: reader 60, address 60, hand-made 90                pass=0% stop=0% no verdict=0% undecided=100% (of it: hand-made address wins 91%)
+T3, 200 kinds x 8, 8 fields, 5 starts per field, starts differ by 5, kinds by 15; six rivals: A0, ready-made, C, F1, F2, F1+F2
+  USEFUL lead 15 over all six; relative worth 10, right one handed over in 60%: +6
+       PASS=100% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=100%
+  USEFUL lead 10 over all
+       PASS=100% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=100%
+  USEFUL lead 5 over all
+       PASS=37% map_only=0% demands_fail=2% any_second=1% ready_made=0% learning_unnec=2% neither_beats_A0=0% undecided=58% PASS_if_random_example_must_be_beaten_too=37%
+  USEFUL lead 15, but only the FIRST of the list is handed over, right in 25%: +2.5
+       PASS=62% map_only=38% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=38%
+  USEFUL lead 15, but the ready-made address equals A
+       PASS=3% map_only=0% demands_fail=0% any_second=0% ready_made=74% learning_unnec=0% neither_beats_A0=0% undecided=24% PASS_if_random_example_must_be_beaten_too=3%
+  USELESS IN SOLVING: lead 15, any example gives +5, a found relative nothing more
+       PASS=100% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=2%
+  USELESS: demands add nothing, pairs do (+20)
+       PASS=0% map_only=0% demands_fail=68% any_second=1% ready_made=3% learning_unnec=2% neither_beats_A0=0% undecided=29% PASS_if_random_example_must_be_beaten_too=0%
+  USELESS: any second training +10
+       PASS=3% map_only=0% demands_fail=0% any_second=66% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=31% PASS_if_random_example_must_be_beaten_too=0%
+  USELESS: all trained arms equal, pairs too
+       PASS=0% map_only=0% demands_fail=0% any_second=0% ready_made=2% learning_unnec=1% neither_beats_A0=96% undecided=2% PASS_if_random_example_must_be_beaten_too=0%
+  NOBODY FINDS ANYTHING: lot = 7; A, C and codes at the lot, A0 and ready-made at 2 (drawn to look-alikes), pairs 7
+       PASS=0% map_only=0% demands_fail=0% any_second=70% ready_made=1% learning_unnec=83% neither_beats_A0=5% undecided=10% PASS_if_random_example_must_be_beaten_too=0%
+  NEAR CHANCE: lot 7; A0 5, ready-made 11, C 7, codes 10, A 10
+       PASS=0% map_only=0% demands_fail=1% any_second=13% ready_made=79% learning_unnec=80% neither_beats_A0=1% undecided=16% PASS_if_random_example_must_be_beaten_too=0%

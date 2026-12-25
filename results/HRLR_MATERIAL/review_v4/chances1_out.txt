@@ -1,0 +1,32 @@
+T1, 120 x 8, four answers unless said
+-- USEFUL
+author's case: package 5, far alone 2, shuffled 0 (worse than the example it contains)             PASS=79% open=3% STOP=6% undecided=12% und_though_far_alone_beats_all=0% pass_only_by_shuffled=71%
+same, but shuffled package keeps what the bare example gives (2)                                   PASS=54% open=29% STOP=6% undecided=12% und_though_far_alone_beats_all=0% pass_only_by_shuffled=46%
+same, shuffled 3 (example 2 + list of quantities 1)                                                PASS=33% open=50% STOP=6% undecided=12% und_though_far_alone_beats_all=0% pass_only_by_shuffled=24%
+  same with 1 answer                                                                               PASS=20% open=18% STOP=4% undecided=59% und_though_far_alone_beats_all=1% pass_only_by_shuffled=18%
+package 7, far 3, shuffled 3                                                                       PASS=83% open=16% STOP=0% undecided=1% und_though_far_alone_beats_all=0% pass_only_by_shuffled=56%
+package 10, far 5, shuffled 5                                                                      PASS=99% open=1% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=17%
+far alone 7, dictionary distracts: package 3, shuffled 1                                           PASS=28% open=0% STOP=0% undecided=72% und_though_far_alone_beats_all=71% pass_only_by_shuffled=0%
+far alone 7, package 5, shuffled 2                                                                 PASS=82% open=0% STOP=0% undecided=18% und_though_far_alone_beats_all=18% pass_only_by_shuffled=0%
+-- USELESS
+nothing helps, near relative +10                                                                   PASS=0% open=0% STOP=97% undecided=3% und_though_far_alone_beats_all=0% pass_only_by_shuffled=0%
+nothing helps, near relative +5                                                                    PASS=0% open=0% STOP=89% undecided=11% und_though_far_alone_beats_all=0% pass_only_by_shuffled=0%
+any example helps by 6 (random, false, far, package); near +12                                     PASS=0% open=0% STOP=94% undecided=5% und_though_far_alone_beats_all=0% pass_only_by_shuffled=0%
+-- ONLY EXTRA TEXT HELPS (list of quantities +e), wrong pairing hurts by h; relative and right pairing give nothing
+e=6, h=0                                                                                           PASS=3% open=93% STOP=0% undecided=4% und_though_far_alone_beats_all=0% pass_only_by_shuffled=3%
+e=6, h=2                                                                                           PASS=27% open=68% STOP=0% undecided=5% und_though_far_alone_beats_all=0% pass_only_by_shuffled=27%
+e=6, h=3                                                                                           PASS=52% open=43% STOP=0% undecided=4% und_though_far_alone_beats_all=0% pass_only_by_shuffled=52%
+e=6, h=4                                                                                           PASS=76% open=19% STOP=0% undecided=5% und_though_far_alone_beats_all=0% pass_only_by_shuffled=76%
+e=6, h=5                                                                                           PASS=90% open=6% STOP=0% undecided=5% und_though_far_alone_beats_all=0% pass_only_by_shuffled=89%
+e=6, h=8                                                                                           PASS=95% open=0% STOP=0% undecided=5% und_though_far_alone_beats_all=0% pass_only_by_shuffled=95%
+e=12, h=0                                                                                          PASS=3% open=97% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=3%
+e=12, h=2                                                                                          PASS=28% open=72% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=28%
+e=12, h=3                                                                                          PASS=53% open=47% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=53%
+e=12, h=4                                                                                          PASS=77% open=23% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=77%
+e=12, h=5                                                                                          PASS=93% open=7% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=93%
+e=12, h=8                                                                                          PASS=100% open=0% STOP=0% undecided=0% und_though_far_alone_beats_all=0% pass_only_by_shuffled=100%
+-- SMALL TRUE GAIN g of all three forms over the best; section 10 would say "no average gain"
+g=1                                                                                                PASS=0% open=1% STOP=83% undecided=15% und_though_far_alone_beats_all=1% pass_only_by_shuffled=0%
+g=2                                                                                                PASS=3% open=5% STOP=52% undecided=40% und_though_far_alone_beats_all=7% pass_only_by_shuffled=1%
+g=3                                                                                                PASS=12% open=15% STOP=20% undecided=52% und_though_far_alone_beats_all=15% pass_only_by_shuffled=1%
+g=4                                                                                                PASS=39% open=17% STOP=4% undecided=40% und_though_far_alone_beats_all=20% pass_only_by_shuffled=1%

@@ -1,0 +1,24 @@
+TRUE LAYER follows 40, holds 20, still exactly                 pass=88% label=0% idle=0% spare=0% undecided=12% | pass if a random third address must be beaten too=88%
+  same, swap 2 changes 2 in 100                                pass=49% label=0% idle=0% spare=0% undecided=51% | pass if a random third address must be beaten too=49%
+  same, 5 in 100                                               pass=6% label=0% idle=0% spare=0% undecided=94% | pass if a random third address must be beaten too=6%
+  same, 10 in 100 (relatives that are no exact renamings)      pass=0% label=0% idle=0% spare=0% undecided=100% | pass if a random third address must be beaten too=0%
+  same, reruns change 30                                       pass=68% label=0% idle=0% spare=0% undecided=32% | pass if a random third address must be beaten too=68%
+  same, reruns change 5                                        pass=100% label=0% idle=0% spare=0% undecided=0% | pass if a random third address must be beaten too=100%
+TRUE, WEAK follows 10, holds 5                                 pass=86% label=1% idle=0% spare=0% undecided=13% | pass if a random third address must be beaten too=84%
+LABEL follows 40                                               pass=2% label=87% idle=0% spare=0% undecided=11% | pass if a random third address must be beaten too=0%
+IDLE                                                           pass=0% label=1% idle=44% spare=1% undecided=54% | pass if a random third address must be beaten too=0%
+IDLE, reruns change 5                                          pass=0% label=1% idle=93% spare=2% undecided=4% | pass if a random third address must be beaten too=0%
+SPARE 40 when emptied                                          pass=0% label=1% idle=0% spare=63% undecided=35% | pass if a random third address must be beaten too=0%
+IDLE, control not followed                                     no verdict=98%; at the same time idle=41%, spare=1%
+SPARE, control not followed                                    no verdict=99%; at the same time idle=0%, spare=67%
+ONLY CONFUSED in 20, 3 methods, 1 of 2 steps                   pass=87% label=0% idle=0% spare=0% undecided=13% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 20, 5 methods, 1 of 3 steps                   pass=86% label=0% idle=0% spare=0% undecided=14% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 20, 10 methods, 1 of 3 steps                  pass=63% label=0% idle=0% spare=0% undecided=37% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 20, 30 methods, 1 of 3 steps                  pass=24% label=0% idle=0% spare=0% undecided=76% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 20, 30 methods, 1 of 10 steps                 pass=18% label=7% idle=0% spare=0% undecided=74% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, 3 methods, 1 of 2 steps                   pass=87% label=0% idle=0% spare=0% undecided=13% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, 5 methods, 1 of 3 steps                   pass=87% label=0% idle=0% spare=0% undecided=13% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, 10 methods, 1 of 3 steps                  pass=86% label=0% idle=0% spare=0% undecided=14% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, 30 methods, 1 of 3 steps                  pass=64% label=0% idle=0% spare=0% undecided=36% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, 30 methods, 1 of 10 steps                 pass=62% label=1% idle=0% spare=0% undecided=37% | pass if a random third address must be beaten too=0%
+ONLY CONFUSED in 40, near address 2, 5 methods                 pass=51% label=0% idle=0% spare=0% undecided=49% | pass if a random third address must be beaten too=0%

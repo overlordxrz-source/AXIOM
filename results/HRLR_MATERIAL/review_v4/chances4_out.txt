@@ -1,0 +1,48 @@
+TRUE LAYER: follows 40, holds 20, still exactly
+    reading A: pass=76% label=0% idle=0% spare=0% undecided=24%
+    reading B: pass=76% label=0% idle=0% spare=0% undecided=24%
+    reading A, repaired: pass=76%
+TRUE LAYER, 2 in 100 change in swap 2 (relatives are no exact renamings)
+    reading A: pass=38% label=0% idle=0% spare=0% undecided=62%
+    reading B: pass=38% label=0% idle=0% spare=0% undecided=62%
+    reading A, repaired: pass=38%
+TRUE LAYER, 5 in 100 change in swap 2
+    reading A: pass=5% label=0% idle=0% spare=0% undecided=95%
+    reading B: pass=5% label=0% idle=0% spare=0% undecided=95%
+    reading A, repaired: pass=5%
+TRUE LAYER, answers change by themselves in 30
+    reading A: pass=57% label=0% idle=0% spare=0% undecided=43%
+    reading B: pass=57% label=0% idle=0% spare=0% undecided=43%
+    reading A, repaired: pass=57%
+TRUE BUT WEAK: follows 10, holds 5
+    reading A: pass=60% label=4% idle=0% spare=0% undecided=36%
+    reading B: pass=60% label=4% idle=0% spare=0% undecided=36%
+    reading A, repaired: pass=45%
+LABEL ONLY: follows 40, holds 0
+    reading A: pass=1% label=74% idle=0% spare=0% undecided=25%
+    reading B: pass=1% label=74% idle=0% spare=0% undecided=25%
+    reading A, repaired: pass=0%
+IDLE: nothing
+    reading A: pass=0% label=1% idle=18% spare=1% undecided=80%
+    reading B: pass=0% label=1% idle=18% spare=1% undecided=80%
+    reading A, repaired: pass=0%
+SPARE: follows 40 only when emptied
+    reading A: pass=0% label=1% idle=0% spare=42% undecided=56%
+    reading B: pass=0% label=1% idle=0% spare=42% undecided=56%
+    reading A, repaired: pass=0%
+ONLY CONFUSED by a strange address in 10 of 100, no aim
+    reading A: pass=12% label=5% idle=0% spare=0% undecided=83%
+    reading B: pass=12% label=5% idle=0% spare=0% undecided=83%
+    reading A, repaired: pass=0%
+ONLY CONFUSED in 20 of 100
+    reading A: pass=58% label=0% idle=0% spare=0% undecided=42%
+    reading B: pass=58% label=0% idle=0% spare=0% undecided=42%
+    reading A, repaired: pass=0%
+ONLY CONFUSED in 40 of 100
+    reading A: pass=77% label=0% idle=0% spare=0% undecided=23%
+    reading B: pass=77% label=0% idle=0% spare=0% undecided=23%
+    reading A, repaired: pass=0%
+ONLY CONFUSED in 40, near address 3
+    reading A: pass=22% label=0% idle=0% spare=0% undecided=78%
+    reading B: pass=22% label=0% idle=0% spare=0% undecided=78%
+    reading A, repaired: pass=0%

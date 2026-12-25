@@ -1,0 +1,63 @@
+
+== T1: 59049 combinations
+    35775  undecided (default)                                                         e.g. ('n', ('U', 'U', 'B'), ('U', 'U', 'B'), 'B', 'U', 'U')
+    18252  (undecided though the dictionary ALONE beats the best of three)             e.g. ('n', ('U', 'U', 'B'), ('U', 'U', 'B'), 'U', 'U', 'U')
+     2106  (undecided though the far relative ALONE beats all three)                   e.g. ('n', ('U', 'U', 'B'), ('U', 'U', 'U'), 'U', 'U', 'U')
+     1404  OPEN PASS                                                                   e.g. ('n', ('U', 'U', 'U'), ('U', 'U', 'B'), 'U', 'B', 'U')
+      783  PASS                                                                        e.g. ('n', ('U', 'U', 'U'), ('U', 'U', 'U'), 'U', 'U', 'U')
+      729  STOP                                                                        e.g. ('n', ('B', 'U', 'U'), ('B', 'U', 'U'), 'B', 'U', 'U')
+
+== T2: 24 combinations
+       12  NO VERDICT                                                                  e.g. ('n', '+', 'y', 'y')
+        4  PASS                                                                        e.g. ('y', '-', 'y', 'y')
+        4  undecided (default)                                                         e.g. ('y', '0', 'y', 'y')
+        2  (undecided though E above 0 and a hand-made address wins)                   e.g. ('y', '+', 'y', 'y')
+        1  STOP                                                                        e.g. ('y', '+', 'y', 'n')
+        1  (undecided though E above 0: address finds half or less)                    e.g. ('y', '+', 'n', 'n')
+
+== T3: 13122 combinations
+     3888  undecided (default)                                                         e.g. ('U', 'U', 'U', 'M', 'U', 'U', 'U', 'y', 'U')
+     2916  ORDINARY ENOUGH                                                             e.g. ('B', 'U', 'U', 'U', 'B', 'U', 'U', 'y', 'U')
+     2916  NO VERDICT                                                                  e.g. ('B', 'U', 'U', 'U', 'B', 'U', 'U', 'n', 'U')
+     1134  several STOPs (all named, allowed)                                          e.g. ('U', 'U', 'B', 'B', 'U', 'U', 'U', 'y', 'U')
+      648  STOP learning unnecessary                                                   e.g. ('U', 'U', 'U', 'B', 'U', 'U', 'U', 'y', 'U')
+      648  STOP any second training                                                    e.g. ('U', 'U', 'B', 'U', 'U', 'U', 'U', 'y', 'U')
+      648  STOP ready-made                                                             e.g. ('U', 'B', 'U', 'U', 'U', 'U', 'U', 'y', 'U')
+      162  STOP demands fail                                                           e.g. ('B', 'U', 'U', 'U', 'U', 'U', 'U', 'y', 'U')
+      108  MAP WITHOUT SHOWN USE                                                       e.g. ('U', 'U', 'U', 'U', 'U', 'U', 'U', 'y', 'B')
+       54  PASS                                                                        e.g. ('U', 'U', 'U', 'U', 'U', 'U', 'U', 'y', 'U')
+
+== T4, reading "ends under 5" = upper end under 5, may lie above 0: 8192 combinations
+     2488  undecided (default)                                                         e.g. ('U5', 'y', 'U5', 'M', 'U5', 'U5', 'U5')
+     1976  NO VERDICT                                                                  e.g. ('B', 'n', 'U5', 'U5', 'U5', 'U5', 'U5')
+     1024  PASS                                                                        e.g. ('U5', 'y', 'U5', 'U5', 'U5', 'U5', 'U5')
+     1024  (undecided though it follows and is clearly NOT still)                      e.g. ('U5', 'y', 'U', 'U5', 'U5', 'U5', 'U5')
+     1024  (undecided: holds without following)                                        e.g. ('B', 'y', 'U5', 'U5', 'U5', 'U5', 'U5')
+      512  LABEL TRAVELS                                                               e.g. ('U5', 'y', 'U5', 'B', 'U5', 'U5', 'U5')
+       64  SPARE                                                                       e.g. ('B', 'y', 'U5', 'B', 'U5', 'U5', 'U5')
+       64  NO VERDICT + SPARE                                                          e.g. ('B', 'n', 'U5', 'B', 'U5', 'U5', 'U5')
+        8  STOP idle                                                                   e.g. ('B', 'y', 'U5', 'B', 'B', 'U5', 'U5')
+        8  NO VERDICT + STOP idle                                                      e.g. ('B', 'n', 'U5', 'B', 'B', 'U5', 'U5')
+
+== T4, reading "ends under 5" = defined words "below 5": 8192 combinations
+     3295  undecided (default)                                                         e.g. ('U5', 'y', 'U5', 'U5', 'U5', 'U5', 'U5')
+     2015  NO VERDICT                                                                  e.g. ('B', 'n', 'U5', 'U5', 'U5', 'U5', 'U5')
+     1024  (undecided though it follows and is clearly NOT still)                      e.g. ('U5', 'y', 'U', 'U5', 'U5', 'U5', 'U5')
+     1024  (undecided: holds without following)                                        e.g. ('B', 'y', 'U5', 'U5', 'U5', 'U5', 'U5')
+      512  PASS                                                                        e.g. ('U5', 'y', 'B', 'U5', 'U5', 'U5', 'U5')
+      256  LABEL TRAVELS                                                               e.g. ('U5', 'y', 'B', 'B', 'U5', 'U5', 'U5')
+       32  SPARE                                                                       e.g. ('B', 'y', 'B', 'B', 'U5', 'U5', 'U5')
+       32  NO VERDICT + SPARE                                                          e.g. ('B', 'n', 'B', 'B', 'U5', 'U5', 'U5')
+        1  STOP idle                                                                   e.g. ('B', 'y', 'B', 'B', 'B', 'B', 'B')
+        1  NO VERDICT + STOP idle                                                      e.g. ('B', 'n', 'B', 'B', 'B', 'B', 'B')
+
+== T5 first part: 2430 combinations
+     2015  undecided (default)                                                         e.g. (0, ('U', 'U', 'U', 'U', 'B'), 'y')
+      405  STOP                                                                        e.g. (0, ('B', 'U', 'U', 'U', 'U'), 'y')
+       10  HELPS                                                                       e.g. (0, ('U', 'U', 'U', 'U', 'U'), 'y')
+
+== T5 second part: 81 combinations
+       57  STOP                                                                        e.g. ('U', 'U', 'B', 'U')
+       21  undecided (default)                                                         e.g. ('U', 'U', 'M', 'U')
+        2  (undecided: all beaten in finding, no gain shown in solving; T3 has a name for this, T5 not) e.g. ('U', 'U', 'U', 'B')
+        1  PASS                                                                        e.g. ('U', 'U', 'U', 'U')

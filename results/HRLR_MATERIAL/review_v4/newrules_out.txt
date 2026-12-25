@@ -1,0 +1,43 @@
+T1: 59049 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    undecided 54027
+    T1 pass 2889
+    T1 open pass 1404
+    T1 stop 729
+T2: 24 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    T2 no verdict 12
+    undecided 5
+    T2 pass 4
+    T2 a hand-made address wins 2
+    T2 stop 1
+T3: 177147 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    T3 no verdict 61236
+    undecided 53946
+    T3 no verdict: nobody finds 19683
+    T3 stop: any second training 11178
+    T3 ordinary training is enough 8748
+    T3 stop: learning unnecessary 5346
+    T3 stop: ready-made 5346
+    T3 stop: any second training + T3 stop: learning unnecessary 2673
+    T3 stop: any second training + T3 stop: ready-made 2673
+    T3 stop: learning unnecessary + T3 stop: ready-made 1944
+    T3 stop: demands fail 1944
+    T3 map 1296
+    T3 stop: any second training + T3 stop: learning unnecessary + T3 stop: ready-made 972
+    T3 pass 162
+T4: 16384 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    T4 no verdict 10496
+    undecided 5205
+    T4 pass 256
+    T4 label 256
+    T4 spare 144
+    T4 idle 27
+T5 first part: 7290 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    undecided 6045
+    T5a stop 1215
+    T5a two single helps 20
+    T5a helps 10
+T5 second part: 243 outcomes, two verdicts at once (several stops of T3 allowed): 0
+    T5b stop 171
+    undecided 71
+    T5b pass 1
+names never reached: none | names without a row: none

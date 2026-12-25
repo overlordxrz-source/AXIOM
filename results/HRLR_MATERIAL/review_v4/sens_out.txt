@@ -1,0 +1,16 @@
+T3, kinds differ by 25, starts by 15 (H3-E1 showed 16)
+  useful, lead 5 PASS=7% map_only=0% demands_fail=2% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=4% undecided=87% PASS_if_random_example_must_be_beaten_too=7%
+  useful, lead 10 PASS=50% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=50% PASS_if_random_example_must_be_beaten_too=50%
+  useful, lead 15 PASS=93% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=7% PASS_if_random_example_must_be_beaten_too=92%
+  demands add nothing, pairs +20 PASS=0% map_only=0% demands_fail=24% any_second=0% ready_made=1% learning_unnec=0% neither_beats_A0=0% undecided=76% PASS_if_random_example_must_be_beaten_too=0%
+  codes at chance: A0 2, ready-made 2, C, codes, A, A+ 7 PASS=0% map_only=0% demands_fail=0% any_second=97% ready_made=0% learning_unnec=99% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=0%
+T3 solving: a random example gives +g, the found relative nothing more; one answer per start
+  g 2 PASS=45% map_only=55% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=1%
+  g 3 PASS=78% map_only=22% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=2%
+  g 5 PASS=100% map_only=0% demands_fail=0% any_second=0% ready_made=0% learning_unnec=0% neither_beats_A0=0% undecided=0% PASS_if_random_example_must_be_beaten_too=2%
+T1: pass as written / pass if the far relative alone may pass too
+  useless                                  0.1% / 0.2%
+  far alone 7, package 3, shuffled 1       27.3% / 99.3%
+  far alone 7, package 5, shuffled 2       82.2% / 99.5%
+  package 5, far 2, shuffled 2             52.5% / 52.9%
+  any example +6                           0.1% / 0.5%
