@@ -1,7 +1,7 @@
 """Builds the self-contained ZIP for the outside reviewer Astra (owner's request of 25 December 2026). Stays on this machine: exports/ and ~/Downloads.  python3 scripts/build_export_astra.py
 Built from a WHITELIST. Never in it: directives (private conversations), sealed material, LIVE2, trained networks, the downloaded data file, credentials. Home and temporary paths are replaced; every changed file is named in MANIFEST.txt."""
 import os,re,sys,glob,shutil,hashlib,subprocess,datetime
-NAME='AXIOM_FOR_ASTRA_2026-12-25'; OUT='exports/'+NAME
+NAME='AXIOM_FOR_ASTRA_2026-12-25_v2'; OUT='exports/'+NAME
 one='''HANDOFF.md ROADMAP.md IDEAS-LEDGER.md spannercg.json
 results/DING2/READING.md results/DING2/METHOD.md results/DING2/BLOCKS.md results/DING2/PICK.md results/DING2/ROUTE.md results/DING2/WAIT.md results/DING2/method1_read.txt results/DING2/block1_read.txt results/DING2/origin1_read.txt results/DING2/cross1_read.txt
 results/STRAT/READING.md results/STRAT/STATE.md results/STRAT/run1_read.txt results/BORDERS/shape.txt
@@ -10,11 +10,12 @@ experiments/wipe_device.py experiments/wipe_flat.py experiments/laws_ways.py exp
 one.remove('spannercg.json')
 pat='''research/preregistrations/{DEPTH1,METHOD1,BLOCK1,ORIGIN1,CROSS1,STRAT1,ROUTE1,ARRANGE1,WIPE1,WIPE2,FORMS1}.md
 research/reviews/REVIEW_{DEPTH1,HIST,METHOD1,BLOCK1,PICK,WIPE,ORIGIN1,CROSS1,STRAT1,BORDERS_LAWS,ROUTE1,ARRANGE1,WIPE1,WIPE2,FORMS1,CARRIED_OVER,25DEC,SAME_MAP_STOCKS_LIFT}.md
+research/reviews/CHECK_ASTRA_25DEC.md research/assessments/2026-12-25_ASTRA_REVIEW_ANSWER.md research/external/astra_2026-12-25/* experiments/astra_25dec/*
 research/prior_art/{DEPTH_AND_HISTORIES,JUMP_TIMING,LEARNED_SEARCH_STRATEGIES,WIPE_LIFT_ROUTE,LATENT_REASONING}.md
 research/designs/{WIPE,BORDERS,FIND_ARRANGEMENT,PICK,CONSTRUCTING_KINDS,WIPE1,ROUTE,ARRANGE,FORMS,LIFT,SAME_MAP,STOCKS}.md
 results/DING2/pick*.txt experiments/ding2/*.py experiments/ding2/*.sh experiments/ding2/ding.cpp experiments/strat/*.cpp experiments/strat/*.py experiments/strat/*.sh experiments/lift/* experiments/forms/* experiments/wipe1/*'''.split()
 trees='''results/DING2/depth results/DING2/method1 results/DING2/method1_review results/DING2/joins results/DING2/block results/DING2/block1 results/DING2/block1_review results/DING2/carry results/DING2/pick_review results/DING2/origin1 results/DING2/hist
-results/DING2/route1 results/DING2/route1_review results/DING2/route results/WIPE results/BORDERS results/ARRANGE results/ARRANGE_review results/LIFT results/STOCKS results/SAME_MAP_review results/FORMS results/WIPE1 results/STRAT/run1'''.split()
+results/DING2/route1 results/DING2/route1_review results/DING2/route results/WIPE results/BORDERS results/ARRANGE results/ARRANGE_review results/LIFT results/STOCKS results/SAME_MAP_review results/ASTRA_25DEC results/ASTRA_25DEC_own results/FORMS results/WIPE1 results/STRAT/run1'''.split()
 BAN=re.compile(r'SEAL|REVIEW_LOOP_DESIGN|LIVE2|directives|full_entries|\.pt$|\.pyc$|__pycache__|\.DS_Store|\.npz$|\.env')
 def brace(p):
     m=re.search(r'\{([^}]*)\}',p); return [p] if not m else [p[:m.start()]+x+p[m.end():] for x in m[1].split(',')]

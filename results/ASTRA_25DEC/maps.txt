@@ -1,0 +1,14 @@
+field I  borders {(0, 1): (-1, 2, 1), (1, 2): (-4, 2, -2)}
+field II borders {(0, 1): (-3, 6, 3), (1, 2): (-4, 2, -2)}
+field II = field I with A moved to B + 3(A - B), plus (2,0,2) for all: True
+all whole prices 0 to 12: different winner sets at 0 of 2197
+places I  [('0', '1', '1/2'), ('1/5', '1/2', '0'), ('1', '0', '1')]
+places II [('0', '1', '1'), ('3/7', '1/4', '0'), ('1', '0', '2/3')]
+table rule: largest gap of places, names free 1/6 = 0.1667 -> passes .05: False
+Astra's pair                                   borders alike, units fixed True  units free True  | other winner on 0 = 0.0000 | table gap 0.167
+control: I, other units, common costs, renamed borders alike, units fixed False units free True  | other winner on 87/220 = 0.3955 | table gap 0.000
+control: I with B waiting 3.2 instead of 3     borders alike, units fixed False units free False | other winner on 14/513 = 0.0273 | table gap 0.056
+control: II with C work 7.5                    borders alike, units fixed False units free False | other winner on 1/78 = 0.0128 | table gap 0.167
+trap: Astra's pair, each column scaled to 0..1 borders alike, units fixed False units free True  | other winner on 229483/9669660 = 0.0237 | table gap 0.167
+unrelated tables, costs even pairs 120 | other winner on at most .05: 0.8%, at most .02: 0.0%, at most .01: 0.0% | median 0.25
+unrelated tables, costs spread pairs 120 | other winner on at most .05: 0.8%, at most .02: 0.0%, at most .01: 0.0% | median 0.27

@@ -1,0 +1,96 @@
+== 1 METHOD1
+networks 48
+steps 3 | seed: left right/first/bc used after step 1 || mid the same
+501 1.000 ab     0.00 || 1.000 bc     1.00 both solved
+502 1.000 ab     0.00 || 0.211 -      0.12 
+503 0.100 -      0.02 || 1.000 bc     1.00 
+504 1.000 ab+cd  0.00 || 1.000 bc     1.00 both solved
+505 0.324 -      0.01 || 1.000 bc     1.00 
+506 1.000 ab     0.00 || 1.000 bc     1.00 both solved
+507 0.180 -      0.02 || 0.326 -      0.34 
+508 1.000 ab     0.00 || 1.000 bc     1.00 both solved
+509 1.000 ab     0.00 || 1.000 bc     1.00 both solved
+510 1.000 ab     0.00 || 1.000 bc     1.00 both solved
+511 0.107 -      0.01 || 0.230 -      0.22 
+512 0.809 -      0.00 || 1.000 -      0.06 
+steps 2 | seed: left right/first/bc used after step 1 || mid the same
+501 1.000 ab+cd  0.00 || 0.999 -      0.09 both solved
+502 0.273 -      0.01 || 1.000 -      0.02 
+503 0.992 ab+cd  0.00 || 0.145 -      0.03 
+504 1.000 ab+cd  0.00 || 0.999 -      0.05 both solved
+505 0.199 -      0.01 || 0.999 -      0.05 
+506 1.000 ab+cd  0.00 || 0.931 -      0.02 
+507 0.199 -      0.02 || 0.069 -      0.02 
+508 1.000 -      0.00 || 0.998 -      0.05 both solved
+509 1.000 ab+cd  0.00 || 0.999 -      0.03 both solved
+510 1.000 ab+cd  0.00 || 0.638 -      0.04 
+511 0.259 -      0.01 || 0.021 -      0.02 
+512 0.694 -      0.01 || 0.945 -      0.13 
+steps 3 solved left 7 mid 9 both 6 changed 6 sign p 0.015625 | bc first 8/9 against 0/7 Fisher 0.000699
+   all 12 starts, nothing selected: bc first after mid only 8 after left only 0 exact sign p 0.003906
+   raw "bc used" after step 1, mid minus left: 1.00 0.12 0.98 1.00 0.99 1.00 0.32 1.00 1.00 1.00 0.21 0.06 | positive 12 zero 0 sign p 0.000244
+steps 2 solved left 7 mid 6 both 4 changed 3 sign p 0.312500 | bc first 0/6 against 0/7 Fisher 1.000000
+   all 12 starts, nothing selected: bc first after mid only 0 after left only 0 
+   raw "bc used" after step 1, mid minus left: 0.09 0.01 0.03 0.05 0.04 0.02 0.00 0.05 0.03 0.04 0.01 0.12 | positive 11 zero 1 sign p 0.000488
+== 2 DEPTH1
+('a4z5', 'rec', '1', '256', '15000') solved 3 of 10 median 0.860
+('a4z5', 'rec', '3', '256', '15000') solved 10 of 10 median 1.000
+('a5', 'ff', '3', '256', '15000') solved 9 of 10 median 1.000
+('a5', 'once', '3', '256', '15000') solved 10 of 10 median 1.000
+('a5', 'rec', '1', '256', '15000') solved 0 of 10 median 0.081
+('a5', 'rec', '1', '256', '45000') solved 0 of 10 median 0.094
+('a5', 'rec', '1', '768', '15000') solved 0 of 10 median 0.337
+('a5', 'rec', '3', '256', '15000') solved 6 of 10 median 1.000
+('a5', 'sumpos', '1', '256', '15000') solved 0 of 10 median 0.052
+('a5', 'sumpos', '3', '256', '15000') solved 3 of 10 median 0.821
+== 2 BLOCK1
+networks 36 example (('3', 701), (1.0, {('5pt', '0.001'): None, ('5pt', '0.003'): None, ('6pt', '0.001'): None, ('6pt', '0.003'): None}))
+block 3 solved 12 of 12 | solvers with 5pt at .001 0 | all starts with 5pt at .001 0 of 12
+block 4 solved 7 of 12 | solvers with 5pt at .001 7 | all starts with 5pt at .001 10 of 12
+block 5 solved 3 of 12 | solvers with 5pt at .001 1 | all starts with 5pt at .001 1 of 12
+same start, both solved 7 block 4 ahead 7 sign p 0.0078
+all 12 starts, nothing selected: block 4 ahead 10 behind 0 sign p 0.00098
+== 3 pilot table
+1 [250, 1600, 970, 670] 3.04
+2 [550, 230, 1310, 90] 2.47
+3 [240, 550, 100, 90] 1.60
+4 [150, 930, 100, 80] 2.78
+median 2.626 | matching arm faster: dab 3 dbc 4
+smallest p {6: 0.015625, 7: 0.0078125, 8: 0.00390625} patterns allowed at .01 {6: 0, 7: 1, 8: 2}
+250 expected share of triples 0.6943, of four-symbol questions 0.0196
+970 expected share of triples 0.9899, of four-symbol questions 0.0738
+1600 expected share of triples 0.9995, of four-symbol questions 0.1188
+expected share passes .95 at update 632
+== 7 search bill
+22 loops bill 10458.9M saved 3794.6M = 36.28% | loops that need no companion 12 of 22
+26 rows bill 11657.7M saved 3958.3M = 33.95% | loops that need no companion 13 of 26
+  sum          FOUND    bill   164.7 saved  164.0 =  99.6%
+  min          FOUND    bill   165.2 saved  164.5 =  99.6%
+  max          FOUND    bill   165.2 saved  164.5 =  99.6%
+  length       FOUND    bill   164.3 saved  163.7 =  99.6%
+  average      FOUND    bill   246.8 saved  245.1 =  99.3%
+  hamming      FOUND    bill  1215.8 saved 1214.8 =  99.9%
+  2nd-min      FOUND    bill   249.7 saved  246.8 =  98.8%
+  mps          FOUND    bill   246.7 saved  244.7 =  99.2%
+  mts          FOUND    bill   165.8 saved    0.0 =   0.0%
+  mss          refused  bill   288.1 saved    0.0 =   0.0%
+  mts-p        refused  bill  2088.3 saved    0.0 =   0.0%
+  mps-p        refused  bill   641.3 saved  479.1 =  74.7%
+  poly         FOUND    bill   350.3 saved  348.6 =  99.5%
+  is-sorted    FOUND    bill   318.9 saved    0.0 =   0.0%
+  atoi         FOUND    bill   264.5 saved    0.0 =   0.0%
+  dropwhile    FOUND    bill   116.9 saved  114.7 =  98.1%
+  balanced     FOUND    bill   132.6 saved    0.0 =   0.0%
+  0*1*         FOUND    bill   185.3 saved    0.0 =   0.0%
+  count-1s     FOUND    bill   128.1 saved    0.0 =   0.0%
+  line-sight   FOUND    bill   245.8 saved  244.1 =  99.3%
+  0after1      FOUND    bill   121.0 saved    0.0 =   0.0%
+  max-block-1  refused  bill  2793.6 saved    0.0 =   0.0%
+  cube         refused  bill   320.2 saved    0.0 =   0.0%
+  sumsquared   refused  bill   311.8 saved    0.0 =   0.0%
+  quad         refused  bill   164.5 saved  163.7 =  99.5%
+  maxmod       refused  bill   402.3 saved    0.0 =   0.0%
+hamming share of the saving 0.320 | max-block-1 share of the bill 0.267
+11 finds without companion: before 3331.4M after 15.9M | 7 finds with companion 1316.2M unchanged | 4 misses 5811.3M, saved 479.1M
+saving per loop, plain mean over 22: 53.1%
+without max-block-1: 49.5% | with Linux total 11990.3: 31.65%

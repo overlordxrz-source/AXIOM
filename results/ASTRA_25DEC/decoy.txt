@@ -1,0 +1,9 @@
+Astra's decoy (A right / B right)            matched 1 | swapped 2 | fresh 3/2 | matching gains 1 | swapped against fresh gains -1/2 | flat world: kept 3/2, fresh 3/2
+order good in every world (C never right)    matched 3/2 | swapped 3/2 | fresh 2 | matching gains 0 | swapped against fresh gains 1/2 | flat world: kept 2, fresh 2
+both at once                                 matched 1 | swapped 2 | fresh 2 | matching gains 1 | swapped against fresh gains 0 | flat world: kept 2, fresh 2
+two real methods, each for one kind of world       matched 11 | swapped 87/2 | fresh 65/2 -> matching gains although no order is stored
+different finders over 3 candidates with yes/no replies: 6 = orders: 6 -> "same logic, other order" is another finder; nothing is left to cross
+decoy with the order fixed from outside: both finders cost ['1', '2'] -> gain 0, so where order can be set from outside the cross names the decoy rightly
+problems 1 | kept 1 | fixed random order 3/2 saves 1/2 | newcomer that remembers its find 3/2 saves 1/2
+problems 10 | kept 10 | fixed random order 15 saves 5 | newcomer that remembers its find 21/2 saves 1/2
+problems 1000 | kept 1000 | fixed random order 1500 saves 500 | newcomer that remembers its find 2001/2 saves 1/2

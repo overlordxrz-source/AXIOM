@@ -1,0 +1,84 @@
+torch 2.11.0
+== ROUTE1 d in front, step .003 runs 32
+  r_ab_11  dab stop  260 | all triples seen 0.709 (formula 0.708) | test questions seen 0.707 | right 0.951 | least right on unseen 0.831
+  r_ab_11  dbc stop 1200 | all triples seen 0.997 (formula 0.997) | test questions seen 0.997 | right 0.959 | least right on unseen 0.000
+  r_bc_11  dab stop   90 | all triples seen 0.347 (formula 0.347) | test questions seen 0.345 | right 0.979 | least right on unseen 0.967
+  r_bc_11  dbc stop   90 | all triples seen 0.348 (formula 0.347) | test questions seen 0.357 | right 0.956 | least right on unseen 0.931
+  r_ab_12  dab stop  310 | all triples seen 0.771 (formula 0.770) | test questions seen 0.771 | right 0.956 | least right on unseen 0.806
+  r_ab_12  dbc stop  120 | all triples seen 0.435 (formula 0.434) | test questions seen 0.437 | right 0.993 | least right on unseen 0.987
+  r_bc_12  dab stop  670 | all triples seen 0.959 (formula 0.958) | test questions seen 0.959 | right 0.952 | least right on unseen 0.000
+  r_bc_12  dbc stop  110 | all triples seen 0.407 (formula 0.406) | test questions seen 0.411 | right 0.959 | least right on unseen 0.930
+  r_ab_13  dab stop  340 | all triples seen 0.801 (formula 0.800) | test questions seen 0.800 | right 0.956 | least right on unseen 0.777
+  r_ab_13  dbc stop  420 | all triples seen 0.863 (formula 0.863) | test questions seen 0.859 | right 0.959 | least right on unseen 0.705
+  r_bc_13  dab stop  410 | all triples seen 0.857 (formula 0.857) | test questions seen 0.857 | right 0.953 | least right on unseen 0.668
+  r_bc_13  dbc stop  190 | all triples seen 0.594 (formula 0.594) | test questions seen 0.590 | right 0.956 | least right on unseen 0.892
+  r_ab_14  dab stop  200 | all triples seen 0.612 (formula 0.613) | test questions seen 0.610 | right 0.951 | least right on unseen 0.873
+  r_ab_14  dbc stop  370 | all triples seen 0.827 (formula 0.827) | test questions seen 0.820 | right 0.958 | least right on unseen 0.764
+  r_bc_14  dab stop  280 | all triples seen 0.735 (formula 0.735) | test questions seen 0.733 | right 0.956 | least right on unseen 0.834
+  r_bc_14  dbc stop   80 | all triples seen 0.316 (formula 0.316) | test questions seen 0.325 | right 0.955 | least right on unseen 0.933
+  r_ab_15  dab stop  110 | all triples seen 0.407 (formula 0.406) | test questions seen 0.401 | right 0.961 | least right on unseen 0.934
+  r_ab_15  dbc stop  170 | all triples seen 0.554 (formula 0.553) | test questions seen 0.552 | right 0.965 | least right on unseen 0.921
+  r_bc_15  dab stop  110 | all triples seen 0.407 (formula 0.406) | test questions seen 0.401 | right 0.951 | least right on unseen 0.917
+  r_bc_15  dbc stop  120 | all triples seen 0.435 (formula 0.434) | test questions seen 0.437 | right 0.956 | least right on unseen 0.921
+  r_ab_16  dab stop  210 | all triples seen 0.631 (formula 0.630) | test questions seen 0.630 | right 0.954 | least right on unseen 0.874
+  r_ab_16  dbc stop  180 | all triples seen 0.575 (formula 0.574) | test questions seen 0.570 | right 0.952 | least right on unseen 0.887
+  r_bc_16  dab stop 1150 | all triples seen 0.996 (formula 0.996) | test questions seen 0.997 | right 0.951 | least right on unseen 0.000
+  r_bc_16  dbc stop   80 | all triples seen 0.316 (formula 0.316) | test questions seen 0.325 | right 0.973 | least right on unseen 0.959
+  r_ab_17  dab stop  440 | all triples seen 0.876 (formula 0.876) | test questions seen 0.876 | right 0.954 | least right on unseen 0.624
+  r_ab_17  dbc stop  140 | all triples seen 0.486 (formula 0.485) | test questions seen 0.486 | right 0.961 | least right on unseen 0.923
+  r_bc_17  dab stop  720 | all triples seen 0.968 (formula 0.967) | test questions seen 0.971 | right 0.958 | least right on unseen 0.000
+  r_bc_17  dbc stop   80 | all triples seen 0.316 (formula 0.316) | test questions seen 0.325 | right 0.973 | least right on unseen 0.959
+  r_ab_18  dab stop  330 | all triples seen 0.791 (formula 0.791) | test questions seen 0.790 | right 0.954 | least right on unseen 0.779
+  r_ab_18  dbc stop  300 | all triples seen 0.760 (formula 0.759) | test questions seen 0.759 | right 0.956 | least right on unseen 0.815
+  r_bc_18  dab stop  900 | all triples seen 0.986 (formula 0.986) | test questions seen 0.988 | right 0.950 | least right on unseen 0.000
+  r_bc_18  dbc stop   80 | all triples seen 0.316 (formula 0.316) | test questions seen 0.325 | right 0.971 | least right on unseen 0.956
+  bound above .5 in 27 above .8 in 21 above .9 in 13 zero in 5 of 32 | median 0.874 | largest gap formula against replay 0.0011
+   arm ab dab least right on unseen, median 0.819, lowest 0.624, highest 0.934, zero in 0 of 8
+   arm ab dbc least right on unseen, median 0.851, lowest 0.000, highest 0.987, zero in 1 of 8
+   arm bc dab least right on unseen, median 0.334, lowest 0.000, highest 0.967, zero in 4 of 8
+   arm bc dbc least right on unseen, median 0.932, lowest 0.892, highest 0.959, zero in 0 of 8
+== ROUTE1 neutral dac, step .003 runs 16
+  bound above .5 in 7 above .8 in 2 above .9 in 0 zero in 8 of 16 | median 0.207 | largest gap formula against replay 0.0007
+   arm ab dac least right on unseen, median 0.000, lowest 0.000, highest 0.674, zero in 7 of 8
+   arm bc dac least right on unseen, median 0.689, lowest 0.000, highest 0.894, zero in 1 of 8
+== mirrored, d at the end runs 32
+  r_ab_11  abd stop   60 | all triples seen 0.248 (formula 0.248) | test questions seen 0.244 | right 0.987 | least right on unseen 0.982
+  r_ab_11  bcd stop  130 | all triples seen 0.461 (formula 0.460) | test questions seen 0.461 | right 0.957 | least right on unseen 0.919
+  r_bc_11  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.999 | least right on unseen 0.998
+  r_bc_11  bcd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.185 | right 0.998 | least right on unseen 0.997
+  r_ab_12  abd stop   60 | all triples seen 0.248 (formula 0.248) | test questions seen 0.244 | right 0.996 | least right on unseen 0.994
+  r_ab_12  bcd stop   60 | all triples seen 0.248 (formula 0.248) | test questions seen 0.255 | right 0.978 | least right on unseen 0.970
+  r_bc_12  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.991 | least right on unseen 0.989
+  r_bc_12  bcd stop   20 | all triples seen 0.090 (formula 0.090) | test questions seen 0.097 | right 0.975 | least right on unseen 0.972
+  r_ab_13  abd stop   70 | all triples seen 0.282 (formula 0.282) | test questions seen 0.282 | right 0.971 | least right on unseen 0.959
+  r_ab_13  bcd stop   50 | all triples seen 0.212 (formula 0.211) | test questions seen 0.223 | right 0.985 | least right on unseen 0.980
+  r_bc_13  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.996 | least right on unseen 0.995
+  r_bc_13  bcd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.185 | right 0.987 | least right on unseen 0.983
+  r_ab_14  abd stop   70 | all triples seen 0.282 (formula 0.282) | test questions seen 0.282 | right 0.971 | least right on unseen 0.959
+  r_ab_14  bcd stop  100 | all triples seen 0.378 (formula 0.378) | test questions seen 0.389 | right 0.961 | least right on unseen 0.935
+  r_bc_14  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.984 | least right on unseen 0.980
+  r_bc_14  bcd stop   20 | all triples seen 0.090 (formula 0.090) | test questions seen 0.097 | right 0.998 | least right on unseen 0.997
+  r_ab_15  abd stop   20 | all triples seen 0.090 (formula 0.090) | test questions seen 0.085 | right 0.968 | least right on unseen 0.964
+  r_ab_15  bcd stop   50 | all triples seen 0.212 (formula 0.211) | test questions seen 0.223 | right 0.987 | least right on unseen 0.983
+  r_bc_15  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.997 | least right on unseen 0.996
+  r_bc_15  bcd stop   30 | all triples seen 0.133 (formula 0.133) | test questions seen 0.137 | right 0.996 | least right on unseen 0.995
+  r_ab_16  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.956 | least right on unseen 0.947
+  r_ab_16  bcd stop   60 | all triples seen 0.248 (formula 0.248) | test questions seen 0.255 | right 0.953 | least right on unseen 0.936
+  r_bc_16  abd stop   50 | all triples seen 0.211 (formula 0.211) | test questions seen 0.207 | right 0.989 | least right on unseen 0.986
+  r_bc_16  bcd stop   10 | all triples seen 0.046 (formula 0.046) | test questions seen 0.047 | right 0.993 | least right on unseen 0.992
+  r_ab_17  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.975 | least right on unseen 0.969
+  r_ab_17  bcd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.185 | right 0.974 | least right on unseen 0.967
+  r_bc_17  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.970 | least right on unseen 0.963
+  r_bc_17  bcd stop   10 | all triples seen 0.046 (formula 0.046) | test questions seen 0.047 | right 0.995 | least right on unseen 0.994
+  r_ab_18  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.964 | least right on unseen 0.956
+  r_ab_18  bcd stop   50 | all triples seen 0.212 (formula 0.211) | test questions seen 0.223 | right 0.975 | least right on unseen 0.967
+  r_bc_18  abd stop   40 | all triples seen 0.173 (formula 0.173) | test questions seen 0.168 | right 0.986 | least right on unseen 0.983
+  r_bc_18  bcd stop   20 | all triples seen 0.090 (formula 0.090) | test questions seen 0.097 | right 0.995 | least right on unseen 0.994
+  bound above .5 in 32 above .8 in 32 above .9 in 32 zero in 0 of 32 | median 0.981 | largest gap formula against replay 0.0008
+   arm ab abd least right on unseen, median 0.962, lowest 0.947, highest 0.994, zero in 0 of 8
+   arm ab bcd least right on unseen, median 0.967, lowest 0.919, highest 0.983, zero in 0 of 8
+   arm bc abd least right on unseen, median 0.987, lowest 0.963, highest 0.998, zero in 0 of 8
+   arm bc bcd least right on unseen, median 0.994, lowest 0.972, highest 0.997, zero in 0 of 8
+== untrained start runs 24
+  bound above .5 in 0 above .8 in 0 above .9 in 0 zero in 17 of 24 | median 0.000 | largest gap formula against replay 0.0008
+== short ab practice: rows per phase 5120000 | same pair at the same place in both arms: 0.0003 (chance 0.0003) | copies of each pair: arm ab 1279 to 1589, arm bc 1291 to 1551 | same multiset: False | total difference 1.475% of the rows

@@ -31,8 +31,15 @@ With two winners nothing is left to compare: any two such maps agree after a cha
 1. Two problems without shared laws and without a known cheap translation, argued beforehand.
 2. At least three winners in each, over all three prices, found by the same search with the same budget.
 3. Costs counted exactly, for several sizes.
-4. Rule: all numbers within .05 *on a scale that keeps small costs apart, with the chance computed beforehand for these cost models*. Rival: any pair of random tables from the same language, because one language can press its own shape on both problems.
+4. ~~Rule: all numbers within .05 *on a scale that keeps small costs apart, with the chance computed beforehand for these cost models*.~~ *Replaced, see section 4.* Rival: any pair of random tables from the same language, because one language can press its own shape on both problems.
 
 **We cannot run it today.** For our own world of search strategies the map over three prices was never computed, and among 50 settings only 3 families win. No second problem with three winners is ready.
 **Odds I would bet:** agreement within .05 for a pair that passes point 1: 3%, ~~that is hardly more than chance~~ *a guess, not derived; about equal to the corrected chance*. *Reason:* a map is made of the costs of particular recipes, and nothing we know forces those to agree without a translation.
 **Next cheap step:** compute the map over three prices for the present world. If fewer than three methods win there, this line rests until a richer language exists.
+
+
+## 4. My rule compared the wrong thing (Astra's counterexample, 25 December; [checked](../reviews/CHECK_ASTRA_25DEC.md))
+Two questions were mixed. (i) *Does the same method win at every mixture of prices?* (ii) *Are the costs themselves in the same proportions?* Question C asks (i); my rule "all numbers within .05" tests (ii).
+**Example** (costs in work, memory, waiting). Field I: A (0,4,4), B (1,2,3), C (5,0,5). Field II: A (0,8,8), B (3,2,5), C (7,0,7). With u = price of work + price of waiting and v = price of memory + price of waiting, B - A is u - 2v in the first field and 3(u - 2v) in the second; C - B is 4u - 2v in both. Signs, and so winners and ties, agree at every price. My rule finds a gap of at least .167 under any renaming and rejects the pair. *Proved twice, by me and by the checker.* The factor 3 is the "hidden number" that our own reviewer named the same morning in general form, independently (Astra's ZIP did not hold that review); I had taken over the count of numbers but not the consequence for the rule.
+**Exact criterion** (proved by the checker; every method wins somewhere): two maps are the same exactly when the pairs of methods that share a border correspond, and for each such pair the cost difference agrees up to a positive factor. Units and names must be fixed beforehand, or the chance must be computed with the same freedom.
+**Degree, two ways.** Share of the price triangle with another winner (checker: Astra's pair 0; under .05 in 1 of 120 unrelated pairs, units fixed). Or by use, which is what the Vagalinski Conjecture is about: let the map of field II choose the methods in field I and take the **largest extra cost at any price** ([program](../../experiments/astra_25dec/carry_map.py), exploratory; names and units fitted). @@CM@@

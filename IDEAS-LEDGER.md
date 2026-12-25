@@ -186,3 +186,4 @@ Words (verbatim, Astra, passed on by the owner): "Perhaps there's a sensitive pe
 
 ## Can a system find a cheap arrangement by itself? 2026-12-25 (Astra's question B, passed on by the owner)
 [ARRANGE1](results/ARRANGE/READING.md), registered, [reviewed](research/reviews/REVIEW_ARRANGE1.md). **Finds how to read a list in pieces: 18 of 22 textbook loops,** 7 of them only with an extra value the search makes up; 12 rounds instead of 4,096 steps in a row, for more total work. The frame was supplied, the choice of pairs forced by my list. **Learns to do this better: not tested.**
+*Same map of borders, added 25 December, 06:20 (Astra):* a counterexample shows that my comparison of cost tables rejects maps that are the same at every price; rule withdrawn, exact criterion in [section 4](research/designs/SAME_MAP.md). *Search in ARRANGE1:* listing companions only when needed (Astra) saves 36.3% of the bill, nothing where a companion is needed.

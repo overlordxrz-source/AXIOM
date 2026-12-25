@@ -1,6 +1,6 @@
 # ARRANGE1: given a loop's text, a search over short formulas finds a joining rule for 18 of 22 textbook loops (25 December 2026)
-*11 of them need no extra value, 7 need one. The frame "cut, read, join" is supplied. One rule (is-sorted) holds only if no item is 0.*
-*[Registered before](../../research/preregistrations/ARRANGE1.md) · [score](score.txt) · raw: [full](arm0.txt), [no companions](arm1.txt), [blind](arm2.txt) · [work](work.txt). Run once, seed 1. **[Reviewed](../../research/reviews/REVIEW_ARRANGE1.md): the counts stand (outputs replayed byte for byte, 17 of the 18 rules proved for all items the loop allows); several sentences did not and are corrected below, old wording struck through.** Question B of Astra. A rediscovery of known results, not a new method.*
+*11 of them need no extra value, 7 need one. The frame "cut, read, join" is supplied. ~~One rule (is-sorted) holds only if no item is 0.~~ All 18 rules are proved for the items listed for each loop. Outside those lists some fail: is-sorted as soon as 0 is an item, 0\*1\*, count-1s and 0after1 with items other than 0 and 1.*
+*[Registered before](../../research/preregistrations/ARRANGE1.md) · [score](score.txt) · raw: [full](arm0.txt), [no companions](arm1.txt), [blind](arm2.txt) · [work](work.txt). Run once, seed 1. **[Reviewed](../../research/reviews/REVIEW_ARRANGE1.md): the counts stand (outputs replayed byte for byte, ~~17 of the 18~~ all 18 rules proved for all items the loop allows; is-sorted allows 1, 2, 3 and is right there, proved by Astra and again by [check](../../research/reviews/CHECK_ASTRA_25DEC.md) ); several sentences did not and are corrected below, old wording struck through.** Question B of Astra. A rediscovery of known results, not a new method.*
 
 **All three rules met.**
 |rule|result|
@@ -28,3 +28,13 @@
 **Correction to my registration.** I called the four controls loops "in which pieces have as many different effects as there are lists, so that no short summary exists". The conclusion does not follow: poly and atoi also show 81, 243 and 729 (726) effects for as many lists, and short summaries exist for both. For cube, sumsquared and quad the better argument is that the effect of n items is a polynomial of degree 3^n or 2^n in the starting value; ~~I have not proved that these stay different for long lists.~~ *Proved in the review modulo 10007 up to 8 items (cube) or 13 (the other two), beyond that by cited theorems for cube and measured for the others.* For maxmod the statement was false as well (57 of 81, 135 of 243, 304 of 729): ***it is no control at all**, long pieces forget their start. Three controls remain.* What R2 does show: in 26 loops the program never claimed an arrangement that was wrong on long lists.
 
 **Forecasts:** #208 to #212 all came true (.88, .5, .85, .85, .75).
+
+## Added 25 December, 06:20: the same search, companions listed only when needed (Astra's idea, exploratory)
+My program always listed all companions first, even for loops whose own values are already enough. Astra moved the listing behind that test. I rebuilt the change myself ([program](../../experiments/lift/arrange_late.cpp), [output](after/late_listing.txt), [comparison](after/late_read.txt)): **all 26 decisions, rules and tests stay the same; the bill of the 22 loops falls from 10,459 to 6,665 million, 36.3%** (Astra on Linux: 31.6%, because max-block-1 cost more there). One measurement of computing time each: 101 to 59 seconds.
+|loops|bill saved|
+|---|---|
+|11 finds without a companion|99.5% (3,331 to 16 million)|
+|7 finds with a companion|**0**|
+|4 misses|8% (only mps-p)|
+
+So one percentage is no fair headline: it depends on how many easy loops the list holds. The search costs named above for finds without a companion were mostly waste of mine. The step was found by a person reading the program, not by a system. Astra also gives a sortedness rule that survives 0, with the same number of words: mul(mul(o_L,o_R),eq(min(l_L,c_R),l_L)); proved for all whole numbers ([check](../../research/reviews/CHECK_ASTRA_25DEC.md)).
