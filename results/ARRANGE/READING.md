@@ -9,7 +9,7 @@
 |R3: at least 5 found only with a companion (an extra running value the search invents)|**7**: mts, is-sorted, atoi, balanced, 0\*1\*, count-1s, 0after1|
 |R4, described only: companions drawn blindly|**17 of 22**|
 
-**What it does.** It sees a loop only on lists of up to 6 items (8 for 0/1 lists), finds which running values two pieces must hand over and how to join them, and tries 18 patterns of joining. When waiting is free it keeps reading left to right; when waiting is dear it joins in pairs. A list of 4,096 items then takes 12 rounds of joining instead of 4,096 steps in a row. It is right at lengths about 700 times longer than any it learned from, because the rule it finds does not depend on the length.
+**What it does.** It sees a loop only on lists of up to 6 items (8 for 0/1 lists), finds which running values two pieces must hand over and how to join them, and tries 18 patterns of joining. When waiting is free it keeps reading left to right; when waiting is dear it joins in pairs. A list of 4,096 items then takes 12 rounds of joining instead of 4,096 steps in a row. The rule is found on lists of at most 8 items, checked on 20 lists of 64, and is then right at 1,000 and 4,096, because it does not depend on the length.
 *Example (balanced brackets):* it invents "the lowest depth reached so far inside this piece" and the rule "left depth plus lowest depth of the right piece must not fall below zero".
 
 **What it costs.** Total work goes **up**, by 1.3 to 3 times (median 2): shorter waiting is bought with more calculation. The search itself costs 117 million to 1.2 billion word applications per loop. If one step in a row costs as much as one word, it pays back after about 5,400 to 99,000 lists of 4,096 items.
