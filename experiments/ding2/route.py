@@ -52,8 +52,13 @@ def move(w0,task,lr,cap=3000,seed=21,wd=.1):
         if n%10==0:
             with torch.no_grad(): a=(F(q).argmax(1)==y).float().mean().item()
             if half is None and a>=.5: half=n
-            if a>=.95: return n,half,a
-    return None,half,a
+            if a>=.95: break
+    # beside: is the product the task needs already there after step 1 of the new solution?  (state after step 1 replaced by the mean over 60 pairs with the same product)
+    with torch.no_grad():
+        u='abc'.find(task[1]); f=float('nan')
+        if task[2]=='abcd'[u+1]:
+            z=q[:200]; v=torch.arange(N)[None].expand(200,N); x=z[:,None].repeat(1,N,1); x[:,:,u]=v; x[:,:,u+1]=T[inv[v],T[z[:,u],z[:,u+1]][:,None].expand(200,N)]; m=states(w,x.reshape(-1,4))[1].view(200,N,-1).mean(1); f=(go(w,m,2)==y[:200]).float().mean().item()
+    return (n if a>=.95 else None),half,a,f
 if __name__=='__main__':
     mode,out=sys.argv[1:3]; o=open(out,'a')
     if mode=='train':
@@ -71,4 +76,4 @@ if __name__=='__main__':
         for f in fs:
             w=start(int(f.split(':')[1]))[0] if f.startswith('fresh:') else torch.load(f)
             for t in tasks:
-                for lr in lrs: n,h,a=move(w,t,lr,cap); print(f.split('/')[-1].replace('.pt',''),'| task',t,'| step %g'%lr,'| .95 after',n,'| .5 after',h,'| end %.3f'%a,file=o,flush=True)
+                for lr in lrs: n,h,a,z=move(w,t,lr,cap); print(f.split('/')[-1].replace('.pt',''),'| task',t,'| step %g'%lr,'| .95 after',n,'| .5 after',h,'| end %.3f'%a,'| needed product after step 1 %.2f'%z,file=o,flush=True)
