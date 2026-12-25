@@ -2,9 +2,10 @@
 *Kept short on purpose. Before and after any run that may happen only once, change and commit NOW first.*
 * `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md).*
 
-## NOW (25 December 2026, 12:35 EET)
+## NOW (25 December 2026, 12:46 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account), by the owner's word of 25 December ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Any other session: do not write, commit or start programs.
 **The owner's open requests, newest first:**
+0. **The owner restated VC and HRLR and passed on Astra's advice** ([message](research/directives/2026-12-25_VC_AND_HRLR_RESTATED.md), 12:43): place [AXIOM-FOUNDER-INTENT.md](AXIOM-FOUNDER-INTENT.md) at the root and link it (done), correct VC and HRLR wherever they are too small, finish the recount, find out where the 19 building blocks come from (existing tables only, no new count), then **a paper assessment of how HRLR can be tested: a space linking things from really different fields by how they are built, against ordinary learned representations, with the strongest rival explanations. No training.** VC, HRLR and "learning to discover" stay separate; none needs the others.
 1. Fix the forgetting ([message](research/directives/2026-12-25_STOP_FORGETTING.md)): **built, examined, cut down.** Gain in the blind exam 4.2 points (95.8 to 100), under the stop rule's 5: topic cards and topic helper dropped; brief, guard, search, short map and short handoff stay ([reading](results/MEMORY_EXAM/READING.md)). To tell the owner.
 2. Check Astra's review of v2 independently, correct the records, return the findings **before any learner experiment** ([message](research/directives/2026-12-25_ASTRA_REVIEW_OF_V2.md)).
 3. "Yes, count only" ([message](research/directives/2026-12-25_YES_COUNT_ONLY.md)): one count of loops that need two helpers. No learner, no training, no second count.
