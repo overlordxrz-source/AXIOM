@@ -1,0 +1,15 @@
+pairs 8 usable 8 left out []
+seed   ab/dab   ab/dbc   ab/dac   bc/dab   bc/dbc   bc/dac
+  11      260     1200     2560       90       90      390
+  12      310      120      390      670      110      520
+  13      340      420     1200      410      190      410
+  14      200      370     1250      280       80      210
+  15      110      170      950      110      120      200
+  16      210      180     2680     1150       80     3010
+  17      440      140      670      720       80      470
+  18      330      300      740      900       80      340
+REGISTERED, tuned steps | factor per arm (median of exp(I/2)) 1.91 | positive 8 of 8 | p = 0.0039 | 1.53 0.86 0.98 1.87 0.35 2.51 1.05 2.33
+RULE A1 (p at most .01 and factor at least 1.25): PASS
+beside: step 0.001 everywhere | factor per arm (median of exp(I/2)) 2.19 | positive 8 of 8 | p = 0.0039 | 1.43 1.37 2.11 1.58 1.56 3.50 1.39 1.59
+beside: step 0.003 everywhere | factor per arm (median of exp(I/2)) 1.91 | positive 8 of 8 | p = 0.0039 | 1.53 0.86 0.98 1.87 0.35 2.51 1.05 2.33
+neutral task dac: arm ab / arm bc, median 2.52 | arm ab slower in 6 of 8
