@@ -1,0 +1,15 @@
+# Natural material for a fair test of HRLR: what is on this Mac, counted (25 December 2026)
+*Read-only counts, no download, no training, no model run. Scripts and outputs: [count_a](../../../results/HRLR_MATERIAL/count_a/). Not independently reviewed.*
+
+## 1. Fixed before counting (16:07, no pair counted yet)
+- **Unit: one independent structure** (one general routine, one formula form, one lemma) that links at least two fields. Not raw pairs: one popular routine with 50 callers gives over 1,000 pairs that all say the same thing.
+- **Enough = 240 structures over at least 5 fields, after the check by eye.** Why: the test is against rivals, not against chance. To see one method beat another by 10 points when they disagree on 30% of the items takes 234 independent items (80% chance to see it, 5% error).
+- **Pilot only = 50 structures.** That shows 70% right against 50% by chance (needs 49), or a lead of 20 points over a rival (57). It cannot show a lead of 10.
+- *Seen before writing this:* the draft [assessment](ASSESSMENT.md) asks for about 400 problems, at least 20 kinds, no kind over 10%. That weaker rule is reported beside mine, not instead.
+- **Contrast set needed:** for every true pair one cross-field pair with at least the same word overlap and no recorded shared structure.
+- **By eye:** 10 pairs per source, structure drawn first, then the pair, seed 20261225. "Good" = at least 7 of 10 are really different fields *and* really the same build. The count is multiplied by that share. Ten is few: 7 of 10 is compatible with 35% to 93%.
+- **Code, fields by package:** biology Bio · chemistry rdkit, propka, pdb2pqr, meeko · astronomy astropy · neuroscience brian2, neo · plasma physics desc, simsopt · sound librosa, pyloudnorm · images skimage · economics and statistics statsmodels · learning sklearn · networks networkx · mechanics mujoco · signals scipy.signal · probability scipy.stats.
+- **Code, link:** two documented functions (at least 8 words of description) of different fields directly call the same *method* routine: scipy optimize, integrate, interpolate, signal, fft, ndimage, stats, cluster, csgraph; networkx algorithms; sklearn; numpy fft, convolve, correlate, interp, trapezoid, polyfit, roots, gradient; heapq, bisect. Special functions (scipy.special) are counted apart. Helpers (asarray, sum ...) are no link. A package's own routine is no link for that package.
+- **Left out (reserved fields):** linear algebra routines, scipy.spatial, geometry and coordinate parts, symmetry groups, time parts, text parts, games; in Lean: String, Char, Time.
+- **Lean, fields:** numbers · machine words · sequences · maps and sets · optional values · order · program logic. Copies inside one of these (List/Array/Vector, the map family, the word widths) are not counted as links.
+- **Forecast:** some source reaches 240: .08. Some source reaches 50: .5. Code: 40 to 120 routines before the eye check, 4 of 10 good. Formulas: 10 to 20 forms that are more than plain products, 7 of 10 good. Lean: under 50 once copies are gone. Shared words alone tell true from random pairs in code with .65 to .75 (.5 = not at all).

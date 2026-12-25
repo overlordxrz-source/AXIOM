@@ -1,0 +1,104 @@
+# How can HRLR be tested? (25 December 2026)
+*Asked by the owner ([message](../../directives/2026-12-25_VC_AND_HRLR_RESTATED.md)): a scientific assessment of how to investigate "a relational latent space connecting structurally related concepts across genuinely different domains, including comparisons against ordinary learned representations". Paper only: nothing was trained, no model was run, nothing is registered. Sources: [own record](OWN_RECORD.md), [literature](LITERATURE.md), [material on this Mac](MATERIAL.md). Numbers from papers are second-hand (read through a page reader). Review: section 12.*
+
+## 1. Short answer
+1. **HRLR can be tested, in parts.** For one part, *sorting* things from different fields by how they are built, others showed in 2026 that ordinary means go a long way: an ordinary embedding, given the right examples, learns it, also for areas left out of the training. Repeating that would be the easier substitute question.
+2. **What nobody was found to have joined** is the heart of the idea: links that nobody supplied, between far fields, that are really *used* to solve a checkable problem; pieces from *several* fields; and false links thrown out.
+3. **The first test needs no training:** hand the right far relative over and see whether it helps at all. If it does not, a map that finds it cannot help that solver on that material either.
+4. @SHORT@
+
+## 2. The claim, taken apart so that each part can fail alone
+The owner's picture: a space for topics and structures, on top of or below the space for words, in which everything is linked by how it functions, so that a problem can be seen in the form in which it is easiest and the answer found from a soup of many fields. Three readings ([ledger](../../../IDEAS-LEDGER.md)) and two conditions that hold for each:
+|part|says|
+|---|---|
+|**(a) map**|problems with the same build lie together although their fields and words differ, *and* neighbours share a working method|
+|**(b) layer**|the map stands beside the word space of a model, is read and written, and the answer really comes through it|
+|**(c) soup**|an answer is put together from pieces of several fields, found by their links|
+|condition 1|the system finds the links itself; nobody gives it the pairs|
+|condition 2|it rejects links that only look right|
+
+**The sharpest one-line version I can find:** *things should be stored under the address of their build, not of their words.* A hint that this gap is real: in one study a language model that *reads* question and candidate together puts the right far relative into the first ten in .81 of cases, the best ready-made *address* (embedding) in .26, chance .07 ([Cross-Pollination Retrieval](https://arxiv.org/abs/2610.25678)). These are two different systems, and the labels came from a language model as well. So it does not show that *one* system knows a link it cannot find. That is what test T2 is for. People are reported to be alike: few notice a far analogy without a hint (Gick and Holyoak 1980).
+
+## 3. A real case that looks like the idea, and what it does not prove
+In November 2026 a machine-checked proof of the Riemann hypothesis was released; the Lean organisations certified it, and [objections](https://arxiv.org/abs/2611.37492) are still being discussed. By its author's account it descends from an argument in another field, counting points on curves over finite fields. [Banks' exposition](https://arxiv.org/abs/2612.09198) (section 2.2, read by me) prints a *dictionary* of the two sides, calls it an analogy and not part of the proof, and shows two holes in it. Whole numbers have no evident multiplicity: a chain of "theta lifts" takes that part. Curves have one Frobenius map, here every prime has its own: that is met by letting all of them act on one finite set and by a separate correction for each pair. [Another study](https://arxiv.org/abs/2612.00887) looked at 58 steps: in 48 one earlier argument already does the whole inference, in 7 of the other 10 a combination of earlier ones does. It calls the rebuilding of the whole proof from earlier work still conditional.
+- **For the idea:** the pattern *find the relative, write the dictionary, see where it breaks, repair it, check* is the loop the owner describes, in a hard and real case.
+- **Against overreading:** the human author names the analogy as their own, and this kinship was known long before. One success, looked at because it succeeded. Nothing in these papers shows a separate space for structure at work; they do not examine the model.
+- **For the design (my inference, not theirs):** the hard part was probably not finding the relative but repairing the dictionary where it breaks. None of the tests below reaches that. It is the long-range goal.
+
+## 4. What we already know from our own work
+- (a) and (c) as meant were **never tested here**; almost every success used links or structure we had supplied ([record](OWN_RECORD.md)).
+- **Nearest test of (b): negative at small scale.** In [H3-E1](../../experiment_reports/H3E1.md) a workspace with separate slots for relations was not better than one plain vector (unseen pairs .827 against .990). No word space, no fields, operations supplied. The strong form, a large space added to a language model, stands in [HYPOTHESES](../../../HYPOTHESES.md) as not testable at our scale. T3 and T4 below are a small form; a "no" there would not refute the large one.
+- **The one count on natural material is a warning.** [Gate C](../../../experiments/loop3/GATE_C.md) translated facts between theorems of the same build in Lean. Translating carries information, but neighbours from *other* fields made the bundle of helpers worse (-5.5 points in sequences, -0.8 in maps).
+- **Links without pairs have a limit that can be proved.** If a structure has a symmetry, two different links fit equally well, and no reader of the structure alone can choose ([X16 note](../../foundations/X16_POPULATIONS.md)). Then only trying the link and checking it can decide. This speaks *for* the owner's version, in which links are tried and rejected.
+- In the loop field PAIRS1 few building blocks serve most problems, [mostly because of the language we wrote](../../../results/PAIRS1/blocks/READING.md). It has an exact answer key, so it can test *instruments*. It is one field made by us, so it says nothing about HRLR.
+
+## 5. Five tests, in the order in which they can stop the line
+"Points" = problems solved per 100, checked by a machine. **Far relative** = other field, few shared words, same build according to someone else's record. **False relative** = many shared words, different build. **Dictionary** = a list of which name here plays the part of which name there, nothing else.
+
+|test|question|what is compared|goes on if|stops or changes the line if|training|
+|---|---|---|---|---|---|
+|**T1 Handed over**|is there anything to gain?|same solver, equal length. Example: none, random, false relative, near relative (same field, same method), far relative. Each *with* and *without* a dictionary|the far relative with dictionary beats, by at least 5 points and with the interval above 0: nothing, the random example with *its* dictionary, the false relative with *its* dictionary, and the dictionary alone|not: with this solver, on this material, no map can help. Help only *with* dictionary: the bottleneck is translating, not finding|none|
+|**T2 Ordinary address**|does an ordinary space already find it?|rank the far relative among false and random ones by: shared words · vectors of ready models (several layers) · a hand-made code of the structure without names · the *same* model reading each pair (its cost charged)|reading finds clearly more than every address|an ordinary address finds at least 80% as many: for (a) a second space is not needed here. Reading fails as well: this model does not see the kinship; says nothing about larger ones|none|
+|**T3 Own space**|does a *separate* space for build, learned *without given pairs*, beat an ordinary one?|section 6|it beats the ordinary space with the same training on fields never seen, in found *and* solved|no difference: training does the work, not the separate place (what the literature suggests)|yes, small|
+|**T4 Swap**|does the answer really come through it?|exchange only the build address of two problems with different methods. Controls: only the word address; an empty address of equal size; a wrong link|the chosen method follows the build address, not the word address|nothing changes: the space is idle|none beyond T3|
+|**T5 Soup**|can two pieces from two fields be found and joined?|problems solved with both pieces and with neither alone (made sure by handing over). Links against the two best by ordinary address; equal number of tries; false pieces mixed in|links find *and use* both more often|no difference, or false pieces are taken as often as true ones|none beyond T3|
+
+**The dictionary can give the answer away.** So: it is made by a fixed program from the outside record, not by a person or a model that knows the solution; it holds names only, no step; every arm gets one of equal length; the arm "dictionary alone" must not beat "nothing".
+**Size.** To see one method beat another by 10 points (80% chance, 5% error) takes about 235 independent problems if the two disagree on 30% of them, about 390 if on 50%; for 5 points about 1,560 at 50%. *Kinds* of structure count, not pairs: at least 20 kinds, none over 10%, intervals over kinds. My judgement, to be fixed in a registration.
+
+## 6. T3: how can a space learn build without being told the pairs?
+This is the founding demand ("even if the explicit correspondence between those domains was never taught"). Candidate: the build address is trained by two demands only: *rename everything, the address must stay; break one relation, the address must move.* No pair from two fields is ever shown. **The first demand is not new:** computer code has been treated so since 2020 ([ContraCode](https://arxiv.org/abs/2007.04973)). What I did not find is the use across far fields with solving as the measure; the search was short.
+|arm|what it is|answers the rival|
+|---|---|---|
+|A|**one** address of the same total size, *same demands, same examples*, same steps|"the separate place does nothing"|
+|B|word address + separate build address|the idea|
+|A0|one address, ordinary training on the same texts|"ordinary training is enough"|
+|C|B with the relations scrambled|"any second training helps"|
+|D|B, second address trained on something empty|"more capacity helps"|
+|E|A trained *with* supplied pairs|upper mark: how much of it does B reach without them?|
+|F|hand-made code: names off, relations as a graph, no learning|"no learning needed"|
+
+Step size and decay are tuned for every arm in the same way. Whole fields are left out, not single problems.
+**Two known weaknesses of B.** Renaming only teaches that names do not matter; two problems with the same idea in different *form* stay apart. If B fails there, that says where the difficulty sits. And one place per problem may be too few, because two problems can agree in one respect and differ in another; "several addresses per problem" is the first change to try, in a new registration.
+
+## 7. The strongest rival explanations
+|#|rival|met by|
+|---|---|---|
+|1|**An ordinary space learns the same map once it sees the right examples** (.17 to .69 with 10,573 pairs, no new part)|T3, A and E against B|
+|2|**Reading pairs beats having a place** (.81 against .70 for the best trained address; cost not compared); the difficulty is rejecting, not finding|T2; T5 with false pieces; reading is charged|
+|3|**Far relatives do not help to solve;** in one study self-made relevant examples did worse than random correct ones ([Relevant or Random](https://arxiv.org/abs/2404.12728)), and gate C points the same way|T1|
+|4|The model already knows the famous analogies|pairs that no textbook lists; ask the model beforehand; report famous ones apart|
+|5|Shared words, symbols or habits give the pair away|false relatives with *more* shared words than the true one; names removed|
+|6|We made both fields, so they are alike by construction (this undid earlier results here)|structural truth from someone else's record|
+|7|More capacity, more training, more tries|arms C and D; equal budgets; all costs on the bill|
+|8|The second space is there, but idle|T4|
+|9|The dictionary, not the relative, carries the answer|"dictionary alone" in T1|
+
+Two outcomes must be kept apart: *"such a space exists"* and *"such a space must be added"*. If an ordinary model already sorts by build, HRLR is right as a description and unnecessary as a new part.
+
+## 8. Material: is there enough for a fair test?
+@MATERIAL@
+
+## 9. Odds and recommendation
+@ODDS@
+
+## 10. Three hypotheses, no borrowing
+|outcome|HRLR|Vagalinski Conjecture|learning to discover better|
+|---|---|---|---|
+|T1 fails|no use of far relatives shown for this solver and material; not refuted elsewhere|nothing|nothing|
+|T2: the ordinary space already has the map|sorting half of (a) true as a description; a separate space not needed for it|a hint at most for its second half: shared build exists, not that it decides what is *best*|nothing|
+|T3 to T5 succeed|supported in this small form|nothing about N or about best ways|nothing: no wipe, no second round|
+|all fail|this small form not supported|nothing|nothing|
+|VC false in either half|untouched: links can help without any best way existing|refuted in that half|untouched|
+
+*Withdrawn:* I had told the owner on 25 December that without the Vagalinski Conjecture HRLR would have little to connect. Astra is right, and the [founding brief](../../directives/2026-12-14_FOUNDING_BRIEF.md) already said so.
+
+## 11. Where I do not follow Astra, and what is not covered
+- **"Preserve the field as a benchmark for structural reuse":** only as a test bench for instruments (section 4).
+- **"The cross-domain relational architecture remains largely untested":** true for AXIOM. Outside, the *sorting* half of (a) has been shown by others; the *method* half, (b) in full and (c) have not. A test that only shows a map would be a repeat.
+- **R\* = the cheapest route, N = how many:** for one fixed question such a route exists as soon as any valid one does, if every step costs at least a fixed amount and there are finitely many kinds of step. But it is then "say the stored answer", unless finding, translating and checking are on the bill. The formula needs that bill before it says anything ([HYPOTHESES, H1](../../../HYPOTHESES.md)).
+
+**Not covered:** repairing a dictionary where it breaks; relations between relations; growth of the space with experience (H2); large models. The reserved fields are not proposed as test domains (section 3 only reports published work). Nothing here gives leave to train, to download or to open them.
+
+## 12. Review
+@REVIEW@
