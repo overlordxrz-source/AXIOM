@@ -30,7 +30,7 @@ for t in trees:
     for d,_,fs in os.walk(t): F|={os.path.join(d,x) for x in fs}
 F=sorted(f for f in F if not BAN.search(f) and os.path.getsize(f)<3_000_000); missing=[f for f in F if not os.path.exists(f)]; assert not missing,missing
 if os.path.exists(OUT): shutil.rmtree(OUT)   # only ever this script's own folder
-SUB=[(re.compile(r'/private/tmp/claude-\d+/s/\d+/scratchpad'),'<temporary folder>'),(re.compile(r'/private/tmp/claude-\d+\S*?/scratchpad'),'<temporary folder>'),(re.compile(r'/Users/overlord'),'~')]
+SUB=[(re.compile(r'/private/tmp/claude-\d+/s/\d+/scratchpad'),'<temporary folder>'),(re.compile(r'/private/tmp/claude-\d+\S*?/scratchpad'),'<temporary folder>'),(re.compile(r'/private/tmp/[\w.-]+'),'<temporary folder>'),(re.compile(r'/Users/overlord'),'~')]
 changed=[]; copies=[]
 def put(src,dst):
     os.makedirs(os.path.dirname(f'{OUT}/{dst}') or OUT,exist_ok=True)
@@ -38,6 +38,7 @@ def put(src,dst):
     except UnicodeDecodeError: print('binary left out:',src); return
     t=s
     if src.endswith('hrlr/MATERIAL.md'): t=re.sub(r'(?s)## 7\. Ready models on this Mac.*?(?=## 8\.)','## 7. (left out here: which programs and models are installed on the owner\'s machine)\n\n',t)
+    if src.endswith('hrlr/MATERIAL.md'): t,k=re.subn(r'SimFlow and the OpenFOAM folder hold no solver sources for other fields\. ','',t); assert k==1
     for a,b in SUB: t=a.sub(b,t)
     if t!=s: changed.append(dst)
     open(f'{OUT}/{dst}','w',encoding='utf8').write(t); copies.append(dst)
