@@ -1,0 +1,43 @@
+family wide: lists 87380, pieces compared exactly 1344 (3 to 5 items), long pieces 7500 | companions allowed 147 (largest value after 64 items 257), of them plain sums or lengths 10, left out: grow like a power 420 (smallest 1e+09), grow with the length without being a plain sum 208 (writings, not all different) | pairs 10731
+companion v<-2v+x (packs the list)             wanted grows        got grows        ok
+companion v<-v+x                               wanted fine         got fine         ok
+answer v<-2v+x                                 wanted grows        got grows        ok
+answer v<-v+x                                  wanted fine         got fine         ok
+answer v<-v+h*h, h<-h+x                        wanted fine         got fine         ok
+answer v<-h+x, h<-h*x from 1                   wanted grows        got grows        ok
+sum                                            wanted nothing      got nothing      ok  singles 0 pairs 0
+largest item                                   wanted nothing      got nothing      ok  singles 0 pairs 0
+best sum of a beginning                        wanted one          got one          ok  singles 1 pairs 0
+is the last item equal to the first?           wanted pair         got pair         ok  singles 0 pairs 1 e.g. v=0; v<-x  WITH  v=none; v<-els(v,x)
+is twice the sum equal to the length?          wanted pair         got pair         ok  singles 0 pairs 3 e.g. v=0; v<-add(v,x)  WITH  v=0; v<-add(v,1)
+second item from the end                       wanted nothing      got nothing      ok  singles 0 pairs 0
+largest = smallest?                            wanted one          got one          ok  singles 7 pairs 0
+largest + smallest = 1?                        wanted pair         got pair         ok  singles 0 pairs 26 e.g. v=0; v<-max(v,x)  WITH  v=0; v<-min(v,x)
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+companions complete by themselves: 60 of 147
+planted pairs 197: missed 0 | labels nothing 43 one 87 pair 67 not solvable 0
+short way against trying all 10731 pairs one by one: 27 answers compared, longest list of valid pairs 821, single companions found 45, different 0
+all controls passed
+
+real	0m27.106s
+user	0m26.941s
+sys	0m0.134s

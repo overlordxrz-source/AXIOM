@@ -1,0 +1,6 @@
+only if a start from none were allowed: v=none; v<-add(els(v,x),x)
+only if a start from none were allowed: v=none; v<-add(els(v,x),1)
+only if a start from none were allowed: v=none; v<-els(add(v,x),0)
+wide: writings bounded 26277, plain sums 560, plain only after starting from none 40, out 588; constant 18140 | different companions 147 (with those that start from none 150), of them plain sums 10, largest value within 128 items 513 | in the first program's list 147, wrong or missing 0
+plain sums: [v=0; v<-add(v,x)] [v=0; v<-add(v,1)] [v=0; v<-add(add(v,x),1)] [v=0; v<-add(mul(x,x),v)] [v=0; v<-add(max(x,0),v)] [v=0; v<-add(min(x,0),v)] [v=0; v<-add(eq(x,0),v)] [v=0; v<-add(max(x,1),v)] [v=0; v<-add(min(x,1),v)] [v=0; v<-add(eq(x,1),v)]
+near copies at 99%: 147, groups 90 | at 90%: groups 71 | group numbers that differ from the first program 0 | nearly constant 13, marks that differ 0, they lie in 1 group(s)

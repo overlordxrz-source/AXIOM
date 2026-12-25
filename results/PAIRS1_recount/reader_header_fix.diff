@@ -1,0 +1,8 @@
+118c118
+<     C,G,E,L,F={},{},None,{},{}; end=False
+---
+>     C,G,E,L,F={},{},None,{},{}; end=False; head=lambda f:[l for l in open(f) if l.startswith(('family ','loops tried '))]
+126c126
+<         end=False
+---
+>         end=False; assert len(head(gen))==2 and head(f)==head(gen),'other settings than in '+gen
