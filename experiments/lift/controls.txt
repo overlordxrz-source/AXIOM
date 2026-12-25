@@ -1,0 +1,5 @@
+# loops for which no short summary of a piece exists: the system must refuse
+cube | 10007 | 0;1;2 | v=1:add(mul(mul(v,v),v),x)
+sumsquared | 10007 | 0;1;2 | v=1:mul(add(v,x),add(v,x))
+quad | 10007 | 1;2;3 | v=1:add(mul(mul(v,v),x),1)
+maxmod | 10007 | 0;5000;9000 | v=1:add(mul(max(v,x),3),x)

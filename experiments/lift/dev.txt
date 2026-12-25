@@ -1,0 +1,13 @@
+# development loops, mine (not from the published list)
+sumsq | 0 | -2;1;3 | s=0:add(s,mul(x,x))
+last | 0 | -2;1;3 | s=none:x
+anyneg | 0 | -2;1;3 | s=0:max(s,eq(x,-2))
+range | 0 | -2;1;3 | a=none:max(a,x);b=none:min(b,x)
+minsuffix | 0 | -2;1;3 | t=0:min(0,add(t,x))
+changes | 0 | 0;1;2 | p=none:x;c=0:add(c,eq(eq(p,x),0))
+altsum | 0 | -2;1;3 | s=0:add(x,mul(s,-1))
+parity | 0 | 0;1 | s=0:eq(eq(s,x),0)
+horner3 | 10007 | 0;1;2 | s=0:add(mul(s,3),x)
+square | 10007 | 0;1;2 | s=0:add(mul(s,s),x)
+minseg | 0 | -2;1;3 | t=0:min(0,add(t,x));b=0:min(b,add(t,x))
+longzero | 0 | 0;1 | c=0:mul(add(c,1),eq(x,0));b=0:max(b,mul(add(c,1),eq(x,0)))
