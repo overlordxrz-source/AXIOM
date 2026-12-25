@@ -1,0 +1,6 @@
+T1 solver ignores far example, uses dictionary only. Bundle vs each control (np.float64(0.126), np.float64(0.174)) vs dictionary (np.float64(0.0), np.float64(0.0))
+T1 interference. Bundle vs controls (np.float64(-0.0096), np.float64(0.0096)) near vs random (np.float64(0.126), np.float64(0.174)) bare vs controls (np.float64(0.126), np.float64(0.174))
+T2 least-overlap accuracy 1
+T3 aligned and shifted top-1 1 0
+T4 method switch succeeds even with a one-bit selector
+T5 one then two unrelated attempts 0.5 0.75

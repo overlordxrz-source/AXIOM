@@ -21,7 +21,7 @@
 
 **Where Astra's picture needs a correction.** The 100-times example looks like a curiosity of extreme prices. It is worse than that. A second pair, built by our checker, agrees at all 231 prices, and the borrowed method costs 8.7 million times the cheapest *inside* the price range. For ordinary random tables the damage is small (2 to 3% in the median, at most 29%).
 
-## The count (PAIRS1): no pass, no learner, the owner decides
+## The count (PAIRS1): no pass, no learner, ~~the owner decides~~ the field is closed (25 December, 17:13)
 *[Registered](../preregistrations/PAIRS1.md) 12:31:53, run once from 12:32 to 12:34, then recounted by a fresh agent with a separate program and separate test lists ([review](../reviews/REVIEW_PAIRS1.md)). With the same lists the two programs agree on all 7,595 loops; the reviewer's own lists struck 110 items in 11 loops, each with a counterexample. The table below is after that and is the verdict.*
 
 |condition|asked|result|
