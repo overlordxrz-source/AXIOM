@@ -1,0 +1,12 @@
+replay 1 matching full lines 3 matching after dropping companion count and cost 25
+Different rows after dropping those fields: ['max-block-1']
+n 22 successes 18 old/new (million) 10458.9 11990.3 saving % -14.642
+n 26 successes 18 old/new (million) 11657.7 13194.0 saving % -13.178
+Original local max-block-1: max-block-1    | refused | short lists 511, pairs 900 | effects a piece can have (last three lengths) 31 of 64, 44 of 128, 60 of 256 | companions listed 489192, different 14308 | enough sets 1839, tried 132 | bill 4035.2M (companions 550.7M) | enough: 2 companion(s), but no rule of 4 words for b
+deferred 1 matching full lines 1 matching after dropping companion count and cost 25
+Different rows after dropping those fields: ['max-block-1']
+n 22 successes 18 old/new (million) 10458.9 8196.2 saving % 21.634
+n 26 successes 18 old/new (million) 11657.7 9236.3 saving % 20.771
+All decisions, rules, tried counts, schedules and reported checks match locally.
+LOCAL PAIRED n 22 old/new (million) 11990.3 8196.2 saving % 31.643
+LOCAL PAIRED n 26 old/new (million) 13194.0 9236.3 saving % 29.996

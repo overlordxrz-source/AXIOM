@@ -1,0 +1,41 @@
+Built 2026-12-25 05:06 from commit 790c20444cd96efc810ec13b938a6ca484b12a2d
+558 matching digests. Extra files: ['MANIFEST.txt', 'NOT_INCLUDED.txt']
+DEPTH1 ('rec', '1', '256', '15000') 0 10
+DEPTH1 ('rec', '3', '256', '15000') 6 10
+DEPTH1 ('ff', '3', '256', '15000') 9 10
+DEPTH1 ('once', '3', '256', '15000') 10 10
+DEPTH1 ('rec', '1', '768', '15000') 0 10
+DEPTH1 ('rec', '1', '256', '45000') 0 10
+METHOD1 left {'501': ['ab'], '502': ['ab'], '504': ['ab', 'cd'], '506': ['ab'], '508': ['ab'], '509': ['ab'], '510': ['ab']}
+METHOD1 mid {'501': ['bc'], '503': ['bc'], '504': ['bc'], '505': ['bc'], '506': ['bc'], '508': ['bc'], '509': ['bc'], '510': ['bc'], '512': []}
+Both solved [('501', 0, 1), ('504', 0, 1), ('506', 0, 1), ('508', 0, 1), ('509', 0, 1), ('510', 0, 1)]
+Fisher one-sided 0.0006993006993006993
+Matched descriptive one-sided sign test, all discordances favor mid 6 0.015625
+BLOCK1 3 solved 12 also hit 5pt 0
+BLOCK1 4 solved 7 also hit 5pt 7
+BLOCK1 5 solved 3 also hit 5pt 1
+BLOCK1 pairs 4 faster than 3 7
+ROUTE pilot 1 250 970 1600 670 same-task ratios 6.4 1.448 factor 3.044
+ROUTE pilot 2 550 1310 230 90 same-task ratios 0.418 14.556 factor 2.467
+ROUTE pilot 3 240 100 550 90 same-task ratios 2.292 1.111 factor 1.596
+ROUTE pilot 4 150 100 930 80 same-task ratios 6.2 1.25 factor 2.784
+median factor 2.625520099817652
+two-call models ['r_ab_1', 'r_bc_1'] 6 rows, min rounded 1.0
+6 pairs, p floor 0.015625 max qualifying sign patterns 0
+7 pairs, p floor 0.0078125 max qualifying sign patterns 1
+8 pairs, p floor 0.00390625 max qualifying sign patterns 2
+250 fixed-time expected training coverage, relevant triples and full tuples 0.69431 0.01956
+970 fixed-time expected training coverage, relevant triples and full tuples 0.98993 0.07378
+1600 fixed-time expected training coverage, relevant triples and full tuples 0.99949 0.11876
+ARRANGE arm 0 Counter({'FOUND': 18, 'refused': 4}) last four Counter({'refused': 4})
+ARRANGE arm 1 Counter({'FOUND': 11, 'refused': 11}) last four Counter({'refused': 4})
+ARRANGE arm 2 Counter({'FOUND': 17, 'refused': 5}) last four Counter({'refused': 4})
+full-only over no companion ['mts', 'is-sorted', 'atoi', 'balanced', '0*1*', 'count-1s', '0after1']
+logs only 22 full, retry after no-companion failure (million), saved fraction 10458.9 7256.7 0.30617
+logs only 26 full, retry after no-companion failure (million), saved fraction 11657.7 8456.4 0.27461
+sorted (1, 2, 3) cuts 18045 original misses 0 repair misses 0
+sorted (0, 1, 2, 3) cuts 123792 original misses 81484 repair misses 0
+sorted (-1, 0, 1, 2) cuts 123792 original misses 26956 repair misses 0
+SAME_MAP winner sets including ties agree on 9261 price triples. Strict winners [(0,), (1,), (2,)]
+Normalized table [(0.0, 1.0, 0.5), (0.2, 0.5, 0.0), (1.0, 0.0, 1.0)]
+Normalized table [(0.0, 1.0, 1.0), (0.4286, 0.25, 0.0), (1.0, 0.0, 0.6667)]
