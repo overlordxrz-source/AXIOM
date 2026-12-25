@@ -166,6 +166,8 @@ The Lean rows sit inside one library, and its "fields" are data types. Outside L
 
 **Searched since (25 December, night, web pages only):** six families of published problem collections, checked by a third agent. **None documents even one kind with solvable problems from really different fields and a record of the build** ([SOURCES](SOURCES.md)). They have costumes around one template, or labels for a tool, or no trustworthy field, or one field only.
 
+**A seventh family, the same night:** links that authors state themselves in their abstracts ([LINKS1](../../preregistrations/LINKS1.md)). Closed for the part looked at: 6 of 98 passages, about 67 papers (14 to 227); two links with a solvable question bear reading. The reserved words removed three quarters unseen, so the source as a whole is undecided.
+
 **What went wrong is a finding of its own: the same tool is not the same build.** A random network and a curve fit both call a routine that finds where a function is zero, and nothing else connects them. A record of "both use X" is therefore a poor answer key, also for the published data sets that rest on such records.
 *Checks:* the formula count was repeated by me with another method, same result (6 and 4 linking forms, [output](../../../results/HRLR_MATERIAL/crosscheck/formulas_sympy.txt)). The eye check is one judge, not blind, and the same agent who counted; the code and Lean counts were checked by nobody else.
 

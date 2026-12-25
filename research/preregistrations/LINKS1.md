@@ -43,17 +43,17 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 2. **Planted passages:** four words in them hit the reserved list and were changed before the cards were built (a practice phrase outside the rule tested the program first).
 3. **The verdict is already fixed.** Both judges accept 6 of 98 passages, estimate 67 links, interval 14 to 227. The share that holds can only lower this, so the upper end stays below 450 whatever the papers say. The papers are still opened, for forecast 4 and for what the links are worth.
 4. **Not foreseen in the rule:** a paper whose text cannot be reached does not count among the checked ones.
-5. **A gap in the rule:** ~~104~~ 124 of the 560 drawn papers (corrected ~~at 23:16~~ right after, I had added up wrongly) have no abstract in the catalogue and count as "no link", though the catalogue found the phrase in them. If they hold links as often as the others, the true number is about 1.3 times the count.
+5. **A gap in the rule:** ~~104~~ 124 of the 560 drawn papers (corrected ~~at 23:16~~ right after, I had added up wrongly) have no abstract in the catalogue and count as "no link", though the catalogue found the phrase in them. If they hold links as often as the others, the true number is about 1.3 times the count. *(The reviewer counts 152 lost papers and a factor of 1.37; see the result, point 2.)*
 
-## Result (25 December, 23:25)
+## Result (25 December, 23:25; completed 23:28)
 **Verdict by the rule: CLOSED, for the part that was looked at.** The rest was not examined. [Output](../../results/LINKS1/final.txt), [independent review](../reviews/REVIEW_LINKS1.md): stands with caveats, all taken over here.
 
 **What was shown.** Among passages with one of eight fixed phrases and no reserved word, papers whose authors claim an exact sameness between two really different fields are too few: both judges accept 6 of 98 passages, which stands for about 67 papers in the catalogue (14 to 227). Four of the six papers could be read, two of those links hold; so 1 to 212 are left, limit 450.
 
 |card|sides|read|holds?|
 |---|---|---|---|
-|142|power of a voter = threshold logic in switching circuits|1977 version, parts|**yes.** The author writes the dictionary, and a theorem of circuit theory answers a question about voting: can two different weighted rules give every voter the same number of winning coalitions? No. Own recount for 3, 4 and 5 voters with small weights: no exception ([program](../../results/LINKS1/check/chow.py))|
-|201|splitting a network best = lowest energy of a spin system|official supplement, 3 pages|**yes**, exact identity; the main article was not reached|
+|142|power of a voter = threshold logic in switching circuits|1977 version, parts|**yes.** The author writes the dictionary, and a theorem of circuit theory answers a question about voting: can two different weighted rules give every voter the same number of winning coalitions? No. Own recount for 3, 4 and 5 voters with small weights: no exception; over *all* 168 yes/no rules for 4 voters the same count does find collisions (20 rules), so the check can fail ([program](../../results/LINKS1/check/chow.py), [control](../../results/LINKS1/check/chow_control.txt)). The one collision of a weighted rule is "always passed" with "anybody alone can pass it", and "always passed" is no voting rule|
+|201|splitting a network best = lowest energy of a spin system|official supplement, 3 pages|**yes**, exact identity. The result that answers the question is *not* in the pages read: it was added afterwards from two other papers' abstracts, the lowest energy per spin, about .763 ([Dembo, Montanari and Sen](https://arxiv.org/abs/1503.03923), for sparse random networks), and that the limit does not depend on how the couplings are drawn ([Carmona and Hu](https://arxiv.org/abs/math/0403359)). So the best split of a complete network with random +1/-1 weights lies about .38 N^1.5 above half the total weight. The main article was not reached|
 |126|human conflict = phase transition|full text|no: asserted; "temperature" gets no social meaning|
 |144|supply and demand = field theory|full text, but for one page|no: the lines agree because one side was built for the comparison|
 |127|grouping parts of a picture = spin system|abstract only|not shown, not refuted; not counted|
@@ -64,8 +64,12 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 2. *More papers were lost than I wrote:* 152 of 560, not 124: 121 without an abstract or phrase, 31 with another word form only. Factor 1.37, upper end 321: still closed.
 3. *The sheet is narrow.* It has one "physics" and one "engineering", which is why both judges turned down pipes = circuits, which I had planted as true. If two areas inside one field counted as well: 31 cards, 260 (149 to 457), on the edge. That is not the rule and changes nothing in the verdict.
 4. *Two judges of one model are hardly two.* Same marks on 92 of 98 cards. They passed the controls at exactly the minimum; below a hit rate of about 50% the verdict would break.
-5. *The limit of 450 is still unreviewed,* and the verdict hangs on it.
+5. *The limit of 450 is still unreviewed.* The verdict hangs on it less than the reviewer thought: it stays "closed" for any limit above 212.
 6. *A small breach, without effect:* the program filters passages, not whole papers; one paper had one passage removed and another judged (not accepted).
+
+7. *The reading of the six papers was done by one agent and reviewed by nobody,* but for my own count on card 142 and the two sources for card 201.
+
+**Can it be repeated?** The verdict, yes, from the repository alone: `python3 -B score.py ../../results/LINKS1 final` in `experiments/links` reads the [key](../../results/LINKS1/key.json) (numbers and addresses, no titles, no passages). The reviewer's programs are in `results/LINKS1/review/`; they also need the raw answers of the catalogue, which hold removed passages and are not kept.
 
 **Lesson.** An author's own sentence "formally identical" is a lead, not a record: of the four that could be read, two did not survive reading.
 
@@ -74,6 +78,6 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 |1|reserved words take more than half|.65|yes, 76%|
 |2|both judges pass|.80|yes, at the minimum|
 |3|both accept fewer than 15%|.70|yes, 6% and 7%|
-|4|at least half of the checked links hold|.60|yes, exactly half: 2 of 4 by addition 4; with the two unread ones it would be 2 of 6, a no|
+|4|at least half of the checked links hold|.60|~~yes~~ unclear: 2 of 4 by addition 4; with the two unread ones it would be 2 of 6. The wording did not say what "checked" means, so by the ledger's rule it is scored **no**|
 |5|"closed"|.35|yes|
 |6|"worth planning"|.07|no|
