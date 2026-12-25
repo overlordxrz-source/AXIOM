@@ -1,0 +1,30 @@
+examples 315 {'END 315'} | skipped [] | no method fits 0
+methods after merging 24
+  1st_exact                                                      fits  84, alone   0
+  1st_homogeneous                                                fits  24, alone   0
+  1st_linear                                                     fits  45, alone   0
+  1st_rational_riccati                                           fits  18, alone   0
+  2nd_hypergeometric                                             fits   4, alone   1
+  2nd_linear_airy                                                fits   2, alone   2
+  2nd_linear_bessel                                              fits  16, alone   0
+  2nd_nonlinear_autonomous_conserved                             fits  12, alone   5
+  Bernoulli                                                      fits  59, alone   0
+  Liouville                                                      fits  11, alone   0
+  Riccati_special_minus2                                         fits   2, alone   0
+  almost_linear                                                  fits  36, alone   0
+  factorable                                                     fits 218, alone  19
+  linear_coefficients                                            fits   1, alone   0
+  nth_algebraic                                                  fits  37, alone   0
+  nth_linear_constant_coeff_homogeneous                          fits  61, alone   8
+  nth_linear_constant_coeff_undetermined_coefficients            fits  65, alone   0
+  nth_linear_constant_coeff_variation_of_parameters              fits  72, alone   2
+  nth_linear_euler_eq_homogeneous                                fits  14, alone   0
+  nth_linear_euler_eq_nonhomogeneous_undetermined_coefficients   fits  22, alone   0
+  nth_linear_euler_eq_nonhomogeneous_variation_of_parameters     fits  34, alone   0
+  nth_order_reducible                                            fits  42, alone   1
+  separable                                                      fits  66, alone   0
+  separable_reduced                                              fits  22, alone   2
+N = 17 | sets of this size 16 | one of them: 1st_exact, 1st_homogeneous, 1st_linear, 1st_rational_riccati, 2nd_hypergeometric, 2nd_linear_airy, 2nd_linear_bessel, 2nd_nonlinear_autonomous_conserved, Liouville, nth_algebraic, nth_linear_constant_coeff_homogeneous, nth_linear_constant_coeff_undetermined_coefficients, nth_linear_euler_eq_homogeneous, nth_linear_euler_eq_nonhomogeneous_undetermined_coefficients, nth_order_reducible, separable, separable_reduced
+RULE (at least 20): FAIL
+control a, copy of 1st_exact : N = 17 (must be 17 )
+control b, new method with its own example: N = 18 (must be 18 )

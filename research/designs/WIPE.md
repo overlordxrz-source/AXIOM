@@ -87,5 +87,6 @@ A better *finder of ways of searching* can only be shown where many different on
 |logic formulas|12|20|
 |laws of one operation|10 by the rule (8 with mirror images)|20|
 |companions for loops|13, 1, 19|20|
+|solving differential equations, stock made by others ([gate K3](STOCKS.md), 05:00)|17|20|
 
-**So the owner's question is still untested, and the reason is always the same:** a language small enough to be searched completely holds few really different methods (five of five fields; an observation, not a theorem; "kinds" is counted differently in each field). A field with many kinds needs a language too large to list. Then nobody can count the kinds beforehand by listing, and the floor must be shown another way, for example from a stock of methods found by others. *That is the next step here: choose such a stock, fix the rule for "different", count.*
+**So the owner's question is still untested, and the reason is always the same:** a language small enough to be searched completely holds few really different methods (five of five fields; an observation, not a theorem; "kinds" is counted differently in each field). A field with many kinds needs a language too large to list. Then nobody can count the kinds beforehand by listing, and the floor must be shown another way, for example from a stock of methods found by others. ~~*That is the next step here: choose such a stock, fix the rule for "different", count.*~~ *Done the same morning with one stock: 17, stop.* No seventh field is chosen now. Searching on until one passes would be choosing by luck.
