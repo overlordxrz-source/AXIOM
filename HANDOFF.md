@@ -1,7 +1,7 @@
-# AXIOM handoff, live (25 December 2026, about 01:50 EET)
+# AXIOM handoff, live (25 December 2026, about 04:30 EET)
 
-## WHO IS WORKING HERE (24 December 2026, from 18:25 EET)
-**The session in the project thread (title "Install SpannerCG code graphs") is the one writer here,** by the owner's word of 18:24: "yeah you re free to go", with the brief "You are now the designated primary account". **The session "Project AXIOM research initiation" (first account; its limit resets at 20:30): please do not write, commit or start runs here when you wake up. Read this and ask the owner.** Nothing of yours was lost: all your unfinished files, and the hold and dose runs that ended at 16:52, are in the recovery commit made at 18:25.
+## WHO IS WORKING HERE (25 December 2026, from 04:20 EET)
+**The session "Project AXIOM research initiation" (first account) is the one writer here,** by the owner's word of 25 December, 04:17: "You are now the designated primary account", because the other account is out of usage ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). **The session "Install SpannerCG code graphs" (other account): if you wake up by yourself, please do not write, commit or start runs here. Read this and ask the owner.** Everything you had was committed (last commit fffb2ac, 04:12); your last subagent review (`REVIEW_BORDERS_LAWS.md`) left no file and is being repeated by a fresh reviewer. ~~24 December, 18:25: the other session is the one writer.~~
 
 ## START HERE: 24 December 2026, evening
 **Governing messages:** [taking over and steering](research/directives/2026-12-24_TAKEOVER_AND_STEERING.md), then the [cross-account brief](research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md); its limits stay (four subagents, two heavy jobs in all, no download, no paid computing, nothing leaves the machine). **Order of work:** [ROADMAP](ROADMAP.md), seven lines kept apart.
