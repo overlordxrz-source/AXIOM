@@ -43,5 +43,5 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 2. **Planted passages:** four words in them hit the reserved list and were changed before the cards were built (a practice phrase outside the rule tested the program first).
 3. **The verdict is already fixed.** Both judges accept 6 of 98 passages, estimate 67 links, interval 14 to 227. The share that holds can only lower this, so the upper end stays below 450 whatever the papers say. The papers are still opened, for forecast 4 and for what the links are worth.
 4. **Not foreseen in the rule:** a paper whose text cannot be reached does not count among the checked ones.
-5. **A gap in the rule:** 104 of the 560 drawn papers have no abstract in the catalogue and count as "no link", though the catalogue found the phrase there. That makes the count too low, by about a fifth.
+5. **A gap in the rule:** ~~104~~ 124 of the 560 drawn papers (corrected at 23:16, I had added up wrongly) have no abstract in the catalogue and count as "no link", though the catalogue found the phrase in them. If they hold links as often as the others, the true number is about 1.3 times the count.
 
