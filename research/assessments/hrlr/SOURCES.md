@@ -22,14 +22,15 @@
 ## 2. Answer (25 December, 22:31)
 **No source was found that documents even one kind meeting all four points.** Two readers searched the six families ([A to C](sources/ABC.md), [D to F](sources/DEF.md)); a third agent opened the five strongest sources again and tried to knock them down ([check](sources/CHECK.md)). One of the five, OptiBench (Wang et al.), stayed closed to programs; by the numbers in a search summary it has 16 classes, so it could overturn "not one kind" but could not serve T1 or T3.
 
-**Why they fail, always in one of three ways:**
+**Why they fail, always in one of four ways:**
 |way|examples|what is missing|
 |---|---|---|
 |many kinds with a true record of the build, but the "fields" are stories written around one template|NLCO (43 kinds, a language model writes the stories), OptMATH (about 50), CLadder (graph and question recorded, stories by people)|real fields; also no record of the field. This is rival 6: we would test costumes|
 |real fields, but the label marks a tool or topic|TheoremQA (354 theorems, each filed once), MIPLIB-NL|same build. In MIPLIB-NL's largest class, "assignment", a resting state of a gene network stands beside choosing depots|
+|very many kinds by a recorded equation or solution program, but no trustworthy field|MathQA (37,259 problems, each with a program; the checker gives .45 that 120 kinds pass by the letter, .05 in earnest), Math23K (2,187 equation templates), Dolphin18K (5,871)|the field: MathQA's categories come from word counts and agree with people in 74.5% of 100 cases, the others name none. A program is nearer to a method than to a build; many near-copies; geometry is inside|
 |built alike on purpose, but inside one field, or not to be solved|physics problem banks (26 banks, 10 to 48 problems each), sorting studies with 5 causal forms in 5 fields|a second field, or an answer to check|
 
-**So nobody seems to have made what HRLR needs:** problems with answers, from fields that are really different, linked by how they are built. That is a gap worth naming, and it is only "not found": one evening, web pages only, some pages closed.
+**So nobody seems to have made what HRLR needs:** problems with answers, from fields that are really different, linked by how they are built. That is a gap worth naming, and it is only "not found": one evening, web pages only, some pages closed. *The readers screened for 8 problems per kind first, so sources with very many kinds and few problems each were not searched for on purpose (see section 3).*
 
 **Forecasts scored:** 120 kinds (.06): no. 20 kinds (.30): no. Best source by number is dressed-up templates (.65): yes.
 
@@ -42,10 +43,10 @@
 |2|320 to 360|180|220 to 240|
 |1|600 to 800|320 to 340|450|
 
-**One problem with one far relative is already usable.** What T1 needs at least is about 450 *different* linked pairs, or about 250 kinds with two problems each. For the search that means: a source must be judged by how many different builds it links, not by how many problems stand under each. T3 has not been recomputed for this.
-*It does not rescue a source of section 2:* those with one to five problems per kind (Logical Isomer Sets, IsoSci) are written by language models, and the test for statistics has one field.
+~~One problem with one far relative is already usable. What T1 needs at least is about 450 different linked pairs.~~ *Wrong as first written (commit 2d6955c, its title included):* T1 compares with a **near relative**, too, and with one problem per kind there is no brother problem to serve as one. So each kind needs a **set**: a problem with a checkable answer, a worked far relative, a worked near relative, and a dictionary by somebody who has not seen the solution. **About 450 such sets** stop a useless relative and show a lead of 7 points; a lead of 5 needs 600 to 800. The table also uses T1's older, easier pass rule. T3 has not been recomputed.
+A source should therefore be judged first by how many different builds it links. *Whether this rescues a source of section 2 is not settled:* the sets with one to five problems per kind (Logical Isomer Sets, IsoSci) are written by language models, the statistics test has one field, and the equation collections name no field; but nobody searched with this looser shape in mind.
 
 ## 4. What follows
-1. **OEIS stays the best lead.** Its links are written by many outside people, one or two per entry, which fits the last rows of the table. It is paused, not decided.
+1. **OEIS stays the open lead.** Its links are written by many outside people. It is paused, without a verdict, and section 3 may not be used to read its result more kindly ([OEIS1](../../preregistrations/OEIS1.md), deviation 8).
 2. **CLadder** (6.5 MB, MIT licence) could serve as a small trial of the *instruments* with costumes. Not proposed now: it cannot answer the question, and an easier substitute is what the owner has warned against.
-3. **If OEIS fails too:** people who know two fields write down pairs. About 450 pairs, each with a checkable answer and a note of what plays the part of what. That is real work for others, not a download.
+3. **If OEIS fails too:** first a second search, for many kinds with few problems each; then people who know two fields and write down sets as described in section 3, about 450 of them. That is real work for others, not a download.
