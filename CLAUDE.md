@@ -2,8 +2,9 @@
 The project is far larger than any memory (about 660 notes). A summary of an earlier conversation is not the project: before you explain or start something, look it up. State and next steps: `HANDOFF.md`, section NOW. Search: `python3 scripts/recall.py WORDS`.
 
 ## The questions, in the owner's meaning
-- **Vagalinski Conjecture (VC):** do problems from unrelated fields share hidden structure that decides the best way to think about them?
-- **HRLR:** a second hidden space, for topics and structures instead of words, on top of or below a model's own, in which things from different fields are linked by how they are built, so that answers can be found from a soup of many areas. Language models are only an example. "Discoveries get cheaper" is a possible consequence, **not** HRLR.
+Read [AXIOM-FOUNDER-INTENT.md](AXIOM-FOUNDER-INTENT.md) first (Astra's synthesis, kept unchanged). Only the owner changes what these words mean; a result changes how far we trust them.
+- **Vagalinski Conjecture (VC), two halves:** (1) *any* problem or question has some number N of best ways to an answer, the most efficient there are; (2) which ways are best is decided by hidden structure that problems from unrelated fields share. To the owner, HRLR and F010 are the same idea showing up in different systems. For testing they stay apart: each can fail alone.
+- **HRLR:** a second hidden space, for topics and structures instead of words, on top of or below a model's own, in which things from different fields are linked by how they are built, so that a problem can be seen in the form in which it is easiest and an answer found from a soup of many areas. It finds such links itself, tries them and rejects false ones. Language models are only an example. "Discoveries get cheaper" is a possible consequence, **not** HRLR.
 - **H2:** can a system learn which connections are useful, and improve the way it judges that?
 
 When the owner names a topic, read the owner's own words in `research/directives/` before explaining it. Say which question a test answers; never report an easier substitute as settling the original. If the owner corrects you, file the words verbatim there and correct every place that says otherwise.
