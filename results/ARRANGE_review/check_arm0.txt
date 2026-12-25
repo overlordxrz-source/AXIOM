@@ -1,0 +1,25 @@
+loop        listed items, uneven   listed, many cuts      wide items, both       small wide, all pairs empty pieces allowed (listed items)
+sum         600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+min         600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+max         600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+length      600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+average     600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+hamming     600 of 600             600 of 600             1200 of 1200           8100 of 8100         600 of 600
+2nd-min     600 of 600             600 of 600             1200 of 1200           24025 of 24025       463 of 600
+      fails empty : [] | [-2] | [] -> ['s: -2 not None']
+mps         600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+mts         600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+poly        600 of 600             600 of 600             1200 of 1200           1521 of 1521         600 of 600
+is-sorted   600 of 600             600 of 600             1199 of 1200           21816 of 24025       289 of 600
+      fails wide : [-22] | [-41] | [-5, 20] | [0] -> ['o: 1 not 0']
+      fails pairs : [0] | [1, 0] -> ['o: 1 not 0']
+      fails empty : [] | [1] | [] -> ['l: None not 1', 'o: 0 not 1']
+atoi        600 of 600             600 of 600             1200 of 1200           1521 of 1521         600 of 600
+dropwhile   600 of 600             600 of 600             1200 of 1200           24025 of 24025       600 of 600
+balanced    600 of 600             600 of 600             1200 of 1200           196 of 196           600 of 600
+0*1*        600 of 600             600 of 600             1200 of 1200           196 of 196           600 of 600
+count-1s    600 of 600             600 of 600             1200 of 1200           196 of 196           271 of 600
+      fails empty : [] | [1] | [] -> ['p: 0 not 1', 'c: None not 1']
+line-sight  600 of 600             600 of 600             1200 of 1200           24025 of 24025       429 of 600
+      fails empty : [] | [1] | [] -> ['v: 0 not 1']
+0after1     600 of 600             600 of 600             1200 of 1200           196 of 196           600 of 600

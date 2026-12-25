@@ -1,0 +1,36 @@
+PROOFS BY HAND for REVIEW_ARRANGE1. L and R are non-empty pieces, c1 is the found companion. Not machine-checked; every rule was also tested by check_rules.py.
+
+A. Joining rules (arm 0)
+sum, length, average, hamming: totals of two pieces add.   min, max: clear.
+2nd-min   the second smallest of the whole is the smallest of: the larger of the two minima, s_L, s_R.
+mps       the best prefix (0 allowed) lies in L, or is all of L plus a prefix of R: max(p_L, s_L+p_R).
+mts       mirror of mps: max(t_R, t_L + sum_R), c1 = sum.
+poly      p = sum a_i 3^i, w = 3^length: p_L + w_L p_R.
+atoi      c1 = 10^length: v_L c1_R + v_R.
+dropwhile d = 1 if all items are 0; then p_L = length of L and p = p_L + p_R, else p = p_L. So p = p_L + d_L p_R.
+balanced  c1 = lowest depth, start 0 counted, so c1 <= 0. Lowest of the whole = min(c1_L, c_L + c1_R) <= 0; ok exactly if it equals 0.
+0*1*      c1 = 1 + number of zeros. b_L = 0: L is all zeros, o_L = 1, rule gives eq(o_R,1) = o_R, right.
+          b_L = 1: max(c1_R, o_R) = c1_R >= 1, so the rule gives 1 only if o_L = 1 and R has no zero, right.
+count-1s  c1 = -(first item). Blocks add, minus 1 if L ends and R begins with a one: c_L + c_R + p_L c1_R.
+line-sight the last item is the largest of the whole exactly if it is the largest of R and max_R >= max_L.
+0after1   c1 = 0 if the piece has a zero, else -1. c1_R = 0: rule = max(s_L, r_R, r_L), right.
+          c1_R = -1: R has no zero, r_R = 0, the rule gives max(s_L - 1, r_L) = r_L, right.
+is-sorted REFUTED if 0 is an allowed item: L = [0], R = [1,0]: last_L ok_L ok_R = 0 = min(0, 0), so "sorted".
+          Without 0: if ok_L = ok_R = 1 the test is last_L <= min_R, right; else the left side is 0 and the right side is not, so 0, right.
+
+B. Different lists of n items have different effects (as polynomials in the start value v; over whole numbers, or modulo p = 10007)
+Let P, Q be the effects of two lists of the same length, A, B the effects before the last items x, y.
+cube       A^3 + x = B^3 + y. A^3 - B^3 = (A-B)(A-wB)(A-w^2 B) is a constant. If not 0, all factors are constants, so B is, impossible. So x = y, A = wB with w^3 = 1; leading coefficients are 1, so A = B. Go on downwards.
+sumsquared (A+x)^2 = (B+y)^2, leading coefficients 1, so A + x = B + y and A - B is a constant. For n >= 2, A = (A'+a)^2, B = (B'+b)^2:
+           (A'+a-B'-b)(A'+a+B'+b) is a constant and the second factor is not, so the first is 0. So A = B, x = y. Go on downwards.
+quad       x A^2 = y B^2, so A = cB with c^2 = y/x. For n >= 2, A = aA'^2 + 1, B = bB'^2 + 1: aA'^2 - cbB'^2 = c - 1.
+           If c is not 1, the left side splits (over an extension) into two factors that must both be constants, so A' is constant, impossible. So c = 1, x = y, A = B.
+           (n = 1: x v^2 = y v^2 gives x = y.)
+Polynomials of degree below p that differ, differ as functions: 3^n < 10007 for n <= 8 (cube), 2^n < 10007 for n <= 13 (the other two).
+
+C. cube modulo p = 10007, all lengths
+3 does not divide p-1, so v -> v^3 + x is a rearrangement of the p values; step 1 after the undoing of step 0 is v -> v+1. The group G made by the steps is transitive of prime degree.
+Burnside (cited): G is doubly transitive, or lies in the maps v -> av+b (it contains v -> v+1). v^3 is not of that form, so G is doubly transitive.
+List of doubly transitive groups of prime degree (cited, rests on the classification of finite simple groups): even rearrangements, all rearrangements, projective groups with p = (q^d-1)/(q-1), and degrees 11 and 23.
+10007 is not of that form (cost.txt), so G has at least 10007!/2 members. In a finite group every member is a product of steps, so each is the effect of some list.
+k numbers modulo p tell at most p^k apart, so k >= 8921.

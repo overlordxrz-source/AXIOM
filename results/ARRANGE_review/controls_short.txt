@@ -1,0 +1,20 @@
+cube: starts 1 1000 1737 4779 6398 8681
+  all lists of length n, different effects seen from these starts: n=4 81/81 n=5 243/243 n=6 729/729 n=7 2187/2187 n=8 6561/6561 n=9 19683/19683 n=10 59049/59049 n=11 177147/177147 n=12 531441/531441
+  4000000 random lists of 40 items: 4000000 different effects seen
+  share of random lists after which every one of the 10007 starts ends in the same place: n=8 0.00 (mean image 10007) n=16 0.00 (mean image 10007) n=32 0.00 (mean image 10007) n=64 0.00 (mean image 10007) n=256 0.00 (mean image 10007) n=1024 0.00 (mean image 10007)
+real 6.94
+sumsquared: starts 1 1139 1296 5330 8470 9259
+  all lists of length n, different effects seen from these starts: n=4 81/81 n=5 243/243 n=6 729/729 n=7 2187/2187 n=8 6561/6561 n=9 19683/19683 n=10 59049/59049 n=11 177147/177147 n=12 531441/531441
+  4000000 random lists of 40 items: 4000000 different effects seen
+  share of random lists after which every one of the 10007 starts ends in the same place: n=8 0.00 (mean image 2059) n=16 0.00 (mean image 1259) n=32 0.00 (mean image 718) n=64 0.00 (mean image 408) n=256 0.00 (mean image 112) n=1024 0.00 (mean image 28)
+real 1.33
+quad: starts 1 785 3303 4702 6614 7932
+  all lists of length n, different effects seen from these starts: n=4 81/81 n=5 243/243 n=6 729/729 n=7 2187/2187 n=8 6561/6561 n=9 19683/19683 n=10 59049/59049 n=11 177147/177147 n=12 531441/531441
+  4000000 random lists of 40 items: 4000000 different effects seen
+  share of random lists after which every one of the 10007 starts ends in the same place: n=8 0.00 (mean image 1612) n=16 0.00 (mean image 945) n=32 0.00 (mean image 519) n=64 0.00 (mean image 276) n=256 0.00 (mean image 73) n=1024 0.00 (mean image 19)
+real 1.47
+maxmod: starts 1 5979 6860 7930 8776 8776
+  all lists of length n, different effects seen from these starts: n=4 46/81 n=5 97/243 n=6 191/729 n=7 363/2187 n=8 664/6561 n=9 1150/19683 n=10 1937/59049 n=11 3170/177147 n=12 5146/531441
+  1000000 random lists of 40 items: 1134 different effects seen
+  share of random lists after which every one of the 10007 starts ends in the same place: n=8 0.42 (mean image 49) n=16 0.90 (mean image 1) n=32 1.00 (mean image 1) n=64 1.00 (mean image 1) n=256 1.00 (mean image 1) n=1024 1.00 (mean image 1)
+real 0.36

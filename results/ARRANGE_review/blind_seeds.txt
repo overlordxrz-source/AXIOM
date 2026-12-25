@@ -1,0 +1,40 @@
+== blind arm, seed 2
+mts              refused   enough sets 0, tried 0   no set of values is enough 
+is-sorted        refused   enough sets 4, tried 8   enough: 1 companion(s), but no rule of 4 words for o 
+atoi             refused   enough sets 14, tried 26   enough: 1 companion(s), but no rule of 4 words for v 
+balanced         refused   enough sets 4, tried 8   enough: 1 companion(s), but no rule of 4 words for o 
+0*1*             FOUND   enough sets 9, tried 10   companions 1 [c1=none; min(add(x,-1),v)]   rule b=max(b_L,b_R) o=eq(add(mul(b_L,c1_R),o_L),max(b_L,o_R)) c1=min(c1_L,c1_R) 
+count-1s         refused   enough sets 2, tried 4   enough: 1 companion(s), but no rule of 4 words for c 
+0after1          FOUND   enough sets 9, tried 1   companions 1 [c1=none; max(mul(x,-1),v)]   rule s=max(s_L,s_R) r=max(add(max(s_L,r_R),c1_R),r_L) c1=max(c1_L,c1_R) 
+== blind arm, seed 3
+mts              FOUND   enough sets 2, tried 1   companions 1 [c1=none; add(els(v,-1),x)]   rule t=max(add(add(t_L,c1_R),1),t_R) c1=add(add(c1_L,c1_R),1) 
+is-sorted        FOUND   enough sets 4, tried 6   companions 1 [c1=none; els(v,x)]   rule l=l_R o=eq(mul(mul(l_L,o_L),o_R),min(l_L,c1_R)) c1=c1_L 
+atoi             FOUND   enough sets 17, tried 3   companions 1 [c1=1; mul(v,10)]   rule v=add(mul(v_L,c1_R),v_R) c1=mul(c1_L,c1_R) 
+balanced         FOUND   enough sets 2, tried 3   companions 1 [c1=0; max(add(v,x),0)]   rule c=add(c_L,c_R) o=eq(max(add(c_R,c1_L),c1_R),add(c_L,c_R)) c1=max(add(c_R,c1_L),c1_R) 
+0*1*             FOUND   enough sets 8, tried 9   companions 1 [c1=none; min(add(x,x),v)]   rule b=max(b_L,b_R) o=max(min(eq(b_L,c1_L),o_R),min(o_L,c1_R)) c1=min(c1_L,c1_R) 
+count-1s         refused   enough sets 0, tried 0   no set of values is enough 
+0after1          FOUND   enough sets 8, tried 1   companions 1 [c1=none; max(mul(x,-1),v)]   rule s=max(s_L,s_R) r=max(add(max(s_L,r_R),c1_R),r_L) c1=max(c1_L,c1_R) 
+== blind arm, seed 4
+mts              FOUND   enough sets 5, tried 2   companions 1 [c1=1; add(min(v,t),x)]   rule t=max(add(t_L,c1_R),t_R) c1=add(c1_L,c1_R) 
+is-sorted        FOUND   enough sets 3, tried 4   companions 1 [c1=none; els(v,x)]   rule l=l_R o=eq(mul(mul(l_L,o_L),o_R),min(l_L,c1_R)) c1=c1_L 
+atoi             refused   enough sets 14, tried 26   enough: 1 companion(s), but no rule of 4 words for v 
+balanced         FOUND   enough sets 3, tried 4   companions 1 [c1=1; min(add(x,c),v)]   rule c=add(c_L,c_R) o=eq(min(add(c_L,c1_R),0),eq(o_L,0)) c1=min(add(c_L,c1_R),c1_L) 
+0*1*             FOUND   enough sets 6, tried 7   companions 1 [c1=0; max(eq(v,x),v)]   rule b=max(b_L,b_R) o=eq(max(add(b_L,c1_R),b_R),min(o_L,o_R)) c1=max(c1_L,c1_R) 
+count-1s         refused   enough sets 1, tried 2   enough: 1 companion(s), but no rule of 4 words for c 
+0after1          FOUND   enough sets 6, tried 2   companions 1 [c1=none; max(mul(x,-1),v)]   rule s=max(s_L,s_R) r=max(add(max(s_L,r_R),c1_R),r_L) c1=max(c1_L,c1_R) 
+== blind arm, seed 5
+mts              FOUND   enough sets 3, tried 2   companions 1 [c1=1; add(min(v,t),x)]   rule t=max(add(t_L,c1_R),t_R) c1=add(c1_L,c1_R) 
+is-sorted        refused   enough sets 2, tried 4   enough: 1 companion(s), but no rule of 4 words for o 
+atoi             FOUND   enough sets 12, tried 8   companions 1 [c1=none; mul(min(v,-1),10)]   rule v=add(mul(mul(v_L,c1_R),-1),v_R) c1=mul(mul(c1_L,c1_R),-1) 
+balanced         FOUND   enough sets 3, tried 2   companions 1 [c1=0; min(add(x,c),v)]   rule c=add(c_L,c_R) o=eq(min(add(c_L,c1_R),c1_L),0) c1=min(add(c_L,c1_R),c1_L) 
+0*1*             FOUND   enough sets 8, tried 7   companions 1 [c1=1; add(eq(x,0),v)]   rule b=max(b_L,b_R) o=eq(max(mul(b_L,c1_R),o_R),o_L) c1=add(add(c1_L,c1_R),-1) 
+count-1s         FOUND   enough sets 3, tried 4   companions 1 [c1=none; els(v,x)]   rule p=p_R c=add(mul(min(p_L,c1_R),-1),add(c_L,c_R)) c1=c1_L 
+0after1          FOUND   enough sets 9, tried 1   companions 1 [c1=none; max(eq(x,0),v)]   rule s=max(s_L,s_R) r=max(min(add(s_L,r_R),c1_R),r_L) c1=max(c1_L,c1_R) 
+== blind arm, seed 6
+mts              refused   enough sets 3, tried 6   enough: 1 companion(s), but no rule of 4 words for t 
+is-sorted        refused   enough sets 3, tried 6   enough: 1 companion(s), but no rule of 4 words for o 
+atoi             refused   enough sets 16, tried 28   enough: 1 companion(s), but no rule of 4 words for v 
+balanced         FOUND   enough sets 5, tried 1   companions 1 [c1=0; min(add(x,c),v)]   rule c=add(c_L,c_R) o=eq(min(add(c_L,c1_R),c1_L),0) c1=min(add(c_L,c1_R),c1_L) 
+0*1*             FOUND   enough sets 3, tried 4   companions 1 [c1=none; min(add(x,-1),v)]   rule b=max(b_L,b_R) o=eq(add(mul(b_L,c1_R),o_L),max(b_L,o_R)) c1=min(c1_L,c1_R) 
+count-1s         FOUND   enough sets 2, tried 1   companions 1 [c1=none; els(v,mul(x,-1))]   rule p=p_R c=add(add(mul(p_L,c1_R),c_L),c_R) c1=c1_L 
+0after1          FOUND   enough sets 9, tried 1   companions 1 [c1=none; max(eq(x,0),v)]   rule s=max(s_L,s_R) r=max(min(add(s_L,r_R),c1_R),r_L) c1=max(c1_L,c1_R) 

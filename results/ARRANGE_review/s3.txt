@@ -1,0 +1,3 @@
+0*1* | 0 | 0;1 | b=0:max(b,x);o=1:mul(o,eq(max(b,x),x))
+count-1s | 0 | 0;1 | p=0:x;c=0:add(c,mul(x,eq(p,0)))
+0after1 | 0 | 0;1 | s=0:max(s,x);r=0:max(r,mul(s,eq(x,0)))

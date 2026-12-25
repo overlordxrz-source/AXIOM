@@ -1,0 +1,26 @@
+A. transcription of the loops not found, against plain definitions, all lists up to 7 items
+   mss wrong 0 of 3279
+   mts-p wrong 0 of 3279
+   mps-p wrong 0 of 3279
+   max-block-1 wrong 0 of 254
+B. the program's 40 long lists: how many have an answer other than the most common one; how many a lazy rule gets right (take the right piece whole)
+   sum         answer s: most common 500 on 5 of 40; right half alone gives the answer on 0 of 40
+   min         answer m: most common -2 on 40 of 40; right half alone gives the answer on 34 of 40
+   max         answer m: most common 3 on 40 of 40; right half alone gives the answer on 36 of 40
+   length      answer n: most common 1000 on 20 of 40; right half alone gives the answer on 0 of 40
+   average     answer s: most common 500 on 5 of 40; right half alone gives the answer on 0 of 40
+   hamming     answer d: most common 0 on 10 of 40; right half alone gives the answer on 10 of 40
+   2nd-min     answer s: most common -2 on 40 of 40; right half alone gives the answer on 34 of 40
+   mps         answer p: most common 0 on 10 of 40; right half alone gives the answer on 10 of 40
+   mts         answer t: most common 0 on 10 of 40; right half alone gives the answer on 16 of 40
+   poly        answer p: most common 3973 on 3 of 40; right half alone gives the answer on 0 of 40
+   is-sorted   answer o: most common 0 on 34 of 40; right half alone gives the answer on 36 of 40
+   atoi        answer v: most common 3518 on 3 of 40; right half alone gives the answer on 6 of 40
+   dropwhile   answer p: most common 0 on 20 of 40; right half alone gives the answer on 15 of 40
+   balanced    answer o: most common 0 on 24 of 40; right half alone gives the answer on 30 of 40
+   0*1*        answer o: most common 0 on 34 of 40; right half alone gives the answer on 36 of 40
+   count-1s    answer c: most common 1 on 10 of 40; right half alone gives the answer on 6 of 40
+   line-sight  answer v: most common 0 on 20 of 40; right half alone gives the answer on 36 of 40
+   0after1     answer r: most common 1 on 34 of 40; right half alone gives the answer on 36 of 40
+C. is-sorted, items 0,1,2: all pairs of non-empty pieces up to 4 items
+   wrong 11264 of 14400

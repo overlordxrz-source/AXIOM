@@ -1,0 +1,13 @@
+1. solutions by hand for two missed loops, inside the supplied words (2 companions, rules of at most 3 words); all pairs of non-empty pieces up to 6 items, then uneven long cuts
+   mss wrong 0 of 14400 | long 0 of 300
+   max-block-1 wrong 0 of 15876 | long 0 of 300
+2. plain table rival: effects numbered, one table "effect after effect"; 20 lists of 4096 items joined in pairs
+   min        effects 3, table 9 entries, right 20 of 20, one look-up per join against 1 words
+   max        effects 3, table 9 entries, right 20 of 20, one look-up per join against 1 words
+   2nd-min    effects 9, table 81 entries, right 20 of 20, one look-up per join against 4 words
+   is-sorted  effects 9, table 81 entries, right 20 of 20, one look-up per join against 5 words
+   0*1*       effects 4, table 16 entries, right 20 of 20, one look-up per join against 6 words
+   line-sight effects 5, table 25 entries, right 20 of 20, one look-up per join against 4 words
+   0after1    effects 4, table 16 entries, right 20 of 20, one look-up per join against 5 words
+3. is the answer alone of both pieces enough? (all lists up to 6 items)
+   answer alone is not enough for 13 of 18: ['average', '2nd-min', 'mps', 'mts', 'poly', 'is-sorted', 'atoi', 'dropwhile', 'balanced', '0*1*', 'count-1s', 'line-sight', '0after1']

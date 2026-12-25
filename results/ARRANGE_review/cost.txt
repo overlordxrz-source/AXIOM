@@ -1,0 +1,31 @@
+18 patterns; the choice uses only the number of pieces, never the loop
+ n=8: joins in all [7], never finishing 3; fewest in a row 3 by ['groups of 2'], next best 4
+ n=64: joins in all [63], never finishing 3; fewest in a row 6 by ['groups of 2'], next best 8
+ n=1000: joins in all [999], never finishing 3; fewest in a row 10 by ['groups of 2'], next best 13
+ n=4096: joins in all [4095], never finishing 3; fewest in a row 12 by ['groups of 2'], next best 15
+loop        words loop/companion/rule | pieces of 1: work ratio, pay-back waiting only, pay-back net of extra work | pieces of 64: same
+sum         1/0/1 | 2.00, 40337, never (short by 12 words a list) | 1.02, 40909, 41559
+min         1/0/1 | 2.00, 40460, never (short by 12 words a list) | 1.02, 41033, 41685
+max         1/0/1 | 2.00, 40460, never (short by 12 words a list) | 1.02, 41033, 41685
+length      1/0/1 | 2.00, 40240, never (short by 12 words a list) | 1.02, 40809, 41458
+average     2/0/2 | 2.00, 30222, never (short by 24 words a list) | 1.02, 30650, 31138
+hamming     3/0/1 | 1.33, 99062, 148667 | 1.01, 100562, 101089
+2nd-min     5/0/4 | 1.80, 12224, 61700 | 1.01, 12400, 12557
+mps         3/0/3 | 2.00, 20140, never (short by 36 words a list) | 1.02, 20425, 20750
+mts         2/1/3 | 3.00, 20336, never (short by 8228 words a list) | 1.52, 20771, 44847
+poly        3/0/3 | 2.00, 28598, never (short by 36 words a list) | 1.02, 29003, 29464
+is-sorted   3/1/5 | 3.00, 26088, never (short by 12347 words a list) | 1.36, 26570, 42010
+atoi        2/1/3 | 3.00, 32442, never (short by 8228 words a list) | 1.52, 33137, 71544
+dropwhile   5/0/3 | 1.60, 5719, 14336 | 1.01, 5803, 5858
+balanced    6/2/6 | 2.33, 5413, never (short by 8266 words a list) | 1.35, 5518, 8578
+0*1*        4/2/6 | 3.00, 11363, never (short by 16456 words a list) | 1.52, 11607, 25060
+count-1s    3/2/3 | 2.67, 10459, never (short by 8230 words a list) | 1.68, 10719, 35892
+line-sight  3/0/4 | 2.33, 20086, never (short by 4143 words a list) | 1.02, 20361, 20795
+0after1     4/2/5 | 2.75, 7415, never (short by 12349 words a list) | 1.52, 7576, 16213
+pieces of 1: ratio min 1.33 median 2.00 max 3.00; loops that pay back net of work 3 of 18, after 14336 to 148667 lists
+pieces of 64: ratio min 1.01 median 1.02 max 1.68; loops that pay back net of work 18 of 18, after 5858 to 101089 lists
+arm 1 bill, 11 loops without companion: 0.6M to 3.0M, waiting only paid back after 89 to 208 lists
+bill: 18 finds 4.65G, 4 misses 5.81G
+10007 prime: True | gcd(3,10006) = 1 | written as (q^d-1)/(q-1), q a prime power: []
+numbers mod 10007 needed for cube: 8921
+no repeat among 4000000 lists: at least 2.67e+12 effects (95%: exp(-N^2/2K) <= .05); three values of 10008 kinds hold 1.002e+12

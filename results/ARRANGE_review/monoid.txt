@@ -1,0 +1,26 @@
+sum         states reached None, different effects of all non-empty pieces None | wider items -: , 
+min         states reached 4, different effects of all non-empty pieces 3 | wider items [-2, -1, 0, 1, 2, 3]: 7, 6
+max         states reached 4, different effects of all non-empty pieces 3 | wider items [-2, -1, 0, 1, 2, 3]: 7, 6
+length      states reached None, different effects of all non-empty pieces None | wider items -: , 
+average     states reached None, different effects of all non-empty pieces None | wider items -: , 
+hamming     states reached None, different effects of all non-empty pieces None | wider items -: , 
+2nd-min     states reached 10, different effects of all non-empty pieces 9 | wider items [-2, -1, 0, 1, 2, 3]: 28, 27
+mps         states reached None, different effects of all non-empty pieces None | wider items -: , 
+mts         states reached None, different effects of all non-empty pieces None | wider items -: , 
+mss         states reached None, different effects of all non-empty pieces None | wider items -: , 
+mts-p       states reached None, different effects of all non-empty pieces None | wider items -: , 
+mps-p       states reached None, different effects of all non-empty pieces None | wider items -: , 
+poly        states reached None, different effects of all non-empty pieces None | wider items -: , 
+is-sorted   states reached 7, different effects of all non-empty pieces 9 | wider items [1, 2, 3, 4, 5]: 11, 20
+atoi        states reached None, different effects of all non-empty pieces None | wider items -: , 
+dropwhile   states reached None, different effects of all non-empty pieces None | wider items -: , 
+balanced    states reached None, different effects of all non-empty pieces None | wider items -: , 
+0*1*        states reached 3, different effects of all non-empty pieces 4 | wider items -: , 
+count-1s    states reached None, different effects of all non-empty pieces None | wider items -: , 
+line-sight  states reached 6, different effects of all non-empty pieces 5 | wider items [1, 2, 3, 4, 5]: 10, 9
+0after1     states reached 3, different effects of all non-empty pieces 4 | wider items -: , 
+max-block-1 states reached None, different effects of all non-empty pieces None | wider items -: , 
+mss with the single companion that passed (first item + sum): search for two cuts with the same values and a different whole
+   halves up to 3 : None
+   halves up to 4 : None
+   halves up to 5 : ((1,), (-2, 1), (1, -2, -2, -2, 1), (1, 1), (1, 2))
