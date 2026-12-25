@@ -37,3 +37,11 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 |4|at least half of the checked links hold|.60|
 |5|verdict "closed"|.35|
 |6|verdict "worth planning"|.07|
+
+## Added on 25 December, 23:14, after the judges, before any paper was opened
+1. **Judges:** both count (5 of 6 planted true, 0 of 8 planted false, each). Both turned down the same planted true passage, water pipes and electric circuits, because they took both for engineering. By the sheet's own words that is defensible: my plant was poor, not the judges.
+2. **Planted passages:** four words in them hit the reserved list and were changed before the cards were built (a practice phrase outside the rule tested the program first).
+3. **The verdict is already fixed.** Both judges accept 6 of 98 passages, estimate 67 links, interval 14 to 227. The share that holds can only lower this, so the upper end stays below 450 whatever the papers say. The papers are still opened, for forecast 4 and for what the links are worth.
+4. **Not foreseen in the rule:** a paper whose text cannot be reached does not count among the checked ones.
+5. **A gap in the rule:** 104 of the 560 drawn papers have no abstract in the catalogue and count as "no link", though the catalogue found the phrase there. That makes the count too low, by about a fifth.
+
