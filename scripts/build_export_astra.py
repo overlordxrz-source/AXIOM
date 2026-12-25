@@ -3,7 +3,7 @@ Built from a WHITELIST. Never in it: directives (private conversations), sealed 
 import os,re,sys,glob,shutil,hashlib,subprocess,datetime
 NAME='AXIOM_FOR_ASTRA_2026-12-25'; OUT='exports/'+NAME
 one='''HANDOFF.md ROADMAP.md IDEAS-LEDGER.md spannercg.json
-results/DING2/READING.md results/DING2/METHOD.md results/DING2/BLOCKS.md results/DING2/PICK.md results/DING2/WAIT.md results/DING2/method1_read.txt results/DING2/block1_read.txt results/DING2/origin1_read.txt results/DING2/cross1_read.txt
+results/DING2/READING.md results/DING2/METHOD.md results/DING2/BLOCKS.md results/DING2/PICK.md results/DING2/ROUTE.md results/DING2/WAIT.md results/DING2/method1_read.txt results/DING2/block1_read.txt results/DING2/origin1_read.txt results/DING2/cross1_read.txt
 results/STRAT/READING.md results/STRAT/STATE.md results/STRAT/run1_read.txt results/BORDERS/shape.txt
 research/foundations/H3/CARRIED_OVER.md research/assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md research/assessments/2026-12-24_DEPTH_QUESTIONS.md research/assessments/2026-12-24_STEERING_QUESTIONS.md research/assessments/2026-12-24_SMALLEST_SUFFICIENT_STRUCTURE.md
 experiments/wipe_device.py experiments/wipe_flat.py experiments/laws_ways.py experiments/borders.py experiments/borders_exact.py experiments/stock_ode.py'''.split()
