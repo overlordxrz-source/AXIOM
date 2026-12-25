@@ -2,7 +2,7 @@
 *Kept short on purpose. Before and after any run that may happen only once, change and commit NOW first.*
 * `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md).*
 
-## NOW (25 December 2026, 17:50 EET)
+## NOW (25 December 2026, 20:56 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account), by the owner's word of 25 December ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Any other session: do not write, commit or start programs.
 **The owner's open requests, newest first:**
 0. **Yes to both questions, passed on as Astra's draft** ([message](research/directives/2026-12-25_YES_TO_OEIS_AND_CLOSING.md), 17:13): loop field closed for the wipe test; look into OEIS, read-only, a few megabytes, about 200 entries, reserved fields respected; four levels kept apart (same numbers, same build, method carries over, best method carries over); when does a cheapest route exist; VC as two separate propositions; prepare for independent review. **No training.** Astra's [review of v3](research/external/astra_2026-12-25_v3/AXIOM-v3-outside-review.md) of the five HRLR tests.
@@ -11,12 +11,12 @@
 |work|state|next step|
 |---|---|---|
 |**Loop count, PAIRS1**|**final:** [recounted by a fresh agent](research/reviews/REVIEW_PAIRS1.md). A 54, C .10%, D 29.0%, N1 138 met; **N2 52 of 100, not met: outcome 2, no pass, no learner.** Never run the count again. [Where the 19 blocks come from](results/PAIRS1/blocks/READING.md): largely the simplest formulas of our language; whether that is the language or nature is open|**closed for good for the wipe test** (17:13). Table kept as a [test bench for instruments](results/PAIRS1/BENCHMARK.md)|
-|**HRLR**|[assessment](research/assessments/hrlr/ASSESSMENT.md), third version of the five tests, after Astra's review of v3 ([check](research/reviews/CHECK_ASTRA_25DEC_V3.md), [answer](research/assessments/2026-12-25_ASTRA_REVIEW_V3_ANSWER.md)); [own record](research/assessments/hrlr/OWN_RECORD.md), [literature](research/assessments/hrlr/LITERATURE.md), [material](research/assessments/hrlr/MATERIAL.md)|a fresh agent has to check this third version; the result of OEIS1 goes into section 8. No training|
-|**OEIS1**|[rule frozen](research/preregistrations/OEIS1.md) 17:48, 565 long entries fetched (4.4 MB), 75 cards; four fresh agents judge them (closed folders outside the repository, `results/OEIS_LOOK/` gets the answers)|exchange, program check, sorters, `experiments/oeis/score.py` (steps in its first lines), then READING.md and a fresh review. Raw entries stay out of the repository: they hold reserved lines|
+|**HRLR**|[assessment](research/assessments/hrlr/ASSESSMENT.md), third version of the five tests, after Astra's review of v3 ([check](research/reviews/CHECK_ASTRA_25DEC_V3.md), [answer](research/assessments/2026-12-25_ASTRA_REVIEW_V3_ANSWER.md)); [own record](research/assessments/hrlr/OWN_RECORD.md), [literature](research/assessments/hrlr/LITERATURE.md), [material](research/assessments/hrlr/MATERIAL.md)|two fresh agents attack this third version (`research/reviews/REVIEW_HRLR_TESTS_V3_LOGIC.md`, `..._SIZE.md`); the result of OEIS1 goes into section 8. No training|
+|**OEIS1**|[rule frozen](research/preregistrations/OEIS1.md) 17:48, 565 long entries fetched (4.4 MB), 75 cards. Three of four judging agents are done, **unread and unscored**; the fourth (judge b, second half) was stopped by a safety filter (deviation 3)|**the owner decides** how the missing half is filled (the app's model switch or feedback on the filter); the author does not judge it. Not filled: no verdict. After that: exchange, program check, sorters, `experiments/oeis/score.py` (steps in its first lines), READING.md, fresh review. Raw entries stay out of the repository|
 |**When does a best way exist?**|[exact condition with proof](research/foundations/H1/ATTAINED_OPTIMUM.md); my earlier short sentence to the owner was wrong|proof done twice, the second time by a [fresh agent](research/reviews/REVIEW_ATTAINED_OPTIMUM.md); nothing open|
 |**Join or history?**|proposed (128 short transfers), needs training and so the owner's yes|after the owner's answer on the above|
 
-**Waiting for the owner:** the second F010 manuscript draft; any training; any download; the stopped line "learning to discover" (safety filter; not to be asked again in other words).
+**Waiting for the owner:** the missing half of one OEIS judge (above); the second F010 manuscript draft; any training; any download; the stopped line "learning to discover" (safety filter; not to be asked again in other words).
 **Kept alive, not started:** fair test of Before the Ding, I-2 and I-3; X13 and X15 paused; the package for Astra, v3, is built (`~/Downloads/AXIOM_FOR_ASTRA_2026-12-25_v3.zip`, rebuild with `scripts/build_export_astra.py`); only the owner hands it on.
 
 ## Tools
