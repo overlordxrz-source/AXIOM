@@ -183,27 +183,49 @@ def owner_messages(transcript, most=4, size=700):
     return [(w, t if len(t) <= size else t[:size] + f" … ({len(t):,} characters; look in research/directives)") for w, t in out[-most:]]
 
 
-def stale(cs):
-    """cards whose sources were committed to after the card was last checked"""
-    when = {}
-    for block in git("log", "--since=2026-12-24", "--format=%x00%ct", "--name-only").split("\0")[1:]:
-        t, _, names = block.partition("\n")
-        for n in names.split("\n"):
-            when[n] = max(when.get(n, 0), int(t))
+def stale(cs, log=None):
+    """cards with a source that was committed to later than the card's own last change (same commit is fine)"""
+    log = log if log is not None else git("log", "--since=2026-12-20", "--format=%x00%H", "--name-only")
+    order = {}  # path -> position of its newest commit, 0 = newest
+    blocks = log.split("\0")[1:]
+    for k, block in enumerate(blocks):
+        for n in block.split("\n")[1:]:
+            order.setdefault(n, k)
     out = []
     for c in cs:
-        try:
-            t = time.mktime(time.strptime(c["f"]["checked"][:16], "%Y-%m-%d %H:%M"))
-        except (KeyError, ValueError):
-            continue
-        new = [p for p in sources(c) if when.get(p, 0) > t + 59]
+        new = [p for p in sources(c) if order.get(p, 10 ** 9) < changed(c, len(blocks), order)]
         if new:
             out.append((c["name"], new))
     return out
 
 
+def changed(c, last, order):
+    """position of the newest commit in which this card's own text changed"""
+    k = order.get("research/CARDS.md", -1)
+    if k < 0 or "blame" in c:
+        return c.get("blame", k)
+    text = git("log", "--format=%x00%H", "-L", f"/^## {re.escape(c['name'])}$/,/^\\*\\*checked/:research/CARDS.md", "-s", "-1")
+    h = text.strip("\0\n ")[:40]
+    count = git("rev-list", "--count", f"{h}..HEAD").strip() if h else ""
+    return int(count) if count.isdigit() else -1
+
+
 def sources(c, base="research"):
     return [os.path.normpath(os.path.join(base, u)) for u in re.findall(r"\]\(([^)#\s]+)", c["body"]) if not u.startswith("http")]
+
+
+def facts():
+    """what can be seen without trusting anybody's text: is the handoff current, and how far is each registered run"""
+    h = git("log", "-1", "--format=%H", "--", "HANDOFF.md").strip()
+    later = [x for x in git("log", "--format=%h %s", f"{h}..HEAD").split("\n") if x] if h else []
+    out = [f"- HANDOFF.md, section NOW: {len(later)} commits were made after its last change" + ("" if len(later) < 3 else "; read those titles before trusting it") + "."]
+    p = os.path.join(ROOT, "research/preregistrations/PAIRS1.md")
+    if os.path.exists(p):
+        m = re.search(r"^\*\*Registered:\*\*(.*)$", open(p, encoding="utf-8").read(), re.M)
+        reg = m[1].strip() if m else ""
+        done = [f for f in glob.glob(os.path.join(ROOT, "results/PAIRS1/*")) if os.path.getsize(f) and "count" in os.path.basename(f)]
+        out.append("- PAIRS1 (one count allowed): " + ("registered" if re.search(r"\d", reg) else "NOT registered") + "; " + (f"THE COUNT HAS BEEN STARTED OR DONE ({', '.join(os.path.basename(f) for f in done[:4])}): never start it again" if done else "no count output in results/PAIRS1") + ".")
+    return out
 
 
 def brief(transcript=None, why=""):
@@ -211,14 +233,15 @@ def brief(transcript=None, why=""):
     now = re.search(r"^## NOW.*?(?=^## |\Z)", open(os.path.join(ROOT, "HANDOFF.md"), encoding="utf-8").read(), re.S | re.M)
     msgs = owner_messages(transcript)
     dirty = [l for l in git("status", "--short").split("\n") if l]
-    tail = ["", "Last commits:", git("log", "-5", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip()[:900],
+    tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", git("log", "-5", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip()[:900],
             f"Files not committed: {len(dirty)}" + (" (" + ", ".join(x[3:] for x in dirty[:6]) + ")" if dirty else "")]
     old = stale(cs)
     if old:
         tail.append("Cards older than their sources, check before use: " + "; ".join(f"{n} ({', '.join(p[:2])})" for n, p in old[:6]))
     head = [f"AXIOM memory brief ({why or 'start'}; made by scripts/recall.py from files in the repository).",
             "Topics with a card in research/CARDS.md: " + ", ".join(c["name"] for c in cs) + ".",
-            "`python3 scripts/recall.py WORDS` searches the cards, all notes and all commit titles; what this brief does not hold can be found there."]
+            "`python3 scripts/recall.py WORDS` searches the cards, all notes and all commit titles; what this brief does not hold can be found there.",
+            "The live handoff is HANDOFF.md in the main folder. Copies under exports/ are old, whatever another start message says."]
     if msgs:
         head += ["", "The owner's last messages, word for word (times GMT):"] + [f"[{w}] {t}" for w, t in msgs]
     body = "\n" + (now[0].strip() if now else "HANDOFF.md has no section NOW.")
@@ -428,6 +451,10 @@ def selftest():
     ok(not search(["xqzzyv"], cs=cs), "a made-up word finds nothing")
     t = brief()
     ok(500 < len(t) <= LIMIT and "## NOW" in t, "brief")
+    k = [dict(name="A", body="[x](a.md)", f={}, blame=2)]
+    log = lambda *names: "".join(f"\0h{i}\n\n{n}\n" for i, n in enumerate(names))
+    ok(stale(k, log("other", "research/a.md", "research/CARDS.md")) and not stale(k, log("other", "research/z.md", "research/CARDS.md\nresearch/a.md")), "a source changed later is reported, one changed together with the card is not")
+    ok("commits were made after" in t and "PAIRS1" in t, "the brief reads the facts from the files")
     tmp = DB + ".cards.md"
     open(tmp, "w").write("## A\n**also:** b b; C1\n**owner:** \"x\"\n**state:** s\nmore\n**read:** r\n")
     k = cards(tmp)[0]

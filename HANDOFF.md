@@ -1,5 +1,6 @@
 # AXIOM handoff, live
-*Kept short on purpose; `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md). What the topics mean: [cards](research/CARDS.md).*
+*Kept short on purpose. Before and after any run that may happen only once, change and commit NOW first.*
+* `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md). What the topics mean: [cards](research/CARDS.md).*
 
 ## NOW (25 December 2026, 07:15 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account), by the owner's word of 25 December ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Any other session: do not write, commit or start programs.
@@ -10,14 +11,14 @@
 
 |work|state|next step|
 |---|---|---|
-|**Loop count, PAIRS1**|rule is a [draft](research/preregistrations/PAIRS1.md), **not registered**; three agents attack rule, program and the Astra answers. No loop of the wide family is labelled under this rule|apply `research/reviews/CHECK_PAIRS1_RULE.md` and `CHECK_PAIRS1_PROGRAM.md`; new versions of text and programs wait in `scratch/pairs_new/`; log forecasts, register, commit, count **once** into `results/PAIRS/`, then a fresh agent recounts with its own program|
+|**Loop count, PAIRS1**|rule is a [draft](research/preregistrations/PAIRS1.md), **not registered**; three agents attack rule, program and the Astra answers. No loop of the wide family is labelled under this rule|apply `research/reviews/CHECK_PAIRS1_RULE.md` and `CHECK_PAIRS1_PROGRAM.md`; new versions of text and programs wait in `scratch/pairs_new/`; log forecasts, register, commit, count **once** into `results/PAIRS1/`, then a fresh agent recounts with its own program|
 |**Astra's v2 points**|own checks done ([neutral task](results/ASTRA_25DEC2/neutral.txt), [exact losses](results/ASTRA_25DEC2/exact_check.txt)); second check running|apply `research/reviews/CHECK_ASTRA_25DEC_V2.md`; correct ROUTE.md (label 1.9067, not 1.9203; neutral task; cause open), SAME_MAP section 4 (rates "on the grid", exact ones beside), WIPE section 7 (1 divided by the mean chance is only a lower bound); write the answer to Astra|
 |**Join or history?**|proposed, needs training and so the owner's yes|after the findings are with the owner|
 
 **Waiting for the owner:** the second F010 manuscript draft; any training; downloads (test of complementary failures); the stopped line "learning to discover".
 
 ## Tools
-- `python3 scripts/recall.py WORDS`, `check`, `selftest`: the memory. Three hooks in `.claude/settings.json` use it: a brief at the start and after every compression, cards for topics the owner names, refusal of the closed files.
+- `python3 scripts/recall.py WORDS`, `check`, `selftest`: the memory. Hooks that would use it by themselves (brief at the start and after every compression, cards for topics the owner names, refusal of the closed files): **not switched on yet**.
 - `scratch/heavy.sh NAME COMMAND`: waits until fewer than two heavy programs run.
 - `python3 scripts/build_export_astra.py`: ZIP for Astra, local only (last sent: v2, 06:30). A v3 needs the new files in its list; cards, directives and CLAUDE.md stay out.
 - SpannerCG: who uses which function. Database: `docker compose -f ~/.config/spannercg/local-db/compose.yaml up -d`, then `spannercg sync --store-source`. It holds code, not notes, and gives results for made-up names too.
