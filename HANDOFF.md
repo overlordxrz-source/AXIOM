@@ -12,7 +12,7 @@
 |work|state|next step|
 |---|---|---|
 |**Loop count, PAIRS1**|rule is a [draft](research/preregistrations/PAIRS1.md), **not registered**; three agents attack rule, program and the Astra answers. No loop of the wide family is labelled under this rule|apply `research/reviews/CHECK_PAIRS1_RULE.md` and `CHECK_PAIRS1_PROGRAM.md`; new versions of text and programs wait in `scratch/pairs_new/`; log forecasts, register, commit, count **once** into `results/PAIRS1/`, then a fresh agent recounts with its own program|
-|**Astra's v2 points**|own checks done ([neutral task](results/ASTRA_25DEC2/neutral.txt), [exact losses](results/ASTRA_25DEC2/exact_check.txt)); second check running|apply `research/reviews/CHECK_ASTRA_25DEC_V2.md`; correct ROUTE.md (label 1.9067, not 1.9203; neutral task; cause open), SAME_MAP section 4 (rates "on the grid", exact ones beside), WIPE section 7 (1 divided by the mean chance is only a lower bound); write the answer to Astra|
+|**Astra's v2 points**|checked twice, records corrected ([answer](research/assessments/2026-12-25_ASTRA_REVIEW_V2_ANSWER.md)); the part about the count is still empty|add the count to the answer, tell the owner, ready-to-paste text for Astra|
 |**Join or history?**|proposed, needs training and so the owner's yes|after the findings are with the owner|
 
 **Waiting for the owner:** the second F010 manuscript draft; any training; downloads (test of complementary failures); the stopped line "learning to discover".

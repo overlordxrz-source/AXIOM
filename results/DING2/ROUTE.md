@@ -39,3 +39,24 @@ At the end all 16 networks are 1.000 right, .98 to 1.00 of the final form is blo
 3. Anything about other groups, other forms, large models, or a system that chooses its own route.
 
 **Forecasts:** #220 A1 (.88) yes; #221 arm bc faster on its own task in at least 6 of 8 (.9) yes, exactly 6; #222 the same for arm ab (.35) no; #223 the unfitting task slower than from an untrained start in both arms (.4) no; #224, #225 mirrored tasks (.8, .45) yes, yes.
+
+## Later looks at the same 16 networks (25 December, 07:24, after Astra's [second review](../../research/external/astra_2026-12-25_v2/Review.md))
+*Exploratory, nothing new trained. The registered result does not change. Computed by Astra, by [me](../ASTRA_25DEC2/neutral.txt) and by a [fresh agent](../../research/reviews/CHECK_ASTRA_25DEC_V2.md).*
+
+**The special gain of arm bc is not shown.** Arm bc is also ahead on dac, the task that contains neither practised pair:
+|comparison, step .003, .95 right|factor|pairs|p (one-sided, not corrected for five looks)|
+|---|---|---|---|
+|bc first on dbc|2.73|8 of 8|.0039|
+|ab first on dab|1.54|6 of 8, one tie|.094|
+|**bc first on dac**|**2.41**|6 of 8|.020|
+|bc first on dbc, measured against dac|1.14|5 of 8|.30|
+|ab first on dab, measured against dac|3.69|8 of 8|.0039|
+
+After correction for five looks the first and the last row stay; dac alone does not. A p of .30 is no proof that dbc and dac are equal (95% range of that factor: .65 to 1.95). One dac run of arm bc never finished and counts as 3,010; its true time is longer, so the lead of arm bc on dac is overstated.
+
+**But dac is no stable zero point either.** It depends on where the clock is stopped. At half right instead of .95, the same runs give 2.34 for bc and 2.40 for ab, both measured against dac: no lopsidedness at all. The gap between dbc and dab stands at every mark and step size looked at.
+
+**Three ideas, not separated:** the first join; "the new task holds the letter c"; other traces of the same history. Each new task leaves out one letter, so three free numbers fit three tasks whatever the cause (Astra). "Holds c" fits best at .95 right (error on a task left out .49, join 2.58), and worse than the join at half right (1.86 against 1.47). It was picked after seeing the data. **Verdict: open.**
+
+**A slip in the program's text:** `score.txt` prints 1.9067 as "median of exp(I/2)". That number is exp(median(I)/2); the median of exp(I/2) is 1.9203. The rule asked for at least 1.25, so nothing changes. The file stays as it was printed.
+**What could separate letters from joins** (needs the owner's yes, because it trains): new words from the *same* three letters in another order, 128 short transfers of the stored networks. It cannot separate the join from the rest of the history.
