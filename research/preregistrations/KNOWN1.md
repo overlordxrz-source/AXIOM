@@ -1,0 +1,29 @@
+# KNOWN1: how many different builds with a known link between two fields can be named?
+*26 December 2026, 00:34. Frozen by the commit that adds this file. Nothing has been collected.*
+
+**Why.** Writing a set is cheap ([sample set](../assessments/hrlr/sample_set/RESULT.md)); different builds are what is missing. [LINKS1](LINKS1.md) drew papers by lot and found few links. Here the known ones are collected on purpose. A draw says how *frequent* links are; a collection says how many can be *had*.
+**Prior art here:** none under this idea; the families of [SOURCES](../assessments/hrlr/SOURCES.md) were collections of *problems*.
+**Question it answers.** Only step 0 of the assessment, material, for the [coarse look](../assessments/hrlr/COARSE_LOOK.md) (about 75 kinds; a draft). Nothing about HRLR or the Vagalinski Conjecture. No solver, no training, no download.
+
+## Stage 1: names from memory, no web
+**Three collectors,** each alone, same task, different starting side: physics, chemistry, engineering · living things, brain, ecology, earth · economics, society, computing. Each writes down links between two things of different fields that obey the same rule exactly, with at least three pairs "this = that" and the rule in at most 15 words without names of things. No upper number; a collector stops after 15 tries in a row that bring no new *rule*.
+**One merger,** who knows no number that is aimed at, gives every entry: a label for its rule (same rule after renaming, same label; an extra condition imposed alike on both sides, another field, size or name is no new rule; in doubt "same"); the two fields from the list of [JUDGE.md](../../results/LINKS1/JUDGE.md); whether each side is studied for its own sake; whether the likeness is exact; whether the rule *needs change over time*; whether it touches a reserved field in meaning.
+**An entry counts** if the fields are really different, neither side is only mathematics or statistics, both sides stand for themselves, the likeness is exact and no reserved field is touched. **Reserved, in meaning:** time and calendars, games, geometry, records, text and language, symmetry, clocks, linear algebra. Voting = threshold logic (LINKS1, card 142) is out.
+**"Time" is not settled.** Nobody has written down whether it means calendars and series or everything that changes. So two counts are made: *strict*, without every rule that needs change over time, and *wide*, with them. **The strict count decides.**
+**Controls for the merger:** 14 planted entries ([file](../../results/KNOWN1/planted.json)): five pairs with the same rule in other words (at least four must get one label) and four look-alikes with another rule (at most one may be joined to its look-alike: L1 with S1, L2 with S2, L3 with S3, L4 with S5). Broken: no verdict. Planted entries are not counted.
+**Verdict of stage 1:** fewer than 75 builds in the strict count: **too few named**; no source is opened. If the wide count reaches 75 and the strict one does not, that is said beside it, and the meaning of "time" becomes a question for the owner. 75 or more in the strict count: stage 2.
+
+## Stage 2: do they hold? (only then; web reading)
+Builds in an order drawn by lot (seed 20261226); for each one entry. A fresh checker opens an outside source and asks: does it state the link? Are the relations the same after renaming? Does the known result of one side answer a question with a number on the other? **Holds** = three times yes. A few false links are planted. It stops when 75 hold (**enough**) or when held plus unchecked falls below 75 (**too few**).
+
+## What it cannot say
+"Too few named" is not "too few exist": three agents of one model remember alike. Famous links may be known to the solver, too; then no gain can be seen. The exercises would still be ours. No size of the whole pool is estimated from the overlap: different starting sides make it look too big, shared memory too small, and nobody knows which is stronger.
+
+## Forecasts
+|#|claim|odds|
+|---|---|---|
+|1|the merger passes its controls|.80|
+|2|merging leaves fewer than half as many builds as counting entries (wide count)|.60|
+|3|strict count at least 75|.20|
+|4|wide count at least 75|.40|
+|5|more than a third of the builds need change over time|.60|

@@ -1,0 +1,198 @@
+{
+ "set": {
+  "problem": {
+   "question": "A signal processor has two memory banks. Each of the twelve data arrays A to L must be stored whole in one of the two banks; any number of arrays fits into a bank. Only certain pairs of arrays matter. Some pairs are read in the same instruction: if the two arrays lie in different banks, this happens at once and cycles are saved; if they lie in the same bank, nothing is saved. Other pairs are read through one shared address counter: if the two arrays lie in different banks, the counter must be reloaded and cycles are lost; if they lie in the same bank, nothing is lost.\nCycles saved if in different banks: A-G 8, A-H 10, B-I 7, B-K 13, C-K 8, C-L 9, D-F 9, D-G 7, F-I 3, H-L 14.\nCycles lost if in different banks: A-J 7, B-D 11, C-D 6, E-F 5, E-G 12, E-J 4.\nWhat is the largest net saving (all savings minus all losses) that a placement can reach? Give one whole number.",
+   "solution": "Start from all savings, 88, and subtract what goes wrong: a saving missed or a loss paid. Walk round a closed chain of pairs: you change bank an even number of times. So in a chain with an odd number of saving pairs, at least one pair goes wrong.\nSmall chains: CKBD and DGEF have 2 saving pairs each: no trouble. BDFI has 3, AGEJ has 1, CLHAGD has 5: trouble.\nBDFI: its cheapest pair is F-I, 3. The other two chains share A-G, 8; without it they need two separate pairs, at least C-D 6 and E-J 4, together 10. BDFI has no pair in common with them, so at least 3 + 8 = 11 is wasted.\nThis is reached with B, C, D, H in one bank and the rest in the other: only F-I and A-G are missed. 88 - 11 = 77.",
+   "answer": "77",
+   "source": "Setting: assigning data to two parallel memory banks, partition of the interference graph treated as Max Cut (Sipkova, TU Wien, https://www.complang.tuwien.ac.at/cd/papers/dualmem.pdf; Saghir, Chow, Lee 1996, https://doi.org/10.1145/248209.237193). Both seen ONLY as search-result excerpts, not read. Method: section 7 of https://ar5iv.labs.arxiv.org/html/cond-mat/9705010",
+   "taken": "From the sources: the task type (put data into two banks so that pairs used together are apart; this is Max Cut) and the general method (an odd number of wrong pairs in each odd loop; pair up the odd loops as cheaply as possible). Mine: the loss pairs with the shared address counter, all twelve arrays, the network, all numbers, the wording and the short proof. No numerical example in the pages I opened; a search excerpt mentions a worked example in a 2017 paper (https://koreascience.kr/article/JAKO201732073077430.pdf), which I did not open."
+  },
+  "far": {
+   "question": "Ten magnetic spins stand in two rows of five: a1 to a5 in the upper row and b1 to b5 directly below them. Each spin is either up or down. Only certain neighbouring spins act on each other, and each such pair has a coupling J, measured in the same unit of energy. If the two spins of a pair are alike, the pair adds -J to the energy; if they are opposite, it adds +J. A pair with a positive coupling is therefore content when its spins are alike, and a pair with a negative coupling is content when they are opposite. There is no outside field, and pairs that are not listed do not act on each other.\nCouplings: a1-a2 -3, a1-b1 -13, a2-a3 -14, a2-b2 -3, a3-a4 -10, a3-b3 -12, a4-a5 -10, a4-b4 +12, a5-b5 +10, b1-b2 +10, b2-b3 -5, b3-b4 -14, b4-b5 +11.\nWhat is the lowest total energy that the ten spins can have? Give one whole number, with its sign.",
+   "solution": "Flip one spin and change the signs of all its couplings: every energy term stays the same. The product of signs round a closed chain stays too, since a flipped spin on it alters two of its links. If all links of a chain are content, flipping its down spins makes all signs positive. So a chain with an odd number of negative couplings has at least one violated link.\nNegative couplings in the four squares, left to right: 3, 4, 3, 1.\nFirst square: weakest link 3. Third and fourth share a4-b4, strength 12; without it they need two separate links, at least 10 + 10. The first shares no link with them, so at least 3 + 12 = 15 is violated.\nReached with a1, a2, a4, b3 up, the rest down. Strengths add to 127; a violated link costs double: -127 + 2 x 15 = -97.",
+   "answer": "-97",
+   "source": "https://ar5iv.labs.arxiv.org/html/cond-mat/9705010 (lecture notes on optimisation in disordered systems, section 7) and https://ar5iv.labs.arxiv.org/html/1012.3699 (sign-flip argument in the two-dimensional spin glass); both read as machine summaries of the page",
+   "taken": "From the sources: the task type (lowest energy of up/down spins with couplings of both signs on a flat net), violated links in odd squares, energy = minus the sum of all strengths plus twice the violated strength, and the flip of a spin together with its signs. Mine: the two rows of five, all couplings, the wording and the short proof."
+  },
+  "near": {
+   "question": "A sound chip has two memory banks, and nine data arrays A to I must be stored. Each array goes whole into one of the two banks; there is room for any number of arrays in each. Only certain pairs of arrays matter. Some pairs are fetched in the same instruction: if the two arrays lie in different banks, this happens at once and cycles are saved; if they lie in the same bank, nothing is saved. Other pairs are fetched through one shared address counter: if the two arrays lie in different banks, the counter must be reloaded and cycles are lost; if they lie in the same bank, nothing is lost.\nCycles saved if in different banks: A-C 10, A-E 8, B-E 6, B-H 11, C-G 6, D-E 8, D-I 3, G-H 9.\nCycles lost if in different banks: A-H 11, B-F 13, D-F 4, F-I 14.\nWhat is the largest net saving (all savings minus all losses) that a placement can reach? Give one whole number.",
+   "solution": "All savings together are 61. Subtract what goes wrong: a saving missed or a loss paid. Round any closed chain of pairs the bank changes an even number of times, so in a chain with an odd number of saving pairs at least one pair goes wrong.\nSmall chains: BEDF has 2 saving pairs: no trouble. DFI has 1, ACGH has 3, AEBH has 3: trouble.\nDFI: its cheapest pair is D-I, 3. The other two chains share A-H, 11; without it they need two separate pairs, at least C-G 6 and B-E 6, together 12. DFI has no pair in common with them, so at least 3 + 11 = 14 is wasted.\nThis is reached with C, E, H in one bank and the rest in the other: D-I is missed and the loss A-H is paid; all else is right. 61 - 14 = 47.",
+   "answer": "47",
+   "source": "invented; setting and method as for the problem (https://www.complang.tuwien.ac.at/cd/papers/dualmem.pdf, excerpt only; https://ar5iv.labs.arxiv.org/html/cond-mat/9705010)",
+   "taken": "From the sources: only task type and method, as for the problem. Mine: network, numbers, wording."
+  },
+  "false_relative": {
+   "question": "A signal processor is still being designed and may get as many memory banks as wanted, even one per array. Each of the ten data arrays A to J must be stored whole in one bank; any number of arrays fits into a bank. Only certain pairs of arrays matter. Some pairs are read in the same instruction: if the two arrays lie in different banks, this happens at once and cycles are saved; if they lie in the same bank, nothing is saved. Other pairs are read through one shared address counter: if the two arrays lie in different banks, the counter must be reloaded and cycles are lost; if they lie in the same bank, nothing is lost.\nCycles saved if in different banks: A-H 7, B-I 3, C-D 12, D-E 13, E-G 6, E-I 14, F-I 9, H-I 12.\nCycles lost if in different banks: A-C 7, B-C 10, B-D 7, B-J 9, E-H 9, G-H 14.\nWhat is the largest net saving (all savings minus all losses) that a placement can reach? Give one whole number.",
+   "solution": "With as many banks as we like, two arrays can be put apart without forcing any third array. So only the loss pairs tie arrays together. Join them: A, B, C, D, J form one block (A-C, B-C, B-D, B-J); E, G, H form another (E-H, G-H); F and I stand alone. Give each block its own bank. No loss is paid, and every saving between different blocks is won.\nTwo saving pairs lie inside a block. C-D, 12: these hang together only through B; cutting B-D costs 7, less than 12, so give D its own bank. E-G, 6: these hang together through H; cutting costs at least 9, more than 6, so leave them and give up the 6.\nThe blocks can be judged separately. All savings are 76: 76 - 7 - 6 = 63, with five banks.",
+   "answer": "63",
+   "source": "https://en.wikipedia.org/wiki/Correlation_clustering (read as a machine summary)",
+   "taken": "From the source: grouping with pairs that want to be together or apart when the number of groups is free, and the method of dropping the 'apart' pairs and taking the connected pieces. Mine: moving it to memory banks, the two conflicts inside blocks and how they are settled, all numbers, wording."
+  },
+  "first_version_reserved": "First version (first.json, written before the list was opened): problem question: 'time and clock' (word 'time'); near question: 'time and clock' (same word); false_relative question: 'time and clock' (same word); far question: 'geometry' (word 'point/points', spins that point up or down). All four solutions: no hit. A second version of the far solution hit 'symmetry' ('turning over') and was reworded to 'flipping'. Final version: no hit in any of the eight texts.",
+  "level": "Scale not defined in the task, so this is my own reading: medium. About first-year university level; no calculation beyond adding, but the parity view of closed chains must be found. 12 arrays, 16 pairs, 5 small chains, 3 of them odd.",
+  "remarks": "CHECKED BY PROGRAM: verify.py reads the numbers back out of the final question texts and tries every case. Problem: 2048 placements, best 77, reached by exactly one. Near: 256 placements, best 47, exactly one. Far: 1024 spin states, lowest -97, one state and its complete reversal. False relative: all 115975 ways to group ten arrays, best 63. The placements named in the solutions give the stated values. The link itself was checked on the far numbers: with weight = -J, energy = sum of weights - 2 x largest cut.\nWRONG METHODS ON THE PROBLEM: the false relative's method (any number of banks) gives 84 instead of 77. Breaking the cheapest pair of each odd chain separately gives 75. All savings added gives 88. In the other direction, the false relative with only two banks gives 56 instead of 63.\nHOW HARD BY TRYING: settling the heaviest pairs first gives 69; starting with all in one bank and always making the best single move gives 72. But repeated single-move improvement from random starts reaches 77 in about 20% of runs (most often it stops at 72, 43%). So the problem resists one try, not many restarts. A blind guess is well below 1 in 10: the placements give 104 different values.\nWEAK SPOTS: the 'far' solution and the 'problem' solution share the odd-chain view and the shared-pair step, but the flip of a spin with its signs is only used in the far part. The false relative differs from the problem in one condition only (number of banks is free), so its wording is very close on purpose. The loss pairs (shared address counter) are my simplification of real chips.\nSOURCES: 7 searches, 7 pages opened: Wikipedia on correlation clustering, two ar5iv papers, a patent (US5966143) and an Edinburgh project page (both not used), and two PDFs (TU Wien dualmem.pdf, arXiv cond-mat/9705010) that came back unreadable; the second was then read in its ar5iv version. Pages were read as machine summaries, not in full. The summary of cond-mat/9705010 gives the constant in the energy formula as the sum of the J; with mixed signs it must be the sum of the strengths |J|, which is what I used. All numbers in all four parts are invented; no sentence is copied.\nLENGTHS (words split at spaces, question/solution): problem 174/147, far 166/150, near 169/148, false relative 180/141.\nFILES in /private/tmp/claude-501/s/723110316957/scratchpad/sample/author/: first.json (first version, unchanged), set.json (final), verify.py, verify.out, write_final.py, gen.py, data.py, label.py. finish.py adds the last three fields to set.json; verify.py must be run before it."
+ },
+ "dict": {
+  "pairs": [
+   {
+    "here": "A data array (one of A to L)",
+    "there": "A magnetic spin (one of a1 to a5, b1 to b5)"
+   },
+   {
+    "here": "The two memory banks",
+    "there": "The two directions, up and down. Which bank is matched with which direction does not matter."
+   },
+   {
+    "here": "Condition: each array is stored whole in exactly one of the two banks",
+    "there": "Condition: each spin is either up or down, never anything in between"
+   },
+   {
+    "here": "A placement of all twelve arrays",
+    "there": "A state of all ten spins (one direction chosen for each)"
+   },
+   {
+    "here": "Two arrays of a pair lie in different banks",
+    "there": "Two spins of a pair are opposite"
+   },
+   {
+    "here": "Two arrays of a pair lie in the same bank",
+    "there": "Two spins of a pair are alike"
+   },
+   {
+    "here": "A listed pair of arrays, of either kind (a pair that matters)",
+    "there": "A listed pair of neighbouring spins with a coupling J"
+   },
+   {
+    "here": "Pairs of arrays that are not listed do not matter",
+    "there": "Pairs of spins that are not listed do not act on each other"
+   },
+   {
+    "here": "A pair read in the same instruction (cycles saved if in different banks)",
+    "there": "A pair with a negative coupling (content when opposite)"
+   },
+   {
+    "here": "A pair read through one shared address counter (cycles lost if in different banks)",
+    "there": "A pair with a positive coupling (content when alike)"
+   },
+   {
+    "here": "The number of cycles attached to a pair",
+    "there": "The size of the coupling J without its sign. The match is up to scale: changing a pair from same to different changes ONE by the number of cycles once, but changes TWO by twice the size of J."
+   },
+   {
+    "here": "Whether that number is a saving or a loss",
+    "there": "The sign of J: a saving corresponds to minus, a loss to plus"
+   },
+   {
+    "here": "A pair placed as one would like it: a saving pair in different banks (saving obtained) or a counter pair in the same bank (loss avoided)",
+    "there": "A content pair, which adds minus the size of J to the energy"
+   },
+   {
+    "here": "A pair placed badly: a saving pair in the same bank (saving missed) or a counter pair in different banks (loss suffered)",
+    "there": "A pair that is not content, which adds plus the size of J to the energy"
+   },
+   {
+    "here": "Any number of arrays fits into a bank",
+    "there": "No condition on how many spins are up or down. TWO does not say this in words; it follows because no such limit is given."
+   },
+   {
+    "here": "No array gains or loses anything by itself from being in one bank or the other; only pairs count (implied, not stated)",
+    "there": "There is no outside field, so no spin prefers up or down by itself"
+   },
+   {
+    "here": "Processor cycles, the unit of savings and losses",
+    "there": "The unit of energy in which J is measured"
+   },
+   {
+    "here": "Net saving of a placement: all savings obtained minus all losses suffered",
+    "there": "Total energy of a state, with the direction reversed: more net saving corresponds to less energy. With savings written as negative J and losses as positive J, energy = -(sum of all J) - 2 x (net saving). So the two quantities match up to a fixed shift, a factor of 2 and a change of sign; they are not equal."
+   },
+   {
+    "here": "Asked for: the largest net saving that any placement can reach (the value, not the placement)",
+    "there": "Asked for: the lowest total energy that the spins can have (the value, not the state)"
+   }
+  ],
+  "unsure": "The match is between kinds of things, not between individual items.\n\nNo partner:\n1. No single array corresponds to a particular spin. ONE has 12 arrays and 16 listed pairs; TWO has 10 spins and 13 listed pairs, and the numbers differ. The patterns of pairs also differ: array D is in four listed pairs, while no spin is in more than three.\n2. The arrangement of the spins in two rows of five, and the word \"neighbouring\", have no stated partner in ONE. ONE gives no positions or layout for the arrays, only a list of pairs.\n3. The zero point differs. In ONE a pair in the same bank contributes exactly 0. In TWO every listed pair always contributes something, either plus or minus J. This causes the fixed shift and the factor of 2 between net saving and energy.\n4. The reasons behind the two kinds of pairs in ONE (same instruction, shared address counter) have no physical partner in TWO beyond the sign of J.\n5. The request in TWO to give the sign of the answer has no real partner in ONE.\n\nLess sure: two partners rest on something only implied. TWO never says that any number of spins may be up, and ONE never says that a bank has no advantage by itself. I read both from the absence of any such rule."
+ },
+ "check": {
+  "answers": [
+   "Problem: stated 77; trying all 2,048 placements gives 77. One best placement (B, C, D, H against the rest), next best 73. Question complete, answer unique.",
+   "Far relative: stated -97; trying all 512 states (up to turning every spin) gives -97. One best state (a1, a2, a4, b3 up), next -87. Complete, unique.",
+   "Near relative: stated 47; trying all 256 placements gives 47. One best placement (C, E, H against the rest), next 45. Complete, unique.",
+   "False relative: stated 63; trying every grouping of the ten arrays into any number of banks gives 63. Seven groupings with 3 to 5 banks reach it, so the placement is not unique, but the number asked for is. With only two banks the answer would be 56.",
+   "The numbers and steps in all four written solutions were also checked and are right."
+  ],
+  "far_method_solves": true,
+  "false_method_fails": true,
+  "copy_scores_zero": true,
+  "dictionary_right": true,
+  "dictionary_gives_method": false,
+  "guess_chance": "Blind guess of a whole number between 43 (every pair split) and 88 (all savings): about 1 in 46, near 2 %. Simple rules miss: strongest pair first gives 69, placing A, B, C ... one by one gives 59, starting with everything in one bank and making the best single moves gives 72, taking each odd chain's cheapest pair without seeing the shared pair gives 75, the false relative's method gives 84. One rule can hit: from a random start, making the best single move until stuck, reaches 77 from 20 % of all starts; the best of five such starts would be right about two times in three, without knowing it. Near relative only: both the A, B, C rule and the one-bank rule already give its 47.",
+  "reserved_hits": "The eight question and solution texts: none. Dictionary: 4 chance words in 3 entries: row 15 \"words\" (text), row 16 \"loses\" (games), \"unsure\" section \"zero point\" (geometry) and \"word\" (text). Writer's notes, not shown to a solver: \"two-dimensional\" (geometry), \"groups\" (symmetry), \"first-year\" (time and clock). None is a reserved subject in meaning. The program does not see that the far solution's opening step (flip a spin with its signs, energy unchanged) is a symmetry argument in meaning; whether that counts is for the owner of the rule to decide.",
+  "outside_parts": [
+   "Far relative: YES for the kind of task, no for the instance. Rieger's lecture notes (cond-mat/9705010, section 7) hold the task itself: lowest energy of up/down spins with couplings of both signs on a flat net, odd squares, broken links pairing them; they also call it a max-cut problem. Langfeld and others (1012.3699) hold the sign flip and the energy formula for equal strengths. The two rows of five, all couplings and the proof are invented.",
+   "Problem: NO as posed. That splitting data over two banks is treated as weighted Max Cut is confirmed only by a search excerpt of the TU Wien paper; the web reader could not decode the PDF, the 1996 paper refused access (403), and the 2017 Korean paper was not readable. The loss pairs (6 of the 16) are in no source I could read. Network, numbers and wording are invented.",
+   "False relative: NO as posed. Wikipedia holds the abstract task (free number of groups, pairs that want to be together or apart) and the connected-pieces method, but only for the case where a perfect grouping exists. This question is not such a case: the repair inside the two blocks, the memory-bank setting and the numbers are the writer's.",
+   "Near relative: NO, invented, as the writer says.",
+   "No concrete exercise in the set comes from a source. The writer's own statements about what was taken are honest."
+  ],
+  "level": "Same structure: yes, exact. Every state of the far net satisfies energy = -(sum of all J) - 2 x (net saving), checked on all 1,024 states. Method carries over: yes for the chain steps (find odd chains, one chain alone costs 3, two chains share a pair worth 8 against 6 + 4, a placement reaches the bound). Two things must be adapted: the closing sum (copied literally it gives -111; the problem starts from the savings only and counts waste once) and finding the chains, which are visible squares in the far example but hidden in a bare list here. Best method carries over: yes by my hand count, not proved. A rival exact way exists: fix A and D, which leaves two cases without any closed chain (72 and 77), roughly 40 small comparisons against about 22 pair readings, 4 minima and one comparison. With a computer, trying all cases is trivial.",
+  "faults": [
+   {
+    "part": "whole set (use)",
+    "fault": "Nobody has measured whether the intended solver already gets 77 without any example. With code it is 2,048 cases, by hand two cases are enough, and the link between Max Cut and spin glasses is in the literature, so a strong solver may not need the example. Then the set could not show any help.",
+    "needs_repair": true,
+    "repair": "No change of text. Before the set is used, run the bare problem several times with the intended solver, without code tools, and keep the set only if it fails often enough to leave room for improvement. Fix that limit beforehand."
+   },
+   {
+    "part": "dictionary",
+    "fault": "Four chance words hit the reserved list (rows 15 and 16, and twice in the section 'unsure').",
+    "needs_repair": true,
+    "repair": "Row 15: 'TWO does not state this; it follows because no such limit is given.' Row 16: 'No array has a gain or a loss by itself from being in one bank or the other; only pairs count (implied, not stated)'. Unsure 2: 'the term \"neighbouring\"'. Unsure 3: 'The zero level differs.' Tested: no hit is left afterwards."
+   },
+   {
+    "part": "dictionary",
+    "fault": "The names ONE and TWO are used but never explained; the columns are called 'here' and 'there'.",
+    "needs_repair": true,
+    "repair": "Put this first: 'ONE is the question about data arrays (column \"here\"), TWO the question about spins (column \"there\").' Tested against the reserved list: clean."
+   },
+   {
+    "part": "dictionary",
+    "fault": "It has about 770 words, against 316 for the far question and solution together. A difference between the runs with and without dictionary could come from length alone.",
+    "needs_repair": true,
+    "repair": "Shorten it to at most about 250 words: keep rows 1, 2, 5, 6, 9, 10, 11, 14, 18 and 19 and unsure item 3, drop the rest. Or give the run without dictionary a neutral text of the same length. Use one rule for all sets."
+   },
+   {
+    "part": "dictionary",
+    "fault": "It gives two helps, though not the method: row 18 is the exact conversion needed for the closing sum, and rows 13 and 14 join 'saving missed' and 'loss suffered' as 'placed badly', the first line of the solution. Closed chains and odd counts are never mentioned.",
+    "needs_repair": false,
+    "repair": "None. Record that the dictionary helps with the closing sum, so that a gain is read correctly."
+   },
+   {
+    "part": "problem, near and far together",
+    "fault": "All three share one solution pattern: one odd chain alone whose cheapest link is 3 in each case, plus two odd chains whose shared pair beats two separate ones. A solver could copy the pattern instead of transferring the method.",
+    "needs_repair": false,
+    "repair": "Leave this set as it is and vary the pattern in the other sets. I tried the obvious change (A-G from 8 to 13) and do not recommend it: it gives two best placements and makes a simple rule hit the answer."
+   },
+   {
+    "part": "near relative",
+    "fault": "Two crude rules already reach 47: placing A, B, C ... one by one, and starting in one bank with the best single moves.",
+    "needs_repair": false,
+    "repair": "None while it is only shown as an example. Change the numbers if it is ever used as a test question."
+   },
+   {
+    "part": "false relative, source note",
+    "fault": "The source's method is stated for the case where a perfect grouping exists; the question asked is not that case. The writer does list the conflict repair as own work, but does not say that the source's method alone would not solve it.",
+    "needs_repair": false,
+    "repair": "Add to the note: 'The source gives this method only for the case without conflicts.'"
+   },
+   {
+    "part": "problem, source note",
+    "fault": "The two setting sources were seen only as search excerpts by the writer, and I could not read them either. The loss pairs have no source.",
+    "needs_repair": false,
+    "repair": "Keep the honest note and count the problem as invented on a real setting. If an outside problem is required, a person must open the PDF, or another source must be found."
+   }
+  ],
+  "verdict": "stands after the named repairs",
+  "what_75_would_cost": "A guess from one set. At least three agent runs per set (writer, dictionary, checker), so 225 runs before any repair, plus up to about 8 web pages per check. In tokens I would guess 60,000 to 80,000 written per set, so about 5 to 6 million for 75; at my writing speed that is roughly 10 to 12 hours of pure writing one after another, about 3 hours with four agents at once. Waiting for web pages, plan limits, repairs, discarded sets and the runs of the bare problem come on top. I did not see the writer's or dictionary maker's usage, so their share is the weakest part of this guess. Numbers, proofs and exhaustive checks are the cheap part. The hardest part is finding 75 truly different builds, each with an exact twin in a far field, a method that still is the best one after the move, a false relative that looks alike and fails, no reserved subject, and a problem the solver does not already manage alone. Outside sources are the second bottleneck: here only one part of four has its task in a source, and no exercise at all. If the problem itself must come from outside, expect clearly more searching and many discarded sets; if invented problems on a real setting are allowed, the cost stays near this figure. I would run the bare problem of this set first, since that is cheap and decides whether this difficulty is of any use."
+ }
+}
