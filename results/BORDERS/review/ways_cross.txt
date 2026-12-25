@@ -1,0 +1,9 @@
+strategies without the word PROBLEM, size 16 to 17: 539060
+    16 solve exactly: g(x,y) | cheapest 0.179 of all pairs: for function x: T1[x]<-x; for values a,b: T2[a,g(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+    16 solve exactly: g(y,x) | cheapest 0.129 of all pairs: for function x: T1[x]<-x; for values a,b: T2[a,g(a,b)]<-b; for function x: propose (T1[T2[x,t]],x)
+    16 solve exactly: f(g(x,y)) | cheapest 0.218 of all pairs: for function x: T1[x]<-x; for values a,b: T2[a,f(g(a,b))]<-b; for function x: propose (x,T1[T2[x,t]])
+    16 solve exactly: f(g(y,x)) | cheapest 0.222 of all pairs: for function x: T1[x]<-x; for values a,b: T2[a,f(g(b,a))]<-b; for function x: propose (x,T1[T2[x,t]])
+    32 solve exactly: g(f(x),y) | cheapest 0.109 of all pairs: for function x: T1[f(x)]<-x; for values a,b: T2[a,g(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+    32 solve exactly: g(y,f(x)) | cheapest 0.108 of all pairs: for function x: T1[f(x)]<-x; for values a,b: T2[a,g(a,b)]<-b; for function x: propose (T1[T2[x,t]],x)
+    32 solve exactly: g(x,f(y)) | cheapest 0.094 of all pairs: for function x: T1[f(x)]<-x; for values a,b: T2[a,g(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+    32 solve exactly: g(f(y),x) | cheapest 0.231 of all pairs: for function x: T1[f(x)]<-x; for values a,b: T2[a,g(b,a)]<-b; for function x: propose (x,T1[T2[x,t]])

@@ -1,0 +1,33 @@
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 1 x all pairs: 5 (5), trying all pairs included
+  best 0.080 of all pairs, 6 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 0.086 of all pairs, 117 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 0.093 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+  best 0.212 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 1 x all pairs: 2 (2), trying all pairs included
+  best 0.042 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 10 x all pairs: 5 (5), trying all pairs included
+  best 0.042 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+  best 2.731 of all pairs, 6 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 2.731 of all pairs, 117 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 2.738 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 10 x all pairs: 5 (5), trying all pairs included
+  best 0.035 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+  best 2.499 of all pairs, 16 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 2.499 of all pairs, 196 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 2.504 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+--- commonest pair of forms in the 50 listings
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 10 x all pairs: 5 (5), trying all pairs included
+  best 0.043 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(b,a)]<-b; for function x: propose (T1[T2[x,t]],x)
+  best 2.747 of all pairs, 6 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 2.748 of all pairs, 117 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 2.754 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 10 x all pairs: 5 (5), trying all pairs included
+  best 0.080 of all pairs, 6 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 0.086 of all pairs, 117 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 0.092 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+  best 0.203 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])
+983395 strategies of size 5 to 16 | families in the language: 14 (11 if one-key and two-key tables count as the same) | families with a member that solves both worlds for at most 10 x all pairs: 5 (5), trying all pairs included
+  best 0.082 of all pairs, 4 members solve: pairs x,y: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); propose T1[t]
+  best 0.088 of all pairs, 117 members solve: pairs x,y: table; values a: table; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for value a: T2[a]<-a; propose T1[T2[t]]
+  best 0.095 of all pairs, 32 members solve: pairs x,y: table; values a,b: table, two keys; pair from table   e.g. for functions x,y: T1[PROBLEM(x,y)]<-(x,y); for values a,b: T2[a,b]<-a; propose T1[T2[t,t]]
+  best 0.205 of all pairs, 16 members solve: functions x: table; values a,b: table, two keys; loop x, partner from table   e.g. for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]])

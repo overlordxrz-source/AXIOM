@@ -1,0 +1,57 @@
+control: renamed, rescaled copy has the same shape: 500 of 500
+control: a grid of 20,301 prices finds a winner that the polygons miss: 0 of 500
+
+independent, sd 1 (theirs)
+  3 winners:  44938 tables,     4 shapes, agree 0.2835 | resources keep their names:    13 shapes, agree 0.1050 | agree by number offered: 3:0.276 4:0.283 5:0.281 6:0.284 7:0.290 9:0.294 14:0.290 25:0.311
+  4 winners:  34613 tables,    16 shapes, agree 0.0947 | resources keep their names:    68 shapes, agree 0.0285 | agree by number offered: 4:0.096 5:0.097 6:0.094 7:0.094 9:0.096 14:0.094 25:0.095
+  5 winners:  21500 tables,    78 shapes, agree 0.0377 | resources keep their names:   393 shapes, agree 0.0073 | agree by number offered: 5:0.038 6:0.037 7:0.039 9:0.039 14:0.038 25:0.038
+  6 winners:  11896 tables,   401 shapes, agree 0.0086 | resources keep their names:  1636 shapes, agree 0.0017 | agree by number offered: 6:0.009 7:0.009 9:0.009 14:0.009 25:0.009
+  7 winners:   6931 tables,  1285 shapes, agree 0.0022 | resources keep their names:  3339 shapes, agree 0.0004 | agree by number offered: 9:0.002 14:0.002 25:0.002
+
+independent, sd .2
+  3 winners:  50499 tables,     4 shapes, agree 0.2902 | resources keep their names:    13 shapes, agree 0.1578 | agree by number offered: 3:0.289 4:0.288 5:0.289 6:0.293 7:0.292 9:0.291 14:0.291 25:0.298
+  4 winners:  35476 tables,    16 shapes, agree 0.1377 | resources keep their names:    68 shapes, agree 0.0453 | agree by number offered: 4:0.145 5:0.133 6:0.133 7:0.137 9:0.137 14:0.141 25:0.143
+  5 winners:  19133 tables,    76 shapes, agree 0.0607 | resources keep their names:   369 shapes, agree 0.0117 | agree by number offered: 5:0.060 6:0.057 7:0.061 9:0.061 14:0.060 25:0.062
+  6 winners:   9055 tables,   343 shapes, agree 0.0137 | resources keep their names:  1164 shapes, agree 0.0030 | agree by number offered: 6:0.014 7:0.015 9:0.012 14:0.014 25:0.014
+  7 winners:   3946 tables,   768 shapes, agree 0.0039 | resources keep their names:  1896 shapes, agree 0.0007 | agree by number offered: 9:0.004 14:0.004 25:0.004
+
+independent, sd 3
+  3 winners:  40409 tables,     4 shapes, agree 0.2979 | resources keep their names:    13 shapes, agree 0.0902 | agree by number offered: 3:0.286 4:0.295 5:0.299 6:0.296 7:0.307 9:0.316 14:0.325 25:0.340
+  4 winners:  32969 tables,    16 shapes, agree 0.0838 | resources keep their names:    68 shapes, agree 0.0218 | agree by number offered: 4:0.080 5:0.083 6:0.083 7:0.083 9:0.088 14:0.090 25:0.103
+  5 winners:  21943 tables,    78 shapes, agree 0.0251 | resources keep their names:   399 shapes, agree 0.0049 | agree by number offered: 5:0.025 6:0.024 7:0.025 9:0.026 14:0.026 25:0.027
+  6 winners:  13673 tables,   441 shapes, agree 0.0054 | resources keep their names:  2010 shapes, agree 0.0010 | agree by number offered: 6:0.005 7:0.005 9:0.005 14:0.005 25:0.006
+  7 winners:   8341 tables,  1744 shapes, agree 0.0012 | resources keep their names:  4651 shapes, agree 0.0002 | agree by number offered: 7:0.001 9:0.001 14:0.001 25:0.001
+
+costs uniform on 0..1
+  3 winners:  49290 tables,     4 shapes, agree 0.2881 | resources keep their names:    13 shapes, agree 0.1498 | agree by number offered: 3:0.303 4:0.297 5:0.289 6:0.286 7:0.287 9:0.287 14:0.295 25:0.311
+  4 winners:  33968 tables,    16 shapes, agree 0.1260 | resources keep their names:    68 shapes, agree 0.0415 | agree by number offered: 4:0.145 5:0.142 6:0.140 7:0.130 9:0.123 14:0.112 25:0.099
+  5 winners:  19118 tables,    77 shapes, agree 0.0575 | resources keep their names:   376 shapes, agree 0.0108 | agree by number offered: 5:0.081 6:0.071 7:0.062 9:0.061 14:0.057 25:0.048
+  6 winners:  10209 tables,   343 shapes, agree 0.0132 | resources keep their names:  1266 shapes, agree 0.0029 | agree by number offered: 7:0.018 9:0.015 14:0.014 25:0.012
+  7 winners:   5363 tables,   903 shapes, agree 0.0041 | resources keep their names:  2347 shapes, agree 0.0007 | agree by number offered: 9:0.004 14:0.004 25:0.004
+
+strict trade-off (logs sum to 0), sd 1
+  3 winners:  20000 tables,     4 shapes, agree 0.3137 | resources keep their names:    13 shapes, agree 0.1941 | agree by number offered: 3:0.314
+  4 winners:  20000 tables,    16 shapes, agree 0.2149 | resources keep their names:    68 shapes, agree 0.0715 | agree by number offered: 4:0.215
+  5 winners:  20000 tables,    76 shapes, agree 0.1260 | resources keep their names:   363 shapes, agree 0.0253 | agree by number offered: 5:0.126
+  6 winners:  20000 tables,   322 shapes, agree 0.0329 | resources keep their names:  1091 shapes, agree 0.0087 | agree by number offered: 6:0.033
+  7 winners:  20000 tables,   866 shapes, agree 0.0140 | resources keep their names:  2617 shapes, agree 0.0029 | agree by number offered: 7:0.014
+
+strict trade-off, sd 3
+  3 winners:  20000 tables,     4 shapes, agree 0.2563 | resources keep their names:    13 shapes, agree 0.1240 | agree by number offered: 3:0.256
+  4 winners:  20000 tables,    16 shapes, agree 0.1291 | resources keep their names:    68 shapes, agree 0.0410 | agree by number offered: 4:0.129
+  5 winners:  20000 tables,    78 shapes, agree 0.0667 | resources keep their names:   399 shapes, agree 0.0126 | agree by number offered: 5:0.067
+  6 winners:  20000 tables,   433 shapes, agree 0.0166 | resources keep their names:  1679 shapes, agree 0.0037 | agree by number offered: 6:0.017
+  7 winners:  20000 tables,  1454 shapes, agree 0.0060 | resources keep their names:  4234 shapes, agree 0.0012 | agree by number offered: 7:0.006
+
+half trade-off, sd 1
+  3 winners:  31660 tables,     4 shapes, agree 0.2793 | resources keep their names:    13 shapes, agree 0.1268 | agree by number offered: 3:0.279 4:0.281 5:0.280 6:0.280 7:0.291 9:0.282
+  4 winners:  32680 tables,    16 shapes, agree 0.1146 | resources keep their names:    68 shapes, agree 0.0366 | agree by number offered: 4:0.114 5:0.114 6:0.117 7:0.113 9:0.115 14:0.117
+  5 winners:  27071 tables,    78 shapes, agree 0.0503 | resources keep their names:   396 shapes, agree 0.0097 | agree by number offered: 5:0.050 6:0.052 7:0.050 9:0.050 14:0.051 25:0.040
+  6 winners:  18299 tables,   408 shapes, agree 0.0110 | resources keep their names:  1657 shapes, agree 0.0023 | agree by number offered: 6:0.011 7:0.011 9:0.011 14:0.011 25:0.011
+  7 winners:  12126 tables,  1370 shapes, agree 0.0030 | resources keep their names:  3961 shapes, agree 0.0006 | agree by number offered: 7:0.003 9:0.003 14:0.003 25:0.003
+
+rise together (common factor sd 1, own sd .5)
+  3 winners:  24213 tables,     4 shapes, agree 0.2814 | resources keep their names:    13 shapes, agree 0.1100 | agree by number offered: 3:0.272 4:0.281 5:0.276 6:0.283 7:0.275 9:0.287 14:0.281 25:0.288
+  4 winners:   6061 tables,    16 shapes, agree 0.1014 | resources keep their names:    68 shapes, agree 0.0313 | agree by number offered: 5:0.099 6:0.111 7:0.105 9:0.102 14:0.098 25:0.100
+  5 winners:   1173 tables,    71 shapes, agree 0.0395 | resources keep their names:   249 shapes, agree 0.0078 | agree by number offered: 14:0.038 25:0.041
+  6 winners:    206 tables,   106 shapes, agree 0.0108 | resources keep their names:   170 shapes, agree 0.0022 | agree by number offered:

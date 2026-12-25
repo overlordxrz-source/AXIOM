@@ -1,0 +1,34 @@
+laws rebuilt 4694 | 43: (x*y) (y*x) | 4512: (x*(y*z)) ((x*y)*z) | 4582: (x*(y*z)) ((w*u)*v)
+laws equal to their own mirror image 84
+
+== as registered (no mirror images) ==
+implied 8173585 | refuted 13855025 | contradictions 0 | settled 22028610 | open 332 | by small tables 13852793 | remainder 2232
+rule       U = 10 N = 10 | N counting only ways marked finite 3
+   ManuallyProved/Equation 347/385; Generated/FinitePoly[finite] 223/1588; LinearOps[finite] 117/126; Confluence 115/136; Generated/Greedy 36/45; Asterix 7/9; Generated/FinSearch[finite] 6/1358; ThreeC 2/2; InfModel 1/2; Obelix 1/1
+hand apart U = 30 N = 30 | N counting only ways marked finite 3
+all apart  U = 33 N = 33 | N counting only ways marked finite 3
+   Generated/FinitePoly[finite] 223/1588; ManuallyProved/Equation1661 148/148; LinearOps[finite] 117/126; ManuallyProved/Equation1659 74/76; Confluence1 47/56; ManuallyProved/Equation1076 38/62; Generated/Greedy 36/45; Confluence4 21/23; Confluence2 18/38; Confluence3 16/34; ManuallyProved/Equation1701 15/15; ManuallyProved/Equation1648 12/18; ManuallyProved/Equation1692 11/11; Asterix 7/9; ManuallyProved/Equation73 7/7; Generated/FinSearch[finite] 6/1358; ManuallyProved/Equation1117 5/7; ManuallyProved/Equation713 5/5; ManuallyProved/Equation1722 5/5; ManuallyProved/Equation917 4/4; ManuallyProved/Equation3342 4/4; ManuallyProved/Equation1289 4/4; ManuallyProved/Equation1447 3/3; ManuallyProved/Equation1729 2/4; ManuallyProved/Equation1437 2/4; ManuallyProved/Equation1526 2/3; ThreeC2 2/2; ManuallyProved/Equation3308 2/2; ManuallyProved/Equation1323 1/2; InfModel 1/2; Obelix 1/1; ManuallyProved/Equation63 1/1; ManuallyProved/Equation1516 1/1
+remainder pairs refuted by a way marked finite 1712 | only by ways not marked finite 520
+open pairs 332 | laws on the left 52 [(2531, 40), (1167, 37), (2000, 37), (3161, 16), (1924, 15), (1839, 13), (2093, 12), (3116, 12), (1895, 11), (2460, 8), (2712, 8), (261, 7)] | laws on the right 155
+is the mirror map a symmetry of the implied pairs? pairs that differ: 0
+refuted pairs whose mirror image is not refuted: 332 | implied and mirror refuted (must be 0) 0
+open pairs whose mirror image is settled: 332 (refuted 332 , implied 0 )
+
+== with the 21 unproven facts ==
+implied 8173585 | refuted 13855025 | contradictions 0 | settled 22028610 | open 332 | by small tables 13852793 | remainder 2232
+rule       U = 11 N = 10 | N counting only ways marked finite 3
+   ManuallyProved/Equation 347/385; Generated/FinitePoly[finite] 223/1588; LinearOps[finite] 117/126; Confluence 83/136; Generated/Greedy 36/45; Asterix 7/9; Generated/FinSearch[finite] 6/1358; ThreeC 2/2; InfModel 1/2; Obelix 1/1; Generated/Confluence 0/33
+hand apart U = 31 N = 30 | N counting only ways marked finite 3
+all apart  U = 34 N = 33 | N counting only ways marked finite 3
+   Generated/FinitePoly[finite] 223/1588; ManuallyProved/Equation1661 148/148; LinearOps[finite] 117/126; ManuallyProved/Equation1659 74/76; ManuallyProved/Equation1076 38/62; Generated/Greedy 36/45; Confluence1 21/56; Confluence4 21/23; Confluence2 18/38; Confluence3 16/34; ManuallyProved/Equation1701 15/15; ManuallyProved/Equation1648 12/18; ManuallyProved/Equation1692 11/11; Asterix 7/9; ManuallyProved/Equation73 7/7; Generated/FinSearch[finite] 6/1358; ManuallyProved/Equation1117 5/7; ManuallyProved/Equation713 5/5; ManuallyProved/Equation1722 5/5; ManuallyProved/Equation917 4/4; ManuallyProved/Equation3342 4/4; ManuallyProved/Equation1289 4/4; ManuallyProved/Equation1447 3/3; ManuallyProved/Equation1729 2/4; ManuallyProved/Equation1437 2/4; ManuallyProved/Equation1526 2/3; ThreeC2 2/2; ManuallyProved/Equation3308 2/2; ManuallyProved/Equation1323 1/2; InfModel 1/2; Obelix 1/1; ManuallyProved/Equation63 1/1; ManuallyProved/Equation1516 1/1; Generated/Confluence 0/33
+remainder pairs refuted by a way marked finite 1712 | only by ways not marked finite 520
+
+== with mirror images of every fact and implication ==
+implied 8173585 | refuted 13855357 | contradictions 0 | settled 22028942 | open 0 | by small tables 13852959 | remainder 2398
+rule       U = 10 N = 8 | N counting only ways marked finite 3
+   ManuallyProved/Equation 546/622; Generated/FinitePoly[finite] 210/1456; Confluence 164/204; LinearOps[finite] 114/116; Generated/Greedy 70/90; Asterix 14/14; Generated/FinSearch[finite] 6/1226; Obelix 2/2; ThreeC 0/2; InfModel 0/2
+hand apart U = 30 N = 28 | N counting only ways marked finite 3
+all apart  U = 33 N = 31 | N counting only ways marked finite 3
+   Generated/FinitePoly[finite] 210/1456; ManuallyProved/Equation1659 148/152; ManuallyProved/Equation1661 148/148; LinearOps[finite] 114/116; ManuallyProved/Equation1076 76/124; Generated/Greedy 70/90; Confluence1 38/54; Confluence2 36/76; Confluence3 32/68; Confluence4 32/36; ManuallyProved/Equation1701 30/30; ManuallyProved/Equation1648 24/36; ManuallyProved/Equation1692 22/22; ManuallyProved/Equation73 14/14; Asterix 14/14; ManuallyProved/Equation1117 10/14; ManuallyProved/Equation713 10/10; ManuallyProved/Equation1722 10/10; ManuallyProved/Equation917 8/8; ManuallyProved/Equation3342 8/8; ManuallyProved/Equation1289 8/8; Generated/FinSearch[finite] 6/1226; ManuallyProved/Equation1447 6/6; ManuallyProved/Equation1729 4/8; ManuallyProved/Equation1437 4/8; ManuallyProved/Equation1526 4/6; ManuallyProved/Equation3308 4/4; ManuallyProved/Equation1323 2/4; Obelix 2/2; ManuallyProved/Equation63 2/2; ManuallyProved/Equation1516 2/2; ThreeC2 0/2; InfModel 0/2
+remainder pairs refuted by a way marked finite 1578 | only by ways not marked finite 820
+python3 -I results/BORDERS/review/laws_review.py   29.60s user 7.04s system 92% cpu 39.508 total

@@ -1,0 +1,14 @@
+N 100 T 4 app 1 g(x,y) / g(f(x),y) | sizes up to 16: 0.1362 of all pairs (8465): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 100 T 4 app 1 g(x,y) / g(f(x),y) | sizes up to 17: 0.1362 of all pairs (8465): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 100 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 16: 0.1109 of all pairs (9442): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 100 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 17: 0.0991 of all pairs (8442): for function x: T1[f(x)]<-x; for values a,b: T2[a,g(b,a)]<-b; for function x: propose (T1[T2[x,t]],x) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 100 T 4 app 1 f(g(x,y)) / f(g(x,y)) | sizes up to 16: 0.1200 of all pairs (10208): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 100 T 4 app 1 f(g(x,y)) / f(g(x,y)) | sizes up to 17: 0.1200 of all pairs (10208): for function x: T1[x]<-x; for values a,b: T2[a,PROBLEM(a,b)]<-b; for function x: propose (x,T1[T2[x,t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table
+N 30 T 4 app 1 g(x,y) / g(f(x),y) | sizes up to 16: 1.0000 of all pairs (5036): try all pairs | try all pairs
+(run stopped here by the reviewer; the rest below was started separately)
+N 100 T 4 app 1 g(x,y) / g(f(x),y) | sizes up to 15: 1.0000 of all pairs (62158): try all pairs | try all pairs
+N 100 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 15: 1.0000 of all pairs (85150): try all pairs | try all pairs
+N 100 T 4 app 1 f(g(x,y)) / f(g(x,y)) | sizes up to 15: 1.0000 of all pairs (85100): try all pairs | try all pairs
+N 30 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 15: 1.0000 of all pairs (6254): try all pairs | try all pairs
+N 30 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 16: 1.0000 of all pairs (6254): try all pairs | try all pairs
+N 30 T 4 app 1 g(f(x),y) / g(f(x),y) | sizes up to 17: 0.8516 of all pairs (5326): for function x: T1[x]<-x; for values a,b: T2[a,g(a,b)]<-b; for function x: propose (x,T1[T2[f(x),t]]) | functions x: table; values a,b: table, two keys; loop x, partner from table

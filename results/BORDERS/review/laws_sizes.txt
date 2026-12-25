@@ -1,0 +1,18 @@
+laws rebuilt 4694 | 43: (x*y) (y*x) | 4512: (x*(y*z)) ((x*y)*z) | 4582: (x*(y*z)) ((w*u)*v)
+laws equal to their own mirror image 84
+folder All4x4Tables: 941 tables, of these with more than 4 places 330 , more than 5 199 , largest 197
+entries marked finite whose size cannot be read: Counter({'LinearOps': 31, 'SmallMagmas': 6, 'Z3Counterexamples': 4})
+
+mirror images False
+small = every table with at most 4 places, whatever the folder: refutes 13750100, remainder 104925 | U 13 N 9 (rule grouping): larger tables spelled out 64107/104287; ManuallyProved/Equation 347/6885; LinearOps 117/30521; Confluence 115/4507; Generated/Greedy 36/2076; Asterix 7/42; ThreeC 2/2; Obelix 1/4; InfModel 1/2; Z3Counterexamples 0/206; CentralGroupoids 0/190; WeakCentralGroupoids 0/22; StringMagmas 0/2
+small = every table with at most 5 places, whatever the folder: refutes 13831683, remainder 23342 | U 12 N 9 (rule grouping): larger tables spelled out 12187/22704; ManuallyProved/Equation 347/588; LinearOps 117/9947; Confluence 115/187; Generated/Greedy 36/198; Asterix 7/8; ThreeC 2/2; InfModel 1/2; Obelix 1/1; Z3Counterexamples 0/206; CentralGroupoids 0/184; WeakCentralGroupoids 0/22
+small = every table with at most 8 places, whatever the folder: refutes 13852563, remainder 2462 | U 11 N 9 (rule grouping): larger tables spelled out 1231/1824; ManuallyProved/Equation 347/508; LinearOps 117/443; Confluence 115/178; Generated/Greedy 36/64; Asterix 7/7; ThreeC 2/2; InfModel 1/2; Obelix 1/1; CentralGroupoids 0/160; WeakCentralGroupoids 0/22
+refuted by some table marked finite 13854505 | refuted, but by no table marked finite 520
+pairs in their 'small tables' bucket that need a table with more than 4 places from that folder: 105937
+
+mirror images True
+small = every table with at most 4 places, whatever the folder: refutes 13751592, remainder 103765 | U 13 N 7 (rule grouping): larger tables spelled out 57463/102829; ManuallyProved/Equation 546/13502; Confluence 164/4754; LinearOps 114/30672; Generated/Greedy 70/4092; Asterix 14/84; Obelix 2/8; CentralGroupoids 0/190; Z3Counterexamples 0/188; WeakCentralGroupoids 0/32; ThreeC 0/4; StringMagmas 0/4; InfModel 0/2
+small = every table with at most 5 places, whatever the folder: refutes 13832068, remainder 23289 | U 12 N 7 (rule grouping): larger tables spelled out 11585/22353; ManuallyProved/Equation 546/954; Confluence 164/312; LinearOps 114/10018; Generated/Greedy 70/320; Asterix 14/16; Obelix 2/2; Z3Counterexamples 0/188; CentralGroupoids 0/184; WeakCentralGroupoids 0/32; ThreeC 0/4; InfModel 0/2
+small = every table with at most 8 places, whatever the folder: refutes 13852603, remainder 2754 | U 11 N 7 (rule grouping): larger tables spelled out 1104/1818; ManuallyProved/Equation 546/868; Confluence 164/300; LinearOps 114/454; Generated/Greedy 70/128; Asterix 14/14; Obelix 2/2; CentralGroupoids 0/160; WeakCentralGroupoids 0/32; ThreeC 0/4; InfModel 0/2
+refuted by some table marked finite 13854537 | refuted, but by no table marked finite 820
+pairs in their 'small tables' bucket that need a table with more than 4 places from that folder: 103733
