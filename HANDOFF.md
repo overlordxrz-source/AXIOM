@@ -2,7 +2,7 @@
 *Kept short on purpose. Before and after any run that may happen only once, change and commit NOW first.*
 * `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md).*
 
-## NOW (25 December 2026, 12:31 EET)
+## NOW (25 December 2026, 12:35 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account), by the owner's word of 25 December ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Any other session: do not write, commit or start programs.
 **The owner's open requests, newest first:**
 1. Fix the forgetting ([message](research/directives/2026-12-25_STOP_FORGETTING.md)): **built, examined, cut down.** Gain in the blind exam 4.2 points (95.8 to 100), under the stop rule's 5: topic cards and topic helper dropped; brief, guard, search, short map and short handoff stay ([reading](results/MEMORY_EXAM/READING.md)). To tell the owner.
@@ -11,9 +11,11 @@
 
 |work|state|next step|
 |---|---|---|
-|**Loop count, PAIRS1**|**[registered](research/preregistrations/PAIRS1.md) 12:31; the ONE count is being started right after this commit.** If `results/PAIRS1/wide_count_0.txt` and `_1.txt` exist, it has been started: never start it a second time (a part without the last line "finished" and without a running program may be started once more, move the broken file aside)|read with `pairs_read.py` (command in the text); that reading is **preliminary**. Then recount.cpp ([commands](research/reviews/CHECK3_PAIRS1.md), section 4), by a fresh agent; the outcome on its `.pooled.txt` files is the verdict|
+|**Loop count, PAIRS1**|[registered](research/preregistrations/PAIRS1.md) 12:31 (e91b261), **the ONE count has run, 12:32 to 12:34, complete. Never again.** [First reading](results/PAIRS1/reading_first.txt), **preliminary**: A 54 met, C .001 met, D 29% met, N1 140 met, **N2 54 not met (asks 100): outcome 2, no pass, no learner, the owner decides about the field**|a fresh agent recounts with recount.cpp since 12:35 (`research/reviews/REVIEW_PAIRS1.md`); the outcome on its pooled table is the verdict. Then: records (list in this file, below), report to the owner with the question about the field|
 |**Astra's v2 points**|checked twice, records corrected ([answer](research/assessments/2026-12-25_ASTRA_REVIEW_V2_ANSWER.md)); the part about the count is still empty|add the count to the answer, tell the owner, ready-to-paste text for Astra|
 |**Join or history?**|proposed, needs training and so the owner's yes|after the findings are with the owner|
+
+**Records that wait for the verdict of the count:** the answer to Astra (section "The count"), WIPE section 7 (table), LIFT, ROADMAP, IDEAS-LEDGER, `research/exports/ASTRA_START_HERE.md`, forecasts #243 to #250.
 
 **Waiting for the owner:** the second F010 manuscript draft; any training; downloads (test of complementary failures); the stopped line "learning to discover".
 
