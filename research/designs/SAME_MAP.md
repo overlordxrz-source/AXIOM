@@ -24,7 +24,7 @@ Chance that two unrelated random cost tables agree, methods and resources rename
 
 Ranges: three cost models. Control: the same table in other units, with common costs added and names changed, is recognised in 100%. *Both forecasts missed:* I expected under .5% within .1, and over 1% for powers.
 ~~**Consequence: three winning methods are enough, if costs are exact counts.** With 30% noise on every cost the same table is recognised in only 8%, so measured running times will not do.~~
-**Withdrawn after review.** Three winners are not enough in general. Unrelated *maps* agree within .05 in .9% to 4.7% of pairs in the three cost models, and in **15% if costs grow with different powers of the size**: then the middle methods slide to one end of the scale and "within .05" says little. The chance must be computed for the cost model of the two problems, on a scale that keeps small costs apart. Costs must be known to about 1% to 2%.
+**Withdrawn after review.** Three winners are not shown to be enough. With the rule "within .05" unrelated pairs pass in .9% to 4.7% (three cost models, resources renamed; .2% to 1.3% with names fixed), and in up to **15% when costs grow with different powers of the size**. There the rule is too coarse: the middle methods slide to one end of the scale. First fix the measure of agreement, on a scale that keeps small costs apart, then compute the chance for the cost model at hand. Costs must be known to about 1% to 2%.
 With two winners nothing is left to compare: any two such maps agree after a change of units and names. *(The rule and forecasts of this section entered git together with the result, so "missed" rests on the prediction ledger, #215 and #216, not on git.)*
 
 ## 3. What a fair test needs
@@ -34,5 +34,5 @@ With two winners nothing is left to compare: any two such maps agree after a cha
 4. Rule: all numbers within .05 *on a scale that keeps small costs apart, with the chance computed beforehand for these cost models*. Rival: any pair of random tables from the same language, because one language can press its own shape on both problems.
 
 **We cannot run it today.** For our own world of search strategies the map over three prices was never computed, and among 50 settings only 3 families win. No second problem with three winners is ready.
-**Odds I would bet:** agreement within .05 for a pair that passes point 1: 3%, ~~that is hardly more than chance~~ *a guess; chance is .1% to 1% for the tables above and unknown for two problems from one language*. *Reason:* a map is made of the costs of particular recipes, and nothing we know forces those to agree without a translation.
+**Odds I would bet:** agreement within .05 for a pair that passes point 1: 3%, ~~that is hardly more than chance~~ *a guess, not derived; about equal to the corrected chance*. *Reason:* a map is made of the costs of particular recipes, and nothing we know forces those to agree without a translation.
 **Next cheap step:** compute the map over three prices for the present world. If fewer than three methods win there, this line rests until a richer language exists.

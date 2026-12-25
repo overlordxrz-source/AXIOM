@@ -7,3 +7,5 @@ S2 at most five textbook equations of mine lift N to 20 (.7)
 M1 k=3 chance figures of tables reproduced within 1.5 times (.85)
 M2 chance for the MAP itself (free factor in chains) at tolerance .05 above 1% in at least one of the three cost models (.75)
 M3 costs that grow with different powers of the size: tables agree within .05 in more than 3% (.7)
+--- scored after the runs
+L1 yes. L2 num yes (15), pick yes (26), bit yes (1). L3 yes with 8,000 loops (32; 31 with the overflow repaired), 19 with 2,000. S1 yes, yes. S2 NO (24 equations reach 19). M1 yes. M2 yes. M3 yes at size 10,000 (8%), no at size 100 (1.5%).

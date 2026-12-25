@@ -27,7 +27,7 @@ All loops with at most two running values are listed: the helper is updated with
 **Pass:** at least 20 mutually foreign loops (greedy choice, so a lower bound) in at least two of the three separate word families, **and** a random companion works for a given loop in less than 5% of cases (otherwise luck does it). **Fail:** the field is dropped for the wipe test.
 **Forecasts:** 20 foreign loops in two families (.6); chance below 5% (.7); both (.45).
 
-**Result: fail, both forecasts missed** ([num](../../results/LIFT/gate_0.txt), [0/1](../../results/LIFT/gate_1.txt), [pick](../../results/LIFT/gate_2.txt); exact on these lists, one sample of 2,000 loops; [reviewed](../reviews/REVIEW_SAME_MAP_STOCKS_LIFT.md): on the full lists **15, 1 and 26**, luck .093, .063, .061; the gate still fails).
+**Result: fail, both forecasts missed** ([num](../../results/LIFT/gate_0.txt), [0/1](../../results/LIFT/gate_1.txt), [pick](../../results/LIFT/gate_2.txt); exact on these lists, one sample of 2,000 loops; [reviewed](../reviews/REVIEW_SAME_MAP_STOCKS_LIFT.md): on the full lists **15, 1 and 26**, luck .093, .063, .061; the gate still fails. Loops that no single companion solves were left out by the program; the rule's text did not say so. Read word for word, with those loops counted as foreign to all, two families would pass; why the fail is kept: [WIPE, section 7](WIPE.md)).
 |family of words|mutually foreign loops (floor 20)|a random companion works (limit .05)|
 |---|---|---|
 |num: add, max, min|13|.094|
