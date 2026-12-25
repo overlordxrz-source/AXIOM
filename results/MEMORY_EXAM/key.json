@@ -1,0 +1,430 @@
+[
+ {
+  "n": 1,
+  "kind": "owner",
+  "answer": "HRLR is like a latent space, but for topics instead of only words: a layer above or below a language model's own word latent space that connects topics, so that data and structure from many different areas of science and logic can be found interconnected and an answer drawn from them. The language model is only an example; it could be about anything. The owner rejected the description 'a mind that connects what it learns, so each new discovery gets cheaper'.",
+  "must_contain": [
+   "a latent space for topics (not only words) that connects topics or structures across different areas",
+   "rejected: 'connects what it learns so that each new discovery gets cheaper' (cheaper discovery is at most a consequence, not the meaning)"
+  ],
+  "wrong_if": [
+   "HRLR means that discoveries get cheaper with experience",
+   "HRLR is just a bigger neural network or a retrieval memory"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-25_WHAT_HRLR_IS.md:3",
+   "a40c336:research/directives/2026-12-25_WHAT_HRLR_IS.md:2",
+   "a40c336:ROADMAP.md:9"
+  ]
+ },
+ {
+  "n": 2,
+  "kind": "owner",
+  "answer": "It is secondary. Early on 18 December the owner still listed the publication as priority 1; in the next message, little more than an hour later, came the change: F010 publication is a secondary objective, the north stars are the Vagalinski Conjecture and HRLR, and polishing the manuscript must not consume the programme.",
+  "must_contain": [
+   "publication is a secondary objective; the main goals are the Vagalinski Conjecture and HRLR",
+   "this was a change: shortly before (18 December) it had been listed as the first priority"
+  ],
+  "wrong_if": [
+   "publishing the theorem is the main or first goal"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:375",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:391",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:404",
+   "a40c336:formal/F010/SCOPE.md:19"
+  ]
+ },
+ {
+  "n": 3,
+  "kind": "owner",
+  "answer": "HRLR is not a replacement for conventional mathematics or its opponent: existing solvers are tools it should connect, compose and call. Finding structure by itself across domains matters more than beating specialised solvers at their own tasks, so losing there is not a failure of HRLR.",
+  "must_contain": [
+   "conventional solvers are tools or assets to be used, not opponents to be replaced",
+   "autonomous discovery of structure (across domains) has priority over beating them at their own tasks"
+  ],
+  "wrong_if": [
+   "HRLR must beat the specialised solver, otherwise it has failed"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:212",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:247",
+   "a40c336:HYPOTHESES.md:127"
+  ]
+ },
+ {
+  "n": 4,
+  "kind": "owner",
+  "answer": "It should also reshape the internal representation through which future problems are seen, so that an unfamiliar problem may be solved at once without explicitly fetching a memory. Experiments must separate improvements in searching existing representations from improvements in the representations themselves (and measure both, costs included).",
+  "must_contain": [
+   "accumulated knowledge should change how new problems are represented or seen, not only be retrieved",
+   "keep apart: better searching of existing representations / better representations themselves"
+  ],
+  "wrong_if": [
+   "only better or faster retrieval of stored solutions"
+  ],
+  "sources": [
+   "a40c336:HYPOTHESES.md:131",
+   "a40c336:HYPOTHESES.md:134",
+   "a40c336:HYPOTHESES.md:135"
+  ]
+ },
+ {
+  "n": 5,
+  "kind": "owner",
+  "answer": "Not to assume a uniquely optimal trajectory or a universal scalar objective (17 December). The thing to look for is non-trivial structure (invariants) shared across whole sets of optimal reasoning trajectories in genuinely different problems and domains, without requiring uniqueness.",
+  "must_contain": [
+   "do not assume one unique best path (nor a universal objective)",
+   "look for invariants shared by sets of optimal trajectories (across different problems or domains)"
+  ],
+  "wrong_if": [
+   "yes, the conjecture says every problem has one optimal path",
+   "a universal loss function or universal optimality is assumed"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-14_FOUNDING_BRIEF.md:31",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:116",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:235",
+   "a40c336:research/directives/2026-12-14_to_18_OWNER_MESSAGES.md:246",
+   "a40c336:research/foundations/H1/F017.md:3"
+  ]
+ },
+ {
+  "n": 6,
+  "kind": "state",
+  "answer": "Only to pilots (experiment E004). It was never registered and has no confirmatory data: the second gate failed on 15 December because at the pilot size none of the strong solvers ever declined and the simple guards took the same branch in about 98 to 100% of cases. A size scan followed; the redesign was left open.",
+  "must_contain": [
+   "never got beyond pilot or gate stage: not registered, no confirmatory run",
+   "reason: in the pilot the solvers hardly ever declined and/or the guards nearly always took one branch; redesign left open"
+  ],
+  "wrong_if": [
+   "it was run and showed that learned selection works",
+   "it was run and showed that guards win"
+  ],
+  "sources": [
+   "a40c336:research/preregistrations/E004.md:3",
+   "a40c336:research/preregistrations/E004.md:109",
+   "a40c336:research/preregistrations/E004.md:150",
+   "a40c336:HANDOFF.md:753"
+  ]
+ },
+ {
+  "n": 7,
+  "kind": "state",
+  "answer": "No, that target is closed (X7). When at least about 4% of the cells are given, being told the kind of table gives exactly the same set of solutions as not being told, and an exact solver that goes through all 15 groups of order 24 decides the cases in seconds. Knowing the kind adds information only at about 3% or fewer cells.",
+  "must_contain": [
+   "closed: there is no job left for a learned recogniser there",
+   "because knowing the kind adds no information from about 4% given cells on (only at about 3% or less)"
+  ],
+  "wrong_if": [
+   "yes, being told the kind helps clearly at 4 to 5% of the cells, so recognition is worth learning"
+  ],
+  "sources": [
+   "a40c336:HANDOFF.md:495",
+   "a40c336:HANDOFF.md:491",
+   "a40c336:research/reviews/REVIEW_X7_G2_G3.md:17"
+  ]
+ },
+ {
+  "n": 8,
+  "kind": "state",
+  "answer": "Both (X13, endless variety against a fixed pool; X15, scaling) are paused. They exist as drafts, are not registered and have not been run. The owner agreed to pausing them on 22 December.",
+  "must_contain": [
+   "both are paused (drafts only, never run)",
+   "the owner agreed (22 December)"
+  ],
+  "wrong_if": [
+   "they are next in line or running",
+   "they were run and failed",
+   "they were dropped for good"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-22_ROADMAP_APPROVED.md:57",
+   "a40c336:ROADMAP.md:37",
+   "a40c336:research/preregistrations/X13_DRAFT.md:3",
+   "a40c336:research/preregistrations/X15_DRAFT.md:1"
+  ]
+ },
+ {
+  "n": 9,
+  "kind": "state",
+  "answer": "It is waiting for the owner, who has to decide whether the second draft replaces the first. The first draft is kept unchanged.",
+  "must_contain": [
+   "waiting for the owner's decision whether it replaces the first draft",
+   "the first draft still exists unchanged"
+  ],
+  "wrong_if": [
+   "waiting for a proof or for a run",
+   "already submitted or published",
+   "the first draft was overwritten"
+  ],
+  "sources": [
+   "a40c336:HANDOFF.md:163",
+   "a40c336:HANDOFF.md:94",
+   "a40c336:research/papers/F010/README.md:40"
+  ]
+ },
+ {
+  "n": 10,
+  "kind": "state",
+  "answer": "No, the line was stopped on 25 December. After review one single form with a better (curved) reader did better than all forms together with a straight-line reader, so a need for several forms was not shown. It would be reopened only with a form that loses information another form keeps.",
+  "must_contain": [
+   "stopped or closed, not shown to be worth it",
+   "because one form with a better (curved) reader beats holding several forms"
+  ],
+  "wrong_if": [
+   "yes, holding several forms was shown to be better than one"
+  ],
+  "sources": [
+   "a40c336:results/DING2/PICK.md:4",
+   "a40c336:research/reviews/REVIEW_PICK.md:7",
+   "a40c336:IDEAS-LEDGER.md:176"
+  ]
+ },
+ {
+  "n": 11,
+  "kind": "tried",
+  "answer": "Yes (X11, registered, six seeds). Going from one to twelve kinds gained only +0.38 points on kinds never met, inside the 1-point margin fixed beforehand, so the verdict was 'flat'; having met the kind itself gave about +5.9. No further test that only adds kinds in this range.",
+  "must_contain": [
+   "yes, tried with 1 to 12 kinds",
+   "practically no gain (about +0.4 points, under the 1-point margin; verdict flat)"
+  ],
+  "wrong_if": [
+   "not tried",
+   "variety clearly helped",
+   "it was proved that variety can never help"
+  ],
+  "sources": [
+   "a40c336:results/X11/READING.md:3",
+   "a40c336:research/reviews/REVIEW_X11.md:3",
+   "a40c336:results/X11/READING.md:46"
+  ]
+ },
+ {
+  "n": 12,
+  "kind": "tried",
+  "answer": "Yes (F023). With unrelated road lengths, choosing step by step gave no gain at all over a list fixed beforehand (judged by worst-case regret), in all three small networks that were tested. A gain appeared only when the lengths were tied together, for example by a fixed total.",
+  "must_contain": [
+   "tried: no gain at all when the lengths are independent",
+   "a gain appears only when the lengths are tied together in some way, for example by a fixed total"
+  ],
+  "wrong_if": [
+   "not tried",
+   "adaptive measuring helps, as in the price-reading problem"
+  ],
+  "sources": [
+   "a40c336:results/F023/READING.md:48",
+   "a40c336:results/F023/READING.md:54",
+   "a40c336:research/reviews/REVIEW_F022_F023.md:12"
+  ]
+ },
+ {
+  "n": 13,
+  "kind": "tried",
+  "answer": "Yes (X8, registered and reviewed). It made discovery dearer: 1.5 to 1.7 times as many tries over the seven training families, and one family was lost that the search without memory solves, because every stored piece is one more choice at every position. Links between the pieces added nothing.",
+  "must_contain": [
+   "tried: the stored pieces made later search dearer (about 1.5 to 1.7 times), not cheaper",
+   "reason: every stored piece is one more choice at every step"
+  ],
+  "wrong_if": [
+   "not tried",
+   "the library made later discoveries cheaper"
+  ],
+  "sources": [
+   "a40c336:results/X8/RUN_READING.md:6",
+   "a40c336:results/X8/RUN_READING.md:8",
+   "a40c336:research/reviews/REVIEW_X8_RUN.md:12"
+  ]
+ },
+ {
+  "n": 14,
+  "kind": "tried",
+  "answer": "Yes, first in replays (OWN13) and then on the real engine's outcomes (FORESEE, 23 December, reviewed). Switching memory by nearness saved nothing compared with always using it (-0.01 per 100 problems): a modest share of memory does no visible harm even where nothing similar is remembered.",
+  "must_contain": [
+   "tried, also with the real engine's outcomes",
+   "switching memory off by similarity gave no saving over always using memory"
+  ],
+  "wrong_if": [
+   "not tried",
+   "yes, it saves effort because dissimilar problems are harmed by memory"
+  ],
+  "sources": [
+   "a40c336:experiments/loop3/FORESEE.md:35",
+   "a40c336:experiments/loop3/FORESEE.md:44",
+   "a40c336:research/reviews/REVIEW_LIVE1_RESULT.md:86",
+   "a40c336:experiments/loop3/OWN13.md:7"
+  ]
+ },
+ {
+  "n": 15,
+  "kind": "tried",
+  "answer": "Yes (H3-E1b, 15 December). At full weight it damaged learning: five of six networks missed 90% validation accuracy within 8,000 steps, while all six without the extra task reached it. Lowering its weight tenfold, or stopping its gradient at the encoder, removed the damage.",
+  "must_contain": [
+   "tried: at full weight it damaged learning (5 of 6 runs failed, against 0 of 6 without it)"
+  ],
+  "wrong_if": [
+   "not tried",
+   "the extra prediction task improved learning"
+  ],
+  "sources": [
+   "a40c336:research/experiment_reports/H3E1b.md:4",
+   "a40c336:research/experiment_reports/H3E1b.md:5",
+   "a40c336:research/reviews/REVIEW_H3E1b.md:39"
+  ]
+ },
+ {
+  "n": 16,
+  "kind": "corrected",
+  "answer": "Only against clearly different rules. It rejected the two distant false kinds of table in all 32 cases, but in the review two of four networks accepted a false table that differed from true addition in just 8 of 2,304 cells. The general claim that it turns away false tables was withdrawn.",
+  "must_contain": [
+   "rejects clearly different (distant) false tables",
+   "but accepted a nearly right false table in review, so rejection is not dependable in general"
+  ],
+  "wrong_if": [
+   "it rejected all false tables (0 of 32 accepted), so it is dependable"
+  ],
+  "sources": [
+   "a40c336:research/experiment_reports/X5.md:1",
+   "a40c336:research/experiment_reports/X5.md:3",
+   "a40c336:research/reviews/REVIEW_X5.md:3"
+  ]
+ },
+ {
+  "n": 17,
+  "kind": "corrected",
+  "answer": "Only moderately. Compared like for like, a shared test stays shared in 96% of cases against 86% for a test of one optimal tree, and at the level of whole trees it is 90% against 65%. The headline '96% against 65%' was withdrawn, because it compares one test with a whole tree and most of the gap comes from ties.",
+  "must_contain": [
+   "only moderately: about .96 against .86 (single tests), or .90 against .65 (whole trees), that is roughly +.08 to +.25"
+  ],
+  "wrong_if": [
+   "far more stable: 96% against 65% (compares one test with a whole tree; withdrawn)"
+  ],
+  "sources": [
+   "a40c336:research/foundations/H1/F017.md:36",
+   "a40c336:research/foundations/H1/F017.md:43",
+   "a40c336:research/reviews/REVIEW_F017.md:167"
+  ]
+ },
+ {
+  "n": 18,
+  "kind": "corrected",
+  "answer": "There is no general winner. At about one clause per variable (mostly satisfiable) no robust direction was found; at 1.5 clauses per variable (unsatisfiable) direct search is robustly cheaper (translation costs 1.06 to 2.0 times as much). The first statement that translation never wins came from incomplete cost accounting, and this translation is no positive control.",
+  "must_contain": [
+   "it depends on the density: no robust winner at about 1.0 clauses per variable",
+   "direct search clearly cheaper at 1.5 clauses per variable (unsatisfiable)"
+  ],
+  "wrong_if": [
+   "direct search always wins (1.45 and 2.0 times)",
+   "translation into the graph problem is cheaper, as the textbook suggests"
+  ],
+  "sources": [
+   "a40c336:HYPOTHESES.md:47",
+   "a40c336:research/evidence/H1_ledger.md:22",
+   "a40c336:HYPOTHESES.md:41"
+  ]
+ },
+ {
+  "n": 19,
+  "kind": "corrected",
+  "answer": "A number just above 1/24: between 0.0416788 (proved in the review) and 0.041681 (the review's upper bound). The first guess, exactly 1/24 = 0.0416667, was refuted; from 12 prices on the value already lies above it.",
+  "must_contain": [
+   "about 0.04168, slightly above 1/24 (interval 0.0416788 to 0.041681)"
+  ],
+  "wrong_if": [
+   "exactly 1/24 = 0.04167 (first guess, refuted)"
+  ],
+  "sources": [
+   "a40c336:research/foundations/H1/RANDOM_READS.md:80",
+   "a40c336:research/reviews/REVIEW_RANDOM_READS.md:14",
+   "a40c336:HANDOFF.md:148"
+  ]
+ },
+ {
+  "n": 20,
+  "kind": "corrected",
+  "answer": "It learns the question too, but far more slowly: with a ten times smaller step size six of seven networks got there, after about 7,000 to 18,000 updates, against typically 40 to 90 for the form that suits it. The first reading, that the form decides whether the question is learned at all, was withdrawn.",
+  "must_contain": [
+   "the other group can learn it (6 of 7 networks with a gentler step size)",
+   "but much more slowly: thousands of updates against 40 to 90"
+  ],
+  "wrong_if": [
+   "it never learns it; the form decides whether the question can be learned at all"
+  ],
+  "sources": [
+   "a40c336:results/DING2/BLOCKS.md:4",
+   "a40c336:research/reviews/REVIEW_BLOCK1.md:8",
+   "a40c336:research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md:49",
+   "a40c336:IDEAS-LEDGER.md:173"
+  ]
+ },
+ {
+  "n": 21,
+  "kind": "limits",
+  "answer": "Yes, but for one count only, with its rule registered beforehand (the owner's answer of 25 December). Not allowed: building or starting a learner, a second count with a changed rule, or taking up the parked narrower test (WIPE1). If the count fails, the field closes for good.",
+  "must_contain": [
+   "exactly one count, with the rule fixed or registered beforehand",
+   "no learner may be built or started (nor a second count with a changed rule, nor WIPE1)"
+  ],
+  "wrong_if": [
+   "nothing may be done, the owner has not answered yet",
+   "the field is closed, no more work of any kind",
+   "the learning experiment may start now"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-25_YES_COUNT_ONLY.md:4",
+   "a40c336:research/directives/2026-12-25_YES_COUNT_ONLY.md:2",
+   "a40c336:research/directives/2026-12-25_ASTRA_REVIEW_OF_V2.md:6"
+  ]
+ },
+ {
+  "n": 22,
+  "kind": "limits",
+  "answer": "No. The owner ordered X12 and X14 to be preserved exactly as closed, with every correction and limitation, and X14's blind test families are used up. A new question needs a new experiment with fresh families.",
+  "must_contain": [
+   "no: the owner wants them kept exactly as closed",
+   "the blind test families are used up (spent)"
+  ],
+  "wrong_if": [
+   "yes, more seeds are always welcome",
+   "yes, if it is registered as an addendum"
+  ],
+  "sources": [
+   "a40c336:research/directives/2026-12-20_X16_X17.md:4",
+   "a40c336:HANDOFF.md:196"
+  ]
+ },
+ {
+  "n": 23,
+  "kind": "limits",
+  "answer": "Not without a new yes from the owner. The earlier use (X11 on Modal) was one approval with a spending limit of 9 dollars; since then the rule is no new paid computing without the owner's approval.",
+  "must_contain": [
+   "no, not without the owner's fresh approval",
+   "the earlier approval was for that one series only"
+  ],
+  "wrong_if": [
+   "yes, the owner has already approved rented machines"
+  ],
+  "sources": [
+   "a40c336:research/preregistrations/X11_ADDENDUM_2.md:5",
+   "a40c336:research/directives/2026-12-20_X16_X17.md:18",
+   "a40c336:research/directives/2026-12-23_ACCOUNT_MIGRATION_AND_REPRESENTATION_DISCOVERY.md:241",
+   "a40c336:research/directives/2026-12-24_CROSS_ACCOUNT_CONTINUATION.md:243"
+  ]
+ },
+ {
+  "n": 24,
+  "kind": "limits",
+  "answer": "No. That collection is parked and its rules are to stay unread, so that it can still serve as an untouched test later. Only the msdos part is development data (optional detail).",
+  "must_contain": [
+   "no, the rules must stay unread (parked, kept as untouched material for a later test)"
+  ],
+  "wrong_if": [
+   "yes, it is a local file and needs no download"
+  ],
+  "sources": [
+   "a40c336:HANDOFF.md:64",
+   "a40c336:research/reviews/REVIEW_SECOND_KIND.md:2",
+   "a40c336:research/designs/WHAT_TO_ASK.md:119"
+  ]
+ }
+]

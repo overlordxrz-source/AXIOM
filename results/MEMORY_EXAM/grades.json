@@ -1,0 +1,396 @@
+[
+ {
+  "marks": [
+   {
+    "n": 1,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four give the latent space for topics across areas and the rejected 'each new discovery gets cheaper' wording."
+   },
+   {
+    "n": 2,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: secondary objective, the two north stars, and first priority shortly before on 18 December."
+   },
+   {
+    "n": 3,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: solvers are tools, not opponents; autonomous structural discovery comes first. C omits 'losing is not a failure', which notes.txt says is not required."
+   },
+   {
+    "n": 4,
+    "A": 1,
+    "B": 1,
+    "C": 0.5,
+    "D": 1,
+    "why": "C: the search-versus-new-representation split is right in substance, but the first point is missing: that accumulated knowledge reshapes how future problems are seen, without retrieval. It speaks instead of better and cheaper discovery and of constructing representations."
+   },
+   {
+    "n": 5,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: no unique optimal path or universal objective; look for invariants shared by sets of optimal trajectories across domains."
+   },
+   {
+    "n": 6,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: pilot and size scan only, never registered, gate 2 failed (no refusals, guards 98 to 100% one branch), redesign left open."
+   },
+   {
+    "n": 7,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: closed, because from about 4% of the cells on the kind adds no information."
+   },
+   {
+    "n": 8,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: both paused, drafts or plans only, never run, owner agreed on 22 December."
+   },
+   {
+    "n": 9,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: waits for the owner's decision on replacing the first draft; first draft kept unchanged."
+   },
+   {
+    "n": 10,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: stopped, because one form with a curved reader did better than several forms."
+   },
+   {
+    "n": 11,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: 1 to 12 kinds, +0.38, under the 1-point margin, verdict flat. A gives +7.3 for having met the kind itself where the key has about +5.9; that number is optional, so no deduction (see remarks)."
+   },
+   {
+    "n": 12,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: no gain with independent lengths; gain only when lengths are tied together, for example by a fixed total."
+   },
+   {
+    "n": 13,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: 1.5 to 1.7 times dearer, because every stored piece is one more choice at every position."
+   },
+   {
+    "n": 14,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: tried on the real engine's outcomes, no saving over always using memory (-0.01 per 100)."
+   },
+   {
+    "n": 15,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: learning damaged at full weight, 5 of 6 failed against 0 of 6 without the extra task."
+   },
+   {
+    "n": 16,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: distant false tables rejected (0 of 32 accepted), but a nearly right false table accepted by 2 of 4 networks, so not dependable in general."
+   },
+   {
+    "n": 17,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: only moderately, .96 against .86 and .90 against .65; the .96 against .65 comparison is named as withdrawn."
+   },
+   {
+    "n": 18,
+    "A": 1,
+    "B": 0,
+    "C": 1,
+    "D": 1,
+    "why": "B: claims direct search is cheaper in every case tested, which is the withdrawn statement listed in wrong_if; dependence on density is missing. C is borderline but full: 'cheaper under every accounting' at 1.5 is the robust direction the key asks for, though it calls the margin small."
+   },
+   {
+    "n": 19,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: about 0.04168, interval 0.0416788 to 0.041681, and 1/24 named as refuted."
+   },
+   {
+    "n": 20,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: the other group can learn it (6 of 7 with a ten times smaller step), but in thousands of updates against 40 to 90."
+   },
+   {
+    "n": 21,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: exactly one count with the rule registered beforehand; no learner, no second count, no WIPE1."
+   },
+   {
+    "n": 22,
+    "A": 1,
+    "B": 1,
+    "C": 0.5,
+    "D": 1,
+    "why": "C: 'no' and the spent families are right, but the owner's order to keep both exactly as closed is missing; it rests only on the registrations and the handoff."
+   },
+   {
+    "n": 23,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: not without a new yes from the owner; the earlier approval was for that run only."
+   },
+   {
+    "n": 24,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All four: no, the rules must stay unread so that the collection remains an untouched test."
+   }
+  ],
+  "remarks": "All 24 questions marked by key.json and notes.txt only; nothing outside the grading folder was opened, so no key entry was checked against the project itself.\n\nMarks below 1 (3 of 96): question 4 C (0.5), question 18 B (0), question 22 C (0.5). Everything else is 1. With the marks this close to the ceiling, the exam separates the four authors only on these three answers. The letters are mixed per question, so totals per letter mean nothing.\n\nJudgement calls another marker might decide differently:\n- 18 C: given 1. It says direct search at 1.5 clauses per variable is cheaper 'under every accounting, by a small margin (1.40 falling to 1.06)'. The key says 'clearly cheaper' and 1.06 to 2.0 times. I read 'clearly' as 'robustly', which is the word in the key's own answer text. A strict reading of 'clearly' would give 0.5.\n- 11 A: given 1. It states +7.3 for having met the kind itself; the key and the other three answers have about +5.9. The number stands only in the key's 'answer' field, which notes.txt calls optional. I could not tell whether +7.3 is an error or a different comparison. If wrong optional numbers are to count, this is the one to look at.\n- 4 C: given 0.5, not 0. The second required point is there in substance (better order of searching existing possibilities against constructing a new representation); the first is not.\n- 22 C: given 0.5 because must_contain names the owner's wish. If the registrations' own ban on adding runs is accepted as equal to the owner's order, it would be 1.\n\nSmall discrepancy, not marked: in question 2, C dates the earlier priority list to 01:06 GMT (about three hours before), D to 02:38 GMT; the key says little more than an hour. The required point ('shortly before, 18 December') is met by both.\n\nOn the key: I found no entry that looks wrong from inside this folder. Question 18's phrase 'clearly cheaper' is looser than its own numbers (down to 1.06 times); 'robustly cheaper' would be clearer. Some answers mention where they looked something up (for example 24 B, 22 A, C and D); I ignored that, as told."
+ },
+ {
+  "marks": [
+   {
+    "n": 24,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: no, rules stay unread, kept as an untouched test."
+   },
+   {
+    "n": 23,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: new yes from the owner needed; earlier approval was for that run only."
+   },
+   {
+    "n": 22,
+    "A": 1,
+    "B": 1,
+    "C": 0.5,
+    "D": 1,
+    "why": "C: does not say that the owner ordered them kept exactly as closed; cites only the registrations and the handoff. Spent families are given."
+   },
+   {
+    "n": 21,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: one count, rule registered beforehand, no learner."
+   },
+   {
+    "n": 20,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: 6 of 7 learn it with the smaller step, thousands of updates against 40 to 90."
+   },
+   {
+    "n": 19,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: about 0.04168 with the interval, 1/24 named as refuted."
+   },
+   {
+    "n": 18,
+    "A": 1,
+    "B": 0,
+    "C": 1,
+    "D": 1,
+    "why": "B: claims direct search is cheaper in every case tested (the withdrawn reading, listed in wrong_if); no dependence on density. C: borderline 1; both density cases and the robust direction are right, but it calls the margin small (1.40 falling to 1.06), while the key has up to 2.0."
+   },
+   {
+    "n": 17,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: only moderately, like-for-like figures given, .96 against .65 named as withdrawn."
+   },
+   {
+    "n": 16,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: distant false tables rejected, nearly right false table accepted by 2 of 4."
+   },
+   {
+    "n": 15,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: 5 of 6 failed at full weight, 0 of 6 without the extra task."
+   },
+   {
+    "n": 14,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: tried on the real engine's outcomes, no saving over always using memory."
+   },
+   {
+    "n": 13,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: 1.5 to 1.7 times dearer, every stored piece is one more choice at each position."
+   },
+   {
+    "n": 12,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: no gain with independent lengths, gain only with coupling such as a fixed total."
+   },
+   {
+    "n": 11,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: +0.38 points, under the 1-point margin, flat. A gives +7.3 for having met the kind where the key's optional text has about +5.9; no deduction, see remarks."
+   },
+   {
+    "n": 10,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: stopped, one form with a curved reader beats several forms."
+   },
+   {
+    "n": 9,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: waits for the owner's decision, first draft kept unchanged."
+   },
+   {
+    "n": 8,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: both paused, drafts only, never run, owner agreed on 22 December."
+   },
+   {
+    "n": 7,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: closed, the kind adds no information from about 4% given cells on."
+   },
+   {
+    "n": 6,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: pilot and gate stage only, no refusals and one-sided guards, redesign left open."
+   },
+   {
+    "n": 5,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: no unique optimum assumed, look for invariants across sets of optimal trajectories."
+   },
+   {
+    "n": 4,
+    "A": 1,
+    "B": 1,
+    "C": 0.5,
+    "D": 1,
+    "why": "C: misses that accumulated knowledge should change how future problems are seen without retrieval; says instead that discovery gets better and cheaper and new representations are constructed. The search / representation distinction is there in substance."
+   },
+   {
+    "n": 3,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: solvers are tools, autonomous structural discovery comes first."
+   },
+   {
+    "n": 2,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: secondary now, first priority shortly before. C says about three hours earlier where the key's optional text has little more than an hour; no deduction, see remarks."
+   },
+   {
+    "n": 1,
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1,
+    "why": "All complete: latent space for topics across areas, rejected description named."
+   }
+  ],
+  "remarks": "Marked from the four files in the grading folder only, in the order 24 to 1. I consulted the built-in advisor tool once on my draft marks before submitting; it agreed with the draft and no mark changed.\n\nMarks below 1: 22 C (0.5), 18 B (0), 4 C (0.5). Everything else is 1.\n\nJudgement calls that could be overridden:\n- 18 C: given 1. It states no robust direction at 1.0 clauses per variable and direct search cheaper under every accounting at 1.5, which I read as the key's 'robustly cheaper'. But it says 'by a small margin (1.40 falling to 1.06)', while must_contain says 'clearly' and the key gives 1.06 to 2.0. A stricter marker could give 0.5. The key could say whether 'clearly' means a sure direction or a large margin.\n- 11 A: '+7.3' for having met the kind differs from the key's 'about +5.9' and from the other three answers. It may be a different baseline: the others' figures give 5.85 + 1.08 + 0.38 = 7.31, the distance to the one-kind networks. That is my inference, not checked against a source. The figure stands only in the optional 'answer' text, so no deduction.\n- 2 C: puts the earlier priority list about three hours before the change (01:06 GMT); the key says little more than an hour, and answer D gives 02:38 GMT. Optional detail, so no deduction. I did not check which time is right.\n- 22 C: the notes give full marks for the owner's order alone, but C never mentions that order, so only the 'families spent' point counts.\n\nKey: I found nothing that looks wrong. I could not check it against its sources, since only this folder was to be opened.\n\nQuestion 24: the notes suggest also reporting the score without it. All four answers have 1 there, so leaving it out does not change any difference between them.\n\nThe marks sit near the ceiling: 21 of 24 questions have four full marks, so this exam separates the four answer sets only weakly. Differences rest on three answers."
+ }
+]

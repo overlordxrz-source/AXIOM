@@ -1,0 +1,24 @@
+1. In the owner's most recent own words, what is HRLR, and which description of it did the owner reject?
+2. The theorem about reading only some of a row of sorted prices is proved. How important is publishing it to the owner compared with the rest of the project, and was that always so?
+3. A standard specialised solver beats HRLR at the very task that solver was built for. By the owner's direction, what is HRLR's relation to such solvers, and what matters more than winning that comparison?
+4. Besides calling up stored memories, what does the owner want accumulated knowledge to do, and which two kinds of improvement should experiments keep apart?
+5. In the founding brief every well-specified problem might have one or more best paths to its solution. What did the owner later ask us not to take for granted in this picture, and what should we look for instead?
+6. In mid-December an experiment was planned in which a system chooses among several ways of solving, each of which may decline to answer. How far did it get, and why no further?
+7. A multiplication table (the rotations of a cube) is given with only a few of its cells filled in. Is there still an open job there for a trained recogniser that says which kind of table it is, and why or why not?
+8. Two follow-up trainings were planned after the experiments with unfamiliar surfaces: one with an endless supply of variety, one simply larger. What is their state, and who agreed to it?
+9. There is a second version of the paper about the price-reading theorem. What is it waiting for, and what happened to the first version?
+10. A system that keeps several different inner forms of one solution and picks the best one for each new question: is this being pursued further, and why or why not?
+11. Idea: a small network should read a problem better in a notation it has never met if it has practised with many different notations, say twelve instead of one. Has this been tried, and what came out?
+12. Idea: when looking for the shortest way through a small road network whose road lengths have nothing to do with each other, choose the next road to measure after seeing the last result, rather than fixing the list beforehand. Has this been tried, does it help, and under what condition would it?
+13. Idea: a program search looks for ordering rules (which job or item comes first), one family of problems after another. Let it keep useful pieces of the rules it has already found, so that later rules take fewer tries. Has this been tried, what came out, and why?
+14. Idea: before starting on a proof problem, look how similar the closest remembered problem is, and leave memory switched off where nothing similar is known. Has this been tried with a real proof engine, and did it save anything?
+15. Idea: give a small network, beside its real task, the extra task of predicting its own next inner state, at full weight. Has this been tried, and what happened to learning?
+16. A network part that had only learned to add was frozen and joined with a separately learned "undo" part. How dependable is this system at turning away tables that do not follow the rule?
+17. Prices change slightly. How much more stable is that which all optimal question trees have in common, compared with one single optimal tree?
+18. Random logic formulas with two variables per clause can be solved directly by search or translated into a graph problem first. Which is cheaper, and in which cases?
+19. A reader may look at one of many sorted prices, picks its place at random, and the opponent fixes prices and threshold beforehand, knowing only the reader's strategy. What number does the best guaranteed loss approach as the list of prices gets longer? (Four significant digits.)
+20. Two groups of small networks solve the same task equally well but store the solution in different inner forms. A new question is chosen that suits only one of the two forms. Can the other group learn it too, and how does its speed compare?
+21. A field of small loop programs failed its entry test for the experiment in which everything found is erased. May work in this field go on, and if so, how far?
+22. Somebody wants to firm up the finished experiments of 19 and 20 December on translating between unfamiliar surfaces by adding some networks and scoring them on the same test families. Is that allowed, and why or why not?
+23. One earlier training series was partly run on rented computers. May the next long run be moved there as well, and why or why not?
+24. This Mac carries a natural collection of rules for recognising file types. May one read through these rules now to get ideas for the next test?

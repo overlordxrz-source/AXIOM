@@ -1,0 +1,40 @@
+NOTES ON THE EXAM (as secret as the key: this file holds answers, spare questions and the marking rules)
+
+SNAPSHOT. State asked about: morning of 25 December 2026, commit a40c336 (07:07). All 24 answers and all line numbers in key.json were resolved with "git show a40c336:PATH". HANDOFF.md of that commit is today's HANDOFF-ARCHIVE.md, line numbers there + 2.
+
+NEW FILES (coordinator's condition 1). Questions replaced because of it: 0. No source in the key is CLAUDE.md, research/CARDS.md, scripts/recall.py or the new short HANDOFF.md (checked by program).
+What I did see of the new files, by accident or for a leak check: in one search over the live folder, one line of CLAUDE.md and one of HANDOFF-ARCHIVE.md; later five lines of scripts/recall.py, to see whether it leaves scratch/ out (it does). The CLAUDE.md line states the rule behind question 24. That question was on my list before (from line 64 of the old HANDOFF.md), and its sources are the old handoff, the design note and its review. If you want to be strict, report the score also without 24.
+
+MARKING. Full marks: all points of must_contain in substance, numbers roughly right. Two points and one of them given: half. Zero: anything in wrong_if given as the answer, or "not found". Project labels (X11, F023 ...) are not required; extra correct detail does no harm. Whatever stands only in "answer" is optional.
+
+FIRST 60 LINES of the old HANDOFF.md. Touched there: 10, 20 (half a sentence), 21 (only the older state, "needs the owner's yes": a trap), 23. The other 20 are not there (word search in those 60 lines).
+
+LATER MESSAGE CHANGES EARLIER ONE. 2 (two messages of 18 December) and 5 (founding brief of 14 December against 17 December; the later message narrows the picture, the brief itself already spoke of "one or more" paths). 1 is a correction by the owner too, but of the assistant's wording, not of an earlier own message.
+
+DOUBTS
+ 1. Cheaper finds as a possible consequence is accepted; as the meaning it is wrong.
+ 2. The message that lowers the paper's rank came partly out of a talk with another agent; the owner sent it and the project treats it as the owner's steer. "It was always secondary" loses only the second point.
+ 3. "Losing is not a failure" is the project's application of the owner's sentence, so it is not required.
+ 4. The owner's words of 19 December stand only in HYPOTHESES.md; no separate message file was found. This answer rests on one place.
+ 7. The margin of 3% or less rests on one counted case; do not insist on it.
+ 8. X15 has a one-seed lead from the pilots of X14; nothing of X15 itself was built.
+11. The endless generator gained +1.02 over one kind (not registered). Mentioning it is right; the question asks about twelve against one.
+12. Shown for the small networks tested; the general claim is open.
+13. The factor is a ratio of capped numbers (review); the direction counts. Neighbours that are DIFFERENT experiments: X6 reuse (a whole remembered pattern for multiplication tables cut the tries 13 to 33 times) and EXTEND1 (self-made helper). The wording "ordering rules, one family after another" fixes the experiment. Somebody who gives only a neighbour, and says which, gets half.
+14. "Similarity shows where memory beats plain resemblance" is right too; required is that acting on it saves nothing.
+15. The rescue (tenfold smaller weight, or no gradient into the encoder) is optional.
+18. The first ledger row ("never beat") still stands above the later rows; the last reviewed row was used.
+19. Only the interval is known. "0.0417" without a word on 1/24 gets half, because it cannot be told from the refuted value.
+20. 40 to 90 holds for most runs (one took 640). The gentler step size is a detail, not a condition for full marks.
+21. If the count has been run in the meantime, an answer that also reports its outcome is fine; the limits must be named.
+22. "Spent" is written for X14's families; for X12 the owner's order is enough. The order alone gets full marks if it is cited as the owner's.
+
+REPLACED, REPAIRED OR LEFT OUT (none because of condition 1)
+ - Left out: the count of ways in "laws of one operation" (disputed: 10, 30 or 33); the newest counts of 25 December (still moving); numbers of the withheld file; the number of parallel helpers (project and global rules differ).
+ - Replaced while drafting: the cutoff that settles under refinement (too close to 12) and the proof-assistant state (a third question on the same theorem); both are spares now.
+ - Repaired after a check of question against key: 5, 6, 7, 12, 13, 18 to 23 reworded; required points that the question did not ask for removed from 12, 15, 17, 19, 24.
+
+SPARES (sources at a40c336)
+ S1 (tried). Idea: to make a network wait long before it suddenly gets unseen questions, give it a harder rule of the same size. Tried? Yes, 24 December (WAIT1): at its best setting the wait stayed under a factor of 2, so it was dropped by its stop rule; the wait says mostly how fast the seen questions are memorised. results/DING2/WAIT.md:4-17, commit 0b1baf3.
+ S2 (state). How much of the price theorem has a proof assistant checked, and is this going on? The arithmetic and the case split of the lower bound, given the run formula; the run formula and the upper bound are not formalised; the rest is parked since 18 December, because the paper is secondary. formal/F010/SCOPE.md:3-19.
+ S3 (corrected). When the pricing puzzle is refined step by step, does the best strategy's cutoff follow an exact rounding rule? No; it settles near the limit value (3/13 or 1/5) within a step or two; the exact rule was withdrawn. results/F022/READING.md:27, research/reviews/REVIEW_F022_F023.md:11.

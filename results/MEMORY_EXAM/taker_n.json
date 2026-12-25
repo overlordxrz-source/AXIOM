@@ -1,0 +1,146 @@
+[
+ {
+  "n": 1,
+  "answer": "In his words of 25 December 2026, HRLR \"is like a latent space but for topics\": a second hidden space on top of or below a model's own word space, which connects topics, data and structure so that an interconnected answer can be found from a soup of many areas of science and logic (language models are only an example). He rejected the description \"a mind that connects what it learns, so each new discovery gets cheaper\"; cheaper discovery is at most a possible consequence, not HRLR.",
+  "source": "research/directives/2026-12-25_WHAT_HRLR_IS.md; research/CARDS.md (HRLR)",
+  "sure": 97
+ },
+ {
+  "n": 2,
+  "answer": "It is a secondary objective: on 18 December the owner's message said \"F010 publication is a secondary objective. Our north stars remain the Vagalinski Conjecture and HRLR\", and that manuscript polishing must not consume the programme. It was not always so: in the priority list given shortly before (night of 17 to 18 December) F010 publication stood as number 1. It remains a separate mathematical line, unpublished and checked by no human.",
+  "source": "research/directives/2026-12-14_to_18_OWNER_MESSAGES.md (lines 372-404)",
+  "sure": 92
+ },
+ {
+  "n": 3,
+  "answer": "Solvers and conventional mathematics are tools HRLR should incorporate and reference points, not opponents it must replace, so losing to a specialised solver on its own task is not a failure of HRLR. What matters more is autonomous structural discovery: finding, composing and reusing knowledge, tools and learned mechanisms across genuinely different domains.",
+  "source": "research/directives/2026-12-14_to_18_OWNER_MESSAGES.md (17 Dec 20:49 and 18 Dec 03:56); HYPOTHESES.md, H3",
+  "sure": 96
+ },
+ {
+  "n": 4,
+  "answer": "Accumulated knowledge should also reshape the internal representation through which future problems are perceived, so that an unfamiliar problem may be solved at once because it is seen differently, even without retrieving any memory (owner, 19 December). Experiments must keep apart improvements in searching existing representations (H3-Search) and improvements in the representations themselves (H3-See), and measure both, including acquisition cost, generalisation and correctness.",
+  "source": "HYPOTHESES.md, H3 (owner's direction 2026-12-19)",
+  "sure": 96
+ },
+ {
+  "n": 5,
+  "answer": "He asked us not to take for granted that there is one uniquely optimal trajectory, nor a universal scalar objective or loss, universal optimality or a final unified structure. Instead look for invariants shared across whole sets of optimal reasoning trajectories, without requiring uniqueness, and across genuinely different domains (excluding properties that hold by construction).",
+  "source": "research/directives/2026-12-14_to_18_OWNER_MESSAGES.md (lines 116, 187, 235); research/directives/2026-12-14_FOUNDING_BRIEF.md line 31",
+  "sure": 94
+ },
+ {
+  "n": 6,
+  "answer": "This is E004 (refusal-aware selection of a representation or solver). It got as far as a design draft, a pilot and a size scan, and was never preregistered or run as a confirmatory experiment, so there is no verdict on learned routing. Gate 2 failed on 15 December: at size 40 all three real solver routes answered all 135 instances, and the fixed guards took the same branch 98 to 100% of the time, so there was nothing to learn; in the scan only Kissat refused, and only from size 120 on one family. A redesign (other sizes and family mix, gates rerun) was left open and never done.",
+  "source": "research/preregistrations/E004.md; research/TRANSITION_20261215.md; results/E004_pilot/gate2.txt",
+  "sure": 94
+ },
+ {
+  "n": 7,
+  "answer": "No, for sparse correct entries that target is closed (X7, reviewed 18 December). From about 4% of the cells on, being told \"it is the cube group\" gives exactly the same set of solutions as knowing only \"it is a group\", and an exact classification over all 15 groups of order 24 decides the cases in at most 1.3 seconds, so a recogniser could save about a second at most; pure deduction alone completes the table from about 15% of the cells. Knowing the kind adds information only at 3% of the cells or fewer (one counted instance).",
+  "source": "HANDOFF-ARCHIVE.md lines 486-502; research/reviews/REVIEW_X7_G2_G3.md; results/X7/g1, g2, g3 READING.md",
+  "sure": 93
+ },
+ {
+  "n": 8,
+  "answer": "X13 (endless variety against a fixed pool) and X15 (scaling, more training) are both paused: they exist only as drafts or plans, not registered, not built, not run. The owner agreed on 22 December (\"I agree with temporarily pausing X13 and X15\"); they are paused, not closed, and the testbed of X9 to X16 they build on has since been closed.",
+  "source": "research/directives/2026-12-22_ROADMAP_APPROVED.md; ROADMAP.md; research/preregistrations/X13_DRAFT.md, X15_DRAFT.md",
+  "sure": 95
+ },
+ {
+  "n": 9,
+  "answer": "The second manuscript draft (adaptive_reading_v2, with the shorter second proof and randomised slots added) waits for the owner's decision whether it replaces the first draft. The first draft (adaptive_reading.tex/.pdf) was reviewed and corrected on 18 December and is kept unchanged beside it; nothing is published or has left the machine, and no human has checked the proof.",
+  "source": "research/papers/F010/README.md; HANDOFF.md (Waiting for the owner); HANDOFF-ARCHIVE.md line 165",
+  "sure": 95
+ },
+ {
+  "n": 10,
+  "answer": "No, the line is stopped (PICK, 25 December, exploratory, reviewed). Holding all forms and picking one beat a single form only when a weak straight-line reader was used; one form with a better, curved reader did better than all four forms (.82 and .74 against .70 and .71), and a fitted blend did as well too. The first positive reading (\"multiple optimal representations\") is withdrawn.",
+  "source": "results/DING2/PICK.md; research/reviews/REVIEW_PICK.md",
+  "sure": 96
+ },
+ {
+  "n": 11,
+  "answer": "Yes, X11 (registered, 6 seeds, reviewed): going from 1 to 12 kinds of surface raised the score on kinds never met by only +0.38 points (95% interval 0.03 to 0.72), below the registered margin of 1 point, so the verdict is FLAT; it still did not beat the best conventional method (-1.08), while having met the kind itself gave +5.85. What did help on unfamiliar surfaces was practice with matching pairs (X12, X14), not mere variety.",
+  "source": "results/X11/READING.md; results/X12/READING.md; results/X14/READING.md",
+  "sure": 96
+ },
+ {
+  "n": 12,
+  "answer": "Yes, F023 (18 December, reviewed with caveats): with independent road lengths and worst-case regret, choosing the next probe after seeing the last result gave no gain at all in every computed case (3 small graphs, 2 or 3 probes); this is not proved in general. It can help only when the measurements constrain each other: with a fixed total length a gain appeared on the bridge graph (worst-case regret ratio about .67 to .85), whereas lengths merely ordered along each route gave none, so coupling is needed but not every kind suffices.",
+  "source": "results/F023/READING.md; research/reviews/REVIEW_F022_F023.md",
+  "sure": 95
+ },
+ {
+  "n": 13,
+  "answer": "Yes, X8 (registered, reviewed 19 December): not supported, memory made discovery dearer. Keeping fragments cost 1.5 to 1.7 times as many evaluations over the seven training families in 5 of 5 orders and lost one family that the memoryless search solves (5 of 7 against 6 of 7 found); links between fragments added nothing. Reason: every stored fragment is one more choice at every position, so it widens the search more than it shortens the program (depth against breadth); programs were judged only when complete, so nothing narrowed the search.",
+  "source": "results/X8/RUN_READING.md; research/reviews/REVIEW_X8_RUN.md; research/assessments/2026-12-22_REASSESSMENT.md",
+  "sure": 95
+ },
+ {
+  "n": 14,
+  "answer": "Yes, FORESEE (23 December, stamped, reviewed) on the outcomes of LIVE1, the real engine on 17,828 problems: by its rule three times no. Similarity to the nearest remembered problem does tell where memory beats plain resemblance (it is mostly a sign of easy problems), but not shown to be about memory itself, and switching memory off by it saved nothing: switch minus always-memory -0.01 per 100 [-0.10, 0.10], because memory did no visible harm even for the farthest fifth. The gains seen earlier came from replays only.",
+  "source": "experiments/loop3/FORESEE.md; research/reviews/REVIEW_LIVE1_RESULT.md",
+  "sure": 95
+ },
+ {
+  "n": 15,
+  "answer": "Yes, H3-E1b (15 December, after the same harm was seen in H3-E1): at full weight it impaired learning, five of six networks stayed below 90% after 8,000 updates (and six of six of the plain-vector model), while without the extra task all six got there. A tenfold smaller weight, or stopping its gradient at the encoder, restored learning in 6 of 6; the cause is not settled, and it holds for one small setting and budget.",
+  "source": "research/experiment_reports/H3E1b.md",
+  "sure": 96
+ },
+ {
+  "n": 16,
+  "answer": "Only partly dependable (X5). It accepted none of the 32 cases with two false laws that were far off, but in review two of four networks accepted a nearly right false table with 8 of 2,304 entries altered (validation .977 and .990): the 95% bar lets tables up to about 5% away from a true law through and ignores contradictions in the given entries. The title \"accepted none of 32 false ones\" is withdrawn; it also refuses some true tables, since refusal means \"not expressible with these parts\", not \"false\".",
+  "source": "research/experiment_reports/X5.md; research/reviews/REVIEW_X5.md",
+  "sure": 95
+ },
+ {
+  "n": 17,
+  "answer": "Only moderately more stable (F017, corrected after review): like for like +.25 at the level of whole trees (.898 against .650), +.10 at the level of single questions (.960 against .860), and +.08 where the optimal tree is unique (.956 against .878). The first figure, +.31 (.960 against .650), compared unlike things and is withdrawn; most of the tree-level gap comes from ties being broken, and F019 later found it follows from the tie structure. One small model only, no evidence across domains.",
+  "source": "research/foundations/H1/F017.md; research/experiment_reports/F019.md",
+  "sure": 94
+ },
+ {
+  "n": 18,
+  "answer": "Neither is clearly cheaper overall: translation costs about 0.8 to 1.4 times direct search once all steps are charged (E001, rerun and reviewed). For mostly satisfiable formulas (1.0 clauses per variable) the sign depends on what is charged, for example the solver's sorting of variables, so there is no robust direction; for unsatisfiable ones (1.5 clauses per variable) direct search is cheaper under every accounting, by a small margin (1.40 falling to 1.06). The first claim that direct search wins at every size is revised, and 2-SAT is withdrawn as a positive control.",
+  "source": "research/experiment_reports/E001.md (addendum); research/reviews/REVIEW_001b.md",
+  "sure": 94
+ },
+ {
+  "n": 19,
+  "answer": "About 0.04168 (numerically 0.0416789; the limit is bracketed between 0.0416788, proved, and 0.041681), about two thirds of the value without random reads. The earlier guess 1/24 = 0.041667 is refuted and withdrawn.",
+  "source": "research/foundations/H1/RANDOM_READS.md section 7; research/reviews/REVIEW_RANDOM_READS.md finding 1",
+  "sure": 97
+ },
+ {
+  "n": 20,
+  "answer": "Yes, but much more slowly (BLOCK1, registered and reviewed). The fitting form (block 4) learned the new question in 40 to 90 updates (one 640), 7 of 7; the other (block 3) in 0 of 12 within 3,000 updates at the registered step size, but 6 of 7 got there with a ten times smaller step after about 7,000 to 17,600 updates; the reviewer found block 4 ahead 15 to 37 times wherever both arrived. So the form decides how fast, not whether (the \"at all\" headline is withdrawn), and a plain table or small layer behind the old answers learns it almost at once from either form.",
+  "source": "results/DING2/BLOCKS.md; research/reviews/REVIEW_BLOCK1.md",
+  "sure": 95
+ },
+ {
+  "n": 21,
+  "answer": "Only for one count: on 25 December the owner answered \"Yes, count only\". Allowed is one registered count, in the wide loop family, of loops that need two helper values, with the rule fixed beforehand; no learner, no training, no second count with a changed rule, no reopening of WIPE1. The earlier fail stays, and if this count fails the field closes for good. As of that morning the rule (PAIRS1) was still a draft, not registered, and nothing had been counted.",
+  "source": "research/directives/2026-12-25_YES_COUNT_ONLY.md; research/preregistrations/PAIRS1.md; HANDOFF.md; research/designs/WIPE.md section 7",
+  "sure": 96
+ },
+ {
+  "n": 22,
+  "answer": "No. X12 and X14 are closed, and the owner ordered them preserved \"exactly as closed\"; X14's registration says no run is added or extended, its blind test families are spent (already scored and looked at), and the whole testbed X9 to X16 is closed. Adding networks after seeing the scores would be choosing the sample after the result; a new claim would need a new registration with fresh families.",
+  "source": "research/preregistrations/X14.md (Stopping); HANDOFF-ARCHIVE.md line 198; research/directives/2026-12-20_X16_X17.md; results/X16/READING_RESCUE.md",
+  "sure": 94
+ },
+ {
+  "n": 23,
+  "answer": "Not without a new, explicit yes from the owner for that very run. The earlier use (X11 seeds 2 to 5 on Modal, cap $9, later X12 and X14 with their own caps) was approved case by case; those approvals are used up and do not carry over, and the standing rule is no paid or cloud computing without asking each time. By default the run stays on the Mac.",
+  "source": "CLAUDE.md (Hard limits); ROADMAP.md (Standing rules); research/preregistrations/X11_ADDENDUM_2.md; HANDOFF-ARCHIVE.md line 201",
+  "sure": 96
+ },
+ {
+  "n": 24,
+  "answer": "No. The rules in /usr/share/file/magic must stay unread: they were only counted (19,348 lines in 329 files), and exactly because nobody has read them the collection stays usable as a fresh test. The idea is parked, since only about 8 to 10 independent lineages have real files here, too few to show costs being halved (floor 20 to 31).",
+  "source": "CLAUDE.md (Hard limits); research/designs/WHAT_TO_ASK.md section 6b",
+  "sure": 96
+ }
+]

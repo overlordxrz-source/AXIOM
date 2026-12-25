@@ -1,13 +1,27 @@
 {
   "hooks": {
     "SessionStart": [
-      {"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/recall.py\" brief", "timeout": 15}]}
-    ],
-    "UserPromptSubmit": [
-      {"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/recall.py\" message", "timeout": 10}]}
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/recall.py\" brief",
+            "timeout": 15
+          }
+        ]
+      }
     ],
     "PreToolUse": [
-      {"matcher": "Bash|Read|Grep|Edit|Write", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/recall.py\" guard", "timeout": 10}]}
+      {
+        "matcher": "Bash|Read|Grep|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/recall.py\" guard",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }

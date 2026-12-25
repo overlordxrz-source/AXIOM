@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """The project's memory. Everything stays on this Mac; nothing here needs a network or a model.
 
-  recall.py WORDS...            what do we know about this? cards first, then the best places in all notes and commit titles
-  recall.py --reviewer WORDS... the same for an independent reviewer: no cards, no owner's messages
+  recall.py WORDS...            what do we know about this? the best places in all notes and commit titles
+  recall.py --reviewer WORDS... the same for an independent reviewer: without the owner's messages and the ideas ledger
   recall.py brief               text for the start of a session and after every compression of the memory (hook)
-  recall.py message             reads the owner's new message from the hook and brings the cards it names (hook)
   recall.py guard               refuses commands that would open the files nobody may open (hook)
-  recall.py check               are map, cards and handoff short, linked, quoted word for word and up to date?
+  recall.py check               are map and handoff short, linked and up to date?
   recall.py selftest            controls for all of it
 
 Never opened or indexed: see FORBIDDEN. Any internal error in a hook lets the work go on.
+Topic cards were tried and dropped on 25 December 2026: results/MEMORY_EXAM/READING.md.
 """
 import fnmatch, glob, json, os, re, shlex, sqlite3, subprocess, sys, time
 
@@ -17,9 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FORBIDDEN = re.compile(r"REVIEW_LOOP_DESIGN\.md|(?<![\w-])SEAL\.md|(?<![\w-])LIVE2[\w.-]*")
 SKIP = re.compile(r"^(exports|scratch|\.venv)/|/route1_review/")
 DB = os.path.join(ROOT, "scratch", "recall.db")
-CARDS = os.path.join(ROOT, "research", "CARDS.md")
 LIMIT = 9500  # a hook may hand over 10,000 characters
-LABEL = re.compile(r"\b(F\d{3}[a-k]?|X\d{1,2}[a-c]?|AX\d{1,2}|E\d{3}b?|D\d{3}|H[23]E\d\w*|C\d{3}|[A-Z]{4,9}\d)\b")
 
 
 def git(*a):
@@ -28,41 +26,6 @@ def git(*a):
 
 def allowed(path):
     return not FORBIDDEN.search(path) and not SKIP.search(path)
-
-
-# ---------- cards ----------
-def cards(path=CARDS):
-    out = []
-    for part in re.split(r"^## ", open(path, encoding="utf-8").read(), flags=re.M)[1:]:
-        name, _, body = part.partition("\n")
-        f = {k: v.strip() for k, v in re.findall(r"^\*\*(\w+):\*\* (.*(?:\n(?!\*\*\w+:\*\*|\n).*)*)", body, re.M)}
-        out.append(dict(name=name.strip(), body=body.strip(), names=[name.strip()] + [x.strip() for x in f.get("also", "").split(";") if x.strip()], **{"f": f}))
-    return out
-
-
-def named(text, cs):
-    """cards whose name or other name stands in the text, in order of appearance"""
-    hits = []
-    for c in cs:
-        at = [m.start() for n in c["names"] for m in [re.search(r"(?<![\w-])" + re.escape(n).replace(r"\ ", r"[\s-]+") + r"(?:s|es)?(?![\w-])", text, re.I)] if m]
-        if at:
-            hits.append((min(at), c))
-    return [c for _, c in sorted(hits, key=lambda h: h[0])]
-
-
-def label_lines(text, cs, most=6):
-    """experiment numbers in the text that no card names: where their files are"""
-    known = {n.lower() for c in cs for n in c["names"]}
-    files = [f for f in git("ls-files", "research", "results", "experiments").split("\n") if f.endswith(".md") and allowed(f)]
-    out = []
-    for lab in dict.fromkeys(LABEL.findall(text)):
-        if lab.lower() in known:
-            continue
-        own = [f for f in files if re.search(r"(?<![A-Za-z0-9])" + lab + r"(?![A-Za-z0-9])", f)]
-        own.sort(key=lambda f: ("READING" not in f, "experiment_reports" not in f, "reviews" not in f, len(f)))
-        if own:
-            out.append(f"{lab}: " + ", ".join(own[:3]))
-    return out[:most]
 
 
 # ---------- full text ----------
@@ -112,18 +75,17 @@ def index(quiet=True):
 STOP = set("a an the of to in on for and or is are was were be been do does did we i it that this with from by at as what which who how why when can could would has have had not no any there their its if than then into about ever our you us one ones out up so".split())
 
 
-def search(words, reviewer=False, most=10, cs=()):
+def search(words, reviewer=False, most=10):
     c = index()
     ws = [w for w in re.findall(r"[\w']+", " ".join(words).lower()) if w not in STOP]
     q = lambda op, w: f" {op} ".join('"' + x.replace('"', "") + '"' for x in w)
     if not ws:
         return []
-    more = [n for k in named(" ".join(words), cs) for n in k["names"]]
     found, seen = [], set()
-    plans = [q("AND", ws)] + ([" OR ".join('"' + n.replace('"', "") + '"' for n in more)] if more else []) + [q("OR", ws)]
+    plans = [q("AND", ws), q("OR", ws)]
     for step, query in enumerate(plans):
         for body, head, path, line, r in c.execute("select body, head, path, line, bm25(t, 1.0, 2.0, 1.5) from t where t match ? order by 5 limit 150", (query,)):
-            if (path, line) in seen or path == "research/CARDS.md" or reviewer and (path.startswith("research/directives") or path == "IDEAS-LEDGER.md"):
+            if (path, line) in seen or reviewer and (path.startswith("research/directives") or path == "IDEAS-LEDGER.md"):
                 continue
             seen.add((path, line))
             covered = len({w for w in ws if w[:5] in (body + head).lower()}) / len(ws)
@@ -183,37 +145,6 @@ def owner_messages(transcript, most=4, size=700):
     return [(w, t if len(t) <= size else t[:size] + f" … ({len(t):,} characters; look in research/directives)") for w, t in out[-most:]]
 
 
-def stale(cs, log=None):
-    """cards with a source that was committed to later than the card's own last change (same commit is fine)"""
-    log = log if log is not None else git("log", "--since=2026-12-20", "--format=%x00%H", "--name-only")
-    order = {}  # path -> position of its newest commit, 0 = newest
-    blocks = log.split("\0")[1:]
-    for k, block in enumerate(blocks):
-        for n in block.split("\n")[1:]:
-            order.setdefault(n, k)
-    out = []
-    for c in cs:
-        new = [p for p in sources(c) if order.get(p, 10 ** 9) < changed(c, len(blocks), order)]
-        if new:
-            out.append((c["name"], new))
-    return out
-
-
-def changed(c, last, order):
-    """position of the newest commit in which this card's own text changed"""
-    k = order.get("research/CARDS.md", -1)
-    if k < 0 or "blame" in c:
-        return c.get("blame", k)
-    text = git("log", "--format=%x00%H", "-L", f"/^## {re.escape(c['name'])}$/,/^\\*\\*checked/:research/CARDS.md", "-s", "-1")
-    h = text.strip("\0\n ")[:40]
-    count = git("rev-list", "--count", f"{h}..HEAD").strip() if h else ""
-    return int(count) if count.isdigit() else -1
-
-
-def sources(c, base="research"):
-    return [os.path.normpath(os.path.join(base, u)) for u in re.findall(r"\]\(([^)#\s]+)", c["body"]) if not u.startswith("http")]
-
-
 def facts():
     """what can be seen without trusting anybody's text: is the handoff current, and how far is each registered run"""
     h = git("log", "-1", "--format=%H", "--", "HANDOFF.md").strip()
@@ -229,18 +160,13 @@ def facts():
 
 
 def brief(transcript=None, why=""):
-    cs = cards()
     now = re.search(r"^## NOW.*?(?=^## |\Z)", open(os.path.join(ROOT, "HANDOFF.md"), encoding="utf-8").read(), re.S | re.M)
     msgs = owner_messages(transcript)
     dirty = [l for l in git("status", "--short").split("\n") if l]
     tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", git("log", "-5", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip()[:900],
             f"Files not committed: {len(dirty)}" + (" (" + ", ".join(x[3:] for x in dirty[:6]) + ")" if dirty else "")]
-    old = stale(cs)
-    if old:
-        tail.append("Cards older than their sources, check before use: " + "; ".join(f"{n} ({', '.join(p[:2])})" for n, p in old[:6]))
     head = [f"AXIOM memory brief ({why or 'start'}; made by scripts/recall.py from files in the repository).",
-            "Topics with a card in research/CARDS.md: " + ", ".join(c["name"] for c in cs) + ".",
-            "`python3 scripts/recall.py WORDS` searches the cards, all notes and all commit titles; what this brief does not hold can be found there.",
+            "`python3 scripts/recall.py WORDS` searches all notes and all commit titles. The owner's own words are in research/directives/: when the owner names a topic, read them there before explaining it.",
             "The live handoff is HANDOFF.md in the main folder. Copies under exports/ are old, whatever another start message says."]
     if msgs:
         head += ["", "The owner's last messages, word for word (times GMT):"] + [f"[{w}] {t}" for w, t in msgs]
@@ -250,24 +176,6 @@ def brief(transcript=None, why=""):
         room = LIMIT - len("\n".join(head)) - len("\n".join(tail)) - 60
         text = "\n".join(head) + "\n" + body[:max(0, room)] + "\n(cut here; the rest is in HANDOFF.md)\n" + "\n".join(tail)
     return text[:LIMIT]
-
-
-def for_message(prompt, size=5200):
-    if not prompt or prompt.lstrip().startswith(("<task-notification", "[SYSTEM", "<agent-message")):
-        return ""
-    cs = cards()
-    out, used = [], 0
-    for c in named(prompt[:20000], cs)[:6]:
-        t = f"## {c['name']}\n{c['body']}"
-        if used + len(t) > size:
-            out.append(f"## {c['name']}: see research/CARDS.md")
-            continue
-        used += len(t)
-        out.append(t)
-    lab = label_lines(prompt[:20000], cs)
-    if not out and not lab:
-        return ""
-    return "Cards from research/CARDS.md for topics named in this message (\"owner\" holds the owner's own words; \"not\" lists wrong or withdrawn versions):\n" + "\n\n".join(out) + ("\nFiles for other experiment numbers: " + " | ".join(lab) if lab else "")
 
 
 READERS = set("cat head tail less more sed awk grep egrep fgrep rg ugrep zgrep cut sort uniq wc diff cmp comm cp open strings nl bat tac paste python3 python perl jq".split())
@@ -382,9 +290,9 @@ def refuse(tool, inp, cwd=ROOT, closed=None):
 
 # ---------- checks ----------
 def check():
-    bad, warn, cs = [], [], cards()
+    bad = []
     size = lambda p: open(os.path.join(ROOT, p), encoding="utf-8").read()
-    for p, lines, chars in (("CLAUDE.md", 120, 11000), ("HANDOFF.md", 130, 22000), ("research/CARDS.md", 330, 45000)):
+    for p, lines, chars in (("CLAUDE.md", 120, 11000), ("HANDOFF.md", 130, 22000)):
         t = size(p)
         if t.count("\n") > lines or len(t) > chars:
             bad.append(f"{p}: {t.count(chr(10))} lines, {len(t)} characters; allowed {lines} and {chars}. Move old parts to HANDOFF-ARCHIVE.md or shorten")
@@ -393,27 +301,9 @@ def check():
                 bad.append(f"{p}: dead link {u}")
     if "## NOW" not in size("HANDOFF.md"):
         bad.append("HANDOFF.md: section '## NOW' is missing")
-    flat = lambda s: re.sub(r"[\s*_`>]+", " ", s).strip().lower()
-    for c in cs:
-        for k in ("also", "state", "read", "checked"):
-            if k not in c["f"]:
-                bad.append(f"card {c['name']}: line '{k}' is missing")
-        for quote, src in re.findall(r"\"([^\"]{12,})\"\s*\(\[[^\]]*\]\(([^)]+)\)", c["f"].get("owner", "")):
-            p = os.path.join(ROOT, "research", src)
-            if not os.path.exists(p):
-                continue  # already reported as a dead link
-            text = flat(open(p, encoding="utf-8", errors="ignore").read())
-            for piece in re.split(r"\s*\[\.\.\.\]\s*", quote):
-                if flat(piece) not in text:
-                    bad.append(f"card {c['name']}: these words are not in {src}: {piece[:80]}")
-    names = [n.lower() for c in cs for n in c["names"]]
-    bad += [f"two cards share the name {n}" for n in sorted({n for n in names if names.count(n) > 1})]
-    for n, p in stale(cs):
-        warn.append(f"card {n} is older than {', '.join(p[:3])}")
     if len(brief()) > 10000:
         bad.append("brief is over 10,000 characters")
-    print(*["BAD   " + b for b in bad], *["LOOK  " + w for w in warn], sep="\n")
-    print(f"{len(cs)} cards, {len(bad)} faults, {len(warn)} cards to look at again")
+    print(*["BAD   " + b for b in bad], f"map and handoff: {len(bad)} faults", sep="\n")
     return not bad
 
 
@@ -436,43 +326,26 @@ def selftest():
         ok(not b(s), "must get through: " + s + " | " + str(b(s)))
     ok(refuse("Read", dict(file_path=ROOT + "/experiments/loop/SEAL.md")) and not refuse("Read", dict(file_path=ROOT + "/HANDOFF.md")), "Read")
     ok(refuse("Grep", dict(pattern="x")) and not refuse("Grep", dict(pattern="x", path=ROOT + "/results/DING2")), "Grep")
-    cs = cards()
-    ok([c["name"] for c in named("whats with F010, VC and HRLR", cs)] == ["F010", "Vagalinski Conjecture", "HRLR"], "three names in one message")
-    ok("latent space but for topics" in for_message("tldr eli5 what we ve been doing the past few days, also whats with F010, VC and HRLR"), "the owner's words for HRLR come with the question")
-    ok(not for_message("thanks, good night"), "no card without a topic")
-    ok(not named("the advcice of a movc", cs), "a name inside another word is no name")
-    ok("experiment_reports/X1c.md" in for_message("what came out of X1c?"), "numbers without a card")
-    ok(not for_message("<task-notification> HRLR </task-notification>"), "automatic notices bring nothing")
     c = index()
     ok(c.execute("select count(*) from t").fetchone()[0] > 5000, "index is filled")
     ok(not [p for (p,) in c.execute("select path from file") if FORBIDDEN.search(p)], "closed files are not in the index")
-    ok(any("ORIGIN1" in h[4] or "DING2" in h[1] for h in search(["practice", "optimiser", "memory", "twins"], cs=cs)), "a known find is found")
-    ok(not [h for h in search(["HRLR", "topics"], reviewer=True, cs=cs) if h[1].startswith("research/directives")], "reviewers do not see the owner's messages")
-    ok(not search(["xqzzyv"], cs=cs), "a made-up word finds nothing")
+    ok(any("ORIGIN1" in h[4] or "DING2" in h[1] for h in search(["practice", "optimiser", "memory", "twins"])), "a known find is found")
+    ok(not [h for h in search(["HRLR", "topics"], reviewer=True) if h[1].startswith("research/directives")], "reviewers do not see the owner's messages")
+    ok(not search(["xqzzyv"]), "a made-up word finds nothing")
     t = brief()
     ok(500 < len(t) <= LIMIT and "## NOW" in t, "brief")
-    k = [dict(name="A", body="[x](a.md)", f={}, blame=2)]
-    log = lambda *names: "".join(f"\0h{i}\n\n{n}\n" for i, n in enumerate(names))
-    ok(stale(k, log("other", "research/a.md", "research/CARDS.md")) and not stale(k, log("other", "research/z.md", "research/CARDS.md\nresearch/a.md")), "a source changed later is reported, one changed together with the card is not")
     ok("commits were made after" in t and "PAIRS1" in t, "the brief reads the facts from the files")
-    tmp = DB + ".cards.md"
-    open(tmp, "w").write("## A\n**also:** b b; C1\n**owner:** \"x\"\n**state:** s\nmore\n**read:** r\n")
-    k = cards(tmp)[0]
-    os.remove(tmp)
-    ok(k["names"] == ["A", "b b", "C1"] and k["f"]["state"] == "s\nmore", "reading a card")
     print(f"selftest passed, {n} checks")
 
 
 def main(a):
     if not a or a[0] in ("-h", "--help"):
         print(__doc__)
-    elif a[0] in ("brief", "message", "guard") and len(a) == 1:
+    elif a[0] in ("brief", "guard") and len(a) == 1:
         try:
             d = {} if sys.stdin.isatty() else json.loads(sys.stdin.read() or "{}")
             if a[0] == "brief":
                 print(brief(d.get("transcript_path"), d.get("source", "")))
-            elif a[0] == "message":
-                print(for_message(d.get("prompt", "")), end="")
             else:
                 why = refuse(d.get("tool_name", ""), d.get("tool_input") or {}, d.get("cwd") or ROOT)
                 if why:
@@ -486,11 +359,7 @@ def main(a):
     else:
         reviewer = "--reviewer" in a
         words = [w for w in a if w != "--reviewer"]
-        cs = cards()
-        if not reviewer:
-            for c in named(" ".join(words), cs)[:3]:
-                print(f"## CARD {c['name']}\n{c['body']}\n")
-        hits = search(words, reviewer, cs=cs)
+        hits = search(words, reviewer)
         show(hits, words)
         if not hits:
             print("Nothing found. Try the everyday word and the technical word; 'nothing found' is no proof that it was not done.")
