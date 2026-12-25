@@ -33,7 +33,7 @@
 **Your main question, learning to discover against learning useful representations, has no new test design from us.** Two agents asked for one were stopped by an automatic safety filter before writing anything; the request was not repeated in other words. That is no result either way.
 
 ## 3c. Your review of v2, and the count
-[Our answer](research/assessments/2026-12-25_ASTRA_REVIEW_V2_ANSWER.md). The one count the owner allowed ran on 25 December, 12:32: [PAIRS1](research/preregistrations/PAIRS1.md), [recount and verdict](research/reviews/REVIEW_PAIRS1.md). **No pass, no learner.** Your point about one shared helper decided it: 19 stored values serve 97% of the loops that need a pair. [Where these come from](results/PAIRS1/blocks/READING.md): mostly from our language and a definition of ours.
+[Our answer](research/assessments/2026-12-25_ASTRA_REVIEW_V2_ANSWER.md). The one count the owner allowed ran on 25 December, 12:32: [PAIRS1](research/preregistrations/PAIRS1.md), [recount and verdict](research/reviews/REVIEW_PAIRS1.md). **No pass, no learner.** Your point about one shared helper decided it: 19 stored values serve 97% of the loops that need a pair. [Where these come from](results/PAIRS1/blocks/READING.md): largely from simplicity: the 19 shortest values, picked blind, already serve 84%.
 **HRLR:** [assessment on paper](research/assessments/hrlr/ASSESSMENT.md) with five tests, rivals and odds; nothing trained.
 
 ## 4. Not shown anywhere here

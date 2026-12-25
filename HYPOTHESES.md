@@ -9,12 +9,14 @@ Definitions used below (problem class Π, route r = (φ, S, ψ), cost C_total, d
 
 > **Owner's words, 2026-12-25** ([message](research/directives/2026-12-25_VC_AND_HRLR_RESTATED.md)): "VC is the idea that any problem or question you might have in the universe has an optimal N number, the most optimal and efficient ways to find an answer. Any problem, any question." And: "the other things like HRLR, FO 10 is just different manifestations or representations of it in different systems". Earlier halves of the same idea: "one or more optimal trajectories" (founding brief), shared structures "governing optimal transformations" across unrelated domains (17 December).
 
-**What the first half says once it is made exact (added 2026-12-25; simple arguments, nothing new, not reviewed yet).**
-- *One single question, fixed price list.* Let every step cost at least some fixed amount and let there be finitely many kinds of step. Then only finitely many routes cost less than any given sum. So as soon as one valid route exists, a cheapest one exists, and **N is a whole number of at least 1.** Here the owner's first sentence is simply true.
-- *Why that is not the end.* If the bill holds only the last run, the cheapest route is to say the stored answer. The count becomes interesting when finding, translating and checking the route are on the bill, or when one route must serve a whole family of questions.
-- *A whole family.* There a best method can fail to exist (Blum speedup, below). So "any problem" holds for single questions and is false, taken literally, for families. Which families have a best method is a real question.
-- *No valid route.* If an answer counts only with a proof, a question that the axioms do not settle has none: N = 0.
-- *Which routes are best* depends on the price list (own small case: [SMALLEST_SUFFICIENT_STRUCTURE](research/assessments/2026-12-24_SMALLEST_SUFFICIENT_STRUCTURE.md)). What can be a discovery is therefore the second half: whether something shared by unrelated problems decides it.
+**What the first half says once it is made exact (added 2026-12-25, corrected the same day after [review](research/reviews/REVIEW_VC_HRLR_TEXTS_AND_BLOCKS.md), part 2; simple arguments, nothing new).**
+- *One single question.* Let a route be a finite list of fully specified steps, let finitely many different steps exist, and let the bill be one number that adds up over the steps, each step costing at least some fixed amount. Then only finitely many routes cost less than any given sum. So **for every single question that has a valid route, a cheapest route exists and N is a whole number of at least 1.** ~~Here the owner's first sentence is simply true.~~ It is true under these conditions.
+- *Where the conditions fail, N can be infinite, or there is no best way at all:* steps with a free number ("press button k" at price 1 + 1/k), plans that roll dice and are judged by their mean price, a bill that takes the largest step instead of the sum, steps that read real numbers. F010 is of the last kind: there, uncountably many readers can be equally good (the reviewer's argument, checked by nobody else).
+- *N belongs to three things together:* the question, the price list, and a rule for when two routes count as the same. Own small case: 8 cheapest strategies that are one idea written in eight ways, so N is 8 or 1 ([SMALLEST_SUFFICIENT_STRUCTURE](research/assessments/2026-12-24_SMALLEST_SUFFICIENT_STRUCTURE.md)).
+- *No valid route:* N = 0. So for a question without a right answer, and, where only a proof counts, for one that the axioms do not settle.
+- *When is it empty?* If a bare right answer counts, the cheapest route is to say the stored answer. Two ways out: put finding, translating and checking on the bill, or ask for a proof with the answer. ~~Only the first way was named here.~~ Then the cheapest route is the shortest proof, which is far from empty.
+- *A whole family of questions.* Some families have no best method (Blum speedup, below) if "best" means best on all large inputs with the length of the method not charged. ~~So "any problem" is false, taken literally, for families.~~ Charge the length of the method and its mean price over a stated mix, and a cheapest one exists again.
+- *What is open, in both halves.* First: which families have a best method, how low the least bill is, how many really different ideas reach it, and whether it can be found (to exist is not to be found). Second: whether something shared by unrelated problems decides it. ~~What can be a discovery is therefore the second half.~~
 
 **H1-F · foundations (added 2026-12-15).** Which invariants preserve optimal actions across
 domains, and can the correspondence be discovered cheaply? Compare the answer, the path,
@@ -149,7 +151,7 @@ random modules of equal size.
   - Acquisition cost is charged, and exactness is reported apart from average accuracy.
 - Either clause can hold without the other. X8's result bears on H3-Search only.
 
-> **Owner's words, 2026-12-25** ([first](research/directives/2026-12-25_WHAT_HRLR_IS.md), [second](research/directives/2026-12-25_VC_AND_HRLR_RESTATED.md)): "hrlr is like a latent space but for topics … it connects topics so data and structure"; "a higher dimensional latent space where like you connect different topics. You have access to all topics and you have all the details and how they function between each other. So you see the best relation and the best way to solve or come to an answer to a problem." H3 is about this space. "Later finds get cheaper" is a possible consequence, not H3.
+> **Owner's words, 2026-12-25** ([first](research/directives/2026-12-25_WHAT_HRLR_IS.md), [second](research/directives/2026-12-25_VC_AND_HRLR_RESTATED.md)): "hrlr is like a latent space but for topics, which is basically an llm architecture VC but for llms … it connects topics so data and structure"; "a higher dimensional latent space where like you connect different topics. You have access to all topics and you have all the details and how they function between each other. So you see the best relation and the best way to solve or come to an answer to a problem." H3 is about this space. "Later finds get cheaper" is a possible consequence, not H3.
 
 **Note on scale.** The expression n^n(n^n) is read as "combinatorially large implicit capacity", not a tensor
 shape. A dimension count shows why it must stay implicit: a dense order-n tensor of side n has n^n entries:
@@ -161,6 +163,8 @@ expressible relational structures grows combinatorially. HRLR is only ever built
 next-transformation prediction to a language model yields qualitatively better reasoning, cross-domain transfer
 and eventually self-improvement.
 *Status: not testable at AXIOM's scale; motivates H3-R.*
+
+*Note of 25 December ([review](research/reviews/REVIEW_VC_HRLR_TEXTS_AND_BLOCKS.md), S6):* H3-R below asks for new surfaces of the same made-up structures. That is not "different topics" in the owner's words above. The parts that match them are (a), (b) and (c) of the [assessment](research/assessments/hrlr/ASSESSMENT.md).
 
 **Restricted form H3-R.** In small models (≤ 10 M parameters) on the AXIOM universe, a model with (i) an explicit
 factorised relational workspace and (ii) a latent transformation-prediction objective achieves higher accuracy on
