@@ -1,0 +1,6 @@
+trade 3 winners 200 unrelated pairs, seed 13
+  231 prices, as published                       loss at most 5%:  1.0%  10%:  3.0%  20%:  8.5% | median largest loss 0.91
+  same fit, every price inside the grid's range  loss at most 5%:  0.0%  10%:  0.0%  20%:  1.5% | median largest loss 1.29
+  same fit, every price                          loss at most 5%:  0.0%  10%:  0.0%  20%:  1.5% | median largest loss 1.32
+  units fitted again, every price                loss at most 5%:  0.5%  10%:  2.0%  20%:  3.0% | median largest loss 1.10
+  best single method: median largest loss on the grid 8.98, every price 8.99 | borrowed map better than it: grid 100%, every price (refitted) 100%
