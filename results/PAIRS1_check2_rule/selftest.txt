@@ -1,0 +1,135 @@
+Astra's table: one helper in every solution, 20 partners | companions 167 in 167 groups, pairs 13861 | loops 2000: nothing extra 0, one companion 0, a pair 200, no listed pair 1800, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 200 of 2000 that nothing smaller solves (10.0%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 10 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 20 | asks 100: not met
+RULE PAIRS1: NO PASS: the three requirements told to the owner are met, but few tricks do most of the work; no learner, the owner decides about the field | not met: N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 1 | loops that share no companion at all 1
+beside: the most useful companion takes part in a valid pair of 100% of the rescued loops and is needed in every valid pair of 100%; the most useful pair serves 5%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 200
+25 pairs without a common part, 20 loops each | companions 167 in 167 groups, pairs 13861 | loops 1500: nothing extra 0, one companion 0, a pair 500, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 1500 that nothing smaller solves (33.3%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 120 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 320 | asks 100: met
+RULE PAIRS1: PASS: there is room for a test; work stops until the owner has the findings | not met: none
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 25 | loops that share no companion at all 25
+beside: the most useful companion takes part in a valid pair of 4% of the rescued loops and is needed in every valid pair of 4%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 500
+the same, every pair in 25 near copies | companions 167 in 114 groups, pairs 13861 | loops 1500: nothing extra 0, one companion 0, a pair 500, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 1500 that nothing smaller solves (33.3%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met
+RULE PAIRS1: NO PASS: the three requirements told to the owner are met, but few tricks do most of the work; no learner, the owner decides about the field | not met: N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 25 | loops that share no companion at all 25
+beside: the most useful companion takes part in a valid pair of 4% of the rescued loops and is needed in every valid pair of 4%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 500
+one pair serves 4,981 of 5,000 loops, 19 odd ones | companions 167 in 167 groups, pairs 13861 | loops 7000: nothing extra 0, one companion 0, a pair 5000, no listed pair 2000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 20 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 5000 of 7000 that nothing smaller solves (71.4%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 1 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 11 | asks 100: not met
+RULE PAIRS1: NO PASS: the three requirements told to the owner are met, but few tricks do most of the work; no learner, the owner decides about the field | not met: N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 20 | loops that share no companion at all 20
+beside: the most useful companion takes part in a valid pair of 100% of the rescued loops and is needed in every valid pair of 100%; the most useful pair serves 100%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 5000
+one pair serves 5,000 loops, 25 others 20 each | companions 167 in 167 groups, pairs 13861 | loops 6500: nothing extra 0, one companion 0, a pair 5500, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 26 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 5500 of 6500 that nothing smaller solves (84.6%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 140 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 340 | asks 100: met
+RULE PAIRS1: PASS: there is room for a test; work stops until the owner has the findings | not met: none
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 26 | loops that share no companion at all 26
+beside: the most useful companion takes part in a valid pair of 91% of the rescued loops and is needed in every valid pair of 91%; the most useful pair serves 91%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 5500
+28 pairs out of 8 companions | companions 167 in 167 groups, pairs 13861 | loops 1280: nothing extra 0, one companion 0, a pair 280, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 28 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 280 of 1280 that nothing smaller solves (21.9%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 90 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met
+RULE PAIRS1: NO PASS: the three requirements told to the owner are met, but few tricks do most of the work; no learner, the owner decides about the field | not met: N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 7 | loops that share no companion at all 4
+beside: the most useful companion takes part in a valid pair of 25% of the rescued loops and is needed in every valid pair of 25%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 280
+8 companions serve 280, 13 odd ones | companions 167 in 167 groups, pairs 13861 | loops 1293: nothing extra 0, one companion 0, a pair 293, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 41 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 293 of 1293 that nothing smaller solves (22.7%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 103 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 8 | asks 100: not met
+RULE PAIRS1: NO PASS: the three requirements told to the owner are met, but few tricks do most of the work; no learner, the owner decides about the field | not met: N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 20 | loops that share no companion at all 17
+beside: the most useful companion takes part in a valid pair of 24% of the rescued loops and is needed in every valid pair of 24%; the most useful pair serves 3%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 293
+one hub, 150 partners | companions 167 in 167 groups, pairs 13861 | loops 1300: nothing extra 0, one companion 0, a pair 300, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 150 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 300 of 1300 that nothing smaller solves (23.1%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 262 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 264 | asks 100: met
+RULE PAIRS1: PASS: there is room for a test; work stops until the owner has the findings | not met: none
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 1 | loops that share no companion at all 1
+beside: the most useful companion takes part in a valid pair of 100% of the rescued loops and is needed in every valid pair of 100%; the most useful pair serves 1%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 300
+15 pairs, 20 loops each | companions 167 in 167 groups, pairs 13861 | loops 1300: nothing extra 0, one companion 0, a pair 300, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 15 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 300 of 1300 that nothing smaller solves (23.1%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 120 | asks 100: met
+RULE PAIRS1: FAIL, the loop field is closed for good | not met: A, N1
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 15 | loops that share no companion at all 15
+beside: the most useful companion takes part in a valid pair of 7% of the rescued loops and is needed in every valid pair of 7%; the most useful pair serves 7%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 300
+too few loops | companions 167 in 167 groups, pairs 13861 | loops 1125: nothing extra 0, one companion 0, a pair 125, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 125 of 1125 that nothing smaller solves (11.1%) | asks 10% and 200 loops: not met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 30 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 80 | asks 100: not met
+RULE PAIRS1: FAIL, the loop field is closed for good | not met: D, N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 25 | loops that share no companion at all 25
+beside: the most useful companion takes part in a valid pair of 4% of the rescued loops and is needed in every valid pair of 4%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 125
+a random pair works too often | companions 167 in 167 groups, pairs 13861 | loops 1240: nothing extra 0, one companion 0, a pair 240, no listed pair 1000, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 8 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.01104 | asks below .01: not met
+D  rescued by a pair 240 of 1240 that nothing smaller solves (19.4%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met
+RULE PAIRS1: FAIL, the loop field is closed for good | not met: A, C, N1, N2
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 8 | loops that share no companion at all 8
+beside: the most useful companion takes part in a valid pair of 12% of the rescued loops and is needed in every valid pair of 0%; the most useful pair serves 12%; loops with a companion they cannot do without 0%
+beside: tries until the first valid pair, without putting back, mean over loops 90 (blind; 1 divided by the mean chance would say 91) | valid pairs per loop, smallest 153, middle 153, largest 153 | rescued loops for which fewer than 1% of all pairs are valid 0
+too many unsolved | companions 167 in 167 groups, pairs 13861 | loops 5001: nothing extra 0, one companion 0, a pair 500, no listed pair 4501, answer grows 0 (and 0 that explode on short lists)
+A  foreign loops, no pair works for two of them: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 5001 that nothing smaller solves (10.0%) | asks 10% and 200 loops: not met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 120 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 320 | asks 100: met
+RULE PAIRS1: FAIL, the loop field is closed for good | not met: D
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 25 | loops that share no companion at all 25
+beside: the most useful companion takes part in a valid pair of 4% of the rescued loops and is needed in every valid pair of 4%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 500
+too many that explode | companions 167 in 167 groups, pairs 13861 | loops 5001: nothing extra 0, one companion 0, a pair 500, no listed pair 0, answer grows 0 (and 4501 that explode on short lists)
+A  foreign loops, no pair works for two of them: 25 | asks 20: met
+C  a random pair works for a loop that needs one with chance 0.00007 | asks below .01: met
+D  rescued by a pair 500 of 5001 that nothing smaller solves (10.0%) | asks 10% and 200 loops: not met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 120 | asks 100: met
+N2 the best 19 companions kept, rescued loops left: 320 | asks 100: met
+RULE PAIRS1: FAIL, the loop field is closed for good | not met: D
+beside: anchor number (fewest companions such that every rescued loop has a valid pair with one of them) 25 | loops that share no companion at all 25
+beside: the most useful companion takes part in a valid pair of 4% of the rescued loops and is needed in every valid pair of 4%; the most useful pair serves 4%; loops with a companion they cannot do without 100%
+beside: tries until the first valid pair, without putting back, mean over loops 6931 (blind; 1 divided by the mean chance would say 13861) | valid pairs per loop, smallest 1, middle 1, largest 1 | rescued loops for which fewer than 1% of all pairs are valid 500
+selftest passed: 13 invented tables, 40 random ones against trying all choices
+
+real	0m25.802s
+user	0m25.210s
+sys	0m1.223s

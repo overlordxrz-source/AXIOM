@@ -1,0 +1,21 @@
+== shortest piece 1
+dev_count_m1.txt | companions 39 in 24 groups, pairs 741 | loops 1497: nothing extra 40, one companion 393, a pair 535, no listed pair 361, answer grows 130 (and 38 that explode on short lists)
+A  foreign loops, no pair works for two of them: 16 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.02077 | asks below .01: not met
+D  rescued by a pair 535 of 1064 that nothing smaller solves (50.3%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met
+== shortest piece 2
+dev_count_m2.txt | companions 33 in 23 groups, pairs 528 | loops 1130: nothing extra 71, one companion 267, a pair 358, no listed pair 285, answer grows 113 (and 36 that explode on short lists)
+A  foreign loops, no pair works for two of them: 14 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.01845 | asks below .01: not met
+D  rescued by a pair 358 of 792 that nothing smaller solves (45.2%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met
+== shortest piece 3
+dev_count_m3.txt | companions 33 in 23 groups, pairs 528 | loops 1049: nothing extra 51, one companion 237, a pair 329, no listed pair 288, answer grows 108 (and 36 that explode on short lists)
+A  foreign loops, no pair works for two of them: 13 | asks 20: not met
+C  a random pair works for a loop that needs one with chance 0.01810 | asks below .01: not met
+D  rescued by a pair 329 of 761 that nothing smaller solves (43.2%) | asks 10% and 200 loops: met
+N1 the best 19 pairs kept, rescued loops left without a valid pair: 0 | asks 100: not met
+N2 the best 19 companions kept, rescued loops left: 0 | asks 100: not met

@@ -1,0 +1,39 @@
+family dev: lists 4094, pieces compared exactly 504 (3 to 8 items), long pieces 7500 | companions allowed 33 (largest value after 64 items 129), left out because they grow 117 (smallest 1e+09) | pairs 528
+loops tried 345852, different (old list, the empty list counted) 2896, different on lists of at least 3 items 1013
+pairs that differ as information 436 of 528
+explode 36 different loops (about; of 610 tried) pass 10^6 on a list of up to 8 items and get no label | of them not growing like a power 0
+near copies 15 pairs of companions, groups 23 of 33
+G 0 0 v=0; v<-x
+G 1 1 v=0; v<-add(v,x)
+G 2 2 v=0; v<-add(v,1)
+G 3 3 v=1; v<-mul(v,x)
+G 4 3 v=0; v<-max(v,x)
+G 5 5 v=0; v<-eq(v,x)
+G 6 6 v=none; v<-eq(v,x)
+G 7 7 v=0; v<-eq(v,0)
+G 8 8 v=0; v<-add(add(v,x),1)
+G 9 9 v=0; v<-add(mul(v,x),x)
+G 10 9 v=1; v<-add(mul(v,x),x)
+G 11 9 v=0; v<-add(mul(v,x),1)
+G 12 12 v=0; v<-add(max(v,x),1)
+G 13 13 v=0; v<-add(eq(v,x),v)
+G 14 14 v=0; v<-add(eq(v,x),x)
+G 15 15 v=1; v<-add(eq(v,x),x)
+G 16 15 v=none; v<-add(eq(v,x),x)
+G 17 17 v=0; v<-add(eq(v,x),1)
+G 18 17 v=1; v<-add(eq(v,x),1)
+G 19 17 v=none; v<-add(eq(v,x),1)
+G 20 20 v=0; v<-add(eq(v,0),x)
+G 21 20 v=1; v<-add(eq(v,0),x)
+G 22 22 v=0; v<-add(eq(v,1),x)
+G 23 23 v=1; v<-add(eq(v,1),x)
+G 24 24 v=0; v<-add(eq(x,0),v)
+G 25 25 v=none; v<-max(add(v,x),0)
+G 26 3 v=none; v<-max(eq(v,x),v)
+G 27 27 v=0; v<-max(eq(v,x),x)
+G 28 27 v=1; v<-max(eq(v,x),x)
+G 29 29 v=0; v<-eq(add(v,x),1)
+G 30 30 v=none; v<-eq(add(v,x),1)
+G 31 17 v=none; v<-eq(mul(v,x),0)
+G 32 32 v=none; v<-eq(eq(v,x),x)
+finished

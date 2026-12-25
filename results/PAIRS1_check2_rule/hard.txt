@@ -1,0 +1,15 @@
+n1: loops 500, valid pairs per loop mean 19 most 83, luck 0.0014, different pair sets 494
+   A  (150, 150)  2 s
+   N1 (178, 178)  10 s
+   N2 (38, 38)  125 s
+n2: loops 1000, valid pairs per loop mean 97 most 241, luck 0.0070, different pair sets 998
+   A  (65, 65)  178 s
+   N1 (65, 65)  67 s
+   N2 (1, 1)  17 s
+n3: loops 3000, valid pairs per loop mean 25 most 81, luck 0.0018, different pair sets 2982
+   A  (331, 360)  183 s
+   N1 (1249, 1297)  190 s
+   N2 (185, 316)  184 s
+n4: loops 3000, valid pairs per loop mean 78 most 349, luck 0.0057, different pair sets 3000
+../../scratch/heavy.sh: line 5: 92063 Terminated: 15          "${@:2}"
+stopped by the reviewer during n4, on purpose, to free the machine

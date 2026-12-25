@@ -1,0 +1,95 @@
+family wide: lists 87380, pieces compared exactly 1344 (3 to 5 items), long pieces 7500 | companions allowed 167 (largest value after 64 items 257), left out because they grow 420 (smallest 1e+09) | pairs 13861
+companion v<-2v+x (packs the list)             wanted grows        got grows        ok
+companion v<-v+x                               wanted fine         got fine         ok
+answer v<-2v+x                                 wanted grows        got grows        ok
+answer v<-v+x                                  wanted fine         got fine         ok
+answer v<-v+h*h, h<-h+x                        wanted fine         got fine         ok
+answer v<-h+x, h<-h*x from 1                   wanted grows        got grows        ok
+time show label 0 pairs 0 : 0.5 ms
+sum                                            wanted nothing      got nothing      ok  singles 0 pairs 0
+time show label 0 pairs 0 : 0.4 ms
+largest item                                   wanted nothing      got nothing      ok  singles 0 pairs 0
+time show label 1 pairs 0 : 5.8 ms
+best sum of a beginning                        wanted one          got one          ok  singles 5 pairs 0
+time show label 2 pairs 1 : 6.4 ms
+is the last item equal to the first?           wanted pair         got pair         ok  singles 0 pairs 1 e.g. v=0; v<-x  WITH  v=none; v<-els(v,x)
+time show label 2 pairs 3 : 12.1 ms
+is twice the sum equal to the length?          wanted pair         got pair         ok  singles 0 pairs 3 e.g. v=0; v<-add(v,x)  WITH  v=0; v<-add(v,1)
+time show label 0 pairs 0 : 0.4 ms
+second item from the end                       wanted nothing      got nothing      ok  singles 0 pairs 0
+time show label 1 pairs 0 : 6.7 ms
+largest = smallest?                            wanted one          got one          ok  singles 7 pairs 0
+time show label 2 pairs 26 : 57.9 ms
+largest + smallest = 1?                        wanted pair         got pair         ok  singles 0 pairs 26 e.g. v=0; v<-max(v,x)  WITH  v=0; v<-min(v,x)
+time show label 3 pairs 0 : 4.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.6 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.2 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.0 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.3 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.3 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.6 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.5 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.6 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.0 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 5.3 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.6 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.9 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.4 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+time show label 3 pairs 0 : 4.8 ms
+bit drawn from the whole list                  wanted not solvable got not solvable ok  singles 0 pairs 0
+companions complete by themselves: 60 of 167
+planted pairs 196: missed 0 | labels nothing 48 one 65 pair 83 not solvable 0
+time both label 2 pairs 1 : 7.3 ms
+time both label 2 pairs 3 : 14.5 ms
+time both label 2 pairs 26 : 44.0 ms
+time both label 1 pairs 359 : 532.4 ms
+time both label 3 pairs 0 : 3.3 ms
+time both label 3 pairs 0 : 5.4 ms
+time both label 3 pairs 0 : 6.4 ms
+time both label 0 pairs 0 : 0.4 ms
+time both label 0 pairs 0 : 0.4 ms
+time both label 0 pairs 0 : 0.3 ms
+time both label 3 pairs 0 : 4.9 ms
+time both label 3 pairs 0 : 5.6 ms
+time both label 3 pairs 0 : 5.0 ms
+time both label 3 pairs 0 : 3.7 ms
+time both label 0 pairs 0 : 0.3 ms
+time both label 2 pairs 4 : 12.7 ms
+time both label 2 pairs 1 : 8.4 ms
+time both label 3 pairs 0 : 5.9 ms
+time both label 1 pairs 347 : 474.9 ms
+time both label 3 pairs 0 : 3.8 ms
+time both label 3 pairs 0 : 4.1 ms
+time both label 3 pairs 0 : 5.3 ms
+time both label 3 pairs 0 : 5.2 ms
+time both label 3 pairs 0 : 4.7 ms
+time both label 1 pairs 1360 : 1699.3 ms
+time both label 2 pairs 1 : 4.5 ms
+time both label 3 pairs 0 : 3.9 ms
+time both label 1 pairs 61 : 82.7 ms
+short way against trying all 13861 pairs one by one: 24 answers compared, longest list of valid pairs 0, different 0
+all controls passed

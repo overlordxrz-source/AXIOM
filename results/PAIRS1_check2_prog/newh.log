@@ -1,0 +1,9 @@
+dev: helpers 39, programs tried 345852, explode 788, values of a helper-free loop on all lists 285689, constant on 3..8 items 4287, fingerprint collisions 0
+classes (exact partition of the lists of 3..8 items) 692
+  of them: some member has exactly the values of a helper-free loop on all lists of 3..8 items 21 | same partition as a helper-free loop 33 (both 21)
+  classes whose members part on 1000 longer lists (members without huge numbers) 0
+helper-free programs 12315, exploding 20
+
+real	0m20.634s
+user	0m20.462s
+sys	0m0.132s

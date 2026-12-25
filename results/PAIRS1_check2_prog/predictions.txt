@@ -1,0 +1,12 @@
+Written 25 Dec 2026, before running anything of my own beyond the build check (dev_count identical with my own build).
+P1 my generator finds 7,595 classes, same sets as the program: .95. Companions 167 same sets: .97. Groups 109 same groups: .95.
+P2 about 59 classes have exactly the answers of a helper-free loop on every list of 3 to 6 items (kept only because they part on shorter lists), about 107 are renamings altogether: .85.
+P3 some of the "75" exploding loops tell the same lists apart as a loop that is labelled, or as a helper-free loop: .8.
+P4 some classes merged on 3 to 6 items part on lists of 7 or 8 items or on long lists: .7 (dev: none).
+P5 dev, my brute force with short AND long lists: all labels and pairs equal: .95.
+Faults (does "control" notice? dev and wide):
+ F1 answer reads the NEW helper: missed (.9).  F2 growth label dropped in the count line: missed (.97).  F3 long lists tested only with pieces behind: missed (.7).
+ F4 pruning by a companion's own conflicts without asking whether the answers agree: caught (.9).  F5 conflict looks only at the answer, not at the companions' own values: caught (.5).
+ F6 search for single companions prunes too much (sg also gets companions' conflicts): missed (.6), would turn label 1 into 2.  F7 pairs not tested on long lists: caught? (.3).  F8 short pieces only with pieces behind: (.4 caught).
+Scored 25 Dec, 12:00: P1 right. P2 half right (107 renamings right; exactly the same answers 104, not 59). P3 right (19 of 75). P4 right (7). P5 right.
+Faults: F1, F2, F3, F4, F6 as predicted; F5 caught (dev and wide); F7 missed on dev, caught on wide; F8 caught.

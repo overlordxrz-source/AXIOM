@@ -1,0 +1,25 @@
+wide exploding programs 501 | classes told apart in exact numbers 75 | constant 0
+classes that are the same loop (same partition) as one of the 7595 listed loops: 19
+    h=1; h<-h | v=1; v<-add(mul(v,v),h)   =   h=1; h<-0 | v=1; v<-add(add(v,v),h)
+    h=1; h<-add(h,x) | v=1; v<-mul(mul(v,h),h)   =   h=0; h<-add(h,x) | v=1; v<-add(mul(v,h),v)
+    h=0; h<-max(h,x) | v=1; v<-add(mul(v,v),h)   =   h=0; h<-max(h,x) | v=0; v<-add(add(v,v),h)
+    h=1; h<-max(h,x) | v=0; v<-add(mul(v,v),h)   =   h=1; h<-max(h,x) | v=0; v<-add(add(v,v),h)
+    h=1; h<-max(h,x) | v=1; v<-mul(mul(v,v),h)   =   h=0; h<-x | v=1; v<-max(mul(v,v),h)
+    h=1; h<-min(h,x) | v=1; v<-add(mul(v,v),h)   =   h=1; h<-min(h,x) | v=1; v<-add(add(v,v),h)
+    h=0; h<-eq(h,x) | v=1; v<-mul(add(v,h),v)   =   h=0; h<-eq(h,x) | v=0; v<-add(add(v,v),h)
+    h=1; h<-eq(h,x) | v=1; v<-add(mul(v,v),h)   =   h=1; h<-eq(h,x) | v=0; v<-add(add(v,v),h)
+    h=0; h<-add(x,x) | v=0; v<-max(mul(v,v),h)   =   h=0; h<-x | v=0; v<-max(add(v,v),h)
+    h=0; h<-add(x,x) | v=1; v<-mul(max(v,h),v)   =   h=0; h<-x | v=0; v<-add(max(v,h),v)
+    h=1; h<-mul(x,x) | v=1; v<-mul(mul(v,h),h)   =   h=1; h<-x | v=1; v<-mul(mul(v,h),h)
+    h=none; h<-mul(x,x) | v=none; v<-els(mul(v,v),h)   =   h=none; h<-x | v=none; v<-els(mul(v,v),h)
+    h=1; h<-min(x,0) | v=1; v<-add(mul(v,v),h)   =   h=0; h<-min(x,0) | v=1; v<-add(add(v,v),h)
+    h=1; h<-min(x,0) | v=1; v<-mul(add(v,h),v)   =   h=1; h<-min(x,0) | v=0; v<-add(add(v,v),h)
+    h=0; h<-eq(x,0) | v=1; v<-mul(add(v,h),v)   =   h=0; h<-eq(x,0) | v=0; v<-add(add(v,v),h)
+    h=1; h<-eq(x,0) | v=1; v<-add(mul(v,v),h)   =   h=0; h<-eq(x,0) | v=1; v<-add(add(v,v),h)
+    h=0; h<-max(x,1) | v=1; v<-add(mul(v,v),h)   =   h=0; h<-max(x,1) | v=0; v<-add(add(v,v),h)
+    h=0; h<-eq(x,1) | v=1; v<-mul(add(v,h),v)   =   h=0; h<-eq(x,1) | v=0; v<-add(add(v,v),h)
+    h=1; h<-eq(x,1) | v=1; v<-add(mul(v,v),h)   =   h=0; h<-eq(x,1) | v=1; v<-add(add(v,v),h)
+classes with the same partition as an exploding loop without helper: 2 | with exactly its answers on all lists: 1
+    h=1; h<-h | v=1; v<-add(mul(v,v),h)   =   v=1; v<-add(mul(v,v),v)
+    h=none; h<-mul(x,x) | v=none; v<-els(mul(v,v),h)   =   v=none; v<-els(mul(v,v),x)
+3 s

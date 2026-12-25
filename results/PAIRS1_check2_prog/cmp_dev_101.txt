@@ -1,0 +1,37 @@
+companions theirs 33 mine 33 common 33
+loops theirs 1013 different partitions 1013 | mine 1034 1034 | common 1013
+only theirs: []
+only mine: 21
+    v=0; v<-v | my label 0 grows 0 | largest number on lists up to 8 : 0 | constant
+    v=0; v<-add(mul(v,v),x) | my label 3 grows 1 | largest number on lists up to 8 : 4.41e+22 
+    v=1; v<-add(mul(v,x),x) | my label 1 grows 0 | largest number on lists up to 8 : 9 
+    v=0; v<-add(eq(v,x),v) | my label 1 grows 0 | largest number on lists up to 8 : 2 
+    v=0; v<-add(eq(v,x),x) | my label 2 grows 0 | largest number on lists up to 8 : 2 
+    v=1; v<-add(eq(v,x),x) | my label 2 grows 0 | largest number on lists up to 8 : 2 
+    v=none; v<-add(eq(v,x),x) | my label 2 grows 0 | largest number on lists up to 8 : 2 
+    v=0; v<-add(eq(x,0),v) | my label 0 grows 0 | largest number on lists up to 8 : 8 
+    h=0; h<-x | v=0; v<-add(mul(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 2.1e+11 
+    h=1; h<-add(v,v) | v=0; v<-add(mul(v,h),x) | my label 1 grows 1 | largest number on lists up to 8 : 4.41e+08 
+    h=1; h<-add(v,v) | v=0; v<-mul(add(v,x),h) | my label 2 grows 1 | largest number on lists up to 8 : 7.09e+08 
+    h=1; h<-add(v,v) | v=0; v<-mul(max(v,x),h) | my label 2 grows 1 | largest number on lists up to 8 : 2.68e+08 
+    h=1; h<-add(v,v) | v=0; v<-max(mul(v,h),x) | my label 1 grows 1 | largest number on lists up to 8 : 2.68e+08 
+    h=0; h<-add(v,x) | v=1; v<-mul(max(v,h),v) | my label 3 grows 1 | largest number on lists up to 8 : 2.82e+12 
+    h=0; h<-add(v,x) | v=0; v<-max(mul(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 4.29e+09 
+    h=0; h<-add(v,x) | v=1; v<-max(mul(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 4.29e+09 
+    h=1; h<-add(v,x) | v=1; v<-mul(add(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 1.03e+07 
+    h=1; h<-mul(v,x) | v=0; v<-add(mul(v,v),h) | my label 2 grows 1 | largest number on lists up to 8 : 4.41e+22 
+    h=0; h<-eq(v,x) | v=0; v<-add(mul(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 2.1e+11 
+    h=1; h<-eq(v,x) | v=0; v<-add(mul(v,v),h) | my label 2 grows 1 | largest number on lists up to 8 : 4.41e+22 
+    h=0; h<-eq(x,0) | v=0; v<-add(mul(v,v),h) | my label 3 grows 1 | largest number on lists up to 8 : 2.1e+11 
+same representative text 327
+labels (mine exact part only, theirs): 0 nothing 1 one 2 pair 3 no pair 4 grows
+    (0, 0) 51
+    (1, 1) 237
+    (1, 4) 1
+    (2, 2) 329
+    (3, 3) 288
+    (4, 4) 107
+allowed by theirs, refuted by my exact test (would be a BUG): 0 []
+single companions allowed by my exact part, not by theirs: loops 0 companions 0
+pairs allowed by my exact part, not by theirs: loops 2 pairs 4 | their own count of pairs that fell on long lists, same loops 2 , all loops 2
+python3 -B cmpown2.py $S/dev_theirs.txt ../PAIRS1_progcheck/own_dev_101.txt    2.63s user 0.05s system 93% cpu 2.873 total
