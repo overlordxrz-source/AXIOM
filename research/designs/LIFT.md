@@ -1,4 +1,4 @@
-# LIFT: a field in which the wipe test can be run (design, 25 December 2026, begun 04:40)
+# LIFT: a field in which the wipe test can be run (design, 25 December 2026, begun 04:33)
 *For the owner's question: can a system keep an improved ability to discover useful methods after everything it discovered has been erased, all costs charged? ([message](../directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Serves Astra's question B as well. Earlier: [WIPE](WIPE.md) (not testable in the strategy language), [FIND_ARRANGEMENT](FIND_ARRANGEMENT.md) (balanced joining, paper only). Published nearby: [note](../prior_art/WIPE_LIFT_ROUTE.md).*
 
 ## 1. The field
@@ -33,6 +33,6 @@ All loops with at most two running values are listed: the helper is updated with
 |num: add, max, min|13|.094|
 |0/1: add, mul, max, eq|1|.063|
 |pick: els, eq, mul, add|19|.059|
-**By the rule the field is dropped for the wipe test.** *(Corrected 25 December, 04:40: my first wording, here and in the commit message of 25 December, 04:35, said "dropped for a test that needs many different companions". That narrowed my own rule after the result. The rule said: dropped for the wipe test. The limit on luck failed in all three families as well, so a larger sample would not have saved it.)* The field may still serve question B, for which this gate was not made. Two readings, both noted after the result:
+**By the rule the field is dropped for the wipe test.** *(Corrected 25 December, 04:37: my first wording, here and in the commit message of 25 December, 04:35, said "dropped for a test that needs many different companions". That narrowed my own rule after the result. The rule said: dropped for the wipe test. The limit on luck failed in all three families as well, so a larger sample would not have saved it.)* The field may still serve question B, for which this gate was not made. Two readings, both noted after the result:
 - *A loophole I had not seen:* in the 0/1 family one companion serves every loop, v ← 2v + x. It writes the whole list into one number. That is no summary at all: it moves the work into the size of the number. Any later use of such a field must charge for the size of a value or forbid values that grow with the list.
 - *A pattern across everything counted so far:* really different kinds were 3 (search strategies), about 4 (small machines), 12 (logic formulas), 10 to 33 (laws), now 13, 1 and 19. Small languages seem to hold few kinds. Then keeping the short list of kinds is the strongest rival to any "better finder", and only a wipe that deletes this list can tell them apart. *Observation, no theorem.*

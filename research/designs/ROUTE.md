@@ -10,7 +10,7 @@
 |dac = d(ac)|neither|none|
 All three leave one symbol out and put d in front. **Main measure:** route x task, one number per starting seed: [log time of arm ab on dbc - on dab] + [log time of arm bc on dab - on dbc]. Differences in ease between tasks and between arms cancel.
 
-## Pilot (seeds 1 to 4, development only). Rule written at 04:41, before the output file was opened
+## Pilot (seeds 1 to 4, development only). Rule written at 04:37, before the first pilot network was trained
 **Go on** if in at least 3 of 4 seeds: both networks at least .95 right; final class means at least .8 in block 3 (or 3') and the same block in both arms; and the first join differs as intended, judged by the "move" number with the other symbols held fixed: arm ab has ab at least .5 and bc below .2; arm bc the reverse. **Otherwise stop** and report that the arms could not be made; no other schedule is tried more than once.
 Then step sizes are tuned per arm and task on these four seeds, and the test is registered on fresh ones.
 **Forecasts:** pilot passes (.5; the likely failure is that the last third with both practices blurs the first join). Later, interaction in the expected direction (.6).
