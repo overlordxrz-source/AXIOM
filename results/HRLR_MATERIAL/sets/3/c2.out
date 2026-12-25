@@ -1,0 +1,16 @@
+## gap taken apart (bell-curve step on my own right/wrong moments), kinds
+1x1 agent 1: D.6                           {'A': 704, 'C': 2382, 'E': 808} 1s
+1x1 D.7                                    {'A': 618, 'C': 2073, 'E': 704} 2s
+1x1 D.6, kinds differ in difficulty 10     {'A': 681, 'C': 2310, 'E': 776} 3s
+1x1 agent 2: D.7 and 10                    {'A': 596, 'C': 2008, 'E': 682} 4s
+1x4 agent 1: D.6                           {'A': 272, 'C': 915, 'E': 310} 5s
+1x4 D.7                                    {'A': 264, 'C': 886, 'E': 300} 6s
+1x4 D.6, kinds differ in difficulty 10     {'A': 265, 'C': 891, 'E': 302} 7s
+1x4 agent 2: D.7 and 10                    {'A': 258, 'C': 858, 'E': 291} 8s
+## identity: sd^2 = arms-disagree - (1-1/A)*asked-twice-disagrees - lead^2 (package - nothing, case A)
+W1 answers 1 two arms disagree 0.308, same text twice 0.248 -> sd 55.04 points; direct 55.11
+W1 answers 4 two arms disagree 0.308, same text twice 0.248 -> sd 34.20 points; direct 34.11
+W2 answers 1 two arms disagree 0.260, same text twice 0.194 -> sd 50.52 points; direct 50.72
+W2 answers 4 two arms disagree 0.260, same text twice 0.194 -> sd 33.14 points; direct 33.26
+old answers 1 two arms disagree 0.296, same text twice 0.192 -> sd 53.99 points; direct 54.08
+old answers 4 two arms disagree 0.296, same text twice 0.192 -> sd 38.36 points; direct 38.30

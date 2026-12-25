@@ -67,7 +67,7 @@ A source should therefore be judged first by how many different builds it links.
 **What this means for the search.** LINKS1 was the first attempt at the "second search" of section 4, run early because OEIS waits; the search is not used up. But the list of reserved words was made for short OEIS entries. In ordinary scientific prose it removed 76% unseen. A second source in prose would probably end "undecided" for the same reason, so none is started with this list. A narrower filter, fixed beforehand and only for a *new* source, is the owner's decision; the 310 removed passages stay unread either way.
 
 ## 6. How many sets if the gain is large? (26 December, 00:07; own computation with the checker's program, not reviewed)
-All numbers above are for *small* gains, 5 to 7 points. HRLR in the owner's meaning promises more: seeing a problem in the form in which it is easiest. So, with T1's pass rule **unchanged**, one problem per kind, four answers, the control package keeping .4 of the lead ([program](../../../results/HRLR_MATERIAL/sets/large/large.py), [output](../../../results/HRLR_MATERIAL/sets/large/large.txt)):
+All numbers above are for *small* gains, 5 to 7 points. In my reading the owner's picture (a problem seen in the form in which it is easiest) would show as a *large* gain; the owner has named no size. So, with T1's pass rule **unchanged**, one problem per kind, four answers, the control package keeping .4 of the lead ([program](../../../results/HRLR_MATERIAL/sets/large/large.py), [output](../../../results/HRLR_MATERIAL/sets/large/large.txt)):
 |true lead of the package|sets, if the solver alone solves 45 of 100|sets, if it alone solves 10 of 100|
 |---|---|---|
 |7|450 to 620|250 to 320|
@@ -76,5 +76,7 @@ All numbers above are for *small* gains, 5 to 7 points. HRLR in the owner's mean
 |**20**|**60 to 76**|**50 to 60**|
 |30|31 to 38|30 to 36|
 
-**What a first look with about 75 sets could and could not say.** It passes in about 8 of 10 cases if the true lead is 20, and practically never if it is 0. If it does not pass, that is *undecided*, not a stop: a gain of 5 to 10 points would mostly be missed. A second look with more sets after a first one needs a stricter limit for both, fixed beforehand. The second column asks for problems that the solver rarely solves alone, picked by a *separate* trial, never by the answers that are judged; that needs a model run, and so the owner's yes.
-**How likely is a lead of 20?** My odds: .07 for problems of mixed difficulty, .12 for problems the solver rarely solves alone. In the studies found, *near* examples gave 7 to 16 points over random ones, and less in large models.
+*Assumed besides:* every text has its own luck with single problems; near relative = lead + 5; leads differ between kinds by 10 points (45 of 100), by 5 (10 of 100, leads of 7 and 10), or by half the lead if that is more.
+
+**What a first look with about 75 sets could say** stands in a draft of its own, with a rule that can also say no: [COARSE_LOOK](COARSE_LOOK.md). ~~If it does not pass, that is undecided.~~ *(Corrected 00:10: with "the upper end lies below 15" as a separate verdict, a useless relative is recognised in 96 to 99%.)* ~~Near examples gave 7 to 16 points over random ones.~~ *(Corrected: 15.7 and 8.1; the 6.7 was over a plain embedding.)*
+**No old verdict moves.** [LINKS1](../../preregistrations/LINKS1.md) stays closed under its frozen limit of 450. Measured against 75 sets its range (1 to 212) would be *undecided*; that is for a new rule, not for that one. The limits of OEIS1 stay frozen, too.

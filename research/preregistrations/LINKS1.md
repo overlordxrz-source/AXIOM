@@ -64,7 +64,7 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 2. *More papers were lost than I wrote:* 152 of 560, not 124: 121 without an abstract or phrase, 31 with another word form only. Factor 1.37, upper end 321: still closed.
 3. *The sheet is narrow.* It has one "physics" and one "engineering", which is why both judges turned down pipes = circuits, which I had planted as true. If two areas inside one field counted as well: 31 cards, 260 (149 to 457), on the edge. That is not the rule and changes nothing in the verdict.
 4. *Two judges of one model are hardly two.* Same marks on 92 of 98 cards. They passed the controls at exactly the minimum; below a hit rate of about 50% the verdict would break.
-5. *The limit of 450 is still unreviewed.* The verdict hangs on it less than the reviewer thought: it stays "closed" for any limit above 212.
+5. *The limit of 450 is still unreviewed.* The verdict hangs on it less than the reviewer thought: it stays "closed" for any limit above 212. *(26 December: the number has since been recounted and rises to about 630, [review](../reviews/REVIEW_T1_SETS.md). A later idea for a coarser look needs only about 75 sets; against that, 1 to 212 would be undecided. The limit frozen here and the verdict stay as they are.)*
 6. *A small breach, without effect:* the program filters passages, not whole papers; one paper had one passage removed and another judged (not accepted).
 
 7. *The reading of the six papers was done by one agent and reviewed by nobody,* but for my own count on card 142 and the two sources for card 201.
@@ -81,3 +81,5 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 |4|at least half of the checked links hold|.60|~~yes~~ unclear: 2 of 4 by addition 4; with the two unread ones it would be 2 of 6. The wording did not say what "checked" means, so by the ledger's rule it is scored **no**|
 |5|"closed"|.35|yes|
 |6|"worth planning"|.07|no|
+
+**Added on 26 December: card 142 may not be used as test material for now.** The paper is written in the language of "simple games" and "weighted majority games", and *games* is a reserved field. The filter saw only the abstract, which does not use the word. What the reservation covers is written nowhere that may be read, so the link counts as reserved until the owner decides. The verdict does not change. **So one link is left that is free to use:** network split = spin system.
