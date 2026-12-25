@@ -1,0 +1,42 @@
+table: loops 7595 labels {0: 961, 1: 796, 2: 1708, 3: 2939, 4: 1191} companions 147 groups 90
+kinds of own helper: texts 59 different as information 23 | texts whose information is in the list of 147: 48
+
+1. IS THE NEEDED VALUE THE LOOP'S OWN HELPER?
+   own helper is one of the 147 (same information)                                         1601 of  1708 = 93.7%
+   own helper stands in a valid pair                                                       1464 of  1708 = 85.7%
+   own helper stands in every valid pair                                                    429 of  1708 = 25.1%
+   own helper IS the last item                                                              208 of  1708 = 12.2%
+      of these: last item in a valid pair                                                   206 of   208 = 99.0%
+   own helper is something else: last item in a valid pair                                 1231 of  1500 = 82.1%
+   in the whole listing (all labels): own helper is the last item                          1180 of  7595 = 15.5%
+   commonest own helpers among rescued loops: h=none; h<-els(h,x) 160, h=0; h<-add(h,x) 148, h=1; h<-add(h,x) 116, h=1; h<-min(h,x) 82, h=0; h<-max(h,x) 81, h=none; h<-max(h,x) 72, h=none; h<-min(h,x) 67, h=0; h<-eq(h,0) 60
+
+2. BORDERS OR WHOLE?  a companion decided by the last item, by the first item, or by neither
+   the 147: {'last': 13, 'whole': 126, 'first': 8}
+   served by a pair of kind last + whole                                                   1019 of  1708 = 59.7%
+   served by a pair of kind whole + whole                                                   557 of  1708 = 32.6%
+   served by a pair of kind first + last                                                    456 of  1708 = 26.7%
+   served by a pair of kind first + whole                                                   255 of  1708 = 14.9%
+
+3. HOW MUCH DO FEW GROUPS SERVE?  (groups of near copies at 99%; greedy with swaps, so a lower bound)
+   all rescued loops: 2: 27% 3: 45% 5: 66% 10: 90% 19: 97% | left by the 19: 53
+   the 19: v=0; v<-x | v=0; v<-add(v,x) | v=0; v<-add(v,1) | v=0; v<-max(v,x) | v=0; v<-min(v,x) | v=none; v<-els(v,x) | v=0; v<-eq(v,x) | v=0; v<-add(add(v,x),1) | v=0; v<-add(max(x,0),v) | v=0; v<-add(max(x,1),v) | v=0; v<-add(min(x,0),v) | v=0; v<-add(min(x,1),v) | v=0; v<-add(mul(x,x),v) | v=0; v<-add(eq(x,0),v) | v=0; v<-add(eq(x,1),v) | v=1; v<-max(min(v,x),0) | v=0; v<-min(mul(v,v),x) | v=0; v<-min(eq(v,0),x) | v=0; v<-eq(min(x,0),v)
+
+4. SHUFFLED TABLES (number of pairs per loop kept)
+   same popularity of values    best 19 serve 87.1% (86.5 to 87.8, 5 tables)
+   every value alike            best 19 serve 30.5% (29.9 to 31.6, 5 tables)
+
+5. DO BLOCKS CHOSEN ON SOME LOOPS SERVE OTHERS?
+   halves by kind of own helper (23 kinds): the 19 of the other half serve 93.4% (81 to 98) | the 19 of the same loops 97.8% | 19 at random 15.5%
+   the 19, every kind of own helper counted once: 93.5% served; the most frequent kind holds 15.5% of the rescued loops
+   loops without the word els   1509: 5: 63% 10: 89% 19: 96% | their 19 serve the 199 loops WITH it: 100.0%
+   loops without the word mul   1153: 5: 67% 10: 88% 19: 97% | their 19 serve the 555 loops WITH it: 96.4%
+   loops without the word eq     770: 5: 80% 10: 96% 19: 100% | their 19 serve the 938 loops WITH it: 88.9%
+   loops without the word min    900: 5: 73% 10: 92% 19: 97% | their 19 serve the 808 loops WITH it: 72.6%
+   loops without the word max    869: 5: 73% 10: 88% 19: 96% | their 19 serve the 839 loops WITH it: 83.8%
+   loops without the word add    750: 5: 70% 10: 92% 19: 99% | their 19 serve the 958 loops WITH it: 62.7%
+
+6. THE OWN HELPER FOR FREE: what is still needed beside it?
+   rescued loops that need ONE value beside the own helper                                 1464 of  1708 = 85.7%
+   best k values beside it: 1: 48% 2: 72% 3: 78% 5: 86% 10: 96% 19: 100%
+   commonest: v=0; v<-x 709, v=none; v<-els(v,x) 352, v=0; v<-min(x,1) 286, v=0; v<-max(x,0) 267, v=0; v<-mul(x,x) 250, v=0; v<-min(eq(x,1),x) 224, v=0; v<-add(eq(x,0),x) 160, v=0; v<-add(min(v,x),1) 143, v=none; v<-max(els(v,x),0) 123, v=0; v<-eq(x,0) 115

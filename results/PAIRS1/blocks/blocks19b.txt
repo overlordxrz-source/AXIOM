@@ -1,0 +1,26 @@
+served by {own helper, last item} exactly                                                      709 of  1500 = 47.3%
+served by {something the own helper decides, something the last item decides}                  711 of  1708 = 41.6%
+served by two values that own helper and last item together decide                             711 of  1708 = 41.6%
+   share of ALL pairs that are of this last kind, mean over the loops: 1.02%
+answer formula does not read its own earlier value                                             747 of  1708 = 43.7%
+answer formula reads the last item                                                            1437 of  1708 = 84.1%
+answer formula reads the own helper                                                           1708 of  1708 = 100.0%
+what the other 997 loops use most: v=0; v<-x 726, v=none; v<-els(v,x) 473, v=0; v<-min(x,1) 304, v=0; v<-mul(x,x) 269, v=0; v<-max(x,0) 253, v=0; v<-min(eq(x,1),x) 209, v=none; v<-min(els(v,x),1) 181, v=none; v<-max(els(v,x),0) 176
+examples of the others:
+    h=0; h<-x | v<- add(max(v,h),x) | v=0; v<-x + v=0; v<-add(v,x) ; v=0; v<-add(v,x) + v=0; v<-max(x,0)
+    h=0; h<-add(x,1) | v<- eq(add(v,h),x) | v=0; v<-add(min(v,x),1) + v=0; v<-add(mul(x,x),v)
+    h=1; h<-min(h,x) | v<- mul(min(x,h),v) | v=0; v<-add(v,1) + v=0; v<-min(v,x) ; v=0; v<-add(v,1) + v=1; v<-min(v,x)
+    h=0; h<-mul(x,x) | v<- eq(eq(x,h),v) | v=0; v<-x + v=none; v<-els(v,x) ; v=none; v<-els(v,x) + v=0; v<-mul(x,x)
+    h=0; h<-x | v<- eq(max(v,h),0) | v=0; v<-x + v=0; v<-add(max(x,0),v) ; v=0; v<-max(x,0) + v=0; v<-add(max(x,0),v)
+    h=1; h<-add(x,1) | v<- eq(eq(x,h),v) | v=0; v<-x + v=none; v<-els(v,x)
+    h=1; h<-min(h,x) | v<- eq(mul(x,h),0) | v=0; v<-x + v=0; v<-add(min(x,0),v) ; v=0; v<-min(x,1) + v=0; v<-add(min(x,0),v)
+    h=0; h<-mul(x,x) | v<- max(mul(x,h),v) | v=0; v<-x + v=none; v<-els(v,x) ; v=0; v<-x + v=none; v<-max(els(v,x),0)
+
+textbook loops: groups (99%) of the single values they needed in ARRANGE1, where the list rule allows them
+   mts: sum                   in the list | in one of the 19 groups
+   is-sorted: smallest        in the list | in one of the 19 groups
+   atoi: length               in the list | in one of the 19 groups
+   0*1*: number of zeros      in the list | in one of the 19 groups
+   count-1s: first item       in the list | in one of the 19 groups
+   0after1: smallest          in the list | in one of the 19 groups
+   balanced: smallest running sum   not in the list: it grows with the list and is no plain sum, so the rule for companions leaves it out
