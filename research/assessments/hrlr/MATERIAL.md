@@ -14,77 +14,82 @@
 - **Lean, fields:** numbers · machine words · sequences · maps and sets · optional values · order · program logic. Copies inside one of these (List/Array/Vector, the map family, the word widths) are not counted as links.
 - **Forecast:** some source reaches 240: .08. Some source reaches 50: .5. Code: 40 to 120 routines before the eye check, 4 of 10 good. Formulas: 10 to 20 forms that are more than plain products, 7 of 10 good. Lean: under 50 once copies are gone. Shared words alone tell true from random pairs in code with .65 to .75 (.5 = not at all).
 - **Added 16:11, after the first code count and its eye check (0 of 10 good), before the counts it describes:** two better labels from the makers' own words. *Named method:* the descriptions of two functions in different fields name the same method, law or model ("Viterbi algorithm", "Newton's method"); the names are collected by pattern, not from a list of mine. *Same source:* two descriptions cite the same paper (same DOI, or same title). Fields added: physics (sympy.physics), number theory (sympy.ntheory).
+- **Added 16:32, before its count: the same general lemma in two proofs (Lean).** Unit: one lemma cited directly in the proofs of kept theorems from at least 2 fields. Not counted as lemma or as user: pure logic (the "truth values" part), machine-made names, reserved parts. Reported for lemmas with at least 4 and at least 7 symbols. 30 pairs by eye, not 10. Forecast: more than 240 raw .75; at most 2 of 30 good .8; 240 left after the eye .02. Proof *shape* is not counted: an earlier [note](../../designs/STAIRS_COUNT.md) found that it mostly shows how Lean writes things down.
 
 ## 2. Answer
-**No. There is not enough natural material on this Mac for a fair test.** Asked for: 240 structures that link really different fields and are really built alike. Found, after the check by eye: about 0 in code by shared routine, about 7 in code by named method, 1 in physics formulas, about 60 in Lean's core library. No source reaches 240 even at the friendly end of its error range (130).
-- **Best by number: Lean's core library.** It just passes the pilot mark of 50, but its "fields" are data types of one programming library, written by one team, and this project has already used it up (LIVE1, LIVE2, gate C). Good for testing instruments, not for HRLR.
-- **Nearest to the idea: named algorithms in science packages**, for example best-path tables (dynamic programming) in sequence alignment, in beat tracking and in cutting up a star's light curve. Real, natural, far apart, but only a handful, and textbook-famous.
-- **The weaker rule** (400 problems, 20 kinds, no kind over 10%) is met on paper by code: 416 functions in 33 kinds. It does not help, because the eye check finds that the kinds are tools, not builds.
+**No. There is not enough natural material on this Mac for a fair test.** Asked for: 240 structures that link really different fields and are really built alike.
+- **For code and formulas the raw counts are already too small** (51, 67, 12 and 10). That does not depend on my judgement of any pair.
+- **Only two raw counts in Lean's core library pass 240:** 713 lemmas used in the proofs of two or more fields, and 475 statement forms if forms of any size count. The lemmas do not survive the eye check (1 of 30 good). The forms were judged from 4 symbols up: 199, 3 of 10 good.
+- **No source passes its own check** (7 of 10 good). The best has 3 of 10. The pilot mark of 50 is not met either: at the size limit I first used, Lean gives 13 forms before any eye check.
+- **All sources together, after the eye check: roughly 95, plus at most 32 declared laws, of which about 9 are outside Lean.**
+- **Best source here: Lean's core library, by number only.** Its "fields" are data types of one programming library by one team, and this project has used it up (LIVE1, LIVE2, gate C). Good for testing instruments, not for HRLR.
+- **Nearest to the idea: named algorithms in science packages**, for example best-path tables (dynamic programming) in sequence alignment, in beat tracking and in cutting up a star's light curve. Natural and far apart, but a handful, and textbook-famous.
+- **The weaker rule** (400 problems, 20 kinds, no kind over 10%) is missed too: 362 functions in 31 kinds, and those kinds are tools, not builds.
 
 ## 3. The count
 |source|size, fields|who says "alike"|structures linking 2+ fields|good by eye|left (95% range)|
 |---|---|---|---|---|---|
-|**Code, same routine called**|18 packages, 29,399 described functions, 13 fields|package authors: both call it|**57** of 185 routines (33 after merging near-copies)|0 of 10|0 (0 to 18)|
-|**Code, same method named**|the same + sympy physics and number theory, 31,808 functions, 15 fields|package authors: both name it|**69** ideas (+ 21 statistics tests and distributions, left out)|1 of 10|7 (0 to 31)|
-|**Code, same work cited**|the same|package authors|13 of 1,432 works|not drawn: nearly all statistics on both sides|about 0|
+|**Code, same routine called**|18 packages, 27,982 described functions, 13 fields|authors: both call it|**51** (31 after merging near-copies)|0 of 9|0 (0 to 17)|
+|**Code, same method named**|the same + sympy physics and number theory, 30,391 functions, 15 fields|authors: both name it|**67** ideas (+ 21 statistics tests and distributions, left out)|1 of 8|8 (0 to 35)|
+|**Code, same work cited**|the same|authors|**12** of 1,404 works|not drawn: nearly all statistics twice|about 0|
 |**Physics formulas**|SRSD list, 120 formulas, 14 topics|the algebra, after renaming|**10** forms (6 plain products, 4 others)|1 of 10 (all judged)|1|
-|**Lean core, same statement**|34,504 of 57,069 theorems kept, 8 fields|the statement itself, names removed|**199** forms (72 with 5+ symbols, 13 with 7+)|3 of 10|60 (13 to 130)|
-|**Lean core, declared law**|the same|library authors: "this is associative", "this is a linear order"|**32** laws (18 in 3+ fields)|not drawn|at most 32|
+|**Lean, same statement**|34,504 theorems, 8 fields|the statement, names removed|**199** with 4+ symbols (72 with 5+, 13 with 7+, 475 of any size)|3 of 10|60 (13 to 130)|
+|**Lean, same lemma in two proofs**|34,596 theorems, 7 fields|the checked proofs|**713** lemmas with 4+ symbols (138 with 7+)|1 of 30|24 (1 to 123)|
+|**Lean, declared law**|as above|authors: "this is associative", "this is a linear order"|**32** laws (18 in 3+ fields)|not drawn|at most 32|
 
-Sheets of drawn pairs and my judgement of each: [eye_judgements](../../../results/HRLR_MATERIAL/count_a/eye_judgements.txt). One judge, not blind, and the same one who made the counts.
-
-**What the good ones look like.** The rest point of a repeated linear step: start value of a digital filter, and spreading labels through a network. Something spreading evenly over a sphere: the field of a charge, and heat from a point source. Adding the same on both sides keeps the order: lists, and whole numbers.
-**What the others look like.** Pitch tracking and a random-number routine both draw on the same distribution. A random graph and a curve fit both need the zero of some function. Euler's step for equations and Euler's formula for circles share only a name.
+[My judgement of every drawn pair](../../../results/HRLR_MATERIAL/count_a/eye_judgements.txt): one judge, not blind, the same who made the counts. One pair per structure was judged, so a structure with one good pair among many poor ones (dynamic programming) can be missed.
+**Good ones:** the rest point of a repeated linear step (start value of a digital filter; labels spreading through a network). Something spreading evenly over a sphere (field of a charge; heat from a point source). Adding the same on both sides keeps the order (lists; whole numbers).
+**Others:** a random graph and a curve fit both need the zero of some function. Euler's step for equations and Euler's formula for circles share only a name.
+**Looked for and not found:** Mathlib (it was here; the list of Lean projects still names deleted folders), Metamath, Isabelle, Agda, Mizar, Coq (the `.v` files seen are circuit descriptions), Modelica, biology model files, OEIS, collections of programming problems, textbooks. SimFlow and the OpenFOAM folder hold no solver sources for other fields. The equations inside astropy.modeling, brian2 and sympy.physics exist but were not counted as formulas.
 
 ## 4. Does the wording give the pair away?
 Tell-tale number: how often a true pair shares more words than a random cross-field pair. .5 = words say nothing, 1 = words say everything.
 |source|tell-tale|with the shared name taken out|a false partner with at least as many shared words exists for|
 |---|---|---|---|
-|same routine|.73; .64 against functions that call other routines|.61|55 of 57|
-|same method named|.95 (by construction: the name is in the text)|**.80**|64 of 69|
+|same routine|.73; .63 against functions that call other routines|.61|49 of 51|
+|same method named|.95 (by construction: the name is in the text)|**.80**|59 of 67|
 |same work cited|1.00 (the title is in the text)|–|–|
 |formulas (shared letters)|.73 (7 pairs, same form); .57 (42 pairs, same outer form)|–|not counted|
-|Lean statement (words in the theorem's name)|.70; 54% of true pairs share no word, random 92%|–|190 of 199|
-- **The contrast set is no problem.** Pairs with many shared words and no recorded shared structure are plentiful everywhere.
-- But "no recorded shared structure" is not "no shared structure". Two functions can do the same thing without calling the same routine. False pairs need a check by eye as well.
+|Lean statement / lemma (words in the theorem's name)|.70 / .65|–|190 of 199 / not counted|
+
+**The contrast set is no problem:** pairs with many shared words and no recorded shared structure are plentiful. But "none recorded" is not "none": false pairs need a check by eye as well.
 
 ## 5. The traps, measured
-1. **Same tool is not same build.** The main finding. A shared routine says what a problem was *handed to*, not how it is made. 0 of 10.
-2. **Same field under two names.** Statistics sits in statsmodels, scikit-learn and scipy.stats. 2 of 10 routine pairs and 4 of 10 method pairs were really alike for this reason only. Biology, chemistry, neuroscience and mechanics hardly take part in the routine count (1 or 2 routines each).
-3. **A few hubs make the raw numbers big.** 2,306 routine pairs, but four routines hold 54% of them. 43,232 method pairs come from 69 ideas.
-4. **Short forms agree by accident.** Doppler shift, dielectric and elastic constant share 1/(1 + x) and nothing else. In Lean the count falls from 199 to 13 when the statement must have 7 symbols instead of 4. No long statement is shared by far-apart fields.
-5. **Mechanical copies.** "Then" for orderings and "and" for truth values have a dozen lemmas with the same text. 43 of the 199 Lean forms carry the very same last name in both fields.
-6. **Equal units are not equal build** (torque and energy). Units were therefore not counted as a source.
-7. **Fame.** Whatever is good here (inverse-square law, dynamic programming) is in every textbook, so a ready model will know it by heart.
+1. **Same tool is not same build.** The main finding. A shared routine or lemma says what a problem was *handed to*, not how it is made: 0 of 9, 1 of 30.
+2. **One field built out of the other.** In 686 of the 713 lemma cases the lemma belongs to one of the two fields: machine words are made of numbers, maps of lists.
+3. **Same field under two names.** Statistics sits in statsmodels, scikit-learn and scipy.stats. Biology, chemistry, neuroscience and mechanics have only 1 or 2 linking routines each.
+4. **A few hubs make raw numbers big.** 1,918 routine pairs, 55% of them from four routines. 2.6 million lemma pairs from 713 lemmas.
+5. **Short forms agree by accident.** Doppler shift, dielectric and elastic constant share 1/(1 + x) and nothing else.
+6. **Mechanical copies.** "Then" for orderings and "and" for truth values have a dozen lemmas with the same text. 43 of the 199 Lean forms carry the same last name in both fields.
+7. **Equal units are not equal build** (torque and energy), so units were not counted as a source.
+8. **Fame.** What is good here (inverse-square law, dynamic programming) is in every textbook; a ready model probably knows it by heart.
 
-**Controls.** Routines dealt out again at random link 98 instead of 57: real fields keep to their own tools. In Lean, associativity of adding numbers and of joining lists must come out as one form (it does), and adding in another order as a different one (it does). That control failed on the first run and exposed a fault in my program; two more slips (an empty class list, a limit that shut out associativity) were found on the way and repaired.
+**Controls.** Routines dealt out again at random link 94 instead of 51: real fields keep to their own tools. In Lean, associativity of adding numbers and of joining lists must come out as one form (it does). This control failed at first and exposed a fault in my program, since repaired. Proof bodies could be read for 86,778 of 86,783 theorems, so the lemma count is not blind.
 
 ## 6. What each reading of the idea can use
-|reading|enough here?|
-|---|---|
-|(a) map of structures|no; a small pilot at most, on Lean (one library) or a hand-picked handful of algorithms|
-|(b) layer in a model|no; it needs more items than (a), for training and for testing on fields left out|
-|(c) meeting place|no; 115 functions join two or more methods (85 combinations), but these are methods, not pieces from different fields, and none is a problem with a checkable answer|
+- **(a) map of structures:** no. At most a first look with cases picked by hand, reported as picked by us.
+- **(b) layer in a model:** no. It needs more than (a): material to train on and other fields to test on.
+- **(c) meeting place:** no. 102 functions join two or more methods, but these are methods, not pieces from different fields, and none comes as a problem with a checkable answer.
 
 ## 7. Ready models on this Mac (nothing was run)
 |model|size|vectors without training?|
 |---|---|---|
 |nomic-embed-text v1.5, 4-bit (comes with LM Studio)|84 MB|**yes**, made for it; the llama.cpp program for it is installed|
-|Nanbeige 4.3 3B, "uncensored" variant, 4-bit|2.2 GB|yes, from its inner layers (22 layers, 3,072 numbers); also the only general language model here that could try to *solve* something|
+|Nanbeige 4.3 3B, "uncensored" variant, 4-bit|2.2 GB|yes, from its inner layers; the only general language model file found|
 |ModernBERT-large, tuned for another project's decisions|843 MB|yes, but bent by that tuning: weak as an "ordinary" rival|
 |macOS NaturalLanguage framework|part of the system|word and sentence vectors according to its interface; not tried|
-|ESM-2 (proteins), Kronos (prices), Maia (chess), voice and image models|15 MB to 2.2 GB|not for text|
 
-The two 8-bit Nanbeige folders and the Gemma entry in LM Studio hold no weights. Ollama is empty. **One ordinary embedding and one small language model are too few** to say what "ordinary embeddings" can do.
+Not for text: ESM-2 (proteins), Kronos (prices), Maia (chess), voice and image models. No weights: the two 8-bit Nanbeige folders, the Gemma entry in LM Studio, Ollama. One ordinary embedding and one small language model are too few to say what "ordinary embeddings" can do.
 
 ## 8. What would change the answer
-- **One download with a real chance: Mathlib**, the large Lean library (308,129 declarations and 8.4 million links, as reported by a paper, not counted here). Its makers declare which law holds where, across many parts of mathematics. My odds that it reaches 240 after an eye check: .45. Against it: mathematics only; it holds reserved fields, which need a blind filter; additive copies of multiplicative theorems must be merged; several GB with 20 GB free; and it is the one library kept unopened for another test. **It needs the owner's yes.**
-- **For physics, chemistry and engineering no source of this kind is known to me.** The [literature note](LITERATURE.md) names TheoremQA (350 theorems, several sciences) as nearest. With 350 theorems in all, 240 that serve two fields are very unlikely (.03).
-- **So a fair test over far fields needs pairs marked by people outside this project.** That is work, not a download. If only a first look is wanted, 50 hand-picked cases can show a lead of 20 points, not of 10, and must be reported as picked by us.
+- **One download with a real chance: Mathlib** (308,129 declarations, 8.4 million links, as reported by a paper, not counted here). Its makers declare which law holds where, across many parts of mathematics. My odds that it reaches 240 after an eye check: .35. Against it: mathematics only, reserved fields inside, copies of one theorem for plus and times, several GB with 20 GB free, and it is the library kept unopened for another test. **It needs the owner's yes.**
+- **For physics, chemistry and engineering I know no such source.** The [literature note](LITERATURE.md) names TheoremQA (350 theorems, several sciences) as nearest; that 240 of them serve two fields is very unlikely (.03).
+- **So a fair test over far fields needs pairs marked by people outside this project.** That is work, not a download.
 
 ## 9. Forecasts scored, and limits
-- 240 reached (.08): no. 50 reached (.5): just, by Lean only, with a range from 13 to 130. Code 40 to 120 routines: 57, right; 4 of 10 good: wrong, 0. Formulas 10 to 20 beyond plain products, 7 of 10 good: wrong, 4 and 1 of 10. Lean under 50: wrong, 199 before and about 60 after the eye. Words .65 to .75: .64 and .73, half right. **I expected natural material to be better than it is.**
-- *Not checked:* same lemma or same proof shape inside proofs; comments in code; packages outside my list of fields; sources in C, Rust or Fortran; whether a ready model already separates the pairs (no model was run). Time-series functions of statsmodels are in the count as economics, although "time" is a reserved word here; I did not look up how that field is meant.
-- **Two Lean choices were not fixed beforehand.** The smallest size of a statement was moved from 7 to 5 to 4 symbols after counts were seen (13, 72, 199 forms), because the higher limits shut out associativity. This helps the source; with 7 it misses even the pilot mark. "Truth values" was added as an eighth field while the program was written.
-- The merged routines, the 114 names thrown out as ordinary words and the topic of each formula chapter are my choices, all in the scripts. The formula count was confirmed by [another agent's program](../../../results/HRLR_MATERIAL/crosscheck/formulas_sympy.txt) with another method (6 of 18 and 4 of 74 forms). The code and Lean counts were checked by nobody else.
-- Rebuild: `places.py`, then `code_table.py`, `code_pairs.py`, `named.py`, `named_clean.py`; `formulas_count.py`; `shapes.lean`, then `shapes_count.py`.
+- 240 reached (.08): no. 50 reached (.5): **no** at the first size limit; 60 (13 to 130) at the looser one. Routines 40 to 120: right (51); 4 of 10 good: wrong (0). Formulas 10 to 20 beyond plain products, 7 of 10 good: wrong (4, and 1 of 10). Lean under 50: right at 7 symbols, wrong at 4. Words .65 to .75: half right. Lemmas over 240 raw (.75): yes; at most 2 of 30 good (.8): yes; 240 left (.02): no.
+- **Loosened after counts were seen:** the smallest Lean statement went from 7 to 5 to 4 symbols, because the higher limits shut out associativity. "Truth values" was added as an eighth field while the program was written. The verdict does not use either.
+- **Taken out late:** the time-series part of statsmodels, a reserved field, was in the first code count (first outputs keep their names; the numbers above are from the files ending in `_no_time_series.txt`). An earlier text of this note gave 57, 69 and 13, and said Lean just passes the pilot mark: **withdrawn.** Three judged pairs had a side there, none good; hence 9 and 8 instead of 10.
+- *Not checked:* comments in code; packages outside my list; sources in C, Rust or Fortran; whether a ready model already separates the pairs. The merged routines, the 113 names thrown out as ordinary words and the topic of each formula chapter are my choices, all in the scripts.
+- The formula forms were confirmed by [another agent's program](../../../results/HRLR_MATERIAL/crosscheck/formulas_sympy.txt) (6 of 18 and 4 of 74), which used my table of topics. The code and Lean counts were checked by nobody else.
+- Rebuild: `places.py`, `code_table.py`, `code_pairs.py`, `named.py`, `named_clean.py`; `formulas_count.py`; `shapes.lean`, `shapes_count.py`; `proofs.lean`, `lemma_count.py`. Large tables and private paths stay outside the repository.

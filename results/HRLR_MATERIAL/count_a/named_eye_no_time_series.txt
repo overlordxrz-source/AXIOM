@@ -1,0 +1,60 @@
+
+######## low pass filter
+--- signals scipy.signal._filter_design.buttap
+  Return (z,p,k) for analog prototype of Nth-order Butterworth filter. The filter will have an angular (e.g., rad/s) cutoff frequency of 1. Parameters ---------- N : int The order of the filter %(xp_device_snippet)s Returns ------- z : ndarray[float64] Zeros of  [...] Return (z,p,k) for analog prototype of Nth-order Butterworth filter. The filter will have an angular (e.g., rad/s) cutoff frequency of 1. Parameters ---------- N : int The order of the filter %(xp_de
+--- images skimage.filters._fft_based._get_nd_butterworth_filter
+  Create a N-dimensional Butterworth mask for an FFT Parameters ---------- shape : tuple of int Shape of the n-dimensional FFT and mask. factor : float Fraction of mask dimensions where the cutoff should be. order : float Controls the slope in the cutoff region. [...] Create a N-dimensional Butterworth mask for an FFT Parameters ---------- shape : tuple of int Shape of the n-dimensional FFT and mask. factor : float Fraction of mask dimens
+
+######## Jaccard
+--- networks networkx.algorithms.link_prediction.jaccard_coefficient
+  Compute the Jaccard coefficient of all node pairs in ebunch. Jaccard coefficient of nodes `u` and `v` is defined as .. math:: \frac{|\Gamma(u) \cap \Gamma(v)|}{|\Gamma(u) \cup \Gamma(v)|} where $\Gamma(u)$ denotes the set of neighbors of $u$. Parameters ------ [...] Compute the Jaccard coefficient of all node pairs in ebunch. Jaccard coefficient of nodes `u` and `v` is defined as .. math:: \frac{|\Gamma(u) \cap \Gamma(v)|}{|\
+--- learning sklearn.metrics._classification.f1_score
+  Compute the F1 score, also known as balanced F-score or F-measure. The F1 score can be interpreted as a harmonic mean of the precision and recall, where an F1 score reaches its best value at 1 and worst score at 0. The relative contribution of precision and re [...] ask. See Also -------- fbeta_score : Compute the F-beta score. precision_recall_fscore_support : Compute the precision, recall, F-score, and support. jaccard_score : Compute the Jaccard similarity coefficient score. multilabel_confusion_matrix : Compute a confusion matrix for each class or sample. N
+
+######## backtracking
+--- learning sklearn.linear_model._glm._newton_solver.NewtonSolver.line_search
+  Backtracking line search with Armijo condition. Backtracking line search with sufficient decrease condition, i.e. Armijo condition, is enough, no curvature condition needed, see Algorithm 3.1 of Nocedal & Wright 2nd ed. Define phi(alpha) = loss(coef_old + alph [...] Backtracking line search with Armijo condition. Backtracking line search with sufficient decrease condition, i.e. Armijo condition, is enough, no curv
+--- plasma desc.backend.root_scalar
+  Find x where fun(x, *args) == 0. Parameters ---------- fun : callable Function to find the root of. Should have a signature of the form fun(x, *args)- > float. x0 : float Initial guess for the root. jac : callable Jacobian of fun, should have a signature of th [...] norm(fun(x)) < tol. maxiter : int > 0, optional Maximum number of iterations. maxiter_ls : int >=0, optional Maximum number of sub-iterations for the backtracking line search. alpha : 0 < float < 1, optional Backtracking line search decrease factor. Line search first tries full Newton step, then alp
+
+######## Newton
+--- mechanics mujoco.mjx.third_party.mujoco_warp._src.solver._cholesky_factorize_solve
+  Cholesky factorize ctx.h and form the Newton search direction. If skip_unchanged is True (blocked path only), worlds where no constraints changed reuse the cached factorization in hfactor instead of refactorizing. [...] Cholesky factorize ctx.h and form the Newton search direction. If skip_unchanged is True (blocked path only), worlds where no constraints changed reuse the cached factorization in hfactor 
+--- learning sklearn.gaussian_process._gpc._BinaryGaussianProcessClassifierLaplace.__init__
+  Binary Gaussian process classification based on Laplace approximation. The implementation is based on Algorithm 3.1, 3.2, and 5.1 from [RW2006]_. Internally, the Laplace approximation is used for approximating the non-Gaussian posterior by a Gaussian. Currentl [...] e finite. Note that n_restarts_optimizer=0 implies that one run is performed. max_iter_predict : int, default=100 The maximum number of iterations in Newton's method for approximating the posterior during predict. Smaller values will reduce computation time at the cost of worse results. warm_start :
+
+######## Markov chain
+--- learning sklearn.gaussian_process._gpr.GaussianProcessRegressor.__init__
+  Gaussian process regression (GPR). The implementation is based on Algorithm 2.1 of [RW2006]_. In addition to standard scikit-learn estimator API, :class:`GaussianProcessRegressor`: * allows prediction without prior fitting (based on the GP prior) * provides an [...] given inputs * exposes a method `log_marginal_likelihood(theta)`, which can be used externally for other ways of selecting hyperparameters, e.g., via Markov chain Monte Carlo. To learn the difference between a point-estimate approach vs. a more Bayesian modelling approach, refer to the example entit
+--- networks networkx.generators.duplication.partial_duplication_graph
+  Returns a random graph using the partial duplication model. Parameters ---------- N : int The total number of nodes in the final graph. n : int The number of nodes in the initial clique. p : float The probability of joining each neighbor of a node to the dupli [...] [1]. This implementation allows the possibility of generating disconnected graphs. References ---------- .. [1] Knudsen Michael, and Carsten Wiuf. "A Markov chain approach to randomly grown graphs." Journal of Applied Mathematics 2008. <https://doi.org/10.1155/2008/190836>
+
+######## Huber
+--- learning sklearn.linear_model._huber.HuberRegressor.__sklearn_tags__
+  L2-regularized linear regression model that is robust to outliers. The Huber Regressor optimizes the squared loss for the samples where ``|(y - Xw - c) / sigma| < epsilon`` and the absolute loss for the samples where ``|(y - Xw - c) / sigma| > epsilon``, where [...] L2-regularized linear regression model that is robust to outliers. The Huber Regressor optimizes the squared loss for the samples where ``|(y - Xw - c) / sigma| < epsilon`` and the absolute loss for the samples where ``|(
+--- economics statsmodels.robust.scale.HuberScale.__init__
+  Huber's scaling for fitting robust linear models. Huber's scale is intended to be used as the scale estimate in the IRLS algorithm and is slightly different than the `Huber` class. Parameters ---------- d : float, optional d is the tuning constant for Huber's  [...] Huber's scaling for fitting robust linear models. Huber's scale is intended to be used as the scale estimate in the IRLS algorithm and is slightly dif
+
+######## depth first
+--- biology Bio.Phylo.BaseTree.TreeMixin.find_elements
+  Find all tree elements matching the given attributes. The arbitrary keyword arguments indicate the attribute name of the sub-element and the value to match: string, integer or boolean. Strings are evaluated as regular expression matches; integers are compared  [...] anually. If no keyword arguments are given, then just the class type is used for matching. The result is an iterable through all matching objects, by depth-first search. (Not necessarily the same order as the elements appear in the source file!) :Parameters: target : TreeElement instance, type, dict
+--- astronomy astropy.io.fits.util.itersubclasses
+  Generator over all subclasses of a given class, in depth first order. >>> class A: pass >>> class B(A): pass >>> class C(A): pass >>> class D(B,C): pass >>> class E(D): pass >>> >>> for cls in itersubclasses(A): ... print(cls.__name__) B D E C >>> # get ALL cl [...] Generator over all subclasses of a given class, in depth first order. >>> class A: pass >>> class B(A): pass >>> class C(A): pass >>> class D(B,C): pass >>> class E(D): pass >>> >>> for cls in itersubc
+
+######## Euler
+--- neuroscience brian2.stateupdaters.explicit.ExplicitStateUpdater._repr_latex_
+  An object that can be used for defining state updaters via a simple description (see below). Resulting instances can be passed to the ``method`` argument of the `NeuronGroup` constructor. As other state updater functions the `ExplicitStateUpdater` objects are  [...] states and discrete times, ``x_new = x + dt*f(x, t)`` is therefore understood as :math:`x_{i+1} = x_i + dt f(x_i, t_i)`, yielding the correct forward Euler integration. If the integrator has to refer to the time at the end of the timestep, simply use ``t + dt`` instead of ``t``. See also -------- eu
+--- probability scipy.stats._levy_stable._pdf_single_value_cf_integrate
+  To improve DNI accuracy convert characteristic function in to real valued integral using Euler's formula, then exploit cosine symmetry to change limits to [0, inf). Finally use cosine addition formula to split into two parts that can be handled by weighted qua [...] To improve DNI accuracy convert characteristic function in to real valued integral using Euler's formula, then exploit cosine symmetry to change limits to [0, inf). Finally use cosine addition formula to split into two parts that can be ha
+
+######## Poisson
+--- economics statsmodels.discrete._diagnostics_count.test_poisson_zeroinflation_broek
+  score test for zero modification in Poisson, special case This assumes that the Poisson model has a constant and that the zero modification probability is constant. This is a special case of test_poisson_zeroinflation derived by van den Broek 1995. The test re [...] score test for zero modification in Poisson, special case This assumes that the Poisson model has a constant and that the zero modification probability is constant. This is a special cas
+--- learning sklearn.ensemble._forest.RandomForestRegressor.__init__
+  A random forest regressor. A random forest is a meta estimator that fits a number of decision tree regressors on various sub-samples of the dataset and uses averaging to improve the predictive accuracy and control over-fitting. Trees in the forest use the best [...]  <forest>`. Parameters ---------- n_estimators : int, default=100 The number of trees in the forest. criterion : {"squared_error", "absolute_error", "poisson"}, default="squared_error" The function to measure the quality of a split. Supported criteria are "squared_error" for the mean squared error, 
+
+######## conjugate gradient
+--- images skimage.segmentation.random_walker_segmentation.random_walker
+  Random walker algorithm for segmentation from markers. Random walker algorithm is implemented for gray-level or multichannel images. Parameters ---------- data : (M, N[, P][, C]) ndarray Image to be segmented in phases. Gray-level `data` can be two- or three-d [...] e Laplacian is computed. This is fast for small images (<1024x1024), but very slow and memory-intensive for large images (e.g., 3-D volumes). - 'cg' (conjugate gradient): the linear system is solved iteratively using the Conjugate Gradient method from scipy.sparse.linalg. This is less memory-consumi
+--- economics statsmodels.base.optimizer._fit_cg
+  Fit using Conjugate Gradient algorithm. Parameters ---------- f : function Returns negative log likelihood given parameters. score : function Returns gradient of negative log likelihood with respect to params. start_params : array_like, optional Initial guess  [...] Fit using Conjugate Gradient algorithm. Parameters ---------- f : function Returns negative log likelihood given parameters. score : function Returns gradient o

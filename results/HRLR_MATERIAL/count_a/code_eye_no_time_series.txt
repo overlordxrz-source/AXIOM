@@ -1,0 +1,299 @@
+
+######## scipy.optimize.fmin_slsqp
+--- economics statsmodels.base.l1_slsqp.fit_l1_slsqp (statsmodels/base/l1_slsqp.py:10)
+Solve the l1 regularized problem using scipy.optimize.fmin_slsqp().
+
+Specifically:  We convert the convex but non-smooth problem
+
+.. math:: \min_\beta f(\beta) + \sum_k\alpha_k |\beta_k|
+
+via the transformation to the smooth, convex, constrained problem in twice
+as many variables (adding the "added variables" :math:`u_k`)
+
+.. math:: \min_{\beta,u} f(\beta) + \sum_k\alpha_k u_k,
+
+subject to
+
+.. math:: -u_k \leq \beta_
+--- astronomy astropy.modeling.optimizers.SLSQP.__init__ (astropy/modeling/optimizers.py:116)
+Sequential Least Squares Programming optimization algorithm.
+
+The algorithm is described in [1]_. It supports tied and fixed
+parameters, as well as bounded constraints. Uses
+`scipy.optimize.fmin_slsqp`.
+
+References
+----------
+.. [1] http://www.netlib.org/toms/733
+
+######## scipy.stats.pearsonr
+--- networks networkx.algorithms.assortativity.correlation.degree_pearson_correlation_coefficient (networkx/algorithms/assortativity/correlation.py:104)
+Compute degree assortativity of graph.
+
+Assortativity measures the similarity of connections
+in the graph with respect to the node degree.
+
+This is the same as degree_assortativity_coefficient but uses the
+potentially faster scipy.stats.pearsonr function.
+
+Parameters
+----------
+G : NetworkX graph
+
+x: string ('in','out')
+   The degree type for source node (directed graphs only).
+
+y: string ('in','out')
+   The degree t
+--- images skimage.measure._colocalization.pearson_corr_coeff (skimage/measure/_colocalization.py:14)
+Calculate Pearson's Correlation Coefficient between pixel intensities
+in channels.
+
+Parameters
+----------
+image0 : (M, N) ndarray
+    Image of channel A.
+image1 : (M, N) ndarray
+    Image of channel 2 to be correlated with channel B.
+    Must have same dimensions as `image0`.
+mask : (M, N) ndarray of dtype bool, optional
+    Only `image0` and `image1` pixels within this region of interest mask
+    are included in the
+
+######## numpy.polyfit
+--- plasma desc.profiles.PowerSeriesProfile.from_values (desc/profiles.py:802)
+Fit a PowerSeriesProfile from point data.
+
+Parameters
+----------
+x : array-like, shape(M,)
+    coordinate locations
+y : array-like, shape(M,)
+    function values
+order : int
+    order of the polynomial to fit
+rcond : float
+    Relative condition number of the fit. Singular values smaller than this
+    relative to the largest singular value will be ignored. The default value
+    is len(x)*eps, where eps is the relativ
+--- sound librosa.feature.spectral.poly_features (librosa/feature/spectral.py:914)
+Get coefficients of fitting an nth-order polynomial to the columns
+of a spectrogram.
+
+Parameters
+----------
+y : np.ndarray [shape=(..., n)] or None
+    audio time series. Multi-channel is supported.
+sr : number > 0 [scalar]
+    audio sampling rate of ``y``
+S : np.ndarray [shape=(..., d, t)] or None
+    (optional) spectrogram magnitude
+n_fft : int > 0 [scalar]
+    FFT window size
+hop_length : int > 0 [scalar]
+    hop 
+
+######## scipy.interpolate.interp1d
+--- probability scipy.stats._survival.EmpiricalDistributionFunction.__init__ (scipy/stats/_survival.py:40)
+An empirical distribution function produced by `scipy.stats.ecdf`
+
+Attributes
+----------
+quantiles : ndarray
+    The unique values of the sample from which the
+    `EmpiricalDistributionFunction` was estimated.
+probabilities : ndarray
+    The point estimates of the cumulative distribution function (CDF) or
+    its complement, the survival function (SF), corresponding with
+    `quantiles`.
+--- learning sklearn.isotonic.IsotonicRegression._build_f (sklearn/isotonic.py:294)
+Build the f_ interp1d function. Isotonic regression model.
+
+Read more in the :ref:`User Guide <isotonic>`.
+
+Parameters
+----------
+y_min : float, default=None
+    Lower bound on the lowest predicted value (the minimum value may
+    still be higher). If not set, defaults to -inf.
+
+y_max : float, default=None
+    Upper bound on the highest predicted value (the maximum may still be
+    lower). If not set, defaults to +in
+
+######## scipy.fft.ifft
+--- plasma desc.nestor.regularizedFourierTransforms (desc/nestor.py:603)
+Computes regularized part of fourier transformed kernel and source term.
+
+Parameters
+----------
+coords : dict of ndarray
+    coordinates and derivatives on plasma surface
+normal : dict of ndarray
+    cylindrical components of normal vector to surface
+jacobian : dict of ndarray
+    jacobian elements on plasma surface
+B_field : dict of ndarray
+    external magnetic field
+tan_theta, tan_zeta : ndarray
+    tangent of the
+--- signals scipy.signal._signaltools.hilbert (scipy/signal/_signaltools.py:2434)
+FFT-based computation of the analytic signal.
+
+The analytic signal is calculated by zeroing out the negative frequencies and
+doubling the amplitudes of the positive frequencies in the FFT domain.
+The imaginary part of the result is the hilbert transform of the real-valued input
+signal.
+
+The transformation is done along the last axis by default.
+
+For numpy arrays, `scipy.fft.set_workers` can be used to change the numb
+
+######## scipy.ndimage.median_filter
+--- sound librosa.decompose.hpss (librosa/decompose.py:211)
+Median-filtering harmonic percussive source separation (HPSS).
+
+If ``margin = 1.0``, decomposes an input spectrogram ``S = H + P``
+where ``H`` contains the harmonic components,
+and ``P`` contains the percussive components.
+
+If ``margin > 1.0``, decomposes an input spectrogram ``S = H + P + R``
+where ``R`` contains residual components not included in ``H`` or ``P``.
+
+This implementation is based upon the algorithm des
+--- images skimage.filters.thresholding.threshold_local (skimage/filters/thresholding.py:177)
+Compute a threshold mask image based on local pixel neighborhood.
+
+Also known as adaptive or dynamic thresholding. The threshold value is
+the weighted mean for the local neighborhood of a pixel subtracted by a
+constant. Alternatively the threshold can be determined dynamically by a
+given function, using the 'generic' method.
+
+Parameters
+----------
+image : (M, N[, ...]) ndarray
+    Grayscale input image.
+block_size : 
+
+######## scipy.stats.norm
+--- astronomy astropy.stats.circstats.vtest (astropy/stats/circstats.py:475)
+Performs the Rayleigh test of uniformity where the alternative
+hypothesis H1 is assumed to have a known mean angle ``mu``.
+
+Parameters
+----------
+data : ndarray or `~astropy.units.Quantity`
+    Array of circular (directional) data, which is assumed to be in
+    radians whenever ``data`` is ``numpy.ndarray``.
+mu : float or `~astropy.units.Quantity` ['angle'], optional
+    Mean angle. Assumed to be known.
+axis : int, o
+--- economics statsmodels.discrete.discrete_margins.DiscreteMargins.conf_int (statsmodels/discrete/discrete_margins.py:497)
+Returns the confidence intervals of the marginal effects
+
+Parameters
+----------
+alpha : float
+    Number between 0 and 1. The confidence intervals have the
+    probability 1-alpha.
+
+Returns
+-------
+conf_int : ndarray
+    An array with lower, upper confidence intervals for the marginal
+    effects.
+
+######## scipy.signal.resample
+--- sound librosa.core.audio.resample (librosa/core/audio.py:514)
+Resample a time series from orig_sr to target_sr
+
+By default, this uses a high-quality method (`soxr_hq`) for band-limited sinc
+interpolation. The alternate ``res_type`` values listed below offer different
+trade-offs of speed and quality.
+
+Parameters
+----------
+y : np.ndarray [shape=(..., n, ...)]
+    audio time series, with `n` samples along the specified axis.
+
+orig_sr : number > 0 [scalar]
+    original sampling ra
+--- neuroscience neo.core.analogsignal.AnalogSignal.resample (neo/core/analogsignal.py:633)
+Resample the data points of the signal.
+This method interpolates the signal and returns a new signal with a fixed number of
+samples defined by `sample_count`.
+This method is a wrapper of scipy.signal.resample and accepts the same set of keyword
+arguments, except for specifying the axis of resampling which is fixed to the first axis
+here, and the sample positions. .
+
+Parameters
+----------
+sample_count: int
+    Number 
+
+######## scipy.stats.rankdata
+--- learning sklearn.metrics._ranking.label_ranking_average_precision_score (sklearn/metrics/_ranking.py:1421)
+Compute ranking-based average precision.
+
+Label ranking average precision (LRAP) is the average over each ground
+truth label assigned to each sample, of the ratio of true vs. total
+labels with lower score.
+
+This metric is used in multilabel ranking problem, where the goal
+is to give better rank to the labels associated to each sample.
+
+The obtained score is always strictly greater than 0 and
+the best value is 1.
+
+Rea
+--- economics statsmodels.stats.nonparametric.rankdata_2samp (statsmodels/stats/nonparametric.py:25)
+Compute midranks for two samples
+
+Parameters
+----------
+x1, x2 : array_like
+    Original data for two samples that will be converted to midranks.
+
+Returns
+-------
+rank1 : ndarray
+    Midranks of the first sample in the pooled sample.
+rank2 : ndarray
+    Midranks of the second sample in the pooled sample.
+ranki1 : ndarray
+    Internal midranks of the first sample.
+ranki2 : ndarray
+    Internal midranks of the second s
+
+######## scipy.optimize.brentq
+--- probability scipy.stats._distn_infrastructure.rv_continuous._ppf_single (scipy/stats/_distn_infrastructure.py:1977)
+A generic continuous random variable class meant for subclassing.
+
+`rv_continuous` is a base class to construct specific distribution classes
+and instances for continuous random variables. It cannot be used
+directly as a distribution.
+
+Parameters
+----------
+momtype : int, optional
+    The type of generic moment calculation to use: 0 for pdf, 1 (default)
+    for ppf.
+a : float, optional
+    Lower bound of the support 
+--- economics statsmodels.emplike.descriptive.DescStatUV.ci_mean (statsmodels/emplike/descriptive.py:522)
+Returns the confidence interval for the mean.
+
+Parameters
+----------
+sig : float
+    significance level. Default is .05
+
+method : str
+    Root finding method,  Can be 'nested-brent' or
+    'gamma'.  Default is 'gamma'
+
+    'gamma' Tries to solve for the gamma parameter in the
+    Lagrange (see Owen pg 22) and then determine the weights.
+
+    'nested brent' uses brents method to find the confidence
+    intervals but m

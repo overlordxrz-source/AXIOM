@@ -1,0 +1,90 @@
+ 1 Nat.le_sub_one_of_lt [numbers, 4 symbols]
+     numbers: Nat.le_sub_one_iff_lt
+     sequences: List.getElem?_reverse
+ 2 Int.le_iff_lt_add_one [numbers, 4 symbols]
+     sequences: Int.toArray_rco_succ_right_eq_append_map
+     numbers: Int.ediv_le_iff_le_mul
+ 3 List.foldr_cons_eq_append [sequences, 4 symbols]
+     sequences: Array.foldr_cons_eq_append
+     maps and sets: Std.DTreeMap.Internal.Impl.toList_eq_toListModel
+ 4 Int64.toBitVec_add [machine words, 5 symbols]
+     sequences: Int64.instRxoIsAlwaysFinite
+     machine words: Int64.toInt8_add
+ 5 List.ne_nil_iff_length_pos [sequences, 4 symbols]
+     program logic: List.Cursor.tail_at
+     sequences: Array.min_mul_length_le_sum_int
+ 6 Int64.ofInt_add [machine words, 5 symbols]
+     sequences: Int64.instRxiIsAlwaysFinite
+     machine words: Int64.ofNat_add
+ 7 Std.le_min_iff [order, 4 symbols]
+     optional values: Subtype.instLawfulOrderMin
+     sequences: List.le_min?_iff
+ 8 Int.emod_def [numbers, 4 symbols]
+     sequences: List.getElem_intersperse
+     machine words: BitVec.udiv_eq_and
+ 9 Nat.add_mod_mod [numbers, 5 symbols]
+     sequences: Int16.instRxoIsAlwaysFinite
+     numbers: Fin.ofNat_sub
+10 Std.IterM.fold_filterWithPostcondition [sequences, 9 symbols]
+     sequences: Std.Iter.fold_filterWithPostcondition
+     program logic: Std.Do.Spec.IterM.fold_filterWithPostcondition
+11 List.foldrM_cons [sequences, 4 symbols]
+     optional values: Option.foldrM_toArray
+     sequences: List.foldrM_append
+12 Std.TransCmp.lt_of_lt_of_eq [order, 6 symbols]
+     order: Std.TransCmp.gt_of_eq_of_gt
+     maps and sets: Std.DTreeMap.Internal.toList_rco
+13 Array.all_eq_true' [sequences, 8 symbols]
+     sequences: Array.all_eq_false'
+     machine words: Std.Tactic.BVDecide.LRAT.Internal.State.unsat_of_unsat_of_checkRat
+14 Nat.mod_two_eq_zero_or_one [numbers, 6 symbols]
+     machine words: BitVec.ofNat_one
+     numbers: Nat.mod_two_bne_zero
+15 Nat.one_mod [numbers, 5 symbols]
+     numbers: Nat.one_mod_eq_one
+     machine words: USize.ofInt_one
+16 Nat.lt_sub_of_add_lt [numbers, 4 symbols]
+     numbers: Nat.lt_sub_iff_add_lt
+     sequences: List.getElem?_drop
+17 Int.le_of_lt_add_one [numbers, 4 symbols]
+     numbers: Int.le_ediv_of_mul_le
+     machine words: Int32.ofNat_div
+18 List.flatMap_cons [sequences, 4 symbols]
+     sequences: List.flatMap_append
+     machine words: Std.Tactic.BVDecide.EPR.BitVec.length_flatMap_eq
+19 Std.IterM.forIn_filter [sequences, 8 symbols]
+     sequences: Std.IterM.foldM_filter
+     program logic: Std.WP.Spec.IterM.forIn_filter
+20 List.append_assoc [sequences, 4 symbols]
+     maps and sets: Std.DTreeMap.Internal.toList_roi
+     program logic: Std.Do.Spec.forIn_rii
+21 Std.OrientedCmp.gt_iff_lt [order, 4 symbols]
+     maps and sets: Std.Internal.List.minEntry?_insertEntryIfNew
+     order: Std.TransCmp.gt_of_eq_of_gt
+22 List.attach_toArray [sequences, 7 symbols]
+     optional values: Option.toArray_attachWith
+     sequences: Array.attach_ne_empty_iff
+23 List.getElem?_append_right [sequences, 7 symbols]
+     maps and sets: Std.DTreeMap.Internal.Impl.entryAtIdx?_eq_getElem?
+     sequences: Array.getElem?_append_right
+24 Nat.log2_eq_iff [numbers, 10 symbols]
+     machine words: BitVec.Bitblast.clz_eq_clzAuxRec
+     numbers: Nat.log2_two_mul
+25 Nat.add_lt_add_left [numbers, 4 symbols]
+     sequences: Array.findFinIdx?_append
+     program logic: List.gt_of_range'_eq_append_cons
+26 Nat.mul_lt_mul_of_pos_right [numbers, 6 symbols]
+     machine words: BitVec.shiftLeftZeroExtend_eq
+     numbers: Int.mul_fdiv_cancel
+27 List.any_append [sequences, 5 symbols]
+     numbers: Nat.any_eq_finRange_any
+     sequences: List.any_flatten
+28 Nat.pos_of_mul_pos_left [numbers, 5 symbols]
+     numbers: Nat.pos_of_lt_mul_left
+     sequences: Vector.getElem_zero_flatten.proof
+29 Array.toList_flatMap [sequences, 5 symbols]
+     sequences: Array.flatMap_assoc
+     order: Array.compareLex_flatMap_flatMap
+30 Std.IterM.forIn_filterMap [sequences, 8 symbols]
+     sequences: Std.Iter.forIn_filterMap
+     program logic: Std.WP.Spec.IterM.forIn_filterMap

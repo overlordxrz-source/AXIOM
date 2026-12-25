@@ -20,7 +20,7 @@ results/DING2/pick*.txt experiments/ding2/*.py experiments/ding2/*.sh experiment
 trees='''results/PAIRS1 results/PAIRS1_review results/HRLR_MATERIAL results/ASTRA_25DEC2 research/external/astra_2026-12-25_v2 experiments/pairs
 results/DING2/depth results/DING2/method1 results/DING2/method1_review results/DING2/joins results/DING2/block results/DING2/block1 results/DING2/block1_review results/DING2/carry results/DING2/pick_review results/DING2/origin1 results/DING2/hist
 results/DING2/route1 results/DING2/route1_review results/DING2/route results/WIPE results/BORDERS results/ARRANGE results/ARRANGE_review results/LIFT results/STOCKS results/SAME_MAP_review results/ASTRA_25DEC results/ASTRA_25DEC_own results/FORMS results/WIPE1 results/STRAT/run1'''.split()
-BAN=re.compile(r'SEAL|REVIEW_LOOP_DESIGN|LIVE2|directives|full_entries|\.pt$|\.pyc$|__pycache__|\.DS_Store|\.npz$|\.env')
+BAN=re.compile(r'SEAL|REVIEW_LOOP_DESIGN|LIVE2|directives|full_entries|\.pt$|\.pyc$|__pycache__|\.DS_Store|\.npz$|\.env|packages_on_this_mac|count_a/places\.py|code_table\.json')
 def brace(p):
     m=re.search(r'\{([^}]*)\}',p); return [p] if not m else [p[:m.start()]+x+p[m.end():] for x in m[1].split(',')]
 F=set(one)
@@ -37,6 +37,7 @@ def put(src,dst):
     try: s=open(src,encoding='utf8').read()
     except UnicodeDecodeError: print('binary left out:',src); return
     t=s
+    if src.endswith('hrlr/MATERIAL.md'): t=re.sub(r'(?s)## 7\. Ready models on this Mac.*?(?=## 8\.)','## 7. (left out here: which programs and models are installed on the owner\'s machine)\n\n',t)
     for a,b in SUB: t=a.sub(b,t)
     if t!=s: changed.append(dst)
     open(f'{OUT}/{dst}','w',encoding='utf8').write(t); copies.append(dst)

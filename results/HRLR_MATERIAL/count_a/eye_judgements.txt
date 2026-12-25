@@ -37,3 +37,10 @@ LEAN, same statement shape (shapes_eye.txt): 3 of 10 good, and "different field"
  Equiv.inner / prefix      A implies B                                        no
  Perm / Equiv              sameness read off the list                         same, containers twice
  reverse / natAdd          two maps may be swapped                            no: too general
+LEAN, same lemma cited in two proofs (lemma_eye.txt): 1 of 30 good
+ 7  Std.le_min_iff: smallest of a restricted type / smallest of a list      GOOD: "below the smallest" = "below all of them"
+ 10, 19, 30  a loop over a filtered stream / its rule in program logic      the same theorem said again, not a second field
+ 4, 6, 9, 15  arithmetic of machine words / of numbers                      no: words are made of numbers, so they use their lemmas
+ 3, 12, 20, 21, 23  maps / lists or order                                   no: the maps are built on lists and on an order
+ all others (1 2 5 8 11 13 14 16 17 18 22 24 25 26 27 28 29)                no: a small step of counting or of list handling, needed for different ends
+NOTE ON TIME SERIES: "time" is a reserved field, so statsmodels.tsa was taken out after the pairs had been judged. Judged pairs with one side there: Box-Cox (routine), autocorrelation and Monte Carlo (named). None was good. What remains: routine 0 of 9, named method 1 of 8. The pairs drawn after the removal (.._eye_no_time_series.txt) were not judged. Counts without time series: files ending in _no_time_series.txt; the first ones, with it, keep their names.
