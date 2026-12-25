@@ -1,0 +1,33 @@
+family pick: lists 1093, pairs 1600 | running values without helper 211 (helpers with 1 word 44) | different as companions 104
+loops with a helper 390192, different answers 5163, looked at 2000
+answers that need nothing extra 13 | one companion is enough 790 | not solved by one companion 1197 (0)
+companions that serve all (greedy) 19 | loops with pairwise no common companion (greedy) 19
+a random companion works for a loop with chance 0.0587
+  serves 379 more: v=none; v<-x
+  serves 180 more: v=1; v<-add(add(v,v),x)
+  serves 68 more: v=1; v<-add(v,v)
+  serves 38 more: v=none; v<-els(v,x)
+  serves 36 more: v=none; v<-add(eq(v,none),x)
+  serves 23 more: v=none; v<-els(add(v,x),x)
+  serves 22 more: v=1; v<-mul(add(v,x),x)
+  serves 18 more: v=none; v<-els(mul(v,x),x)
+  serves 6 more: v=1; v<-mul(add(x,1),v)
+  serves 5 more: v=none; v<-eq(add(v,x),v)
+  serves 3 more: v=none; v<-add(els(v,x),x)
+  serves 3 more: v=0; v<-add(add(v,x),1)
+  serves 2 more: v=none; v<-eq(mul(v,0),x)
+  serves 2 more: v=0; v<-mul(add(v,x),x)
+  serves 1 more: v=none; v<-eq(els(v,0),x)
+  serves 1 more: v=none; v<-eq(eq(v,none),x)
+  serves 1 more: v=1; v<-mul(add(v,v),x)
+  serves 1 more: v=none; v<-add(eq(v,1),x)
+  serves 1 more: v=0; v<-add(mul(v,x),1)
+  foreign loop: h:v=1; v<-eq(x,1) | v=1; v<-add(eq(v,h),x)  (companions 1, e.g. v=1; v<-add(add(v,v),x))
+  foreign loop: h:v=0; v<-add(v,1) | v=1; v<-mul(add(1,h),x)  (companions 1, e.g. v=1; v<-add(v,v))
+  foreign loop: h:v=1; v<-add(v,x) | v=0; v<-add(eq(x,h),x)  (companions 1, e.g. v=none; v<-els(add(v,x),x))
+  foreign loop: h:v=1; v<-add(x,1) | v=0; v<-mul(add(v,1),h)  (companions 1, e.g. v=none; v<-add(els(v,x),x))
+  foreign loop: h:v=0; v<-x | v=1; v<-mul(x,h)  (companions 1, e.g. v=1; v<-mul(add(v,x),x))
+  foreign loop: h:v=none; v<-eq(x,0) | v=none; v<-add(eq(x,h),x)  (companions 1, e.g. v=none; v<-add(eq(v,none),x))
+  foreign loop: h:v=1; v<-add(x,x) | v=0; v<-mul(x,h)  (companions 1, e.g. v=none; v<-x)
+  foreign loop: h:v=none; v<-eq(x,0) | v=none; v<-mul(eq(v,h),x)  (companions 1, e.g. v=0; v<-mul(add(v,x),x))
+perl -e 'alarm 100; exec @ARGV' scratch/lift_gate $f 2000 1  4.75s user 0.01s system 99% cpu 4.765 total

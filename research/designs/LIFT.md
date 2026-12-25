@@ -26,3 +26,13 @@ A **loop** reads a list item by item and keeps a running value, for example "the
 All loops with at most two running values are listed: the helper is updated with at most one word, the answer with at most two, words add, max, min, els (first unless none), mul, eq; constants 0, 1, none. Loops that give the same answers everywhere are one loop. 2,000 of them, drawn at random, are examined. A companion is any running value written with at most two words. "Enough" is tested exactly on all pairs of halves up to length 3 (5 for the 0/1 family). *Mutually foreign loops:* no companion works for both.
 **Pass:** at least 20 mutually foreign loops (greedy choice, so a lower bound) in at least two of the three separate word families, **and** a random companion works for a given loop in less than 5% of cases (otherwise luck does it). **Fail:** the field is dropped for the wipe test.
 **Forecasts:** 20 foreign loops in two families (.6); chance below 5% (.7); both (.45).
+
+**Result: fail, both forecasts missed** ([num](../../results/LIFT/gate_0.txt), [0/1](../../results/LIFT/gate_1.txt), [pick](../../results/LIFT/gate_2.txt); exact on these lists, one sample, not reviewed).
+|family of words|mutually foreign loops (floor 20)|a random companion works (limit .05)|
+|---|---|---|
+|num: add, max, min|13|.094|
+|0/1: add, mul, max, eq|1|.063|
+|pick: els, eq, mul, add|19|.059|
+**By the rule the field is dropped for a test that needs many different companions.** Two readings, both noted after the result:
+- *A loophole I had not seen:* in the 0/1 family one companion serves every loop, v ← 2v + x. It writes the whole list into one number. That is no summary at all: it moves the work into the size of the number. Any later use of such a field must charge for the size of a value or forbid values that grow with the list.
+- *A pattern across everything counted so far:* really different kinds were 3 (search strategies), about 4 (small machines), 12 (logic formulas), 10 to 33 (laws), now 13, 1 and 19. Small languages seem to hold few kinds. Then keeping the short list of kinds is the strongest rival to any "better finder", and only a wipe that deletes this list can tell them apart. *Observation, no theorem.*

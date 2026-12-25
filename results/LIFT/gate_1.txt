@@ -1,0 +1,8 @@
+family bit: lists 2047, pairs 3969 | running values without helper 149 (helpers with 1 word 39) | different as companions 58
+loops with a helper 345852, different answers 2884, looked at 2000
+answers that need nothing extra 30 | one companion is enough 1970 | not solved by one companion 0 (0)
+companions that serve all (greedy) 1 | loops with pairwise no common companion (greedy) 1
+a random companion works for a loop with chance 0.0627
+  serves 1970 more: v=1; v<-add(add(v,v),x)
+  foreign loop: h:v=0; v<-add(v,x) | v=0; v<-add(max(v,x),h)  (companions 1, e.g. v=1; v<-add(add(v,v),x))
+perl -e 'alarm 100; exec @ARGV' scratch/lift_gate $f 2000 1  7.74s user 0.02s system 99% cpu 7.770 total
