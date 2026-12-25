@@ -11,3 +11,5 @@ Two ways to say "same map":
 Random cost tables without anything in common (logarithms of costs normally distributed, independent). How often do two of them have the same shape, given the same number of winning strategies?
 **Stop rule:** our made world has three winners. If two unrelated tables with three winners agree in shape in 5% of pairs or more, agreement in shape is no evidence there, and no comparison of two problems by shape is made with three winners.
 **Forecasts:** stop (.9); with six winners below 1% (.6).
+
+**Result: stop** ([output](../../results/BORDERS/shape.txt), both forecasts met, controls passed, not reviewed). With three winners two unrelated tables agree in shape in 28% of pairs, with two always. Six winners bring it to .9%, seven to .2%. *Holds for independent, normally spread logarithms of costs; other spreads were not tried.* So shape can only count as evidence with about six or more winning strategies; we have three.
