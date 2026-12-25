@@ -1,0 +1,37 @@
+arm 0 lines 26 missing [] | messages: exit 0
+arm 1 lines 26 missing [] | messages: exit 0
+arm 2 lines 26 missing [] | messages: exit 0
+
+loop         full             no companions    blind            bill full
+sum          right            right            right            164.7M
+min          right            right            right            165.2M
+max          right            right            right            165.2M
+length       right            right            right            164.3M
+average      right            right            right            246.8M
+hamming      right            right            right            1215.8M
+2nd-min      right            right            right            249.7M
+mps          right            right            right            246.7M
+mts          right            refused          right            165.8M
+mss          refused          refused          refused          288.1M
+mts-p        refused          refused          refused          2088.3M
+mps-p        refused          refused          refused          641.3M
+poly         right            right            right            350.3M
+is-sorted    right            refused          right            318.9M
+atoi         right            refused          right            264.5M
+dropwhile    right            right            right            116.9M
+balanced     right            refused          refused          132.6M
+0*1*         right            refused          right            185.3M
+count-1s     right            refused          right            128.1M
+line-sight   right            right            right            245.8M
+0after1      right            refused          right            121.0M
+max-block-1  refused          refused          refused          2793.6M
+cube         refused          refused          refused          320.2M
+sumsquared   refused          refused          refused          311.8M
+quad         refused          refused          refused          164.5M
+maxmod       refused          refused          refused          402.3M
+
+R1 full arm right on 18 of 22 loops, rule 14: PASS
+R2 false finds, full arm: [] PASS | other arms: []
+R3 found only with companions: 7 ['mts', 'is-sorted', 'atoi', 'balanced', '0*1*', 'count-1s', '0after1'] PASS
+R4 full 18 blind 17 | full only ['balanced'] | blind only []
+not found by full: ['mss', 'mts-p', 'mps-p', 'max-block-1']
