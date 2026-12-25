@@ -24,7 +24,7 @@ Chance that two unrelated random cost tables agree, methods and resources rename
 
 Ranges: three cost models. Control: the same table in other units, with common costs added and names changed, is recognised in 100%. *Both forecasts missed:* I expected under .5% within .1, and over 1% for powers.
 **Consequence: three winning methods are enough, if costs are exact counts.** With 30% noise on every cost the same table is recognised in only 8%, so measured running times will not do.
-With two winners nothing is left to compare: any two such maps agree after a change of units.
+With two winners nothing is left to compare: any two such maps agree after a change of units and names.
 
 ## 3. What a fair test needs
 1. Two problems without shared laws and without a known cheap translation, argued beforehand.

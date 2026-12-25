@@ -59,6 +59,13 @@ if __name__=='__main__':
     if mode=='train':
         d=sys.argv[3]; os.makedirs(d,exist_ok=True)
         for J in sys.argv[4:]: arm,s,*z=J.split(':'); ph=int(z[0]) if z else 10000; b=z[1] if len(z)>1 else '3'; w=train_route(arm,int(s),ph,b); torch.save(w,f'{d}/r_{arm}_{s}.pt'); print('arm',arm,'seed',s,'phase',ph,'block',b,'|',report(w),file=o,flush=True)
+    elif mode=='call':   # rival without any training: ask the network two of the short questions it already answers, one after the other
+        for f in sys.argv[3].split(','):
+            w=torch.load(f); g=torch.Generator().manual_seed(21); q=torch.randint(N,(4000,4),generator=g)
+            def ask(u,v,x): e=torch.full((4000,4),N); e[:,x]=u; e[:,x+1]=v; return linear(states(w,e)[3],w[5]).argmax(1)
+            with torch.no_grad():
+                for t in ('dab','dbc','dac'):
+                    i,j,k=('abcd'.index(c) for c in t); y=word(q,t); r=[(ask(q[:,i],ask(q[:,j],q[:,k],x),z)==y).float().mean().item() for x in (0,1) for z in (0,1)]; print(f.split('/')[-1].replace('.pt',''),'| task',t,'| own short answers called twice, right (places ab/ab, ab/bc, bc/ab, bc/bc)',' '.join('%.3f'%v for v in r),file=o,flush=True)
     else:
         fs,tasks,lrs=sys.argv[3].split(','),sys.argv[4].split(','),[float(x) for x in sys.argv[5].split(',')]; cap=int(sys.argv[6]) if len(sys.argv)>6 else 3000
         for f in fs:
