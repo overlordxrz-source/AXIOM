@@ -1,0 +1,54 @@
+step 0.003 | not learned within 3,000: [('dac', 16, 'bc')]
+  bc first faster on dbc                       factor 2.73 | above 1 in 8, equal 0 of 8 | p 0.0039
+  ab first faster on dab                       factor 1.54 | above 1 in 6, equal 1 of 8 | p 0.0938
+  bc first faster on dac                       factor 2.41 | above 1 in 6, equal 0 of 8 | p 0.0195
+  dbc against dac                              factor 1.14 | above 1 in 5, equal 0 of 8 | p 0.3047
+  dab against dac                              factor 3.69 | above 1 in 8, equal 0 of 8 | p 0.0039
+  label in route_score.py: exp(median I / 2) = 1.9067 is printed as "median of exp(I/2)", which is 1.9203
+  without seed 16:
+  dbc against dac                              factor 1.01 | above 1 in 4, equal 0 of 7 | p 0.4844
+  dab against dac                              factor 3.55 | above 1 in 7, equal 0 of 7 | p 0.0078
+  seed by seed, log ratio dab [ 1.06 -0.77 -0.19 -0.34  0.   -1.7  -0.49 -1.  ] dbc [2.59 0.09 0.79 1.53 0.35 0.81 0.56 1.32] dac [ 1.88 -0.29  1.07  1.78  1.56 -0.12  0.35  0.78]
+step 0.001 | not learned within 3,000: [('dab', 16, 'bc'), ('dac', 16, 'ab'), ('dac', 16, 'bc'), ('dac', 18, 'ab'), ('dbc', 11, 'ab'), ('dbc', 13, 'ab')]
+  bc first faster on dbc                       factor 4.61 | above 1 in 7, equal 0 of 8 | p 0.0078
+  ab first faster on dab                       factor 1.34 | above 1 in 4, equal 0 of 8 | p 0.2656
+  bc first faster on dac                       factor 2.13 | above 1 in 5, equal 1 of 8 | p 0.0547
+  dbc against dac                              factor 2.17 | above 1 in 7, equal 0 of 8 | p 0.0117
+  dab against dac                              factor 2.84 | above 1 in 7, equal 0 of 8 | p 0.0078
+tasks with d behind
+  ab first faster on abd                       factor 0.88 | above 1 in 2, equal 2 of 8 | p 0.8125
+  bc first faster on bcd                       factor 2.97 | above 1 in 8, equal 0 of 8 | p 0.0039
+  other questions (seed 22): bc first faster on dab factor 0.57 | above 1 in 2, equal 0 of 8 | p 0.9023
+  other questions (seed 22): bc first faster on dbc factor 2.33 | above 1 in 8, equal 0 of 8 | p 0.0039
+ideas against all five tasks
+  average log ratio dab -0.43 dbc +1.01 dac +0.88 abd +0.13 bcd +1.09
+  nothing                                    numbers fitted 0 | squared error on the start left out 42.62 | 
+  first join fits the task (ab: -1, bc: +1)  numbers fitted 1 | squared error on the start left out 31.90 | +0.60
+  bc first is quicker at everything          numbers fitted 1 | squared error on the start left out 33.48 | +0.53
+  the task holds the letter c                numbers fitted 1 | squared error on the start left out 20.80 | +0.99
+  join + quicker at everything               numbers fitted 2 | squared error on the start left out 22.76 | +0.60 +0.53
+  join + letter c                            numbers fitted 2 | squared error on the start left out 21.76 | +0.16 +0.89
+  which letter is left out (3 numbers)       numbers fitted 3 | squared error on the start left out 22.33 | -0.15 +1.05 +0.88
+  every task its own number (5)              numbers fitted 5 | squared error on the start left out 22.56 | -0.43 +1.01 +0.88 +0.13 +1.09
+ideas against the three tasks with d in front
+  average log ratio dab -0.43 dbc +1.01 dac +0.88
+  nothing                                    numbers fitted 0 | squared error on the start left out 29.67 | 
+  first join fits the task (ab: -1, bc: +1)  numbers fitted 1 | squared error on the start left out 22.06 | +0.72
+  bc first is quicker at everything          numbers fitted 1 | squared error on the start left out 27.33 | +0.48
+  the task holds the letter c                numbers fitted 1 | squared error on the start left out 17.85 | +0.94
+  join + quicker at everything               numbers fitted 2 | squared error on the start left out 19.71 | +0.72 +0.48
+  join + letter c                            numbers fitted 2 | squared error on the start left out 17.89 | +0.33 +0.78
+  which letter is left out (3 numbers)       numbers fitted 3 | squared error on the start left out 18.21 | -0.43 +1.01 +0.88
+  every task its own number (5)              numbers fitted 5 | squared error on the start left out 18.21 | -0.43 +1.01 +0.88 +0.00 +0.00
+size of the code fed in, arm bc / arm ab (factor; starts in which arm bc is larger): a 1.29 (7 of 8) b 1.16 (5 of 8) c 1.12 (6 of 8) d 1.12 (6 of 8)
+the same relative to the other letters of the network: a 1.10 (8 of 8) b 0.99 (4 of 8) c 0.95 (1 of 8) d 0.96 (3 of 8)
+pilot pairs, seeds 1 to 4: average log ratio dab -0.91 dbc +0.84 dac +0.46
+  seed by seed (dab dbc dac) [[-1.86, 0.37, -1.44], [0.87, 2.68, 2.19], [-0.83, 0.11, 0.31], [-1.82, 0.22, 0.78]]
+  nothing                                    fitted on the eight registered pairs, squared error on the four pilot pairs 23.18
+  first join fits the task (ab: -1, bc: +1)  fitted on the eight registered pairs, squared error on the four pilot pairs 17.24
+  bc first is quicker at everything          fitted on the eight registered pairs, squared error on the four pilot pairs 24.48
+  the task holds the letter c                fitted on the eight registered pairs, squared error on the four pilot pairs 20.46
+  join + quicker at everything               fitted on the eight registered pairs, squared error on the four pilot pairs 18.53
+  join + letter c                            fitted on the eight registered pairs, squared error on the four pilot pairs 18.21
+  which letter is left out (3 numbers)       fitted on the eight registered pairs, squared error on the four pilot pairs 17.91
+  every task its own number (5)              fitted on the eight registered pairs, squared error on the four pilot pairs 17.91

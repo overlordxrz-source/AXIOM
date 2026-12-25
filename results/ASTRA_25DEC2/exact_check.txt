@@ -1,0 +1,17 @@
+grid 8 | methods that win somewhere 3 | prices with another winner 0 of 231
+grid 12 | methods that win somewhere 3 | prices with another winner 0 of 231
+grid 16 | methods that win somewhere 3 | prices with another winner 0 of 231
+exact: same map False | largest loss 198.00 at prices ['1.000000', '0.000000', '0.000000']
+only work costs: cheapest by map B is method 1 , it costs 100 times the cheapest
+inside the range of the grid (prices at most 55 times apart): exact largest loss 0.0000
+inside the range of the grid (prices at most 403 times apart): exact largest loss 0.0000
+inside the range of the grid (prices at most 2981 times apart): exact largest loss 0.0000
+work against each of the others 10^6 : 1 | borrowed method costs 1.00 times the cheapest
+work against each of the others 10^8 : 1 | borrowed method costs 1.65 times the cheapest
+work against each of the others 10^9 : 1 | borrowed method costs 8.46 times the cheapest
+work against each of the others 10^10 : 1 | borrowed method costs 45.91 times the cheapest
+work against each of the others 10^11 : 1 | borrowed method costs 89.37 times the cheapest
+work against each of the others 10^12 : 1 | borrowed method costs 98.82 times the cheapest
+Astra's first pair: same map True
+pair with a method that only ties: same map False | its region [(Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))] [(Fraction(0, 1), Fraction(1, 1), Fraction(0, 1))]
+self-test: 60 random pairs, violations 0 | exact loss above every sampled one in 16
