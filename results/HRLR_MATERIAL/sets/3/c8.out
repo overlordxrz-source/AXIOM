@@ -1,0 +1,14 @@
+## side tables, 8 per kind, 4 answers: C, E, F
+world 1 rho9 all leads [128, 46, 61] [2s]
+world 1 rho9 text only [129, 70, 95] [4s]
+world 2 rho9 all leads [120, 44, 57] [5s]
+world 2 rho9 text only [121, 67, 91] [7s]
+## kindest corner, 1 per kind, 4 answers, case C
+D 0.8 T 0.0 439 429
+D 0.85 T 0.0 388 380
+D 0.8 T 0.05 612 587
+D 0.85 T 0.05 584 569
+## old program itself at finer sizes: useless stopped (its need() knows only 400, 450, 500), and lead 5
+seed 1 stop at 380/400/420/450 [0.755, 0.791, 0.813, 0.848] | lead 5, pass at 600/650/700: as run [0.751, 0.794, 0.835] with the lead exactly 5 [0.775, 0.814, 0.849] [9s]
+seed 2 stop at 380/400/420/450 [0.714, 0.744, 0.767, 0.809] | lead 5, pass at 600/650/700: as run [0.742, 0.79, 0.824] with the lead exactly 5 [0.778, 0.815, 0.854] [9s]
+seed 3 stop at 380/400/420/450 [0.75, 0.781, 0.806, 0.841] | lead 5, pass at 600/650/700: as run [0.8, 0.841, 0.869] with the lead exactly 5 [0.776, 0.815, 0.849] [9s]

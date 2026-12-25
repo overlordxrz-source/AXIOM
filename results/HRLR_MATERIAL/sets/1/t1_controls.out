@@ -1,0 +1,17 @@
+CONTROL 1: single comparisons, all leads 0 (spread 10 stays): share that beats, expect 0.025 each (one side)
+ n1 m1 K20: mean 0.0254 min 0.0232 max 0.0288 (SE each 0.0020); verdicts {'pass': np.float64(0.0018), 'open': np.float64(0.0007), 'stop': np.float64(0.0005), 'undecided': np.float64(0.997)}
+ n1 m1 K300: mean 0.0252 min 0.0228 max 0.0293 (SE each 0.0020); verdicts {'pass': np.float64(0.0023), 'open': np.float64(0.0012), 'stop': np.float64(0.0077), 'undecided': np.float64(0.9888)}
+ n8 m4 K20: mean 0.0252 min 0.0233 max 0.0273 (SE each 0.0020); verdicts {'pass': np.float64(0.0013), 'open': np.float64(0.0007), 'stop': np.float64(0.0042), 'undecided': np.float64(0.9938)}
+ n8 m4 K100: mean 0.0250 min 0.0215 max 0.0273 (SE each 0.0020); verdicts {'pass': np.float64(0.001), 'open': np.float64(0.0007), 'stop': np.float64(0.0197), 'undecided': np.float64(0.9787)}
+CONTROL 2: large leads -> always pass; package=unpaired large, far 0 -> open; near only -> stop
+  package 40, unpaired 0 {'pass': np.float64(1.0), 'open': np.float64(0.0), 'stop': np.float64(0.0), 'undecided': np.float64(0.0)}
+  package 40 = unpaired {'pass': np.float64(0.024), 'open': np.float64(0.976), 'stop': np.float64(0.0), 'undecided': np.float64(0.0)}
+  near 40 only {'pass': np.float64(0.001), 'open': np.float64(0.002), 'stop': np.float64(0.993), 'undecided': np.float64(0.004)}
+  near 0: stop must be rare {'pass': np.float64(0.001), 'open': np.float64(0.002), 'stop': np.float64(0.024), 'undecided': np.float64(0.973)}
+CONTROL 3: true points and spread recovered from the right/wrong draws (case A)
+ D0.6 T0.1 means x100 [44.99 45.06 44.98 48.04 52.04 45.01 48.02 54.99] | max |cov sim - cov quadrature| x1e4 0.97 of diag 237.4
+ D0.3 T0.1 means x100 [44.98 45.07 45.   48.04 52.02 45.   48.02 54.98] | max |cov sim - cov quadrature| x1e4 1.0 of diag 184.8
+ D0.8 T0.1 means x100 [45.   45.05 44.97 48.05 52.04 45.02 48.   55.02] | max |cov sim - cov quadrature| x1e4 1.48 of diag 287.5
+ D0.6 T0.3 means x100 [45.   45.09 44.95 48.07 52.03 45.02 47.99 55.  ] | max |cov sim - cov quadrature| x1e4 1.82 of diag 287.5
+ SD of true lead over kinds x100, all 11 comparisons: [10. 10. 10. 10. 10. 10. 10. 10. 10. 10. 10.]
+time 3.8

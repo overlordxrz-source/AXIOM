@@ -1,0 +1,18 @@
+right/wrong, 4000 runs, at K and .93K: wanted verdict
+A 1 4 341 0.798 0.754 false stop 0.003 [1s]
+B 1 4 628 0.810 0.773 false stop 0.002 [3s]
+C 1 4 1152 0.798 0.765 false stop 0.015 [6s]
+E 1 4 389 0.792 0.750  [7s]
+F 1 4 549 0.800 0.744  [9s]
+B 2 4 331 0.803 0.768 false stop 0.001 [10s]
+F 2 4 295 0.794 0.767  [11s]
+B 1 1 1234 0.804 0.766 false stop 0.002 [14s]
+E 2 1 419 0.796 0.753  [15s]
+texts to write or find for B, 4 answers (problem, far, near, false, dictionary)
+1 per kind, every text its own: 492 kinds 492 problems 2460 pieces
+2 per kind, every text its own: 268 kinds 536 problems 2680 pieces
+4 per kind, every text its own: 156 kinds 624 problems 3120 pieces
+8 per kind, every text its own: 101 kinds 808 problems 4040 pieces
+2 per kind, far/near/false once per kind, dictionary per problem: 294 323 kinds; pieces 2058 2261
+4 per kind, far/near/false once per kind, dictionary per problem: 199 241 kinds; pieces 2189 2651
+8 per kind, far/near/false once per kind, dictionary per problem: 149 200 kinds; pieces 2831 3800

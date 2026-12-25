@@ -1,0 +1,26 @@
+CALIBRATION, base
+A true leads over nothing [-0.   -0.01 -0.01  2.99  6.99 -0.    3.    9.99] nothing 45.01
+  sd of true lead from kind to kind: package-nothing 10.00 package-unpaired 10.01 false-random 10.01  share clipped 0.00014
+C true leads over nothing [ 0.    0.    0.    2.    5.01  2.01  2.01 10.  ] nothing 45.0
+  sd of true lead from kind to kind: package-nothing 9.99 package-unpaired 9.99 false-random 10.00  share clipped 0.00013
+rs 0.70 rt 0.10: same text twice agrees 0.808, two arms agree 0.746
+rs 0.70 rt 0.00: same text twice agrees 0.762, two arms agree 0.748
+rs 0.70 rt 0.20: same text twice agrees 0.865, two arms agree 0.748
+rs 0.30 rt 0.10: same text twice agrees 0.654, two arms agree 0.612
+rs 0.50 rt 0.10: same text twice agrees 0.723, two arms agree 0.677
+rs 0.85 rt 0.10: same text twice agrees 0.905, two arms agree 0.815
+ALL LEADS 0 (4000 runs): each single comparison should beat 2.5%
+1 1 30 beats %  [2.2 2.1 1.9 2.2 2.2 2.1 2.5 1.8 2.  2.2 1.8] mean 2.09 {'pass': np.float64(0.0018), 'open': np.float64(0.0005), 'stop': np.float64(0.0005), 'undecided': np.float64(0.9972)} sum 1.0
+1 1 300 beats %  [2.8 2.8 2.5 3.  2.4 2.4 2.4 2.2 2.2 2.6 2.8] mean 2.55 {'pass': np.float64(0.0018), 'open': np.float64(0.0022), 'stop': np.float64(0.0068), 'undecided': np.float64(0.9892)} sum 1.0
+4 1 100 beats %  [3.  2.5 2.9 2.5 2.5 2.6 2.2 2.2 2.8 2.5 2.9] mean 2.60 {'pass': np.float64(0.0022), 'open': np.float64(0.0018), 'stop': np.float64(0.0115), 'undecided': np.float64(0.9845)} sum 1.0
+8 4 30 beats %  [2.5 2.7 2.4 2.6 2.6 2.6 2.4 2.4 2.4 2.5 2.8] mean 2.54 {'pass': np.float64(0.0025), 'open': np.float64(0.0015), 'stop': np.float64(0.0078), 'undecided': np.float64(0.9882)} sum 1.0
+HUGE LEADS (package 40, far 40, unpaired 0): [[1.0, 0.0, 0.0, 0.0], [1.0, 0.0, 0.0, 0.0]]
+HUGE package only, unpaired equal -> open: [0.0335, 0.9665, 0.0, 0.0]
+SECOND METHOD: variance of kind-mean difference, sim vs integration (points sd); single power vs noncentral t; verdicts sim vs normal
+A 1 1 600 sd pk-n 50.50 50.53 | pk-un 50.48 50.53 | power sim 0.924 formula 0.923 | sim [0.799 0.033 0.002 0.166] normal [0.803 0.029 0.003 0.165]
+C 2 4 1000 sd pk-n 24.41 24.42 | pk-un 24.34 24.38 | power sim 0.974 formula 0.973 | sim [0.986 0.014 0.    0.   ] normal [0.986 0.014 0.    0.   ]
+A 8 4 60 sd pk-n 15.04 15.01 | pk-un 14.97 15.01 | power sim 0.941 formula 0.945 | sim [0.85  0.022 0.004 0.124] normal [0.85  0.023 0.003 0.124]
+D 8 4 40 sd pk-n 15.09 15.07 | pk-un 14.95 14.97 | power sim 0.982 formula 0.983 | sim [0.662 0.298 0.    0.04 ] normal [0.663 0.296 0.    0.041]
+E 4 1 300 sd pk-n 26.61 26.57 | pk-un 26.58 26.57 | power sim 1.000 formula 1.000 | sim [0.002 0.    0.963 0.035] normal [0.002 0.001 0.958 0.04 ]
+F 1 4 800 sd pk-n 32.86 32.85 | pk-un 32.84 32.84 | power sim 0.989 formula 0.990 | sim [0.002 0.001 0.985 0.012] normal [0.002 0.001 0.985 0.012]
+seconds 8.6

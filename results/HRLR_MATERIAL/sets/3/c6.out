@@ -1,0 +1,14 @@
+## readings of the rule, 1 problem, 4 answers, world 1
+E below 5 against the best in this run 310 | against all three 687
+F below 5 against the best in this run 439 | against all three 733
+## controls not zero (order: nothing random false far package unpaired dictionary near)
+B as in the sheet                                493 [1s]
+B, every text +2 more (random, false +2 too)     465 [2s]
+B, random and false +2, rest unchanged           625 [2s]
+E as in the sheet                                310 [2s]
+E, every text +2                                 362 [3s]
+E, only random and false +2                      213 [3s]
+A, unpaired 0                                    272 [3s]
+far alone 7, package 7, unpaired 7               258 [4s]
+## the near relative: how many kinds does "near beats random" need ALONE, 80 / 95%? and E, F if that were certain
+sd near-random 34.3 points {'+10': (95, 155), '+7': (191, 314), '+5': (371, 613)} | stop number if near is certain (+40): 309

@@ -43,16 +43,38 @@
 |2|320 to 360|180|220 to 240|
 |1|600 to 800|320 to 340|450|
 
-~~One problem with one far relative is already usable. What T1 needs at least is about 450 different linked pairs.~~ *Wrong as first written (commit 2d6955c, its title included):* T1 compares with a **near relative**, too, and with one problem per kind there is no brother problem to serve as one. So each kind needs a **set**: a problem with a checkable answer, a worked far relative, a worked near relative, and a dictionary by somebody who has not seen the solution. **About 450 such sets** stop a useless relative and show a lead of 7 points; a lead of 5 needs 600 to 800. The table also uses T1's older, easier pass rule. T3 has not been recomputed.
+~~One problem with one far relative is already usable. What T1 needs at least is about 450 different linked pairs.~~ *Wrong as first written (commit 2d6955c, its title included):* T1 compares with a **near relative**, too, and with one problem per kind there is no brother problem to serve as one. So each kind needs a **set**: a problem with a checkable answer, a worked far relative, a worked near relative, and a dictionary by somebody who has not seen the solution. ~~**About 450 such sets** stop a useless relative and show a lead of 7 points; a lead of 5 needs 600 to 800.~~ The table also uses T1's older, easier pass rule. T3 has not been recomputed.
+
+**Recounted under the present rule (26 December, 00:07):** two fresh agents computed it separately and agree within 9% (four answers) and 19% (one answer); a third [checked both](../../reviews/REVIEW_T1_SETS.md) ([sheet](../../../results/HRLR_MATERIAL/sets/SHEET.md), programs beside it). Everything rests on assumed leads, spreads and luck; no solver was measured. One problem per kind, **four answers per problem and arm**:
+|what is to be seen in 8 of 10 cases|sets|
+|---|---|
+|a lead of 7, the control package keeps 3 points|460 to 630; 330 to 390 if package and control share their luck with single problems|
+|a lead of 5, the control keeps 2|860 to 1,150; 620 to 730 with shared luck|
+|a useless relative is stopped|290 to 420 (near relative +7 to +10), 410 to 550 (+5)|
+
+So plan with **about 630** for a lead of 7 and **about 1,150** for a lead of 5; the first 60 kinds then correct the number. With *two* problems per kind that serve as each other's near relative, 280 to 430 kinds for a lead of 7. **A set needs five things, not four:** the false relative was missing from my list.
 A source should therefore be judged first by how many different builds it links. *Whether this rescues a source of section 2 is not settled:* the sets with one to five problems per kind (Logical Isomer Sets, IsoSci) are written by language models, the statistics test has one field, and the equation collections name no field; but nobody searched with this looser shape in mind.
 
 ## 4. What follows
 1. **OEIS stays the open lead.** Its links are written by many outside people. It is paused, without a verdict, and section 3 may not be used to read its result more kindly ([OEIS1](../../preregistrations/OEIS1.md), deviation 8).
 2. **CLadder** (6.5 MB, MIT licence) could serve as a small trial of the *instruments* with costumes. Not proposed now: it cannot answer the question, and an easier substitute is what the owner has warned against.
-3. **If OEIS fails too:** first a second search, for many kinds with few problems each; then people who know two fields and write down sets as described in section 3, about 450 of them. That is real work for others, not a download.
+3. **If OEIS fails too:** first a second search, for many kinds with few problems each; then people who know two fields and write down sets as described in section 3, ~~about 450~~ about 630 of them for a lead of 7 (section 6 for a first, coarser look). That is real work for others, not a download.
 
 ## 5. A seventh family: links that authors state themselves (25 December, ~~23:10~~ 23:06)
 "Formally identical to", "can be mapped onto": there the fields are real and the link is somebody else's. Rule, odds and result: [LINKS1](../../preregistrations/LINKS1.md).
 **Result (23:25):** closed for the part looked at. Six of 98 passages, about 67 papers (14 to 227) against 450; two of the four papers that could be read bear the claim out. Three quarters of the passages were removed unseen by the reserved words, so the whole source is *undecided*, not empty. It gives two real links with an outside author and a solvable question: voting power = threshold logic, and best split of a network = spin system (for the second, the result that answers the question comes from other papers). One agent read the papers; nobody reviewed that reading.
 
 **What this means for the search.** LINKS1 was the first attempt at the "second search" of section 4, run early because OEIS waits; the search is not used up. But the list of reserved words was made for short OEIS entries. In ordinary scientific prose it removed 76% unseen. A second source in prose would probably end "undecided" for the same reason, so none is started with this list. A narrower filter, fixed beforehand and only for a *new* source, is the owner's decision; the 310 removed passages stay unread either way.
+
+## 6. How many sets if the gain is large? (26 December, 00:07; own computation with the checker's program, not reviewed)
+All numbers above are for *small* gains, 5 to 7 points. HRLR in the owner's meaning promises more: seeing a problem in the form in which it is easiest. So, with T1's pass rule **unchanged**, one problem per kind, four answers, the control package keeping .4 of the lead ([program](../../../results/HRLR_MATERIAL/sets/large/large.py), [output](../../../results/HRLR_MATERIAL/sets/large/large.txt)):
+|true lead of the package|sets, if the solver alone solves 45 of 100|sets, if it alone solves 10 of 100|
+|---|---|---|
+|7|450 to 620|250 to 320|
+|10|230 to 300|135 to 170|
+|15|100 to 135|75 to 90|
+|**20**|**60 to 76**|**50 to 60**|
+|30|31 to 38|30 to 36|
+
+**What a first look with about 75 sets could and could not say.** It passes in about 8 of 10 cases if the true lead is 20, and practically never if it is 0. If it does not pass, that is *undecided*, not a stop: a gain of 5 to 10 points would mostly be missed. A second look with more sets after a first one needs a stricter limit for both, fixed beforehand. The second column asks for problems that the solver rarely solves alone, picked by a *separate* trial, never by the answers that are judged; that needs a model run, and so the owner's yes.
+**How likely is a lead of 20?** My odds: .07 for problems of mixed difficulty, .12 for problems the solver rarely solves alone. In the studies found, *near* examples gave 7 to 16 points over random ones, and less in large models.

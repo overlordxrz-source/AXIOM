@@ -1,0 +1,16 @@
+A 8x4 54 sd package-nothing: world 2 15.23, base 15.01, base without kind difficulty 15.13 | realised leads [3.02 7.   0.   2.99 9.94] clipped 0.0039 | wanted pct by normal theory: world 2 77.6, base 79.5
+C 8x4 179 sd package-nothing: world 2 15.22, base 14.97, base without kind difficulty 15.09 | realised leads [1.98 5.   1.99 1.98 9.93] clipped 0.0034 | wanted pct by normal theory: world 2 79.0, base 80.3
+F 8x4 87 sd package-nothing: world 2 15.23, base 14.91, base without kind difficulty 15.04 | realised leads [0.01 0.04 0.04 0.02 5.01] clipped 0.0009 | wanted pct by normal theory: world 2 77.4, base 80.3
+B 8x1 173 sd package-nothing: world 2 19.82, base 20.17, base without kind difficulty 20.41 | realised leads [2.95 6.97 2.99 3.01 9.93] clipped 0.0040 | wanted pct by normal theory: world 2 81.1, base 80.2
+E 4x1 192 sd package-nothing: world 2 26.46, base 26.57, base without kind difficulty 26.96 | realised leads [-0.02 -0.   -0.01 -0.01  9.94] clipped 0.0030 | wanted pct by normal theory: world 2 80.3, base 80.0
+A 1x1 593 sd package-nothing: world 2 49.53, base 50.53, base without kind difficulty 51.32 | realised leads [ 2.87  6.89 -0.05  2.96  9.87] clipped 0.0039 | wanted pct by normal theory: world 2 79.7, base 79.7
+ALL SIX CASES AT ONE NUMBER OF KINDS (right/wrong, 6000 runs): pass/open/stop/undecided in %
+1x1 600 kinds:  A 80.6/2.9/0.3/16.2 B 50.8/32.6/0.3/16.2 C 24.6/20.5/4.3/50.5 D 82.5/17.0/0.0/0.6 E 0.2/0.1/73.5/26.3 F 0.2/0.1/46.9/52.8
+1x1 1100 kinds:  A 98.7/0.2/0.0/1.1 B 81.0/17.9/0.0/1.1 C 48.6/31.1/5.4/14.9 D 98.4/1.6/0.0/0.0 E 0.1/0.0/96.9/3.0 F 0.1/0.0/87.4/12.5
+1x1 2000 kinds:  A 100.0/0.0/0.0/0.0 B 97.6/2.4/0.0/0.0 C 80.0/18.5/1.5/0.0 D 100.0/0.0/0.0/0.0 E 0.3/0.1/99.5/0.2 F 0.3/0.1/98.7/1.0
+4x1 170 kinds:  A 81.2/2.8/0.2/15.8 B 53.4/30.6/0.2/15.8 C 24.4/20.8/4.4/50.3 D 82.2/17.3/0.0/0.5 E 0.2/0.0/73.8/26.0 F 0.2/0.0/47.3/52.5
+4x1 300 kinds:  A 98.3/0.3/0.0/1.4 B 79.5/19.1/0.0/1.4 C 48.8/30.7/5.5/15.1 D 97.9/2.1/0.0/0.0 E 0.3/0.1/95.5/4.0 F 0.3/0.1/85.0/14.5
+4x1 560 kinds:  A 100.0/0.0/0.0/0.0 B 97.4/2.6/0.0/0.0 C 78.9/19.4/1.7/0.0 D 100.0/0.0/0.0/0.0 E 0.1/0.1/99.7/0.1 F 0.1/0.1/99.1/0.7
+8x4 55 kinds:  A 81.3/2.9/0.2/15.6 B 52.4/31.8/0.2/15.6 C 23.8/20.7/3.9/51.5 D 82.4/17.2/0.0/0.4 E 0.2/0.1/73.6/26.1 F 0.2/0.1/47.2/52.5
+8x4 100 kinds:  A 99.0/0.2/0.1/0.7 B 82.3/16.9/0.1/0.7 C 51.4/29.6/5.4/13.5 D 98.5/1.5/0.0/0.0 E 0.3/0.1/96.3/3.3 F 0.3/0.1/87.2/12.4
+8x4 180 kinds:  A 100.0/0.0/0.0/0.0 B 97.5/2.5/0.0/0.0 C 81.1/17.2/1.6/0.0 D 100.0/0.0/0.0/0.0 E 0.2/0.0/99.6/0.2 F 0.2/0.0/98.7/1.1

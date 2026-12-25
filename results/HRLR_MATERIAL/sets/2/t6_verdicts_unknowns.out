@@ -1,0 +1,47 @@
+base  | two arms disagree 0.260, same text twice 0.193
+   1x1: A 80.0/2.9/0.3/16.8 | B 80.3/18.4/0.1/1.2 | C 80.3/18.0/1.7/0.0 | D 80.6/18.8/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.3/19.4  || C highest false stop 5.9% at 1387 kinds || sd 50.2, formula 51.0
+   8x4: A 80.5/2.9/0.3/16.3 | B 80.4/18.3/0.1/1.2 | C 80.3/18.0/1.7/0.0 | D 80.9/18.4/0.0/0.7 | E 0.2/0.1/80.6/19.1 | F 0.2/0.1/80.3/19.4  || C highest false stop 5.8% at 109 kinds || sd 14.9, formula 15.2
+difficulty shared weakly rs .3  | two arms disagree 0.394, same text twice 0.345
+   1x1: A 80.0/2.9/0.3/16.7 | B 80.3/18.5/0.1/1.1 | C 80.3/17.9/1.7/0.0 | D 80.5/18.9/0.0/0.7 | E 0.2/0.1/80.7/19.0 | F 0.2/0.1/80.5/19.2  || C highest false stop 5.9% at 2132 kinds || sd 62.3, formula 62.8
+   8x4: A 80.8/2.8/0.3/16.1 | B 80.3/18.5/0.1/1.1 | C 80.0/18.2/1.7/0.1 | D 80.4/18.9/0.0/0.7 | E 0.2/0.1/80.6/19.1 | F 0.2/0.1/80.6/19.1  || C highest false stop 5.7% at 120 kinds || sd 15.7, formula 16.0
+difficulty shared rs .5  | two arms disagree 0.331, same text twice 0.277
+   1x1: A 80.2/2.8/0.3/16.6 | B 80.3/18.4/0.1/1.1 | C 80.3/18.0/1.7/0.0 | D 80.3/19.0/0.0/0.7 | E 0.2/0.1/80.2/19.5 | F 0.2/0.1/80.4/19.4  || C highest false stop 5.9% at 1785 kinds || sd 57.0, formula 57.6
+   8x4: A 80.2/2.9/0.3/16.6 | B 80.1/18.7/0.1/1.1 | C 80.2/18.0/1.7/0.1 | D 80.7/18.6/0.0/0.7 | E 0.2/0.1/80.5/19.2 | F 0.2/0.1/80.3/19.4  || C highest false stop 5.8% at 113 kinds || sd 15.3, formula 15.6
+difficulty shared strongly rs .85  | two arms disagree 0.195, same text twice 0.096
+   1x1: A 80.1/2.9/0.3/16.8 | B 80.4/18.3/0.1/1.2 | C 80.2/18.0/1.7/0.0 | D 80.5/18.7/0.0/0.8 | E 0.2/0.1/80.3/19.4 | F 0.2/0.1/80.5/19.3  || C highest false stop 6.0% at 1020 kinds || sd 43.1, formula 44.2
+   8x4: A 80.2/2.9/0.3/16.5 | B 80.5/18.2/0.1/1.2 | C 80.3/17.9/1.7/0.1 | D 80.9/18.3/0.0/0.8 | E 0.2/0.1/80.5/19.3 | F 0.2/0.1/80.1/19.6  || C highest false stop 5.8% at 112 kinds || sd 15.2, formula 15.5
+text suits single problems: not at all rt 0  | two arms disagree 0.260, same text twice 0.238
+   1x1: A 80.0/2.9/0.3/16.8 | B 80.3/18.4/0.1/1.2 | C 80.3/18.0/1.7/0.0 | D 80.6/18.8/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.3/19.4  || C highest false stop 5.9% at 1387 kinds || sd 50.2, formula 51.0
+   8x4: A 80.5/2.8/0.3/16.4 | B 80.3/18.5/0.1/1.1 | C 80.3/18.0/1.7/0.1 | D 81.6/17.8/0.0/0.6 | E 0.2/0.1/81.1/18.7 | F 0.2/0.1/80.5/19.2  || C highest false stop 5.7% at 88 kinds || sd 13.4, formula 13.8
+text suits single problems: strongly rt .25  | two arms disagree 0.261, same text twice 0.096
+   1x1: A 80.0/2.9/0.3/16.8 | B 80.3/18.4/0.1/1.2 | C 80.3/18.0/1.7/0.0 | D 80.6/18.8/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.3/19.4  || C highest false stop 5.9% at 1387 kinds || sd 50.2, formula 51.0
+   8x4: A 80.2/2.9/0.3/16.7 | B 80.3/18.4/0.1/1.2 | C 80.4/18.0/1.6/0.0 | D 80.9/18.4/0.0/0.7 | E 0.2/0.1/80.2/19.5 | F 0.2/0.1/80.5/19.2  || C highest false stop 5.8% at 173 kinds || sd 17.7, formula 18.0
+text arms move together rho .5  | two arms disagree 0.260, same text twice 0.195
+   1x1: A 80.0/2.5/0.3/17.2 | B 80.4/18.1/0.1/1.4 | C 80.4/17.5/2.0/0.0 | D 80.6/18.6/0.0/0.8 | E 0.2/0.1/80.3/19.4 | F 0.2/0.1/80.5/19.2  || C highest false stop 5.9% at 1354 kinds || sd 50.2, formula 50.9
+   8x4: A 80.5/1.2/0.4/18.0 | B 80.2/15.9/0.2/3.8 | C 80.3/14.8/4.1/0.8 | D 80.4/17.2/0.0/2.4 | E 0.3/0.2/79.9/19.6 | F 0.3/0.1/80.6/19.0  || C highest false stop 5.6% at 113 kinds || sd 14.9, formula 15.1
+text arms move together rho .9  | two arms disagree 0.260, same text twice 0.197
+   1x1: A 79.8/2.3/0.4/17.5 | B 80.4/17.8/0.1/1.6 | C 80.4/17.3/2.3/0.0 | D 80.3/18.7/0.0/1.0 | E 0.2/0.1/80.3/19.4 | F 0.2/0.1/80.4/19.3  || C highest false stop 6.0% at 1496 kinds || sd 50.3, formula 50.9
+   8x4: A 80.5/0.3/0.4/18.8 | B 80.7/11.6/0.3/7.4 | C 80.5/10.4/5.1/4.0 | D 81.5/13.7/0.0/4.8 | E 0.5/0.2/80.1/19.2 | F 0.5/0.2/79.9/19.5  || C highest false stop 5.4% at 84 kinds || sd 14.9, formula 15.1
+leads over nothing independent, sd 10 each  | two arms disagree 0.260, same text twice 0.197
+   1x1: A 79.9/3.0/0.3/16.8 | B 80.2/18.5/0.1/1.1 | C 80.2/18.1/1.7/0.0 | D 80.7/18.7/0.0/0.6 | E 0.2/0.1/80.5/19.3 | F 0.2/0.1/80.2/19.5  || C highest false stop 5.9% at 1434 kinds || sd 50.3, formula 51.0
+   8x4: A 80.6/3.9/0.2/15.2 | B 80.4/18.4/0.1/1.1 | C 80.5/18.0/1.4/0.0 | D 80.5/18.7/0.0/0.7 | E 0.3/0.1/80.6/19.0 | F 0.3/0.1/80.5/19.1  || C highest false stop 4.9% at 136 kinds || sd 14.9, formula 15.1
+spread 5  | two arms disagree 0.253, same text twice 0.195
+   1x1: A 80.2/2.8/0.3/16.6 | B 80.5/18.3/0.1/1.1 | C 80.1/18.1/1.8/0.0 | D 80.5/18.8/0.0/0.7 | E 0.2/0.1/80.3/19.4 | F 0.2/0.1/80.6/19.1  || C highest false stop 5.9% at 1343 kinds || sd 49.5, formula 50.3
+   8x4: A 80.7/2.9/0.3/16.1 | B 80.4/18.3/0.1/1.2 | C 80.4/17.9/1.7/0.1 | D 81.5/17.8/0.0/0.6 | E 0.2/0.1/80.5/19.2 | F 0.2/0.1/80.7/19.0  || C highest false stop 5.5% at 63 kinds || sd 12.0, formula 12.5
+spread 20  | two arms disagree 0.289, same text twice 0.183
+   1x1: A 80.0/2.9/0.3/16.8 | B 80.3/18.4/0.1/1.1 | C 80.3/18.0/1.7/0.0 | D 80.6/18.8/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.2/19.5  || C highest false stop 6.0% at 1542 kinds || sd 53.0, formula 53.8
+   8x4: A 80.4/2.8/0.3/16.5 | B 80.3/18.4/0.1/1.1 | C 80.3/18.0/1.7/0.0 | D 80.9/18.5/0.0/0.6 | E 0.2/0.1/80.1/19.6 | F 0.2/0.1/80.0/19.7  || C highest false stop 5.9% at 291 kinds || sd 23.0, formula 23.2
+kinds equally hard su 0  | two arms disagree 0.269, same text twice 0.200
+   1x1: A 80.1/2.9/0.3/16.7 | B 80.3/18.4/0.1/1.1 | C 80.3/17.9/1.7/0.0 | D 80.6/18.7/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.3/19.5  || C highest false stop 6.0% at 1434 kinds || sd 51.1, formula 51.8
+   8x4: A 80.7/2.8/0.3/16.2 | B 80.5/18.2/0.1/1.1 | C 80.3/17.9/1.7/0.1 | D 80.9/18.5/0.0/0.7 | E 0.2/0.1/80.4/19.3 | F 0.2/0.1/80.7/19.0  || C highest false stop 5.8% at 110 kinds || sd 15.0, formula 15.4
+kinds differ more in difficulty su 20  | two arms disagree 0.235, same text twice 0.172
+   1x1: A 80.1/2.9/0.3/16.7 | B 80.5/18.2/0.1/1.1 | C 80.1/18.1/1.8/0.0 | D 80.7/18.6/0.0/0.7 | E 0.2/0.1/80.4/19.4 | F 0.2/0.1/80.6/19.1  || C highest false stop 6.0% at 1249 kinds || sd 47.7, formula 48.5
+   8x4: A 81.2/2.7/0.3/15.8 | B 80.6/18.1/0.1/1.2 | C 80.2/18.0/1.7/0.1 | D 81.3/18.1/0.0/0.6 | E 0.2/0.1/80.6/19.2 | F 0.2/0.1/80.5/19.3  || C highest false stop 5.6% at 117 kinds || sd 14.5, formula 14.8
+spread 0  | two arms disagree 0.250, same text twice 0.197
+   1x1: A 80.3/2.8/0.3/16.5 | B 80.2/18.5/0.1/1.2 | C 80.2/18.0/1.7/0.0 | D 80.6/18.7/0.0/0.7 | E 0.2/0.1/80.1/19.6 | F 0.2/0.1/80.8/19.0  || C highest false stop 6.0% at 1333 kinds || sd 49.2, formula 50.0
+   8x4: A 80.9/2.8/0.3/16.0 | B 80.2/18.4/0.1/1.3 | C 80.7/17.6/1.6/0.1 | D 81.4/17.9/0.0/0.7 | E 0.2/0.1/80.4/19.4 | F 0.2/0.1/80.6/19.2  || C highest false stop 5.3% at 59 kinds || sd 10.9, formula 11.3
+checked with right/wrong answers, 6000 runs (pass/open/stop/undecided):
+variant 7 1x1 C at 1496: [69.2, 23.5, 5.7, 1.5] at 1917: [81.2, 16.6, 2.2, 0.0]
+variant 12 1x1 C at 1249: [59.8, 28.4, 7.3, 4.6] at 1812: [78.9, 19.0, 2.0, 0.1]
+variant 7 1x1 C at 1496: [69.2, 23.5, 5.7, 1.5] at 1917: [81.2, 16.6, 2.2, 0.0]
+variant 7 8x4 C at 84: [58.6, 16.1, 5.4, 19.9] at 123: [81.2, 10.5, 5.1, 3.2]

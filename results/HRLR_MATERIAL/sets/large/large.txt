@@ -1,0 +1,27 @@
+nothing solves 45, true lead 7, spread 10: kinds needed [484, 451, 618] | lead that arrives [np.float64(7.0), np.float64(7.0), np.float64(6.9)] | over the control [np.float64(4.2), np.float64(4.2), np.float64(4.2)] [1s]
+nothing solves 45, true lead 10, spread 10: kinds needed [239, 227, 300] | lead that arrives [np.float64(10.0), np.float64(10.0), np.float64(9.9)] | over the control [np.float64(5.9), np.float64(5.9), np.float64(5.9)] [2s]
+nothing solves 45, true lead 15, spread 10: kinds needed [106, 102, 134] | lead that arrives [np.float64(15.0), np.float64(15.0), np.float64(14.9)] | over the control [np.float64(9.0), np.float64(8.9), np.float64(8.9)] [3s]
+nothing solves 45, true lead 20, spread 10: kinds needed [60, 59, 76] | lead that arrives [np.float64(20.0), np.float64(20.0), np.float64(19.9)] | over the control [np.float64(12.0), np.float64(11.9), np.float64(11.9)] [4s]
+nothing solves 45, true lead 30, spread 15: kinds needed [31, 32, 38] | lead that arrives [np.float64(29.8), np.float64(29.7), np.float64(29.8)] | over the control [np.float64(17.8), np.float64(17.6), np.float64(17.8)] [5s]
+nothing solves 45, true lead 40, spread 20: kinds needed [22, 24, 25] | lead that arrives [np.float64(38.7), np.float64(38.0), np.float64(38.7)] | over the control [np.float64(22.7), np.float64(22.1), np.float64(22.7)] [6s]
+nothing solves 10, true lead 7, spread 5: kinds needed [247, 249, 324] | lead that arrives [np.float64(7.0), np.float64(6.9), np.float64(6.9)] | over the control [np.float64(4.2), np.float64(4.2), np.float64(4.1)] [7s]
+nothing solves 10, true lead 10, spread 5: kinds needed [135, 135, 171] | lead that arrives [np.float64(10.0), np.float64(9.9), np.float64(9.9)] | over the control [np.float64(6.0), np.float64(5.9), np.float64(5.9)] [8s]
+nothing solves 10, true lead 15, spread 8: kinds needed [73, 74, 92] | lead that arrives [np.float64(14.9), np.float64(14.8), np.float64(14.8)] | over the control [np.float64(8.9), np.float64(8.9), np.float64(8.9)] [9s]
+nothing solves 10, true lead 20, spread 10: kinds needed [50, 51, 60] | lead that arrives [np.float64(19.7), np.float64(19.6), np.float64(19.7)] | over the control [np.float64(11.9), np.float64(11.9), np.float64(11.9)] [10s]
+nothing solves 10, true lead 30, spread 15: kinds needed [30, 31, 36] | lead that arrives [np.float64(28.9), np.float64(28.8), np.float64(28.9)] | over the control [np.float64(17.9), np.float64(17.8), np.float64(17.8)] [11s]
+nothing solves 10, true lead 40, spread 20: kinds needed [21, 22, 25] | lead that arrives [np.float64(37.8), np.float64(37.8), np.float64(37.8)] | over the control [np.float64(23.7), np.float64(23.7), np.float64(23.8)] [12s]
+## chance of each verdict with 60 kinds, right/wrong answers, 4,000 runs (pass, open, stop, undecided)
+nothing solves 45, true lead 0: {'world 1': [0.0, 0.0, 0.06, 0.94], 'world 2': [0.0, 0.0, 0.07, 0.92], 'old split': [0.0, 0.0, 0.03, 0.96]}
+nothing solves 45, true lead 5: {'world 1': [0.03, 0.03, 0.01, 0.93], 'world 2': [0.03, 0.03, 0.01, 0.94], 'old split': [0.02, 0.02, 0.01, 0.95]}
+nothing solves 45, true lead 7: {'world 1': [0.07, 0.06, 0.0, 0.86], 'world 2': [0.07, 0.07, 0.0, 0.86], 'old split': [0.05, 0.05, 0.0, 0.9]}
+nothing solves 45, true lead 10: {'world 1': [0.19, 0.17, 0.0, 0.64], 'world 2': [0.21, 0.18, 0.0, 0.61], 'old split': [0.13, 0.13, 0.0, 0.74]}
+nothing solves 45, true lead 15: {'world 1': [0.52, 0.3, 0.0, 0.18], 'world 2': [0.55, 0.3, 0.0, 0.16], 'old split': [0.41, 0.29, 0.0, 0.3]}
+nothing solves 45, true lead 20: {'world 1': [0.81, 0.18, 0.0, 0.02], 'world 2': [0.84, 0.15, 0.0, 0.01], 'old split': [0.71, 0.24, 0.0, 0.05]}
+nothing solves 45, true lead 30: {'world 1': [0.99, 0.01, 0.0, 0.0], 'world 2': [0.99, 0.01, 0.0, 0.0], 'old split': [0.97, 0.03, 0.0, 0.0]}
+nothing solves 10, true lead 0: {'world 1': [0.0, 0.0, 0.29, 0.71], 'world 2': [0.0, 0.0, 0.29, 0.7], 'old split': [0.0, 0.0, 0.18, 0.81]}
+nothing solves 10, true lead 5: {'world 1': [0.07, 0.06, 0.02, 0.85], 'world 2': [0.07, 0.06, 0.02, 0.84], 'old split': [0.04, 0.05, 0.01, 0.9]}
+nothing solves 10, true lead 7: {'world 1': [0.17, 0.17, 0.01, 0.65], 'world 2': [0.17, 0.17, 0.01, 0.65], 'old split': [0.13, 0.12, 0.01, 0.75]}
+nothing solves 10, true lead 10: {'world 1': [0.41, 0.31, 0.0, 0.29], 'world 2': [0.4, 0.3, 0.0, 0.3], 'old split': [0.3, 0.26, 0.0, 0.44]}
+nothing solves 10, true lead 15: {'world 1': [0.72, 0.24, 0.0, 0.04], 'world 2': [0.73, 0.23, 0.0, 0.04], 'old split': [0.62, 0.28, 0.0, 0.1]}
+nothing solves 10, true lead 20: {'world 1': [0.89, 0.1, 0.0, 0.0], 'world 2': [0.89, 0.1, 0.0, 0.0], 'old split': [0.82, 0.17, 0.0, 0.01]}
+nothing solves 10, true lead 30: {'world 1': [0.99, 0.01, 0.0, 0.0], 'world 2': [0.99, 0.01, 0.0, 0.0], 'old split': [0.97, 0.03, 0.0, 0.0]}

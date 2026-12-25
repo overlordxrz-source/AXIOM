@@ -1,0 +1,16 @@
+share with the wanted verdict in the right/wrong simulation (4000 runs, SE .006) at the number of kinds the bell-curve method gave; expect .80
+difficulty not shared (D0): A1/1 K1152 0.793 | A8/4 K68 0.807 | C1/1 K3921 not run | C8/4 K224 0.800 | E1/1 K1339 0.801 | E8/4 K77 0.790 [4s]
+difficulty weak (D.3): A1/1 K944 0.798 | A8/4 K62 0.796 | C1/1 K3179 not run | C8/4 K202 0.792 | E1/1 K1082 0.807 | E8/4 K71 0.804 [8s]
+difficulty strong (D.8): A1/1 K512 0.798 | A8/4 K56 0.814 | C1/1 K1728 0.800 | C8/4 K182 0.792 | E1/1 K583 0.795 | E8/4 K64 0.804 [12s]
+text fit none (T0): A1/1 K704 0.791 | A8/4 K47 0.809 | C1/1 K2392 0.809 | C8/4 K153 0.814 | E1/1 K806 0.797 | E8/4 K54 0.795 [17s]
+text fit strong (T.3): A1/1 K704 0.797 | A8/4 K79 0.807 | C1/1 K2392 0.794 | C8/4 K264 0.809 | E1/1 K806 0.799 | E8/4 K91 0.793 [23s]
+spread 5: A1/1 K692 0.797 | A8/4 K39 0.804 | C1/1 K2348 0.795 | C8/4 K125 0.799 | E1/1 K792 0.799 | E8/4 K44 0.795 [27s]
+spread 20: A1/1 K749 0.794 | A8/4 K127 0.809 | C1/1 K2558 0.795 | C8/4 K426 0.816 | E1/1 K867 0.791 | E8/4 K145 0.800 [34s]
+leads independent (rho0; text-text SD 14): A1/1 K715 0.800 | A8/4 K74 0.787 | C1/1 K2440 0.801 | C8/4 K256 0.804 | E1/1 K822 0.800 | E8/4 K87 0.793 [40s]
+leads together (rho.9; text-text SD 4.5): A1/1 K681 0.802 | A8/4 K45 0.813 | C1/1 K2283 0.802 | C8/4 K128 0.794 | E1/1 K775 0.803 | E8/4 K46 0.788 [44s]
+relative-type arms together, controls apart: A1/1 K700 0.802 | A8/4 K54 0.796 | C1/1 K2331 0.805 | C8/4 K139 0.805 | E1/1 K803 0.798 | E8/4 K62 0.801 [50s]
+controls equal in every kind: A1/1 K701 0.804 | A8/4 K54 0.806 | C1/1 K2359 0.802 | C8/4 K179 0.799 | E1/1 K812 0.800 | E8/4 K74 0.805 [54s]
+kinds differ in difficulty, SD 15: A1/1 K658 0.802 | A8/4 K54 0.791 | C1/1 K2209 0.795 | C8/4 K178 0.791 | E1/1 K747 0.797 | E8/4 K62 0.797 [59s]
+favourable (D.8,T0,spread5): A1/1 K491 0.791 | A8/4 K24 0.823 | C1/1 K1649 0.805 | C8/4 K74 0.801 | E1/1 K557 0.798 | E8/4 K27 0.802 [62s]
+unfavourable (D.3,T.3,spread20): A1/1 K967 0.792 | A8/4 K144 0.794 | C1/1 K3255 not run | C8/4 K481 0.801 | E1/1 K1108 0.807 | E8/4 K165 0.805 [68s]
+all: 81 cells, mean 0.8001 min 0.78675 max 0.823

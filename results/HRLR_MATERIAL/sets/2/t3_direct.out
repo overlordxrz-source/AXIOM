@@ -1,0 +1,12 @@
+A. sweep numbers checked with right/wrong answers, 4000 runs: wanted verdict should be about 80%
+difficulty shared weakly rs .3 1x1A:80.5 1x1C:79.5(at 3000) 1x1F:80.8 1x4A:78.9 1x4C:79.8 1x4F:80.3 8x4A:80.3 8x4C:79.7 8x4F:81.5
+difficulty shared strongly rs .85 1x1A:79.6 1x1C:79.3 1x1F:80.1 1x4A:80.2 1x4C:80.8 1x4F:81.2 8x4A:80.8 8x4C:80.2 8x4F:79.7
+text suits single problems: strongly rt .25 1x1A:80.3 1x1C:81.1 1x1F:80.8 1x4A:81.2 1x4C:80.7 1x4F:80.1 8x4A:80.9 8x4C:80.4 8x4F:81.3
+text suits single problems: not at all rt 0 1x1A:80.9 1x1C:79.0 1x1F:80.0 1x4A:80.0 1x4C:81.0 1x4F:80.5 8x4A:82.0 8x4C:80.9 8x4F:79.6
+text arms move together rho .9 1x1A:78.1 1x1C:80.3 1x1F:80.9 1x4A:80.6 1x4C:80.6 1x4F:81.2 8x4A:81.5 8x4C:81.6 8x4F:80.7
+spread 5 1x1A:80.2 1x1C:81.5 1x1F:81.4 1x4A:81.6 1x4C:80.8 1x4F:79.8 8x4A:80.5 8x4C:80.5 8x4F:80.5
+spread 20 1x1A:79.7 1x1C:79.2 1x1F:79.8 1x4A:80.0 1x4C:80.7 1x4F:79.4 8x4A:80.6 8x4C:81.0 8x4F:80.2
+B. highest chance of a false stop at ANY number of kinds (20000 runs), percent
+1x1 A: 0.38% at 371 kinds | 1x1 B: 0.36% at 416 kinds | 1x1 C: 5.77% at 1189 kinds | 1x1 D: 0.07% at 55 kinds | 
+4x1 A: 0.39% at 97 kinds | 4x1 B: 0.33% at 97 kinds | 4x1 C: 5.76% at 415 kinds | 4x1 D: 0.05% at 24 kinds | 
+8x4 A: 0.36% at 35 kinds | 8x4 B: 0.45% at 37 kinds | 8x4 C: 5.48% at 101 kinds | 8x4 D: 0.03% at 14 kinds | 
