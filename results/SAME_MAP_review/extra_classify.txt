@@ -1,0 +1,24 @@
+lin coeff, docstring | -6*x + (x + f(x) + 1)*Derivative(f(x), x) + f(x) + 1 | 1st_exact,factorable,linear_coefficients
+lin coeff 1 | -(x + 2*f(x) + 3)/(2*x + f(x) + 1) + Derivative(f(x), x) | linear_coefficients
+lin coeff 2 | -(x - f(x) + 1)/(x + f(x) - 3) + Derivative(f(x), x) | linear_coefficients
+lin coeff 3 | Derivative(f(x), x) - (x + f(x) + 1)**2/(x + 2)**2 | 1st_rational_riccati,factorable
+lin coeff 4 | -sin((x + f(x) + 1)/(x + 2)) + Derivative(f(x), x) | linear_coefficients
+Bernoulli 1 | -x**2*f(x)**3 + x*f(x) + Derivative(f(x), x) | Bernoulli,factorable
+Bernoulli 2 | -x**2*f(x)**2 + Derivative(f(x), x) + f(x)/x | 1st_rational_riccati,Bernoulli,factorable,separable_reduced
+Bernoulli 3 | -f(x)**4*cos(x) - f(x)*sin(x) + Derivative(f(x), x) | Bernoulli,factorable
+Bernoulli docstring-like | x*Derivative(f(x), x) - f(x)**2*log(x) + f(x) | Bernoulli,factorable
+almost linear 1 | x**2*Derivative(f(x), x)/f(x)**2 - x/f(x) + sin(x) | 1st_exact,Bernoulli,almost_linear,factorable
+almost linear 2 | -x**2 + x*sin(f(x)) + cos(f(x))*Derivative(f(x), x) | 1st_exact,almost_linear,factorable
+almost linear docstring | 4*x*f(x) + x*Derivative(f(x), x) + 1 | 1st_exact,1st_linear,Bernoulli,almost_linear,factorable
+almost 3 | x*exp(f(x)) + exp(f(x))*Derivative(f(x), x) - sin(x) | 1st_exact,almost_linear,factorable
+Riccati s 1 | a*Derivative(f(x), x) + b*f(x)**2 + c*f(x)/x + d/x**2 | Riccati_special_minus2,factorable
+Riccati s 2 | f(x)**2 + 2*Derivative(f(x), x) - f(x)/x + 3/x**2 | 1st_rational_riccati,Riccati_special_minus2,factorable,separable_reduced
+factorable 1 | (-x - f(x) + Derivative(f(x), x))*(-x + f(x)**2 + Derivative(f(x), x)) | factorable
+factorable 2 | (-x + Derivative(f(x), x)**2)*(-exp(x*f(x)) + Derivative(f(x), x)) | factorable
+var par 1 | f(x) + Derivative(f(x), (x, 2)) - 1/cos(x) | nth_linear_constant_coeff_variation_of_parameters
+var par 2 | 4*f(x) - tan(2*x) + Derivative(f(x), (x, 2)) | nth_linear_constant_coeff_variation_of_parameters
+undet | -x*exp(x) + f(x) + Derivative(f(x), (x, 2)) | nth_linear_constant_coeff_undetermined_coefficients,nth_linear_constant_coeff_variation_of_parameters
+eul var par 1 | -x**3*exp(x) + x**2*Derivative(f(x), (x, 2)) - 2*x*Derivative(f(x), x) + 2*f(x) | factorable,nth_linear_euler_eq_nonhomogeneous_variation_of_parameters
+eul undet | -x**3 + x**2*Derivative(f(x), (x, 2)) - 4*x*Derivative(f(x), x) + 6*f(x) | factorable,nth_linear_euler_eq_nonhomogeneous_undetermined_coefficients,nth_linear_euler_eq_nonhomogeneous_variation_of_parameters
+exact 1 | 2*x*f(x) + (x**2 + exp(f(x)))*Derivative(f(x), x) + cos(x) | 1st_exact,factorable
+linear 1 | x*f(x) - exp(x) + Derivative(f(x), x) | 1st_exact,1st_linear,Bernoulli,almost_linear

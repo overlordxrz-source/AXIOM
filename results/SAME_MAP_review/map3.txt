@@ -1,0 +1,16 @@
+3 winners spread1    pairs 100000 | TABLE .05 0.114% .1 0.691% (names fixed .05 0.025%) | regions not all touching 42% | MAP .05 0.892% (names fixed 0.181%) | maps overlap 95%: 10.24% (names fixed 2.50%) | overlap of the pairs whose tables agree: median 0.98, lowest 0.73 (36 pairs)
+3 winners spread3    pairs 100000 | TABLE .05 1.059% .1 3.573% (names fixed .05 0.309%) | regions not all touching 50% | MAP .05 4.728% (names fixed 1.265%) | maps overlap 95%: 1.99% (names fixed 0.33%) | overlap of the pairs whose tables agree: median 0.89, lowest 0.61 (309 pairs)
+3 winners trade      pairs 100000 | TABLE .05 0.414% .1 1.996% (names fixed .05 0.100%) | regions not all touching 37% | MAP .05 1.407% (names fixed 0.326%) | maps overlap 95%: 8.24% (names fixed 1.96%) | overlap of the pairs whose tables agree: median 0.97, lowest 0.72 (119 pairs)
+3 winners uniform    pairs 100000 | TABLE .05 0.036% .1 0.401% (names fixed .05 0.009%) | regions not all touching 31% | MAP .05 0.383% (names fixed 0.067%) | maps overlap 95%: 21.25% (names fixed 7.81%) | overlap of the pairs whose tables agree: median 1.00, lowest 0.93 (13 pairs)
+3 winners count20    pairs 100000 | TABLE .05 0.055% .1 0.429% (names fixed .05 0.009%) | regions not all touching 26% | MAP .05 0.257% (names fixed 0.050%) | maps overlap 95%: 21.60% (names fixed 8.79%) | overlap of the pairs whose tables agree: median 1.00, lowest 0.98 (16 pairs)
+3 winners hull       pairs 100000 | TABLE .05 0.108% .1 0.816% (names fixed .05 0.021%) | regions not all touching 49% | MAP .05 1.341% (names fixed 0.263%) | maps overlap 95%: 8.49% (names fixed 1.86%) | overlap of the pairs whose tables agree: median 0.98, lowest 0.72 (33 pairs)
+3 winners grow100    pairs 100000 | TABLE .05 1.460% .1 4.567% (names fixed .05 0.464%) | regions not all touching 49% | MAP .05 5.949% (names fixed 1.651%) | maps overlap 95%: 1.49% (names fixed 0.28%) | overlap of the pairs whose tables agree: median 0.88, lowest 0.57 (426 pairs)
+3 winners grow10000  pairs 100000 | TABLE .05 8.088% .1 9.250% (names fixed .05 4.860%) | regions not all touching 49% | MAP .05 15.049% (names fixed 7.046%) | maps overlap 95%: 1.26% (names fixed 0.26%) | overlap of the pairs whose tables agree: median 0.86, lowest 0.47 (2419 pairs)
+same table measured twice, second time with noise: share recognised (within .05 | within .1)
+noise    0%:  spread1 100% | 100%  spread3 100% | 100%  trade 100% | 100%
+noise    1%:  spread1 95% | 99%  spread3 99% | 100%  trade 98% | 100%
+noise    2%:  spread1 80% | 95%  spread3 97% | 99%  trade 91% | 98%
+noise    5%:  spread1 40% | 73%  spread3 78% | 95%  trade 59% | 86%
+noise   10%:  spread1 15% | 40%  spread3 55% | 79%  trade 32% | 60%
+noise   20%:  spread1 4% | 15%  spread3 35% | 56%  trade 15% | 33%
+noise   30%:  spread1 2% | 8%  spread3 24% | 43%  trade 8% | 21%

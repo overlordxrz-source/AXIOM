@@ -1,0 +1,26 @@
+family num: lists 5461, pairs 7225 | running values without helper 196 (helpers with 1 word 44) | different as companions 86
+loops with a helper 220572, different answers 4898, looked at 2000
+answers that need nothing extra 36 | one companion is enough 585 | not solved by one companion 1379 (0)
+companions that serve all (greedy) 13 | loops with pairwise no common companion (greedy) 13
+a random companion works for a loop with chance 0.0941
+  serves 440 more: v=none; v<-x
+  serves 57 more: v=1; v<-add(max(v,x),v)
+  serves 31 more: v=none; v<-max(v,x)
+  serves 30 more: v=none; v<-min(v,x)
+  serves 10 more: v=0; v<-add(v,x)
+  serves 6 more: v=none; v<-max(min(v,x),v)
+  serves 3 more: v=0; v<-add(add(v,v),x)
+  serves 2 more: v=none; v<-add(max(v,0),x)
+  serves 2 more: v=1; v<-min(max(v,0),x)
+  serves 1 more: v=0; v<-add(add(v,x),1)
+  serves 1 more: v=none; v<-add(min(v,x),1)
+  serves 1 more: v=none; v<-add(min(v,0),x)
+  serves 1 more: v=0; v<-max(min(v,1),x)
+  foreign loop: h:v=none; v<-min(x,1) | v=none; v<-add(max(x,0),h)  (companions 1, e.g. v=none; v<-x)
+  foreign loop: h:v=1; v<-min(v,x) | v=1; v<-max(add(x,1),h)  (companions 1, e.g. v=1; v<-min(max(v,0),x))
+  foreign loop: h:v=none; v<-0 | v=0; v<-add(min(x,h),v)  (companions 1, e.g. v=none; v<-max(min(v,x),v))
+  foreign loop: h:v=0; v<-1 | v=0; v<-min(add(v,h),x)  (companions 1, e.g. v=none; v<-add(min(v,x),1))
+  foreign loop: h:v=1; v<-0 | v=none; v<-add(min(v,h),x)  (companions 1, e.g. v=0; v<-add(v,x))
+  foreign loop: h:v=none; v<-add(1,1) | v=0; v<-add(min(v,x),h)  (companions 1, e.g. v=0; v<-add(add(v,x),1))
+  foreign loop: h:v=0; v<-1 | v=1; v<-min(add(v,h),x)  (companions 1, e.g. v=1; v<-add(max(v,x),v))
+  foreign loop: h:v=1; v<-add(x,x) | v=1; v<-add(add(v,v),h)  (companions 1, e.g. v=0; v<-add(add(v,v),x))

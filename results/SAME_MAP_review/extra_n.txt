@@ -1,0 +1,5 @@
+all extras: N = 19
+1 extra equations: N = 18 [('lin coeff, docstring', '-6*x + (x + f(x) + 1)*Derivative(f(x), x) + f(x) + 1')]
+2 extra equations: N = 18 [('lin coeff, docstring', '-6*x + (x + f(x) + 1)*Derivative(f(x), x) + f(x) + 1'), ('lin coeff 1', '-(x + 2*f(x) + 3)/(2*x + f(x) + 1) + Derivative(f(x), x)')]
+2 extra equations: N = 19 [('lin coeff, docstring', '-6*x + (x + f(x) + 1)*Derivative(f(x), x) + f(x) + 1'), ('Riccati s 1', 'a*Derivative(f(x), x) + b*f(x)**2 + c*f(x)/x + d/x**2')]
+3 extra equations: N = 18 [('lin coeff, docstring', '-6*x + (x + f(x) + 1)*Derivative(f(x), x) + f(x) + 1'), ('lin coeff 1', '-(x + 2*f(x) + 3)/(2*x + f(x) + 1) + Derivative(f(x), x)'), ('lin coeff 2', '-(x - f(x) + 1)/(x + f(x) - 3) + Derivative(f(x), x)')]

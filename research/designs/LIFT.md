@@ -27,7 +27,7 @@ All loops with at most two running values are listed: the helper is updated with
 **Pass:** at least 20 mutually foreign loops (greedy choice, so a lower bound) in at least two of the three separate word families, **and** a random companion works for a given loop in less than 5% of cases (otherwise luck does it). **Fail:** the field is dropped for the wipe test.
 **Forecasts:** 20 foreign loops in two families (.6); chance below 5% (.7); both (.45).
 
-**Result: fail, both forecasts missed** ([num](../../results/LIFT/gate_0.txt), [0/1](../../results/LIFT/gate_1.txt), [pick](../../results/LIFT/gate_2.txt); exact on these lists, one sample, not reviewed).
+**Result: fail, both forecasts missed** ([num](../../results/LIFT/gate_0.txt), [0/1](../../results/LIFT/gate_1.txt), [pick](../../results/LIFT/gate_2.txt); exact on these lists, one sample of 2,000 loops; [reviewed](../reviews/REVIEW_SAME_MAP_STOCKS_LIFT.md): on the full lists **15, 1 and 26**, luck .093, .063, .061; the gate still fails).
 |family of words|mutually foreign loops (floor 20)|a random companion works (limit .05)|
 |---|---|---|
 |num: add, max, min|13|.094|
@@ -35,4 +35,4 @@ All loops with at most two running values are listed: the helper is updated with
 |pick: els, eq, mul, add|19|.059|
 **By the rule the field is dropped for the wipe test.** *(Corrected 25 December, 04:37: my first wording, here and in the commit message of 25 December, 04:35, said "dropped for a test that needs many different companions". That narrowed my own rule after the result. The rule said: dropped for the wipe test. The limit on luck failed in all three families as well, so a larger sample would not have saved it.)* The field may still serve question B, for which this gate was not made. Two readings, both noted after the result:
 - *A loophole I had not seen:* in the 0/1 family one companion serves every loop, v ← 2v + x. It writes the whole list into one number. That is no summary at all: it moves the work into the size of the number. Any later use of such a field must charge for the size of a value or forbid values that grow with the list.
-- *A pattern across everything counted so far:* really different kinds were 3 (search strategies), about 4 (small machines), 12 (logic formulas), 10 to 33 (laws), now 13, 1 and 19. Small languages seem to hold few kinds. Then keeping the short list of kinds is the strongest rival to any "better finder", and only a wipe that deletes this list can tell them apart. *Observation, no theorem.*
+- *A pattern across everything counted so far:* really different kinds were 3 (search strategies), about 4 (small machines), 12 (logic formulas), 10 to 33 (laws), now 13, 1 and 19. ~~Small languages seem to hold few kinds.~~ *Withdrawn: refuted by our own field, see [WIPE, section 7](WIPE.md).* Then keeping the short list of kinds is the strongest rival to any "better finder", and only a wipe that deletes this list can tell them apart. *Observation, no theorem.*

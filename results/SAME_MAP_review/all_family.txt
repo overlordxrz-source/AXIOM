@@ -1,0 +1,33 @@
+family all: lists 5461, pairs 7225 | running values without helper 488 (helpers with 1 word 62) | different as companions 295
+loops with a helper 1230948, different answers 23949, looked at 2000
+answers that need nothing extra 14 | one companion is enough 461 | not solved by one companion 1525 (0)
+companions that serve all (greedy) 19 | loops with pairwise no common companion (greedy) 19
+a random companion works for a loop with chance 0.0406
+  serves 285 more: v=none; v<-x
+  serves 53 more: v=1; v<-add(max(v,x),v)
+  serves 32 more: v=none; v<-add(eq(v,none),x)
+  serves 28 more: v=none; v<-max(v,x)
+  serves 17 more: v=none; v<-min(v,x)
+  serves 11 more: v=none; v<-add(els(v,0),x)
+  serves 6 more: v=none; v<-els(v,x)
+  serves 5 more: v=none; v<-eq(add(v,x),v)
+  serves 4 more: v=1; v<-add(mul(v,x),v)
+  serves 4 more: v=none; v<-max(eq(v,none),x)
+  serves 3 more: v=none; v<-min(mul(v,0),x)
+  serves 3 more: v=none; v<-els(mul(v,x),x)
+  serves 3 more: v=1; v<-mul(max(v,0),x)
+  serves 2 more: v=none; v<-add(els(v,x),1)
+  serves 1 more: v=0; v<-add(mul(x,x),v)
+  serves 1 more: v=none; v<-mul(eq(v,0),x)
+  serves 1 more: v=none; v<-eq(els(v,x),0)
+  serves 1 more: v=none; v<-eq(mul(v,0),x)
+  serves 1 more: v=none; v<-eq(eq(v,none),x)
+  foreign loop: h:v=1; v<-min(x,0) | v=1; v<-add(min(v,h),x)  (companions 1, e.g. v=none; v<-add(els(v,0),x))
+  foreign loop: h:v=1; v<-min(v,x) | v=1; v<-add(max(x,1),h)  (companions 1, e.g. v=none; v<-x)
+  foreign loop: h:v=1; v<-0 | v=1; v<-mul(eq(v,h),x)  (companions 1, e.g. v=none; v<-mul(eq(v,0),x))
+  foreign loop: h:v=0; v<-eq(x,1) | v=none; v<-add(add(x,h),h)  (companions 1, e.g. v=none; v<-add(eq(v,none),x))
+  foreign loop: h:v=1; v<-eq(x,0) | v=0; v<-add(eq(x,h),x)  (companions 1, e.g. v=none; v<-eq(eq(v,none),x))
+  foreign loop: h:v=1; v<-add(v,v) | v=none; v<-min(eq(x,h),x)  (companions 1, e.g. v=1; v<-add(max(v,x),v))
+  foreign loop: h:v=1; v<-min(x,0) | v=0; v<-min(mul(x,h),0)  (companions 1, e.g. v=none; v<-min(mul(v,0),x))
+  foreign loop: h:v=1; v<-mul(v,x) | v=0; v<-mul(eq(x,1),h)  (companions 1, e.g. v=none; v<-els(mul(v,x),x))
+exit 0

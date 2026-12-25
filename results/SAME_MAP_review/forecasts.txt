@@ -1,0 +1,9 @@
+Reviewer's forecasts, written before any run of mine (25 December 2026)
+L1 replay of gate.cpp identical in all three families: .97
+L2 all loops instead of 2,000: num stays below 20 (.8); pick reaches 20 or more (.65); bit stays 1 (.95)
+L3 family "all" of gate.cpp (index 3, never reported): 20 or more foreign loops (.7)
+S1 my own 315 rows equal the matrix (.93); N = 17 by another algorithm (.97)
+S2 at most five textbook equations of mine lift N to 20 (.7)
+M1 k=3 chance figures of tables reproduced within 1.5 times (.85)
+M2 chance for the MAP itself (free factor in chains) at tolerance .05 above 1% in at least one of the three cost models (.75)
+M3 costs that grow with different powers of the size: tables agree within .05 in more than 3% (.7)

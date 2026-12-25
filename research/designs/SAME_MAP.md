@@ -1,18 +1,18 @@
 # Do structurally different problems share the map of cheapest methods? (question C of 25 December 2026)
-*Independent evaluation. On paper plus one count; no field tested. Builds on [BORDERS](BORDERS.md) ([reviewed](../reviews/REVIEW_BORDERS_LAWS.md)). This file is not reviewed.*
+*Independent evaluation. On paper plus one count; no field tested. Builds on [BORDERS](BORDERS.md) ([reviewed](../reviews/REVIEW_BORDERS_LAWS.md)). **[Reviewed](../reviews/REVIEW_SAME_MAP_STOCKS_LIFT.md): the split in three cases holds with more premises; my conclusion "three winners are enough" is withdrawn.** Old wording struck through.*
 **Map:** every method costs work, memory and waiting. For each mixture of prices one method is cheapest. The map says which one wins where.
 
 ## 1. The question splits in three
 |case|do the maps agree?|status|
 |---|---|---|
-|**Same laws, same goal.** The items differ (numbers, sets, matrices), but methods may only combine items and rely on the same laws, such as (ab)c = a(bc)|**Yes, exactly.** A method is then a fixed recipe. Whether it is right follows from the laws alone, and its three costs can be counted without knowing the items|proved in these two lines, if one combination costs the same in both fields, and trivial. More laws can only add recipes, so they can only lower the cheapest bill|
-|**Cheap translation both ways.** Each problem can be turned into the other with little extra work, memory and waiting|**Yes, up to the cost of translating**|proved the same way; the standard use of reductions, not ours|
+|**Same laws, same goal.** The items differ (numbers, sets, matrices), but methods may only combine items and rely on the same laws, such as (ab)c = a(bc)|**Yes, exactly.** A method is then a fixed recipe. Whether it is right follows from the laws alone, and its three costs can be counted without knowing the items|proved ~~in these two lines, if one combination costs the same in both fields~~ if methods never look at the items, every combination costs the same whatever the items (in all three resources), and only the shared laws are used; joined lists or growing numbers break this. Then trivial. More laws can only add recipes, so they can only lower the cheapest bill|
+|**Cheap translation both ways.** Each problem can be turned into the other with little extra work, memory and waiting|~~**Yes, up to the cost of translating**~~ **The cheapest bills agree** up to the cost of translating; the map agrees only where the winner leads by more than both translations (review, with a counterexample)|proved the same way; the standard use of reductions, not ours|
 |**Neither is known**|**Open.** Only here would agreement be a discovery: it would point to a translation nobody has written down|the real question C|
 
 So "different fields share the map" is true for a dull reason in the first two cases. A test must first show that its two problems are not one of them. A shared map without shared laws would support the Vagalinski Conjecture; a shared map with shared laws would not.
 
 ## 2. How much would agreement mean? Correction of my own bar
-BORDERS compared only the *shape* (who borders on whom) and needed about six winning methods. That bar is too high if the *numbers* are compared. Changes of unit and costs common to all methods must not count. What remains with k winners is 3(k-2) numbers: for each resource, how far the middle methods lie between the cheapest and the dearest.
+BORDERS compared only the *shape* (who borders on whom) and needed about six winning methods. That bar is too high if the *numbers* are compared. Changes of unit and costs common to all methods must not count. What remains of the cost table with k winners is 3(k-2) numbers *(the map itself shows fewer if its borders fall into separate pieces: with three winners 2 instead of 3 in about 4 of 10 cases, review)*: for each resource, how far the middle methods lie between the cheapest and the dearest.
 
 Chance that two unrelated random cost tables agree, methods and resources renamed freely ([program](../../experiments/borders_exact.py), [output](../../results/BORDERS/exact/); 20,000 pairs for three winners, 4,000 for four; exploratory):
 |agreement asked|three winners|four winners|
@@ -23,15 +23,16 @@ Chance that two unrelated random cost tables agree, methods and resources rename
 |costs known only as powers of the size (0, 1/2, 1, 3/2, 2), same table|.1%|0 of 4,000|
 
 Ranges: three cost models. Control: the same table in other units, with common costs added and names changed, is recognised in 100%. *Both forecasts missed:* I expected under .5% within .1, and over 1% for powers.
-**Consequence: three winning methods are enough, if costs are exact counts.** With 30% noise on every cost the same table is recognised in only 8%, so measured running times will not do.
-With two winners nothing is left to compare: any two such maps agree after a change of units and names.
+~~**Consequence: three winning methods are enough, if costs are exact counts.** With 30% noise on every cost the same table is recognised in only 8%, so measured running times will not do.~~
+**Withdrawn after review.** Three winners are not enough in general. Unrelated *maps* agree within .05 in .9% to 4.7% of pairs in the three cost models, and in **15% if costs grow with different powers of the size**: then the middle methods slide to one end of the scale and "within .05" says little. The chance must be computed for the cost model of the two problems, on a scale that keeps small costs apart. Costs must be known to about 1% to 2%.
+With two winners nothing is left to compare: any two such maps agree after a change of units and names. *(The rule and forecasts of this section entered git together with the result, so "missed" rests on the prediction ledger, #215 and #216, not on git.)*
 
 ## 3. What a fair test needs
 1. Two problems without shared laws and without a known cheap translation, argued beforehand.
 2. At least three winners in each, over all three prices, found by the same search with the same budget.
 3. Costs counted exactly, for several sizes.
-4. Rule: all numbers within .05. Rival: any pair of random tables from the same language, because one language can press its own shape on both problems.
+4. Rule: all numbers within .05 *on a scale that keeps small costs apart, with the chance computed beforehand for these cost models*. Rival: any pair of random tables from the same language, because one language can press its own shape on both problems.
 
 **We cannot run it today.** For our own world of search strategies the map over three prices was never computed, and among 50 settings only 3 families win. No second problem with three winners is ready.
-**Odds I would bet:** agreement within .05 for a pair that passes point 1: 3%. That is hardly more than chance. *Reason:* a map is made of the costs of particular recipes, and nothing we know forces those to agree without a translation.
+**Odds I would bet:** agreement within .05 for a pair that passes point 1: 3%, ~~that is hardly more than chance~~ *a guess; chance is .1% to 1% for the tables above and unknown for two problems from one language*. *Reason:* a map is made of the costs of particular recipes, and nothing we know forces those to agree without a translation.
 **Next cheap step:** compute the map over three prices for the present world. If fewer than three methods win there, this line rests until a richer language exists.
