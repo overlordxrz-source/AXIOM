@@ -1,0 +1,39 @@
+# LINKS1: do authors themselves record enough links between problems of different fields?
+*25 December 2026, 23:06. Frozen by the commit that adds this file. Known at that moment: one number, 3,440 papers for the stemmed phrase "mathematically equivalent" (seen while testing whether the catalogue answers programs). No abstract has been fetched.*
+
+**Permission.** "Go without her" ([message](../directives/2026-12-25_GO_WITHOUT_ASTRA.md)): go on without Astra. This is reading of search results, at most 2 MB over the wire. No account, no key, no larger download, no training, no model run as a solver, nothing published. The 50 open OEIS cards stay untouched.
+
+**Idea.** All sources seen so far fail because nobody wrote down, by nature and from outside this project, that two problems of different fields are built alike ([SOURCES](../assessments/hrlr/SOURCES.md)). But authors do write it, in their own abstracts: "formally identical to", "can be mapped onto". There the fields are real and the link is somebody else's.
+**Prior art here:** none under this idea (recall.py). Differs from CPR (links guessed from citations by a language model), CHIMERA (idea combinations inside AI papers) and SCAR (analogies written for a data set): here the authors claim an exact sameness.
+**Question it answers.** Only step 0 of the [HRLR assessment](../assessments/hrlr/ASSESSMENT.md): is there *material*? It says nothing on whether HRLR works, and nothing on the Vagalinski Conjecture.
+
+## The draw
+[OpenAlex](https://openalex.org), an open catalogue of papers; its robots.txt lets every program in; free budget without a key. (arXiv's own interface is left out: that host closes itself to programs in robots.txt.) Eight phrases, fixed now, searched in title and abstract:
+"mathematically equivalent to" · "mathematically identical to" · "formally identical to" · "formally equivalent to" · "mathematical analogy" · "formal analogy" · "can be mapped onto" · "same mathematical structure".
+For each phrase: the number of papers N, and 70 papers drawn at random by the catalogue (seed 20261225). A program rebuilds each abstract, looks for the exact phrase, and keeps the title, the sentence with the phrase and one sentence on each side. A paper without the exact phrase stays in the draw and counts as "no link".
+**Reserved fields:** the [word list](../../experiments/oeis/words.py) of OEIS1, unchanged, runs over that passage; one hit and the whole paper goes, unseen. It is broad ("time", "linear", "surface"), so much will go. The loss is counted and reported; the list is not loosened afterwards. Every number is for what is left.
+
+## Who does what
+1. **Two fresh judges**, each alone, read every passage left, by the sheet [JUDGE.md](../../results/LINKS1/JUDGE.md). They work in a folder outside the repository and know neither odds nor limits. A link is **accepted** if both say: two different fields, each side has questions of its own (not a thing and its mathematical model), and the authors claim that equations or relations are the *same*, not just similar or borrowed.
+2. **A third agent opens the papers** of at most 20 accepted links, drawn at random. A link **holds** if the equations or relations written in the paper are the same after renaming, with at least three pairs "this = that", *and* a question with a computable answer can be posed on one side that the other side's known result answers. It also gives each link a label for its shared build, by the rule of [MERGE.md](../../results/OEIS_LOOK/MERGE.md): same rule after renaming, same label.
+**Controls for the judges:** 6 planted true passages (at least 5 accepted by each) and 8 planted false ones: two forms of one theory in one field, a borrowed method, a mere figure of speech, a thing and its own model (at most 1 accepted by each). Broken: no verdict.
+If a safety filter stops an agent, its part stays empty: no verdict; no second try in other words; the owner is told.
+
+## Verdict
+*Number of links* = for each phrase N / 70 times the accepted links, a paper found by several phrases counted once; interval by Fay and Feuer; both ends times the ends of the 95% interval for the share that holds. Cautious on purpose. Limit: **450**, a planning number for sets with one problem each ([SOURCES](../assessments/hrlr/SOURCES.md), section 3; not reviewed).
+- **Closed:** upper end below 450.
+- **Worth planning:** lower end at least 450, and three quarters of the checked links that hold have different builds.
+- **Otherwise undecided.** The number, the fields and the builds are reported in any case.
+
+## What it cannot say
+A link is not yet a set for T1: that needs a problem, a worked far and a worked near relative, and a dictionary by somebody who has not seen the solution. If *we* write the problems out of the papers' equations, the link is somebody else's, but the wording is ours: rival 6 of the assessment comes back in part. Links stated in other words are missed. Authors who claim sameness may oversell; hence step 2. Famous links repeat; hence the labels.
+
+## Forecasts
+|#|claim|odds|
+|---|---|---|
+|1|the reserved words take more than half of the passages with the exact phrase|.65|
+|2|both judges pass their controls|.80|
+|3|both judges accept fewer than 15% of the passages they read|.70|
+|4|at least half of the checked links hold|.60|
+|5|verdict "closed"|.35|
+|6|verdict "worth planning"|.07|

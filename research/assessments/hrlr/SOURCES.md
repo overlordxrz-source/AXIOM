@@ -50,3 +50,6 @@ A source should therefore be judged first by how many different builds it links.
 1. **OEIS stays the open lead.** Its links are written by many outside people. It is paused, without a verdict, and section 3 may not be used to read its result more kindly ([OEIS1](../../preregistrations/OEIS1.md), deviation 8).
 2. **CLadder** (6.5 MB, MIT licence) could serve as a small trial of the *instruments* with costumes. Not proposed now: it cannot answer the question, and an easier substitute is what the owner has warned against.
 3. **If OEIS fails too:** first a second search, for many kinds with few problems each; then people who know two fields and write down sets as described in section 3, about 450 of them. That is real work for others, not a download.
+
+## 5. A seventh family: links that authors state themselves (25 December, 23:10)
+"Formally identical to", "can be mapped onto": there the fields are real and the link is somebody else's. Rule, odds and result: [LINKS1](../../preregistrations/LINKS1.md).
