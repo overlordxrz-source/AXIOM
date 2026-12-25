@@ -1,9 +1,9 @@
-"""Gate K2 of research/designs/WIPE.md, section 6.  python3 -I experiments/laws_ways.py scratch/laws/full_entries.json"""
+"""Gate K2 of research/designs/WIPE.md, section 6.  python3 -I experiments/laws_ways.py scratch/laws/full_entries.json [split]   split (added after the first count): numbered files are not merged"""
 import sys,json,re,collections,numpy as np
 d=json.load(open(sys.argv[1])); n=4694; ix=lambda s:int(re.fullmatch(r'Equation(\d+)',s)[1])-1; big=lambda *a:max(a)>=n
 print('kinds of entry',collections.Counter((k,e['proven'],v.get('finite') if isinstance(v,dict) else None) for e in d for k,v in e['variant'].items()))
 def way(f):
-    f=f.removeprefix('equational_theories/').removesuffix('.lean'); m=re.match(r'Generated/([^/]+)',f); return 'Generated/'+m[1] if m else re.sub(r'\d+$','',f)
+    f=f.removeprefix('equational_theories/').removesuffix('.lean'); m=re.match(r'Generated/([^/]+)',f); return 'Generated/'+m[1] if m else (f if sys.argv[2:]==['split'] else re.sub(r'\d+$','',f))
 A=np.eye(n,dtype=np.float32); F={}; skip=0
 for e in d:
     v=e['variant']

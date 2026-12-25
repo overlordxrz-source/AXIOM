@@ -1,0 +1,23 @@
+kinds of entry Counter({('implication', True, False): 10675, ('facts', True, True): 1120, ('facts', True, False): 511, ('facts', False, False): 21, ('implication', False, False): 6})
+laws 4694 | implied pairs without A=A: 8173585 | entries with larger laws skipped 8
+small tables found under ['Generated/All4x4Tables', 'SmallMagmas']
+refuted 13855025 | contradictions 0 | settled together 22028610 of 22,028,942
+refuted by small tables 13852793 | remainder 2232 pairs, laws touched 424
+U = 10 | N = 10
+only this way | any | way
+     347      385  ManuallyProved/Equation
+     223     1588  Generated/FinitePoly
+     117      126  LinearOps
+     115      136  Confluence
+      36       45  Generated/Greedy
+       7        9  Asterix
+       6     1358  Generated/FinSearch
+       2        2  ThreeC
+       1        2  InfModel
+       1        1  Obelix
+       0        0  Z3Counterexamples
+       0        0  WeakCentralGroupoids
+       0        0  Subgraph
+       0        0  StringMagmas
+       0        0  Generated/InvariantMetatheoremNonimplications
+       0        0  CentralGroupoids
