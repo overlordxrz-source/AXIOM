@@ -1,0 +1,9 @@
+judge a: planted true accepted 5 of 6 (at least 5), planted false accepted 0 of 8 (at most 1) -> counts
+judge b: planted true accepted 5 of 6 (at least 5), planted false accepted 0 of 8 (at most 1) -> counts
+drawn passages 98: accepted by both 6 (6%), by one judge only 1
+ judge a fields/own/claim: [((1, 1, 'same'), 28), ((0, 0, 'same'), 26), ((0, 0, 'none'), 12), ((0, 1, 'same'), 8), ((2, 1, 'same'), 7), ((1, 0, 'same'), 3), ((0, 0, 'similar'), 2), ((1, 1, 'similar'), 2)]
+ judge b fields/own/claim: [((1, 1, 'same'), 30), ((0, 0, 'same'), 25), ((0, 0, 'none'), 11), ((0, 1, 'same'), 10), ((2, 1, 'same'), 6), ((1, 0, 'same'), 2), ((0, 0, 'similar'), 2), ((2, 1, 'borrowed'), 2)]
+links the authors claim, both judges, among what the reserved words left: 6 seen, estimate 67, interval 14 to 227
+checked in the paper 4, hold 2 (share 0.07 to 0.93), different builds 2
+links that hold: 1 to 212; limit 450
+VERDICT: CLOSED

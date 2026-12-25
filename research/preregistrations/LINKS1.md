@@ -38,10 +38,42 @@ A link is not yet a set for T1: that needs a problem, a worked far and a worked 
 |5|verdict "closed"|.35|
 |6|verdict "worth planning"|.07|
 
-## Added on 25 December, 23:14, after the judges, before any paper was opened
+## Added on 25 December, ~~23:14~~ 23:11, after the judges, before any paper was opened
 1. **Judges:** both count (5 of 6 planted true, 0 of 8 planted false, each). Both turned down the same planted true passage, water pipes and electric circuits, because they took both for engineering. By the sheet's own words that is defensible: my plant was poor, not the judges.
 2. **Planted passages:** four words in them hit the reserved list and were changed before the cards were built (a practice phrase outside the rule tested the program first).
 3. **The verdict is already fixed.** Both judges accept 6 of 98 passages, estimate 67 links, interval 14 to 227. The share that holds can only lower this, so the upper end stays below 450 whatever the papers say. The papers are still opened, for forecast 4 and for what the links are worth.
 4. **Not foreseen in the rule:** a paper whose text cannot be reached does not count among the checked ones.
-5. **A gap in the rule:** ~~104~~ 124 of the 560 drawn papers (corrected at 23:16, I had added up wrongly) have no abstract in the catalogue and count as "no link", though the catalogue found the phrase in them. If they hold links as often as the others, the true number is about 1.3 times the count.
+5. **A gap in the rule:** ~~104~~ 124 of the 560 drawn papers (corrected ~~at 23:16~~ right after, I had added up wrongly) have no abstract in the catalogue and count as "no link", though the catalogue found the phrase in them. If they hold links as often as the others, the true number is about 1.3 times the count.
 
+## Result (25 December, 23:25)
+**Verdict by the rule: CLOSED, for the part that was looked at.** The rest was not examined. [Output](../../results/LINKS1/final.txt), [independent review](../reviews/REVIEW_LINKS1.md): stands with caveats, all taken over here.
+
+**What was shown.** Among passages with one of eight fixed phrases and no reserved word, papers whose authors claim an exact sameness between two really different fields are too few: both judges accept 6 of 98 passages, which stands for about 67 papers in the catalogue (14 to 227). Four of the six papers could be read, two of those links hold; so 1 to 212 are left, limit 450.
+
+|card|sides|read|holds?|
+|---|---|---|---|
+|142|power of a voter = threshold logic in switching circuits|1977 version, parts|**yes.** The author writes the dictionary, and a theorem of circuit theory answers a question about voting: can two different weighted rules give every voter the same number of winning coalitions? No. Own recount for 3, 4 and 5 voters with small weights: no exception ([program](../../results/LINKS1/check/chow.py))|
+|201|splitting a network best = lowest energy of a spin system|official supplement, 3 pages|**yes**, exact identity; the main article was not reached|
+|126|human conflict = phase transition|full text|no: asserted; "temperature" gets no social meaning|
+|144|supply and demand = field theory|full text, but for one page|no: the lines agree because one side was built for the comparison|
+|127|grouping parts of a picture = spin system|abstract only|not shown, not refuted; not counted|
+|179|information in an image = entropy|abstract only|not shown, not refuted; not counted|
+
+**What was not shown (the reviewer's points).**
+1. *"This source is closed" would be too wide.* The reserved words removed 310 of 408 passages unseen. If links are as frequent there, the whole would hold about 280 (roughly 60 to 950) before any paper is checked: **undecided**. This is an extrapolation, not a measurement.
+2. *More papers were lost than I wrote:* 152 of 560, not 124: 121 without an abstract or phrase, 31 with another word form only. Factor 1.37, upper end 321: still closed.
+3. *The sheet is narrow.* It has one "physics" and one "engineering", which is why both judges turned down pipes = circuits, which I had planted as true. If two areas inside one field counted as well: 31 cards, 260 (149 to 457), on the edge. That is not the rule and changes nothing in the verdict.
+4. *Two judges of one model are hardly two.* Same marks on 92 of 98 cards. They passed the controls at exactly the minimum; below a hit rate of about 50% the verdict would break.
+5. *The limit of 450 is still unreviewed,* and the verdict hangs on it.
+6. *A small breach, without effect:* the program filters passages, not whole papers; one paper had one passage removed and another judged (not accepted).
+
+**Lesson.** An author's own sentence "formally identical" is a lead, not a record: of the four that could be read, two did not survive reading.
+
+|#|forecast|odds|outcome|
+|---|---|---|---|
+|1|reserved words take more than half|.65|yes, 76%|
+|2|both judges pass|.80|yes, at the minimum|
+|3|both accept fewer than 15%|.70|yes, 6% and 7%|
+|4|at least half of the checked links hold|.60|yes, exactly half: 2 of 4 by addition 4; with the two unread ones it would be 2 of 6, a no|
+|5|"closed"|.35|yes|
+|6|"worth planning"|.07|no|

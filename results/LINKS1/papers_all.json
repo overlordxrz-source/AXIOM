@@ -1,0 +1,93 @@
+[
+ {
+  "card": "127",
+  "opened": "abstract only",
+  "source": "https://search.isc.ac/inventory/49/2658248.htm (abstract record; the IEEE page came back empty, no open copy of this 1991 paper found)",
+  "same_after_renaming": false,
+  "pairs": [
+   "cost function of feature grouping = energy function of a spin glass",
+   "global minimum of the cost = global minimum of the energy"
+  ],
+  "question": "",
+  "holds": false,
+  "build": "minimise a quadratic form in +1/-1 variables (Ising ground state)",
+  "why": "The abstract only asserts the same structure; it writes no equation and does not say what a spin or a coupling stands for, so three pairs cannot be shown. Fails for lack of evidence, not because it was refuted. The label is inferred from the words 'spin-glass energy'."
+ },
+ {
+  "card": "126",
+  "opened": "full text",
+  "source": "https://zenodo.org/records/17876673/preview/CIC_CONFLICT_DYNAMICS_ZENODO.md",
+  "same_after_renaming": false,
+  "pairs": [
+   "conflict functional F_C = Landau free energy (Theorem 1)"
+  ],
+  "question": "",
+  "holds": false,
+  "build": "Landau free energy near a critical point (asserted, not shown)",
+  "why": "Likeness is asserted. Temperature T gets no social meaning, and the T_c formula does not follow from the Landau expansion given as proof. The early-warning theorem has the wrong sign. The conflict equations are written for the comparison. Thresholds borrowed in section 4 (epidemic, coupled oscillators) are not the claimed phase transition and have no independent conflict-side equation."
+ },
+ {
+  "card": "144",
+  "opened": "full text",
+  "source": "https://arxiv.org/pdf/nlin/0610025 (pp. 1-16 looked at, page 10 not seen in full)",
+  "same_after_renaming": true,
+  "pairs": [
+   "utility u = demand intercept a",
+   "unit transport cost h-bar = demand slope b",
+   "market distance x (Eq. 3**) = quantity Q (Eq. 1*)",
+   "supply constants c, d = supply constants c, d"
+  ],
+  "question": "",
+  "holds": false,
+  "build": "two straight lines crossing (solution of the one-dimensional Laplace equation)",
+  "why": "The lines match only because distance was put for quantity by assumption; the field side was built for the comparison. The paper's own plane solution is u - h-bar ln r, which does not become a line at y = 0. Only a straight line is shared, and no field result answers a supply-and-demand question."
+ },
+ {
+  "card": "201",
+  "opened": "full text",
+  "source": "https://authors.library.caltech.edu/records/kwbjg-3bx34/preview/Inagaki.SM.pdf (official supplement, pages 1-3 only; main article not reached, publisher answered 403)",
+  "same_after_renaming": true,
+  "pairs": [
+   "graph node i = spin i",
+   "side S1 or S2 of the cut = spin value +1 or -1",
+   "edge weight w_ij = minus the coupling, -J_ij",
+   "cut value C = half the total weight minus H/2 (Eq. S3)",
+   "maximum cut = lowest-energy spin configuration"
+  ],
+  "question": "How far above half the total edge weight is the maximum cut of a complete graph on N nodes with random +1/-1 weights?",
+  "holds": true,
+  "build": "minimise a quadratic form in +1/-1 variables (Ising ground state)",
+  "why": "Eq. S3 is an exact identity. The question is answered by the known ground-state energy of the Sherrington-Kirkpatrick spin glass: about 0.38 N^1.5 for large N (my addition, not from the paper). Shown for MAX-CUT only, not for combinatorial optimization in general."
+ },
+ {
+  "card": "142",
+  "opened": "full text",
+  "source": "https://www.rand.org/content/dam/rand/pubs/papers/2021/P6016.pdf (RAND P-6016, the 1977 version; introduction, definitions and pp. 60-71 read, not every page)",
+  "same_after_renaming": true,
+  "pairs": [
+   "voter = input variable",
+   "coalition = 0/1 input vector (corner of the n-cube)",
+   "winning / losing = on / off",
+   "simple game = positive switching function",
+   "weighted majority game = positive threshold function",
+   "swing count eta_i = omega_i - omega~_i = Chow parameter (later form)"
+  ],
+  "question": "Can two different weighted voting rules on the same voters give every voter the same number of winning coalitions?",
+  "holds": true,
+  "build": "counting pivotal inputs of a monotone yes/no function",
+  "why": "Note 7 writes the dictionary to threshold logic. Chow's theorem from switching theory answers the question: no. The paper itself carries it over, adding that equal swing counts force the same rule or its dual, and cites engineers' tables, e.g. 172,958 decisive weighted games with nine essential players."
+ },
+ {
+  "card": "179",
+  "opened": "abstract only",
+  "source": "https://api.openalex.org/works/W7216748447 (abstract; 2005 conference paper by G. Placidi, marked closed, no open copy found)",
+  "same_after_renaming": false,
+  "pairs": [
+   "information content of the image projections = thermodynamic entropy"
+  ],
+  "question": "",
+  "holds": false,
+  "build": "entropy formula (one shared expression)",
+  "why": "The abstract says the function is formally identical to entropy but does not write it. Only one pair is given; in the abstract, nothing plays temperature, energy or equilibrium, and no thermodynamic result is mentioned. As described, it is one shared formula with nothing carried over."
+ }
+]

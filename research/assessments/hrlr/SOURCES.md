@@ -53,3 +53,4 @@ A source should therefore be judged first by how many different builds it links.
 
 ## 5. A seventh family: links that authors state themselves (25 December, 23:10)
 "Formally identical to", "can be mapped onto": there the fields are real and the link is somebody else's. Rule, odds and result: [LINKS1](../../preregistrations/LINKS1.md).
+**Result (23:25):** closed for the part looked at. Six of 98 passages, about 67 papers (14 to 227) against 450; two of the four papers that could be read bear the claim out. Three quarters of the passages were removed unseen by the reserved words, so the whole source is *undecided*, not empty. It gives two real links with an outside author and a solvable question: voting power = threshold logic, and best split of a network = spin system.
