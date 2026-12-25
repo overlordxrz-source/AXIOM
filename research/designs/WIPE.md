@@ -61,3 +61,14 @@ A better *finder of ways of searching* can only be shown where many different on
 *Reopen* when such a field is found. Candidates already refused: small machines (about four kinds), logic formulas (12, [GATES1](../../results/GATES/READING.md)), this language (three winners in 50 settings).
 
 **The one candidate still open: laws of one operation.** Gate K1 passed on published figures, K2 (at least 30 kinds?) was never decided, because nobody has counted ([record](../assessments/2026-12-23_WHEN_EXPERIENCE_CAN_PAY.md)). The count needs one file of the public project teorth/equational_theories (Apache 2.0): `data/full_entries.json`, 5.24 MB, which should name the source of every settled fact (*to be checked; not opened*). **A download needs the owner's yes.** My odds that it holds 30 kinds by our rule: .2; 20 kinds: .3.
+
+## 6. Gate K2: how many ways of refuting do the laws of one operation need? (fixed 25 December 2026, before the count)
+*Mike allowed this one file in the project chat (25 December, 04:09 local).* Source: teorth/equational_theories, `data/full_entries.json`, version c680a76783d26778c910823416cc40a48df7518d, 5,239,151 bytes, SHA-256 e1d6129e25269715dcc2646dd51d31b35ce8931b225277c63bb26984666106af, kept in git-ignored `scratch/laws/`. Read as data only. Seen before this rule: its size, field names, three entries and the folder names of the project.
+
+*Pair (A, B) refuted:* some table obeys law A and breaks law B. Everything that follows through the proved implications counts too (only entries marked proven and valid for infinite tables).
+*Way:* all files of one folder under `Generated/` are one way; every other file is one way; files whose names differ only in digits at the end are merged.
+*Small tables:* `Generated/All4x4Tables`, `Generated/TrivialBruteforce`, `SmallMagmas`. *Remainder:* refuted pairs that small tables do not refute.
+*Counted:* **U**, ways that refute at least one pair of the remainder; **N**, ways that refute a pair of the remainder that no other way refutes.
+**Stop: N below 20, the field is dropped for the wipe test.** N of 20 or more is *no pass*: the project kept only the proofs it needed, so another way might also do the job. Then comes a test by the rule "neither solves the other's problems at ten times the price", and gate K3.
+*Controls:* the implications must not contradict any refutation; the refuted and implied pairs together must come close to the published 22,028,942 pairs.
+**Forecasts:** U at least 20 (.75); N at least 20 (.25).
