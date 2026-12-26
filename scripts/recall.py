@@ -422,7 +422,8 @@ def main(a):
         print(__doc__)
     elif a[0] in ("brief", "guard") and len(a) == 1:
         try:
-            d = {} if sys.stdin.isatty() else json.loads(sys.stdin.read() or "{}")
+            import select      # a pipe that stays open and silent must not hold the brief up (it did, 26 December)
+            d = json.loads(sys.stdin.read() or "{}") if not sys.stdin.isatty() and select.select([sys.stdin], [], [], 2)[0] else {}
             if a[0] == "brief":
                 print(brief(d.get("transcript_path"), d.get("source", "")))
             else:
