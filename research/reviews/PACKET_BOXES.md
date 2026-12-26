@@ -1,4 +1,4 @@
-# Packet for the reviewer: BOXES and STUDY1 (exploratory, 26 December 2026; rewritten 23:36, the first version is in git)
+# Packet for the reviewer: BOXES and STUDY1 (exploratory, 26 December 2026; rewritten 23:33, the first version is in git)
 **Claims.**
 1. A plain language model (Claude Haiku) opens unknown machines with 24 tests far more often when one of four notes on its shelf, from another invented trade, describes a machine of the same build: 8 of 10 against 1 of 10; same machines, only that note exchanged.
 2. Where the two needed halves stand in two different notes, it opens 0 of 8. Told in one sentence that machines mix two trades: **7 of 8**. The same sentence without any notes: 0 of 8. So both the pieces and the form are needed, and neither alone does anything here. (An earlier reading, "combining is beyond the model", is withdrawn.)
