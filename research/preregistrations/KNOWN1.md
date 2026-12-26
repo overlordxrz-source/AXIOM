@@ -91,4 +91,4 @@ Checked 80 builds: **58 hold** (56 without the arguable ones), 20 fail, 2 were t
 
 ## Stage 2, the count stops (26 December, 03:27)
 After batches 6 and 7: checked 107 builds, **80 hold, 75 of them without the arguable cards.** By the frozen rule the count stops here with "enough"; by the addition above it is only said if the audit agrees. All controls right in all seven batches (14 false refused, 14 true held). All 25 failures: no opened page states the link. Two more cards of batch 7 hold but come after the stop in the drawn order; the audit draws from all 82. *To reach 75 it would have to uphold 22 of 24 or more; I expect fewer (generous yeses, see batch 1), so that batches 8 to 11 will be needed.*
-
+**One harder control added before the audit starts (03:28):** a page about something else is easily refused. So four more claims come with a page that treats only *one side* of the link (cards 055, 012, 107, 093, whose checkers found no source). At least three of these must be refused, too, or the auditor does not count.
