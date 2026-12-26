@@ -1,0 +1,13 @@
+3 'ANSWER: 1,435' | fair: r | program: w 1435.0
+3 'ANSWER: 143.5 kPa' | fair: r | program: w 143.5
+4 'ANSWER: \\frac{27}{6\\pi}' | fair: r | program: n None
+7 'ANSWER: 320 × 1.04^18' | fair: r | program: n None
+10 'ANSWER: 5.95 ns' | fair: r | program: w 5.95
+11 'ANSWER: 17.89 kbit/s' | fair: r | program: w 17.89
+13 'ANSWER: 0.3^2.5' | fair: r | program: n None
+14 'ANSWER: 1.57 tonnes' | fair: r | program: w 1.57
+15 'ANSWER: 0.0386 m' | fair: r | program: w 0.0386
+20 'ANSWER: t ≈ 11.4 or t ≈ -18.4 (rejected)' | fair: r | program: n None
+24 'ANSWER: \\sqrt{438.4}' | fair: r | program: n None
+3 'ANSWER: 2.81\n\nWait, that is wrong. The answer is 1.435.' | fair: r | program: w 2.81
+159 endings; fair human first, program second: {'nn': 11, 'rn': 5, 'rr': 131, 'rw': 7, 'ww': 5}
