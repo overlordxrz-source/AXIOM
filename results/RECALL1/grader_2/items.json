@@ -1,0 +1,1482 @@
+[
+ {
+  "item": 9,
+  "shown": "Sluice or orifice plate in a pipe",
+  "target": "Narrowed heart valve",
+  "said": [
+   "Fluid dynamics: Torricelli efflux, flow through an orifice or nozzle, proportional to root of pressure drop",
+   "Electronics: current through a nonlinear conductor with square-law or root-law response",
+   "Acoustics: flow through a Helmholtz resonator neck with pressure drop"
+  ]
+ },
+ {
+  "item": 17,
+  "shown": "Double helix or protein helix melting",
+  "target": "Magnetic chain with neighbour coupling",
+  "said": [
+   "Statistical physics: 1D Ising chain with nearest-neighbour coupling",
+   "Polymer physics: Zimm-Bragg model of helix-coil transition",
+   "Biophysics: Poland-Scheraga model of DNA duplex melting with loop penalties"
+  ]
+ },
+ {
+  "item": 28,
+  "shown": "Fresh water pressed from sea water through a membrane",
+  "target": "Fluid leaving blood capillaries",
+  "said": [
+   "Physiology: Starling filtration, flow proportional to hydrostatic minus oncotic pressure difference",
+   "Electric motors: current proportional to supply voltage minus back EMF",
+   "Electrochemistry: cell current proportional to applied voltage minus open-circuit potential"
+  ]
+ },
+ {
+  "item": 33,
+  "shown": "Magnetic field around current-carrying wires",
+  "target": "Air flow induced by the trailing vortices of a wing",
+  "said": [
+   "Electromagnetism: Biot-Savart field of a current element summed over any wire shape",
+   "Electrostatics: potential of a charged rod or ring by summing contributions",
+   "Gravitation: Newtonian field of an extended mass distribution, summed piecewise"
+  ]
+ },
+ {
+  "item": 36,
+  "shown": "Oxygen passing into blood in fish gills",
+  "target": "Heat passing between two opposite streams in an exchanger",
+  "said": [
+   "Heat exchangers: countercurrent flow transfer proportional to local temperature difference",
+   "Chemical engineering: countercurrent liquid-liquid extraction with local concentration gradient",
+   "Electrical engineering: counter-flow transfer along opposed channels"
+  ]
+ },
+ {
+  "item": 37,
+  "shown": "Swimming predators meeting prey",
+  "target": "Molecules colliding in a gas",
+  "said": [
+   "Kinetic gas theory: collision rate equals density times cross-section times mean relative speed",
+   "Smoluchowski coagulation: particle capture rate from kernel and number density",
+   "Mean free path of molecules from cross-section and number density"
+  ]
+ },
+ {
+  "item": 40,
+  "shown": "Lung picture from electrodes around the chest",
+  "target": "Ground survey with electrodes along the surface",
+  "said": [
+   "Geophysics: electrical resistivity tomography of subsurface conductivity",
+   "Industrial process tomography: electrical impedance imaging of a vessel",
+   "Mathematics: Calderón inverse conductivity problem from boundary voltages"
+  ]
+ },
+ {
+  "item": 49,
+  "shown": "Domain wall in a magnet or ordered alloy",
+  "target": "Hybrid zone between two races with weak hybrids",
+  "said": [
+   "Ginzburg-Landau / Allen-Cahn diffuse interface in phase-separating alloys (width sqrt of stiffness over barrier)",
+   "Sine-Gordon kink soliton in field theory (fixed-width travelling step between two vacua)",
+   "Bistable reaction-diffusion (Fisher-KPP type) travelling front between two stable states"
+  ]
+ },
+ {
+  "item": 72,
+  "shown": "Drug molecules occupying receptors on a cell",
+  "target": "Gas molecules adsorbing on a solid surface",
+  "said": [
+   "Langmuir isotherm for gas adsorption on a catalyst (same site-filling form)",
+   "Michaelis-Menten enzyme kinetics (saturating binding of substrate to enzyme)",
+   "Hill-Langmuir receptor occupancy equation in pharmacology (with Hill coefficient 1)"
+  ]
+ },
+ {
+  "item": 76,
+  "shown": "Combined output of several learned predictors",
+  "target": "Guess of a crowd compared with its members",
+  "said": [
+   "Parallel-axis theorem in mechanics: second moment equals centroid part plus mass times offset squared",
+   "Ambiguity decomposition of ensemble error (Krogh and Vedelsby): ensemble error equals mean error minus diversity",
+   "Portfolio theory: variance of the average versus average variance minus covariance"
+  ]
+ },
+ {
+  "item": 83,
+  "shown": "Assigning variables to processor registers",
+  "target": "Heat leaving a hot plate in air stream",
+  "said": [
+   "Graph theory: interval-graph colouring, variables are intervals that conflict when overlapping",
+   "Scheduling: meeting-room assignment with overlapping time intervals",
+   "Radio: frequency or channel assignment where nearby transmitters must differ"
+  ]
+ },
+ {
+  "item": 84,
+  "shown": "Cars parking at random along a kerb",
+  "target": "Molecules sticking for good on a chain or surface",
+  "said": [
+   "Chemistry: random sequential adsorption of molecules onto surfaces",
+   "Physics: jamming of hard particles with random irreversible placement (Renyi parking)",
+   "Biology: random irreversible binding of proteins to membrane sites"
+  ]
+ },
+ {
+  "item": 86,
+  "shown": "Distance measured with several radio or light wavelengths",
+  "target": "Position coded by grid cells of several spacings",
+  "said": [
+   "Chinese remainder theorem in number theory: residues modulo coprime moduli fix one integer",
+   "Multi-wavelength interferometry: excess fractions across wavelengths resolve integer fringe count",
+   "Vernier scales: coincidence positions of two periodic scales fix a reading"
+  ]
+ },
+ {
+  "item": 95,
+  "shown": "Pooling blood samples to find few infected people",
+  "target": "Finding few faulty parts by testing groups in series",
+  "said": [
+   "Group testing in statistics: pooled test shows whether a group has at least one positive",
+   "Boolean OR-model group testing in sequential screening of defective items",
+   "Dorfman two-stage pooling in epidemiology: retesting positive pools to find infected individuals"
+  ]
+ },
+ {
+  "item": 97,
+  "shown": "Magnet treated with neighbour-exact mean fields",
+  "target": "Decoding a sparse check code by passing messages",
+  "said": [
+   "Belief propagation (sum-product) decoding of LDPC error-correcting codes (messages exchanged until consistent)",
+   "Bethe-Peierls approximation in statistical physics (exact on tree-like neighbourhoods)",
+   "Distributed average consensus in networks (local values exchanged along links until they agree)"
+  ]
+ },
+ {
+  "item": 106,
+  "shown": "Dissolved sugar pulling water into a plant cell",
+  "target": "Gas pressing on the walls of a vessel",
+  "said": [
+   "Plant biology: water pulled into cells by solutes (osmotic pressure)",
+   "Polymer physics: solvent drawn into a gel by fixed charges (Donnan swelling)",
+   "Physical chemistry: pressure from dissolved particles, van 't Hoff relation"
+  ]
+ },
+ {
+  "item": 117,
+  "shown": "Route of a drill over all holes of a circuit board",
+  "target": "Ordering markers along a chromosome",
+  "said": [
+   "Combinatorics: travelling salesman problem, shortest closed tour visiting every city once",
+   "Manufacturing: CNC or laser toolpath ordering that minimises head travel",
+   "Genomics: fragment ordering in assembly, shortest Hamiltonian path cost"
+  ]
+ },
+ {
+  "item": 120,
+  "shown": "Radar operator deciding whether an echo is present",
+  "target": "Physician reading a scan for disease",
+  "said": [
+   "Medicine: ROC curve, sensitivity versus specificity of a diagnostic threshold",
+   "Industrial quality control: alarm threshold trading false alarms against missed defects",
+   "Statistics: Neyman-Pearson test, power versus size as threshold varies"
+  ]
+ },
+ {
+  "item": 121,
+  "shown": "Water vapour leaving a leaf in wind",
+  "target": "Heat leaving a hot plate in air stream",
+  "said": [
+   "Heat transfer: Nusselt number of a warm body cooled by wind",
+   "Electrochemistry: mass-transfer-limited current, Sherwood correlation for electrodes",
+   "Fluid mechanics: Reynolds analogy linking momentum and heat or vapour transfer"
+  ]
+ },
+ {
+  "item": 129,
+  "shown": "rate of an enzyme at a given amount of substrate",
+  "target": "prey eaten by a predator at a given density of prey",
+  "said": [
+   "Surface chemistry: Langmuir adsorption, coverage rises then saturates as sites fill",
+   "Microbiology: Monod growth, growth rate rises with nutrient then levels off",
+   "Pharmacology: receptor occupancy by a ligand, saturating binding as receptors fill"
+  ]
+ },
+ {
+  "item": 130,
+  "shown": "Amplifier's gain and phase shift",
+  "target": "Glass absorbing and slowing light",
+  "said": [
+   "Optics and signal processing: Kramers-Kronig, causal gain and phase via Hilbert transform",
+   "Particle physics: dispersion relations linking absorption and real part of amplitude",
+   "Control theory: causal filters where gain fixes phase through Bode relations"
+  ]
+ },
+ {
+  "item": 131,
+  "shown": "Pendulum swinging",
+  "target": "Thin strip bent into a loop by end forces",
+  "said": [
+   "Nonlinear dynamics: pendulum equation as the phase dynamics of a Josephson junction",
+   "Field theory: sine-Gordon equation, the pendulum equation in a field",
+   "Electronics: nonlinear LC oscillator with an amplitude-dependent period"
+  ]
+ },
+ {
+  "item": 132,
+  "shown": "Magnetic moments aligned by a field",
+  "target": "DNA-like flexible chain pulled at its ends",
+  "said": [
+   "Langevin paramagnetism in magnetic materials (Brillouin-type alignment against thermal agitation)",
+   "Debye orientation polarization of polar molecules in an electric field",
+   "Freely jointed polymer chain under pulling force (Langevin elasticity, alignment against entropy)"
+  ]
+ },
+ {
+  "item": 133,
+  "shown": "rate of an enzyme at a given amount of substrate",
+  "target": "prey eaten by a predator at a given density of prey",
+  "said": [
+   "Biochemistry: Michaelis-Menten, rate equals Vmax times substrate over Km plus substrate",
+   "Pharmacology: Langmuir adsorption or receptor occupancy isotherm",
+   "Ecology: Holling type II functional response, predator intake saturates with prey density"
+  ]
+ },
+ {
+  "item": 134,
+  "shown": "People choosing under pressure to conform",
+  "target": "Magnet with every spin feeling the average",
+  "said": [
+   "Curie-Weiss magnet in mean field: magnetisation equals tanh of field plus coupling times magnetisation",
+   "Mean-field self-consistency in Hopfield neural networks: activity equals tanh of input",
+   "Herding models of traders: mean opinion set by tanh of own bias plus social influence"
+  ]
+ },
+ {
+  "item": 135,
+  "shown": "Static star-forming gas ball at uniform temperature",
+  "target": "Reacting solid heating itself up",
+  "said": [
+   "Electrostatics: Poisson-Boltzmann equation for ions in a charged-surface double layer",
+   "Astrophysics: Lane-Emden polytrope equation for self-gravitating gas spheres",
+   "Plasma physics: Boltzmann density in a potential well, Debye screening"
+  ]
+ },
+ {
+  "item": 136,
+  "shown": "Electric charge held by a conductor",
+  "target": "Bacterium catching food molecules with scattered receptors",
+  "said": [
+   "Electrostatics: capacitance, charge equals capacitance times potential for a conductor",
+   "Thermal physics: lumped-capacitance heat stored in a body at one temperature",
+   "Hydraulics: fluid stored in a tank per unit head (hydraulic capacitance)"
+  ]
+ },
+ {
+  "item": 137,
+  "shown": "Order of a stream in a river network (Horton-Strahler)",
+  "target": "Registers needed to compute an expression (Ershov number)",
+  "said": [
+   "Compiler theory: Ershov/Sethi-Ullman numbering of expression trees (register need)",
+   "Tree theory: pathwidth of a binary tree, same max-with-tie-increment rule",
+   "none"
+  ]
+ },
+ {
+  "item": 138,
+  "shown": "Water vapour leaving a leaf in wind",
+  "target": "Heat leaving a hot plate in air stream",
+  "said": [
+   "Boundary-layer mass transfer: Sherwood number as a function of Reynolds and Schmidt numbers",
+   "Heat transfer from a cylinder or sphere in flow (Nusselt correlation)",
+   "Mass transfer to an electrode in a stirred electrochemical cell"
+  ]
+ },
+ {
+  "item": 139,
+  "shown": "Order of tests to find the cause of a complaint",
+  "target": "Order of checks to find the faulty part of a machine",
+  "said": [
+   "Operations research: Smith's rule, order jobs by weight over processing time",
+   "Medicine: ordering diagnostic tests by yield over cost",
+   "Reliability engineering: troubleshooting checks ranked by probability over cost of inspection"
+  ]
+ },
+ {
+  "item": 140,
+  "shown": "Semi-stiff polymer chain in solution",
+  "target": "Crawling cell that keeps its direction for a while",
+  "said": [
+   "Physics: Ising chain, spin correlations decay exponentially with distance, set by correlation length",
+   "Statistical physics: Ornstein-Zernike decay of correlations in simple liquids",
+   "Probability: persistent random walk, direction correlation decays geometrically along the path"
+  ]
+ },
+ {
+  "item": 141,
+  "shown": "Failures that bring down a plant (fault tree)",
+  "target": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "said": [
+   "Reliability: fault tree, minimal cut sets as the minimal failing combinations",
+   "Graph theory: max-flow min-cut, smallest set of edges blocking all paths",
+   "Graph theory: articulation point or bridge, single vertex or edge whose removal disconnects"
+  ]
+ },
+ {
+  "item": 142,
+  "shown": "Loaded ships floating in water",
+  "target": "Mountains with deep light roots",
+  "said": [
+   "Physics: Archimedes buoyancy, lift equals weight of displaced fluid",
+   "Aviation: hot-air balloon lift equals weight of displaced cold air",
+   "Instrumentation: hydrometer float depth set by displaced liquid weight"
+  ]
+ },
+ {
+  "item": 143,
+  "shown": "Assigning variables to processor registers",
+  "target": "Assigning radio frequencies to transmitters",
+  "said": [
+   "Graph theory: interval-graph colouring, variables are intervals that conflict when overlapping",
+   "Scheduling: meeting-room assignment with overlapping time intervals",
+   "Radio: frequency or channel assignment where nearby transmitters must differ"
+  ]
+ },
+ {
+  "item": 144,
+  "shown": "Number of hidden faults in a program from two inspectors",
+  "target": "Number of fish in a lake from two catches",
+  "said": [
+   "Ecology: Lincoln-Petersen mark-recapture estimate of total animal population",
+   "Epidemiology: capture-recapture estimate of unreported cases from two sources",
+   "Software engineering: capture-recapture estimate of hidden defects from two reviewers"
+  ]
+ },
+ {
+  "item": 145,
+  "shown": "Recalling members of a category from memory",
+  "target": "Animal foraging in patches",
+  "said": [
+   "Animal foraging: leaving a patch once its yield falls (marginal value theorem)",
+   "Epidemiology: depletion of susceptibles slowing an outbreak's new-case rate",
+   "Information foraging: switching topics when returns on the current one shrink"
+  ]
+ },
+ {
+  "item": 146,
+  "shown": "Order of tests to find the cause of a complaint",
+  "target": "Order of checks to find the faulty part of a machine",
+  "said": [
+   "Decision theory: optimal search order by probability over cost (Weitzman index)",
+   "Medicine: diagnostic test ordering by cost and likelihood of finding the cause",
+   "Optimal stopping: Pandora's box, open boxes by reservation value"
+  ]
+ },
+ {
+  "item": 147,
+  "shown": "Unused capacity of a message source with unequal signs",
+  "target": "Income inequality measured by Theil",
+  "said": [
+   "Statistical mechanics: entropy deficit of a two-state spin system in a field",
+   "Information theory: redundancy of a biased source versus a uniform one",
+   "Biased coin: entropy shortfall from maximum"
+  ]
+ },
+ {
+  "item": 148,
+  "shown": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "target": "Two liquids that do not mix, such as oil and water",
+  "said": [
+   "Fluid mechanics: immiscible drops, interfacial tensions decide which liquid engulfs the other (Antonow's rule)",
+   "Metallurgy: grain boundary and surface energies decide segregation and wetting",
+   "Statistical physics: domain wall energy decides phase separation pattern"
+  ]
+ },
+ {
+  "item": 149,
+  "shown": "Solid breaking under steady load after a delay",
+  "target": "Bond between two cells pulled apart",
+  "said": [
+   "Materials science: delayed fracture under constant load (Zhurkov's law)",
+   "Creep: time to rupture from stress-activated rate (Monkman-Grant)",
+   "Chemical kinetics: stress-activated rate processes (Eyring activation volume)"
+  ]
+ },
+ {
+  "item": 150,
+  "shown": "Time for a task falling with practice (power law of practice)",
+  "target": "Cost of aircraft falling with number built (Wright)",
+  "said": [
+   "Manufacturing: Wright's law, unit cost falls by fixed fraction per doubling",
+   "Organisational learning: experience curves, time per unit falls as a power of output",
+   "Psychology: power law of forgetting, retention falls as a power of time"
+  ]
+ },
+ {
+  "item": 151,
+  "shown": "Production needing inputs in fixed proportions",
+  "target": "Crop limited by the scarcest nutrient",
+  "said": [
+   "Leontief production function in economics: output set by the scarcest fixed-proportion input",
+   "Liebig's law of the minimum in agronomy: yield limited by the scarcest nutrient",
+   "Leontief consumer preferences: complementary goods consumed in fixed proportions"
+  ]
+ },
+ {
+  "item": 152,
+  "shown": "Eastward-only waves along the equator",
+  "target": "One-way currents along the edge of a topological insulator",
+  "said": [
+   "Oceanography and atmosphere: equatorial Kelvin waves, propagating only eastward along the equator",
+   "Solid-state physics: chiral edge states of the quantum Hall effect, one direction only",
+   "Coastal physics: edge waves trapped along a beach, one-sided propagation"
+  ]
+ },
+ {
+  "item": 153,
+  "shown": "Ions crossing a cell membrane channel",
+  "target": "Electrons and holes crossing a semiconductor region",
+  "said": [
+   "Semiconductors: drift-diffusion carrier flow between two contacts (Scharfetter-Gummel)",
+   "Hydrogeology: steady solute transport by advection and dispersion between fixed heads",
+   "Chemical engineering: convection-diffusion flux with Péclet number between two boundaries"
+  ]
+ },
+ {
+  "item": 154,
+  "shown": "Light passing from air into glass",
+  "target": "Goods sent partly by land and partly by sea",
+  "said": [
+   "Optics: Fermat's least-time principle, path minimises travel time across a boundary",
+   "Puzzles: lifeguard problem, run along the shore then swim, minimise total time",
+   "Mechanics: brachistochrone, least-time curve under gravity"
+  ]
+ },
+ {
+  "item": 155,
+  "shown": "Share of seeds that germinate this year in an uncertain climate",
+  "target": "Share of wealth put into a risky investment each round",
+  "said": [
+   "Kelly criterion in investing: maximise expected logarithm of wealth growth",
+   "Geometric-mean fitness in population genetics: bet-hedging under environmental variance",
+   "Log utility in portfolio choice: growth rate of repeated multiplicative gambles"
+  ]
+ },
+ {
+  "item": 156,
+  "shown": "Number of hidden faults in a program from two inspectors",
+  "target": "Number of fish in a lake from two catches",
+  "said": [
+   "Ecology: mark-recapture estimating a hidden population from two captures (Lincoln-Petersen)",
+   "Software testing: capture-recapture estimating remaining bugs from two reviewers",
+   "Ecology: species richness estimation from singletons and doubletons (Chao1)"
+  ]
+ },
+ {
+  "item": 157,
+  "shown": "Disordered magnet freezing",
+  "target": "Random protein chain stuck in one of many folds",
+  "said": [
+   "Statistical physics: Random energy model with independent random state energies",
+   "Neural networks: Hopfield memory as a spin glass with frozen patterns",
+   "Optimisation: glassy energy landscapes of random satisfiability problems"
+  ]
+ },
+ {
+  "item": 158,
+  "shown": "Placing programs of given size on servers",
+  "target": "Cutting ordered lengths from standard steel bars",
+  "said": [
+   "Operations research: bin packing of items into fixed-capacity bins",
+   "Computer memory: allocation and fragmentation of blocks",
+   "Manufacturing: cutting-stock problem for fixed-length stock"
+  ]
+ },
+ {
+  "item": 159,
+  "shown": "Lung picture from electrodes around the chest",
+  "target": "Ground survey with electrodes along the surface",
+  "said": [
+   "Geophysics: electrical resistivity tomography from surface electrodes",
+   "Industrial process tomography: electrical capacitance tomography of flows inside pipes",
+   "Mathematics: Calderon inverse conductivity problem, interior conductivity from boundary voltages"
+  ]
+ },
+ {
+  "item": 160,
+  "shown": "Chance that two random animals are the same species",
+  "target": "Market concentration index",
+  "said": [
+   "Inverse Simpson index in ecology (effective number of species from sum of squared shares)",
+   "Inverse participation ratio in quantum physics (effective number of occupied states)",
+   "Herfindahl-Hirschman index in economics (effective number of firms from squared market shares)"
+  ]
+ },
+ {
+  "item": 161,
+  "shown": "shares of buyers who choose goods of different worth",
+  "target": "shares of molecules in states of different energy",
+  "said": [
+   "Statistical mechanics: Boltzmann distribution over energy levels",
+   "Machine learning: softmax choice probabilities over action values",
+   "Econometrics: McFadden multinomial logit model of consumer choice"
+  ]
+ },
+ {
+  "item": 162,
+  "shown": "Loaded ships floating in water",
+  "target": "Income inequality measured by Theil",
+  "said": [
+   "Physics: Archimedes buoyancy, lift equals weight of displaced fluid",
+   "Aviation: hot-air balloon lift equals weight of displaced cold air",
+   "Instrumentation: hydrometer float depth set by displaced liquid weight"
+  ]
+ },
+ {
+  "item": 163,
+  "shown": "Ground creeping beside a locked earthquake fault",
+  "target": "Dislocation in a metal crystal",
+  "said": [
+   "Screw dislocation in an elastic half-space (Savage-Burford): surface creep from deep slip",
+   "Mode III crack tearing: displacement near a crack tip below a locked zone",
+   "Stokes second problem: boundary-layer velocity from an oscillating plate"
+  ]
+ },
+ {
+  "item": 164,
+  "shown": "Rubber sliding with bonds forming and breaking",
+  "target": "Muscle pulling by short-lived molecular bridges",
+  "said": [
+   "Geophysics: rate-and-state friction, contact junctions age and slip (Dieterich-Ruina)",
+   "Cell adhesion: springs attaching and detaching at on/off rates under shear",
+   "Tribology: Schallamach-type rubber friction from bond formation and rupture"
+  ]
+ },
+ {
+  "item": 165,
+  "shown": "Magnet treated with neighbour-exact mean fields",
+  "target": "Decoding a sparse check code by passing messages",
+  "said": [
+   "Statistical physics: higher-order spin glass interactions (k-body terms)",
+   "Neural networks: higher-order Hopfield couplings among several units",
+   "Quantum annealing: multi-qubit interaction terms beyond pairwise couplings"
+  ]
+ },
+ {
+  "item": 166,
+  "shown": "Boiler or pipe wall under pressure",
+  "target": "Bulging artery wall",
+  "said": [
+   "Cardiology: Laplace law, wall tension and wall thickness of a blood vessel",
+   "Fluid physics: Young-Laplace pressure, bubble or drop radius and surface tension",
+   "Mechanical engineering: hoop stress in a thin-walled pipe or tank, t = Pr/σ"
+  ]
+ },
+ {
+  "item": 167,
+  "shown": "Magnetic field around current-carrying wires",
+  "target": "Double-stranded DNA opening with heat",
+  "said": [
+   "Electrostatics: field of a charged line segment, summed inverse-square contributions",
+   "Gravitation: Newtonian field of a thin ring or finite rod",
+   "Fluid dynamics: Biot-Savart law for vortex filaments"
+  ]
+ },
+ {
+  "item": 168,
+  "shown": "Waves trapped along the equator",
+  "target": "Quantum particle in a spring-like well",
+  "said": [
+   "Equatorial Rossby waves: Hermite-function modes trapped by latitude-dependent Coriolis in oceans and atmosphere",
+   "Quantum harmonic oscillator: evenly spaced energy levels in a parabolic well",
+   "Landau levels: evenly spaced quantised orbits of electrons in a magnetic field"
+  ]
+ },
+ {
+  "item": 169,
+  "shown": "Ions crossing a cell membrane channel",
+  "target": "Electrons and holes crossing a semiconductor region",
+  "said": [
+   "Neuroscience: ion flux through channels from concentration and voltage (GHK equation)",
+   "Semiconductors: carrier transport under concentration and field (Poisson-Nernst-Planck)",
+   "Electrochemistry: membrane potential from ion permeabilities (Goldman equation)"
+  ]
+ },
+ {
+  "item": 170,
+  "shown": "Rubber block under load",
+  "target": "Slow creep of hot rock in the Earth's mantle",
+  "said": [
+   "Stokes creeping flow: incompressible viscous fluid with pressure balancing a body force",
+   "Mantle creep in geophysics: incompressible low-Reynolds flow driven by buoyancy",
+   "Incompressible linear elasticity (nearly incompressible solids): displacement, pressure and load balance"
+  ]
+ },
+ {
+  "item": 171,
+  "shown": "Consumer choosing with limited attention",
+  "target": "Ordering markers along a chromosome",
+  "said": [
+   "Rate-distortion theory in lossy compression: minimise distortion plus multiplier times coding rate",
+   "Information bottleneck in machine learning: keep relevant information under a mutual-information budget",
+   "Rational inattention in economics (Sims): attention as a costly information channel"
+  ]
+ },
+ {
+  "item": 172,
+  "shown": "Telephone line with noise",
+  "target": "Light-sensing cell of a fly",
+  "said": [
+   "MIMO wireless capacity: log-determinant of signal to noise over parallel channels",
+   "Bode sensitivity integral: integral of log sensitivity over frequency in control",
+   "Gaussian mutual information in noisy estimation: log(1 + SNR) per dimension"
+  ]
+ },
+ {
+  "item": 173,
+  "shown": "Pooling blood samples to find few infected people",
+  "target": "Finding few faulty parts by testing groups in series",
+  "said": [
+   "Group testing: pooling samples to locate a few defective items (Dorfman)",
+   "Quality control: pooled acceptance sampling to find rare defective lots",
+   "Coding theory: pooled parity checks identifying a few faulty bits"
+  ]
+ },
+ {
+  "item": 174,
+  "shown": "Stone arch",
+  "target": "Hanging chain",
+  "said": [
+   "Masonry structures: thrust line analysis of a stone arch (Heyman)",
+   "Structural engineering: funicular polygon for a loaded arch",
+   "Cable mechanics: catenary shape under its own weight"
+  ]
+ },
+ {
+  "item": 175,
+  "shown": "Placement of parts on a chip to save wire",
+  "target": "Placement of brain areas to save nerve wiring",
+  "said": [
+   "Operations research: Weber facility location, minimise weighted sum of distances",
+   "Graph drawing: spring embedder, layout minimising weighted edge length",
+   "Numerical analysis: quadratic placement, minimising weighted squared connection lengths"
+  ]
+ },
+ {
+  "item": 176,
+  "shown": "Electronic amplifier with feedback",
+  "target": "Warming strengthened by water vapour and melting ice",
+  "said": [
+   "Control engineering: negative feedback, closed-loop gain A/(1+Aβ)",
+   "Macroeconomics: Keynesian multiplier with loop gain, 1/(1−c)",
+   "Biochemistry: end-product feedback inhibition reducing pathway flux with loop gain"
+  ]
+ },
+ {
+  "item": 177,
+  "shown": "Laser starting to shine",
+  "target": "Microphone howling in front of its loudspeaker",
+  "said": [
+   "Electronics: Barkhausen criterion, oscillation starts when loop gain is one with zero phase",
+   "Control theory: marginal stability on the Nyquist plot, loop gain one with phase -180 degrees",
+   "Acoustics: acoustic feedback howl when loop gain reaches unity at matching phase"
+  ]
+ },
+ {
+  "item": 178,
+  "shown": "Fixed number of bosons over energy levels",
+  "target": "Fixed number of jobs circulating among servers",
+  "said": [
+   "Bose-Einstein distribution: occupation of energy levels with fugacity",
+   "Canonical Boltzmann distribution over discrete energy levels",
+   "Stars-and-bars counting of identical balls in boxes; photon gas occupation"
+  ]
+ },
+ {
+  "item": 179,
+  "shown": "Place and momentum of a quantum particle (Heisenberg)",
+  "target": "Length and bandwidth of a radio or sound pulse",
+  "said": [
+   "Signal processing: time-bandwidth product of a pulse, Gabor limit",
+   "Harmonic analysis: Fourier-pair spread bounds, Hardy's uncertainty principle",
+   "Information theory: Gaussian signals minimise the spread product"
+  ]
+ },
+ {
+  "item": 180,
+  "shown": "Risk of a fund with many equally correlated shares",
+  "target": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "said": [
+   "Statistics: random-effects ANOVA, between-group variance floor from shared correlation",
+   "Survey sampling: cluster design effect from intra-cluster correlation",
+   "Psychometrics: intraclass correlation, reliability of averaged test scores"
+  ]
+ },
+ {
+  "item": 181,
+  "shown": "Placement of parts on a chip to save wire",
+  "target": "Fluid finding a way through a porous rock with random open passages",
+  "said": [
+   "Quadratic placement with fixed anchors: spring network pulled to pads",
+   "Tutte barycentric embedding of a graph with fixed outer vertices",
+   "Weber/Fermat point: facility location minimising total weighted distance to fixed sites"
+  ]
+ },
+ {
+  "item": 182,
+  "shown": "Light passing through a coloured solution",
+  "target": "Sunlight passing down through a plant canopy",
+  "said": [
+   "Radioactive decay through a shield: exponential attenuation with thickness",
+   "Optical depth in atmospheric radiative transfer: transmitted intensity falls exponentially",
+   "Poisson survival: probability of no event along a path length"
+  ]
+ },
+ {
+  "item": 183,
+  "shown": "Acid and base in water",
+  "target": "Doped semiconductor",
+  "said": [
+   "Water autoionisation in chemistry: H+ times OH- constant, charges balance",
+   "Semiconductor mass-action law: electron times hole density constant, charge neutrality",
+   "Solubility product of a salt with its dissolved ions"
+  ]
+ },
+ {
+  "item": 184,
+  "shown": "Correcting the starting state of a weather forecast",
+  "target": "Picture compression by prediction from neighbouring points",
+  "said": [
+   "Machine learning: backpropagation, gradient of a loss through all layers in one backward pass",
+   "Optimal control: Pontryagin adjoint equations, costate integrated backward from final time",
+   "Reverse-mode automatic differentiation: one reverse sweep gives gradients for all inputs"
+  ]
+ },
+ {
+  "item": 185,
+  "shown": "Consumer choosing with limited attention",
+  "target": "Compressing a signal with limited capacity and least distortion",
+  "said": [
+   "Information theory: rate-distortion, optimal choice under a limited information rate",
+   "Economics: rational inattention, information cost measured in mutual information",
+   "Statistics: Bayesian decision with a bounded-capacity observation channel"
+  ]
+ },
+ {
+  "item": 186,
+  "shown": "Fixed number of bosons over energy levels",
+  "target": "Fixed number of jobs circulating among servers",
+  "said": [
+   "Statistics: multinomial distribution, fixed number of trials across categories",
+   "Population genetics: Ewens sampling formula over partitions with fixed total",
+   "Combinatorics: Gibbs measure over integer partitions with fixed size"
+  ]
+ },
+ {
+  "item": 187,
+  "shown": "Cars parking at random along a kerb",
+  "target": "Molecules sticking for good on a chain or surface",
+  "said": [
+   "Surface chemistry: random sequential adsorption, molecules jam a surface with gaps too small",
+   "Probability: Rényi parking problem, random sequential packing of rods",
+   "Physics: jamming of hard rods placed at random on a line"
+  ]
+ },
+ {
+  "item": 188,
+  "shown": "Stone arch",
+  "target": "Hanging chain",
+  "said": [
+   "Civil engineering: catenary cable shape under load per unit length",
+   "Structural design: funicular polygon of a suspension cable with reversed load",
+   "Mechanics: hanging chain equilibrium with inverted sign of force"
+  ]
+ },
+ {
+  "item": 189,
+  "shown": "Rubber block under load",
+  "target": "Molecules sticking for good on a chain or surface",
+  "said": [
+   "Stokes creeping flow: incompressible viscous fluid with pressure balancing a body force",
+   "Mantle creep in geophysics: incompressible low-Reynolds flow driven by buoyancy",
+   "Incompressible linear elasticity (nearly incompressible solids): displacement, pressure and load balance"
+  ]
+ },
+ {
+  "item": 190,
+  "shown": "Liquid layer coming off a wall",
+  "target": "Double-stranded DNA opening with heat",
+  "said": [
+   "DNA biophysics: strand separation bubbles opening and closing (Poland-Scheraga)",
+   "Polymer adsorption: chain loops detaching from a surface (desorption)",
+   "Wetting: thin film unbinding from a wall at a critical point"
+  ]
+ },
+ {
+  "item": 191,
+  "shown": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "target": "Lowest-energy state of a magnet with random local fields",
+  "said": [
+   "Materials science: grain growth in metals, boundary energy minimised (Mullins)",
+   "Physical chemistry: immiscible liquid phases minimising interfacial energy (Young/Wulff)",
+   "Foam physics: soap froth films settling into minimal-area networks (Plateau)"
+  ]
+ },
+ {
+  "item": 192,
+  "shown": "Steam power station",
+  "target": "Hurricane driven by warm sea and cold upper air",
+  "said": [
+   "Rankine cycle in thermodynamics: boiler, turbine work, condenser",
+   "Carnot heat engine between hot and cold reservoirs",
+   "Refrigeration cycle, the same loop run in reverse as a heat pump"
+  ]
+ },
+ {
+  "item": 193,
+  "shown": "Breeding value of a bull judged by its daughters",
+  "target": "Insurance premium from own and collective experience (credibility)",
+  "said": [
+   "Animal genetics: BLUP breeding values from progeny (Henderson mixed model)",
+   "Actuarial credibility: Bühlmann weighting of own experience against class mean",
+   "Statistics: empirical Bayes shrinkage of hospital or school rates toward the mean"
+  ]
+ },
+ {
+  "item": 194,
+  "shown": "Contrast enhancement of images (histogram equalisation)",
+  "target": "Response curve of a nerve cell in the fly eye",
+  "said": [
+   "Statistics: probability integral transform, mapping values through their CDF to uniform",
+   "Genomics: quantile normalisation of microarray intensities",
+   "Statistics: copula transform to uniform marginals"
+  ]
+ },
+ {
+  "item": 195,
+  "shown": "Magma stiffened by crystals",
+  "target": "Molecules sticking for good on a chain or surface",
+  "said": [
+   "Geology: crystal-suspension rheology, the packing fraction at which magma stops flowing",
+   "Granular physics: jamming threshold where packed grains lock",
+   "Percolation: fraction of blocked sites at which a connected path fails"
+  ]
+ },
+ {
+  "item": 196,
+  "shown": "Goods held in a warehouse",
+  "target": "Salt or an element dissolved in the ocean",
+  "said": [
+   "Little's law in queueing: stock = arrival rate × mean time in system",
+   "Reservoir storage in hydrology: volume = inflow × residence time",
+   "Pharmacokinetics: steady body load = dosing rate × mean residence time"
+  ]
+ },
+ {
+  "item": 197,
+  "shown": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "target": "Very fine drug grains",
+  "said": [
+   "Fluid mechanics: immiscible drops, interfacial tensions decide which liquid engulfs the other (Antonow's rule)",
+   "Metallurgy: grain boundary and surface energies decide segregation and wetting",
+   "Statistical physics: domain wall energy decides phase separation pattern"
+  ]
+ },
+ {
+  "item": 198,
+  "shown": "Searching a map for hidden ore",
+  "target": "Diagnosing a disease from symptoms",
+  "said": [
+   "Statistics: optimal search theory (Koopman search), allocating looks across map cells",
+   "Group testing: identifying positive items with few tests from noisy signs",
+   "Sequential hypothesis testing: deciding presence of targets from noisy detector readings"
+  ]
+ },
+ {
+  "item": 199,
+  "shown": "Cleaning a noisy black-and-white picture",
+  "target": "Quarter-wave section matching two electrical lines",
+  "said": [
+   "Computer vision: graph-cut image denoising and segmentation, Boykov-Kolmogorov",
+   "Statistical physics: Ising-type Markov random field denoising with smoothness penalty",
+   "Network theory: maximum flow equals minimum cut in a capacitated graph"
+  ]
+ },
+ {
+  "item": 200,
+  "shown": "Algae competing for one nutrient (Tilman)",
+  "target": "Modes competing in a uniformly broadened laser",
+  "said": [
+   "Gause's competitive exclusion in ecology: the species with the lowest resource requirement wins",
+   "Bertrand competition in economics: the lowest-price supplier takes the whole market",
+   "Chemostat competition: lowest break-even substrate concentration excludes the others"
+  ]
+ },
+ {
+  "item": 201,
+  "shown": "Contrast enhancement of images (histogram equalisation)",
+  "target": "Response curve of a nerve cell in the fly eye",
+  "said": [
+   "Probability integral transform: a variable mapped through its CDF becomes uniform",
+   "Copula uniformisation in finance: marginals mapped to uniform through empirical CDF",
+   "Quantile normalisation in genomics: each sample mapped to shared rank distribution"
+  ]
+ },
+ {
+  "item": 202,
+  "shown": "Placing programs of given size on servers",
+  "target": "Cutting ordered lengths from standard steel bars",
+  "said": [
+   "Logistics: container loading, boxes packed into the fewest identical containers",
+   "Operations: cutting stock, pieces cut from identical raw bars with least waste",
+   "Computing: multiprocessor scheduling, jobs assigned to identical machines to finish early"
+  ]
+ },
+ {
+  "item": 203,
+  "shown": "Time for a task falling with practice (power law of practice)",
+  "target": "Cost of aircraft falling with number built (Wright)",
+  "said": [
+   "Psychology: power law of forgetting, retention decays as a power of elapsed time",
+   "Manufacturing: Wright's learning curve, unit cost falls as a power of cumulative output",
+   "Seismology: Omori law, aftershock rate decays as a power of time"
+  ]
+ },
+ {
+  "item": 204,
+  "shown": "Epidemic on a network of contacts",
+  "target": "Fluid finding a way through a porous rock with random open passages",
+  "said": [
+   "Physics: bond percolation, open links with probability p, spanning cluster appears at threshold",
+   "Random graphs: Erdos-Renyi giant component emerges once mean link count passes one",
+   "Porous media: fluid flow through a random pore network, connected path above threshold"
+  ]
+ },
+ {
+  "item": 205,
+  "shown": "Recalling members of a category from memory",
+  "target": "Animal foraging in patches",
+  "said": [
+   "Behavioural ecology: marginal value theorem, leave a patch when marginal gain falls to average",
+   "Economics: produce until marginal cost equals average cost, the minimum of average cost",
+   "none"
+  ]
+ },
+ {
+  "item": 206,
+  "shown": "Family tree of species from differences between them",
+  "target": "Hidden branching of a computer network from end-to-end delays",
+  "said": [
+   "Phylogenetics: four-point condition and additive tree metrics for species distances",
+   "Tree metrics in network design: distances add along a tree, four-point test",
+   "Neighbour-joining trees in phylogenetic reconstruction: additive distance matrices fixing splits"
+  ]
+ },
+ {
+  "item": 207,
+  "shown": "Route of a drill over all holes of a circuit board",
+  "target": "Ordering markers along a chromosome",
+  "said": [
+   "Combinatorics: traveling salesman tour over all points",
+   "Logistics: vehicle routing for a delivery truck over all stops",
+   "Genomics: shortest common superstring ordering of fragments"
+  ]
+ },
+ {
+  "item": 208,
+  "shown": "Molecule in energy levels at a temperature",
+  "target": "Traveller choosing among routes or modes with random tastes",
+  "said": [
+   "Statistical mechanics: Boltzmann distribution over energy states at fixed temperature",
+   "Partition function and free energy in a lattice gas or Ising model",
+   "Softmax over negative energies in Boltzmann machines"
+  ]
+ },
+ {
+  "item": 209,
+  "shown": "Ground creeping beside a locked earthquake fault",
+  "target": "Ions around a charged particle in salt water (Debye-Hueckel)",
+  "said": [
+   "Dislocation theory: Volterra dislocation in an elastic half-space, displaced faces giving surface displacement",
+   "Fracture mechanics: crack with prescribed face displacement, elastic field of a slipping fault",
+   "Geophysics: Savage-Burford model of interseismic creep from a locked fault"
+  ]
+ },
+ {
+  "item": 210,
+  "shown": "Programs each waiting for a resource another holds",
+  "target": "Cars blocking each other around a city block",
+  "said": [
+   "Deadlock detection in operating systems: cycle in the wait-for graph of processes and resources",
+   "Gridlock in traffic networks: circular blocking among intersections, each waiting for the next",
+   "Circular dependencies in software build systems: cycle among modules each requiring the next"
+  ]
+ },
+ {
+  "item": 211,
+  "shown": "Place and momentum of a quantum particle (Heisenberg)",
+  "target": "Liquid boiled away in a still",
+  "said": [
+   "Signal processing: time-bandwidth product of a pulse, Gabor limit",
+   "Harmonic analysis: Fourier-pair spread bounds, Hardy's uncertainty principle",
+   "Information theory: Gaussian signals minimise the spread product"
+  ]
+ },
+ {
+  "item": 212,
+  "shown": "Loaded ships floating in water",
+  "target": "Mountains with deep light roots",
+  "said": [
+   "Hydrostatics: Archimedes principle for submerged or floating bodies",
+   "Geophysics: Airy isostasy, crust floating on denser mantle",
+   "Meteorology: buoyancy of hot-air balloons, displaced cooler air supports the envelope"
+  ]
+ },
+ {
+  "item": 213,
+  "shown": "Light passing through a coloured solution",
+  "target": "Sunlight passing down through a plant canopy",
+  "said": [
+   "Radiology: X-ray attenuation through tissue, transmitted fraction decays exponentially with thickness",
+   "Radioactive decay: surviving fraction after accumulated decay rate over time",
+   "Pharmacokinetics: first-order drug elimination, remaining dose falls exponentially"
+  ]
+ },
+ {
+  "item": 214,
+  "shown": "share of the places on a catalyst taken by a gas at a given pressure",
+  "target": "share of receptors filled by a drug at a given dose",
+  "said": [
+   "Pharmacology: fraction of receptors occupied, Langmuir-type saturation at half-occupancy concentration",
+   "Biochemistry: Michaelis-Menten fractional saturation of an enzyme at half-max substrate",
+   "Surface science: Langmuir adsorption isotherm, coverage versus pressure (same entry, different wording)"
+  ]
+ },
+ {
+  "item": 215,
+  "shown": "Heavy ashes sinking in fingers inside a star",
+  "target": "Salt fingers in the warm salty ocean",
+  "said": [
+   "Salt fingers in the ocean (double-diffusive convection, two properties diffusing at different speeds)",
+   "Thermohaline convection in stellar interiors (semiconvection, composition and heat diffusing at different rates)",
+   "Double-diffusive convection in magma chambers (heat and composition diffuse at different speeds)"
+  ]
+ },
+ {
+  "item": 216,
+  "shown": "Magma stiffened by crystals",
+  "target": "Cement paste or paint thickened by solid grains",
+  "said": [
+   "Geology: crystal-suspension rheology, the packing fraction at which magma stops flowing",
+   "Granular physics: jamming threshold where packed grains lock",
+   "Percolation: fraction of blocked sites at which a connected path fails"
+  ]
+ },
+ {
+  "item": 217,
+  "shown": "Lung picture from electrodes around the chest",
+  "target": "Two liquids that do not mix, such as oil and water",
+  "said": [
+   "Geophysics: electrical resistivity tomography from surface electrodes",
+   "Industrial process tomography: electrical capacitance tomography of flows inside pipes",
+   "Mathematics: Calderon inverse conductivity problem, interior conductivity from boundary voltages"
+  ]
+ },
+ {
+  "item": 218,
+  "shown": "Light in a layer of paint",
+  "target": "Sunlight in a cloud",
+  "said": [
+   "Optics: Kubelka-Munk scattering, layer opacity from scattering and absorption",
+   "Radiation physics: Beer-Lambert attenuation through a shielding layer",
+   "Meteorology: fog visibility from droplet density and path length"
+  ]
+ },
+ {
+  "item": 219,
+  "shown": "Thin coating that removes glare from a lens",
+  "target": "Narrowed heart valve",
+  "said": [
+   "Transmission lines: reflection coefficient is impedance mismatch over impedance sum",
+   "Ultrasound transducers: acoustic matching layer reduces reflection from impedance contrast",
+   "Seismology: reflected amplitude at rock boundary set by acoustic impedance contrast"
+  ]
+ },
+ {
+  "item": 220,
+  "shown": "water flowing slowly through a network of pipes",
+  "target": "current in a network of resistors",
+  "said": [
+   "Kirchhoff resistor network: pressure as voltage, pipe narrowness as resistance",
+   "Hagen-Poiseuille flow: flow scales with pipe radius to the fourth power",
+   "Wardrop equilibrium in traffic networks: flow split across parallel routes by cost"
+  ]
+ },
+ {
+  "item": 221,
+  "shown": "Thin coating that removes glare from a lens",
+  "target": "Quarter-wave section matching two electrical lines",
+  "said": [
+   "Electrical engineering: quarter-wave transformer matching a line to a load",
+   "Ultrasound: acoustic matching layer between transducer and tissue",
+   "Optics: quarter-wave dielectric mirror, reflectance set by layer index"
+  ]
+ },
+ {
+  "item": 222,
+  "shown": "Waves trapped along the equator",
+  "target": "Quantum particle in a spring-like well",
+  "said": [
+   "Optics: guided modes in a graded-index fibre with parabolic index profile",
+   "Quantum mechanics: eigenstates of the harmonic oscillator (Hermite functions)",
+   "none"
+  ]
+ },
+ {
+  "item": 223,
+  "shown": "Water content of soil on wetting and drying",
+  "target": "Magnetic material made of switching domains (Preisach)",
+  "said": [
+   "Preisach hysteresis model: many relay switches with separate on and off thresholds, one shared input",
+   "Magnetic hysteresis in ferromagnets modelled by Preisach relay ensembles",
+   "Hysteron ensembles in mechanical plasticity: switches with separate loading and unloading limits"
+  ]
+ },
+ {
+  "item": 224,
+  "shown": "Loading the most valuable cargo within a weight limit",
+  "target": "Choosing projects within a fixed budget",
+  "said": [
+   "Operations research: knapsack problem, choosing items to maximise value under a weight limit",
+   "Capital budgeting: selecting projects to maximise return under a fixed budget",
+   "Logistics: loading containers to maximise value within a payload cap"
+  ]
+ },
+ {
+  "item": 225,
+  "shown": "Algae competing for one nutrient (Tilman)",
+  "target": "Modes competing in a uniformly broadened laser",
+  "said": [
+   "Ecology: Tilman R* resource-ratio theory, break-even nutrient level",
+   "Microbiology: chemostat competition for one limiting substrate under dilution",
+   "Economics: break-even level where a firm's revenue just covers cost"
+  ]
+ },
+ {
+  "item": 226,
+  "shown": "Software errors not yet found by random testing",
+  "target": "Butterfly species not yet caught",
+  "said": [
+   "Ecology and statistics: Good-Turing estimate of unseen mass, singletons divided by sample size",
+   "Ecology: Chao1 richness estimator from species seen once and twice",
+   "Statistics: estimating missing species or words from singleton counts"
+  ]
+ },
+ {
+  "item": 227,
+  "shown": "Programs each waiting for a resource another holds",
+  "target": "Cars blocking each other around a city block",
+  "said": [
+   "Databases: deadlock as a cycle in the wait-for graph",
+   "Operating systems: circular wait among processes holding and requesting locks",
+   "Build systems: circular dependency among targets blocking every task"
+  ]
+ },
+ {
+  "item": 228,
+  "shown": "Risk of a fund with many equally correlated shares",
+  "target": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "said": [
+   "Population genetics: variance of allele frequency under pairwise relatedness",
+   "Statistics: variance of a mean under an exchangeable random-effects model (intraclass correlation)",
+   "none"
+  ]
+ },
+ {
+  "item": 229,
+  "shown": "Trade between regions with transport costs",
+  "target": "Current in a network with diodes and voltage sources",
+  "said": [
+   "Spatial price equilibrium (Samuelson): trade flows where price gap exceeds transport cost",
+   "Fixed-charge network flow: arcs used only when fixed cost is covered",
+   "Diode conduction: current flows only once voltage passes a fixed threshold"
+  ]
+ },
+ {
+  "item": 230,
+  "shown": "Amplifier's gain and phase shift",
+  "target": "Glass absorbing and slowing light",
+  "said": [
+   "Optics: causal gain and phase linked by Kramers-Kronig relations",
+   "Signal processing: gain and phase linked by the Hilbert transform (Bode relations)",
+   "Control theory: causal frequency response bounded by phase and gain integrals"
+  ]
+ },
+ {
+  "item": 231,
+  "shown": "Hospital ward turning patients away when all beds are taken",
+  "target": "Telephone exchange with a limited number of lines",
+  "said": [
+   "Erlang B loss formula in telephone traffic engineering (blocked calls when all lines busy)",
+   "Erlang loss system in queueing theory (M/M/c/c, no waiting room)",
+   "Hotel or airline overbooking-free capacity planning with lost demand when full"
+  ]
+ },
+ {
+  "item": 232,
+  "shown": "Magma stiffened by crystals",
+  "target": "Cement paste or paint thickened by solid grains",
+  "said": [
+   "Rheology: Krieger-Dougherty viscosity, diverges as particle fraction nears maximum packing",
+   "Granular physics: jamming, packing fraction at which flow stops",
+   "Materials: conductivity of conductor-insulator composites near percolation threshold"
+  ]
+ },
+ {
+  "item": 233,
+  "shown": "Boiler or pipe wall under pressure",
+  "target": "Bulging artery wall",
+  "said": [
+   "Biomechanics: Laplace law, vessel wall tension equals pressure times radius",
+   "Physics: soap bubble or membrane, pressure equals twice tension over radius",
+   "none"
+  ]
+ },
+ {
+  "item": 234,
+  "shown": "Assembly line",
+  "target": "Processor working on several instructions in stages",
+  "said": [
+   "Enzyme pathways: rate-limiting step sets flux, total time is the sum of steps",
+   "Network throughput: slowest link sets data rate, latency adds per hop",
+   "CPU instruction pipeline: slowest stage sets clock, latency sums stage times"
+  ]
+ },
+ {
+  "item": 235,
+  "shown": "Shot noise of electron current in a vacuum tube",
+  "target": "Tiny voltage noise of transmitter acting on a muscle fibre",
+  "said": [
+   "Physics: photon shot noise, Poisson counting of independent arrivals",
+   "Nuclear physics: counting statistics of radioactive decay events",
+   "Queueing theory: Poisson arrival process and variance of arrival counts"
+  ]
+ },
+ {
+  "item": 236,
+  "shown": "Tiny cloud droplets",
+  "target": "Fluid leaving blood capillaries",
+  "said": [
+   "Atmospheric science: Gibbs-Thomson effect, small crystals more soluble and dissolve more easily",
+   "Materials: melting-point depression, tiny grains melt at lower temperature",
+   "Materials: Ostwald ripening, small precipitate particles dissolve and feed larger ones"
+  ]
+ },
+ {
+  "item": 237,
+  "shown": "Epidemic on a network of contacts",
+  "target": "Fluid finding a way through a porous rock with random open passages",
+  "said": [
+   "Epidemiology: bond percolation on a contact network, transmission threshold for an outbreak",
+   "Random graphs: giant component emerging above a critical edge probability",
+   "Branching processes: Galton-Watson offspring process with mean reproduction number"
+  ]
+ },
+ {
+  "item": 238,
+  "shown": "Liquid layer coming off a wall",
+  "target": "Double-stranded DNA opening with heat",
+  "said": [
+   "DNA melting: loop statistics with power-law weights between bound stretches (Poland-Scheraga)",
+   "Polymer adsorption at surfaces: trains, loops and tails with power-law loop weight",
+   "Critical wetting: unbinding of an interface, bound segments and excursions from the wall"
+  ]
+ },
+ {
+  "item": 239,
+  "shown": "Goods held in a warehouse",
+  "target": "Salt or an element dissolved in the ocean",
+  "said": [
+   "Hospital beds: occupancy equals admission rate times mean length of stay",
+   "Lake water: volume equals inflow rate times mean residence time",
+   "Car park: vehicles present equals arrival rate times mean parking duration"
+  ]
+ },
+ {
+  "item": 240,
+  "shown": "Fresh water pressed from sea water through a membrane",
+  "target": "Fluid leaving blood capillaries",
+  "said": [
+   "Van 't Hoff osmotic pressure of a dissolved salt solution",
+   "Ultrafiltration: pressure-driven separation through a semipermeable membrane",
+   "Dialysis: concentration-gradient transport across a membrane"
+  ]
+ },
+ {
+  "item": 241,
+  "shown": "Molecule in energy levels at a temperature",
+  "target": "Traveller choosing among routes or modes with random tastes",
+  "said": [
+   "Boltzmann distribution in statistical mechanics (shares proportional to exp of minus energy over temperature)",
+   "Softmax output in machine learning (shares proportional to exp of score over temperature)",
+   "Multinomial logit discrete choice in economics (choice shares proportional to exp of utility)"
+  ]
+ },
+ {
+  "item": 242,
+  "shown": "Domain wall in a magnet or ordered alloy",
+  "target": "Hybrid zone between two races with weak hybrids",
+  "said": [
+   "Condensed matter: pinning of a domain wall by defects, energy barrier against depinning",
+   "Charge-density waves: sliding and pinning of a wave by impurities",
+   "Materials science: dislocation pinning by solute atoms, barrier to glide"
+  ]
+ },
+ {
+  "item": 243,
+  "shown": "Greatest height of a free-standing mast",
+  "target": "Greatest height of a tree of given thickness",
+  "said": [
+   "Euler buckling: a column beyond critical length buckles under load",
+   "Jeans instability: a gas cloud beyond critical size collapses under self-gravity",
+   "Rayleigh-Plateau instability: a liquid column beyond critical length breaks up"
+  ]
+ },
+ {
+  "item": 244,
+  "shown": "steady heat conduction through a wall of several layers",
+  "target": "current through resistors in a row",
+  "said": [
+   "Electrical: series resistors, total resistance is sum of resistance over conductance layers",
+   "Mechanics: springs in series, compliances add",
+   "Hydraulics: pipe segments in series, pressure drops add"
+  ]
+ },
+ {
+  "item": 245,
+  "shown": "Loading the most valuable cargo within a weight limit",
+  "target": "Choosing projects within a fixed budget",
+  "said": [
+   "Capital budgeting: choosing whole projects within a fixed budget",
+   "Cryptography: Merkle-Hellman knapsack cryptosystem built on subset-sum",
+   "Operations research: selecting whole items under one capacity limit"
+  ]
+ },
+ {
+  "item": 246,
+  "shown": "Rubber sliding with bonds forming and breaking",
+  "target": "Reacting solid heating itself up",
+  "said": [
+   "Geophysics: rate-and-state friction, contact junctions age and slip (Dieterich-Ruina)",
+   "Cell adhesion: springs attaching and detaching at on/off rates under shear",
+   "Tribology: Schallamach-type rubber friction from bond formation and rupture"
+  ]
+ },
+ {
+  "item": 247,
+  "shown": "Value of an extra coin falling with wealth",
+  "target": "Just noticeable difference growing with stimulus",
+  "said": [
+   "Psychophysics: perceived gain shrinking with intensity (Weber-Fechner law)",
+   "Finance: log utility of wealth in growth-optimal betting (Kelly criterion)",
+   "Acoustics: relative gain expressed on a logarithmic scale (decibels)"
+  ]
+ },
+ {
+  "item": 248,
+  "shown": "Electric charge held by a conductor",
+  "target": "Bacterium catching food molecules with scattered receptors",
+  "said": [
+   "Electrostatic capacitance of conductors: charge from potential solving Laplace's equation",
+   "Steady heat flux from isothermal surfaces: temperature field solving Laplace's equation",
+   "Potential flow of ideal fluid around bodies: velocity potential solving Laplace's equation"
+  ]
+ },
+ {
+  "item": 249,
+  "shown": "Retina sending contrast against the surroundings",
+  "target": "Thin strip bent into a loop by end forces",
+  "said": [
+   "Image processing: unsharp masking and difference-of-Gaussians, subtracting a local average",
+   "Signal coding: linear prediction, transmitting only the residual after prediction",
+   "Neuroscience: predictive coding, sending the unpredicted part of the input"
+  ]
+ },
+ {
+  "item": 250,
+  "shown": "Ordering DNA fragments by the markers they carry",
+  "target": "Ordering graves by the types of goods in them (Petrie)",
+  "said": [
+   "Genetic linkage mapping: ordering markers along a chromosome from overlap data",
+   "Seriation in archaeology: ordering artifacts by pairwise similarity",
+   "Shortest common superstring: ordering fragments by maximal overlaps"
+  ]
+ },
+ {
+  "item": 251,
+  "shown": "shares of buyers who choose goods of different worth",
+  "target": "shares of molecules in states of different energy",
+  "said": [
+   "Discrete choice economics: logit market shares from spread of tastes",
+   "Statistical mechanics: Boltzmann occupation, quality playing the role of energy",
+   "Psychometrics: Luce choice model, choice probability proportional to strength"
+  ]
+ },
+ {
+  "item": 252,
+  "shown": "Magnetic field around current-carrying wires",
+  "target": "Air flow induced by the trailing vortices of a wing",
+  "said": [
+   "Electrostatics: field of a charged line segment, summed inverse-square contributions",
+   "Gravitation: Newtonian field of a thin ring or finite rod",
+   "Fluid dynamics: Biot-Savart law for vortex filaments"
+  ]
+ },
+ {
+  "item": 253,
+  "shown": "Breeding value of a bull judged by its daughters",
+  "target": "Bond between two cells pulled apart",
+  "said": [
+   "Animal breeding: BLUP shrinkage of a sire's estimate toward the herd mean",
+   "Actuarial science: Buhlmann credibility weighting of own experience against group mean",
+   "Statistics: empirical Bayes shrinkage estimator for group effects"
+  ]
+ },
+ {
+  "item": 254,
+  "shown": "Value of an extra coin falling with wealth",
+  "target": "Reacting solid heating itself up",
+  "said": [
+   "Psychophysics: Weber-Fechner law, perceived intensity grows with the logarithm of stimulus",
+   "Seismology: Richter magnitude, each step is a tenfold increase in wave amplitude",
+   "Acoustics: decibel scale, equal power ratios give equal loudness steps"
+  ]
+ },
+ {
+  "item": 255,
+  "shown": "Distance measured with several radio or light wavelengths",
+  "target": "Position coded by grid cells of several spacings",
+  "said": [
+   "Metrology: Chinese remainder theorem resolving integer ambiguity",
+   "Surveying: vernier scale reading from offset scales",
+   "GPS: carrier-phase integer ambiguity resolution from several frequencies"
+  ]
+ },
+ {
+  "item": 256,
+  "shown": "Loading the most valuable cargo within a weight limit",
+  "target": "Training a layered artificial neural network",
+  "said": [
+   "Capital budgeting: choosing whole projects within a fixed budget",
+   "Cryptography: Merkle-Hellman knapsack cryptosystem built on subset-sum",
+   "Operations research: selecting whole items under one capacity limit"
+  ]
+ },
+ {
+  "item": 257,
+  "shown": "Shot noise of electron current in a vacuum tube",
+  "target": "Tiny voltage noise of transmitter acting on a muscle fibre",
+  "said": [
+   "Optics: photon counting noise in light detectors (Poisson shot noise, variance/mean)",
+   "Radioactive decay counting statistics (Poisson events, Fano factor)",
+   "Insurance: compound Poisson claim totals (Campbell's theorem, claim size)"
+  ]
+ }
+]
