@@ -1,0 +1,25 @@
+[{"src":"P.known103","rule":"Improving only a share of the whole leaves the rest as the limit.","formula":"total speed-up = 1/(r + (1-r)/k), r = untouched share, k = improvement of the rest","stated":null,"situations":[
+ {"field":"economics and finance","name":"Halving wages in a plant where most cost is material","this_is_that":"r = material share, k = 2"},
+ {"field":"engineering","name":"Better windows in a house losing heat mainly through walls","this_is_that":"r = share of walls"},
+ {"field":"biology and medicine","name":"Quicker theatre turnover while patients mostly wait for beds","this_is_that":"r = share of bed waiting"},
+ {"field":"chemistry","name":"Hastening one step of a long synthesis route","this_is_that":"r = share of the other steps"}]},
+{"src":"P.known58","rule":"Number inside equals arrivals per unit times average length of stay.","formula":"N = a s","stated":null,"situations":[
+ {"field":"economics and finance","name":"Goods lying in a warehouse","this_is_that":"a = deliveries, s = average storage"},
+ {"field":"earth and climate","name":"Water vapour held in the air","this_is_that":"a = evaporation, s = residence"},
+ {"field":"social science","name":"Inmates of a country's prisons","this_is_that":"a = admissions, s = average sentence served"},
+ {"field":"computing","name":"Open connections on a web server","this_is_that":"a = requests, s = average duration"}]},
+{"src":"P.known184","rule":"Small wishes are met fully, large ones cut to an equal ceiling.","formula":"x_i = min(d_i, m), sum x_i = S","stated":null,"situations":[
+ {"field":"social science","name":"Dividing an estate too small for all creditors","this_is_that":"d = claims, S = estate"},
+ {"field":"engineering","name":"Charging many cars from one weak supply","this_is_that":"d = wanted current, S = supply"},
+ {"field":"ecology","name":"Allotting a catch limit among boats","this_is_that":"d = capacity of a boat, S = total catch"},
+ {"field":"biology and medicine","name":"Distributing scarce vaccine doses to clinics","this_is_that":"d = orders, S = doses"}]},
+{"src":"P.inexact1","rule":"What is scarce is valued more highly.","formula":"v = a/q","stated":null,"situations":[
+ {"field":"economics and finance","name":"Prices of diamonds and of gravel","this_is_that":"q = amount on offer"},
+ {"field":"social science","name":"Standing of rare professions","this_is_that":"q = number of holders"},
+ {"field":"ecology","name":"Choice of uncommon mates","this_is_that":"q = share of the type"},
+ {"field":"brain and mind","name":"Liking for foods seldom eaten","this_is_that":"q = how often eaten"}]},
+{"src":"P.inexact2","rule":"More varied wholes withstand shocks better.","formula":"loss = a/k, k = number of kinds","stated":null,"situations":[
+ {"field":"ecology","name":"Meadows with many plant species in a drought","this_is_that":"k = species"},
+ {"field":"economics and finance","name":"Towns living from several industries","this_is_that":"k = industries"},
+ {"field":"social science","name":"Teams of people with different training","this_is_that":"k = trades"},
+ {"field":"computing","name":"Networks running different operating systems","this_is_that":"k = systems"}]}]
