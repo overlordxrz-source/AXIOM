@@ -22,3 +22,6 @@
 **What follows, fixed now.** *Reader bare better:* a one-sided description holds the likeness and field words hide it; next a confirmation on fresh links with stronger ordinary addresses. *Words better, reader not:* bare filing helps a cheap look-up only. *Neither:* field-free sentences by Haiku are no better address, with or without the law; **this line then rests, no third wording.** A learned address, a fixed form instead of sentences, and larger models stay open.
 **Known weakness.** The links come from Claude agents and may be known to Haiku. That helps *plain* in the reader more than *bare*, so "plain better" may be memory. Haiku writes the law from its own knowledge of the name; if it is wrong there, both versions suffer.
 **Forecasts** (ledger): reader bare better .08; reader plain better .62; words better than both .25; control holds .88; the reader finds at least 30 of 100 from bare texts .65.
+
+## Run (26 December 2026)
+*08:24, before any text was compared:* the 103 rules form 102 groups; only 007 and 181 count as one law.
