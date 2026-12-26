@@ -1,0 +1,222 @@
+[
+ {
+  "card": "121",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1509.05737 : Puts May's ecosystem model and a random neural network into one equation form, decay plus random coupling; reports very similar behaviour near the critical coupling.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ecosystem near equilibrium: x_i' = -d x_i + sum_j A_ij x_j, sd(A)=s, stable if s*sqrt(N) < d. Network near rest: h_i' = -h_i/tau + sum_j J_ij phi(h_j), slope phi'(0)=1, stable if sd(J)*sqrt(N) < 1/tau.",
+  "answers": 1,
+  "example": "400 nerve cells, leak 1: the circular law gives critical coupling spread 1/sqrt(400) = 0.05; a simulated 400x400 matrix gives largest growth rate about -0.03, near 0.",
+  "why_not": ""
+ },
+ {
+  "card": "122",
+  "stated": 1,
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6981664 : Takes the Preisach model from ferromagnets and uses it for wetting and drying of soil, each pore being a two-threshold switch between empty and filled.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Soil: theta(psi) = double integral of f(psi_d,psi_w)*g(psi), g = full/empty switch, empties at psi_d, fills at psi_w < psi_d. Magnet: M(H) = double integral of P(a,b)*g(H), up at a, down at b < a. Same with H = -psi (high suction acts like a low field).",
+  "answers": 1,
+  "example": "Thresholds spread evenly over 0<=psi_w<=psi_d<=1: from full, dry to 0.5, rewet to 0.25; the switch sum gives water share 0.8125 (main drying curve at 0.5: 0.75).",
+  "why_not": ""
+ },
+ {
+  "card": "123",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1409.8269 : Section 4 and its footnote treat the sensation law of Weber and Fechner and Bernoulli's older utility of money as one logarithmic function.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Sensation: dE = c*dS/S, so E = c*ln(S/S0). Utility: dU = b*dW/W, so U = b*ln(W/W0).",
+  "answers": 1,
+  "example": "Even chance of 50 or 200 coins is felt like a sure sqrt(50*200) = 100; likewise the tone felt midway between intensities 50 and 200 is 100.",
+  "why_not": ""
+ },
+ {
+  "card": "124",
+  "stated": 1,
+  "source": "https://academic.oup.com/nar/article/42/4/2147/2438272 : Introduction says nucleosomes are modelled as rods that cannot overlap on a line, the Tonks gas of physics; later computes fading oscillations beside hard barriers.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: weight of a placement = 1 if all x_(k+1)-x_k >= a, else 0, at fixed pressure; mean free gap g gives start density n(x) = sum_k (1/g)*exp(-y/g)*(y/g)^k/k!, y = x-k*a >= 0 from the wall.",
+  "answers": 1,
+  "example": "Rod 147 base pairs, mean linker 40: the gas formula puts start density at the barrier at 187/40 = 4.7 times average; next peaks 1.8 and 1.4 times.",
+  "why_not": ""
+ },
+ {
+  "card": "125",
+  "stated": 0,
+  "source": "none found; the opened pages (Physics Today letter on boundary layers, encyclopedia pages on Ekman layer and skin effect, arXiv 2602.06473) treat only one side",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Sea: nu*u'' = i*f*u, f = 2*Omega*sin(latitude), depth sqrt(2*nu/f); stress t = nu*u' obeys nu*t'' = i*f*t. Conductor: (1/(mu*sigma))*H'' = i*w*H, J = H', depth sqrt(2/(mu*sigma*w)). Stress ~ H, current ~ J.",
+  "answers": 1,
+  "example": "Eddy viscosity 0.05 m2/s, f = 0.0001 per s: skin-depth formula gives sqrt(2*0.05/0.0001) = 31.6 m; wind stress 0.1 Pa gives sideways transport 0.98 m2/s.",
+  "why_not": "stated: four searches and four pages, none connects the wind layer with the skin effect"
+ },
+ {
+  "card": "126",
+  "stated": 1,
+  "source": "https://sites.google.com/site/ronaldnoe/markets-main/biological-market-theory-and-comparative-advantage : Says Schwartz and Hoeksema carried Ricardo's trade between nations over to trade between species; plant with root fungus appears only in its reference list.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: partner i has a_i*X + b_i*Y <= L_i; own exchange price a_i/b_i; both gain from specialising and trading if the price p lies between a_1/b_1 and a_2/b_2.",
+  "answers": 1,
+  "example": "Plant: carbon cost 1, phosphorus 4; fungus: 3 and 1; 120 hours each. Any price between 1/3 and 4 carbon per phosphorus helps both.",
+  "why_not": ""
+ },
+ {
+  "card": "127",
+  "stated": 0,
+  "source": "https://serval.unil.ch/resource/serval:BIB_DC503AA380B8.P001/REF (Bobtcheff, would not open): search excerpt likens the dam's water to an agent's savings and its inflow to random income",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Reservoir: S' = S + Q' - R, 0 <= R <= S, B'(R) = b*E[B'(R')] unless empty (or full). Household: A' = (1+r)(A - c) + y', c <= A, u'(c) = b(1+r)*E[u'(c')] unless at the borrowing limit; r=0 for water without losses.",
+  "answers": 1,
+  "example": "Benefit ln(R), stock 1, next inflow 0 or 1 equally likely, no discount: savings rule keeps back 0.39; with sure inflow 0.5 only 0.25.",
+  "why_not": "stated: the one page that seems to say it would not open; the abstract page that opened does not state it"
+ },
+ {
+  "card": "128",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Boltzmann_distribution : Section on economics notes the energy-state formula has the form of the multinomial logit choice model, tied by McFadden to random utility.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Molecules: p_i = exp(-E_i/kT)/sum_j exp(-E_j/kT). Buyers with Gumbel-distributed tastes of spread m: s_i = exp(V_i/m)/sum_j exp(V_j/m). Same with V = -E, m = kT.",
+  "answers": 1,
+  "example": "Two goods, worth differing by 1, taste spread 0.5: the two-state ratio gives shares exp(1/0.5) = 7.39 to 1, i.e. 88 and 12 percent.",
+  "why_not": ""
+ },
+ {
+  "card": "129",
+  "stated": 0,
+  "source": "nearest: http://earthref.org/ERR/68221/ : abstract gives an aquifer's sequence of exchanged salts a chromatographic origin, but states no shared speed rule and treats no pollutant",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Soil: v_c = v/R, R = 1 + (rho_b/n)*Kd. Column: v_band = u/(1+k), k = K*V_s/V_m. Same with k = (rho_b/n)*Kd, linear fast sorption.",
+  "answers": 1,
+  "example": "Kd 1 mL/g, bulk density 1.75 g/mL, porosity 0.35: k = 5, so water moving 1 m/day brings the pollutant over 100 m in 600 days instead of 100.",
+  "why_not": "stated: four searches, four pages opened; none carries the 1+k rule between column and aquifer"
+ },
+ {
+  "card": "130",
+  "stated": 0,
+  "source": "nearest: https://www.cambridge.org/core/product/6277564B7ADDCC01810732D9A7366284/core-reader : calls choice between two treatments a bandit problem, but lists job search only as another explore-or-exploit setting; trying occupations is absent",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: maximise E[sum b^t * r(t)], one arm per step, only that arm's belief changes, arms independent; play the largest G(x) = sup_T E[sum_(t<T) b^t r]/E[sum_(t<T) b^t]. Yes/no result, discounted future in both.",
+  "answers": 1,
+  "example": "Untried occupation, chance of a good year equally likely anywhere in 0..1, discount 0.9: index 0.703, so it beats a known job with 0.70 good years despite mean 0.5.",
+  "why_not": "stated: four searches, four pages opened; none ties treatments and occupations to one rule (textbook and survey texts would not open)"
+ },
+ {
+  "card": "131",
+  "stated": 0,
+  "source": "nearest: https://insights.som.yale.edu/insights/whats-price-love : says people looking for a partner and for a job follow one search logic, but nothing about animals",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Animal: accept quality >= q*, with integral from q* up of (q - q*) dF(q) = c. Worker (no discounting, fixed cost per offer, recall or stationary offers): accept wage >= w*, integral from w* up of (w - w*) dF(w) = c.",
+  "answers": 1,
+  "example": "Mate quality spread evenly over 0..1, cost 0.02 per inspection: (1-q)^2/2 = 0.02 gives lowest accepted quality 0.8, about 5 inspections on average.",
+  "why_not": "stated: four searches; three pages opened, none links animal mate search with job search; biology papers refused access or showed a check page"
+ },
+ {
+  "card": "132",
+  "stated": 0,
+  "source": "one search only (card fails on the rule itself); results give an inverse fourth power for small magnets in line, none gives the inverse square",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bodies: F = G*m1*m2/r^2. Small magnets in line, far apart compared with their length: F = 3*mu0*m1*m2/(2*pi*r^4), since each magnet has two opposite poles.",
+  "answers": 0,
+  "example": "Two magnets, distance 10 to 20 magnet lengths: adding all four pole forces leaves 0.062 of the pull, about 1/16, not the claimed 1/4.",
+  "why_not": "same: exponent 4, not 2 (2 holds only for single poles); answers: the quarter is wrong; stated: no page sought beyond one search because same = 0"
+ },
+ {
+  "card": "133",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Random_sequential_adsorption : Opening part puts Flory's groups sticking to a polymer chain and Renyi's parked cars under one model of random, permanent, non-overlapping placement; gives 0.7476.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both, unit length on a line: mean number placed M(x+1) = 1 + (2/x)*integral_0^x M(y) dy, M = 0 for x < 1; M(x)/x -> 0.7476. For a flat surface the same rule in two dimensions, with another number.",
+  "answers": 1,
+  "example": "Stiff molecules 2 nm long sticking for good along a 2000 nm chain: parking share 0.7476 gives about 748 molecules, not 1000; my simulation gives a share of 0.746.",
+  "why_not": ""
+ },
+ {
+  "card": "134",
+  "stated": 1,
+  "source": "https://arxiv.org/abs/2109.09633v2 : Solves the Brock and Durlauf model of choice under social influence in time and says the same solution, reinterpreted, solves the mean-field Ising magnet.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Choices +1/-1: m = tanh(b*(h + J*m)), b = inverse spread of logistic tastes. Magnet (Weiss): m = tanh((H + J*m)/kT). Same with b = 1/kT, h = H.",
+  "answers": 1,
+  "example": "No private bias, b*J = 1.5 (critical value 1): m = tanh(1.5m) gives m = +0.859 or -0.859, i.e. 93 percent on one side.",
+  "why_not": ""
+ },
+ {
+  "card": "135",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Analog_ear : Section on analogs describes an electrical circuit of outer and middle ear where an ideal transformer stands for the small bones' lever action.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ear: p2 = n*p1, U2 = U1/n, n = (A_drum/A_stapes)*lever, p1/U1 = Z_load/n^2. Transformer: V2 = n*V1, I2 = I1/n, V1/I1 = Z_load/n^2. Voltage must be pressure (force per area), current volume flow; plain force gains only the lever.",
+  "answers": 1,
+  "example": "Area ratio 17, lever 1.3: n = 22.1, pressure gain 27 dB, and the inner ear's load seen from the ear canal is 22.1^2 = 488 times smaller.",
+  "why_not": ""
+ },
+ {
+  "card": "136",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2408.02767 : Treats forecast misfit as a training loss, gets the starting-state gradient by backpropagation, and notes this backward product equals the adjoint (sections 2.5, 2.6).",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Net: x_(k+1) = f_k(x_k, w_k), L(x_N); g_k = (df_k/dx)^T g_(k+1); dL/dw_k = (df_k/dw)^T g_(k+1). Forecast: x_(k+1) = M_k(x_k), J = sum of misfits; a_k = M_k'^T a_(k+1) + dJ/dx_k, dJ/dx_0 = a_0.",
+  "answers": 1,
+  "example": "Forecast doubles its state twice from 1 to 4, observed 5, cost (4-5)^2/2: the backward sweep gives -1*2*2 = -4 for the starting state; finite differences agree.",
+  "why_not": ""
+ },
+ {
+  "card": "137",
+  "stated": 0,
+  "source": "one search only (card fails on the rule itself); results contrast load-set dry friction with speed-set drag in a thick film",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Brake block: F = mu*N, no speed in it. Oil film of thickness h: F = eta*A*U/h, grows with speed U; film pressure enters only indirectly through h.",
+  "answers": 0,
+  "example": "Oil 0.1 Pa s, area 0.01 m2, film 0.1 mm: drag 10 N at 1 m/s, 20 N at 2 m/s; the brake rule wrongly gives 10.",
+  "why_not": "same: oil drag is proportional to speed, not to pressure; answers: predicted constancy is wrong; stated: no page sought beyond one search because same = 0"
+ },
+ {
+  "card": "138",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation : Section on electrical circuits sets the pipe-flow law beside Ohm's law, pressure as voltage, flow as current, and mentions circuit tools for fluid networks.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Pipe: dp = R*Q, R = 8*eta*L/(pi*r^4); sum of Q at a junction = 0. Resistor: V = R*I; sum of I at a node = 0.",
+  "answers": 1,
+  "example": "Two parallel pipes with resistances 2 and 3 under pressure difference 6: total resistance 6/5 = 1.2, so total flow 5 (3 plus 2).",
+  "why_not": ""
+ },
+ {
+  "card": "139",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Vascular_resistance : Calculation part treats vessels' resistance as fluid counterpart of electrical resistance, pressure difference as voltage, flow as current, for the whole circulation.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Blood (steady mean flow, stiff vessels): dP = Q*R, 1/R_total = sum 1/R_organ, flows add at branchings. Current: V = I*R, 1/R = sum 1/R_i, currents add at nodes.",
+  "answers": 1,
+  "example": "Pressure 100, flow 5 L/min; an organ taking 20 percent is removed: total resistance rises from 20 to 25, so the same output needs pressure 125.",
+  "why_not": ""
+ },
+ {
+  "card": "140",
+  "stated": 0,
+  "source": "https://courses.csail.mit.edu/6.895/fall03/scribe/15/lecture-15.pdf : search excerpt says spinning or blocking is a continuous version of the ski rent-or-buy problem; PDF not opened",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Tool: cost(T) = T if T <= x, else x + B; best in hindsight min(T,B), rent per day 1. Processor: cost(T) = T if T <= x, else x + C; best min(T,C). x = stopping time, T unknown, B = C.",
+  "answers": 1,
+  "example": "Switch costs 100 microseconds: spin 100, then switch; worst case 200 against 100, factor 2. Random spin time with density growing as exp(x/100): expected factor 1.582.",
+  "why_not": "stated: three opened text pages do not name the pair together; the two lecture notes whose excerpts do are PDF only, left unopened because opening one stores a copy (no downloads)"
+ }
+]

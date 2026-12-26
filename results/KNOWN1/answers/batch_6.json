@@ -1,0 +1,222 @@
+[
+ {
+  "card": "101",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic - the ROC curve made for wartime radar receiver operators is the same curve now used to judge diagnostic tests and radiology methods.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Radar: P(false alarm)=1-F_noise(c), P(detect)=1-F_echo(c); Physician: P(false pos.)=1-F_healthy(c), P(true pos.)=1-F_ill(c). Both give the curve TPR=1-F1(F0^-1(1-FPR)), free of c; equal normals: AUC=Phi(d'/sqrt2).",
+  "answers": 1,
+  "example": "Healthy and ill findings are normal, one standard deviation apart (d'=1): the reader's area is Phi(1/sqrt2)=0.76, whether he reads strictly or loosely.",
+  "why_not": ""
+ },
+ {
+  "card": "102",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2005.10528 - the sea-echo peaks are called Bragg lines because ocean waves act as a grating, by the resonance known from X-rays diffracted in crystals.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Crystal: 2 d sin(theta)=n lambda_X, theta measured from the planes; Sea: 2 L cos(grazing angle)=n lambda_radar (beam against the crests; theta=90 deg minus grazing angle). First order, grazing view: L=lambda_radar/2.",
+  "answers": 1,
+  "example": "Radar at 13.56 MHz has a wavelength of 22.1 m; at grazing view the echo comes from sea waves 11.1 m long.",
+  "why_not": ""
+ },
+ {
+  "card": "103",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Theil_index - income shares are taken as probabilities; the index equals information-theory redundancy, that is, greatest possible entropy minus observed entropy.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Theil: T=ln N - sum s_i ln(1/s_i), s_i income shares; source: R=log n - sum p_i log(1/p_i), p_i sign probabilities. Same function (absolute redundancy, not divided by log n; unit depends on the base).",
+  "answers": 1,
+  "example": "Income shares 0.7, 0.2, 0.1: log2(3) minus entropy = 1.585-1.157 = 0.428 bit = 0.297 in natural units, the Theil value.",
+  "why_not": ""
+ },
+ {
+  "card": "104",
+  "stated": 1,
+  "source": "https://www.tf.uni-kiel.de/matwis/amat/stat_meth/kap_1/backbone/r_se41.html - course page equates inversion with food supply and mode with species; with one uniform line only one survives, as when species claim the same food.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Algae: dN_i/dt=N_i(mu_i(R)-D), dR/dt=D(S-R)-sum q_i mu_i(R) N_i, break-even mu_i(R*)=D. Laser: dn_i/dt=n_i(G_i I-k_i), dI/dt=P-I/tau-sum G_i I n_i, break-even I*=k_i/G_i. Lowest break-even wins and holds the supply there (standard idealised case, no hole burning or spontaneous emission).",
+  "answers": 1,
+  "example": "Two algae, top rate 1, half-saturation 2 and 4, dilution 0.5: the first wins and nutrient stays at 2, for inflow 10 and also 20 (simulated).",
+  "why_not": ""
+ },
+ {
+  "card": "105",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1808.05117 - reports that Real showed the saturating Holling response to be the counterpart of the Michaelis-Menten enzyme function, with a half-saturation prey density.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Enzyme: v=Vmax S/(Km+S); predator: f=a N/(1+a h N)=(1/h) N/(1/(a h)+N). So Vmax=1/h, Km=1/(a h).",
+  "answers": 1,
+  "example": "Search rate 0.5 per hour, handling 0.2 h: top intake 5 prey per hour; half of it, 2.5, at density 1/(0.5*0.2)=10.",
+  "why_not": ""
+ },
+ {
+  "card": "106",
+  "stated": 0,
+  "source": "none; nearest: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003195 - likens metabolite shadow prices to those of economics in one remark, without any factory or profit problem.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cell: max c.v with S v=0, lower<=v<=upper; factory: max p.x with A x<=b, x>=0. Both are the general linear programme (slack variables turn one form into the other); dual values y=change of the optimum per unit of a limit.",
+  "answers": 1,
+  "example": "Glucose limit 10, oxygen limit 18; respiration (1 glucose, 6 oxygen) gives 30, fermentation 2: optimum 104; one more oxygen is worth 4.67, one more glucose 2.",
+  "why_not": "stated: four searches and four pages; one page has only a remark on economics, another (arXiv 1205.2769) links metabolism to von Neumann's growing economy, not to profit under capacity limits."
+ },
+ {
+  "card": "107",
+  "stated": 0,
+  "source": "none opened; search excerpts from https://escholarship.org (Yellott papers, exact item unclear) say receptor arrays face the aliasing problem of artificial image processing.",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Recorder: f_max=1/(2T), tone f above it appears at |f-1/T|; cones in a regular row: f_max=1/(2s) cycles per degree, grating f appears at |f-1/s|. Idealised regular mosaic; for hexagonal packing s is the row distance; blur by the lens is the low-pass filter before sampling.",
+  "answers": 1,
+  "example": "Cone rows 0.5 minute of arc apart: finest true grating 60 cycles per degree; one of 100 looks like 20.",
+  "why_not": "stated: pages with the excerpt came up empty or blocked, the page that opened (Wikipedia, Aliasing) does not mention the eye; the excerpt names image processing, not sound."
+ },
+ {
+  "card": "108",
+  "stated": 1,
+  "source": "https://digitalcommons.usu.edu/mathsci_facpub/240 - animals are treated as particles of an ideal gas; meetings are collisions, their rate set by densities, speeds and a contact distance.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Gas: Z=n sigma v_rel, sigma=pi d^2, v_rel=sqrt(u^2+v^2) for Maxwell speeds; animals: E=n pi R^2 v_rel, same average over random directions. The root rule is exact for Maxwell-distributed speeds (mean speeds u,v); for fixed speeds it is (u^2+3v^2)/(3v), a few per cent less.",
+  "answers": 1,
+  "example": "Mean speeds 3 and 4 mm/s, radius 2 mm, 0.001 prey per mm^3: relative speed 5, so 0.001*pi*4*5=0.063 meetings per second.",
+  "why_not": ""
+ },
+ {
+  "card": "109",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Electrical_resistivity_tomography - says the ground survey and medical impedance tomography pose the same mathematical inverse problem; the ground version uses practically direct current.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: div(sigma grad u)=0 inside, sigma du/dn=injected current on the edge, u measured there, sigma sought. Round chest with centred core rho and flat ground with layer at depth h give the same factor (1+mu e)/(1-mu e), e=rho^(2k)=exp(-2kh), mu=(s1-s2)/(s1+s2).",
+  "answers": 1,
+  "example": "Core of half radius with a third of the conductivity: the fourth current pattern changes the edge voltage by only 0.39 per cent, the first by 29.",
+  "why_not": ""
+ },
+ {
+  "card": "110",
+  "stated": 1,
+  "source": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/297b7058a74307e5e82f830a2f4f10f6_ro07evEWbCE.srt - finance lecture: hidden-factor model for asset returns, IQ tests named as an early use of the same model; Sharpe's single factor also treated.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Tests: cov(x_i,x_j)=a_i a_j var(g), i not j; stocks: cov(r_i,r_j)=beta_i beta_j var(market). In correlations: r_ij=l_i l_j with l_i=beta_i sd(market)/sd(i), so loading equals beta only after rescaling. Tetrads r12 r34-r13 r24=0 in both, if company risks are uncorrelated.",
+  "answers": 1,
+  "example": "Stock correlations r12=0.56, r34=0.30, r13=0.48: one market factor requires r24=0.56*0.30/0.48=0.35; another value speaks against it.",
+  "why_not": ""
+ },
+ {
+  "card": "111",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/cond-mat/9606159 - protein landscape is rough like that of a spin glass; Derrida's random energy model yields the glass temperature from roughness and entropy.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both in the random energy idealisation: e^S states, independent normal energies of width D; S(T)=S-D^2/(2T^2)=0 at Tg=D/sqrt(2S) (k=1). Magnet: S=N ln2, D^2=N J^2/2, Tc=J/(2 sqrt(ln2)). Real chains and magnets have correlated energies.",
+  "answers": 1,
+  "example": "Chain with entropy 50 and roughness 10 energy units: glass temperature 10/sqrt(100)=1; at half of it the summed squared weights are about 0.5.",
+  "why_not": ""
+ },
+ {
+  "card": "112",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry) - the share of receptors bound by a ligand is given by an equation called formally equivalent to Langmuir's isotherm; Gaddum's equation adds a competitor.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Receptor: share=[D]/([D]+Kd); surface: share=p/(p+p_half). With a rival B: share_A=(A/K_A)/(1+A/K_A+B/K_B) on both sides (single independent places, no splitting of the gas, supply not used up).",
+  "answers": 1,
+  "example": "Drug at its own constant, antagonist at twice its constant: occupied by drug 1/(1+1+2)=0.25, instead of 0.5 without antagonist.",
+  "why_not": ""
+ },
+ {
+  "card": "113",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Maximum_cut - finding the lowest spin-glass (Ising) energy is equivalent to the largest cut when each edge weight is minus the coupling.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cut: C=sum w_ij (1-s_i s_j)/2; spins: H=-sum J_ij s_i s_j. With w=-J: H=W-2C, W=sum of all weights, so least H means largest C (energy equals reversed cut up to a shift and factor 2; no outer field).",
+  "answers": 1,
+  "example": "Triangle with weights 1, 2, 3: lowest spin energy -4, W=6, so the largest cut is (6+4)/2=5 (enumerated).",
+  "why_not": ""
+ },
+ {
+  "card": "114",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Graph_coloring - gives register allocation and channel or bandwidth allocation to radio stations as uses of colouring a conflict graph; clique and greedy bounds stated.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: graph G=(V,E), label f(v) with f(u) not equal f(v) on every edge, least number chi(G); clique size<=chi<=greatest degree+1. Holds for same-channel interference only; real plans may also forbid neighbouring channels.",
+  "answers": 1,
+  "example": "Five transmitters in a ring, each disturbing its two neighbours: two frequencies fail, three suffice, as for five variables overlapping in a ring (enumerated).",
+  "why_not": ""
+ },
+ {
+  "card": "115",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1404.3068 - extends Snell's law of light to transport over two regions with different speeds; at the crossing, weight times sine is equal on both sides.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Light: minimise n1 d1+n2 d2 over the crossing point, so n1 sin(a1)=n2 sin(a2); goods: minimise r1 d1+r2 d2, so r1 sin(a1)=r2 sin(a2). Straight coast, uniform rates, port anywhere, no transfer fee depending on place; angles from the perpendicular to the coast.",
+  "answers": 1,
+  "example": "Rates 2 on land, 1 at sea; 100 km inland, 100 km offshore, 100 km sideways: port at 29.9 km along the coast, cost 330.9 (straight line 335.4).",
+  "why_not": ""
+ },
+ {
+  "card": "116",
+  "stated": 1,
+  "source": "https://api.openalex.org/works/doi:10.1214/ss/1177011926 - catalogue record with abstract of Robinson 1991: one prediction method estimates genetic merit in animal breeding and covers credibility theory for insurance premiums.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Premium: m+Z(xbar-m), Z=n/(n+k), k=within/between variance; bull: herd mean+w(ybar-herd mean), w=n/(n+k), k=residual/sire variance=(4-h^2)/h^2. This w gives the daughters' expected level (half the breeding value; double it for the bull itself).",
+  "answers": 1,
+  "example": "Heritability 0.25: k=15, so 15 daughters give weight 0.5 (simulated 0.50) and weight 0.9 needs 135 daughters.",
+  "why_not": ""
+ },
+ {
+  "card": "117",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2102.01716 - Monge-Kantorovich problem set up as assigning workers to firms, duals being wages and firm surplus; https://arxiv.org/html/2609.06277 puts Monge's soil and matching in one framework.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Soil: min sum c_xy pi_xy with fixed row and column sums; matching: max sum F_xy pi_xy with the same sums; c=-F. Duals: wage u_x+profit v_y>=F_xy, equality on matched pairs. Assumes transferable output and equal totals (or dummy partners).",
+  "answers": 1,
+  "example": "Outputs 10, 6 for worker 1 and 7, 5 for worker 2: match on the diagonal (15, not 13); worker 1 earns 1 to 3 more than worker 2.",
+  "why_not": ""
+ },
+ {
+  "card": "118",
+  "stated": 0,
+  "source": "none; one search, results only contrast slow viscous drag (linear) with fast drag (square of speed).",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bacterium: F=6 pi eta a v (Reynolds number about 0.00003); lorry: F=0.5 rho Cd A v^2 (Reynolds number about 4 million). Linear against square.",
+  "answers": 0,
+  "example": "Lorry with Cd*A of 6 m^2: 444 N at 40 km/h, 1774 N at 80 km/h, that is four times, not twice.",
+  "why_not": "same: lorry side described wrongly, air drag grows with the square of speed; answers: the doubling rule gives a wrong number; stated: no source, one search because same=0."
+ },
+ {
+  "card": "119",
+  "stated": 0,
+  "source": "none; one search, results contrast the sigmoid haemoglobin curve (Hill number about 2.7) with the plain hyperbola of independent single places.",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Haemoglobin: share=p^n/(p50^n+p^n), n about 2.7 (four coupled places); catalyst: share=p/(p+p_half), n=1. Equal only for a single-place carrier such as myoglobin.",
+  "answers": 0,
+  "example": "At three times the half-loading pressure haemoglobin is about 95 per cent loaded (n=2.7), not 75.",
+  "why_not": "same: haemoglobin side described wrongly, its four places cooperate; answers: the hyperbola gives a wrong number; stated: no source, one search because same=0."
+ },
+ {
+  "card": "120",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1707.04779 - capture by a cell with absorbing pores is treated with electrostatics: Laplace's equation, a capacitance fixes the total flux, Berg-Purcell formula given.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cell: J=4 pi D C c; conductor: Q=4 pi eps C V; same C (a length) from Laplace's equation. Sphere radius a with N discs radius s: C=a N s/(N s+pi a). Discs at one potential on a sphere no field enters; receptors catch perfectly. Card's 'almost as much' for a few thousand is too strong: about half.",
+  "answers": 1,
+  "example": "Cell radius 1 micrometre, receptors 1 nanometre: 3142 receptors give half the full uptake on 0.08 per cent of the surface; 30000 give 90 per cent.",
+  "why_not": ""
+ }
+]
