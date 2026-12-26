@@ -1,5 +1,5 @@
 """ROOM1: does the local 3B model fail a problem alone and solve it once told the rule?   Rules: research/preregistrations/ROOM1.md
-/usr/bin/python3 room.py pilot OUT | run OUT      python3 room.py read OUT | doubtful OUT | test | chances | wait"""
+/usr/bin/python3 room.py pilot OUT | run OUT      python3 room.py again OUT NEW | read OUT [NEW] | doubtful OUT | test | chances | wait"""
 import sys,os,json,re,time; H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); ITEMS=os.path.join(H,'..','..','results','ROOM1','written_and_checked.json')
 USED=24; TRIES=8; LIMIT=2000; THINK=False; TOL=.02
 def items(): return json.load(open(ITEMS))['items']
@@ -39,7 +39,13 @@ def figure(s,unit):
     if 'percent' in unit and 0<abs(v)<1: return v*100
     return v/1000 if unit.startswith('thousand') and v>=10000 else v
 def right(x,v): return v is not None and (v==x['answer'] if x['whole'] else abs(v-x['answer'])<=TOL*abs(x['answer']))
-def load(out): return [json.loads(l) for l in open(out)] if os.path.exists(out) else []
+def load(out):
+    """all tries of a file; marks corrected by the fresh agent (OUT.corrections.json: line number -> number or null) are put in, so that a resumed run and the reading use them"""
+    R=[json.loads(l) for l in open(out)] if os.path.exists(out) else []; c=out+'.corrections.json'
+    if os.path.exists(c):
+        X={x['n']:x for x in items()}
+        for i,v in json.load(open(c)).items(): t=R[int(i)]; t['value']=v; t['right']=right(X[t['n']],v); t['corrected']=True
+    return R
 def tally(R,n,arm):
     """right, without an answer (cut off, or ended without a readable number), tries made"""
     r=[t for t in R if t['n']==n and t['arm']==arm][:TRIES]; return sum(t['right'] for t in r),sum(t['value'] is None for t in r),len(r)
@@ -78,7 +84,7 @@ def rest(low=15,high=30,start=False):
         print(time.strftime('%H:%M'),f'battery {b}%, charger {w} W: waiting for {high}%',flush=True)
         while w<45 and b<high: time.sleep(60); b,w=power()
         print(time.strftime('%H:%M'),f'going on at {b}%, {w} W',flush=True)
-def solve(xs,out,arms,need,stop=lambda R:False):
+def solve(xs,out,arms,need,stop=lambda R:False,limit=LIMIT,move=0):
     """first arm for all problems, then the second"""
     rest(start=True); import gen; m,tok=gen.load(); f=open(out,'a')
     for arm in arms:
@@ -86,28 +92,36 @@ def solve(xs,out,arms,need,stop=lambda R:False):
         for x in xs:
             while need(load(out),x['n'],arm):
                 rest(); k=len([1 for t in load(out) if t['n']==x['n'] and t['arm']==arm]); t0=time.time()
-                seed=1000*x['n']+100*(arm=='told')+k
-                for s,w,d in gen.ask(m,tok,gen.chat(text(x,arm),THINK),2,LIMIT,seed): v=number(s,x['unit']) if d else None; f.write(json.dumps(dict(n=x['n'],arm=arm,k=k,seed=seed,limit=LIMIT,think=THINK,words=w,ended=d,value=v,right=right(x,v),sec=round(time.time()-t0),text=s),ensure_ascii=False)+'\n'); k+=1
+                seed=1000*x['n']+100*(arm=='told')+k+move
+                for s,w,d in gen.ask(m,tok,gen.chat(text(x,arm),THINK),2,limit,seed): v=number(s,x['unit']) if d else None; f.write(json.dumps(dict(n=x['n'],arm=arm,k=k,seed=seed,limit=limit,think=THINK,words=w,ended=d,value=v,right=right(x,v),sec=round(time.time()-t0),text=s),ensure_ascii=False)+'\n'); k+=1
                 f.flush(); print(time.strftime('%H:%M'),x['n'],arm,tally(load(out),x['n'],arm),flush=True)
 def hopeless(R,xs): return sum(tally(R,x['n'],'alone')[0]>=5 for x in xs)>len(xs)-COSTLY
 FORMULA={1,3,4,5,6,8,9,11,12,15,18,19,22,23,24}      # views that write the formula out; the others give the rule in words (10, 14, 21: a full recipe). Sorted by the fresh checker before any try
-def read(out,xs):
-    N={x['n'] for x in xs}; R=[t for t in load(out) if t['n'] in N]; stop=hopeless(R,xs)
-    if any(open_(R,x['n'],'alone') for x in xs) or (not stop and any(open_(R,x['n'],'told') for x in xs)): print('UNFINISHED, no reading'); return 'UNFINISHED'
-    if len({(t.get('limit'),t.get('think')) for t in R})>1: print('MIXED LIMITS, no reading'); return 'UNFINISHED'
-    if stop: print('alone, right of 8:',{x['n']:tally(R,x['n'],'alone')[0] for x in xs}); print('READING: TOO EASY (told not tried)'); return 'TOO EASY'
+def labels(R,xs): return {x['n']:label(*tally(R,x['n'],'alone')[:2],*tally(R,x['n'],'told')[:2]) for x in xs}
+def unfinished(R,xs): return any(open_(R,x['n'],'alone') for x in xs) or (not hopeless(R,xs) and any(open_(R,x['n'],'told') for x in xs))
+def read(out,xs,again=None):
+    """again: file of the second attempt at the open problems (reading 3); its tries replace the first ones of these problems"""
+    N={x['n'] for x in xs}; R=[t for t in load(out) if t['n'] in N]; bad='UNFINISHED' if unfinished(R,xs) else ''
+    if again and not bad:
+        want={n for n,l in labels(R,xs).items() if l=='OPEN'}; S=load(again)
+        if {t['n'] for t in S}!=want: bad='UNFINISHED'
+        R=[t for t in R if t['n'] not in want]+S
+        if any(open_(R,x['n'],arm) for x in xs if x['n'] in want for arm in('alone','told')): bad='UNFINISHED'
+    if any(len({(t.get('limit'),t.get('think')) for t in R if t['n']==n})>1 for n in N) or (not again and len({(t.get('limit'),t.get('think')) for t in R})>1): bad='UNFINISHED (tries with different limits in one place)'
+    if bad: print(bad+', no reading'); return 'UNFINISHED'
+    if hopeless(R,xs): print('alone, right of 8:',{x['n']:tally(R,x['n'],'alone')[0] for x in xs}); print('READING: TOO EASY (told not tried)'); return 'TOO EASY'
     L={}
     for x in xs:
         a,ma,na=tally(R,x['n'],'alone'); t,mt,nt=tally(R,x['n'],'told'); l=L[x['n']]=label(a,ma,t,mt); g=lambda arm:[r['value'] for r in R if r['n']==x['n'] and r['arm']==arm]
         print(f"{x['n']:3d} {l:7s} alone {a} of {na} ({ma} without answer), told {t} of {nt} ({mt})",'| view: formula' if x['n'] in FORMULA else '| view: words','| answer',x['answer'],'| alone',g('alone'),'| told',g('told'))
     for arm in('alone','told'): r=[q for q in R if q['arm']==arm]; print(arm,'tries',len(r),'cut off',sum(not q['ended'] for q in r),'ended without a number',sum(q['ended'] and q['value'] is None for q in r),'mean length',round(sum(q['words'] for q in r)/max(len(r),1)),'minutes in all',round(sum(q['sec'] for q in r)/120))
     c=lambda w,S=None:sum(l==w for n,l in L.items() if S is None or n in S); e=c('EASY'); print(f"usable {c('USABLE')} of {len(xs)-e} that are not easy; easy {e}, open {c('OPEN')}, hard {c('HARD')}, other {c('-')}")
-    D=[t for t in R if doubtful(t,next(x for x in xs if x['n']==t['n']))]; print('tries whose reading by the program is doubtful:',len(D),'(room.py doubtful OUT lists them without the arm)')
+    D=[t for t in R if doubtful(t,next(x for x in xs if x['n']==t['n']))]; print('tries whose reading by the program is doubtful:',len(D),'of them already decided:','%d'%sum(bool(t.get('corrected')) for t in D),'(room.py doubtful OUT lists the others without the arm)')
     print('usable by kind of view: formula',c('USABLE',FORMULA),'of',len(FORMULA&N),'| rule in words',c('USABLE',N-FORMULA),'of',len(N-FORMULA)); v=verdict(list(L.values())); print('READING:',v); return v
 def doubtful(t,x):
     """marked wrong or unanswered although the end holds a number within 2% of the answer, or marked right although it offers several numbers"""
     e=[l for l in t['text'].split('</think>')[-1].split('\n') if l.strip()][-3:]; q=[float(k) for k in re.findall(NUM,re.sub(r'(?<=\d),(?=\d{3})','',' '.join(e)))]; near=lambda v:abs(v-x['answer'])<=TOL*abs(x['answer'])
-    return t['ended'] and (any(map(near,q)) if not t['right'] else any(not near(v) for v in [float(k) for k in re.findall(NUM,re.sub(r'(?<=\d),(?=\d{3})','',e[-1] if e else ''))]))
+    return bool(t.get('text')) and t['ended'] and (any(map(near,q)) if not t['right'] else any(not near(v) for v in [float(k) for k in re.findall(NUM,re.sub(r'(?<=\d),(?=\d{3})','',e[-1] if e else ''))]))
 def test():
     import random,tempfile,io,contextlib
     for t,v in(('x\nANSWER: 1,234.5 m',1234.5),('ANSWER: 6.8 × 10^-2',.068),('ANSWER: \\boxed{17.08}',17.08),('**ANSWER:** 7',7),('**ANSWER: 7**',7),('ANSWER: 5 then\nANSWER: 6',6),('no',None),('ANSWER: 1/8',.125),('ANSWER: $6.8 \\times 10^{-2}$',.068),('<think>ANSWER: 3</think> ANSWER: 4',4),('ANSWER: 17890.5 bit/s',17890.5),('ANSWER: −12',-12),
@@ -131,7 +145,16 @@ def test():
         os.unlink(f.name); return v
     e=('r'*8,'w'*8); u=('w'*8,'r'*8); h=('w'*8,'w'*8); c=('m'*8,'r'*8); k=('w'*8,'m'*8); o=('wrwrwrwr','wrwrwrwr'); l=('w'*8,'wwwwwrrr'); d=('wwwwrrrr','w'*8)
     for K,v in(([u]*10+[h]*14,'ROOM'),([e]*13+[u]*11,'ROOM'),([u]*14+[k]*10,'ROOM'),([e]*12+[u]*9+[o]*3,'ROOM, BUT COSTLY'),([e]*13+[k]*11,'NO VERDICT'),([c]*14+[h]*10,'NO VERDICT'),([e]*19+[u]*5,'TOO EASY'),([e]*14+[u]*5+[o]*5,'TOO EASY'),([h]*14+[o]*10,'TOO HARD'),([o]*20+[u]*4,'TOO FEW'),([e]*12+[u]*5+[h]*7,'TOO FEW'),([l]*24,'TOO FEW'),([d]*24,'TOO FEW'),([k]*24,'NO VERDICT')): assert whole(K).startswith(v) and (v!='ROOM' or whole(K)=='ROOM'),(v,whole(K))
-    assert whole([u]*24,2)=='UNFINISHED' and whole([u]*24,60)=='UNFINISHED'; print('answer reader, early stop and all readings: all right')
+    assert whole([u]*24,2)=='UNFINISHED' and whole([u]*24,60)=='UNFINISHED'
+    # second attempt at open problems, and corrected marks: made-up files
+    d=tempfile.mkdtemp(); f,g=os.path.join(d,'a'),os.path.join(d,'b'); xs=[dict(n=n,answer=1) for n in range(1,25)]
+    def put(p,R): open(p,'w').write(''.join(json.dumps(t)+'\n' for t in R))
+    def quiet(*a):
+        with contextlib.redirect_stdout(io.StringIO()): return read(*a)
+    put(f,[dict(t,limit=1) for n,(A,T) in enumerate([k]*11+[h]*13,1) for t in play(A,T,n)]); B=[dict(t,limit=2) for n in range(1,12) for t in play(*u,n)]
+    assert quiet(f,xs).startswith('NO VERDICT'); put(g,B); assert quiet(f,xs,g)=='ROOM'; put(g,B[:-2]); assert quiet(f,xs,g)=='UNFINISHED'; put(g,[t for t in B if t['n']>1]); assert quiet(f,xs,g)=='UNFINISHED'; put(g,B+[dict(B[0],limit=1)]); assert quiet(f,xs,g)=='UNFINISHED'
+    R=play('w'*8,'r'*8,4); put(f,R); assert not open_(load(f),4,'told'); w=items()[3]['answer']; json.dump({'0':w,'1':w},open(f+'.corrections.json','w')); R=load(f); assert tally(R,4,'alone')[0]==2 and tally(R,4,'told')[0]==len([t for t in R if t['arm']=='told'])
+    json.dump({'0':w,'1':w,'2':w},open(f+'.corrections.json','w')); R=load(f); assert open_(R,4,'told')==(tally(R,4,'told')[2]<8 and tally(R,4,'told')[0]<6); print('answer reader, early stop and all readings: all right')
 def chances():
     """exact: chance of each label for true shares alone/told and shares without an answer; then of the readings if all 24 problems are alike"""
     from math import comb
@@ -145,6 +168,7 @@ if __name__=='__main__':
     elif sys.argv[1]=='wait': rest(start=True)
     elif sys.argv[1]=='pilot': solve([x for x in items() if x['n'] in range(25,31)],sys.argv[2],('alone','told'),lambda R,n,arm:tally(R,n,arm)[2]<2); R=load(sys.argv[2]); print('TRIAL without an answer:',{a:'%d of %d'%(sum(t['value'] is None for t in R if t['arm']==a),sum(t['arm']==a for t in R)) for a in('alone','told')})
     elif sys.argv[1]=='run': solve(items()[:USED],sys.argv[2],('alone','told'),open_,lambda R:hopeless(R,items()[:USED]))
-    elif sys.argv[1]=='read': read(sys.argv[2],items()[:USED])
+    elif sys.argv[1]=='again': xs=items()[:USED]; R=load(sys.argv[2]); assert not unfinished(R,xs) and verdict(list(labels(R,xs).values())).startswith('NO VERDICT'); solve([x for x in xs if labels(R,xs)[x['n']]=='OPEN'],sys.argv[3],('alone','told'),open_,limit=2*LIMIT,move=20)
+    elif sys.argv[1]=='read': read(sys.argv[2],items()[:USED],*sys.argv[3:4])
     elif sys.argv[1]=='doubtful':
-        X={x['n']:x for x in items()}; [print(json.dumps(dict(id=i,problem=t['n'],unit=X[t['n']]['unit'],end=t['text'][-300:]),ensure_ascii=False)) for i,t in enumerate(load(sys.argv[2])) if doubtful(t,X[t['n']])]
+        X={x['n']:x for x in items()}; [print(json.dumps(dict(id=i,problem=t['n'],unit=X[t['n']]['unit'],end=t['text'][-300:]),ensure_ascii=False)) for i,t in enumerate(load(sys.argv[2])) if doubtful(t,X[t['n']]) and not t.get('corrected')]
