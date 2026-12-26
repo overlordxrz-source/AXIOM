@@ -1,0 +1,222 @@
+[
+ {
+  "card": "001",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2406.04782 : localization, first foreseen for electrons, is measured for surface water waves in a canal with random bed; amplitude decays exponentially with a localization length.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Electron: (t, r) from a product of random 2x2 transfer matrices, <ln T> = -L/xi, resistance ~ (1-T)/T. Water: (g h(x) eta')' + w^2 eta = 0 over random steps, again a product of random 2x2 matrices, <ln T> = -L/xi. Energy corresponds to w^2 (through wavenumber); lossless idealisation, one channel.",
+  "answers": 1,
+  "example": "Random-phase chain rule: 40 bed steps between 4 m and 1 m depth, r=1/3 each: typical T=(8/9)^40=0.009 (direct simulation of ln T: -4.69 against -4.71).",
+  "why_not": ""
+ },
+ {
+  "card": "002",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Countercurrent_exchange : one mechanism for heat and chemicals between opposite flows, driven by the local difference; names fish gills and heat cases; parallel flow moves about half.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Gill: dPw/dx = -(D'/(Vw*bw))*(Pw-Pb), blood likewise in the opposite direction, D' per length. Exchanger: dTh/dx = -(UA'/Ch)*(Th-Tc), cold stream likewise. D = UA, flow times capacitance = heat capacity rate. Holds with constant oxygen capacitance of blood (standard idealisation; the real blood curve is bent).",
+  "answers": 1,
+  "example": "Equal capacity rates, transfer units D/(V*b)=2: oxygen extraction 2/3=0.67 opposite flow, (1-e^-4)/2=0.49 parallel flow.",
+  "why_not": ""
+ },
+ {
+  "card": "003",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Residence_time : one residence-time concept for oceans, lakes and groundwater and for supply chains (lead time); steady content over throughput, there called Little's law.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ocean: tau = M / F (amount over river input, steady state). Warehouse: W = L / lambda (stock over deliveries per time, steady state). Identical ratio.",
+  "answers": 1,
+  "example": "Warehouse 600 crates, 20 in per day: 30 days. Sodium 1.47e22 g, input 2.05e14 g/yr: about 7e7 years.",
+  "why_not": ""
+ },
+ {
+  "card": "004",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Impedance_matching : gives each optical medium a wave impedance (inverse to index) and uses the transmission-line reflection equation for light at an interface; mentions antireflection coatings.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Optics: r=(n0-n1)/(n0+n1), quarter layer R=((n0*ns-n1^2)/(n0*ns+n1^2))^2. Line: r=(Y0-Y1)/(Y0+Y1), quarter section R=((Y0*Ys-Y1^2)/(Y0*Ys+Y1^2))^2. n = Y; normal incidence, non-magnetic, lossless. Share means amplitude; power share is its square.",
+  "answers": 1,
+  "example": "Glass 1.52 in air: layer index sqrt(1.52)=1.233 gives zero glare; a 1.38 layer leaves 1.26 % (bare 4.26 %).",
+  "why_not": ""
+ },
+ {
+  "card": "005",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1702.07583 : rotation plays the magnetic field, the equator the edge; band-number difference 2 equals two eastward gap-crossing waves, as at quantum Hall edges.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: number of one-way boundary modes in the gap = C(side 1) - C(side 2). Insulator: Chern numbers of electron bands, field B. Ocean: Chern numbers of shallow-water bands with Coriolis parameter f; f changes sign at the equator. Meant is the insulator with broken time reversal (quantum Hall kind); protection only inside the frequency gap.",
+  "answers": 1,
+  "example": "Band number changes by 2 across the equator: 2 one-way waves. Check at frequency 0.5 (beta-plane units): only Kelvin k=0.5 and Yanai k=-1.5 cross.",
+  "why_not": ""
+ },
+ {
+  "card": "006",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Cylinder_stress : hoop stress, first worked out for steam boilers and used for pipes, is applied in its medicine part to vessel walls and growing aneurysms.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Artery: sigma = P*r/t (Laplace, tension T = P*r). Boiler: sigma = P*r/t (thin-walled cylinder). Identical; thin wall and cylindrical shape assumed, crude for a real artery or a ball-shaped bulge (P*r/2t).",
+  "answers": 1,
+  "example": "100 mmHg, wall 1.5 mm: radius 1 cm gives 89 kPa, bulge of radius 2.5 cm gives 222 kPa.",
+  "why_not": ""
+ },
+ {
+  "card": "007",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Experience_curve_effects : starts from task time shrinking with repetition (memory experiments) and names Wright's aircraft result, 20 % less per doubling, as that relation's first industrial measurement.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Wright (unit form): C(n) = C1*n^(-b), b = -log2(progress ratio). Practice: T(n) = T1*n^(-b). Same power law; a factory rate 1-2^(-b) is a rewriting of the exponent. For single persons the power form is the standard description but is disputed (exponential).",
+  "answers": 1,
+  "example": "First trial 10 min, second 8 min (80 % curve, b=0.322): trial 1000 takes 10*1000^-0.322 = 1.08 min.",
+  "why_not": ""
+ },
+ {
+  "card": "008",
+  "stated": 1,
+  "source": "https://web.mit.edu/16.unified/OldFiles/www/FALL/thermodynamics/notes/node118.html : heat rate acts as current, temperature difference as voltage, L/(kA) as resistance; layers one behind another add up like resistors in a row.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Wall: Q = dT / sum(L_i/(k_i*A)), each layer dT_i = Q*L_i/(k_i*A). Resistors: I = U / sum(R_i), U_i = I*R_i. Identical in steady state with constant conductivities.",
+  "answers": 1,
+  "example": "0.1 m brick (k=0.7) plus 0.1 m insulation (k=0.04), 20 degrees: R=2.643, heat loss 7.57 W per square metre.",
+  "why_not": ""
+ },
+ {
+  "card": "009",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Leontief_production_function : says the fixed-proportions production function has the same form as Liebig's minimum law of ecology and agronomy; the scarcest factor sets output.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Crop: Y = min_i(N_i/a_i), N_i nutrient supply, a_i need per kg yield. Production: q = min(z1/a, z2/b). Identical; marginal value of a non-limiting item is 0 (unless two are tied).",
+  "answers": 1,
+  "example": "N 120 kg at 0.025 per kg, P 15 kg at 0.004: yield min(4800, 3750)=3750 kg; one more kg P gives 250 kg, one more kg N gives 0.",
+  "why_not": ""
+ },
+ {
+  "card": "010",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Zimm%E2%80%93Bragg_model : helix-coil chain with neighbour weights s and sigma, solved by a 2x2 transfer matrix, is said to be equivalent to the one-dimensional Ising model.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Helix: Z from matrix [[s,1],[sigma*s,1]]. Spin chain: matrix [[e^(K+h),e^-K],[e^-K,e^(K-h)]]. Same eigenvalues up to a common factor with s=e^(2h), sigma=e^(-4K). Protein helix exactly; DNA only when loop entropy is left out; h depends on temperature.",
+  "answers": 1,
+  "example": "sigma=1e-4 at the midpoint s=1: half the units helical, mean stretch 1+e^(2K)=1+1/sqrt(sigma)=101 units (checked from the eigenvalue).",
+  "why_not": ""
+ },
+ {
+  "card": "011",
+  "stated": 0,
+  "source": "none; one search gave only pages that contrast dry friction with viscous film drag",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Brake: F = mu*N, independent of speed. Oil film: F = eta*A*v/h, proportional to speed, no direct dependence on pressing force at given film thickness. Different.",
+  "answers": 0,
+  "example": "Film 0.1 Pa s, 0.01 m2, 0.1 mm: 10 N at 1 m/s, 20 N at 2 m/s; the brake rule would wrongly predict no change.",
+  "why_not": "stated: no source found, sources contrast the two. same: film drag grows with speed and is not proportional to load. answers: brake rule gives a wrong number for the film."
+ },
+ {
+  "card": "012",
+  "stated": 0,
+  "source": "none found: four searches; two opened pages (fixation index; a segregation divergence index) treat one side only; four pages would not open",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Genetics: F_ST = Var_w(p_i)/(p(1-p)) = 1 - H_S/H_T, H = 2p(1-p). Segregation: variance ratio (eta squared) V = sum(t_i*(p_i-P)^2)/(T*P*(1-P)) = 1 - within mixed pairs/total mixed pairs. Identical if the same group weights are used for mean and variance.",
+  "answers": 1,
+  "example": "Two districts holding 25 % and 75 % of people, shares 0.2 and 0.6: V=0.03/0.25=0.12; mixed pairs 0.44 against 0.50, shortfall 0.12.",
+  "why_not": "stated: no opened page connects the two sides"
+ },
+ {
+  "card": "013",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Legendre_transformation : one transform makes a firm's best profit as function of price from its cost curve, and pressure-dependent energies from volume-dependent ones.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Firm: pi(p) = max_q[p*q - C(q)], dpi/dp = q. Gas at fixed T: G(P) = min_V[F(V) + P*V], dG/dP = V. With V=-q, F=C: pi = -G. The energy meant must be the Helmholtz energy at fixed temperature; both curves convex.",
+  "answers": 1,
+  "example": "C=q^2, price 6: pi=p^2/4=9 and dpi/dp=3, which is the best output q=3 (numerical maximum agrees).",
+  "why_not": ""
+ },
+ {
+  "card": "014",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Maximum_cut : lowest state of an Ising spin glass on a graph is the heaviest cut when edge weights are minus the couplings; shows the energy rewriting.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cut: W(s) = sum w_ij*(1-s_i*s_j)/2. Spins: H(s) = -sum J_ij*s_i*s_j with J=-w, so H = sum(w) - 2*W. Lowest H = largest W (no outer field, pair couplings only).",
+  "answers": 1,
+  "example": "Triangle with weights 1, 2, 3: lowest energy -4, so largest cut (6+4)/2 = 5 (all 8 splits tried).",
+  "why_not": ""
+ },
+ {
+  "card": "015",
+  "stated": 0,
+  "source": "none found: four searches; three pages opened (encyclopedia on Gunther, two arXiv papers on scalability functions) do not mention enzyme kinetics",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Computer: C(N) = N/((1-a) + (a-b)*N + b*N^2) times one-processor rate. Enzyme: v = V*S/(K + S + S^2/Ki). Equal with K=(1-a)/(a-b), Ki=(a-b)/b, V=1/(a-b); peak at sqrt((1-a)/b) = sqrt(K*Ki). Needs a>b (contention above coherency cost), the usual case.",
+  "answers": 1,
+  "example": "Contention 0.05, coherency 0.0002: best number sqrt(0.95/0.0002)=68.9, about 69 processors, speed-up 12.9.",
+  "why_not": "stated: no opened page connects the two sides"
+ },
+ {
+  "card": "016",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/0705.0010 : for Ising spins the extra Bethe-Peierls field from a neighbour is called a message in belief propagation, whose uses include decoding (turbo codes).",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Decoder: tanh(m_out/2) = product of tanh(m_in/2) over the other bits of a check; bit log-ratio = channel term + sum of m. Spins: tanh(u) = tanh(J)*product of tanh(h_k), h = field + sum of u (in units of temperature). Equal with m=2u and check coupling J to infinity.",
+  "answers": 1,
+  "example": "Three bits, one even check, flip chance 0.1, received 1,0,0: cavity-field sum gives first bit mean -0.328, chance of 1 is 0.664; full enumeration agrees.",
+  "why_not": ""
+ },
+ {
+  "card": "017",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1901.06303 : elastic medium in its incompressible limit follows the slow-flow equations, displacement standing for velocity and shear modulus for viscosity; results are carried across.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Mantle: eta*lap(v) = grad(p) - f, div v = 0 (inertia dropped, constant Newtonian viscosity). Rubber: G*lap(u) = grad(p) - f, div u = 0 (small strain, incompressible). Identical with v=u, eta=G; stress has the same form too.",
+  "answers": 1,
+  "example": "Stokes drag 6*pi*eta*R*v carried over: ball R=1 cm bonded in rubber G=1e5 Pa, moved 1 mm, needs 6*pi*G*R*u = 18.8 N.",
+  "why_not": ""
+ },
+ {
+  "card": "018",
+  "stated": 1,
+  "source": "https://mpp-lsm.github.io/mpp-doc/tech_guide/mlc/leaf_boundary_layer_model : for leaves, heat and vapour get the same flat-plate correlation, Sherwood with Schmidt number exactly as Nusselt with Prandtl number.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Leaf: Sh = 0.664*Re^(1/2)*Sc^(1/3), flux = g*(c_leaf-c_air). Plate: Nu = 0.664*Re^(1/2)*Pr^(1/3), flux = h*(T_plate-T_air). Same law; g = h/(rho*cp)*(D/alpha)^(2/3). Concerns the air layer with uniform surface vapour, not the pores inside the leaf.",
+  "answers": 1,
+  "example": "Plate h=25 W/m2K, rho*cp=1200, D/alpha=1.164: vapour conductance 0.0208*1.106=0.0230 m/s.",
+  "why_not": ""
+ },
+ {
+  "card": "019",
+  "stated": 0,
+  "source": "none; one search gave pages that use the fourth-power difference as the driving quantity and call plain temperature difference unsuitable",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Radiation: q = eps*sigma*(T1^4 - T2^4), absolute temperatures. Resistor: I = (U1 - U2)/R. Only linear in temperature for small differences, which a white-hot against an ice-cold plate is not.",
+  "answers": 0,
+  "example": "Cold plate 273 K, black: difference 700 gives 50.5 kW/m2, difference 1400 gives 444 kW/m2: 8.8 times, not twice.",
+  "why_not": "stated: no source says radiated heat goes with plain temperature difference here. same: fourth-power law, not linear. answers: doubling rule gives a wrong number (8.8 times instead of 2)."
+ },
+ {
+  "card": "020",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Bin_packing_problem : packing problem linked to cutting stock (its general form) and to virtual machines on servers; largest-first filling stays within about 11/9 of optimum.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Bars: min number of bars with sum of lengths in each <= L, every order in one bar. Servers: min number of servers with sum of demands in each <= C, every program on one server. Identical for one resource per server and no saw loss.",
+  "answers": 1,
+  "example": "Capacity 10, demands 6,5,5,4,3,3,2,2: largest-first fills 3 servers, and 30/10=3 is the lower limit, so optimal.",
+  "why_not": ""
+ }
+]
