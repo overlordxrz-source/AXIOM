@@ -35,4 +35,4 @@ Tries stop as soon as no further try can change this label (checked against all 
 **Forecasts** (18:32, before any counted try and before the trial; earlier ones were made for earlier rules): room .10; costly .27; no verdict .12; too easy .10; too hard .20; too few .21.
 *After the trial, 19:16, still before any counted try:* room .04; costly .22; no verdict .02; too easy .05; too hard .25; too few .42. These go into the ledger.
 
-*Noted 26 December 2026, 22:16: an agent that was only testing the project's start page opened `results/ROOM1/run_log.txt` for the running speed and saw counts of about the first ten problems, arm alone. It passed no figure on, has no part in this run, and nothing here was changed.*
+*Noted 26 December 2026, 22:14: an agent that was only testing the project's start page opened `results/ROOM1/run_log.txt` for the running speed and saw counts of about the first ten problems, arm alone. It passed no figure on, has no part in this run, and nothing here was changed.*
