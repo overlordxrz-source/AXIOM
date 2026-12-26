@@ -1,0 +1,696 @@
+% Standalone LaTeX source. Compile twice with pdfLaTeX, or once with Tectonic.
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Optimal adaptive queries for weighted threshold insertion},
+  pdfauthor={Dimitar Vagalinski},
+  pdfsubject={Exact minimax regret for insertion into a sorted list},
+  pdfkeywords={adaptive queries, minimax regret, information-based complexity}
+}
+\setlength{\textwidth}{5.99in}
+\setlength{\textheight}{8.84in}
+\calclayout
+\raggedbottom
+% Start major arguments on a fresh page when the current page is nearly full.
+\newcommand{\sectionbreakifneeded}{\par\ifdim\pagetotal>.74\textheight\newpage\fi}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\E}{\mathbb E}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+
+\title[Adaptive queries for weighted threshold insertion]
+  {Optimal adaptive queries for\\ weighted threshold insertion}
+\author{Dimitar Vagalinski}
+\date{26 December 2026}
+\keywords{Adaptive queries, minimax regret, information-based complexity}
+
+\begin{document}
+\begin{abstract}
+A reader inspects \(K\) entries of a sorted list of length \(n\)
+before learning which threshold to insert. Each misplaced entry costs
+its distance from the threshold times a weight that halves at each rank.
+We determine the exact minimax regret for deterministic queries, both
+with and without randomization of the insertion slot. Two rounds of
+queries suffice. For \(1\le K<n\), a rank can be the first query of
+an optimal reader exactly when it is at most \(K\) and has the same
+parity as \(K\). With a deterministic slot, the fractional saving over
+the best fixed query set has supremum
+\(4/13\), which is not attained.
+For every \(1\le K<n\), randomizing the queries strictly improves on
+randomizing the slot alone.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+A list of prices is known to be sorted. A reader can inspect a few
+prices now and must later decide where a new price belongs. Inspecting
+the first entries looks attractive when mistakes there are the most
+expensive. Yet the second price puts an upper bound on the first. If
+that bound is small enough, the reader can spend a query elsewhere.
+
+Let \(0\le a_1\le\cdots\le a_n\le 1\), where \(n\ge1\). A query at rank
+\(i\) reveals \(a_i\) exactly. After \(K\) queries, a threshold
+\(t\in[0,1]\) is revealed. Choosing slot \(j\in\{0,\ldots,n\}\) places
+\(t\) after the first \(j\) entries and incurs loss
+\begin{equation}\label{eq:cost}
+ c_a(j,t)=\sum_{i\le j}\lambda_i\pos{a_i-t}
+            +\sum_{i>j}\lambda_i\pos{t-a_i},
+ \qquad \lambda_i=2^{-(i+1)},
+\end{equation}
+where \(x_+=\max\{x,0\}\). A reader who knows the entire list can
+achieve zero loss, so the loss is also the regret. Moving from slot
+\(i-1\) to slot \(i\) changes the loss by \(\lambda_i(a_i-t)\). A slot
+therefore has zero loss when it separates the entries below \(t\)
+from those above it.
+
+\subsection{Three prices and two queries}
+Suppose only one price is hidden and its neighbors restrict it to
+\([\ell,h]\). A deterministic reader can treat it as the midpoint,
+giving worst loss \(\lambda_i(h-\ell)/2\). At the midpoint threshold
+the two possible endpoint prices force this bound. Hence the best
+fixed pair of queries for three prices is \(\{1,2\}\), with regret
+\(1/32\).
+
+Now read \(a_2=v\) first. Leaving \(a_1\) hidden costs at most \(v/8\).
+Leaving \(a_3\) hidden costs at most \((1-v)/32\). Query \(a_3\)
+when \(v<1/5\) and \(a_1\) otherwise. The two bounds agree at \(1/5\),
+so the worst loss falls to \(1/40\), a reduction of one fifth.
+
+For the matching lower bound, answer both queries from \((0,1/5,2/5)\). The missed price can range between its neighbors,
+using \(0\) and \(1\) at the boundaries. The three possible widths are
+\(1/5,2/5,4/5\), in rank order. Each gives worst loss \(1/40\) because
+the hidden price can be either endpoint without changing the answers.
+
+\subsection{Model and main results}
+A deterministic reader chooses each new index from the indices and
+values observed so far. The slot rule uses this transcript and \(t\).
+We allow \(0\le K\le n\) distinct queries. A strategy using fewer can
+always ignore additional observations. Define
+\[
+ A(n,K)=\inf_{\pi}\ \sup_{a,t}\ c_a\bigl(j_\pi(a,t),t\bigr)
+\]
+for deterministic queries and a deterministic slot, where
+\(j_\pi(a,t)\) is the slot that strategy \(\pi\) chooses from its
+transcript on \(a\) and from \(t\). Write \(A^*(n,K)\) for the value
+when the queries are still deterministic but the slot may be drawn from
+a distribution depending on the transcript and on \(t\), and the loss
+is replaced by its expectation. In both games the reader has no
+information about \(t\) during the queries. In all randomized games the
+pair \((a,t)\) is fixed independently of the random choices. This order
+of moves matters once the queries are random: an adversary who could
+choose \((a,t)\) after the reader's query strategy has been drawn would
+bring the value back to \(A^*(n,K)\).
+
+For integers \(m\ge0\), put
+\[
+ U(m)=\frac{1-2^{-m}}{6-4\cdot 2^{-m}},\qquad
+ U^*(m)=\frac{1-2^{-m}}{8},\qquad
+ s_m=\floor{\frac{2^m}{3}} .
+\]
+The functions \(U\) and \(U^*\) give the respective costs of leaving \(m\) prices
+unobserved on the unit interval. The integer \(s_m\) will arise from
+summing the contributions of alternate ranks.
+
+\begin{theorem}\label{thm:main}
+For either \((H,V)=(A,U)\) or \((H,V)=(A^*,U^*)\), the minimum is
+attained. We have \(H(n,n)=0\), and for \(0\le K<n\),
+\begin{equation}\label{eq:main}
+ \frac{1}{H(n,K)}=\frac{2^K}{V(n-K)}+\frac{s_K}{V(1)} .
+\end{equation}
+For \(1\le K<n\), the possible first queries of optimal readers are
+exactly
+\[
+ P=\{i\in\{1,\ldots,K\}: i\equiv K\pmod 2\}.
+\]
+An optimal reader can query \(P\) in any order, then choose all
+remaining queries at once.
+\end{theorem}
+
+The first term in \eqref{eq:main} is the reciprocal of the regret incurred
+by reading the first \(K\) prices. The second term measures the gain from
+adaptation in the same units.
+
+The proof uses the same weighted path twice.
+In the upper bound, the reader uses the observed prices to select
+one block it can afford to leave unread. In the lower bound, a
+recursion for maximum-weight independent sets on the path yields
+answers that force every reader to miss a block of at least the claimed cost.
+
+Section~\ref{sec:comparison} compares full adaptation with adapting
+only the last two queries.
+Section~\ref{sec:random} shows why a random choice of queries can
+improve even on \(A^*\).
+
+\subsection{Related work}
+The distinction between fixed and adaptive information also arises
+in the approximation of linear operators from linear measurements.
+Krieg, Novak and Ullrich~\cite{KNU} study how adaptation and
+randomization affect that problem on convex input sets. For convex sets that
+need not be symmetric, their second paper~\cite{KNU2} compares \(n\) adaptive or
+randomized measurements with affine methods of rank \(2n-1\) and limits
+the gain by a factor of order \(n\).
+The sorted lists considered here form such a set, but the decision is a
+discrete slot for a threshold revealed after the measurements, so the
+target is not linear. The monotone case shows how much the target
+matters. For the integral of a monotone function,
+Kiefer~\cite{Kiefer} showed that no deterministic adaptive method
+improves on the trapezoidal rule, and Novak~\cite{Novak} found that
+adaptation helps when it is combined with randomization
+(see the discussion in~\cite{GGM}). In the present problem deterministic
+adaptation already helps, and random queries help further.
+Gaillard, Gerchinovitz and de Montbrun~\cite{GGM} use sequential
+evaluations to approximate a monotone function in \(L^p\). In the
+present problem, a single threshold can expose uncertainty in only
+one part of the list. In sorting under uncertainty, Halld\'orsson
+and de Lima~\cite{HL} study the cost of queries that resolve uncertain
+values sufficiently to order the items. Erlebach, Hoffmann and
+de Lima~\cite{EHL} minimize the number of rounds when several such
+queries are made in parallel. Our ranks are given in
+advance, and the query budget is fixed.
+
+\sectionbreakifneeded
+\section{The cost of an unread interval}\label{sec:run}
+
+Fix the transcript of a deterministic reader. Every sorted list agreeing
+with the observations produces the same transcript, by induction on the
+queries. We may therefore optimize the slot separately for each transcript
+and threshold. Write \(a_0=0\) and \(a_{n+1}=1\), and treat these two
+boundary values as known. A \emph{run} is a maximal interval of
+unqueried indices. The value interval of the run \(\{i+1,\ldots,i+m\}\)
+is \((a_i,a_{i+m+1})\), and its boundary slots are \(i\) and \(i+m\).
+
+\begin{lemma}\label{lem:run}
+Let \(\mathcal C\) be the set of sorted lists that agree with the
+transcript. Let \(\sigma\) range over slots when \(V=U\) and over
+probability distributions on slots when \(V=U^*\). Then
+\begin{equation}\label{eq:run}
+ \sup_{t\in[0,1]}\ \min_{\sigma}\ \max_{x\in\mathcal C}\
+ \E_{j\sim\sigma}\,c_x(j,t)
+ =\max_{\text{runs } \{i+1,\ldots,i+m\}}
+       2^{-i}(a_{i+m+1}-a_i)V(m),
+\end{equation}
+where an empty maximum is zero. For any one run, two completions that set
+the entire run to its lower or upper endpoint already force its term.
+\end{lemma}
+
+\begin{proof}
+The open value intervals of distinct runs are disjoint. If \(t\)
+lies in none of them, a zero-loss slot is known, including when
+\(t\) equals an observed value. Otherwise, write
+\(t=\ell+(h-\ell)\theta\) in the unique such interval \((\ell,h)\).
+Moving a slot outside that run to its nearest boundary can only reduce
+the loss. For slots in the run, including its boundaries, all charges
+come from that run. Normalizing the prices to \([0,1]\) and indexing
+them from \(1\) multiplies the normalized loss by \(2^{-i}(h-\ell)\)
+when we return to the original coordinates.
+
+For a normalized run of length \(m\), let
+\[
+ W=\sum_{r=1}^m\lambda_r=\frac{1-2^{-m}}{2},\qquad
+ L_j=\sum_{r=1}^j\lambda_r,\qquad R_j=W-L_j .
+\]
+The constant lists of ones and zeros cost \(L_j(1-\theta)\) and
+\(R_j\theta\), respectively. No list costs more than their maximum.
+Indeed, if \(q\) entries are strictly below \(\theta\), then a slot
+\(j\ge q\) can be charged only on the left, and a slot \(j\le q\)
+only on the right.
+
+\smallskip\noindent\emph{Deterministic slot.}
+For \(L_j/W\le\theta\le L_{j+1}/W\), the best worst loss is
+\[
+ \min\{R_j\theta,\ L_{j+1}(1-\theta)\}.
+\]
+Among slots up to \(j\) the first expression is optimal, and among
+the remaining slots the second is optimal. The two lines cross in
+this interval, since their order reverses at the endpoints. Hence
+the maximum over thresholds is
+\[
+ \max_{0\le j<m}\left(\frac1{R_j}+\frac1{L_{j+1}}\right)^{-1}
+ =\left(\frac1W+4\right)^{-1}=U(m).
+\]
+The maximum occurs at \(j=0\) because \(L_1=1/4\), while for \(j\ge1\)
+we have \(R_j<1/4\) and \(L_{j+1}\le W\).
+
+\smallskip\noindent\emph{Randomized slot.}
+For a random slot \(J\), put \(X=\E L_J\). The two constant lists
+give expected losses \(X(1-\theta)\) and \((W-X)\theta\). Their
+maximum is at least \(W\theta(1-\theta)\). Choose adjacent slots
+\(j,j+1\) bracketing \(W\theta\) in the sequence of prefix weights,
+and mix them so that \(X=W\theta\). If \(q\le j\), both slots can
+incur charges only on the left. If \(q\ge j+1\), both can incur
+charges only on the right. Either way the mean loss is at most
+\(W\theta(1-\theta)\). Maximizing at \(\theta=1/2\) gives \(W/4=U^*(m)\).
+\end{proof}
+
+\sectionbreakifneeded
+\section{Two rounds suffice}\label{sec:proof}
+
+Lemma~\ref{lem:run} proves Theorem~\ref{thm:main} for \(K=0,n\).
+Fix \(1\le K<n\) and set \(m=n-K\). Treat each of the first \(K\)
+ranks as a singleton block and the remaining ranks as one tail block
+\(T=\{K+1,\ldots,n\}\). In the upper bound we query \(T\) by reading
+\(a_{K+1}\).
+For either slot rule, the reciprocals of the block costs at unit width are
+\begin{equation}\label{eq:b}
+ b_i=\frac{2^{i-1}}{V(1)}\quad(1\le i\le K),\qquad
+ b_T=\frac{2^K}{V(m)}.
+\end{equation}
+They increase strictly along the path of blocks since \(V(m)<2V(1)\).
+A block \(i\) of width \(\Delta\) left as a run costs \(\Delta/b_i\).
+
+\subsection{Which block to leave unread}
+Take alternate blocks from the right and define
+\[
+ J=\{T\}\cup\bigl(\{1,\ldots,K\}\setminus P\bigr),
+ \qquad D=\left(\sum_{i\in J}b_i\right)^{-1}.
+\]
+For the singleton blocks in \(J\), the sum of \(2^{i-1}\) is
+\(2^{K-2}+2^{K-4}+\cdots\), stopping before the first negative exponent.
+It equals \((2^K-1)/3\) for even \(K\) and \((2^K-2)/3\) for odd \(K\),
+which is \(s_K\) in both cases, including the empty sum for \(K=1\).
+Thus \(D\) is the value in~\eqref{eq:main}.
+
+First query all of \(P\). The reader now knows the widths
+\[
+ \Delta_i=a_{i+1}-a_{i-1}\quad(i\in J\setminus\{T\}),\qquad
+ \Delta_T=1-a_K.
+\]
+They sum to \(1\) for even \(K\) and \(1-a_1\) for odd \(K\).
+Consequently,
+\begin{equation}\label{eq:omit}
+ d=\min_{i\in J}\frac{\Delta_i}{b_i}
+ \le \frac{\sum_{i\in J}\Delta_i}{\sum_{i\in J}b_i}\le D .
+\end{equation}
+Leave a minimizing block unread, breaking ties in a fixed order.
+In the second round query every other member of \(J\). This uses
+\(|P|+|J|-1=K\) queries.
+
+Omitting \(T\) leaves just one run of cost \(d\). Otherwise, any
+additional run lies beyond \(K+1\), where even the full unit range costs
+at most
+\begin{equation}\label{eq:residual}
+ r=2^{-(K+1)}V(m-1)<D .
+\end{equation}
+Indeed, with \(C=2^{-K}V(m)\), monotonicity gives \(r\le C/2\), while
+\[
+ \frac{C}{D}=1+\frac{s_K}{2^K}\frac{V(m)}{V(1)}
+ < 1+\frac{2}{3}.
+\]
+By Lemma~\ref{lem:run}, the loss is at most \(\max\{d,r\}\le D\).
+In particular, any member of \(P\) can be queried first.
+
+\begin{example}\label{ex:six}
+For \(n=6\), \(K=4\) and a deterministic slot, read \(a_2,a_4\), then
+two of \(a_1,a_3,a_5\). Here \(D=3/440\). We can omit a query whenever
+its observed width is within the permitted width.
+\[
+ \renewcommand{\arraystretch}{1.2}
+ \begin{array}{c|ccc}
+ \text{Query to omit} & a_1 & a_3 & a_5\\ \hline
+ \text{Observed width} & a_2 & a_4-a_2 & 1-a_4\\
+ \text{Permitted width } D b_i & 3/55 & 12/55 &40/55
+ \end{array}
+\]
+Both rows sum to one, so at least one query can be omitted. Price
+\(a_6\) is never queried. When \(a_5\) is observed, the remaining
+uncertainty about \(a_6\) costs at most \(1/256\).
+\end{example}
+
+\sectionbreakifneeded
+\subsection{A matching lower bound}
+The same alternating sum arises from a path with vertex weights
+\(b_1,\ldots,b_K,b_T\). A set of vertices is independent if it contains
+no two consecutive vertices. For any nonnegative weights
+\(u_1,\ldots,u_K,u_T\) on this path, write \(M_j\) for the largest
+weight of an independent set in the first \(j\) vertices. Index the
+last vertex by \(K+1\), so \(u_{K+1}=u_T\). With \(M_{-1}=M_0=0\),
+\begin{equation}\label{eq:dp}
+ M_j=\max\{M_{j-1},M_{j-2}+u_j\},\qquad 1\le j\le K+1 .
+\end{equation}
+This splits the possibilities according to whether the last vertex is
+included. For \(u=b\) the unique maximizing set is \(J\). Indeed, a
+maximizer must contain the last vertex, since otherwise one could add
+it or replace its lighter predecessor. Repeating on the path shorter
+by two proves uniqueness. Thus \(M_{K+1}=1/D\).
+
+\begin{lemma}\label{lem:profile}
+Give each vertex weight \(u_i=b_i\) or \(u_i=0\), and suppose
+\(M=M_{K+1}>0\). There is a sorted list \(x\) with the following
+property. If a reader on \(x\) misses any block of positive weight,
+two lists consistent with its observations force worst loss at least
+\(1/M\).
+\end{lemma}
+
+\begin{proof}
+Set \(x_0=0\), \(x_i=M_{i-1}/M\) for \(1\le i\le K\), and
+\(x_i=1\) for \(K+1\le i\le n+1\). This list is nondecreasing by
+\eqref{eq:dp}. For each \(1\le i\le K\) we have
+\[
+ x_{i+1}-x_{i-1}\ge\frac{M_i-M_{i-2}}{M}\ge\frac{u_i}{M},
+ \qquad
+ 1-x_K=\frac{M-M_{K-1}}{M}\ge\frac{u_T}{M}.
+\]
+At \(i=K\), the first inequality uses \(M_K\le M\).
+If a block of positive weight is missed, keep the list fixed outside
+that block and set all entries inside it to its lower or upper endpoint.
+Both completions give exactly the same observations. Even revealing
+all entries outside the block would leave a run of width at least
+\(b_i/M\) for the missed vertex \(i\). Lemma~\ref{lem:run} gives the
+claim.
+\end{proof}
+
+A query anywhere in \(T\) meets the tail block. With \(u=b\), any
+\(K\) queries still miss at least one of the \(K+1\) disjoint blocks. Lemma~\ref{lem:profile} therefore gives the lower
+bound \(D\). The constructed list fixes a transcript, and the loss is
+forced by a pair of its completions.
+
+Finally, suppose a reader starts outside \(P\). Set the weight of the
+block containing its first query to zero in \eqref{eq:dp}, leaving the
+loss function unchanged. That vertex belongs to the unique maximizing
+set \(J\), so the new maximum \(M'\) is strictly below \(1/D\).
+It is positive because \(K\ge1\). The first query meets the zero-weight
+block, leaving at most \(K-1\) queries for \(K\) positive-weight blocks.
+The lemma now forces regret at least \(1/M'>D\). This proves the
+assertion about first queries and completes Theorem~\ref{thm:main}.
+
+\subsection{Strictly increasing lists}
+The values in Theorem~\ref{thm:main} are unchanged if ties are forbidden.
+For a fixed query set and a strictly increasing list, every consistent
+completion is a limit of strictly increasing completions, by taking
+convex combinations with the list itself. For any slot rule the expected
+loss at a fixed threshold is continuous in the completion. Thus the
+conditional value remains the right side of \eqref{eq:run}. This expression is continuous
+in the observed prices for each fixed query set. Its minimum over the
+finitely many sets of size \(K\) is therefore continuous too. At the
+list in Lemma~\ref{lem:profile} with \(u=b\) that minimum is at least
+\(D\). Approximating this list by strictly increasing ones gives the
+same lower bound as a supremum, irrespective of how the reader selects
+its queries. The same argument, applied to the list for \(M'\) and to the
+query sets containing the given first index, shows that the possible
+first queries of optimal readers are unchanged as well.
+
+\sectionbreakifneeded
+\section{How much does adaptation buy?}\label{sec:comparison}
+
+For deterministic slots, let \(N(n,K)\) denote the minimum regret when
+the query set is fixed in advance. For \(2\le K<n\), let \(B(n,K)\)
+be the regret of querying the first \(K-2\) prices and then using an
+optimal two-query strategy on the remaining list, rescaled to its
+known range. In the case of zero range any remaining queries suffice.
+
+\begin{proposition}\label{prop:gain}
+For \(1\le K<n\) the unique optimal fixed query set is
+\(\{1,\ldots,K\}\). With \(m=n-K\), the two benchmarks satisfy
+\[
+ N(n,K)=2^{-K}U(m),\qquad
+ \frac1{B(n,K)}=\frac{2^K}{U(m)}+\frac{2^{K-2}}{U(1)}
+ \quad(K\ge2).
+\]
+For \(2\le K<n\),
+\[
+ \frac{A(n,K)}{N(n,K)}>\frac9{13},\qquad
+ \frac{12}{13}<\frac{A(n,K)}{B(n,K)}\le1.
+\]
+Equality \(A=B\) holds exactly for \(K=2,3\) in this range. Both
+lower bounds are approached as \(K\) and \(n-K\) tend to infinity.
+\end{proposition}
+
+\begin{proof}
+A fixed set leaves a fixed collection of runs. Any chosen run can
+have width one by setting the earlier observed prices to zero and
+the later ones to one. The first \(K\) positions leave only a tail
+of cost \(2^{-K}U(m)\). Every other set misses a rank at most \(K\),
+so some run can cost at least \(2^{-(K-1)}U(1)>2^{-K}U(m)\).
+
+For the second benchmark, the remaining interval has width at most
+one, and exactly one when the first \(K-2\) prices are zero. On these
+inputs every normalized tail is feasible. The weight scaling therefore
+gives \(B(n,K)=2^{-(K-2)}A(m+2,2)\), as claimed.
+
+Put \(u=U(m)/U(1)\) and \(v=s_K/2^K\). Theorem~\ref{thm:main} gives
+\[
+ \frac A N=\frac{1}{1+uv},\qquad
+ \frac A B=\frac{1+u/4}{1+uv}.
+\]
+Here \(u<4/3\) and \(1/4\le v<1/3\), with \(v=1/4\) only for
+\(K=2,3\). Both ratios are nonincreasing in each variable and strictly
+decreasing in \(v\). Substituting the limiting values \(4/3\) and
+\(1/3\) yields the bounds and the limits.
+\end{proof}
+
+For \(K=1\) we have \(s_1=0\), so \(A(n,1)=N(n,1)\) and adaptation saves
+nothing. Hence \(4/13\) is the supremum of the fractional saving
+\(1-A/N\) over all \(1\le K<n\), and it is not attained. The argument for
+fixed sets uses only \(V(m)<2V(1)\). With a randomized slot the best
+fixed set therefore has regret \(2^{-K}U^*(m)\), and the saving from
+adaptation has supremum \(2/5\). For either slot rule a single round is
+strictly worse than two when \(2\le K<n\), because \(s_K>0\).
+Adapting only the last two queries already saves a limiting fraction
+of \(1/4\), since \(B/N=1/(1+u/4)\). With the same limit convention,
+randomizing only the slot gives
+\[
+ \frac{A^*}{A}
+ =\frac{1/U(m)+v/U(1)}{1/U^*(m)+v/U^*(1)}
+ \longrightarrow \frac{6+8/3}{8+16/3}=\frac{13}{20}.
+\]
+For one unread price, \eqref{eq:main} reduces to
+\(A(n,n-1)=1/[8(2^{n-1}+s_{n-1})]\).
+The two adaptive strategies with deterministic slots first differ at
+\(K=4\), as the following examples illustrate.
+\[
+ \renewcommand{\arraystretch}{1.15}
+ \begin{array}{cc|cccc}
+ n & K & N\ \text{(fixed)} & B\ \text{(last two)} & A\ \text{(adaptive)}
+       & A^*\ \text{(random slot)}\\ \hline
+ 3 & 2 & 1/32  & 1/40  & 1/40  & 1/80\\
+ 4 & 2 & 3/80  & 3/104 & 3/104 & 3/176\\
+ 5 & 4 & 1/128 & 1/160 & 1/168 & 1/336\\
+ 6 & 4 & 3/320 & 3/416 & 3/440 & 3/752
+ \end{array}
+\]
+
+\sectionbreakifneeded
+\section{Randomizing the queries}\label{sec:random}
+
+The reader and slot rule may now share a random seed independent of
+\((a,t)\). All queries still precede the revelation of \(t\). Let \(A^\circ(n,K)\)
+be the infimum of \(\sup_{a,t}\E c_a(j,t)\) over such strategies, where,
+for each fixed pair \((a,t)\), the queries and the slot are measurable
+functions of the seed.
+
+\begin{theorem}\label{thm:random}
+For every \(1\le K<n\),
+\[
+ \frac{A^*(n,K)}{K+1}\le A^\circ(n,K)<A^*(n,K).
+\]
+\end{theorem}
+
+\begin{proof}
+Set \(V=U^*\) and \(D=A^*(n,K)\).
+For the lower bound, run any randomized reader on the list \(x\)
+of Lemma~\ref{lem:profile} with \(u=b\). Each seed misses at least
+one of the \(K+1\) blocks. Some fixed block is therefore missed with
+probability \(p\ge1/(K+1)\). Take its two endpoint completions and
+fix \(t\) at the midpoint of its range. For each seed missing that
+block on \(x\), both completions give the same queries, answers and slot.
+
+Let the block have width \(\Delta\) and total weight \(w\).
+For a common slot, each entry in the block is misplaced by \(\Delta/2\)
+on exactly one completion. The combined loss is at least \(w\Delta/2\).
+By construction, the block costs \(w\Delta/4\ge D\) with a randomized
+slot. Averaging over seeds gives combined expected loss at least
+\(2pD\), so one fixed completion costs at least \(pD\).
+
+\smallskip\noindent\emph{Strict improvement.}
+Let \(R\) be the two-round reader of Section~\ref{sec:proof}, with
+the randomized slot from Lemma~\ref{lem:run}. When the expected loss of \(R\) is close to \(D\), the price at rank \(K\)
+is almost predictable. A second reader can spend that query elsewhere.
+
+Write \(L_R(a,t)\) for the expected loss of \(R\) on a fixed input.
+By \eqref{eq:residual} we can choose \(\delta>0\) with
+\(\delta<D-r\) and \(r+\delta/(2D)<D\).
+Suppose \(L_R(a,t)>D-\delta\). Since \(L_R\le\max\{d,r\}\),
+\eqref{eq:omit} implies \(\Delta_i>(D-\delta)b_i\) for every \(i\in J\).
+The quantities \(\Delta_i-(D-\delta)b_i\) are positive and sum to
+at most \(1-(D-\delta)/D=\delta/D\). In particular,
+\[
+ |a_K-z|\le\delta/D,\qquad z=1-Db_T ,
+\]
+because \(\Delta_T=1-a_K\) and \(b_T\le1/D\). This estimate also
+covers \(K=1\), when \(z=0\).
+
+A second reader \(S\) queries \(1,\ldots,K-1\) and \(K+1\).
+It treats \(a_K\) as \(z\) and clips the other prices to preserve order,
+forming the auxiliary list
+\[
+ a'_i=\min\{a_i,z\}\ (i<K),\qquad a'_K=z,\qquad
+ a'_i=\max\{a_i,z\}\ (i>K).
+\]
+Its observations determine the first \(K+1\) entries of \(a'\).
+Using only these entries, \(S\) applies Lemma~\ref{lem:run} to the
+remaining tail. On \(a'\) its expected loss is at most \(r\).
+Since \(a\) is sorted, \(\|a'-a\|_\infty\le |a_K-z|\).
+For any slot and threshold,
+\[
+ |c_a(j,t)-c_{a'}(j,t)|
+ \le \sum_{i=1}^n\lambda_i |a_i-a'_i|
+ \le \tfrac12\|a-a'\|_\infty.
+\]
+Thus on every input with \(L_R>D-\delta\), the expected loss of
+\(S\) is at most \(r+\delta/(2D)=D-\eta\), where
+\(\eta=D-r-\delta/(2D)>0\) does not depend on \((a,t)\).
+
+Choose \(S\) with probability \(\varepsilon\) and \(R\) otherwise.
+On the preceding inputs, the expected loss is at most \(D-\varepsilon\eta\).
+On all other inputs it is at most
+\((1-\varepsilon)(D-\delta)+\varepsilon/2\), since every loss is
+bounded by \(1/2\). For \(0<\varepsilon<\min\{1,2\delta\}\) both
+bounds are strictly below \(D\), uniformly in \((a,t)\).
+\end{proof}
+
+\sectionbreakifneeded
+\begin{example}[Two prices]\label{ex:two}
+With just one query, elementary bounds give
+\[
+ \frac1{40}\le A^\circ(2,1)\le\frac1{36}<\frac1{32}=A^*(2,1).
+\]
+With probability \(8/9\) read \(a_1\) and use the optimal randomized
+slot. Otherwise read \(a_2\) and choose slot \(2\) if \(a_2<t\),
+slot \(1\) otherwise. When \(a_1\ge t\), only the second rule can
+lose, at most \(1/4\). When \(a_1<t\), only the first can lose, at
+most \(1/32\) in expectation. Including the selection probabilities
+gives \(1/36\) in either case.
+
+For the lower bound, fix \(t=1/2\) and assign masses \(2/5,2/5,1/5\)
+to \((0,0),(0,1),(1,1)\), respectively. Reading \(a_1\) leaves the
+first two lists indistinguishable and costs at least
+\((2/5)(1/16)=1/40\) on average. Reading \(a_2\) leaves the last two
+indistinguishable and costs at least \((1/5)(1/8)=1/40\).
+In each case the two lists differ in just the hidden entry, which
+must be misplaced on one of them. Averaging over the reader's random
+choices preserves this lower bound.
+\end{example}
+
+\begin{proposition}\label{prop:two}
+The value \(A^\circ(2,1)=0.025356\ldots\) is the real root of
+\(63280z^3-4624z^2+116z-1\). It is attained by reading \(a_1\) with
+probability \(32z=0.8114\ldots\)
+\end{proposition}
+
+\begin{proof}
+Let \(p\) be the probability of reading \(a_1\), and fix \(0<t<1\).
+If \(a_1<t\) is read, choose slot \(2\) with probability \(\alpha\)
+and slot \(1\) otherwise. If \(a_2\ge t\) is read, choose slot \(1\)
+with probability \(\beta\) and slot \(0\) otherwise. In the other two
+cases a zero-loss slot is known. For \(\alpha,\beta\) depending only on
+\(t\), the loss on any list is at most the loss on whichever of
+\((0,0),(0,1),(1,1)\) has the same entries below \(t\). These losses are
+\[
+ \tfrac18p(1-\alpha)t,\qquad
+ \tfrac18p\,\alpha(1-t)+\tfrac14(1-p)(1-\beta)t,\qquad
+ \tfrac14(1-p)\beta(1-t).
+\]
+On these three lists no other slot does better, so the least possible
+maximum \(z\) of the three numbers is the value for given \(p\) and \(t\).
+Bounding \(\alpha\) from below by the first number and \(\beta\) from above
+by the third, and inserting both in the second, gives \(z\ge G_p(t)\) with
+\[
+ G_p(t)=\frac{t(1-t)}{1-t+t^2}
+   \left(\frac{p(1-t)}8+\frac{(1-p)t}4\right).
+\]
+Using only the first two lists, or only the last two, gives
+\(z\ge pt(1-t)/8\) and \(z\ge(1-p)t(1-t)/4\). Conversely, let \(z\) be the
+largest of these three bounds and take the smallest \(\alpha\ge0\) and
+the largest \(\beta\le1\) that keep the first and third numbers at most
+\(z\). In each of the four cases the second number is then at most \(z\).
+Hence
+\[
+ A^\circ(2,1)=\min_p\max\Bigl\{\max_tG_p(t),\ \frac p{32},\
+ \frac{1-p}{16}\Bigr\}.
+\]
+For fixed \(t>1/3\), \(G_p(t)\) decreases in \(p\). At
+\(p_0=0.8114\ldots\) we have \(\max_tG_{p_0}(t)=p_0/32\), with the maximum
+at \(t=0.43\ldots>1/3\), and \((1-p_0)/16\) is smaller. A smaller \(p\)
+raises the first term at that \(t\), and a larger one raises the second.
+So \(p_0\) is optimal. Setting \(p=32z\) and requiring a double root in
+\(t\) of \(G_p(t)=z\) gives the stated cubic.
+\end{proof}
+
+\section{Discussion}
+
+The weights in \eqref{eq:cost} serve two purposes. They make the reciprocals in
+\eqref{eq:b} increase along the path, and they make the residual cost
+after querying the first tail price smaller than the target regret.
+The first property identifies the alternating set of blocks. The
+second lets a single query stand for the entire tail in the upper
+bound. Determining how far the two-round strategy extends to more
+slowly decreasing weights would clarify the role of these conditions.
+
+For randomized queries, Theorem~\ref{thm:random} gives a strict
+improvement without determining the optimal distribution of queries.
+A quantitative question is how the ratio \(A^\circ/A^*\) behaves
+when both the query budget and the number of unread prices grow.
+
+\section*{Use of artificial intelligence}
+Anthropic's Claude and OpenAI's ChatGPT and Codex contributed to the
+mathematical arguments, exact arithmetic checks, and drafting and
+revision of this manuscript. Claude developed the initial proof.
+ChatGPT contributed the comparison with fixed queries and the
+two-round construction. Codex adapted the construction to both slot
+rules and used it to simplify the proof for randomized queries.
+The computational checks cover selected cases: grid versions of the
+game solved from its definition for \((n,K)\) up to \((5,4)\), and the
+two-round reader evaluated exactly for \(n\le6\). This manuscript has
+not undergone independent human peer review.
+
+\begin{thebibliography}{9}
+
+\bibitem{EHL}
+T.~Erlebach, M.~Hoffmann and M.~S.~de Lima,
+\emph{Round-competitive algorithms for uncertainty problems with parallel queries},
+Algorithmica 85 (2023), 406--443.
+\href{https://doi.org/10.1007/s00453-022-01035-6}{doi:10.1007/s00453-022-01035-6}.
+
+\bibitem{GGM}
+P.~Gaillard, S.~Gerchinovitz and \'E.~de Montbrun,
+\emph{Adaptive approximation of monotone functions},
+\href{https://arxiv.org/abs/2309.07530}{arXiv:2309.07530} (2023).
+
+\bibitem{HL}
+M.~M.~Halld\'orsson and M.~Santos de Lima,
+\emph{Query-competitive sorting with uncertainty},
+Theoret. Comput. Sci. 867 (2021), 50--67.
+\href{https://doi.org/10.1016/j.tcs.2021.03.021}{doi:10.1016/j.tcs.2021.03.021}.
+
+\bibitem{Kiefer}
+J.~Kiefer,
+\emph{Optimum sequential search and approximation methods under minimum regularity assumptions},
+J. Soc. Indust. Appl. Math. 5 (1957), 105--136.
+
+\bibitem{KNU}
+D.~Krieg, E.~Novak and M.~Ullrich,
+\emph{On the power of adaption and randomization},
+Forum Math. Sigma 13 (2025), e152.
+\href{https://doi.org/10.1017/fms.2025.10101}{doi:10.1017/fms.2025.10101}.
+
+\bibitem{KNU2}
+D.~Krieg, E.~Novak and M.~Ullrich,
+\emph{On the power of adaption and randomization 2: Non-symmetric convex sets},
+\href{https://arxiv.org/abs/2610.33733}{arXiv:2610.33733} (2026).
+
+\bibitem{Novak}
+E.~Novak,
+\emph{Quadrature formulas for monotone functions},
+Proc. Amer. Math. Soc. 115 (1992), 59--68.
+
+\end{thebibliography}
+\end{document}

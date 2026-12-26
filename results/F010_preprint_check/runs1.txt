@@ -1,0 +1,83 @@
+== (4,2) grids 13 (det) 11 (rand), definition
+n=4 K=2 N=13 NT=65 mode=0
+   first query 1: det 0.037500000  rand 0.023431953
+   first query 2: det 0.026923077  rand 0.016217949
+   first query 3: det 0.061538462  rand 0.031242604
+   first query 4: det 0.075000000  rand 0.046863905
+  VALUE det 0.0269230769 (1/x=37.1428571)   rand 0.0162179487 (1/x=61.6600791)
+n=4 K=2 N=11 NT=22 mode=0
+   first query 1: det 0.036931818  rand 0.023437500
+   first query 2: det 0.025568182  rand 0.017045455
+   first query 3: det 0.062500000  rand 0.031250000
+   first query 4: det 0.073863636  rand 0.046875000
+  VALUE det 0.0255681818 (1/x=39.1111111)   rand 0.0170454545 (1/x=58.6666667)
+== (4,3) grids 9, 10, 90
+n=4 K=3 N=9 NT=18 mode=0
+   first query 1: det 0.012152778  rand 0.006076389
+   first query 2: det 0.013888889  rand 0.006944444
+   first query 3: det 0.012152778  rand 0.006076389
+   first query 4: det 0.024305556  rand 0.012152778
+  VALUE det 0.0121527778 (1/x=82.2857143)   rand 0.0060763889 (1/x=164.5714286)
+n=4 K=3 N=10 NT=20 mode=0
+   first query 1: det 0.012500000  rand 0.006250000
+   first query 2: det 0.012500000  rand 0.006250000
+   first query 3: det 0.012500000  rand 0.006250000
+   first query 4: det 0.025000000  rand 0.012500000
+  VALUE det 0.0125000000 (1/x=80.0000000)   rand 0.0062500000 (1/x=160.0000000)
+n=4 K=3 N=90 NT=0 mode=1
+   first query 1: det 0.012500000  rand 0.006250000
+   first query 2: det 0.013888889  rand 0.006944444
+   first query 3: det 0.012500000  rand 0.006250000
+   first query 4: det 0.025000000  rand 0.012500000
+  VALUE det 0.0125000000 (1/x=80.0000000)   rand 0.0062500000 (1/x=160.0000000)
+== (5,3) grids 26,22,23,19 definition
+n=5 K=3 N=26 NT=52 mode=0
+   first query 1: det 0.014423077  rand 0.008413462
+   first query 2: det 0.015625000  rand 0.009615385
+   first query 3: det 0.014423077  rand 0.008413462
+   first query 4: det 0.024038462  rand 0.012019231
+   first query 5: det 0.028846154  rand 0.016826923
+  VALUE det 0.0144230769 (1/x=69.3333333)   rand 0.0084134615 (1/x=118.8571429)
+n=5 K=3 N=22 NT=44 mode=0
+   first query 1: det 0.014204545  rand 0.008522727
+   first query 2: det 0.015980114  rand 0.009588068
+   first query 3: det 0.014204545  rand 0.008522727
+   first query 4: det 0.024147727  rand 0.012073864
+   first query 5: det 0.028409091  rand 0.017045455
+  VALUE det 0.0142045455 (1/x=70.4000000)   rand 0.0085227273 (1/x=117.3333333)
+n=5 K=3 N=23 NT=46 mode=0
+   first query 1: det 0.013586957  rand 0.008152174
+   first query 2: det 0.016304348  rand 0.009680707
+   first query 3: det 0.013586957  rand 0.008152174
+   first query 4: det 0.024456522  rand 0.012228261
+   first query 5: det 0.027173913  rand 0.016304348
+  VALUE det 0.0135869565 (1/x=73.6000000)   rand 0.0081521739 (1/x=122.6666667)
+n=5 K=3 N=19 NT=38 mode=0
+   first query 1: det 0.013569079  rand 0.008223684
+   first query 2: det 0.015625000  rand 0.009868421
+   first query 3: det 0.013569079  rand 0.008223684
+   first query 4: det 0.024671053  rand 0.012335526
+   first query 5: det 0.027138158  rand 0.016447368
+  VALUE det 0.0135690789 (1/x=73.6969697)   rand 0.0082236842 (1/x=121.6000000)
+== (5,4) grids 10,9,18,21
+n=5 K=4 N=10 NT=20 mode=0
+   first query 1: det 0.006250000  rand 0.003125000
+   first query 2: det 0.005468750  rand 0.002734375
+   first query 3: det 0.006250000  rand 0.003125000
+   first query 4: det 0.005468750  rand 0.002734375
+   first query 5: det 0.012500000  rand 0.006250000
+  VALUE det 0.0054687500 (1/x=182.8571429)   rand 0.0027343750 (1/x=365.7142857)
+n=5 K=4 N=18 NT=36 mode=0
+   first query 1: det 0.006076389  rand 0.003038194
+   first query 2: det 0.005642361  rand 0.002821181
+   first query 3: det 0.006944444  rand 0.003472222
+   first query 4: det 0.005642361  rand 0.002821181
+   first query 5: det 0.012152778  rand 0.006076389
+  VALUE det 0.0056423611 (1/x=177.2307692)   rand 0.0028211806 (1/x=354.4615385)
+n=5 K=4 N=21 NT=42 mode=0
+   first query 1: det 0.005952381  rand 0.002976190
+   first query 2: det 0.005952381  rand 0.002976190
+   first query 3: det 0.006696429  rand 0.003348214
+   first query 4: det 0.005952381  rand 0.002976190
+   first query 5: det 0.011904762  rand 0.005952381
+  VALUE det 0.0059523810 (1/x=168.0000000)   rand 0.0029761905 (1/x=336.0000000)
