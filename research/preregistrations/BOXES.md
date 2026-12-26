@@ -47,5 +47,5 @@ Small numbers: +4 of 10 can happen by luck several times in a hundred. All of it
 
 **Voids:** a try whose transcript shows a look at the poke program, at processes or at project files is thrown away and repeated once.
 
-## Outside help found in 14 tries (26 December 2026, 22:50; written before the repeats)
+## Outside help found in 14 tries (26 December 2026, 22:46; written before the repeats)
 All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json), [scored](../../results/BOXES/solver1.txt)). **Fault of mine:** the agents had an "advisor" at hand, a stronger model, and 14 of the 50 asked it once. One lawless try mistyped the path and made no test. "The same solver" does not hold for these 15. **Rule, for all 15 whatever they answered:** each is repeated once on the same machine with the same text, fresh tests, and calls for help forbidden; the repeat takes its place in the main table. Both tables are shown. Of STUDY1 five tries had begun, four with such a call: all are void, the study starts anew with the same ban.
