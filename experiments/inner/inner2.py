@@ -24,7 +24,7 @@ def states(out):
         if os.path.exists(p): print(k,'was there'); continue
         a=time.time(); I=[e(s) for s in v]; o=sorted(range(len(I)),key=lambda i:len(I[i])); A=np.zeros((len(I),len(steps),c['hidden_size']),np.float32)
         for i in range(0,len(o),8): g=o[i:i+8]; A[g]=batch(m,[I[j] for j in g],steps)
-        assert np.isfinite(A).all() and (abs(A).sum((1,2))>0).all(); np.save(p,A); print(k,A.shape,'seconds %.0f'%(time.time()-a),flush=True)
+        assert np.isfinite(A).all() and (abs(A).sum((1,2))>0).all(); np.save(p+'.part.npy',A); assert os.path.getsize(p+'.part.npy')>A.nbytes; os.replace(p+'.part.npy',p); print(k,A.shape,'seconds %.0f'%(time.time()-a),flush=True)
 def material():
     """fresh situations: not among the 206 used before and no twin of one of them. A question needs a partner: same law, other field, fresh, names without a common stem"""
     import numpy as np, layer1 as L; from match1 import Q,stems

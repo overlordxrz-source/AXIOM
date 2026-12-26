@@ -1,0 +1,11 @@
+several at once against one by one, lowest correlation per step [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/inner/inner2.py", line 58, in <module>
+    if __name__=='__main__': {'states':states,'score':score,'fake':lambda s:score(None,s)}[sys.argv[1]](*sys.argv[2:])
+  File "/Users/overlord/Projects/AXIOM/experiments/inner/inner2.py", line 27, in states
+    assert np.isfinite(A).all() and (abs(A).sum((1,2))>0).all(); np.save(p,A); print(k,A.shape,'seconds %.0f'%(time.time()-a),flush=True)
+  File "/Users/overlord/Library/Python/3.9/lib/python/site-packages/numpy/lib/_npyio_impl.py", line 574, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle,
+  File "/Users/overlord/Library/Python/3.9/lib/python/site-packages/numpy/lib/format.py", line 757, in write_array
+    array.tofile(fp)
+OSError: 19365888 requested and 0 written

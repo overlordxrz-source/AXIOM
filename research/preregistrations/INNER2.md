@@ -23,3 +23,6 @@
 - *(3) no with (1) yes:* likeness of word meaning is enough; the deeper steps add nothing.
 **Rivals no arm removes:** the model knows these famous likenesses from its reading; Haiku may describe one law in parallel phrases; one small, altered, rounded model.
 **Forecasts:** (1) yes .88; (2) yes .75; (3) yes .82; inside, names only, at least three times the figure for laws dealt anew .60; not void .93.
+
+## Run (26 December 2026)
+*12:52, nothing scored yet:* the first computation of the states broke off at 12:50 because the disk was full at that moment (nothing of the states was stored, the scoring stopped at its first line). A file is now only taken as finished once it is whole; nothing else was changed. Started again.
