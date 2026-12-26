@@ -19,7 +19,7 @@ def states(out):
     m,t,c=load(); b=[c['bos_token_id']]; T=json.load(open(R+'LAYER1/texts.json')); names=[x['name'] for x in json.load(open(R+'LAYER1/plan.json'))['situations']]; e=lambda s:b+t.encode(s,add_special_tokens=False).ids
     import mlx.core as mx
     x=[e(s) for s in T[:16]]; A=batch(m,x,KEEP); B=np.stack([np.stack([np.array(h[0,1:].astype(mx.float32).mean(0)) for h in [one(m,i)[0][s] for s in KEEP]]) for i in x]); d=[float(np.min([np.corrcoef(A[i,s],B[i,s])[0,1] for i in range(16)])) for s in range(len(KEEP))]; print('several at once against one by one, lowest correlation per step',[round(y,4) for y in d]); assert min(d)>.995
-    for k,v,steps in [('plain',T,KEEP),('name',names,(STEP,))]+[(f'mixed{j}',words_mixed(T,j),(STEP,)) for j in range(3)]:
+    for k,v,steps in [('plain',T,KEEP),('name',names,(STEP,))]+([('names',names,KEEP)] if os.environ.get('NAMES') else [])+[(f'mixed{j}',words_mixed(T,j),(STEP,)) for j in range(3)]:
         p=os.path.join(out,'i2_'+k+'.npy')
         if os.path.exists(p): print(k,'was there'); continue
         a=time.time(); I=[e(s) for s in v]; o=sorted(range(len(I)),key=lambda i:len(I[i])); A=np.zeros((len(I),len(steps),c['hidden_size']),np.float32)
