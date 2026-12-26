@@ -41,3 +41,6 @@ Scope: the grid check shows that the worst case is reached and that no grid inpu
 
 ## Changed 2026-12-23: random reads in the second draft
 Only Remark "Randomised reads", discussion item 1 and one status item of `adaptive_reading_v2` changed, after the [random-reads review](../../reviews/REVIEW_RANDOM_READS.md). The new statements are quoted from [RANDOM_READS](../../foundations/H1/RANDOM_READS.md), not proved in the manuscript. The first draft `adaptive_reading.tex` is unchanged. The wording of these three places has not been reviewed.
+
+## 26 December 2026: eight-page preprint by Astra, inspected here
+Not in this repository's own drafts: a new, shorter paper ("Optimal adaptive queries for weighted threshold insertion"). [Inspection](inspection_2026-12-26/README.md): two fresh agents, no mathematical error; suggested version beside it. New here: two rounds are also *necessary* from two queries on; with a randomised slot adapting saves at most 2/5 (approached, never reached); the two-price value with random queries has a short proof (it was reached a third time, blind).
