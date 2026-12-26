@@ -68,6 +68,6 @@ All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json)
 ## Hint control: 7 of 8 (23:10). My reading was wrong
 **With the one added sentence the plain model opened 7 of the 8 two-note machines (0 of 8 without it), all seven with both halves named rightly, one UNKNOWN, no wrong number** ([tries](../../results/BOXES/hint.txt)). So "combining is what the model cannot do" (my message to the owner at 23:01) is **withdrawn**. What was missing was neither the pieces nor the skill of joining them, but knowing *that machines are built that way*: the form. The layer v0 therefore adds, against a model that knows the form, only cheapness, refusal and bookkeeping, not an ability.
 
-**Two last controls, fixed at 23:12 before they are run** (same model, fresh tests, help forbidden):
+**Two last controls, fixed at 23:10 before they are run** (same model, fresh tests, help forbidden):
 - **Form without notes:** the same 8 machines, no shelf at all, and the sentence "One thing is known about such apparatuses in general: an apparatus may take its way of numbering from one trade and its way of moving from another." At least 5 of 8 right: the notes are hardly needed, the model knows the pieces already and the form alone opens the machines. At most 2: form *and* pieces are needed. Between: both count. My odds for at least 5: .25, for at most 2: .45.
 - **Does the form make it gullible?** The 5 broken twins and 3 lawless machines with their shelves and the hint sentence. Wrong numbers on at most 1 of 8: it stays careful. My odds: .80.

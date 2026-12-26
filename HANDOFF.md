@@ -28,15 +28,15 @@
 - *Only planned:* DING3 ([draft, section 3](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), [SLIP1](research/ideas/2026-12-26_SLIP1_proposal.md) (a slip in a sum: was the right digit still inside?).
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (26 December 2026, 22:47 EET)
+## NOW (26 December 2026, 23:12 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work since tonight:** state lives in files, not in a chat (this one was compressed 36 times). One unit of work at a time, done by a fresh agent or chat that starts from this page. A program refuses a commit when this page is cut off, or when a registration names nothing already tried or has no line in the list.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. ROOM1 and WHY1 finish as registered. Then real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
-|**ROOM1** ([rule](research/preregistrations/ROOM1.md))|146 of up to 384 tries saved, none read; **do not open `run_log.txt`, it prints counts.** Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
-|**BOXES** ([plan and results](research/preregistrations/BOXES.md), exploratory)|50 tries of Haiku in: *with* 8 of 10, *without* 2, *told* 5 of 5, two-note machines 1 of 8, no wrong number on twins. 15 tries are being repeated (14 had asked a stronger model). Layer v0 on fresh machines: 92%, two-note 93%, false ones 99% refused ([figures](results/BOXES/v0_fresh.txt))|`redo_tries.json`: merge, `score.py`; one attack by a fresh agent|
+|**ROOM1** ([rule](research/preregistrations/ROOM1.md))|running, up to 384 tries, none read; **do not open `run_log.txt`, it prints counts.** Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
+|**BOXES** ([plan and results](research/preregistrations/BOXES.md), exploratory, not reviewed)|Haiku, clean table: *with* the fitting note 8 of 10, *without* 1, *told* 5 of 5; two notes needed 0 of 8, **but 7 of 8 once told in one sentence that machines mix two trades** ("combining is beyond it" withdrawn). Layer v0, same machines: 8, 0, 8 of 8; no wrong number from either|two last controls running (form without notes; form on false machines): `score_extra.py`; then one attack ([packet](research/reviews/PACKET_BOXES.md))|
 |**STUDY1** ([plan](research/preregistrations/STUDY1.md))|running: Haiku looks for the structures itself, no notes|accept by program, layer on new pairs|
 |**SLIP1** ([plan](research/preregistrations/SLIP1.md), Ding)|program ready, not run|after ROOM1: `slip1.py pilot`, write, states, read|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN goes back to F010 and is set aside|reassess after ROOM1 and BOXES|
