@@ -28,7 +28,7 @@
 - *Only planned:* DING3 ([draft, section 3](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), [SLIP1](research/ideas/2026-12-26_SLIP1_proposal.md) (a slip in a sum: was the right digit still inside?).
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (26 December 2026, 23:12 EET)
+## NOW (26 December 2026, 23:10 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work since tonight:** state lives in files, not in a chat (this one was compressed 36 times). One unit of work at a time, done by a fresh agent or chat that starts from this page. A program refuses a commit when this page is cut off, or when a registration names nothing already tried or has no line in the list.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. ROOM1 and WHY1 finish as registered. Then real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
