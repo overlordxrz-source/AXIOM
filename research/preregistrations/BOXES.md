@@ -87,3 +87,4 @@ All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json)
 
 ## Reviewed (26 December, 23:43)
 [Independent review](../reviews/REVIEW_BOXES.md): all counts replay and were recomputed with separate code; the sentences it overturned are struck through above. **What stands:** the fitting note helps (8 of 10 against 1); one sentence takes the two-note machines from 0 to 7 of 8; no wrong number in 89 tries; the layer opens 8 of 8 of the same (60 runs with other seeds, log not kept). **What does not:** that failure was "a matter of view, not of data". **What is also not shown:** that the model *notices a likeness*. The transcripts show it programming the notes one after the other and testing each; with four notes that is cheap. *Open:* the form against the mere pointer "two of these notes apply"; other notes, other builds, long shelves.
+*Repeat of the voided lawless try (23:50): UNKNOWN again ([try](../../results/BOXES/gull_repeat.txt)).*

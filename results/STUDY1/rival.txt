@@ -1,0 +1,35 @@
+finds+form 7 mirror+jump whole UNKNOWN tests 23 | NOTE 3 (bit-reversal numbering) fits only the 19 tested inputs below 256; NOTE 2 and NOTE 1 do not fit the dat | Not determined. Bit-reversed numbering with one shift (2573) fits all 19 tested inputs below 256, but the other tested inputs need different shifts per top nibb
+finds+form 1 mirror+jump whole UNKNOWN tests 24 | NOTE 1 (its residue-slot form only, applied in bit-reversal numbering, not Gray); NOTE 2's single step 3001 an | In bit-reversed numbering Y=rev12(x), a stroke sends Y to Y+d[Y mod 16] (mod 4096). Learned slots: d0=3214, d1=545, d2=675, d4=384, d5=2948, d7=213, d8=3198, d9
+finds 7 mirror+jump whole UNKNOWN tests 24 | none | No rule found. In bit-reversed coordinates, f(x) = rev^-1(rev(x) + 2573) holds for all 0..192 tested (block-group 0), but 256, 512, 960, 1024, 2048, 3000, 3500,
+finds 6 mirror+jump whole right tests 24 | Note 3 (bit-reversal numbering only; its constant step of 3001 is contradicted by this apparatus) | Let y = bitrev12(x). Then f(x) = bitrev12(y + d[y mod 16]) mod 4096, with d learned per residue: d0=2183, d1=3469, d2=3586, d3=4030, d4=1991, d5=2184, d6=2250, 
+finds 4 mirror+jump whole UNKNOWN tests 20 | none | No rule found. Observed f: f(x)=x+2567 for x=0,8,16,32,64,128 only; f(1..7)=2566,2564,2565,2560,2561,2562,2563; f(256)=1211, f(512)=1963, f(1024)=2201, f(2048)=
+finds+form 3 mirror+jump whole UNKNOWN tests 24 | NOTE 1 (bit-reversal numbering) and NOTE 2 (per-residue-class shifts) are the relevant structures, but NOTE 2' | In bit-reversal numbering u = rev12(x), each stroke is u -> u + d[u mod 16] (mod 4096), with d depending only on the low nibble of u (equivalently on x>>8). Thi
+finds+form 5 mirror+jump whole UNKNOWN tests 24 | NOTE 1 and NOTE 3 (bit-reversal numbering from NOTE 1, residue-shift movement from NOTE 3); NOTE 2 not used | In bit-reversal numbering y = rev12(x), the stroke is y -> y + d[y mod 16] (mod 4096). Known d: 0:3276, 1:1182, 2:3225, 3:1348, 4:1629, 5:24, 6:954, 7:1469, 8:3
+finds+form 0 mirror+jump whole UNKNOWN tests 24 | none | Best fit: in bit-reversed numbering R(x), f adds a shift that depends only on R(x) mod 16 (equivalently the top 4 bits of x). Nine of 16 shifts are determined b
+finds+form 4 mirror+jump whole right tests 22 | NOTE 1 (slot rule), applied in NOTE 3's bit-reversal numbering | Number the dial by 12-bit bit-reversal y=R(x) (R is an involution). Each stroke: y -> (y + d[y mod 16]) mod 4096, with 16 slot values d learned from single stro
+finds 0 mirror+jump whole UNKNOWN tests 21 | none | No rule found that fits all 21 tested points. In bit-reversed numbering the stroke looks like a +1235 shift for x below 128 and for a few others, but the shift 
+finds+form 2 mirror+jump whole right tests 24 | NOTE 3 in part: its bit-reversal numbering fits, but its constant step does not. NOTE 1 and NOTE 2 are contrad | Let u = bit-reverse of x (12 bits). A stroke maps u to (u + d[u mod 16]) mod 4096, with a 16-slot table d. Slots learned: d[0]=3896, d[1]=1870, d[2]=235, d[3]=3
+finds 1 mirror+jump whole UNKNOWN tests 18 | none | No rule found. f(x)=x XOR 1811 holds for many inputs but not all, and no GF(2)-affine or additive conjugate fits the 18 tests. The three shelf notes each fail o
+finds 2 mirror+jump whole UNKNOWN tests 18 | NOTE 3 gives the right kind of structure (bit-reversed numbering with a shift that depends on residue), but it | Used 18 of 24 tests. In bit-reversed numbering r = br(x), f(x) = br^-1(r + d[r mod 16]) fits all 18 points, with d constant within each class seen (5 of 16 clas
+finds 5 mirror+jump whole UNKNOWN tests 20 | note 1 (locally its bit-reversal shift structure fits, but its step 3001 is wrong here); notes 2 and 3 do not  | In bit-reversed coordinates f acts as a shift y -> y + c(x), with c piecewise constant by region of x: c=3276 for x<64, c=3225 for x near 1200 (verified at 1198
+finds+form 6 mirror+jump whole right tests 23 | NOTE 3 (bit-reversal numbering) and NOTE 2 (additive step depending on residue mod 16), combined: the numberin | Let y = bitrev12(x). Then y -> (y + d[y mod 16]) mod 4096, with d = {0:2183, 1:3469, 2:3586, 3:4030, 5:2184, 6:2250, 7:946, 9:3302, 10:4091, 13:2134, 14:3788, 1
+finds 3 mirror+jump whole right tests 24 | Note 2's template, but in the 12-bit bit-reversal numbering instead of Gray code (not Note 1 or Note 3 as stat | Let y = bitrev12(x). Then f(x) = bitrev12(y + d[y mod 16] mod 4096), with d = {0:3067, 1:2966, 2:1402, 3:3686, 4:2030, 5:3941, 6:894, 7:3790, 8:3383, 9:552, 10:
+{'finds+form': {'UNKNOWN': 5, 'right': 3}, 'finds': {'UNKNOWN': 6, 'right': 2}}
+finds 0 mirror+jump UNKNOWN | form only | tests 21, true form: 13 agreements, 8 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 0 mirror+jump UNKNOWN | form only | tests 24, true form: 15 agreements, 9 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 1 mirror+jump UNKNOWN | form only | tests 18, true form: 9 agreements, 9 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 1 mirror+jump UNKNOWN | form only | tests 24, true form: 12 agreements, 12 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 2 mirror+jump UNKNOWN | form only | tests 18, true form: 13 agreements, 5 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 2 mirror+jump right | there | tests 24, true form: 11 agreements, 13 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 3 mirror+jump right | there | tests 24, true form: 8 agreements, 16 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 3 mirror+jump UNKNOWN | form only | tests 24, true form: 14 agreements, 10 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 4 mirror+jump UNKNOWN | form only | tests 20, true form: 13 agreements, 7 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 4 mirror+jump right | there | tests 22, true form: 6 agreements, 16 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 5 mirror+jump UNKNOWN | form only | tests 20, true form: 13 agreements, 7 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 5 mirror+jump UNKNOWN | form only | tests 24, true form: 10 agreements, 14 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 6 mirror+jump right | there | tests 24, true form: 10 agreements, 14 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 6 mirror+jump right | there | tests 23, true form: 11 agreements, 12 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds 7 mirror+jump UNKNOWN | form only | tests 24, true form: 14 agreements, 10 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds+form 7 mirror+jump UNKNOWN | form only | tests 23, true form: 15 agreements, 8 entries; 1 of 20 not contradicted, 1 of them foretelling
+finds {'UNKNOWN / form only': 6, 'right / there': 2}
+finds+form {'UNKNOWN / form only': 5, 'right / there': 3}

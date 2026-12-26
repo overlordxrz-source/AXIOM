@@ -20,3 +20,6 @@ Claude Haiku, 24 tests, one try per machine, help forbidden, commands audited; a
 - **2 or 3:** undecided; one second try per machine, then the sum of 16 is read with doubled limits (at least 8; at most 3), and between is "undecided".
 Afterwards, without a gate: how often do both right notes get named, and did the failed tries hold the form in their tests (`was_it_there.py`)?
 **Forecasts** (ledger): at least 4: .30; at most 1: .50. Program: `experiments/boxes/next_make.py form1`, `redo.py`, `score_extra.py`.
+
+## First eight tries (26 December 2026, 23:50): 2 of 8 right, so *undecided* by the rule
+[Tries](../../results/FORM1/read.txt): right on machine 11 (street + steady) and 13 (grid + digits), no wrong number, commands clean. In a third (16) the true pair was found, both notes named, but entries were missing when it stopped. The second try per machine follows as fixed above; the 16 are then read together (at least 8; at most 3).

@@ -43,3 +43,13 @@ STUDY1 gave a single new pair, mirror + jump, and this is **the very pair the pl
 1. A win of the layer here speaks **for this pair only** and is read next to the 7 of 8 of the hint control.
 2. A likely cause is known: under *mirror* all numbers below 256 use one and the same entry of the jump table; the model tests small numbers, the layer tests at random and then asks for missing entries. For every failed try `was_it_there.py` says whether its own tests held the form (then it was not seen), and whether entries were missing (then it tested in the wrong place).
 3. Shelf in both arms: all three accepted finds, the false one too, in the model's own words (`rule`), not as programs, because the program text shows the form. Fresh machines, 24 tests, the layer on the same eight.
+
+## The text rival (26 December 2026, 23:50; not reviewed)
+|the same 8 fresh machines, mirror + jump, 24 tests|right|true pair worked out, but entries missing at the end|wrong|
+|---|---|---|---|
+|plain model, its own finds in words|2 of 8|2|0|
+|the same and the sentence|3 of 8|4|0|
+|layer v0 with the same finds|**8 of 8** (10 of 10 runs with other seeds)|-|0|
+
+([tries](../../results/STUDY1/rival.txt), commands clean.) **By the rule fixed beforehand the layer leads by at least 3 and so "adds an ability", for this pair only.** What the ability is, is not what the rule had in mind: with the sentence the model worked out the true pair in 7 of 8. It then lacked entries, because it had spent most of its tests on small numbers, which under *mirror* all use one entry. The layer tests at random and then asks exactly for the missing entries. **So the lead is in what to ask next, not in seeing or joining the structures.** Whether the plain model would close the gap if told to spread its tests was not tried.
+(The column "worked out" is my reading of the model's own words, not a program's.)

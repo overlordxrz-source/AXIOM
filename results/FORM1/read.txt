@@ -1,0 +1,18 @@
+square 18 crossings+digits whole UNKNOWN tests 19 | none | No rule found. Tested the four note families (Gray-code count with additive step; reaping-order and walk-order permutations with additive step; digitwise permut
+square 15 street+belt whole UNKNOWN tests 20 | none | No rule found. Data (20 of 24 tests): f(x) = 2047 - 256x + 1791*(x mod 2) mod 4096 fits x = 0..7, 9, 11, 13 only, and fails at 8, 10, 12, 16, 17, 256, 1000, 204
+square 17 mirror+jump whole UNKNOWN tests 17 | none | No rule found. f(x)=x+1792 (mod 4096) holds for x in {0,1,2,4,...,128}, but f(256)=1094, f(257)=1095, f(512)=458, f(768)=2486, f(1000)=2337, f(1024)=7, f(2048)=
+square 14 mirror+belt whole UNKNOWN tests 17 | none | No rule found that fits all 17 tested values. f(x)=16x+7 mod 4096 holds for x=0..5 and 8 but fails at 16 (gives 256, not 263). Tested shelf-note families (bit r
+square 16 street+jump whole UNKNOWN tests 23 | NOTE 2 (turn order: even hives rising, then odd falling) and NOTE 1 (step chosen by the low four bits); the fi | Map x to turn t (even x: x/2; odd x: 2048+(4095-x)/2), set t' = (t + T[t mod 16]) mod 4096, return x' = inverse turn map. Fits all 23 tests with 10 step values.
+square 12 heap+steady whole UNKNOWN tests 21 | none | No rule found. I queried 21 of 24 inputs (0, 1, 2, 3, 4, 5, 6, 8, 16, ..., 2048, 130, 384, 898, 1657, 4095). Values are not GF(2)-affine (xor-affine fails at 89
+square 11 street+steady whole right tests 21 | 3 | Walk-position shift. Place p(x) is x/2 for even x and 2048+(4095-x)/2 for odd x. f(x) = house((p(x)+2075) mod 4096), where house inverts p. Fits all 16 values f
+square 13 grid+digits whole right tests 24 | NOTE 3 (reapers), for its column-by-column numbering only; NOTE 1 (bee keepers) is the source of the per-posit | f(x) = R^-1(K(R(x))). R maps x to its reaping number (c*64 + r for x = r*64 + c). K replaces each base-16 digit of R(x) by a fixed key for its position (front, 
+{'square': {'UNKNOWN': 6, 'right': 2}}
+square 11 street+steady right | there | tests 21, true form: 20 agreements, 1 entries; 2 of 20 not contradicted, 2 of them foretelling
+square 12 heap+steady UNKNOWN | there | tests 21, true form: 20 agreements, 1 entries; 2 of 20 not contradicted, 2 of them foretelling
+square 13 grid+digits right | there | tests 24, true form: 37 agreements, 35 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 14 mirror+belt UNKNOWN | form only | tests 17, true form: 11 agreements, 6 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 15 street+belt UNKNOWN | form only | tests 20, true form: 17 agreements, 3 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 16 street+jump UNKNOWN | form only | tests 23, true form: 13 agreements, 10 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 17 mirror+jump UNKNOWN | form only | tests 17, true form: 10 agreements, 7 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 18 crossings+digits UNKNOWN | form only | tests 19, true form: 33 agreements, 24 entries; 1 of 20 not contradicted, 1 of them foretelling
+square {'right / there': 2, 'UNKNOWN / there': 1, 'UNKNOWN / form only': 5}
