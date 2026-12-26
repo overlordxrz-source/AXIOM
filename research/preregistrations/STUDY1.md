@@ -21,7 +21,7 @@
 ## A fairer rival (26 December 2026, added after the hint control of BOXES, before any clean study try was read)
 In BOXES the plain model opened 0 of 8 two-note machines without and **7 of 8 with one sentence saying that machines mix two trades**. The layer has that form built in. The text rival of point 4 as first planned would therefore lose for lack of one sentence, and the layer would look better than it is. **It now runs in two arms on the same 8 machines:** (i) its own finds as text, as planned; (ii) the same and the sentence. *The layer counts as adding an ability only if it beats arm (ii) by at least 3 of 8;* otherwise what it adds is the form, a lower price and refusal, and that is what will be said. The rule for "first complete loop" is unchanged. Even if it is met, the form itself was supplied by us, so the open question moves one step up: **can a system find the form itself, "these worlds are put together from pieces that can be exchanged", from several opened machines?**
 
-## Result (26 December 2026, 23:30; not reviewed)
+## Result (26 December 2026, 23:28; not reviewed)
 15 clean tries, no call for help, no look at the key or the sources ([finds](../../results/STUDY1/finds.json), [read](../../results/STUDY1/read.txt)). The program accepted 6 of 15 finds: mirror+steady three times, crossings+jump twice, grid+jump once. Heap+belt and street+digits: nothing in three tries each.
 
 |fresh machines, 24 tests|right|UNKNOWN|wrong|limit|
