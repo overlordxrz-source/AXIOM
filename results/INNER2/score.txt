@@ -1,0 +1,16 @@
+fresh situations 553 | questions 512 | laws 83 | pool 446 to 546
+share of questions with a partner among the first five, averaged per law
+  inside, divided                           0.358
+  shared words                              0.351
+  word vectors (step 0), divided            0.350
+  inside, plain cosine                      0.307
+  inside, names only, divided               0.168
+  inside, mixed order, divided (mean of 3)  0.289
+   the three mixings: [0.274, 0.294, 0.301]
+control: laws dealt anew within each field 0.069 (highest of 200 0.106); by chance about 0.065
+control: a mixed text finds its own text among the first five: 553 of 553
+(1) DECIDES: inside against shared words     +0.007 (95% -0.059 to +0.073), laws 24 to 22, p 0.42023 (limit 0.05) -> not shown; other way p 0.5798
+(2) order: as written against mixed          +0.069 (95% +0.025 to +0.112), laws 42 to 13, p 0.00095 (limit 0.025) -> YES; other way p 0.9991
+(3) inner step against word vectors          +0.009 (95% -0.054 to +0.071), laws 27 to 21, p 0.39348 (limit 0.025) -> not shown; other way p 0.6066
+beside, divided, by step: {0: 0.35, 8: 0.426, 15: 0.386, 22: 0.364, 29: 0.495, 36: 0.462, 42: 0.358, 43: 0.357}
+beside, laws with at most four questions (41 laws): inside 0.307, words 0.325
