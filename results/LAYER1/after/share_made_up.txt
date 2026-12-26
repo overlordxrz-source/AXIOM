@@ -1,0 +1,11 @@
+C1. made-up states: part of the told gain that is reached, old form (after/taught.txt) and law share
+  law share 0.10, 24 directions 0.20 more |  137 laws: untaught 0.452, old form +0.010, law share -0.000, told +0.101 | part reached: old 0.10, law share -0.00
+  law share 0.10, 24 directions 0.20 more |  300 laws: untaught 0.463, old form +0.016, law share +0.006, told +0.088 | part reached: old 0.18, law share 0.06
+  law share 0.10, 24 directions 0.20 more | 1000 laws: untaught 0.476, old form +0.022, law share +0.021, told +0.082 | part reached: old 0.26, law share 0.25
+  law share 0.10, 24 directions 0.30 more |  137 laws: untaught 0.520, old form +0.034, law share +0.017, told +0.158 | part reached: old 0.22, law share 0.11
+  law share 0.10, 24 directions 0.30 more |  300 laws: untaught 0.527, old form +0.040, law share +0.029, told +0.150 | part reached: old 0.27, law share 0.19
+  law share 0.10, 24 directions 0.30 more | 1000 laws: untaught 0.544, old form +0.045, law share +0.065, told +0.137 | part reached: old 0.33, law share 0.47
+  law share 0.15, 24 directions 0.20 more |  137 laws: untaught 0.688, old form +0.010, law share +0.003, told +0.089 | part reached: old 0.11, law share 0.03
+  law share 0.15, 24 directions 0.20 more |  300 laws: untaught 0.700, old form +0.015, law share +0.009, told +0.077 | part reached: old 0.19, law share 0.12
+  law share 0.15, 24 directions 0.20 more | 1000 laws: untaught 0.730, old form +0.016, law share +0.013, told +0.052 | part reached: old 0.31, law share 0.25
+bash scratch/heavy.sh share1 python3 -B experiments/layer/share.py $S/inner   71.48s user 0.46s system 98% cpu 1:12.76 total

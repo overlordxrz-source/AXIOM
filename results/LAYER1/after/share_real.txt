@@ -1,0 +1,7 @@
+C2. real states, step 29, new situations of 82 laws, settings chosen by the other parts for every arm alike
+  untaught                               0.415 
+  taught: all laws, the tested one too   0.443 | against untaught +0.028 (95% +0.008 to +0.047), p 0.0107
+  taught: other laws only                0.420 | against untaught +0.005 (95% +0.000 to +0.011), p 0.0303
+  control: by lot                        0.415 | against untaught +0.000 (95% +0.000 to +0.000), p 1.0000
+  the tested law taught too, against other laws only +0.022 (95% +0.007 to +0.038), p 0.0098
+bash scratch/heavy.sh share2 python3 -B experiments/layer/share.py $S/inner  77.33s user 0.41s system 86% cpu 1:29.90 total

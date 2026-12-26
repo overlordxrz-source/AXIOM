@@ -1,0 +1,27 @@
+/Users/overlord/Projects/AXIOM/experiments/layer/taught.py:46: RuntimeWarning: Mean of empty slice
+  x=np.nanmean(np.array(R[k]),0); ok=np.isfinite(x[:,0]); o=np.full(L,np.nan)
+A. step 29. Share of the whole spread in the strongest 64 / 256 directions: 0.55 / 0.84
+laws 82 | situations taught / asked about 430 358 | 1/place of the first right partner, pool = all situations asked about
+  untaught                               0.415 
+  taught: all laws, the tested one too   0.460 | against untaught +0.045 (95% +0.028 to +0.061), p 0.0010
+  taught: other laws only                0.425 | against untaught +0.010 (95% -0.004 to +0.024), p 0.0703
+  other laws, half of them               0.417 | against untaught +0.002 (95% -0.006 to +0.009), p 0.3125
+  other laws, a quarter                  0.417 | against untaught +0.002 (95% -0.009 to +0.012), p 0.3652
+  only divided                           0.421 | against untaught +0.006 (95% -0.011 to +0.022), p 0.2236
+  control: taught by lot, all laws       0.410 | against untaught -0.005 (95% -0.010 to +0.000), p 0.9463
+  the tested law taught too, against other laws only +0.034 (95% +0.014 to +0.055), p 0.0010
+  the tested law taught too, against lot +0.050 (95% +0.034 to +0.065), p 0.0010
+B. made-up states with the spread of the real ones; 24 of the 96 strongest directions carry the law more than the rest does; 6 situations per law
+  law share 0.10, in 24 directions 0.20 more |  137 laws: untaught 0.452, taught +0.010, told the directions +0.101 | part reached 0.10
+  law share 0.10, in 24 directions 0.20 more |  300 laws: untaught 0.463, taught +0.016, told the directions +0.088 | part reached 0.18
+  law share 0.10, in 24 directions 0.20 more | 1000 laws: untaught 0.478, taught +0.025, told the directions +0.088 | part reached 0.29
+  law share 0.10, in 24 directions 0.20 more | 3000 laws: untaught 0.479, taught +0.019, told the directions +0.075 | part reached 0.25
+  law share 0.10, in 24 directions 0.30 more |  137 laws: untaught 0.520, taught +0.034, told the directions +0.158 | part reached 0.22
+  law share 0.10, in 24 directions 0.30 more |  300 laws: untaught 0.527, taught +0.040, told the directions +0.150 | part reached 0.27
+  law share 0.10, in 24 directions 0.30 more | 1000 laws: untaught 0.552, taught +0.044, told the directions +0.133 | part reached 0.33
+  law share 0.10, in 24 directions 0.30 more | 3000 laws: untaught 0.547, taught +0.043, told the directions +0.136 | part reached 0.32
+  law share 0.15, in 24 directions 0.20 more |  137 laws: untaught 0.688, taught +0.010, told the directions +0.089 | part reached 0.11
+  law share 0.15, in 24 directions 0.20 more |  300 laws: untaught 0.700, taught +0.015, told the directions +0.077 | part reached 0.19
+  law share 0.15, in 24 directions 0.20 more | 1000 laws: untaught 0.737, taught +0.013, told the directions +0.048 | part reached 0.27
+  law share 0.15, in 24 directions 0.20 more | 3000 laws: untaught 0.744, taught +0.018, told the directions +0.041 | part reached 0.45
+bash scratch/heavy.sh taught python3 -B experiments/layer/taught.py $S/inner  69.84s user 0.57s system 99% cpu 1:10.95 total

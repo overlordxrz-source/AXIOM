@@ -79,8 +79,8 @@ V1 yes **.25**; LAW yes **.15**; self-taught beats untrained (beside) .15; train
 One small model. Texts, grouping, relatives and kinds all come from Claude agents. Known links only; the fields are not new, the laws are: a *relative* of arm A+ of test T3 ([assessment](../assessments/hrlr/ASSESSMENT.md), section 6), not A+. "Finer than the broad kind" means finer than those two sortings.
 
 ---
-## Result (26 December, run 16:02 to 16:14, one run, 99 lots, no error line; [printout](../../results/LAYER1/score.txt); not yet reviewed)
-**V1: no. LAW: no. "Not shown", and by the reading fixed above: *the untouched model already does this; nothing was learned.***
+## Result (26 December, run 16:02 to 16:14, one run, 99 lots, no error line; [printout](../../results/LAYER1/score.txt); **[reviewed](../reviews/REVIEW_LAYER1.md) by a fresh agent, 16:49: established with caveats**; own code, same place in 653 of 653 questions; full replay identical. Struck sentences below were too strong and are repaired from that review)
+**V1: no. LAW: no. "Not shown."** ~~By the reading fixed above: the untouched model already does this; nothing was learned.~~ *Repaired:* no gain of the taught map over the untaught one was shown. The model's inner states, *each component divided by its spread*, already bring partners forward better than shared words do; its *raw* states do not (.297 to .431 over the inner steps, .384 at step 29, words .426). The fixed sentence broke my own rule "never absent".
 |arm|1/place of the first right partner|first five|
 |---|---|---|
 |**trained**|**.571**|.756|
@@ -94,16 +94,22 @@ One small model. Texts, grouping, relatives and kinds all come from Claude agent
 |shared words|.426|.561|
 
 - **Verdict figures.** Against untrained +.008 (95% -.004 to +.019), p .082, with any part left out at least +.005 (asked: above .035). Against lots p .15. Against *only divided* -.018 (95% -.048 to +.012), p .88. None of the three holds.
-- **What this no excludes.** The interval leaves room for a gain of about .02 for this kind of map, this model and this material, not for a large one. In made-up worlds a planted law was found in 10 of 10 at an average gain of .144 and in 7 of 10 at .058. It does not say that a different layer (not linear, more examples, trained inside the model) learns nothing.
+- **What this no excludes.** ~~The interval leaves room for a gain of about .02 for this kind of map, this model and this material, not for a large one.~~ *Repaired:* it excludes a large gain from *this way of teaching* a linear map with 316 to 642 situations. **It does not say how much there is to learn:** with a law planted weakly in the *real* states the program gained nothing (-.002, -.020), although a map told the right directions gained .10 to .14; stronger plants gave +.064, +.086, +.139 (reviewer, one or two draws each). A wider grid removes even the +.008 (.580 against .579). In made-up worlds a planted law was found in 10 of 10 at an average gain of .144 and in 7 of 10 at .058 (gains the map reached, not what was there to reach; lots not run in these 20; the law lay in the strongest directions). In six more worlds (law .4, average gain .018) it was found in none; this was left out above by mistake. It does not say that a different layer (not linear, more examples, trained inside the model) learns nothing.
 - **Within the own broad kind** (.5 = by chance): trained .773 and .762, untrained .772 and .758, words .653 and .644. No p at or below .05 for trained against any rival.
 - **Beside, no verdict:** untrained beats words by +.137 (95% +.101 to +.173, 58 laws to 24, p .001) and its own word vectors by +.142 (p .001). This was expected from INNER2, on largely the same texts, and its settings (step, size, curve) were chosen with known pairs of *other* laws. All ten parts of *only divided* chose step 29.
-- **Phrasing is part of it.** With small words, length and signs taken out, untrained falls from .563 to .481 (+.082, p .001), trained to .485. Small words carry some meaning too, so this does not say how much is mere wording. Whether .481 still beats shared words (.426) was not tested.
+- **Phrasing is part of it.** With small words, length and signs taken out, untrained falls from .563 to .481 (+.082, p .001), trained to .485. Small words carry some meaning too, so this does not say how much is mere wording. ~~Whether .481 still beats shared words (.426) was not tested.~~ Tested by the reviewer: +.055 (95% +.016 to +.094), p .006, but 45 laws worse and 38 better; suggested, not firm.
 - *Self-taught* does not beat untrained (+.007, p .30): no lead there. On names only nothing is gained (+.003, p .41).
 - *The 71 looked-up links:* partner among the first five for .711 trained, .718 untrained, .430 words.
 
 **Forecasts:** V1 yes .25: no. LAW yes .15: no. Self-taught .15: no. Names .30: no. Trained beats words .60: yes. Step 22, 29 or 36 in at least six parts .75: yes (step 29 in at least seven).
 
-**In plain words.** A finished model that nobody taught this already puts situations of one law from different fields closer together than their words do. A simple layer taught with examples of some laws did not make that better for other laws.
+- **Control "law shown"** (left out above by mistake, insensitive as registered): with half of a tested law's situations among the learning ones .603, without .597 (p .027). So this run does not tell "learned, but does not carry over" from "hardly learns from these pairs at all".
+- **Stronger word rivals** (reviewer): words and word pairs .450, letter groups .449; tuned untrained leads them by .11 (p .001).
+- *Time:* the registration commit is of 15:59:29, the text says 16:00; the names were computed after it ([log](../../results/LAYER1/run_log.txt)).
+
+- **Looked at afterwards, exploratory** ([reading](../../results/LAYER1/after/READING.md)): the same kind of map, taught with other situations of the asked laws themselves, does help with new situations of them (+.045, p .001); taught with other laws only it is not shown to (+.010, p .07). *It learns the laws it is shown, no lesson that carries over.* A second form of map is no better. The line rests.
+
+**In plain words.** ~~A finished model that nobody taught this already puts situations of one law from different fields closer together than their words do. A simple layer taught with examples of some laws did not make that better for other laws.~~ In this finished model, once each component of the inner states is divided by its spread, descriptions of situations of one law from different fields lie closer together than their words do; for the raw states no such lead was shown. A simple layer taught with examples of some laws was not shown to improve on that. Whether the model met these laws in its own training is unknown, and another model, which knew the names, wrote the descriptions.
 
 ---
 ## The attack on the first draft, and what was accepted
