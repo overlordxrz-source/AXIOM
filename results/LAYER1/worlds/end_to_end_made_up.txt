@@ -1,0 +1,43 @@
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.479 | 0.649
+  untrained         0.436 | 0.588
+  only divided      0.432 | 0.579
+  same kind 1       0.442 | 0.599
+  same kind 2       0.439 | 0.601
+  trained step 0    0.139 | 0.198
+  untrained step 0  0.136 | 0.193
+  reworded          0.468 | 0.614
+  words             0.426 | 0.561
+  self-taught       0.433 | 0.595
+  names, trained    0.222 | 0.331
+  names, untrained  0.200 | 0.310
+  trained, phrasing out0.431 | 0.592
+  untrained, phrasing out0.388 | 0.532
+  partners by lot   0.439, highest 0.448, spread 0.009
+V1 against partners by lot p 0.333; against untrained +0.044 (95% -0.005 to +0.092), laws 54 to 30, p 0.0361; against only divided +0.047 (95% -0.011 to +0.105), laws 51 to 32, p 0.0449 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.0233, against only divided p 0.0265
+   gain when any one part is left out: at least +0.033 (must exceed 0.035); gain by part: +0.038 +0.024 +0.049 +0.167 -0.086 +0.098 +0.012 -0.007 +0.062 +0.105
+   within the own kind, sorter 1 (share of wrong ones behind a right one, .5 = by chance, 75 laws): trained 0.794, untrained 0.751, only divided 0.751, same kind 1 0.750, same kind 2 0.750, words 0.653 | p of trained against untrained 0.0020, only divided 0.0264, same kind 1 0.0029, same kind 2 0.0039
+   within the own kind, sorter 2 (share of wrong ones behind a right one, .5 = by chance, 71 laws): trained 0.800, untrained 0.750, only divided 0.755, same kind 1 0.752, same kind 2 0.750, words 0.644 | p of trained against untrained 0.0049, only divided 0.0283, same kind 1 0.0049, same kind 2 0.0049
+   kind only, all questions: same kind 1 against untrained +0.006 (95% -0.010 to +0.022), laws 39 to 25, p 0.2080, same kind 2 against untrained +0.004 (95% -0.019 to +0.026), laws 45 to 28, p 0.3623
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.791, untrained 0.750, only divided 0.746, words 0.652 | p 0.0352
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.479 against 0.481 when not shown, 69 laws, p 0.6670
+beside
+   trained against words: +0.053 (95% -0.038 to +0.145), laws 50 to 34, p 0.1250
+   untrained against words: +0.009 (95% -0.092 to +0.111), laws 47 to 37, p 0.4141
+   only divided against words: +0.006 (95% -0.102 to +0.114), laws 47 to 37, p 0.4502
+   trained against trained step 0: +0.341 (95% +0.278 to +0.403), laws 82 to 2, p 0.0010
+   untrained against untrained step 0: +0.299 (95% +0.222 to +0.376), laws 77 to 7, p 0.0010
+   trained step 0 against untrained step 0: +0.003 (95% -0.009 to +0.015), laws 45 to 38, p 0.3281
+   reworded against untrained: +0.033 (95% -0.024 to +0.089), laws 54 to 28, p 0.1104
+   trained against reworded: +0.011 (95% -0.036 to +0.059), laws 51 to 31, p 0.2969
+   self-taught against untrained: -0.002 (95% -0.014 to +0.010), laws 27 to 45, p 0.6582
+   trained against self-taught: +0.046 (95% +0.000 to +0.092), laws 56 to 28, p 0.0234
+   names, trained against names, untrained: +0.022 (95% +0.001 to +0.043), laws 47 to 34, p 0.0244
+   trained, phrasing out against untrained, phrasing out: +0.043 (95% -0.001 to +0.087), laws 52 to 31, p 0.0234
+   untrained against untrained, phrasing out: +0.047 (95% +0.001 to +0.094), laws 53 to 31, p 0.0225
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.486, untrained 0.387, only divided 0.415, words 0.430 | 1/place: trained 0.314, untrained 0.273, only divided 0.290, words 0.328
+   chosen by "trained" (step, size, share of partners, curve): [((1, 256, 1, (0.4, 1)), 5), ((1, 256, 1, (0.1, 1)), 1), ((1, 64, 1, (0.03, 1)), 1), ((1, 256, 1, (0.8, 3)), 1)] | guessed partners that are right: 0.12 | "untrained": [((2, 256, 0, (0.4, 0.5)), 4), ((1, 256, 0, (0.4, 0.5)), 2), ((1, 64, 0, (0.03, 0.5)), 1)] | "only divided", step: [(2, 7), (1, 3)]
+bash scratch/heavy.sh layer python3 -B experiments/layer/layer2.py run  2  278.60s user 7.19s system 324% cpu 1:28.10 total

@@ -1,7 +1,7 @@
 # LAYER1: can a small trained map on a frozen model bring together situations of the same law, for laws it never saw?
 *Third version, 26 December 2026. REGISTERED: see the last line of this block. The first draft (commit 30edf56, 12:24) was attacked by two fresh agents and is replaced by this text. A second version was stopped by my own rule at 14:48; the third was attacked once more by a fresh agent at 15:24 and tightened ([objections](../../results/LAYER1/check/objections_third.json), all accepted). Programs: `experiments/layer/{layer2,worlds,calibrate,tenths}.py`; `layer1.py` still supplies the material.*
 *No map has been fitted to a real inner state when this was written. What I already know is listed under "Known beforehand".*
-@@REG@@
+**REGISTERED 26 December 2026, 16:00, with the commit that adds this line.** Program sums (sha256, first 16): layer2.py 0f04a4ed6478ed53, layer1.py 51d7b437f0ad810d, families.json 2f23795f90f2a32a, texts.json f32a36745d65b523. One run: `layer2.py run STATES 99`. The states of the bare names are computed after this commit; those of the texts exist since INNER2.
 
 **The owner's question** (26 December): does HRLR have to be in the training, or can a layer be added to an already trained model? **This test answers a first part only:** can the likeness "same law, other field" be *learned* on top of a frozen model from examples of some laws, so that it helps with *other* laws?
 **It does not test** whether the space must be a *second* one beside the model's own, whether the model can read it and write back, whether links can be found *without* being told pairs (which is what HRLR asks), or whether a link helps to solve anything. It says nothing about VC.
@@ -59,7 +59,15 @@ All in `results/LAYER1/worlds/` (same situations, laws, fields and entries, inve
 **So a planted average gain of about .15 is found safely, one of .06 in 6 of 10.** A smaller true gain will probably be missed.
 **The complete program once through every kind of world, 19 lots** (`full_a`, `full_b`): *hidden* law found in 3 of 3 (gain about .15, LAW yes); only the kind shared: V1 yes, LAW no; nothing (2), copies of one thing (1), one author's mark (2), relatives left out (1): silent in 6 of 6; law plain to all: silent in 1, **a false yes in 1** (gain .051 at a very good untrained state). So over all fresh worlds with a plain law 3 of 42 passed. *A yes with a gain near the margin is therefore weak evidence and will be called so.*
 
-@@THIRD@@
+**Tightened after the third checker** (gain must hold with any part left out; two same-kind rivals for LAW), [five pass rules written first](../../results/LAYER1/worlds/rule_third.txt), everything run again (`third_*`): **all five held.**
+|rule|result|
+|---|---|
+|a. law plain to all: V1 in at most 3 of 60 and 4 of 40|0 of 60, 1 of 40 (untrained above .85: 1 of 34; below: 0 of 66)|
+|b. kind hidden, law plain to all: LAW in at most 2 of 20|2 of 20 (5 of 20 without the new rivals): *just held*|
+|c. six kindred steps, nothing to learn: V1 in at most 1 of 15|0 of 15|
+|d. hidden law, .8: V1 and LAW in at least 8 of 10|10 and 10 of 10 (average gain .144)|
+|e. complete program with 19 lots, law plain to all: V1 in at most 1 of 6|0 of 6|
+Smaller hidden law (.7, average gain .058): V1 7 of 10, LAW 5 of 10. Only the kind: LAW 0 of 10. Groups of about five laws: LAW 7 of 10.
 
 ## Known beforehand
 [INNER1](INNER1.md) and [INNER2](INNER2.md) scored *untrained, only divided* states on these texts: at step 29 the partner is among the first five for .495, at step 36 for .462, words .351 (553 of the 788 situations, other pools). So untrained states will probably beat words at a middle step; that is why this is not a verdict. While trying the program from start to end on made-up states I saw the figure for shared words on the real texts with the present questions: .426 (first five .561). The third checker found, on the real texts without any state, that small words, length and signs alone bring partners forward (1/place .274 against .168 by chance, p .002; inside the own kind .587 and .584 against .5): phrasing is a possible route. I have not seen any trained map, any figure per law, or the names at steps other than 42.
