@@ -1,0 +1,18 @@
+square 11 street+steady whole right tests 24 | none | Mod 4096: for even x, f(x)=4041-x. For odd x: f(x)=x-54 if x is below a threshold T (T between 38 and 501; 1..33 and 37 are below it), otherwise f(x)=53-x. Fits
+square 14 mirror+belt whole UNKNOWN tests 19 | none | No rule found. Observed f(x)=16x+7 mod 4096 for x=0..9 only; it fails at x=16 (256, not 263), 32 (527), 64 (1036), 128 (2057), 2048 (15), 4095 (4094), 271 (246)
+square 16 street+jump whole UNKNOWN tests 24 | Note 2 (hive turn numbering) supplies the position map p, but the fitted rule is an additive step, not Note 2' | Let p(h) be the hive turn (even h: h/2; odd h: 2048+(4095-h)/2). Then p(f(x)) = p(x) + T[p(x) mod 16] mod 4096, with f = p^-1 of that. T is known for keys 0,1,2
+square 17 mirror+jump whole UNKNOWN tests 24 | none | No rule identified. f(x)=x+1792 mod 4096 holds for all 13 tested x below 256, but it fails from 256 on (256->1094, 300->1129, 479->1210, 3682->3965). No tested 
+square 18 crossings+digits whole UNKNOWN tests 23 | Note 1 (Gray-code chord numbering) and note 3 (per-digit exchanges in base 16) resemble the fitted rule; notes | f(x) = G^-1(D(G(x))) with G(x)=x xor (x>>1), and D applies a fixed permutation to each of the three hex digits of G(x) separately. Digit maps D1 and D2 are full
+square 12 heap+steady whole UNKNOWN tests 12 | none | No rule identified. Tested 12 of 24 inputs (0,1,2,3,4,5,8,16,128,898,1657,4095). The shelf notes' families (cord bit-reversal with hex digit shift; cairn triang
+square 13 grid+digits whole UNKNOWN tests 24 | none | No rule is established. In reaping-order coordinates (p3), the 24 tests fit a per-digit substitution (each base-16 digit of p3(x) mapped by its own key, with th
+square 15 street+belt whole UNKNOWN tests 24 | Note 1 (walk positions: even houses then odd houses reversed, plus a hex-digit rule) and Note 4 (last figure r | With P = walk place of a number (even x -> x/2; odd x -> 2048+(4095-x)/2) and H its inverse, the data fit f(x)=H(Q(P(x))) where a place with hex digits (a,b,c) 
+{'square': {'right': 1, 'UNKNOWN': 7}}
+square 11 street+steady right | there | tests 24, true form: 23 agreements, 1 entries; 2 of 20 not contradicted, 2 of them foretelling
+square 12 heap+steady UNKNOWN | there | tests 12, true form: 11 agreements, 1 entries; 2 of 20 not contradicted, 2 of them foretelling
+square 13 grid+digits UNKNOWN | form only | tests 24, true form: 45 agreements, 27 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 14 mirror+belt UNKNOWN | form only | tests 19, true form: 12 agreements, 7 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 15 street+belt UNKNOWN | form only | tests 24, true form: 14 agreements, 10 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 16 street+jump UNKNOWN | form only | tests 24, true form: 10 agreements, 14 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 17 mirror+jump UNKNOWN | form only | tests 24, true form: 14 agreements, 10 entries; 1 of 20 not contradicted, 1 of them foretelling
+square 18 crossings+digits UNKNOWN | form only | tests 23, true form: 25 agreements, 44 entries; 1 of 20 not contradicted, 1 of them foretelling
+square {'right / there': 1, 'UNKNOWN / there': 1, 'UNKNOWN / form only': 6}
