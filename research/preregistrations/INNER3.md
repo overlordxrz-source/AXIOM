@@ -15,3 +15,6 @@
 **Reading.** *(1) and (2) yes:* on laws never used, at a place fixed beforehand, a finished model has far relatives in better order than their words show. It does not show that the model uses this, nor that a link helps to solve anything. *(1) no:* the lead of step 29 does not carry over; the line of likeness inside this model is closed. *(1) yes, (2) no:* word meaning is enough.
 Beside, no gate: steps 8 to 43, step 42, macOS sentence vectors, words and step 29 together, widely stated against not.
 **Forecasts** (ledger): (1) yes .80; (2) yes .72; (3) yes .62; void .12.
+
+## Added 27 December, 00:33: the rules are in (33 and 30), nothing merged, no text written
+Seen by me: their titles and formulas. Added before the merge: (a) five planted entries for the merger, three known rules in other words (at least two must be thrown out as known) and two inexact ones (both must be thrown out), otherwise a fresh merger repeats; (b) a second merger, alone, same list; **the first decides**, the second is reported beside it; if they lead to different verdicts, the result is called fragile.
