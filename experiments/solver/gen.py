@@ -42,7 +42,7 @@ def ask(m,tok,prompt,copies,limit,seed,temp=.6,top_k=20,top_p=.95):
 def likely(m,tok,prompt,text):
     """mean log chance of each word of an answer, computed in one go without memory: a wrong memory or a wrong turn shows as a low figure"""
     p=tok.encode(prompt,add_special_tokens=False).ids; a=tok.encode(text,add_special_tokens=False).ids; _,h=nb.states(m,p+a,2,False); z=m.lm_head(h)[0,len(p)-1:-1].astype(mx.float32); z=z-mx.logsumexp(z,-1,keepdims=True); return float(mx.take_along_axis(z,mx.array(a)[:,None],-1).mean())
-def chat(q): return '<|im_start|>user\n'+q+END+'\n<|im_start|>assistant\n<think>\n'
+def chat(q,think=True): return '<|im_start|>user\n'+q+END+'\n<|im_start|>assistant\n<think>\n'+('' if think else '\n</think>\n\n')      # both forms are the model's own
 if __name__=='__main__':
     m,tok=load(); q=chat('A shop sells pens at 3 coins and books at 7 coins. Somebody buys 11 things and pays 49 coins. How many books? Last line: ANSWER: number.')
     for c in(1,4,8):

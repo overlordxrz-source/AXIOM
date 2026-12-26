@@ -1,7 +1,7 @@
 """ROOM1: does the local 3B model fail a problem alone and solve it once told the rule?   Rules: research/preregistrations/ROOM1.md
 /usr/bin/python3 room.py pilot OUT | run OUT      python3 room.py read OUT | test"""
 import sys,os,json,re,time; H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); ITEMS=os.path.join(H,'..','..','results','ROOM1','written_and_checked.json')
-USED=24; TRIES=8; LIMIT=6000; TOL=.02
+USED=24; TRIES=8; LIMIT=2000; THINK=False; TOL=.02
 def items(): return json.load(open(ITEMS))['items']
 def text(x,arm):
     q=x['problem']+('\n\nA rule that holds here: '+x['view'] if arm=='told' else ''); return q+f"\n\nWork it out step by step. Then write one last line of exactly this form, with one plain number in the unit \"{x['unit']}\":\nANSWER: number"
@@ -28,7 +28,7 @@ def solve(xs,out,arms,need):
         for arm in arms:
             while need(load(out),x['n'],arm):
                 k=len([1 for t in load(out) if t['n']==x['n'] and t['arm']==arm]); t0=time.time()
-                for s,w,d in gen.ask(m,tok,gen.chat(text(x,arm)),2,LIMIT,1000*x['n']+100*(arm=='told')+k): v=number(s) if d else None; f.write(json.dumps(dict(n=x['n'],arm=arm,k=k,words=w,ended=d,value=v,right=right(x,v),sec=round(time.time()-t0),text=s),ensure_ascii=False)+'\n'); k+=1
+                for s,w,d in gen.ask(m,tok,gen.chat(text(x,arm),THINK),2,LIMIT,1000*x['n']+100*(arm=='told')+k): v=number(s) if d else None; f.write(json.dumps(dict(n=x['n'],arm=arm,k=k,words=w,ended=d,value=v,right=right(x,v),sec=round(time.time()-t0),text=s),ensure_ascii=False)+'\n'); k+=1
                 f.flush()
 def read(out,xs):
     R=load(out); use=easy=hard=0
