@@ -1,0 +1,826 @@
+[
+{
+"n": 0,
+"text": "A traveler moves along a thin one-dimensional channel with random obstacles of random strength. Its waves scatter off obstacles and interfere; the opposition to passage grows with channel length."
+},
+{
+"n": 1,
+"text": "A periodic signal at fixed rate crosses a sequence of random abrupt changes in the medium. Each change returns part of it. The surviving part shrinks with distance."
+},
+{
+"n": 2,
+"text": "Two streams flow past each other across a thin barrier. A substance crosses from higher to lower level at a rate equal to the level difference times a transfer capacity."
+},
+{
+"n": 3,
+"text": "Two opposite flows carry a magnitude that varies along them, exchanged across a wall. Transfer equals a coefficient times wall area times the difference between the two magnitudes."
+},
+{
+"n": 4,
+"text": "A stored quantity gets steady inflow from outside and loses it by removal; its typical stay equals the stored amount divided by the inflow rate."
+},
+{
+"n": 5,
+"text": "A pool of identical units held in a store; units arrive and leave at given rates; the pool's size equals arrival rate times average stay."
+},
+{
+"n": 6,
+"text": "A thin layer of tuned thickness and in-between density sits on a surface; returns bouncing off its two faces cancel for one tuned wave length."
+},
+{
+"n": 7,
+"text": "A connector of one fixed length, inserted between two paths of different capacity, with its own capacity set to a computed middle value, cancels reflections."
+},
+{
+"n": 8,
+"text": "A layer on a spinning sphere carries waves confined near the middle belt; the deflection from spin reverses sign across the belt, so the waves travel one way only."
+},
+{
+"n": 9,
+"text": "Boundary between two regions whose global counts differ. The difference forces flows that run only one way along the boundary and cannot be reversed by local disturbances."
+},
+{
+"n": 10,
+"text": "A thin-walled hollow tube under internal push bulges outward at a weak spot; the bulge grows as the push and radius rise and the wall thins."
+},
+{
+"n": 11,
+"text": "A hollow shell holds an inner push. It resists a pull per unit length, rising with radius and push, falling with thickness. Thickness equals push times radius over allowed pull."
+},
+{
+"n": 12,
+"text": "Cost per item falls by a fixed fraction each time the total made doubles; the fraction depends on the process; a new variant starts over."
+},
+{
+"n": 13,
+"text": "Repeated runs of one job type: time per run shrinks along a curve fixed by one rate exponent in the run count; a new job type restarts the curve."
+},
+{
+"n": 14,
+"text": "Output of a producer is set by whichever input is scarcest relative to its per-unit demand; inputs in surplus have no effect."
+},
+{
+"n": 15,
+"text": "Output needs several inputs each used in a fixed amount per unit; output is capped by whichever input is scarcest relative to its fixed amount."
+},
+{
+"n": 16,
+"text": "Chain of linked units, each open or compact. Neighbours in the compact state reinforce each other, so runs switch together. A bias sets which state is favoured."
+},
+{
+"n": 17,
+"text": "A row of sites each in one of two states; each site's preference depends on its neighbours' states and one shared outside bias."
+},
+{
+"n": 18,
+"text": "A level p fixes an amount q by a rule. Score is p times q minus a charge on q. Study score as a function of p."
+},
+{
+"n": 19,
+"text": "Switching the independent variable from one paired quantity to its partner: new function equals old function minus the product of the swapped pair."
+},
+{
+"n": 20,
+"text": "Messages pass along links between variables and constraints; each node combines incoming estimates and sends them onward, repeated until a consistent assignment settles."
+},
+{
+"n": 21,
+"text": "Units each hold one of two states; each unit's effective drive is approximated by treating one neighbour's state exactly, with interactions also among groups of several units."
+},
+{
+"n": 22,
+"text": "Matter under high load and heat deforms slowly: displacement speed is the driving stress divided by a flow resistance that depends on the surrounding squeeze."
+},
+{
+"n": 23,
+"text": "A soft elastic slab deformed sideways: top displacement equals push divided by a stiffness factor; stretch is displacement per height, stress is push per area."
+},
+{
+"n": 24,
+"text": "A surface releases a substance into a moving fluid. Outflow equals a concentration gap times a transfer coefficient; that coefficient is spreading ability scaled by a dimensionless flow-shape number."
+},
+{
+"n": 25,
+"text": "A surface hotter than a passing medium sheds energy into it. The ratio of carried to plain spreading transfer depends on flow speed and the medium's two spreading rates."
+},
+{
+"n": 26,
+"text": "Assigning requested segments to fixed-length stock units so that total leftover remainder is as small as possible. Each stock unit's length equals requested segments placed in it plus its waste."
+},
+{
+"n": 27,
+"text": "Items of given sizes are assigned to containers of fixed capacity. Choose assignments that fill containers as fully as possible, minimising idle capacity across the set."
+},
+{
+"n": 28,
+"text": "A population of kinds each multiplying at its own rate. Each kind's share drifts by its rate's gap to the average; the spread of rates sets the drift's size."
+},
+{
+"n": 29,
+"text": "Units each pick one level from a ladder of costs; choice odds fall exponentially with cost times a scaling parameter that grows as noise drops. Tracked: mean and spread of costs."
+},
+{
+"n": 30,
+"text": "Chain of linked fixed-length segments is pulled at both ends; the ratio of end-to-end span to full contour grows with force, saturating at maximum."
+},
+{
+"n": 31,
+"text": "Many two-state units each align toward a common outside push; the fraction aligned is the output as the push varies."
+},
+{
+"n": 32,
+"text": "A carrier of fixed width moves a bounded strength of signal against background disturbance; the highest rate of error-free transfer is the quantity sought."
+},
+{
+"n": 33,
+"text": "A sensing unit turns a time-varying input into an output plus internal random noise; its gain is measured across a frequency band, and information passed per second is counted."
+},
+{
+"n": 34,
+"text": "A heat-releasing surface feeds a rotating column of rising humid air; the column's top cools, and resistance from the surface limits its spin."
+},
+{
+"n": 35,
+"text": "A circulating medium takes in energy at a hot unit, passes through a machine yielding output, then releases leftover energy at a cold unit and returns to start."
+},
+{
+"n": 36,
+"text": "A lift-producing element sheds paired spinning flows from its ends; their induced rotation pushes the surrounding medium downward behind it."
+},
+{
+"n": 37,
+"text": "Conductors carry a flow; at any point the circulating influence is the sum of contributions from each segment, and a bent conductor's influence is found by summing its pieces."
+},
+{
+"n": 38,
+"text": "An original is squeezed through a pipe of limited throughput and rebuilt at the far end; the question is the smallest mismatch achievable for a given throughput."
+},
+{
+"n": 39,
+"text": "A chooser faces hidden states and picks one action per state; a wrong pick costs loss. Limited attention, a budget for inspecting states, is allocated to minimise expected loss."
+},
+{
+"n": 40,
+"text": "Greatest reachable vertical extent of a rigid column, set by balancing its material stiffness and thickness against the weight carried at its top."
+},
+{
+"n": 41,
+"text": "A vertical rod fixed at one end, loaded at its free end; the greatest length before it folds over depends on material stiffness and thickness."
+},
+{
+"n": 42,
+"text": "Options each carry a chance of being the answer and a price to check. Check one at a time, updating chances, to minimise expected total price until one is confirmed."
+},
+{
+"n": 43,
+"text": "Parts each fail with a given chance; each check costs time; a sequence of checks is chosen to minimize expected total time."
+},
+{
+"n": 44,
+"text": "Trials drawn from a huge set each follow one of many routes through a process; routes seen exactly once estimate the chance the next trial reveals a new route."
+},
+{
+"n": 45,
+"text": "Units are drawn with varying sampling effort; the count of kinds seen only once estimates how many unseen kinds remain."
+},
+{
+"n": 46,
+"text": "Parts of a whole each hold a share; squaring and summing the shares, then inverting, gives the count of equal parts that yields the same index value."
+},
+{
+"n": 47,
+"text": "Members sort into classes by share of the total; the chance that two random draws fall in the same class, turned into an effective number of classes, is the quantity."
+},
+{
+"n": 48,
+"text": "Sites each carry a level for one item; quantity moves between sites, paying a per-unit fee; in equilibrium, level gaps never exceed that fee and flow only where profitable."
+},
+{
+"n": 49,
+"text": "Driving sources push a flow through links that pass it in one direction only; a source opposed in direction must be overcome before flow goes that way."
+},
+{
+"n": 50,
+"text": "Items cross a porous wall of a channel. Net outflow equals an internal push minus a counter-pull from large bound items that cannot cross, times the wall's permeability."
+},
+{
+"n": 51,
+"text": "A selective barrier passes one kind of item and blocks dissolved others. A pump must beat the built-up back-pressure of the blocked load to push pure output through."
+},
+{
+"n": 52,
+"text": "Mark some members of a hidden population in a first draw; in a second draw, the marked fraction estimates total population size."
+},
+{
+"n": 53,
+"text": "Estimating the number of unseen defects in a system from two independent checkers' finds; the overlap between their finds shows how many were missed by both."
+},
+{
+"n": 54,
+"text": "Several kinds of units, each pulling on its own kind with a strength; units rearrange until the strongest-binding kind lies on the outside and the others lie within."
+},
+{
+"n": 55,
+"text": "Two fluids that resist mixing. Each kind attracts itself more than the other, so they separate and minimise shared contact; the more self-attracting kind forms the outer phase."
+},
+{
+"n": 56,
+"text": "Each unit reports its input minus a surrounding average, so uniform input gives no output, only changes show, and weak input is dominated by random fluctuation."
+},
+{
+"n": 57,
+"text": "Each item is guessed from earlier neighbouring items; the difference from the true item is what gets stored and sent over a noisy link."
+},
+{
+"n": 58,
+"text": "Items move through an ordered chain of stages, one item per stage at a time; blockages halt the items behind."
+},
+{
+"n": 59,
+"text": "A chain of stations each adds a part to a moving item; if one part is absent, the item stops at its station and the flow behind it halts."
+},
+{
+"n": 60,
+"text": "A moving item is pushed by a gradient and turned sideways by its own motion in a rotating frame. Balance makes it circle at a fixed size."
+},
+{
+"n": 61,
+"text": "A mover with a signed count circles a point in a uniform field; a second uniform push at right angles makes the circle's center drift steadily across both."
+},
+{
+"n": 62,
+"text": "Pick a subset of items, each with a size and a worth, whose total size stays under a fixed capacity while total worth is as high as possible."
+},
+{
+"n": 63,
+"text": "Each item has a weight and a worth; pick a set whose total weight stays under a limit while total worth is as large as possible."
+},
+{
+"n": 64,
+"text": "Many cells, each either holds a hidden target or not. Cheap visible marks point to targets with some reliability. Cells are sampled; share of targets estimated from marked cells."
+},
+{
+"n": 65,
+"text": "Each individual has a hidden yes/no state; observed signs are matched to it, with the state's prevalence in the population setting the starting weight."
+},
+{
+"n": 66,
+"text": "Signal leaves a point, is boosted by a unit, returns after losses; if return gain exceeds one, a self-sustaining oscillation forms at a rate set by delay."
+},
+{
+"n": 67,
+"text": "A closed loop carries a signal through an energised region that amplifies it; each pass loses a fraction. Above an input threshold the signal grows and stays at one frequency."
+},
+{
+"n": 68,
+"text": "Regions sit on a shape with fixed anchor points; linked pairs are joined by links whose total length should be small, some regions being pinned."
+},
+{
+"n": 69,
+"text": "Movable blocks are placed on a plane; links between blocks cost length; fixed anchors attract linked blocks; choose positions minimizing total link length."
+},
+{
+"n": 70,
+"text": "A fixed total of stuff sits at uniform level in a region. At each point, density balances an outward push against the inward pull that all the stuff exerts on it."
+},
+{
+"n": 71,
+"text": "A process inside a body releases energy that raises the body's own level, which speeds the process further; the rise is capped by how fast energy escapes."
+},
+{
+"n": 72,
+"text": "A two-strand chain of paired sites; raising the energy breaks pairs in a stretch, which then separate into a free loop while the rest stays paired."
+},
+{
+"n": 73,
+"text": "A layer sits on a boundary wall in contact with it, occasionally leaves to a distance, and separates completely if the distance grows without bound."
+},
+{
+"n": 74,
+"text": "A direct response to a push is amplified by a loop in which each response triggers more of the same kind, so the total is a multiple of the direct response."
+},
+{
+"n": 75,
+"text": "A unit multiplies its input; a fraction of its output is returned to its input. The overall response is the direct response reduced by the effect of the returned fraction."
+},
+{
+"n": 76,
+"text": "Agents choose a share of a reserve to activate, facing an unknown state. Good states reward activation, bad states punish it; the best share maximises long-run growth."
+},
+{
+"n": 77,
+"text": "An agent repeatedly stakes a chosen fraction of a holding on a random multiplier, keeping the rest. Each round the staked part gains or loses. Find the fraction maximizing long-run growth."
+},
+{
+"n": 78,
+"text": "Agents each hold exclusive tokens while requesting one held by another; a closed chain of such requests freezes every member."
+},
+{
+"n": 79,
+"text": "Agents each occupy one segment of a closed ring; an agent may enter the next segment only when free, so a fully occupied ring of waiting agents can stall."
+},
+{
+"n": 80,
+"text": "A flow crossing a thin layer is reduced by a factor that falls off as the product of absorber amount and a per-unit rate grows along the path."
+},
+{
+"n": 81,
+"text": "A stream from above crosses thin uniform layers, each removing a fixed proportion of what reaches it; the remainder below falls off exponentially with the total stock of layers above."
+},
+{
+"n": 82,
+"text": "Two kinds of agents meet along a line; their crossings are weaker. Random movement spreads them, selection against crossings holds a band where both kinds mix."
+},
+{
+"n": 83,
+"text": "A boundary separating two uniform regions of an ordered medium. Moving it costs energy whose height depends on its position. Fixed points can hold it in place."
+},
+{
+"n": 84,
+"text": "Two layers: the lower slides freely, the upper is stuck down to a depth; surface offset at a distance depends on slip rate and stuck depth."
+},
+{
+"n": 85,
+"text": "A regular grid has a fault line across which order shifts by a fixed step vector; the line moves through the grid and the step never changes."
+},
+{
+"n": 86,
+"text": "Units with fixed slots accept arrivals while a slot is free and refuse them when all are held; each held slot is released after a random holding time."
+},
+{
+"n": 87,
+"text": "Requests arrive randomly and each holds one of a fixed set of channels for a random span; a request finding all channels occupied is refused; the refused share is counted."
+},
+{
+"n": 88,
+"text": "A fixed point holding a signed quantity is wrapped in a cloud of oppositely signed carriers. The cloud's thickness falls as carriers become more numerous and rises with the medium's responsiveness."
+},
+{
+"n": 89,
+"text": "Two opposite-sign kinds of mobile units fill a medium; a fixed source is shielded so that its influence decays past a length set by the density of the units."
+},
+{
+"n": 90,
+"text": "A fixed set of tokens hops among sites, each site holding some at a time. Measured: each site's fill relative to the mean, and the fullest site."
+},
+{
+"n": 91,
+"text": "Identical items fill discrete levels, a fixed total; each level's weight falls exponentially with its height over a set scale, so at low scale nearly all sit lowest."
+},
+{
+"n": 92,
+"text": "Segments of fixed mass are joined in sequence between two fixed ends; each joint passes a pull along; the settled shape, mirrored, bears only push; extra masses reshape it."
+},
+{
+"n": 93,
+"text": "Rigid blocks under fixed loads stack along a curve and press on each other. The structure holds if some chain of forces between them stays inside the blocks."
+},
+{
+"n": 94,
+"text": "An agent picks the highest-valued option; value is a fixed part plus random noise. Each option's chance is its exponential share, and the log-sum gives the expected best."
+},
+{
+"n": 95,
+"text": "Items occupy discrete states with fixed levels. Each state's share falls off steeply with its level, scaled by a shared agitation setting. The sum of all weights gives a summary value."
+},
+{
+"n": 96,
+"text": "Hidden values on a grid. A controlled setting varies over positions; each reading is a weighted sum of values. Some settings are absent, so values are recovered by inversion."
+},
+{
+"n": 97,
+"text": "Receivers at pairwise separations each sample one component of a scene; gaps in the set of separations leave components unmeasured, so the picture needs filling."
+},
+{
+"n": 98,
+"text": "Many tiny independent discrete kicks arrive at a receiver; mean shift equals kick count times kick size times arrival rate, scatter equals count times squared size times rate."
+},
+{
+"n": 99,
+"text": "Discrete units pass one at a time through a gate forming random arrivals; the variance of counts per interval is set by unit size and the mean rate."
+},
+{
+"n": 100,
+"text": "Each member gives an estimate; the group average's error equals the mean member error minus the spread of the estimates."
+},
+{
+"n": 101,
+"text": "Several units each emit a value for one input; the combined value is a weighted sum. Combined error equals average individual error minus weighted spread of their values."
+},
+{
+"n": 102,
+"text": "Composites are built by joining parts in pairs. Each part needs some number of slots. Joining two parts needs the larger number, plus one if equal. Give the total for the whole."
+},
+{
+"n": 103,
+"text": "Units with no inputs get rank one. At a merge, the output takes the highest input rank, plus one if two inputs share it."
+},
+{
+"n": 104,
+"text": "Containers each hold objects of various kinds; kinds change over periods; containers are ordered on a line so that kinds shift gradually across the order."
+},
+{
+"n": 105,
+"text": "Pieces carrying labels are put in sequence by shared labels; each label sits at a spot on one long line. Things: piece; label; stretch; spot order."
+},
+{
+"n": 106,
+"text": "A mixture whose solid share grows becomes too stiff to flow; it can escape only while the solid share stays under a threshold."
+},
+{
+"n": 107,
+"text": "Solid grains in a carrier: a packing fraction sets a limit above which the mixture stops moving; the limit rises as grains are added."
+},
+{
+"n": 108,
+"text": "Upper blocks float on a denser yielding substrate; a deep light root under each block balances its weight, and surface wear lowers the top."
+},
+{
+"n": 109,
+"text": "A body rests in a medium, sinking until the medium it pushes aside weighs as much as the body; removing load raises it."
+},
+{
+"n": 110,
+"text": "Items lie in a row; every pair of neighbours has a count of separations between them. Find the arrangement of all items with the least total separation."
+},
+{
+"n": 111,
+"text": "A traveller must visit every marked point exactly once and return. Cost is total path length. Find the minimum length of such a closed tour through all points."
+},
+{
+"n": 112,
+"text": "Readings mixing a possible signal with random background are compared to a cut-off; moving the cut-off trades false alarms against missed signals."
+},
+{
+"n": 113,
+"text": "Subjects belong to two hidden kinds. A reader sorts them by a graded signal and a cutoff; a looser cutoff flags more true cases and more wrong ones."
+},
+{
+"n": 114,
+"text": "Waves of a fixed length are returned by a regular stack of reflecting layers; strong return occurs when the path difference between layers is a whole number of lengths."
+},
+{
+"n": 115,
+"text": "A probe of one length bounces back strongly from a surface of travelling ripples when the ripple length matches the probe length in a fixed ratio tied to the angle."
+},
+{
+"n": 116,
+"text": "Shares of a total quantity across members; the index is a share-weighted average of each share compared with an equal split, on a scale compressing large ratios; zero when all shares are equal."
+},
+{
+"n": 117,
+"text": "A source emits symbols from a finite set, some more often than others. Unused capacity is the gap between the largest possible average content per symbol and the actual average."
+},
+{
+"n": 118,
+"text": "Several agents draw on one shared pool. Each agent has a threshold pool level where its gain equals its loss to outflow. The lowest threshold excludes all others."
+},
+{
+"n": 119,
+"text": "Several patterns in one enclosure draw on a shared pool of active units, spread evenly; only those whose gain exceeds a threshold survive, and a single winner suppresses the rest."
+},
+{
+"n": 120,
+"text": "Mobile seekers with a sensing range move through space; each seeker meets targets inside its range; encounter rate rises with range and relative motion speed."
+},
+{
+"n": 121,
+"text": "Small bodies of set size move at varied speeds and interact when centres come within a contact distance; the event rate per volume follows from speed spread and that distance."
+},
+{
+"n": 122,
+"text": "A ring of contacts on an outer boundary injects currents and reads voltages; regions of low conduction inside a volume are recovered from how readings change."
+},
+{
+"n": 123,
+"text": "Points on a surface send a flow into a hidden layered medium and record readings at other points; a layer that carries flow poorly shows up in the readings."
+},
+{
+"n": 124,
+"text": "A long chain of linked units settles into one of many stable shapes; a rugged cost surface traps it, and below a freezing threshold it stays stuck."
+},
+{
+"n": 125,
+"text": "Many elements with fixed random pairwise links that are both attracting and repelling; below a critical level they settle into a frozen pattern with no uniform order."
+},
+{
+"n": 126,
+"text": "Carriers in a mixture fill fixed sites on a surface: fraction filled rises with carrier amount and falls with a constant equal to the amount filling half the sites."
+},
+{
+"n": 127,
+"text": "Mobile units from a surrounding medium attach to fixed sites; the fraction of sites occupied rises with medium concentration and levels off; one concentration fills half the sites."
+},
+{
+"n": 128,
+"text": "Items each live over a span of steps; items alive at the same moment need different slots from a limited pool; spilling the rest to slower storage is the fallback."
+},
+{
+"n": 129,
+"text": "Agents each receive a value from a shared ordered scale. Agents within a set reach of one another must receive different values. Find an assignment satisfying all such constraints."
+},
+{
+"n": 130,
+"text": "Something moves through regions, each with per-unit slowness. Its route crossing a boundary changes direction. Its total time sums segments; the best route minimizes that sum."
+},
+{
+"n": 131,
+"text": "Goods travel between two points via two channels, each with a per-distance cost; a fixed switch point lets one channel hand over to the other. Find the cheapest total."
+},
+{
+"n": 132,
+"text": "An individual's own record is blended with a group average. The blend weight on the individual grows with the number of observed periods, between zero and one."
+},
+{
+"n": 133,
+"text": "Rating of a source judged from many descendants' measured outputs compared with a group mean, weighted by a confidence factor that grows with the number of descendants."
+},
+{
+"n": 134,
+"text": "A single agent with sites scattered over its surface takes in the substance at a rate limited by how many sites it has and how much substance is nearby."
+},
+{
+"n": 135,
+"text": "Charges sit on separate conducting pieces at a common level; each piece's charge is a linear function of the level and of the piece's size and neighbours' positions."
+},
+{
+"n": 136,
+"text": "A porous material holds a liquid; the amount held depends on the tension in its voids, and the tension-to-amount curve differs for filling versus emptying."
+},
+{
+"n": 137,
+"text": "Many two-state units, each flipping between two states at its own pair of thresholds; a shared external level drives them, and the total is the count in one state."
+},
+{
+"n": 138,
+"text": "Input level scales a perceived response. The smallest detectable change in input is a fixed fraction of the current level."
+},
+{
+"n": 139,
+"text": "Units holding a growing total; each extra unit's worth shrinks as the total rises, measured as proportional gain."
+},
+{
+"n": 140,
+"text": "Round units wrap along a strand; a blocker bound to one unit prevents neighbours from wrapping. Density of wrapped units is the count of units per length."
+},
+{
+"n": 141,
+"text": "Rigid segments of fixed length fill a half-line bounded by a fixed edge. Segments cannot overlap. Study how their density near the edge differs from the bulk value."
+},
+{
+"n": 142,
+"text": "Two partners each supply a scarce resource to the other at a set exchange rate, each paying a cost to take in what it lacks; a stable trade occurs when both gain."
+},
+{
+"n": 143,
+"text": "Two parties each make two items with fixed effort per unit, each with its own relative cost. Exchange at a ratio between these costs benefits both."
+},
+{
+"n": 144,
+"text": "Items land at random on a support and bind for good; each binding blocks neighbouring sites, so coverage grows as blocked sites accumulate, until no open gap remains."
+},
+{
+"n": 145,
+"text": "Units arrive at random positions along a line and claim a fixed-width slot if the whole slot is free. Gaps too narrow for any further unit are left empty."
+},
+{
+"n": 146,
+"text": "Agents choose among options; each has a private inclination, and a group pressure term pulls the choice toward the majority's choice."
+},
+{
+"n": 147,
+"text": "Units each take one of two states; each unit's preference is set by the average state of all units plus an outside bias, with one equal link strength throughout."
+},
+{
+"n": 148,
+"text": "Chain of three rigid pieces links a large flexible sheet to a fluid-filled coil; the force is scaled by area ratio and lever ratio."
+},
+{
+"n": 149,
+"text": "Two separate subsystems are linked without contact. One side's level equals the other's times a fixed ratio of counts; flow scales inversely. The load on one side sets the draw on the other."
+},
+{
+"n": 150,
+"text": "Units arranged in stacked layers; each unit combines weighted inputs from the previous layer; link strengths are adjusted to reduce output mismatch, propagated backward layer by layer."
+},
+{
+"n": 151,
+"text": "Fix a starting state by minimising the mismatch between a run from that state and later readings, then step forward in discrete time."
+},
+{
+"n": 152,
+"text": "A fluid flows through units connected side by side; flow into each unit equals the drive difference divided by its opposition; all units share a common inflow."
+},
+{
+"n": 153,
+"text": "Links carry flow driven by a push at the ends; links joined side by side share flow; joined in a chain, their sizes add."
+},
+{
+"n": 154,
+"text": "Many tiny suspended units scatter incoming energy; the mass returns a fraction set by its total blocking along the path."
+},
+{
+"n": 155,
+"text": "Small redirecting units in a thin host layer. Each turns an incoming flow back; returned share rises with unit count and turning strength, and hiding capacity means little flow passes through."
+},
+{
+"n": 156,
+"text": "Many equal holdings that all move together by a shared fraction; total spread of the whole set depends on each holding's spread, the common pairing strength and the count."
+},
+{
+"n": 157,
+"text": "Many units each fluctuate, partly from private causes and partly from one shared outside driver. Relative to its size, the sum fluctuates less than each unit when private causes dominate."
+},
+{
+"n": 158,
+"text": "Two units joined by a short-lived connection. An outside pull lowers the connection's survival time; the joint separates at a distance set by the pull per connection and its lifetime."
+},
+{
+"n": 159,
+"text": "A body under steady pull gives way after a waiting time that shortens as the pull grows, at a rate set by a constant of the body's own."
+},
+{
+"n": 160,
+"text": "Items carry levels on a fixed scale; a rising map reassigns each level so that the running share of items below it grows evenly across the whole scale."
+},
+{
+"n": 161,
+"text": "A receptor converts an input range into a graded level with a steep response over a bounded output; the curve is shaped so the full output range is used across typical inputs."
+},
+{
+"n": 162,
+"text": "Two opposed kinds of units combine into a fixed-product pair; adding one kind lowers the other by the same amount, and the state is set by their ratio."
+},
+{
+"n": 163,
+"text": "A pure base structure receives foreign units that each contribute a mobile carrier of one of two opposite charge signs; the balance of both kinds sets the structure's conduction behavior."
+},
+{
+"n": 164,
+"text": "Stuff passes freely through a boundary that blocks other kinds; particles trapped inside draw the free stuff in until the enclosed volume's internal push stops the inflow."
+},
+{
+"n": 165,
+"text": "Many tiny free movers bounce inside a container. Each collision with a wall transfers a push; total push per area, averaged over movers, is the pressure."
+},
+{
+"n": 166,
+"text": "Small pores pass charged particles down gradients of their count and of charge across a wall; the flux is proportional to the gradient times the pore's openness."
+},
+{
+"n": 167,
+"text": "Two opposite kinds of mobile units cross a bounded region; flow equals an applied push plus a spreading term scaled by region length; units annihilate on meeting."
+},
+{
+"n": 168,
+"text": "A medium absorbs a travelling disturbance at all rates and slows it by a factor; no front arrives before the limiting speed, and some rate bands pass unabsorbed."
+},
+{
+"n": 169,
+"text": "A transfer that rescales each periodic component and delays it; output never responds before input; ideal: equal rescaling for all components."
+},
+{
+"n": 170,
+"text": "Items belong to linked groups. Recall lists items from one group; switching to another group costs extra, and output rate falls as the current group is used up."
+},
+{
+"n": 171,
+"text": "An agent moves among separated sites, each yielding a resource that drops as it is taken. Moving costs time. The agent stays while returns exceed the alternatives, then leaves."
+},
+{
+"n": 172,
+"text": "Restoring a noisy grid of intensity values: each cell is pulled toward its neighbours' values, balancing fidelity to the observed value against a reward for smoothness."
+},
+{
+"n": 173,
+"text": "Grid of two-valued units, each with a random local push and pairwise coupling to neighbours; find the lowest-cost assignment of all units."
+},
+{
+"n": 174,
+"text": "Many short-lived connectors attach to a track, exert force while bound, and detach; net sliding speed depends on how often connectors bind."
+},
+{
+"n": 175,
+"text": "Anchor links form on a surface at a fixed pace and break under stretch as the surface slides; the count of attached links depends on sliding speed versus formation rate."
+},
+{
+"n": 176,
+"text": "A self-propelled body whose heading stays correlated for a stretch before random reorientation; the net displacement after long times is measured."
+},
+{
+"n": 177,
+"text": "A chain of linked segments in a medium: directions stay correlated over a set length from stiffness; the straight gap between its ends depends on total length."
+},
+{
+"n": 178,
+"text": "A tiny spherical unit of a substance, immersed in a surrounding medium with excess concentration of that substance. Its boundary cost raises its equilibrium concentration as it shrinks."
+},
+{
+"n": 179,
+"text": "Small pieces give up material more readily; the pull to shrink or grow depends on boundary energy per area; a solution above a threshold forms new pieces."
+},
+{
+"n": 180,
+"text": "Two quantities diffuse at different rates in a fluid; a parcel that loses the fast one to its surroundings stays heavy and sinks as a narrow column."
+},
+{
+"n": 181,
+"text": "Dense material sinks through a stratified medium in narrow channels, driven by energy fed from below. Its spreading is slow; the layer above holds the accumulated and converted material."
+},
+{
+"n": 182,
+"text": "A mixture of two kinds is removed gradually, each kind at its own rate. The leftover ratio drifts; the drift is set by the ratio of the two rates."
+},
+{
+"n": 183,
+"text": "Mixed stock is repeatedly split by a one-way exit; the leaving part is collected, the rest kept. Tracked: leftover, collected part, one kind's share, separation ratio of two kinds."
+},
+{
+"n": 184,
+"text": "A timed burst of oscillation: short bursts spread over a wide range of rates, long ones over a narrow range; a rate sweep inside the burst widens that range."
+},
+{
+"n": 185,
+"text": "A moving spread pattern with two complementary spreads: sharpening one forces the other to widen, and their product has a fixed lower bound. The pattern spreads over time."
+},
+{
+"n": 186,
+"text": "Items are placed at ends of a branching tree; each branch carries a count of changes, and a joint is the shared earlier state of the items it links."
+},
+{
+"n": 187,
+"text": "Hidden branching structure among endpoints, recovered from timing measurements of pairs. Each shared relay point splits paths; timing variance on a link reveals whether two paths share a stretch."
+},
+{
+"n": 188,
+"text": "Passages in a network are open at random with set chance; a path crosses only via a connected open cluster, and a critical chance divides crossing from non-crossing."
+},
+{
+"n": 189,
+"text": "A state spreads through a graph of links, each link passing it with some chance; full coverage happens only when that chance exceeds a critical value set by the network's connection pattern."
+},
+{
+"n": 190,
+"text": "Units, each working or failed. The whole works when some route of working units links source to target. Minimal sets of units whose joint failure severs every route matter most."
+},
+{
+"n": 191,
+"text": "A network has routes from input to a target output, each using some elements. Find the smallest element set that hits every route, so removing it blocks all routes."
+},
+{
+"n": 192,
+"text": "A branching network of tubes whose radii adjust to keep a fluid supply and pumping cost in balance; each branch carries a flow matched to its radius."
+},
+{
+"n": 193,
+"text": "Branching channels carry fluid from one source to many outlets; cost is a yearly fixed amount per unit length plus a loss that rises steeply as width falls; minimise total."
+},
+{
+"n": 194,
+"text": "A channel carrying a flow narrows at one spot; the opening's size and the push across it decide how much flow passes. Smaller opening, larger push for same flow."
+},
+{
+"n": 195,
+"text": "A through-channel with a narrowed opening lets a stream pass whose rate rises with the opening's size and with the difference in push on its two sides."
+},
+{
+"n": 196,
+"text": "Location is coded by several repeating patterns of different periods, each giving a phase; together they fix position over a span longer than any one period."
+},
+{
+"n": 197,
+"text": "Distance found by reading offset within a repeating cycle at several cycle lengths. One cycle length gives distance only up to one repetition; combining cycle lengths resolves which repetition applies."
+},
+{
+"n": 198,
+"text": "Combine several items into one test; a negative group clears all its members at once, a positive group is split and retested item by item."
+},
+{
+"n": 199,
+"text": "Units are tested in pooled groups; a failing group is split and retested until each bad unit is isolated. Few bad units among many need few tests."
+},
+{
+"n": 200,
+"text": "Disturbances propagating along a central band; strength of a turning effect varies with position across the band; each disturbance has an integer label."
+},
+{
+"n": 201,
+"text": "One mover confined by a pull that grows with its distance from a central point; its allowed stored-amount levels form evenly spaced steps."
+},
+{
+"n": 202,
+"text": "A slender piece has a direction at each point along its length. Opposed end pulls turn that direction at a rate equal to the local pull over a resistance."
+},
+{
+"n": 203,
+"text": "A weight hangs from a fixed point and swings back toward rest; the return pull grows with offset, and cycle time depends on a strength-to-length ratio."
+},
+{
+"n": 204,
+"text": "Kinds are exchanged at posted ratios; no cycle returning to its start may gain. Each kind gets a level, and each ratio is a level difference."
+},
+{
+"n": 205,
+"text": "Points carry a level; each link carries the difference between the levels of its two ends; the differences summed along any closed route of links vanish."
+}
+]
