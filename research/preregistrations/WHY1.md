@@ -1,0 +1,21 @@
+# WHY1: where ROOM1's wrong tries go wrong, in the method or in the calculation
+*26 December 2026, fixed at 19:28 EET by the commit that adds this file. Asked for by the [owner](../directives/2026-12-26_CONTINUE_ROOM1_THREE_POINTS.md), point 1. At that moment ROOM1 was running (6 tries saved). I had seen of its counted tries only that the first pair, on problem 1, was cut off; nobody had read any text or any mark. **ROOM1 is not changed by this, neither its run nor its rule nor its reading.***
+
+**Question.** ROOM1 counts right numbers. A wrong number can mean two things: the model did not see how the problem works, or it saw it and slipped in the sums. The first is about understanding. The second a calculator could cure.
+**Material.** From every problem of ROOM1 that is not easy, at most 3 wrong tries alone and 3 told, and 1 right one of each if there is one, drawn by a fixed lot. Mixed in: 8 planted tries whose fault is known (3 with only a wrong number, 2 with a unit or algebra slip, 3 with a wrong method).
+**Two fresh agents sort them,** each two thirds, one third in common. They see problem, rule and try; not whether the try had been given the rule, not our mark, not the true answer. They do **not** name the kind of fault. They write down, as one line of arithmetic:
+1. *setup:* the try's own way of solving, with the relations and numbers it uses, all sums done exactly. Nothing is improved. A wrong total or a wrong sine is recomputed, a wrong relation stays wrong.
+2. *setup_repaired:* only if there is a slip in units, in copying a number or in solving an equation the try itself wrote down: the same line with that slip undone.
+3. *rule_used:* rightly, wrongly, not, or cannot be told. 4. The first sentence that is wrong.
+
+**The program decides** (`experiments/solver/why.py`), by computing the line and comparing it with the answer (2%, whole numbers exactly): **E1** *only the sums:* line 1 gives the right answer. **E2** *a slip a calculator does not cure:* only line 2 does. **M** *method:* neither. A try that was cut off is sorted by what it had set up; without a usable line it is M, and those are counted apart.
+**The sorting counts only if** each agent's lines put at least 7 of the 8 planted tries in their place. Agreement on the common third is reported.
+**What follows, fixed now.** For each problem the share of E1 among its wrong tries gives an estimate of how many of 8 would be right if every number were computed rightly, *in both arms*, since a calculator helps the model alone as well. A problem "would be usable" if told then reaches 5 of 8 and leads alone by 3.
+- **4 or more such problems:** a run with a calculator is written, registered separately and made, before this model is given up. (4 and not 6, because three tries per arm are a rough sample, and the run costs only hours on this Mac.)
+- **Fewer than 4:** arithmetic is not what holds this model back in a way that matters here; ROOM1's reading stands with its consequence.
+
+If ROOM1 reads *room* or *room, but costly*, the sorting is reported and decides nothing.
+**Tried first on the 24 spare tries of the trial,** with the same planted ones. If the sorting fails there, the instructions may be repaired once; after that they are frozen.
+**What it cannot show.** A right line may be written for a wrong reason. "Understanding" here means: the try set up the right relations between the right quantities; it says nothing about what goes on inside the model. In 15 of the 24 problems the rule is a formula written out, so a right set-up *told* may be copying. A calculator could also change how the model sets things up; this estimate leaves that out.
+**The calculator run, only sketched:** the model's own built-in way of calling a tool, the same calculator in both arms, every call counted, the same 24 problems and the same rule for "usable", limits fixed on the spare problems, one control (are calls made and their results really used?). It gets its own registration and its own fresh check.
+**Forecasts:** sorting usable on the spare tries .75; at the end, among wrong tries told: M more than half .7, E1 at least a quarter .45; 4 or more problems would be usable with perfect sums .4.
