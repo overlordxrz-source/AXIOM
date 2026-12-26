@@ -105,11 +105,11 @@ when the queries are still deterministic but the slot may be drawn from
 a distribution depending on the transcript and on \(t\), and the loss
 is replaced by its expectation. In both games the reader has no
 information about \(t\) during the queries. In all randomized games the
-pair \((a,t)\) is fixed independently of the random choices. This order
-of moves matters once the queries are random. An adversary who could
-choose \((a,t)\) after seeing which query strategy was drawn, but not the
-slot, would always face a reader of the kind counted in \(A^*(n,K)\), so
-the value would again be \(A^*(n,K)\).
+pair \((a,t)\) is fixed independently of the random choices. If the adversary learned the entire deterministic query policy drawn
+by the reader before choosing \((a,t)\), while the slot draw remained
+private, the value would be \(A^*(n,K)\). Each disclosed policy faces
+the deterministic-query lower bound, and an optimal deterministic
+query policy with a randomized slot attains it.
 
 For integers \(m\ge0\), put
 \[
@@ -155,23 +155,31 @@ improve even on \(A^*\).
 The distinction between fixed and adaptive information also arises
 in the approximation of linear operators from linear measurements.
 Krieg, Novak and Ullrich~\cite{KNU} study how adaptation and
-randomization affect that problem on convex input sets. For convex sets that
-need not be symmetric, their second paper~\cite{KNU2} compares \(n\) adaptive or
-randomized measurements with nonadaptive affine methods of rank at most
-\(2n-1\) and limits the gain by a factor of order \(n\).
-The sorted lists considered here form such a set, but the decision is a
-discrete slot for a threshold revealed after the measurements, so the
-target is not linear. Adaptation does not help in every problem on
-monotone inputs. For the integral of a monotone function,
-Kiefer~\cite{Kiefer} showed that no deterministic adaptive method
-improves on the worst-case error of the trapezoidal rule with the same
-number of evaluations, and Novak~\cite{Novak} found that adaptation helps
-when it is combined with randomization (see the discussion
-in~\cite{GGM}). In the present problem deterministic adaptation already
-helps when \(2\le K<n\), and random queries help further. This is not
-due to the discrete decision alone. When a single price stays unread,
-estimating the linear quantity \(\sum_i\lambda_i a_i\) has the same
-minimax error as inserting a threshold with a deterministic slot.
+randomization affect that problem on convex input sets. For bounded linear targets on convex sets with bounded image,
+Krieg, Novak and Ullrich~\cite[Theorem~1.1]{KNU2} bound the
+worst-case error of the best continuous affine algorithm of rank
+at most \(2q-1\) by \(27q\) times the minimal error using \(q\)
+adaptive deterministic or randomized continuous linear measurements.
+Our information consists of coordinate queries and the decision is
+an insertion slot chosen after the threshold is known.
+
+For integration of nondecreasing functions from \([0,1]\) to
+\([0,1]\) with \(f(0)=0\) and \(f(1)=1\), Novak~\cite[Section~1]{Novak}
+attributes to Kiefer~\cite{Kiefer} the worst-case optimality of the
+equally spaced trapezoidal rule among deterministic methods with
+the same number of evaluations. For randomized integration,
+Novak~\cite[Theorems~1--3]{Novak} shows that adaptation improves
+the optimal order of worst-case expected absolute error from
+\(q^{-1}\) to \(q^{-3/2}\), where \(q\) counts function evaluations.
+
+In our model deterministic adaptation helps whenever \(2\le K<n\).
+The same gain occurs for a linear target when \(K=n-1\).
+With deterministic coordinate queries, the minimax absolute error
+for estimating \(\sum_i\lambda_i a_i\) then equals \(A(n,n-1)\).
+Indeed, if rank \(i\) is hidden in \([\ell,h]\), the possible sums
+form an interval of length \(\lambda_i(h-\ell)\). Its midpoint
+has worst-case error \(\lambda_i(h-\ell)/2\), exactly the
+deterministic insertion regret for that transcript.
 Gaillard, Gerchinovitz and de Montbrun~\cite{GGM} use sequential
 evaluations to approximate a monotone function in \(L^p\). In the
 present problem, a single threshold can expose uncertainty in only
@@ -456,10 +464,16 @@ decreasing in \(v\). Substituting the limiting values \(4/3\) and
 For \(K=1\) we have \(s_1=0\), so \(A(n,1)=N(n,1)\) and adaptation saves
 nothing. Hence \(4/13\) is the supremum of the fractional saving
 \(1-A/N\) over all \(1\le K<n\), and it is not attained. The argument for
-fixed sets uses only that \(V\) is increasing and \(V(m)<2V(1)\). With a randomized slot the best
-fixed set therefore has regret \(2^{-K}U^*(m)\), and the saving from
-adaptation has supremum \(2/5\). For either slot rule a single round is
-strictly worse than two when \(2\le K<n\), because \(s_K>0\).
+fixed sets uses only that \(V\) is increasing and \(V(m)<2V(1)\). 
+For deterministic queries and a randomized slot, the best fixed set
+has regret \(N^*=2^{-K}U^*(m)\). Put \(u^*=2(1-2^{-m})\) and
+\(v=s_K/2^K\). Then \(1-A^*/N^*=u^*v/(1+u^*v)<2/5\), with limit
+\(2/5\) as both \(K\) and \(m=n-K\) grow. For either slot rule,
+exactly two rounds of deterministic queries are necessary and
+sufficient when \(2\le K<n\).
+Here a round is a batch of queries chosen before any of its answers
+is seen. One batch is a fixed set, which is strictly worse because
+\(s_K>0\).
 With a deterministic slot, adapting only the last two queries already
 saves a limiting fraction of \(1/4\), since \(B/N=1/(1+u/4)\). With the same limit convention,
 randomizing only the slot gives
@@ -630,16 +644,35 @@ Hence
  A^\circ(2,1)=\min_p\max\Bigl\{\max_tG_p(t),\ \frac p{32},\
  \frac{1-p}{16}\Bigr\}.
 \]
-For fixed \(t>1/3\), \(G_p(t)\) decreases in \(p\). At
-\(p_0=0.8114\ldots\) we have \(\max_tG_{p_0}(t)=p_0/32\), with the maximum
-at \(t=0.43\ldots>1/3\), and \((1-p_0)/16\) is smaller. A smaller \(p\)
-raises the first term at that \(t\), and a larger one raises the second.
-So \(p_0\) is optimal. Such a \(p_0\) exists by continuity, since
-\(\max_tG_p(t)-p/32\) is positive at \(p=0\) and negative at \(p=1\).
-Setting \(p=32z\) turns \(G_p(t)=z\) into a cubic equation in \(t\) with
-discriminant \(-z(63280z^3-4624z^2+116z-1)/16\). At \(p_0\) the maximum is
-a double root, so this discriminant vanishes. The cubic in \(z\) has
-negative discriminant and hence only one real root, which is \(p_0/32\).
+Let \(M(p)=\max_{0\le t\le1}G_p(t)\), which is continuous by joint
+continuity on the compact square. We have
+\(M(4/5)\ge G_{4/5}(2/5)=12/475>1/40\).
+For \(0<t<1\),
+\[
+ G_1(t)\le\frac{1-t}{32(1-t+t^2)}<\frac1{32}.
+\]
+The endpoint values are zero, so \(M(1)<1/32\). Thus some
+\(p_0\in(4/5,1)\) satisfies \(M(p_0)=p_0/32\). In particular,
+\((1-p_0)/16<p_0/32\).
+
+For \(0\le t\le1/3\), we have \(G_p(t)\le G_1(t)\le G_1(1/3)=1/42\),
+since \(t(1-t)^2\) is nondecreasing there and \(1-t+t^2\) decreases.
+As \(p_0/32>1/40\), every maximizer \(t_0\) at \(p_0\) lies in
+\((1/3,1)\). At that threshold the coefficient of \(p\) in \(G_p(t_0)\)
+is strictly negative. Decreasing \(p\) from \(p_0\) therefore raises
+\(G_p(t_0)\), while increasing \(p\) raises \(p/32\). This proves
+optimality and uniqueness of the query probability.
+
+Set \(z=p_0/32\). The polynomial
+\[
+ (1-t+t^2)(G_{32z}(t)-z)
+ =(12z-1/4)t^3+(1/4-17z)t^2+5zt-z
+\]
+is cubic since \(p_0>4/5\). It vanishes at the interior maximum
+\(t_0\) and has a double root there. Its discriminant is
+\(-z(63280z^3-4624z^2+116z-1)/16\). Since \(z>0\), the cubic
+in parentheses vanishes. Its discriminant is \(-10976000\), so
+it has exactly one real root.
 \end{proof}
 
 \section{Discussion}
@@ -664,12 +697,17 @@ mathematical arguments, exact arithmetic checks, and drafting and
 revision of this manuscript. Claude developed the initial proof.
 ChatGPT contributed the comparison with fixed queries and the
 two-round construction. Codex adapted the construction to both slot
-rules and used it to simplify the proof for randomized queries. ChatGPT first proved the
-two-price value in Proposition~\ref{prop:two}; the proof given here is
-Claude's.
-The computational checks cover selected cases: grid versions of the
-game solved from its definition for \((n,K)\) up to \((5,4)\), and the
-two-round reader evaluated exactly for \(n\le6\). This manuscript has
+rules and used it to simplify the proof for randomized queries. ChatGPT supplied a proof of the two-price value. Claude developed
+the argument presented in Proposition~\ref{prop:two}, and Codex
+provided the exact argument locating the maximizing threshold.
+The computational checks cover selected cases. For \(2\le n\le6\) and \(1\le K<n\), we solved finite restrictions
+of the game for both slot rules by backward induction from the loss
+function, using exact rational arithmetic. The 30 restricted values
+matched Theorem~\ref{thm:main}. These restrictions give lower bounds.
+Separately, using Lemma~\ref{lem:run}, we evaluated the two-round
+reader on all sorted lists with entries in \(\{0,1/4,1/2,3/4,1\}\)
+and on the witness inputs. None exceeded the claimed bound.
+The general upper bound follows from the proof. This manuscript has
 not undergone independent human peer review.
 
 \begin{thebibliography}{9}
