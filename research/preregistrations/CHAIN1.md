@@ -23,3 +23,12 @@ Shelves of four notes from four builds with every needed piece; false ones: a ne
 - Reported without a gate: the layer with all ten notes on the shelf (does more knowledge hurt?), what the failed tries of the model already held, tokens and tests of both.
 **Forecasts** (ledger): A .55; B yes .50; plain model right on at least 4 of 8: .35.
 **Seen before this was fixed:** a trial of the program with chains written by me, 6 machines per cell: all right except one *two* (UNKNOWN), all false ones refused.
+
+## Results (27 December 2026, 00:20; not reviewed)
+Ten chains written by Haiku, all ten accepted by the program without repair ([chains](../../results/CHAIN1/chains.json)); committed before a machine was tried.
+
+**B, by its rule: yes.** Same 8 machines, same shelves, 24 tests: layer **8 of 8**, plain Haiku told the sentence **0 of 8**, no wrong number ([tries](../../results/CHAIN1/told.txt), [layer](../../results/CHAIN1/same8.txt)). **Weak spot, seen in the answers:** several tries put the notes' pieces together *with the notes' own amounts* and rejected them when these did not fit; the layer has it built in that amounts are learned anew. The sentence did not say so. They also used only 6 to 20 of 24 tests. One try (FBKODS) lost its search to a waiting tool and stopped after 6 tests.
+
+### Added after seeing this: the strongest told rival (fixed 00:20, before its tries)
+The same 8 machines and shelves, one fresh try each. After the sentence stands: *"Three more things are known. The amounts inside a stretch (a constant, a table) are the apparatus's own and have to be learned from your tests. The numbering in which a stroke ends can be another one than the numbering in which it begins, and two numberings can be applied one after the other. Tests spread at random over the whole dial tell more than tests of small numbers."* This is all the layer has built in, and more (the forms).
+At least 5 of 8 right: words are enough and the lead of the layer is withdrawn. At most 2: the lead stands against a model that is told everything; it then lies in carrying out the search. 3 or 4: said as it is.
