@@ -7,7 +7,7 @@ os.environ.setdefault('VECLIB_MAXIMUM_THREADS','1'); os.environ.setdefault('OPEN
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, layer1 as L
 from layer1 import O,J,cos,roots,twins
-STEPS=(0,8,15,22,29,36,43); DIMS=(64,256); LAM=(.03,.1,.4,.8); POW=(.5,1,2,3); MIX=(.3,.6,1); PARTS=10; TOP=5; MARGIN=0.; UNIT='parts'      # what changes sign together in the tests: whole parts (their laws share one map and one pool) or single laws
+STEPS=(0,8,15,22,29,36,43); DIMS=(64,256); LAM=(.03,.1,.4,.8); POW=(.5,1,2,3); MIX=(.3,.6,1); PARTS=10; TOP=5; MARGIN=.035; UNIT='parts'      # what changes sign together in the tests: whole parts (their laws share one map and one pool) or single laws
 CURVES=[(l,p) for l in LAM for p in POW]
 def curves(S,which=CURVES):
     """directions of a spread matrix and, for every curve, how strongly each is weighed: share l of the mean spread is added, then spread to the power -p/2"""
