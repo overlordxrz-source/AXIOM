@@ -3,7 +3,7 @@
 * `python3 scripts/recall.py check` refuses more than 130 lines. Everything older: [archive](HANDOFF-ARCHIVE.md).*
 
 ## TRIED: the four questions
-*Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md) (up to 25 December), [all lines](ROADMAP.md).*
+*Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. Every experiment on one line: [list](research/EXPERIMENTS.jsonl), asked with `python3 scripts/recall.py tried WORDS`. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md), [older order](ROADMAP.md).*
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
@@ -27,16 +27,17 @@
 - *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): when two questions get the same wrong answer, the hidden state still tells a little better than the output which true answer is larger (76.7 against 72.9; 50 is chance).
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (26 December 2026, 21:55 EET)
+## NOW (26 December 2026, 22:10 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
-**In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md)): **F010 paper work is stopped**; the owner publishes; Astra's two last wordings and Novak 1995 wait in her `F010-final-review.md`. ROOM1 and WHY1 finish as registered. Then real attempts, no more preparing for preparing. Every piece of work says what we now know about reasoning that we did not know the day before. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
+**How we work since tonight:** state lives in files, not in a chat (this one was compressed 36 times). One unit of work at a time, done by a fresh agent or chat that starts from this page. A program refuses a commit when this page is cut off, or when a registration names nothing already tried or has no line in the list.
+**In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. ROOM1 and WHY1 finish as registered. Then real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
 |**ROOM1** ([rule](research/preregistrations/ROOM1.md))|146 of up to 384 tries saved, none read. Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
-|**Next attempt, one only: BOXES** (HRLR; idea, not registered)|A solver may poke an unknown machine a few times and must say what it does after a million steps. Nobody tells it that a relative in another field exists. A twin looks the same, but its structure is broken in one place. A program scores: solved; false likeness rejected; break named exactly; the rest still used|*Nearest tried:* X1, X1c, where we supplied the methods and the detectors. *Different:* the solver has to bring the link itself, and checking costs as much as solving, so "try everything" cannot win. Small trial first, then register|
+|**BOXES** ([plan](research/preregistrations/BOXES.md); approved, small, exploratory)|plan written, not run. Unknown machine, 24 pokes, far answer; same solver with and without the one note from another trade that fits; false relatives; machines to which nothing carries over|reference check, trial of the isolation, solver, first build of HRLR (v0), one attack by a fresh agent|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN goes back to F010 and is set aside|reassess after ROOM1 and BOXES|
-|**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; steps in the [archive](HANDOFF-ARCHIVE.md)|
+|**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding (40 networks, designed), package v4 for Astra (only after the 50 cards).
 

@@ -1,0 +1,3 @@
+#!/bin/sh
+# made 26 December 2026: refuses a commit when the start page is cut off or a new registration names nothing already tried
+cd "$(git rev-parse --show-toplevel)" && exec python3 scripts/recall.py precommit

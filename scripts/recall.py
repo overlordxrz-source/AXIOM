@@ -3,9 +3,11 @@
 
   recall.py WORDS...            what do we know about this? the best places in all notes and commit titles
   recall.py --reviewer WORDS... the same for an independent reviewer: without the owner's messages and the ideas ledger
+  recall.py tried WORDS...      which experiments came nearest to this? one line each: tried, outcome, what was supplied, file
   recall.py brief               text for the start of a session and after every compression of the memory (hook)
   recall.py guard               refuses commands that would open the files nobody may open (hook)
   recall.py check               are map and handoff short, linked and up to date?
+  recall.py precommit           (git hook, .git/hooks/pre-commit) check, and no new registration that does not name the nearest thing already tried
   recall.py selftest            controls for all of it
 
 Never opened or indexed: see FORBIDDEN. Any internal error in a hook lets the work go on.
@@ -166,7 +168,7 @@ def shorten(msgs, room=2300):
     """the newest message gets most of the room; a long one keeps its start and its end, because orders often stand at the end"""
     out = []
     for n, (w, t) in enumerate(reversed(msgs)):
-        size = min(1500, room) if n == 0 else max(150, min(400, room // 2))
+        size = room * 2 // 3 if n == 0 else max(60, room // 2 - 60)
         if len(t) > size:
             t = t[:size // 3] + f" … ({len(t):,} characters; all of it in research/directives) … " + t[-(size - size // 3):]
         room = max(0, room - len(t))
@@ -178,16 +180,17 @@ def brief(transcript=None, why="", msgs=None):
     hand = open(os.path.join(ROOT, "HANDOFF.md"), encoding="utf-8").read()
     now = re.search(r"^## NOW.*?(?=^## |\Z)", hand, re.S | re.M)
     tried = re.search(r"^## TRIED.*?(?=^## |\Z)", hand, re.S | re.M)
-    msgs = shorten(owner_messages(transcript) if msgs is None else msgs)
+    msgs = owner_messages(transcript) if msgs is None else msgs
     dirty = [l for l in git("status", "--short").split("\n") if l]
-    tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", git("log", "-5", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip()[:900],
+    tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", "\n".join(l[:105] for l in git("log", "-4", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip().split("\n")),
             f"Files not committed: {len(dirty)}" + (" (" + ", ".join(x[3:] for x in dirty[:6]) + ")" if dirty else "")]
     head = [f"AXIOM memory brief ({why or 'start'}; made by scripts/recall.py from files in the repository).",
             "`python3 scripts/recall.py WORDS` searches all notes and all commit titles. The owner's own words are in research/directives/: when the owner names a topic, read them there before explaining it.",
             "The live handoff is HANDOFF.md in the main folder. Copies under exports/ are old, whatever another start message says."]
-    if msgs:
-        head += ["", "The owner's last messages, word for word (times GMT):"] + [f"[{w}] {t}" for w, t in msgs]
     body = "\n" + (tried[0].strip() + "\n\n" if tried else "") + (now[0].strip() if now else "HANDOFF.md has no section NOW.")
+    if msgs:  # the handoff is never cut; the messages get what is left, at least 1,000 characters
+        left = LIMIT - len(body) - sum(len(x) + 1 for x in head + tail) - 300
+        head += ["", "The owner's last messages, word for word (times GMT):"] + [f"[{w}] {t}" for w, t in shorten(msgs, max(1000, min(2300, left)))]
     text = "\n".join(head) + "\n" + body + "\n" + "\n".join(tail)
     if len(text) > LIMIT:
         room = LIMIT - len("\n".join(head)) - len("\n".join(tail)) - 60
@@ -328,6 +331,54 @@ def check():
     return not bad
 
 
+LIST = "research/EXPERIMENTS.jsonl"
+
+
+def experiments():
+    with open(os.path.join(ROOT, LIST), encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+def tried(words, most=8):
+    """nearest experiments: rare words count more than common ones"""
+    import collections, math
+    stem = lambda t: {re.sub(r"(ing|ed|es|s)$", "", w) for w in re.findall(r"[a-z0-9-]{3,}", t.lower())}
+    rows = [(d, stem(" ".join([d["id"], *d["also"], d["question"], d["tried"], d["outcome"], d["supplied"]]))) for d in experiments()]
+    seen = collections.Counter(w for _, b in rows for w in b)
+    want = stem(" ".join(words))
+    score = lambda b: sum(math.log(1 + len(rows) / seen[w]) for w in want & b)
+    return [d for d, b in sorted(rows, key=lambda x: -score(x[1])) if score(b) > 0][:most]
+
+
+def listed(new=()):
+    """faults of the list of experiments: dead files, quotes that are not in their file, registrations without a line"""
+    bad, have = [], set()
+    for d in experiments():
+        have |= {d["id"], *d["also"]}
+        p = os.path.join(ROOT, d["file"])
+        if not os.path.isfile(p):
+            bad.append(f"{LIST}: {d['id']}: no file {d['file']}")
+        elif d.get("quote") and d["quote"] not in open(p, encoding="utf-8").read():
+            bad.append(f"{LIST}: {d['id']}: the quoted result is no longer in {d['file']}; has it been corrected? Then correct the line")
+    return bad + [f"{LIST}: {f} has no line" for f in new if os.path.basename(f)[:-3] not in have]
+
+
+def nameless(text):
+    """a registration must say what was already tried nearby and link to it, or say that nothing was found and with which words it searched"""
+    m = re.search(r"^\W*Nearest tried:(.*)$", text, re.M | re.I)
+    return not (m and (re.search(r"\]\([^)]+\)", m[1]) or re.search(r"searched for .{10,}", m[1], re.I)))
+
+
+def precommit():
+    new = [f for f in git("diff", "--cached", "--name-only", "--diff-filter=A").split("\n") if re.match(r"research/preregistrations/.+\.md$", f)]
+    bad = [f for f in new if nameless(git("show", ":" + f))]
+    for f in bad:
+        print(f"BAD   {f}: needs a line 'Nearest tried: [name](link), different now: ...' (or 'Nearest tried: nothing found, searched for WORDS, WORDS'). First HANDOFF.md, section TRIED, then scripts/recall.py")
+    lines = listed(new)
+    print(*["BAD   " + b for b in lines], sep="\n", end="\n" if lines else "")
+    return check() and not bad and not lines
+
+
 def selftest():
     n = 0
 
@@ -357,6 +408,10 @@ def selftest():
     ok(500 < len(t) <= LIMIT and "## NOW" in t, "brief")
     ok("commits were made after" in t and "PAIRS1" in t, "the brief reads the facts from the files")
     ok(all(q in t for q in QUESTIONS), "all four questions stand in the brief")
+    ok(nameless("# NEW1\nWe do this first.") and nameless("**Nearest tried:** nothing") and not nameless("**Nearest tried:** [X1](../experiment_reports/X1.md), different now: the solver brings the method") and not nameless("Nearest tried: nothing found, searched for black box, twin, decoy"), "a registration must name the nearest thing already tried")
+    ok({"X1", "X1c"} & {d["id"] for d in tried("black box hidden lights-out puzzle supplied mechanism".split())}, "the nearest experiment is found")
+    ok(not tried(["xqzzyv"]), "a made-up word finds no experiment")
+    ok(any("NOSUCH9" in b for b in listed(["research/preregistrations/NOSUCH9.md"])), "a registration without a line is noticed")
     m = shorten([("a", "old " * 400), ("b", "START" + "x" * 5000 + "THE ORDER")])
     ok(m[1][1].startswith("START") and m[1][1].endswith("THE ORDER") and len(m[1][1]) < 1700 and len(m[0][1]) < 600, "a long message keeps its start and its end")
     print(f"selftest passed, {n} checks")
@@ -378,6 +433,14 @@ def main(a):
             print(f"(scripts/recall.py {a[0]}: {type(e).__name__}: {e})", file=sys.stderr)
     elif a == ["check"]:
         sys.exit(0 if check() else 1)
+    elif a[0] == "tried":
+        hits = tried(a[1:])
+        for d in hits:
+            print(f"{d['id']} [{d['question']}, {d['status']}{', reviewed' if d['reviewed'] else ''}] {d['tried']}\n    came out: {d['outcome']}\n    supplied by us: {d['supplied']}   open: {d['file']}")
+        if not hits:
+            print("nothing near in the list; also try: python3 scripts/recall.py " + " ".join(a[1:]))
+    elif a == ["precommit"]:
+        sys.exit(0 if precommit() else 1)
     elif a == ["selftest"]:
         selftest()
     else:
