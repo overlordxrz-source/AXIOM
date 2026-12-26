@@ -1,0 +1,21 @@
+chance, partner or one of the same law: 0.030, partner only 0.029 | lines with fewer than five numbers 0
+words bare      right in the first five  86 of 206 | the partner itself  86 | right in first place  55 | a wrong one drawn by lot   5
+words plain     right in the first five  83 of 206 | the partner itself  83 | right in first place  45 | a wrong one drawn by lot   4
+words name      right in the first five  46 of 206 | the partner itself  46 | right in first place  22 | a wrong one drawn by lot   2
+words old bare  right in the first five 103 of 206 | the partner itself 103 | right in first place  57 | a wrong one drawn by lot   7
+reader bare     right in the first five 155 of 206 | the partner itself 155 | right in first place 118 | a wrong one drawn by lot   3
+reader plain    right in the first five 142 of 206 | the partner itself 142 | right in first place 120 | a wrong one drawn by lot   3
+same situation, bare text to plain text: words 178 of 206 | reader 20 of 20
+links whose names share no word stem 79 | found among their 2 x that many sides: {'words bare': 58, 'words plain': 50, 'words name': 3, 'words old bare': 68, 'reader bare': 115, 'reader plain': 103}
+READER, DECIDES: bare against plain          115 to 103 | links 23 to 14 | p 0.0939, other way 0.9506 | NO DIFFERENCE SHOWN
+WORDS, DECIDES (1): bare against plain       58 to 50 | links 19 to 13 | p 0.1885, other way 0.8923 | NO DIFFERENCE SHOWN
+WORDS, DECIDES (2): bare against name        58 to 3 | links 34 to 2 | p 0.0000, other way 1.0000 | BARE BETTER
+all 103 links, beside:
+  reader: bare against plain                 155 to 142 | links 26 to 16 | p 0.0821, other way 0.9558 | NO DIFFERENCE SHOWN
+  words (1): bare against plain              86 to 83 | links 24 to 21 | p 0.3830, other way 0.7243 | NO DIFFERENCE SHOWN
+  words (2): bare against name               86 to 46 | links 37 to 12 | p 0.0002, other way 0.9999 | BARE BETTER
+beside: reader against words, bare           155 to 86 | links 52 to 5 | p 0.0000, other way 1.0000 | BARE BETTER
+beside: reader against words, plain          142 to 83 | links 44 to 6 | p 0.0000, other way 1.0000 | BARE BETTER
+links whose two bare texts hold no field word 9
+  reader                                     13 to 12 | links 2 to 1 | p 0.5000, other way 0.8750 | NO DIFFERENCE SHOWN
+  words                                      5 to 4 | links 2 to 1 | p 0.5000, other way 0.8750 | NO DIFFERENCE SHOWN

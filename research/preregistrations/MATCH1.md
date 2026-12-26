@@ -27,3 +27,17 @@
 *08:24, before any text was compared:* the 103 rules form 102 groups; only 007 and 181 count as one law.
 *08:28, before any text was compared:* 32 of 32 writing calls answered, no tool used, all 412 texts there. The file with the questions was too large for the tool; it now builds the same 31 questions itself (checked: 31 of 31 equal, letter for letter).
 *08:30, before any result was seen:* a fresh agent, told to be strict, marks **149 of the 206 bare texts as holding a word that points to a field or a kind of real thing** (channel, vessel, image, chain). Only 9 of the 79 deciding links have two unmarked texts, too few for a verdict of their own. So "bare" means *Haiku's attempt* at bareness: fewer field words, not none. A "no difference" therefore says little about truly bare descriptions; it says that Haiku's one-sided sentences are no better address. The rule and what follows from it stay as they are.
+
+## Result (08:32; not reviewed yet): no difference shown, both ways
+Controls hold: 20 of 20 situations find themselves; a wrong text drawn by lot is found 2 to 7 times of 206 (chance about 6); 31 of 31 calls answered, 206 of 206 lines well formed in each version. ([score](../../results/MATCH1/score.txt))
+|79 links, 158 sides, partner among the first five|name only|plain|bare|bare against plain, per link|
+|---|---|---|---|---|
+|**words** (address)|3|50|58|19 to 13, p = .19: *not shown*|
+|**reader** (Haiku reads the pool)|–|103|**115**|23 to 14, p = .09: *no difference shown*|
+
+Chance is about 5 of 158. All 103 links: reader 155 bare, 142 plain, of 206; words 86, 83, name 46.
+**By the rule:** Haiku's bare one-sided sentences are not shown to be a better address than plain ones. As fixed beforehand this line rests; no third wording. Bareness was only partly reached (149 of 206 texts marked).
+**What the table shows besides, not a registered question:** *either* description, written from the name alone by a call that never saw the other side, brings the partner among the first five in 65 to 73% for a reader and in 32 to 37% for plain word overlap, against 3% by chance and 2% for the names. The gain comes from describing the thing and its law at all, not from leaving out the field's words. A cheap look-up finds half of what reading finds.
+**Looked at afterwards, exploratory** ([output](../../results/MATCH1/look.txt)): of the 74 sides whose partner Haiku did *not* name when asked twice in STRIP1, the reader finds 46 from bare texts and 38 from plain ones; of the 35 named in none of five ways, 21 and 16.
+**Limits.** Every pool holds the partner, and only 162 to 203 texts; picking from a list is easier than naming. The links are known ones, chosen by agents who saw both sides, and the names may still be parallel in sense. Nothing here says that a pick *not* on our list is a true link, that a link is used, or that anything new is found.
+**Forecasts:** reader bare better (.08) no; plain better (.62) no; words better than both (.25) no; control (.88) yes; at least 30 of 100 from bare texts (.65) yes. *I had expected the field's words to help the reader. They did not.*
