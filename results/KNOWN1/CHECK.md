@@ -1,5 +1,5 @@
 # Stage 2: what a checker does with each card
-A card says that two things from different fields obey the same rule, what corresponds to what, and which known result of one side answers a question on the other. The cards were written from memory and may be wrong. "No" is a full answer.
+A card says that two things from different fields obey the same rule, what corresponds to what, and which known result of one side answers a question on the other; `hint` is what the writer remembers about who says so. The cards, hints included, were written from memory and may be wrong. "No" is a full answer.
 
 |name|value|
 |---|---|

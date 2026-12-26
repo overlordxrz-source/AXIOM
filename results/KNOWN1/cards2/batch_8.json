@@ -1,0 +1,266 @@
+[
+ {
+  "card": "141",
+  "side_a": "Sunlight in a cloud",
+  "side_b": "Light in a layer of paint",
+  "pairs": [
+   "cloud droplets = pigment grains",
+   "cloud albedo = paint whiteness",
+   "optical depth = hiding power"
+  ],
+  "rule": "Two opposite beams exchange by back-scattering and lose by absorption",
+  "known_result": "Reflectance formula of an infinitely thick layer depends only on absorption over scattering.",
+  "hint": "Schuster; Kubelka and Munk"
+ },
+ {
+  "card": "142",
+  "side_a": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "side_b": "lowest energy of spins with couplings of both signs",
+  "pairs": [
+   "part = direction of a spin",
+   "weight = minus the coupling",
+   "cut weight = energy, reversed"
+  ],
+  "rule": "two-valued units; best sum of pairwise wishes to be alike or different",
+  "known_result": "lowest energy of the spins gives the largest cut",
+  "hint": "Barahona, Groetschel and others, 1980s"
+ },
+ {
+  "card": "143",
+  "side_a": "Risk of a fund with many equally correlated shares",
+  "side_b": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "pairs": [
+   "shares = local stocks",
+   "return variance = yearly variance of a stock",
+   "correlation = common response to climate",
+   "fund = whole fishery"
+  ],
+  "rule": "Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "known_result": "Diversification formula tells how much steadier total catch is, and that growing synchrony destroys the gain.",
+  "hint": "Doak and others (1998), Tilman; Schindler and others (2010)"
+ },
+ {
+  "card": "144",
+  "side_a": "Control of flux shared among the enzymes of a pathway",
+  "side_b": "Output shares of labour and capital at constant returns",
+  "pairs": [
+   "enzyme amount = input amount",
+   "flux control coefficient = output elasticity",
+   "flux = output"
+  ],
+  "rule": "If scaling all parts scales the whole, sensitivities add to one",
+  "known_result": "Euler's theorem: no part can have a large share without others having small ones.",
+  "hint": "Kacser and Burns; Euler theorem in economics; pairing noted, not sure by whom"
+ },
+ {
+  "card": "145",
+  "side_a": "Largest lasting catch from a fish stock",
+  "side_b": "Largest traffic flow on a road",
+  "pairs": [
+   "fish stock = vehicle density",
+   "carrying capacity = jam density",
+   "yearly growth = flow"
+  ],
+  "rule": "Quantity times a linearly falling factor peaks at half the maximum quantity",
+  "known_result": "Any lower output is reached at two levels, one good and one bad.",
+  "hint": "Schaefer; Greenshields; mathematical biology textbooks"
+ },
+ {
+  "card": "146",
+  "side_a": "Best age to harvest a year class of fish",
+  "side_b": "Best time to sell maturing wine",
+  "pairs": [
+   "death rate = interest rate",
+   "fish weight = price of the wine",
+   "year-class biomass = present value"
+  ],
+  "rule": "Exponentially shrinking factor times growing value peaks when relative growth equals shrink rate",
+  "known_result": "Harvest exactly when relative growth has fallen to the loss rate.",
+  "hint": "not sure; Beverton and Holt; Jevons, Wicksell"
+ },
+ {
+  "card": "147",
+  "side_a": "Bond between two cells pulled apart",
+  "side_b": "Solid breaking under steady load after a delay",
+  "pairs": [
+   "pull per bond = stress",
+   "bond lifetime = time to fracture",
+   "reactive distance = activation volume"
+  ],
+  "rule": "Rate grows exponentially with applied force over thermal energy",
+  "known_result": "Log lifetime falls linearly with load; slope gives a molecular length.",
+  "hint": "George Bell, taking Zhurkov's formula"
+ },
+ {
+  "card": "148",
+  "side_a": "Contrast enhancement of images (histogram equalisation)",
+  "side_b": "Response curve of a nerve cell in the fly eye",
+  "pairs": [
+   "pixel brightness = light contrast in nature",
+   "output grey level = cell voltage",
+   "cumulative histogram = response curve",
+   "full use of grey levels = full use of voltage range"
+  ],
+  "rule": "Input is mapped through its own cumulative distribution, so all outputs are equally frequent.",
+  "known_result": "Best curve is the cumulative distribution of natural contrasts, as measured in the cell.",
+  "hint": "Simon Laughlin (1981)"
+ },
+ {
+  "card": "149",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance",
+  "hint": "not sure"
+ },
+ {
+  "card": "150",
+  "side_a": "Acid and base in water",
+  "side_b": "Doped semiconductor",
+  "pairs": [
+   "hydrogen and hydroxide ions = holes and electrons",
+   "added acid = acceptor atoms",
+   "neutral water = undoped crystal"
+  ],
+  "rule": "Product of the two opposite carriers is constant; charges balance",
+  "known_result": "Titration curve gives the Fermi level against doping.",
+  "hint": "Shockley; Fuller; Reiss"
+ },
+ {
+  "card": "151",
+  "side_a": "Cross effects of input prices on a cost-minimising firm",
+  "side_b": "Cross effects of temperature and pressure on a substance",
+  "pairs": [
+   "cost function = thermodynamic potential",
+   "input demand = entropy or volume",
+   "input price = temperature or pressure"
+  ],
+  "rule": "Quantities are slopes of one optimum function, so cross effects are equal",
+  "known_result": "One hard-to-measure cross effect is replaced by an easy one.",
+  "hint": "Samuelson; Hotelling, Shephard; Maxwell relations"
+ },
+ {
+  "card": "152",
+  "side_a": "Share of each breath that takes no part in gas exchange",
+  "side_b": "Share of old groundwater in a flooding stream",
+  "pairs": [
+   "air in dead space = rain water",
+   "air from working lung = groundwater",
+   "carbon dioxide = tracer"
+  ],
+  "rule": "Mixture of two sources: share follows linearly from a conserved marker",
+  "known_result": "Marker differences give the share without measuring any volume directly.",
+  "hint": "not sure; Bohr equation and hydrograph separation"
+ },
+ {
+  "card": "153",
+  "side_a": "Dissolved sugar pulling water into a plant cell",
+  "side_b": "Gas pressing on the walls of a vessel",
+  "pairs": [
+   "osmotic pressure = gas pressure",
+   "dissolved molecules = gas molecules",
+   "cell volume = vessel volume"
+  ],
+  "rule": "Pressure times volume equals amount times RT",
+  "known_result": "Pressure measurement gives molar mass in both cases.",
+  "hint": "van 't Hoff; Pfeffer"
+ },
+ {
+  "card": "154",
+  "side_a": "water flowing slowly through a network of pipes",
+  "side_b": "current in a network of resistors",
+  "pairs": [
+   "pressure difference = voltage",
+   "flow = current",
+   "narrowness of a pipe = resistance"
+  ],
+  "rule": "flow in each branch proportional to a difference; what enters a junction leaves it",
+  "known_result": "total resistance of parallel resistors gives the total flow through parallel pipes",
+  "hint": "hydraulic analogy, common in textbooks"
+ },
+ {
+  "card": "155",
+  "side_a": "Ions crossing a cell membrane channel",
+  "side_b": "Electrons and holes crossing a semiconductor region",
+  "pairs": [
+   "ion concentration = carrier density",
+   "membrane voltage = applied voltage",
+   "permeability = diffusivity over length"
+  ],
+  "rule": "Steady flux by diffusion plus uniform drift between two fixed end values",
+  "known_result": "Constant-field flux formula is the same, so device simulation schemes solve channel currents.",
+  "hint": "Goldman (after Mott); Eisenberg; Scharfetter-Gummel flux equals GHK flux"
+ },
+ {
+  "card": "156",
+  "side_a": "Glass absorbing and slowing light",
+  "side_b": "Amplifier's gain and phase shift",
+  "pairs": [
+   "absorption at all frequencies = gain slope at all frequencies",
+   "refractive index = phase",
+   "light cannot leave before arriving = output cannot precede input",
+   "clear window = flat gain"
+  ],
+  "rule": "response never precedes cause, so one part at all frequencies fixes the other",
+  "known_result": "Kramers–Kronig and Bode: steep gain cut-off forces a phase lag, limiting stable feedback.",
+  "hint": "Kronig 1926, Kramers 1927; Bode 1940"
+ },
+ {
+  "card": "157",
+  "side_a": "When to treat a patient whose illness is uncertain",
+  "side_b": "When to protect against forecast bad weather",
+  "pairs": [
+   "chance of illness = forecast probability",
+   "harm of needless treatment = cost of protection",
+   "harm avoided by treatment = loss avoided"
+  ],
+  "rule": "Act when probability exceeds cost over avoidable loss",
+  "known_result": "Value of a test or forecast depends on the user's cost ratio, highest near base rate.",
+  "hint": "not sure; Pauker and Kassirer; Thompson, Murphy (cost-loss)"
+ },
+ {
+  "card": "158",
+  "side_a": "Walking pace at which a person must start to run",
+  "side_b": "Car speed at which wheels leave a humped bridge",
+  "pairs": [
+   "leg length = radius of the hump",
+   "body = car",
+   "foot leaving the ground = wheels lifting"
+  ],
+  "rule": "Weight must supply the inward pull: speed squared at most g times radius",
+  "known_result": "Top walking speed follows from leg length, and is lower on the moon.",
+  "hint": "R. McNeill Alexander"
+ },
+ {
+  "card": "159",
+  "side_a": "Recalling members of a category from memory",
+  "side_b": "Animal foraging in patches",
+  "pairs": [
+   "group of related memories = patch",
+   "items recalled = food gained",
+   "switching to another group = travel",
+   "recall slowing down = depletion"
+  ],
+  "rule": "Stop when momentary yield has fallen to the average yield including changeover time.",
+  "known_result": "Marginal value theorem predicts switching when recall rate falls to the person's long-run average.",
+  "hint": "Hills, Jones and Todd (2012)"
+ },
+ {
+  "card": "160",
+  "side_a": "customers in a shop with one till, random arrivals and random service",
+  "side_b": "cars in a car park that never fills, random arrivals and random stays",
+  "pairs": [
+   "customer = car",
+   "service = stay",
+   "arrival rate = arrival rate"
+  ],
+  "rule": "chance of n present falls by the same factor for each further one",
+  "known_result": "chance of an empty car park is one minus arrival rate times mean stay",
+  "hint": "queueing textbooks"
+ }
+]

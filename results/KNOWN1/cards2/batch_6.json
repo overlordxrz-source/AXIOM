@@ -1,0 +1,266 @@
+[
+ {
+  "card": "101",
+  "side_a": "Radar operator deciding whether an echo is present",
+  "side_b": "Physician reading a scan for disease",
+  "pairs": [
+   "echo plus noise = diseased patients",
+   "false alarm = false positive",
+   "threshold setting = strictness of reading"
+  ],
+  "rule": "One threshold cuts two overlapping distributions; trade-off curve independent of the threshold",
+  "known_result": "Area under the curve measures the reader separately from his strictness.",
+  "hint": "Peterson, Birdsall and Fox; Green and Swets; Lusted"
+ },
+ {
+  "card": "102",
+  "side_a": "X-rays reflected from a crystal",
+  "side_b": "Radar echo from the sea surface",
+  "pairs": [
+   "crystal plane spacing = ocean wavelength",
+   "X-ray wavelength = radar wavelength",
+   "reflection peak = resonant sea echo"
+  ],
+  "rule": "Echoes from equally spaced layers add up when path difference is whole waves",
+  "known_result": "Echo comes only from waves half the radar wavelength long at grazing view.",
+  "hint": "Crombie; Bragg"
+ },
+ {
+  "card": "103",
+  "side_a": "Income inequality measured by Theil",
+  "side_b": "Unused capacity of a message source with unequal signs",
+  "pairs": [
+   "income share = sign probability",
+   "perfect equality = equally likely signs",
+   "inequality = redundancy"
+  ],
+  "rule": "Log of number minus sum of share times log one over share",
+  "known_result": "Splits exactly into between-group and within-group parts.",
+  "hint": "Henri Theil, from Shannon"
+ },
+ {
+  "card": "104",
+  "side_a": "Algae competing for one nutrient (Tilman)",
+  "side_b": "Modes competing in a uniformly broadened laser",
+  "pairs": [
+   "nutrient = excited atoms",
+   "species = mode",
+   "nutrient level at break-even = threshold inversion",
+   "dilution = cavity loss"
+  ],
+  "rule": "Of several consumers of one supply, the one breaking even lowest displaces all others.",
+  "known_result": "Winner clamps the resource at its own break-even level: gain does not rise with pumping.",
+  "hint": "Haken noted laser modes as selection; link recalled, author not sure"
+ },
+ {
+  "card": "105",
+  "side_a": "rate of an enzyme at a given amount of substrate",
+  "side_b": "prey eaten by a predator at a given density of prey",
+  "pairs": [
+   "substrate = prey",
+   "enzyme busy with a molecule = predator busy with a catch",
+   "top rate = most prey that can be handled"
+  ],
+  "rule": "output rises in proportion at first and levels off because each server is busy with one item",
+  "known_result": "half of the top intake is reached at the density that plays the part of the Michaelis constant",
+  "hint": "Holling; ecology textbooks"
+ },
+ {
+  "card": "106",
+  "side_a": "Metabolism of a cell growing as fast as possible",
+  "side_b": "Factory choosing its product mix for greatest profit",
+  "pairs": [
+   "reaction flux = activity level",
+   "uptake limit = capacity limit",
+   "growth = profit"
+  ],
+  "rule": "Maximise a linear goal under linear balances and capacity limits",
+  "known_result": "Dual values tell what one more unit of each input would be worth.",
+  "hint": "Varma and Palsson; Koopmans, Dantzig; flux balance analysis"
+ },
+ {
+  "card": "107",
+  "side_a": "Cones of the retina sampling the image",
+  "side_b": "Digital sound recorder sampling a wave",
+  "pairs": [
+   "cone spacing = sampling interval",
+   "fine stripes seen as coarse ones = false low tones",
+   "blur by the eye lens = anti-alias filter"
+  ],
+  "rule": "Equally spaced samples fix only waves longer than two spacings",
+  "known_result": "Sampling theorem gives the finest grating that can be seen correctly.",
+  "hint": "Yellott; Williams; Snyder and Miller"
+ },
+ {
+  "card": "108",
+  "side_a": "Swimming predators meeting prey",
+  "side_b": "Molecules colliding in a gas",
+  "pairs": [
+   "detection radius = collision radius",
+   "swimming speeds = molecular speeds",
+   "encounters per time = collision rate"
+  ],
+  "rule": "Meetings equal density times cross-section times relative speed",
+  "known_result": "With both sides moving, root of summed squared speeds replaces the single speed.",
+  "hint": "Maxwell; Lotka; Gerritsen and Strickler; Hutchinson and Waser"
+ },
+ {
+  "card": "109",
+  "side_a": "Lung picture from electrodes around the chest",
+  "side_b": "Ground survey with electrodes along the surface",
+  "pairs": [
+   "tissue conductivity = rock conductivity",
+   "chest electrodes = surface electrodes",
+   "air-filled lung = resistive layer"
+  ],
+  "rule": "Voltages at the edge under injected currents reveal inner conductivity",
+  "known_result": "Uniqueness theorem and strong loss of detail with depth hold for both.",
+  "hint": "Calderon; Barber and Brown; geophysical inversion literature"
+ },
+ {
+  "card": "110",
+  "side_a": "Scores of pupils in several mental tests",
+  "side_b": "Returns of several stocks driven by the market",
+  "pairs": [
+   "general ability = market return",
+   "loading of a test = beta of a stock",
+   "test-specific part = company-specific risk",
+   "correlation table of tests = correlation table of stocks"
+  ],
+  "rule": "each covariance of two items is the product of their two loadings",
+  "known_result": "Spearman's vanishing tetrads test whether one common market factor is enough.",
+  "hint": "Spearman 1904; Sharpe 1963; the pairing: not sure"
+ },
+ {
+  "card": "111",
+  "side_a": "Random protein chain stuck in one of many folds",
+  "side_b": "Disordered magnet freezing",
+  "pairs": [
+   "fold = spin arrangement",
+   "roughness of the energy landscape = coupling disorder",
+   "glass temperature = freezing temperature"
+  ],
+  "rule": "Very many states with independent random energies",
+  "known_result": "Below roughness over root(2·entropy) few lowest states hold all the weight.",
+  "hint": "Bryngelson and Wolynes; Derrida"
+ },
+ {
+  "card": "112",
+  "side_a": "Drug molecules occupying receptors on a cell",
+  "side_b": "Gas molecules adsorbing on a solid surface",
+  "pairs": [
+   "drug concentration = gas pressure",
+   "share of receptors occupied = share of surface covered",
+   "dissociation constant = pressure of half coverage"
+  ],
+  "rule": "Independent identical sites fill reversibly; occupied share is supply over supply plus constant",
+  "known_result": "Competitive co-adsorption formula gives receptor occupancy when a drug and an antagonist compete.",
+  "hint": "A. J. Clark (receptors) and Langmuir (surfaces); pharmacology textbooks"
+ },
+ {
+  "card": "113",
+  "side_a": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "side_b": "lowest energy of spins with couplings of both signs",
+  "pairs": [
+   "part = direction of a spin",
+   "weight = minus the coupling",
+   "cut weight = energy, reversed"
+  ],
+  "rule": "two-valued units; best sum of pairwise wishes to be alike or different",
+  "known_result": "lowest energy of the spins gives the largest cut",
+  "hint": "Barahona, Groetschel and others, 1980s"
+ },
+ {
+  "card": "114",
+  "side_a": "Assigning variables to processor registers",
+  "side_b": "Assigning radio frequencies to transmitters",
+  "pairs": [
+   "variable = transmitter",
+   "register = frequency",
+   "used at the same moment = within interference range"
+  ],
+  "rule": "Conflicting items need different labels; use the fewest labels",
+  "known_result": "Largest set of mutual conflicts is a lower bound; greedy bounds carry over.",
+  "hint": "Chaitin; Hale; graph colouring literature"
+ },
+ {
+  "card": "115",
+  "side_a": "Light passing from air into glass",
+  "side_b": "Goods sent partly by land and partly by sea",
+  "pairs": [
+   "slowness of light in a medium = freight cost per kilometre",
+   "light path = cheapest route",
+   "surface of glass = coast",
+   "travel time = total cost"
+  ],
+  "rule": "rate₁ × sin(angle₁) = rate₂ × sin(angle₂) at the crossing",
+  "known_result": "Law of refraction gives the port where goods should reach the coast.",
+  "hint": "von Stackelberg 1938; Lösch 1940"
+ },
+ {
+  "card": "116",
+  "side_a": "Insurance premium from own and collective experience (credibility)",
+  "side_b": "Breeding value of a bull judged by its daughters",
+  "pairs": [
+   "claims record of a client = daughters' milk",
+   "number of years = number of daughters",
+   "collective premium = herd average",
+   "credibility factor = reliability weight"
+  ],
+  "rule": "Own deviation counts by true share of variance; the rest falls back to group mean.",
+  "known_result": "Weight n/(n+k), k being noise over true variance, answers how many daughters are enough.",
+  "hint": "G. K. Robinson (1991) lists both under best linear unbiased prediction"
+ },
+ {
+  "card": "117",
+  "side_a": "Moving soil heaps into holes with least work",
+  "side_b": "Matching workers to firms for greatest total output",
+  "pairs": [
+   "heap = workers of a type",
+   "hole = firms of a type",
+   "carrying cost = minus joint output"
+  ],
+  "rule": "Assign one distribution to another at least total cost",
+  "known_result": "Dual potentials are the prices: wages and profits that support the assignment.",
+  "hint": "Monge; Kantorovich; Koopmans; Galichon"
+ },
+ {
+  "card": "118",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance",
+  "hint": "not sure"
+ },
+ {
+  "card": "119",
+  "side_a": "share of haemoglobin loaded with oxygen",
+  "side_b": "share of a smooth catalyst covered by a gas that sits on single places",
+  "pairs": [
+   "oxygen pressure = gas pressure",
+   "haemoglobin molecule = place",
+   "half-loading pressure = half-covering pressure"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "loading of haemoglobin at three times the half-loading pressure is 75 per cent",
+  "hint": "physical chemistry courses"
+ },
+ {
+  "card": "120",
+  "side_a": "Bacterium catching food molecules with scattered receptors",
+  "side_b": "Electric charge held by a conductor",
+  "pairs": [
+   "nutrient concentration = potential",
+   "uptake rate = charge",
+   "receptors on the surface = small conducting discs"
+  ],
+  "rule": "Steady flux from a potential field that solves Laplace's equation",
+  "known_result": "Capacitance formula shows a few thousand receptors catch almost as much as a full surface.",
+  "hint": "Berg and Purcell"
+ }
+]

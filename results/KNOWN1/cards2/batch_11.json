@@ -1,0 +1,174 @@
+[
+ {
+  "card": "201",
+  "side_a": "Keys shared among servers at random points of a ring (consistent hashing)",
+  "side_b": "Resources shared among species (MacArthur broken stick)",
+  "pairs": [
+   "server = species",
+   "stretch of the ring = share of the niche",
+   "keys stored = abundance",
+   "most loaded server = commonest species"
+  ],
+  "rule": "A whole is cut at random points; each unit gets one piece.",
+  "known_result": "Largest share is about log n over n: load is uneven without many points per server.",
+  "hint": "no statement of this link recalled; each side standard (MacArthur (1957); Karger and others (1997))"
+ },
+ {
+  "card": "202",
+  "side_a": "Pooling blood samples to find few infected people",
+  "side_b": "Finding few faulty parts by testing groups in series",
+  "pairs": [
+   "blood sample = part",
+   "pooled test = group test",
+   "infected person = faulty part",
+   "retesting a positive pool = splitting a failed group"
+  ],
+  "rule": "one test tells only whether a group contains at least one positive",
+  "known_result": "Best group size about 1/√p gives about 2√p tests per item.",
+  "hint": "Dorfman 1943; Sobel and Groll 1959"
+ },
+ {
+  "card": "203",
+  "side_a": "Twisted bar of any cross-section",
+  "side_b": "Soap film blown over a hole of the same shape",
+  "pairs": [
+   "stress function = film height",
+   "twist = air pressure",
+   "shear stress = film slope"
+  ],
+  "rule": "Height field with constant curvature sum and fixed rim (Poisson equation)",
+  "known_result": "Measured film slope and volume give peak stress and twisting stiffness.",
+  "hint": "Prandtl; G. I. Taylor and Griffith"
+ },
+ {
+  "card": "204",
+  "side_a": "Best order size for goods in stock",
+  "side_b": "Best thickness of an electric power line",
+  "pairs": [
+   "order size = cross-section of the wire",
+   "storage cost = yearly cost of the metal",
+   "ordering cost = cost of lost energy",
+   "yearly demand = current squared"
+  ],
+  "rule": "minimise a x + b/x: optimum x = √(b/a), both parts equal",
+  "known_result": "Kelvin's law: at the best size the two cost parts are equal, and errors cost little.",
+  "hint": "Kelvin 1881; Harris 1913; the pairing: not sure"
+ },
+ {
+  "card": "205",
+  "side_a": "net heat radiated from a white-hot plate to an ice-cold one",
+  "side_b": "current through an ordinary resistor",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "emissivity = conductance"
+  ],
+  "rule": "stream proportional to a difference",
+  "known_result": "doubling the temperature difference, from 700 to 1400 degrees, doubles the heat radiated",
+  "hint": "heat transfer textbooks"
+ },
+ {
+  "card": "206",
+  "side_a": "Waves trapped along the equator",
+  "side_b": "Quantum particle in a spring-like well",
+  "pairs": [
+   "distance from equator = displacement",
+   "change of Coriolis effect with latitude = spring constant",
+   "wave type number = energy level"
+  ],
+  "rule": "Bending term plus parabolic confinement gives evenly spaced levels",
+  "known_result": "Known level formula and Gauss-Hermite shapes give all wave types.",
+  "hint": "Taroh Matsuno"
+ },
+ {
+  "card": "207",
+  "side_a": "Thin strip bent into a loop by end forces",
+  "side_b": "Pendulum swinging",
+  "pairs": [
+   "tangent angle = swing angle",
+   "length along the strip = time",
+   "end force over stiffness = gravity over length"
+  ],
+  "rule": "Second derivative of an angle is minus a constant times its sine",
+  "known_result": "Elliptic-function solution gives every bent form from one swing.",
+  "hint": "Kirchhoff (kinetic analogy); Love"
+ },
+ {
+  "card": "208",
+  "side_a": "Reactant diffusing into a catalyst pore while reacting",
+  "side_b": "Heat running along a cooling fin while lost to air",
+  "pairs": [
+   "concentration = temperature excess",
+   "first-order reaction rate = heat loss coefficient",
+   "effectiveness factor = fin efficiency"
+  ],
+  "rule": "Diffusion along a line with loss proportional to the local value",
+  "known_result": "Fin efficiency tanh(m)/m gives directly the fraction of the pore that is used.",
+  "hint": "Thiele; chemical engineering textbooks"
+ },
+ {
+  "card": "209",
+  "side_a": "share of the places on a catalyst taken by a gas at a given pressure",
+  "side_b": "share of receptors filled by a drug at a given dose",
+  "pairs": [
+   "pressure = concentration",
+   "place = receptor",
+   "half-filling pressure = half-filling dose"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "share of receptors filled at a dose three times the constant is 75 per cent",
+  "hint": "Langmuir and Hill; pharmacology textbooks"
+ },
+ {
+  "card": "210",
+  "side_a": "Firm reacting to prices in the short and long run",
+  "side_b": "Chemical balance reacting to pressure with reaction blocked or free",
+  "pairs": [
+   "price = pressure",
+   "quantity = volume",
+   "fixed plant = blocked reaction"
+  ],
+  "rule": "At an optimum, each extra constraint lowers the response to the driver",
+  "known_result": "Long-run response is always at least as large as short-run.",
+  "hint": "Paul Samuelson; Le Chatelier"
+ },
+ {
+  "card": "211",
+  "side_a": "Exchange rates without risk-free profit",
+  "side_b": "Voltages around the loops of a circuit",
+  "pairs": [
+   "log of a rate = voltage difference",
+   "currency value = node potential",
+   "round trip = closed loop"
+  ],
+  "rule": "Sum around every closed loop is zero, so a potential exists",
+  "known_result": "n-1 independent rates fix all others; any loop gap can be exploited.",
+  "hint": "David Ellerman"
+ },
+ {
+  "card": "212",
+  "side_a": "steady heat conduction through a wall of several layers",
+  "side_b": "current through resistors in a row",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "thickness over conductivity = resistance"
+  ],
+  "rule": "the same stream passes every layer; each takes a drop proportional to it",
+  "known_result": "resistances in a row add up, which gives the heat loss through the wall",
+  "hint": "thermal resistance, heat transfer textbooks"
+ },
+ {
+  "card": "213",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance",
+  "hint": "not sure"
+ }
+]

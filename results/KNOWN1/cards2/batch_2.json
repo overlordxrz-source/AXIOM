@@ -1,0 +1,271 @@
+[
+ {
+  "card": "021",
+  "side_a": "Mixture of bacterial strains with different growth rates",
+  "side_b": "Heat bath sample of energy states as temperature falls",
+  "pairs": [
+   "growth rate = minus energy",
+   "time = inverse temperature",
+   "share of a strain = occupation of a state",
+   "variance of growth rates = energy fluctuation"
+  ],
+  "rule": "weights exp(rate × t): the mean rate changes by exactly the variance of rates",
+  "known_result": "Fluctuation formula for heat capacity gives the speed of selection: mean fitness rises by its variance.",
+  "hint": "Fisher 1930; Gibbs; link noted in evolution–statistical mechanics papers"
+ },
+ {
+  "card": "022",
+  "side_a": "DNA-like flexible chain pulled at its ends",
+  "side_b": "Magnetic moments aligned by a field",
+  "pairs": [
+   "pulling force = magnetic field",
+   "segment length = magnetic moment",
+   "relative extension = relative magnetisation"
+  ],
+  "rule": "Independent rods align with an outer pull against thermal agitation",
+  "known_result": "Langevin function coth x - 1/x gives extension against force.",
+  "hint": "Kuhn; Langevin; textbooks of polymer and biophysics"
+ },
+ {
+  "card": "023",
+  "side_a": "Fish stock kept by an owner who discounts the future",
+  "side_b": "Capital stock of an economy in long-run optimum",
+  "pairs": [
+   "fish stock = capital",
+   "natural growth = output",
+   "catch = consumption"
+  ],
+  "rule": "Hold the amount where its own marginal growth equals the rate of impatience",
+  "known_result": "Discount rate above the greatest growth slope makes running the stock down optimal.",
+  "hint": "Clark and Munro; Ramsey, Cass, Koopmans"
+ },
+ {
+  "card": "024",
+  "side_a": "wealth of the richest part of a population",
+  "side_b": "speeds of the molecules of a gas at rest",
+  "pairs": [
+   "person = molecule",
+   "wealth = speed",
+   "mean wealth = mean speed"
+  ],
+  "rule": "share above a level falls as a fixed power of that level",
+  "known_result": "share of molecules above twice a high speed is a fixed fraction of the share above it",
+  "hint": "studies of income; not sure who first"
+ },
+ {
+  "card": "025",
+  "side_a": "load at which a chain of many links breaks",
+  "side_b": "load at which a rope of many parallel threads breaks",
+  "pairs": [
+   "link = thread",
+   "chain = rope",
+   "strength of a link = strength of a thread"
+  ],
+  "rule": "the weakest member alone fixes the strength of the whole",
+  "known_result": "breaking load of the rope equals the strength of its weakest thread",
+  "hint": "strength of materials; not sure"
+ },
+ {
+  "card": "026",
+  "side_a": "Telephone line with noise",
+  "side_b": "Light-sensing cell of a fly",
+  "pairs": [
+   "signal power = contrast response power",
+   "line noise = membrane noise",
+   "band of the line = frequency range of the cell",
+   "bits per second = bits per second"
+  ],
+  "rule": "rate = ∫ log₂(1 + signal/noise) over frequency",
+  "known_result": "Shannon's formula gives the greatest information the cell can send, about a thousand bits per second.",
+  "hint": "Shannon 1948; de Ruyter van Steveninck and Laughlin 1996"
+ },
+ {
+  "card": "027",
+  "side_a": "Radio receiver made of several amplifiers in a row",
+  "side_b": "X-ray picture chain: screen, lens, camera",
+  "pairs": [
+   "amplifier = conversion step",
+   "gain = particles made per particle",
+   "noise factor = loss of picture quality",
+   "first amplifier = X-ray screen"
+  ],
+  "rule": "total noise = first + second/gain₁ + third/(gain₁ × gain₂)",
+  "known_result": "Friis's formula: a high first gain makes later stages harmless; weakest particle number limits quality.",
+  "hint": "Friis 1944; Zweig 1965 and Cunningham for imaging; the pairing: not sure"
+ },
+ {
+  "card": "028",
+  "side_a": "Hurricane driven by warm sea and cold upper air",
+  "side_b": "Steam power station",
+  "pairs": [
+   "sea surface = boiler",
+   "cold cloud top level = condenser",
+   "wind friction = work output"
+  ],
+  "rule": "Greatest usable share is one minus lower over upper absolute temperature",
+  "known_result": "Efficiency limit gives an upper bound on wind speed.",
+  "hint": "Kerry Emanuel; Carnot"
+ },
+ {
+  "card": "029",
+  "side_a": "Expected volatility between two dates, from option prices",
+  "side_b": "Seismic velocity of one rock layer, from reflections (Dix)",
+  "pairs": [
+   "expiry date = travel time",
+   "quoted volatility = root-mean-square velocity",
+   "volatility between two dates = velocity of the layer",
+   "impossible quotes = impossible layers"
+  ],
+  "rule": "Squared average times span is the running sum of squared local values.",
+  "known_result": "Dix formula: difference of squared average times span, over the span, gives the layer's value.",
+  "hint": "no statement of this link recalled; each side standard (C. H. Dix (1955))"
+ },
+ {
+  "card": "030",
+  "side_a": "Air flow induced by the trailing vortices of a wing",
+  "side_b": "Magnetic field around current-carrying wires",
+  "pairs": [
+   "vortex = wire",
+   "circulation = current",
+   "air velocity = magnetic field",
+   "downwash = field of a horseshoe-shaped wire"
+  ],
+  "rule": "Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "known_result": "Field formulas of wires give downwash and induced drag of wings.",
+  "hint": "Helmholtz (1858); Prandtl lifting-line theory"
+ },
+ {
+  "card": "031",
+  "side_a": "Compressing a signal with limited capacity and least distortion",
+  "side_b": "Consumer choosing with limited attention",
+  "pairs": [
+   "signal = state of the world",
+   "reproduced signal = action",
+   "distortion = loss from a wrong choice",
+   "channel capacity = attention"
+  ],
+  "rule": "minimise mean loss plus price × mutual information",
+  "known_result": "Optimal choice: probability proportional to overall habit times exp(value / price of attention).",
+  "hint": "Shannon 1959; Sims 2003; Matějka and McKay 2015"
+ },
+ {
+  "card": "032",
+  "side_a": "share of the places on a catalyst taken by a gas at a given pressure",
+  "side_b": "share of receptors filled by a drug at a given dose",
+  "pairs": [
+   "pressure = concentration",
+   "place = receptor",
+   "half-filling pressure = half-filling dose"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "share of receptors filled at a dose three times the constant is 75 per cent",
+  "hint": "Langmuir and Hill; pharmacology textbooks"
+ },
+ {
+  "card": "033",
+  "side_a": "Greatest height of a tree of given thickness",
+  "side_b": "Greatest height of a free-standing mast",
+  "pairs": [
+   "wood stiffness = steel stiffness",
+   "trunk diameter = mast diameter",
+   "crown weight = top load"
+  ],
+  "rule": "Upright body bends under its own load beyond a critical length",
+  "known_result": "Critical height grows as diameter to the two thirds.",
+  "hint": "Greenhill; McMahon"
+ },
+ {
+  "card": "034",
+  "side_a": "Which programs can be built from given packages (forward chaining)",
+  "side_b": "Which substances a cell can make from given nutrients (network scope)",
+  "pairs": [
+   "package = substance",
+   "build rule = reaction",
+   "dependencies = substrates",
+   "installed base = nutrients",
+   "target program = needed metabolite"
+  ],
+  "rule": "An item becomes available once all ingredients of one of its recipes are available.",
+  "known_result": "Linear-time algorithm finds everything reachable and the missing ingredient for any target.",
+  "hint": "Handorf, Ebenhoeh and Heinrich (2005); AND-OR graphs in computing"
+ },
+ {
+  "card": "035",
+  "side_a": "Order of tests to find the cause of a complaint",
+  "side_b": "Order of checks to find the faulty part of a machine",
+  "pairs": [
+   "possible cause = part",
+   "chance of the cause = failure probability",
+   "price of the test = inspection time"
+  ],
+  "rule": "Check possibilities in falling order of probability divided by cost",
+  "known_result": "Ratio rule minimises expected cost for perfect, separate checks.",
+  "hint": "not sure; search theory, troubleshooting literature"
+ },
+ {
+  "card": "036",
+  "side_a": "Software errors not yet found by random testing",
+  "side_b": "Butterfly species not yet caught",
+  "pairs": [
+   "test input = caught animal",
+   "program path = species",
+   "paths seen once = species caught once",
+   "testing time = catching effort"
+  ],
+  "rule": "Chance that the next draw is new equals share of kinds seen exactly once.",
+  "known_result": "Good-Turing estimate tells when further testing is no longer worth its cost.",
+  "hint": "Marcel Boehme (2018); Good (1953), Fisher (1943)"
+ },
+ {
+  "card": "037",
+  "side_a": "Market concentration index",
+  "side_b": "Chance that two random animals are the same species",
+  "pairs": [
+   "firm = species",
+   "market share = share of individuals",
+   "equivalent number of firms = effective number of species"
+  ],
+  "rule": "Sum of squared shares; its inverse is an effective number",
+  "known_result": "Doubling property: merging equal halves halves the index and doubles the number.",
+  "hint": "Herfindahl, Hirschman; Simpson; Hill, Adelman"
+ },
+ {
+  "card": "038",
+  "side_a": "Trade between regions with transport costs",
+  "side_b": "Current in a network with diodes and voltage sources",
+  "pairs": [
+   "price = voltage",
+   "shipment = current",
+   "transport cost = opposing battery"
+  ],
+  "rule": "Flow runs only where the potential difference covers a fixed cost",
+  "known_result": "Circuit settles at the prices and shipments of all markets at once.",
+  "hint": "Stephen Enke; Samuelson"
+ },
+ {
+  "card": "039",
+  "side_a": "Fluid leaving blood capillaries",
+  "side_b": "Fresh water pressed from sea water through a membrane",
+  "pairs": [
+   "blood pressure = pump pressure",
+   "plasma protein pull = osmotic pressure of salt",
+   "capillary wall = desalination membrane"
+  ],
+  "rule": "Flow proportional to pressure difference minus effective osmotic difference",
+  "known_result": "Reflection coefficient and concentration build-up formulas transfer.",
+  "hint": "Starling; Kedem and Katchalsky; membrane engineering"
+ },
+ {
+  "card": "040",
+  "side_a": "shares of molecules in states of different energy",
+  "side_b": "shares of buyers who choose goods of different worth",
+  "pairs": [
+   "minus the energy = worth of a good",
+   "temperature = spread of tastes",
+   "share in a state = market share"
+  ],
+  "rule": "share of an option proportional to the exponential of its score divided by a noise level",
+  "known_result": "ratio of two market shares follows from the difference in worth, as for two states",
+  "hint": "McFadden; often noted for discrete choice"
+ }
+]

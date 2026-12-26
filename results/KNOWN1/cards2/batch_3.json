@@ -1,0 +1,240 @@
+[
+ {
+  "card": "042",
+  "side_a": "Number of fish in a lake from two catches",
+  "side_b": "Number of hidden faults in a program from two inspectors",
+  "pairs": [
+   "tagged fish = faults found by the first",
+   "second catch = faults found by the second",
+   "recaptured fish = faults found by both"
+  ],
+  "rule": "Overlap of two independent samples reveals the unseen total",
+  "known_result": "Product over overlap estimates the total; uneven catchability makes it too low.",
+  "hint": "Petersen, Lincoln; Basin; Eick et al."
+ },
+ {
+  "card": "043",
+  "side_a": "Brain currents sought from magnetic fields outside the head",
+  "side_b": "Ore bodies sought from gravity at the ground",
+  "pairs": [
+   "current source = mass excess",
+   "field sensors = gravimeters",
+   "head surface = ground surface",
+   "assumptions on sources = assumptions on depth"
+  ],
+  "rule": "outside field obeys a source-free equation; hidden sources must be inferred",
+  "known_result": "Non-uniqueness theorem: infinitely many source layouts give the same readings; extra assumptions are unavoidable.",
+  "hint": "Helmholtz 1853; Green's equivalent layer; Hämäläinen and others 1993"
+ },
+ {
+  "card": "045",
+  "side_a": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "side_b": "Two liquids that do not mix, such as oil and water",
+  "pairs": [
+   "tissue = liquid",
+   "cell adhesion = molecular attraction",
+   "tissue surface tension = liquid surface tension",
+   "inner tissue = liquid with higher surface tension"
+  ],
+  "rule": "Arrangement settles that minimises border areas weighted by border tension.",
+  "known_result": "Measured surface tensions predict which kind ends inside, and that order is transitive.",
+  "hint": "Malcolm Steinberg (1963); Foty and others (1996)"
+ },
+ {
+  "card": "046",
+  "side_a": "Retina sending contrast against the surroundings",
+  "side_b": "Picture compression by prediction from neighbouring points",
+  "pairs": [
+   "surround signal = predicted value",
+   "cell output = prediction error",
+   "noisy dim light = noisy channel"
+  ],
+  "rule": "Send only input minus weighted average of neighbours",
+  "known_result": "Best weights follow from input correlation and widen as noise grows.",
+  "hint": "Srinivasan, Laughlin and Dubs; predictive coding in engineering"
+ },
+ {
+  "card": "047",
+  "side_a": "Processor working on several instructions in stages",
+  "side_b": "Assembly line",
+  "pairs": [
+   "instruction = car body",
+   "stage = work station",
+   "stall = missing part"
+  ],
+  "rule": "Output rate set by the slowest stage, passage time by the sum",
+  "known_result": "Balance the stages: gain is at most the number of stages.",
+  "hint": "computer architecture textbooks (Hennessy and Patterson)"
+ },
+ {
+  "card": "048",
+  "side_a": "steady heat conduction through a wall of several layers",
+  "side_b": "current through resistors in a row",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "thickness over conductivity = resistance"
+  ],
+  "rule": "the same stream passes every layer; each takes a drop proportional to it",
+  "known_result": "resistances in a row add up, which gives the heat loss through the wall",
+  "hint": "thermal resistance, heat transfer textbooks"
+ },
+ {
+  "card": "049",
+  "side_a": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "side_b": "lowest energy of spins with couplings of both signs",
+  "pairs": [
+   "part = direction of a spin",
+   "weight = minus the coupling",
+   "cut weight = energy, reversed"
+  ],
+  "rule": "two-valued units; best sum of pairwise wishes to be alike or different",
+  "known_result": "lowest energy of the spins gives the largest cut",
+  "hint": "Barahona, Groetschel and others, 1980s"
+ },
+ {
+  "card": "050",
+  "side_a": "Wind blowing along lines of equal pressure",
+  "side_b": "Charged particle drifting in crossed fields",
+  "pairs": [
+   "Coriolis force = magnetic force",
+   "pressure force = electric force",
+   "inertial circle = gyration circle"
+  ],
+  "rule": "Turning force perpendicular to velocity balances a steady push",
+  "known_result": "Drift is push over turning rate, at right angles; free motion is a circle.",
+  "hint": "not sure; textbooks of plasma physics and meteorology"
+ },
+ {
+  "card": "051",
+  "side_a": "Loading the most valuable cargo within a weight limit",
+  "side_b": "Choosing projects within a fixed budget",
+  "pairs": [
+   "cargo item = project",
+   "weight = cost",
+   "value = expected return"
+  ],
+  "rule": "Choose whole items of greatest total value within one limit",
+  "known_result": "Stepwise recursion is exact; ranking by value per cost is near-optimal for small items.",
+  "hint": "Dantzig; Lorie and Savage; Weingartner"
+ },
+ {
+  "card": "052",
+  "side_a": "Searching a map for hidden ore",
+  "side_b": "Diagnosing a disease from symptoms",
+  "pairs": [
+   "map cell = patient",
+   "ore present = disease present",
+   "geological sign = symptom",
+   "share of cells with ore = frequency of the disease"
+  ],
+  "rule": "log-odds after = log-odds before + sum of the weights of independent signs",
+  "known_result": "Medical scoring gives weights of map layers from known deposits.",
+  "hint": "Spiegelhalter and Knill-Jones 1984; Agterberg and Bonham-Carter 1988–89"
+ },
+ {
+  "card": "053",
+  "side_a": "Microphone howling in front of its loudspeaker",
+  "side_b": "Laser starting to shine",
+  "pairs": [
+   "sound round trip = light round trip",
+   "amplifier = pumped medium",
+   "loss on the way = mirror loss",
+   "howling pitch = laser line"
+  ],
+  "rule": "self-oscillation starts when round-trip gain is one and phases agree",
+  "known_result": "Threshold gain equals loss, at frequencies spaced by one over the round-trip time.",
+  "hint": "Barkhausen; Schawlow and Townes; common in laser teaching"
+ },
+ {
+  "card": "054",
+  "side_a": "Placement of brain areas to save nerve wiring",
+  "side_b": "Placement of parts on a chip to save wire",
+  "pairs": [
+   "brain area = circuit block",
+   "nerve fibre = wire",
+   "body-fixed organs = fixed pads"
+  ],
+  "rule": "Positions minimise total weighted connection length between parts",
+  "known_result": "Quadratic placement method gives the best layout directly from the connection table.",
+  "hint": "Cherniak; Chen, Hall and Chklovskii"
+ },
+ {
+  "card": "055",
+  "side_a": "Program of which only part can be speeded up",
+  "side_b": "Metabolic flow when one enzyme is increased",
+  "pairs": [
+   "part of the running time = control coefficient of the enzyme",
+   "speed-up of the part = fold increase of enzyme",
+   "overall speed-up = fold increase of flow"
+  ],
+  "rule": "gain = 1/((1−p) + p/s)",
+  "known_result": "Ceiling 1/(1−p): increasing one enzyme without limit raises the flow only by this factor.",
+  "hint": "Amdahl 1967; Small and Kacser 1993; the pairing: not sure"
+ },
+ {
+  "card": "056",
+  "side_a": "Static star-forming gas ball at uniform temperature",
+  "side_b": "Reacting solid heating itself up",
+  "pairs": [
+   "minus potential = temperature rise",
+   "gas density = reaction rate",
+   "gravity strength = heat of reaction"
+  ],
+  "rule": "Laplacian of a field equals minus a constant times its exponential",
+  "known_result": "No steady state beyond a critical size: tabulated star solution gives explosion limit.",
+  "hint": "Chambre; Emden; Frank-Kamenetskii"
+ },
+ {
+  "card": "057",
+  "side_a": "wealth of the richest part of a population",
+  "side_b": "speeds of the molecules of a gas at rest",
+  "pairs": [
+   "person = molecule",
+   "wealth = speed",
+   "mean wealth = mean speed"
+  ],
+  "rule": "share above a level falls as a fixed power of that level",
+  "known_result": "share of molecules above twice a high speed is a fixed fraction of the share above it",
+  "hint": "studies of income; not sure who first"
+ },
+ {
+  "card": "058",
+  "side_a": "Bar twisted until fully plastic",
+  "side_b": "Sand heaped on a plate of the same shape",
+  "pairs": [
+   "stress function = sand height",
+   "yield stress = angle of rest",
+   "full plastic twisting moment = twice the volume"
+  ],
+  "rule": "Height field with slope of constant size everywhere",
+  "known_result": "Weighing the heap gives the largest twisting moment.",
+  "hint": "Nadai"
+ },
+ {
+  "card": "059",
+  "side_a": "force between two heavenly bodies at a given distance",
+  "side_b": "force between two small bar magnets lying in line at a given distance",
+  "pairs": [
+   "mass = strength of a magnet",
+   "distance = distance",
+   "pull = pull"
+  ],
+  "rule": "force proportional to both strengths and falling with the square of the distance",
+  "known_result": "doubling the distance leaves a quarter of the pull between the magnets",
+  "hint": "physics textbooks; not sure by whom"
+ },
+ {
+  "card": "060",
+  "side_a": "Double-stranded DNA opening with heat",
+  "side_b": "Liquid layer coming off a wall",
+  "pairs": [
+   "paired stretch = contact with the wall",
+   "open loop = excursion away from the wall",
+   "melting = unbinding"
+  ],
+  "rule": "Bound stretches alternate with loops of power-law weight",
+  "known_result": "Loop exponent decides: no transition below 1, smooth up to 2, abrupt above 2.",
+  "hint": "Poland and Scheraga; Michael Fisher (walks, walls, wetting and melting)"
+ }
+]

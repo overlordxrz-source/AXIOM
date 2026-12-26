@@ -15,24 +15,29 @@ def cards(key,M,E,plant,rnd):
         for t in('false','true'): L+=[(t,p['id'],p) for p in rnd.sample(plant[t],2)]
         rnd.shuffle(L); batches.append(L)
     return order,batches
-def count(order,key,answers,goal=75):
-    """answers: one dict card->answer per batch, in order; None = batch not done"""
-    held=[];failed=[]; why=collections.Counter(); excerpt=[]
+def count(order,key,answers,out=(),arguable=(),goal=75):
+    """answers: one dict card->answer per batch, in order; None = batch not done. out: cards taken out before the start, never held. arguable: cards near a reserved field"""
+    held=[];failed=[]; why=collections.Counter(); excerpt=[]; free=lambda L:[c for c in L if c not in arguable]
     for b,A in enumerate(answers):
         K={c:v for c,v in key.items() if v['batch']==b+1}
         if A is None: continue
+        A=dict(A,**{c:dict(stated=0,same=0,answers=0,gone=1) for c in K if c not in A})
         ok=lambda c:A[c]['stated']==A[c]['same']==A[c]['answers']==1
-        f=sum(ok(c) for c,v in K.items() if v['label']=='false'); t=sum(ok(c) for c,v in K.items() if v['label']=='true')
-        good=f==0 and t>=1; print(f'batch {b+1}: false links let through {f} of 2, true links held {t} of 2 ->','counts' if good else 'REPEAT with a fresh checker')
+        F=[c for c,v in K.items() if v['label']=='false']; T=[c for c,v in K.items() if v['label']=='true']
+        f=sum(A[c]['same']!=0 or 'gone' in A[c] for c in F); t=sum(ok(c) for c in T)
+        good=f==0 and t>=1; print(f'batch {b+1}: false links called the same {f} of {len(F)}, true links held {t} of {len(T)} ->','counts' if good else 'REPEAT with a fresh checker')
         if not good: continue
         for c in sorted(K,key=lambda c:K[c]['place']):
             if K[c]['label'] in('false','true'): continue
             (held if ok(c) else failed).append(c)
-            if not ok(c): why['+'.join(w for w in('stated','same','answers') if A[c][w]!=1)]+=1; excerpt+= [c] if A[c].get('excerpt_only')==1 else []
-            if len(held)>=goal: break
-        if len(held)>=goal: break
-    left=len(order)-len(held)-len(failed); v='ENOUGH' if len(held)>=goal else 'TOO FEW' if len(held)+left<goal else 'GO ON'
-    print(f'builds {len(order)}, checked {len(held)+len(failed)}, hold {len(held)}, unchecked {left} ->',v,'| what failed',dict(why),'| excerpt only',len(excerpt)); return v
+            if not ok(c):
+                why['taken out' if c in out else 'not reached' if 'gone' in A[c] else '+'.join(w for w in('stated','same','answers') if A[c][w]!=1)]+=1
+                if A[c].get('excerpt_only')==1 and A[c]['same']==A[c]['answers']==1: excerpt.append(c)
+            if len(free(held))>=goal: break
+        if len(free(held))>=goal: break
+    seen=set(held+failed); left=len([c for c,v in key.items() if v['label'] not in('false','true') and c not in seen and c not in out])
+    v='ENOUGH' if len(free(held))>=goal else 'TOO FEW' if len(held)+left<goal else 'GO ON' if left else 'ENOUGH ONLY WITH ARGUABLE CARDS'
+    print(f'builds {len(order)}, checked {len(seen)}, hold {len(held)} (without arguable ones {len(free(held))}; with excerpt-only ones {len(held)+len(excerpt)}), unchecked {left} ->',v,'| what failed',dict(why)); return v
 def main():
     if sys.argv[1]=='cards':
         KD,D,O=sys.argv[2:5]; key=json.load(open(KD+'/mix_key.json')); M={m['id']:m for m in json.load(open(R+'merged.json'))}; E={(k,str(e['n'])):e for k in '123' for e in json.load(open(f'{D}/{k}/links.json'))}
@@ -43,16 +48,17 @@ def main():
             json.dump(out,open(f'{O}/batch_{b+1}.json','w'),indent=1)
         json.dump(dict(order=order,cards=K),open(O+'/key.json','w')); print('builds',len(order),'batches',len(Bs))
     if sys.argv[1]=='count':
-        k=json.load(open(sys.argv[2]+'/key.json')); count(k['order'],k['cards'],[None if a=='-' else {x['card']:x for x in json.load(open(a))} for a in sys.argv[3:]])
+        k=json.load(open(sys.argv[2]+'/key.json')); count(k['order'],k['cards'],[None if a=='-' else {x['card']:x for x in json.load(open(a))} for a in sys.argv[3:]],k.get('out',()),k.get('arguable',()))
     if sys.argv[1]=='test':
         rnd=random.Random(1); base=dict(field_a='physics',field_b='ecology',own=1,exact=1,needs_time=0,reserved=0); plant={t:[dict(id=t[0]+str(i)) for i in range(6)] for t in('false','true')}
-        def world(n,p,leak=False):
+        def world(n,p,leak=False,arg=0):
             key={f'e{i}':dict(who='1',src=str(i)) for i in range(n)}; M={i:dict(base,label='b'+i) for i in key}; E={('1',str(i)):dict(stated_by='x',sure=1) for i in range(n)}
             order,Bs=cards(key,M,E,plant,rnd); K={};A=[];c=0
             for b,L in enumerate(Bs):
                 a={}
-                for l,i,e in L: c+=1; K[str(c)]=dict(batch=b+1,label=l,place=order.index(l) if l in order else -1); y=1 if l=='true' or (l=='false' and leak) or (l not in('true','false') and rnd.random()<p) else 0; a[str(c)]=dict(stated=y,same=1,answers=1)
+                for l,i,e in L: c+=1; K[str(c)]=dict(batch=b+1,label=l,place=order.index(l) if l in order else -1); y=1 if l=='true' or (l=='false' and leak) or (l not in('true','false') and rnd.random()<p) else 0; a[str(c)]=dict(stated=0 if l=='false' else y,same=0 if l=='false' and not leak else 1,answers=1)
                 A.append(a)
-            return count(order,K,A)
-        assert world(200,.7)=='ENOUGH'; assert world(200,.2)=='TOO FEW'; assert world(80,1)=='ENOUGH'; assert world(74,1)=='TOO FEW'; assert world(100,1,leak=True)=='GO ON'; print('five made-up worlds gave the wanted verdict')
+            return count(order,K,A,(),{c for c,v in K.items() if v['label'] not in('true','false')and v['place']<arg})
+        assert world(200,.7)=='ENOUGH'; assert world(200,.2)=='TOO FEW'; assert world(80,1)=='ENOUGH'; assert world(74,1)=='TOO FEW'; assert world(100,1,leak=True)=='GO ON'  # a lenient checker calls every link the same, though it finds no source for the false ones
+        assert world(80,1,arg=10)=='ENOUGH ONLY WITH ARGUABLE CARDS'; assert world(90,1,arg=10)=='ENOUGH'; print('seven made-up worlds gave the wanted verdict')
 main()

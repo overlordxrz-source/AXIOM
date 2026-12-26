@@ -1,0 +1,266 @@
+[
+ {
+  "card": "121",
+  "side_a": "Large ecosystem with random species interactions",
+  "side_b": "Large network of randomly connected nerve cells",
+  "pairs": [
+   "species = nerve cell",
+   "self-limitation = leak",
+   "interaction strength = synaptic gain"
+  ],
+  "rule": "Rest state is lost when coupling spread times root(number) exceeds self-damping",
+  "known_result": "The circular law gives the sharp size-times-strength limit of stability.",
+  "hint": "May (ecosystems); Sompolinsky, Crisanti and Sommers (networks)"
+ },
+ {
+  "card": "122",
+  "side_a": "Water content of soil on wetting and drying",
+  "side_b": "Magnetic material made of switching domains (Preisach)",
+  "pairs": [
+   "pore = domain",
+   "filling and emptying suction = up and down switching fields",
+   "suction = outer field",
+   "water content = magnetisation"
+  ],
+  "rule": "Many switches with separate on and off limits follow one common input.",
+  "known_result": "From two main curves all inner loops follow: predicts water content after any wet-dry history.",
+  "hint": "Everett (1950s) independent domains; Poulovassilis (1962); Mualem (1974)"
+ },
+ {
+  "card": "123",
+  "side_a": "Just noticeable difference growing with stimulus",
+  "side_b": "Value of an extra coin falling with wealth",
+  "pairs": [
+   "stimulus = wealth",
+   "sensation = utility",
+   "Weber fraction = relative gain"
+  ],
+  "rule": "Equal relative increases give equal added effect, so response is logarithmic",
+  "known_result": "Bernoulli's logarithm: a sure geometric mean equals a fair gamble in felt value.",
+  "hint": "Fechner himself pointed to Daniel Bernoulli"
+ },
+ {
+  "card": "124",
+  "side_a": "Protein spools packed along DNA next to a barrier",
+  "side_b": "One-dimensional gas of hard rods beside a wall",
+  "pairs": [
+   "nucleosome = rod",
+   "bound barrier protein = wall",
+   "nucleosome density = gas density"
+  ],
+  "rule": "Non-overlapping segments placed at equilibrium on a line",
+  "known_result": "Exact gas solution gives the decaying oscillation of positions near a barrier.",
+  "hint": "Kornberg and Stryer; Tonks; Percus"
+ },
+ {
+  "card": "125",
+  "side_a": "Wind-driven surface layer of the ocean",
+  "side_b": "Alternating current in a thick conductor",
+  "pairs": [
+   "twice the vertical turning rate = angular frequency",
+   "eddy viscosity = one over (permeability × conductivity)",
+   "wind stress = surface field",
+   "spiral of currents = phase lag with depth"
+  ],
+  "rule": "complex amplitude obeys D u'' = i ω u: depth √(2D/ω)",
+  "known_result": "Skin-depth formula gives depth of the wind layer and total transport at right angles to wind.",
+  "hint": "Ekman 1905; the pairing: not sure"
+ },
+ {
+  "card": "126",
+  "side_a": "Plant and fungus trading sugar for phosphorus",
+  "side_b": "Two countries trading goods",
+  "pairs": [
+   "carbon and phosphorus = two goods",
+   "cost of uptake = labour cost",
+   "exchange ratio = terms of trade"
+  ],
+  "rule": "Two producers with different cost ratios both gain by specialising",
+  "known_result": "Trade ratio must lie between the two internal cost ratios.",
+  "hint": "Schwartz and Hoeksema; Ricardo"
+ },
+ {
+  "card": "127",
+  "side_a": "Release of water from a reservoir under uncertain inflow",
+  "side_b": "Household saving under uncertain income",
+  "pairs": [
+   "stored water = savings",
+   "inflow = income",
+   "benefit of released water = utility of consumption"
+  ],
+  "rule": "Use now until marginal value equals expected discounted marginal value later",
+  "known_result": "With convex marginal value, uncertainty calls for holding more back.",
+  "hint": "Pierre Masse; Deaton; Draper and Lund"
+ },
+ {
+  "card": "128",
+  "side_a": "shares of molecules in states of different energy",
+  "side_b": "shares of buyers who choose goods of different worth",
+  "pairs": [
+   "minus the energy = worth of a good",
+   "temperature = spread of tastes",
+   "share in a state = market share"
+  ],
+  "rule": "share of an option proportional to the exponential of its score divided by a noise level",
+  "known_result": "ratio of two market shares follows from the difference in worth, as for two states",
+  "hint": "McFadden; often noted for discrete choice"
+ },
+ {
+  "card": "129",
+  "side_a": "Pollutant slowed by sticking to soil grains",
+  "side_b": "Substance band in a chromatography column",
+  "pairs": [
+   "groundwater = carrier liquid",
+   "soil grains = packing",
+   "retardation factor = one plus capacity factor"
+  ],
+  "rule": "Moves only while in the mobile state: speed divided by 1 + k",
+  "known_result": "Batch sorption tests predict arrival; plate theory gives the spreading.",
+  "hint": "groundwater textbooks (Freeze and Cherry)"
+ },
+ {
+  "card": "130",
+  "side_a": "Doctor allotting patients to treatments of unknown success",
+  "side_b": "Worker trying occupations of unknown fit",
+  "pairs": [
+   "treatment = occupation",
+   "patient cured = good year at work",
+   "belief about a treatment = belief about fit",
+   "future patients = future working years"
+  ],
+  "rule": "several independent unknown projects, one tried at a time, later gains discounted",
+  "known_result": "Gittins's index: always take the option with highest index; uncertain ones deserve a bonus.",
+  "hint": "Thompson 1933; Gittins and Jones 1974; Miller 1984"
+ },
+ {
+  "card": "131",
+  "side_a": "Animal inspecting mates one after another at a cost",
+  "side_b": "Unemployed worker looking through wage offers",
+  "pairs": [
+   "mate quality = wage",
+   "cost of finding the next = cost of search",
+   "lowest accepted quality = reservation wage"
+  ],
+  "rule": "Sample one by one, paying each time; stop at the first above a limit",
+  "known_result": "Limit is where expected improvement equals the cost of one more draw.",
+  "hint": "Leslie Real; McCall; Stigler"
+ },
+ {
+  "card": "132",
+  "side_a": "force between two heavenly bodies at a given distance",
+  "side_b": "force between two small bar magnets lying in line at a given distance",
+  "pairs": [
+   "mass = strength of a magnet",
+   "distance = distance",
+   "pull = pull"
+  ],
+  "rule": "force proportional to both strengths and falling with the square of the distance",
+  "known_result": "doubling the distance leaves a quarter of the pull between the magnets",
+  "hint": "physics textbooks; not sure by whom"
+ },
+ {
+  "card": "133",
+  "side_a": "Molecules sticking for good on a chain or surface",
+  "side_b": "Cars parking at random along a kerb",
+  "pairs": [
+   "molecule = car",
+   "surface = kerb",
+   "blocked gap = space too short"
+  ],
+  "rule": "Random irreversible placement without overlap",
+  "known_result": "Filling stops at a known share: 74.8 percent for a line.",
+  "hint": "Renyi; Flory; Evans"
+ },
+ {
+  "card": "134",
+  "side_a": "People choosing under pressure to conform",
+  "side_b": "Magnet with every spin feeling the average",
+  "pairs": [
+   "choice = spin direction",
+   "private preference = outside field",
+   "social pressure = coupling"
+  ],
+  "rule": "Mean equals hyperbolic tangent of own bias plus influence times mean",
+  "known_result": "Above critical coupling two self-supporting averages exist and sudden switches occur.",
+  "hint": "Brock and Durlauf; Weiss; Galam"
+ },
+ {
+  "card": "135",
+  "side_a": "Small bones and eardrum of the middle ear",
+  "side_b": "Electric transformer between two circuits",
+  "pairs": [
+   "force on eardrum = primary voltage",
+   "movement = current",
+   "area and lever ratio = turns ratio",
+   "inner-ear fluid = load"
+  ],
+  "rule": "Push rises as flow falls by the same ratio, their product kept.",
+  "known_result": "Load seen from outside changes with ratio squared: ratio needed to match air to fluid.",
+  "hint": "Helmholtz; Zwislocki; standard in hearing science"
+ },
+ {
+  "card": "136",
+  "side_a": "Training a layered artificial neural network",
+  "side_b": "Correcting the starting state of a weather forecast",
+  "pairs": [
+   "layer = time step",
+   "weights or input = starting state",
+   "training error = misfit to observations"
+  ],
+  "rule": "Gradient of a final cost found by one backward sweep",
+  "known_result": "All sensitivities cost only a few forward runs, however many unknowns.",
+  "hint": "adjoint method; Le Cun; Talagrand and Courtier; Baydin and others"
+ },
+ {
+  "card": "137",
+  "side_a": "grip of a sliding brake block",
+  "side_b": "drag in a thin film of oil between two plates",
+  "pairs": [
+   "pressing force = film pressure",
+   "sliding speed = sliding speed",
+   "brake force = drag"
+  ],
+  "rule": "resisting force proportional to the pressing force and independent of the speed",
+  "known_result": "drag of the oil film stays the same when the speed doubles",
+  "hint": "mechanics textbooks; pairing not sure"
+ },
+ {
+  "card": "138",
+  "side_a": "water flowing slowly through a network of pipes",
+  "side_b": "current in a network of resistors",
+  "pairs": [
+   "pressure difference = voltage",
+   "flow = current",
+   "narrowness of a pipe = resistance"
+  ],
+  "rule": "flow in each branch proportional to a difference; what enters a junction leaves it",
+  "known_result": "total resistance of parallel resistors gives the total flow through parallel pipes",
+  "hint": "hydraulic analogy, common in textbooks"
+ },
+ {
+  "card": "139",
+  "side_a": "Blood flow through the organs of the body",
+  "side_b": "Current through a network of resistors",
+  "pairs": [
+   "pressure difference = voltage",
+   "vascular resistance = electrical resistance",
+   "organs side by side = resistors in parallel"
+  ],
+  "rule": "Flow proportional to potential difference; flows balance at every junction",
+  "known_result": "Series and parallel formulas give total resistance and why removing an organ raises pressure.",
+  "hint": "physiology textbooks"
+ },
+ {
+  "card": "140",
+  "side_a": "Renting or buying a tool of unknown use",
+  "side_b": "Processor waiting actively or switching to other work",
+  "pairs": [
+   "daily rent = waiting time spent",
+   "purchase price = switching cost",
+   "number of days = unknown lock duration"
+  ],
+  "rule": "Pay per use until the sum equals the one-off cost, then pay it",
+  "known_result": "Never more than twice the cost of perfect foresight; random timing gives e/(e-1).",
+  "hint": "Karlin, Manasse, Rudolph and Sleator"
+ }
+]

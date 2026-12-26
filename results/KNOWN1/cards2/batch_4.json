@@ -1,0 +1,268 @@
+[
+ {
+  "card": "061",
+  "side_a": "Warming strengthened by water vapour and melting ice",
+  "side_b": "Electronic amplifier with feedback",
+  "pairs": [
+   "warming without feedbacks = open-loop output",
+   "feedback factor = loop gain",
+   "total warming = closed-loop output"
+  ],
+  "rule": "Output returns a share f to the input: total is 1/(1-f)",
+  "known_result": "Small error in a large f gives a large, skewed error in the total.",
+  "hint": "Hansen and others; Bode; Roe and Baker"
+ },
+ {
+  "card": "062",
+  "side_a": "Share of seeds that germinate this year in an uncertain climate",
+  "side_b": "Share of wealth put into a risky investment each round",
+  "pairs": [
+   "germinating share = invested share",
+   "dormant seeds = cash",
+   "good or bad year = gain or loss"
+  ],
+  "rule": "Repeated multiplication: maximise expected logarithm of growth, not expected growth",
+  "known_result": "Growth-optimal fraction formula; value of a forecast is its information content.",
+  "hint": "Dan Cohen; Kelly; Bergstrom and Lachmann"
+ },
+ {
+  "card": "063",
+  "side_a": "Programs each waiting for a resource another holds",
+  "side_b": "Cars blocking each other around a city block",
+  "pairs": [
+   "program = car",
+   "locked resource = occupied crossing",
+   "circular wait = closed ring of queues"
+  ],
+  "rule": "Closed ring of units, each holding what the next one needs",
+  "known_result": "Forcing one global order of taking resources makes the ring impossible.",
+  "hint": "Coffman and others; operating system textbooks"
+ },
+ {
+  "card": "064",
+  "side_a": "Light passing through a coloured solution",
+  "side_b": "Sunlight passing down through a plant canopy",
+  "pairs": [
+   "dye concentration times path = leaf area above",
+   "absorption coefficient = extinction coefficient of leaves",
+   "transmitted light = light on the ground",
+   "thin slice of liquid = thin layer of leaves"
+  ],
+  "rule": "part surviving = exp(−accumulated loss rate)",
+  "known_result": "Beer–Lambert law gives leaf area from the light measured under the plants.",
+  "hint": "Monsi and Saeki 1953"
+ },
+ {
+  "card": "065",
+  "side_a": "Hybrid zone between two races with weak hybrids",
+  "side_b": "Domain wall in a magnet or ordered alloy",
+  "pairs": [
+   "gene frequency = magnetisation",
+   "weakness of hybrids = energy barrier",
+   "wandering of animals = stiffness",
+   "trapped zone = pinned wall"
+  ],
+  "rule": "Spreading plus two stable states gives a border of fixed width.",
+  "known_result": "Width is root of spread over selection; borders straighten and stick where density is low.",
+  "hint": "Bazykin (1969), Barton (1979); Allen and Cahn (1979); link recalled, author not sure"
+ },
+ {
+  "card": "066",
+  "side_a": "Ground creeping beside a locked earthquake fault",
+  "side_b": "Dislocation in a metal crystal",
+  "pairs": [
+   "fault slip = Burgers vector",
+   "lower edge of the locked part = dislocation line",
+   "ground displacement = lattice displacement"
+  ],
+  "rule": "Elastic field of a cut whose sides are shifted by a constant",
+  "known_result": "Arctangent displacement curve gives locking depth and slip rate.",
+  "hint": "Steketee; Weertman; Savage and Burford"
+ },
+ {
+  "card": "067",
+  "side_a": "Hospital ward turning patients away when all beds are taken",
+  "side_b": "Telephone exchange with a limited number of lines",
+  "pairs": [
+   "bed = line",
+   "admission = call",
+   "length of stay = call duration"
+  ],
+  "rule": "Random arrivals, limited places, no waiting: those finding all full are lost",
+  "known_result": "Loss formula depends only on mean load, not on the distribution of stay.",
+  "hint": "Erlang; hospital operations research"
+ },
+ {
+  "card": "068",
+  "side_a": "steady heat conduction through a wall of several layers",
+  "side_b": "current through resistors in a row",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "thickness over conductivity = resistance"
+  ],
+  "rule": "the same stream passes every layer; each takes a drop proportional to it",
+  "known_result": "resistances in a row add up, which gives the heat loss through the wall",
+  "hint": "thermal resistance, heat transfer textbooks"
+ },
+ {
+  "card": "069",
+  "side_a": "Ions around a charged particle in salt water (Debye-Hueckel)",
+  "side_b": "Electrons and ions around a charge in a plasma",
+  "pairs": [
+   "salt ions = plasma particles",
+   "salt concentration = plasma density",
+   "dielectric constant of water = vacuum constant",
+   "screening length = Debye length"
+  ],
+  "rule": "Mobile units gather by exponential weight and weaken the very field they answer to.",
+  "known_result": "Potential falls as exp(-r/L)/r with L inverse to root of density.",
+  "hint": "Debye and Hueckel (1923); taken over by plasma physics (Langmuir)"
+ },
+ {
+  "card": "070",
+  "side_a": "Liquid mixture splitting into two phases",
+  "side_b": "Region dividing its land between farming and nature",
+  "pairs": [
+   "composition = yield per area",
+   "free energy = minus species density",
+   "two phases = intensive fields and reserves",
+   "fixed total composition = required total harvest"
+  ],
+  "rule": "minimise average of a non-convex function at fixed mean: two states on one tangent",
+  "known_result": "Tangent rule tells when to separate fields and reserves and in which shares.",
+  "hint": "Gibbs; Green and others 2005 for land; the pairing: not sure"
+ },
+ {
+  "card": "071",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance",
+  "hint": "not sure"
+ },
+ {
+  "card": "072",
+  "side_a": "X-ray picture slices of the body",
+  "side_b": "Radio map of the sun from strip scans",
+  "pairs": [
+   "tissue absorption = radio brightness",
+   "X-ray beam = strip of the antenna beam",
+   "rotation of the source = turning of the scan direction"
+  ],
+  "rule": "Recover a map from its sums along many lines",
+  "known_result": "Filtered back-projection reconstructs exactly from enough directions.",
+  "hint": "Bracewell and Riddle; Cormack; Hounsfield"
+ },
+ {
+  "card": "073",
+  "side_a": "Fixed number of jobs circulating among servers",
+  "side_b": "Fixed number of bosons over energy levels",
+  "pairs": [
+   "job = particle",
+   "server = energy level",
+   "relative load of a server = exp(−energy/kT)",
+   "slowest server = lowest level"
+  ],
+  "rule": "probability is proportional to the product of weight^number, with a fixed total",
+  "known_result": "Bose–Einstein condensation: beyond a critical number, nearly all extra jobs pile up at the slowest server.",
+  "hint": "Jackson 1963; zero-range process reviews (Evans and Hanney 2005)"
+ },
+ {
+  "card": "074",
+  "side_a": "Fishing ground open to all",
+  "side_b": "Toll-free road open to all drivers",
+  "pairs": [
+   "boat = car",
+   "catch per boat = benefit per trip",
+   "landing fee = road toll"
+  ],
+  "rule": "Users enter until average return equals cost, ignoring the loss to others",
+  "known_result": "A fee equal to marginal minus average cost restores the best use.",
+  "hint": "Gordon; Pigou; Knight"
+ },
+ {
+  "card": "075",
+  "side_a": "Hanging chain",
+  "side_b": "Stone arch",
+  "pairs": [
+   "pull along the chain = push along the arch",
+   "weight of links = weight of stones",
+   "shape of the chain upside down = line of thrust",
+   "adding weights = loading the arch"
+  ],
+  "rule": "H y'' = load per length, with the sign of the force reversed",
+  "known_result": "Hang the loads on a chain: the turned-over curve is the arch free of bending.",
+  "hint": "Hooke 1675; Poleni 1748; Gaudí"
+ },
+ {
+  "card": "076",
+  "side_a": "Repeated accidents of drivers of different proneness",
+  "side_b": "Offspring infections per case in uneven outbreaks",
+  "pairs": [
+   "driver proneness = individual infectiousness",
+   "accidents per year = infections caused",
+   "safe drivers = non-spreaders"
+  ],
+  "rule": "Random counts whose underlying rate itself varies as a gamma distribution",
+  "known_result": "Share of units causing most events follows from one parameter, k.",
+  "hint": "Greenwood and Yule; Lloyd-Smith et al. (superspreading)"
+ },
+ {
+  "card": "077",
+  "side_a": "Recombination between distant genes on a chromosome",
+  "side_b": "Bit errors through a chain of noisy relays",
+  "pairs": [
+   "crossover between genes = bit flip",
+   "recombination share = error share",
+   "stretch of chromosome = relay link"
+  ],
+  "rule": "Only the odd or even number of independent flips matters",
+  "known_result": "Factors (1 - 2r) multiply, so long chains approach one half.",
+  "hint": "not sure; Haldane and Trow (genetics), cascaded binary channels"
+ },
+ {
+  "card": "078",
+  "side_a": "Forced breathing out limited by collapsing airways",
+  "side_b": "Gas flow through a nozzle at the speed of sound",
+  "pairs": [
+   "airway cross-section = gas density",
+   "tube wave speed = speed of sound",
+   "flow limit = choking"
+  ],
+  "rule": "One-dimensional stream cannot outrun its own signals at the narrowest place",
+  "known_result": "Beyond a certain push, downstream pressure no longer raises the flow.",
+  "hint": "Dawson and Elliott; Shapiro"
+ },
+ {
+  "card": "079",
+  "side_a": "wealth of the richest part of a population",
+  "side_b": "speeds of the molecules of a gas at rest",
+  "pairs": [
+   "person = molecule",
+   "wealth = speed",
+   "mean wealth = mean speed"
+  ],
+  "rule": "share above a level falls as a fixed power of that level",
+  "known_result": "share of molecules above twice a high speed is a fixed fraction of the share above it",
+  "hint": "studies of income; not sure who first"
+ },
+ {
+  "card": "080",
+  "side_a": "water flowing slowly through a network of pipes",
+  "side_b": "current in a network of resistors",
+  "pairs": [
+   "pressure difference = voltage",
+   "flow = current",
+   "narrowness of a pipe = resistance"
+  ],
+  "rule": "flow in each branch proportional to a difference; what enters a junction leaves it",
+  "known_result": "total resistance of parallel resistors gives the total flow through parallel pipes",
+  "hint": "hydraulic analogy, common in textbooks"
+ }
+]
