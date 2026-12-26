@@ -1,0 +1,394 @@
+R1  Any pairing that cannot be extended reaches half the largest possible.
+   formula: |M_maximal| >= |M_max| / 2
+   1 [chemistry] Dimers adsorbing until no adjacent sites remain -- pair = dimer on two neighbouring sites
+   2 [economics and finance] Job matches made by accepting any suitable offer -- pair = worker and vacancy
+   3 [biology and medicine] Kidney donor swaps arranged as they appear -- pair = two mutually compatible patient-donor couples
+   4 [computing] Greedy scheduling of switch ports -- pair = input port and output port in one slot
+R2  Limited links per member cap how many lie within k steps.
+   formula: n(k) ≤ 1 + d·Σ_{i=0}^{k−1} (d − 1)^i
+   1 [chemistry] Maximum size of a branched dendrimer molecule -- d bonds per branching unit, k generations
+   2 [computing] Processors reachable in a parallel machine interconnect -- d ports per processor, k hops
+   3 [social science] Acquaintances within a few degrees of separation -- d contacts per person, k degrees
+   4 [brain and mind] Electrically coupled cells within several junctions -- d junction partners per cell, k junctions crossed
+R3  Levels each costing their own branching: total is least near branching e.
+   formula: T(n) = n * R^(1/n), least at n = ln R, branching per level = e
+   1 [engineering] Buffer chain driving a large capacitive load -- R = load over input capacitance, n = buffers, delay per buffer = its size ratio (no self-loading)
+   2 [computing] Radix economy of number representation -- R = count of numbers to represent, n = digits, cost per digit = radix
+   3 [brain and mind] Menu breadth versus depth when scanning for items -- R = items, n = menu levels, scan cost per level = options shown
+   4 [social science] Span of control when bosses poll subordinates one by one -- R = workers, n = ranks, delay per rank = number of direct reports
+R4  Fewest neighbour swaps to reorder equals the pairs in wrong order.
+   formula: swaps = #{i < j : π(i) > π(j)}
+   1 [social science] Disagreement between two voters' rankings -- π one ranking relative to the other
+   2 [computing] Sorting an array by adjacent exchanges -- π initial arrangement
+   3 [biology and medicine] Gene order distance between related chromosomes -- π order of genes, swaps of adjacent genes
+   4 [engineering] Crossings needed in two-row wire routing -- π order of far terminals, each crossing is one swap
+R5  Area under the hit-versus-false-alarm curve is the chance of correct ordering.
+   formula: integral H dF = P(X_signal > X_noise) (ties count half)
+   1 [biology and medicine] Diagnostic blood marker -- X = marker level in diseased and healthy
+   2 [brain and mind] Two-interval forced choice hearing accuracy -- X = internal response; percent correct equals yes-no curve area
+   3 [economics and finance] Discriminating power of credit scores -- X = score of defaulters and non-defaulters
+   4 [ecology] Skill of a habitat suitability model -- X = predicted suitability at occupied and empty sites
+R6  Work against proportionally rising resistance is half final force times distance.
+   formula: W = F x / 2 = k x^2 / 2
+   1 [physics] Stretched spring -- x = extension, F = tension
+   2 [engineering] Charged capacitor -- x = charge, F = voltage
+   3 [economics and finance] Deadweight loss of a tax -- F = tax wedge, x = lost quantity, linear supply and demand
+   4 [biology and medicine] Elastic work of breathing -- x = inhaled volume, F = elastic pressure, constant compliance
+R7  Random draws to see every kind: count times its harmonic sum.
+   formula: E[draws] = M·(1 + 1/2 + ... + 1/M), equally likely kinds
+   1 [biology and medicine] Screening until every library variant appears -- M variants, draws are clones
+   2 [computing] Random testing until all code branches run -- M equally likely branches, draws are test inputs
+   3 [ecology] Trapping until all resident species are recorded -- M equally abundant species, draws are captures
+   4 [social science] Interviewing random callers until every district answers -- M equal districts, draws are interviews
+R8  With diminishing returns, grabbing the best next gets most of optimum.
+   formula: F(greedy k) ≥ (1 − (1 − 1/k)^k)·F(best k), F monotone submodular
+   1 [engineering] Placing contamination sensors in water pipes -- F scenarios detected, k sensors
+   2 [ecology] Choosing nature reserves to cover species -- F species covered, k sites
+   3 [social science] Picking seed people to spread an idea -- F expected people reached, k seeds
+   4 [computing] Selecting representative sentences for document summaries -- F coverage of content, k sentences
+R9  With rising returns, the best division gives everything to one.
+   formula: f convex, f(0)=0: max sum f(x_i) with sum x_i = X is f(X)
+   1 [economics and finance] Workers specialising when practice pays increasingly -- x_i = effort on task i, f = output
+   2 [biology and medicine] Germ and body cell division of labour -- x = a cell's effort in one function, f = convex payoff
+   3 [ecology] Separate sexes replacing hermaphrodites -- x = allocation to one sexual function, f = accelerating gain curve
+   4 [engineering] Loading one efficient boiler fully instead of several partly -- x_i = fuel to boiler i, f = steam output with rising efficiency
+R10  Two copies with private noise: shared variance is covariance, private half squared difference.
+   formula: V_shared = cov(x,y); V_private = E(x-y)^2 / 2 (equal means and noise)
+   1 [biology and medicine] Two-colour reporter measurement of gene noise -- x, y = two reporters in one cell; shared = extrinsic, private = intrinsic
+   2 [engineering] Cross-correlating two amplifiers to reveal source noise -- x, y = two amplifier outputs; shared = source noise
+   3 [social science] Parallel test forms of an attitude scale -- x, y = form scores; shared = true score variance
+   4 [earth and climate] Twin rain gauges at one station -- x, y = gauge readings; shared = real rainfall variation
+R11  Total separation over all pairs sums, per divider, side count times rest.
+   formula: sum_{pairs} d(i,j) = sum_e k_e (N - k_e)
+   1 [chemistry] Wiener index of branched alkanes -- e = carbon bond, k_e = carbons on one side, N = carbons
+   2 [biology and medicine] Pairwise DNA differences within a population sample -- e = two-allele site, k_e = sequences carrying one allele, N = sequences
+   3 [social science] Disagreements among voters across yes-no questions -- e = question, k_e = yes voters, N = voters
+   4 [computing] Summed Hamming distance among stored bit strings -- e = bit position, k_e = strings with a one, N = strings
+R12  Best toll equals the harm one more user does to all others.
+   formula: τ = x·c'(x)
+   1 [engineering] Congestion charge on a busy road -- x vehicles, c travel cost per vehicle
+   2 [computing] Price signal on a loaded network link -- x traffic, c delay per packet
+   3 [ecology] Licence fee in a crowded fishery -- x boats, c cost per unit catch borne by each
+   4 [social science] Entry fee at an overcrowded national park -- x visitors, c loss of enjoyment per visitor
+R13  With bad values in minority, the middle value stays within good ones.
+   formula: #bad < n/2: min good <= median <= max good
+   1 [engineering] Mid-value selection among redundant sensors -- values = sensor readings, bad = failed sensors
+   2 [economics and finance] Benchmark rate taken from dealer quotes -- values = quotes, bad = manipulated quotes
+   3 [social science] Grant panel middle score -- values = reviewer scores, bad = biased reviewers
+   4 [earth and climate] Cloud-free satellite composite by pixel median -- values = repeated pixel readings, bad = clouded passes
+R14  Act exactly when the weighted sum of yes inputs passes a quota.
+   formula: y = 1 if sum_i w_i x_i >= q else 0
+   1 [brain and mind] All-or-none McCulloch-Pitts neuron -- w = synaptic strengths, q = firing threshold
+   2 [social science] Council decisions with weighted member votes -- w = member votes, q = passing quota
+   3 [computing] Weighted quorum for replicated writes -- w = replica weights, q = write quorum
+   4 [economics and finance] Shareholder resolutions -- w = shareholdings, q = required share
+R15  Hits on matched empty decoys estimate the false ones among real hits.
+   formula: E[false hits above c] = (n_real_null / n_decoy) E[decoy hits above c]
+   1 [biology and medicine] Peptide identification with reversed protein sequences -- decoys = reversed sequences, c = match score cut
+   2 [earth and climate] Small earthquake detection with time-reversed templates -- decoys = reversed waveforms, c = correlation cut
+   3 [physics] Faint radio sources counted against negative peaks -- decoys = dips in the map (symmetric noise), c = flux cut
+   4 [brain and mind] Spike sorting checked with polarity-flipped spike templates -- decoys = flipped templates under symmetric noise, c = match cut
+R16  Ways to share identical units among labelled kinds follow one count.
+   formula: W = C(n + k - 1, n)
+   1 [physics] Einstein solid microstates -- n = energy quanta, k = oscillators
+   2 [biology and medicine] Polyploid genotype count at one locus -- n = ploidy, k = alleles
+   3 [chemistry] Possible compositions of short peptides -- n = chain length, k = amino acid types, order ignored
+   4 [social science] Conceivable parliamentary seat splits -- n = seats, k = parties
+R17  Output is zero up to a fixed upkeep, then a fixed share of the surplus.
+   formula: y = k·max(0, x − m)
+   1 [physics] Laser light output against pumping current -- x pump current, m threshold current, k slope efficiency, y light power
+   2 [chemistry] Flow of yield-stress paste (Bingham) -- x shear stress, m yield stress, k one over plastic viscosity, y shear rate
+   3 [biology and medicine] Microbe growth on sugar with maintenance need -- x sugar uptake rate, m maintenance uptake, k biomass yield, y growth rate
+   4 [engineering] Useful heat from a flat solar collector -- x absorbed sunlight, m heat loss at inlet temperature, k heat removal factor, y useful heat
+   5 [economics and finance] Household spending beyond subsistence (linear expenditure) -- x income, m cost of all subsistence amounts, k budget share, y spending on one good above its subsistence
+R18  Nested bare majorities let the product of those fractions prevail.
+   formula: f_min = product over levels l of (floor(n_l/2)+1)/n_l
+   1 [economics and finance] Control through a pyramid of holding companies -- level = ownership tier, f = capital share needed to control the bottom firm
+   2 [social science] Gerrymandered two-tier elections -- levels = districts then assembly, f = smallest winning vote share
+   3 [computing] Hierarchical quorum consensus -- levels = node, rack, region majorities, f = fewest replicas needed
+   4 [engineering] Nested triple-voting redundancy -- levels = voters on voters, f = fewest faulty units that flip the output (4 of 9)
+R19  Best efficiency of a coupled converter depends on one coupling number.
+   formula: eta_max / eta_reversible = (sqrt(1+M) - 1) / (sqrt(1+M) + 1)
+   1 [physics] Thermoelectric generator under small temperature difference -- M = figure of merit ZT, reversible limit = Carnot
+   2 [biology and medicine] Mitochondrial oxidative phosphorylation -- M = q^2/(1-q^2), q = degree of coupling of oxidation to ATP synthesis
+   3 [engineering] Wireless power transfer between resonant coils -- M = k^2 Q1 Q2, reversible limit = 1
+   4 [chemistry] Electrokinetic conversion of pressure into electricity -- M = q^2/(1-q^2) from streaming coupling, hydraulic and electric conductances
+R20  Moving a member between groups can raise both group averages.
+   formula: mean_A < x < mean_B: move x from B to A, then mean_A and mean_B both rise
+   1 [social science] Reclassifying a town from rural to urban -- x town's income, A urban places, B rural places, when urban mean < x < rural mean
+   2 [economics and finance] Regrading a loan between credit classes -- x loan's default risk, A safer class, B riskier class, move from B to A
+   3 [ecology] Lake shifted across nutrient status categories -- x lake's phosphorus level, A poorer category, B richer category
+   4 [computing] Request rerouted between fast and slow service tiers -- x request's delay, A fast tier, B slow tier
+R21  Keeping only those with either merit makes independent merits look opposed.
+   formula: A, B independent: P(A | B, A or B) = P(A) < P(A | A or B)
+   1 [earth and climate] Mined ore deposits: rich or shallow -- A high grade, B near surface, only deposits with A or B are worked and recorded
+   2 [biology and medicine] Approved drugs: potent or unusually safe -- A potent, B safe, approval if either
+   3 [ecology] Persisting plants: strong competitors or good dispersers -- A competitive, B disperses well, survivors have at least one
+   4 [engineering] Materials kept in catalogues: strong or cheap -- A strong, B cheap, listed if either
+   5 [computing] Libraries still in use: fast or easy -- A fast, B easy to use, retained if either
+R22  A quarter-wave layer of geometric-mean impedance removes reflection.
+   formula: z_m = sqrt(z1·z2), thickness = λ/4
+   1 [physics] Antireflection coating on a lens -- z impedances of air, film and glass
+   2 [biology and medicine] Matching layer of an ultrasound probe -- z acoustic impedances of crystal, layer and skin
+   3 [engineering] Microwave transformer section between cables -- z characteristic impedances of the lines
+   4 [earth and climate] Long water waves crossing an intermediate shelf step -- z one over wave admittance set by depth and width, step a quarter wavelength long
+R23  Size a shared thing until summed marginal gains equal marginal cost.
+   formula: Σ_i f_i'(G) = c'(G)
+   1 [social science] How large a neighbourhood park should be -- G park area, f_i each resident's benefit, c cost
+   2 [engineering] Height of a levee protecting many farms -- G height, f_i each farm's avoided loss, c building cost
+   3 [computing] Size of a cache of commonly read data -- G cache size, f_i each program's time saved on shared data, c memory cost
+   4 [ecology] Group-best size of a communal bird nest -- G nest size, f_i each occupant's fitness gain, c building effort
+R24  Cheapest way to merge everything into one: always join the two smallest.
+   formula: min sum_i w_i * depth_i over binary merge trees; merge the two smallest w repeatedly
+   1 [computing] Merging sorted files -- w_i = file length, each merge costs the combined length
+   2 [engineering] Sawing a plank into ordered pieces -- w_i = piece length, each cut costs the length being cut; piece positions free
+   3 [chemistry] Pooling liquid batches with least pumping -- w_i = batch volume, each pooling pumps the combined volume
+   4 [economics and finance] Consolidating freight lots under handling charges -- w_i = lot weight, each consolidation is charged on the joint weight
+R25  No member can sit beyond root of count minus one spreads.
+   formula: |x_i − mean| ≤ σ·sqrt(n − 1), σ computed with divisor n
+   1 [chemistry] Outlying titration among a few replicates -- x_i one titre, n number of replicates
+   2 [social science] Exceptional pupil in a small class -- x_i one test score, n class size
+   3 [economics and finance] Dominant firm size within a narrow market -- x_i a firm's sales, n number of firms
+   4 [biology and medicine] Extreme blood pressure reading from one patient -- x_i one reading, n number of readings
+R26  What is scarce is valued more highly.
+   formula: v = a/q
+   1 [economics and finance] Prices of diamonds and of gravel -- q = amount on offer
+   2 [social science] Standing of rare professions -- q = number of holders
+   3 [ecology] Choice of uncommon mates -- q = share of the type
+   4 [brain and mind] Liking for foods seldom eaten -- q = how often eaten
+R27  Cheapest tour of all links repeats only the cheapest pairing of unbalanced junctions.
+   formula: L_min = sum_e c_e + min over pairings M of odd nodes of sum dist(u,v)
+   1 [engineering] Snow plough street coverage -- links = streets, c = length, odd nodes = junctions with odd street count
+   2 [biology and medicine] Scaffold strand routing in DNA origami -- links = wireframe edges, repeats = doubled helices
+   3 [computing] Test sequence exercising every protocol transition -- links = transitions (directed form pairs excess in with excess out)
+   4 [economics and finance] Least-cost refuse collection round -- c_e = driving cost of street e, repeats = deadheading
+R28  No unbiased estimate scatters less than one over the information.
+   formula: var(estimate) ≥ 1/I(θ), I = E[(d ln p / dθ)²]
+   1 [biology and medicine] Locating a single fluorescent molecule -- θ molecule position, p photon arrival distribution
+   2 [engineering] Radar measurement of target range -- θ echo delay, p noisy received signal
+   3 [brain and mind] Reading a stimulus from a neuron population -- θ stimulus, p spike count distribution
+   4 [physics] Measuring source masses from gravitational waves -- θ mass, p noisy detector output
+R29  At most one in k can hold k times the average or more.
+   formula: x >= 0: share{x >= k mean} <= 1/k
+   1 [social science] Households earning many times average income -- x = household income
+   2 [brain and mind] Cortical neurons firing hard under an energy budget -- x = firing rate, mean fixed by energy supply
+   3 [computing] Processes using many times typical memory -- x = memory use
+   4 [ecology] Unusually abundant species in a community -- x = species abundance
+R30  Number inside equals arrivals per unit times average length of stay.
+   formula: N = a s
+   1 [economics and finance] Goods lying in a warehouse -- a = deliveries, s = average storage
+   2 [earth and climate] Water vapour held in the air -- a = evaporation, s = residence
+   3 [social science] Inmates of a country's prisons -- a = admissions, s = average sentence served
+   4 [computing] Open connections on a web server -- a = requests, s = average duration
+R31  Three noisy readings of one thing reveal each instrument's own noise.
+   formula: σ1² = E[(x1 − x2)(x1 − x3)], independent errors, common scale
+   1 [earth and climate] Error of satellite soil moisture products -- x satellite, model and ground probe values
+   2 [engineering] Separating noise of three radio receivers -- x outputs for the same incoming signal
+   3 [biology and medicine] Comparing three blood pressure devices -- x simultaneous readings on one patient
+   4 [social science] Error in three sources of reported income -- x survey, tax record and employer figure
+R32  Limited partners and limited steps cap how many can be reached.
+   formula: N <= 1 + d * sum_{i=0}^{k-1} (d-1)^i
+   1 [chemistry] Dendrimer unit count by generation -- d = branching valence, k = generations (bound attained)
+   2 [computing] Largest processor interconnect with few ports and hops -- d = ports per node, k = diameter
+   3 [biology and medicine] Most people reachable along infection contact chains -- d = contacts per person, k = transmission generations
+   4 [social science] Six degrees of acquaintance -- d = acquaintances per person, k = links in chain
+R33  Charging each chooser the harm done to others makes selfish choice optimal.
+   formula: toll = x c'(x); selfish condition c(x) + x c'(x) = d(x c(x))/dx
+   1 [engineering] Road congestion tolls -- x = vehicles on a road, c = travel cost per vehicle
+   2 [computing] Congestion prices in data networks -- x = traffic on a link, c = delay per packet
+   3 [ecology] Landing fees in a shared fishery -- x = boats, c = cost per unit catch
+   4 [economics and finance] Pollution emission tax -- x = emitters, c = damage each suffers per emitter
+R34  A transfer from larger to smaller never raises any upward-curving total.
+   formula: x_i > x_j, 0 < d <= x_i - x_j: f(x_i-d)+f(x_j+d) <= f(x_i)+f(x_j), f convex
+   1 [social science] Transfer principle for income inequality indices -- x = incomes, sum f = inequality index
+   2 [ecology] Evenness of species abundances -- x = abundances, f = p ln p
+   3 [computing] Moving jobs from busy to idle servers -- x = server load, f = convex delay cost
+   4 [physics] Heat passing between identical bodies -- x = body energy, f = minus entropy
+R35  Backing up every part beats backing up the whole chain.
+   formula: (1 − (1−p)²)^n ≥ 1 − (1 − p^n)²
+   1 [computing] Mirrored-then-striped versus striped-then-mirrored disks -- p disk survival, n stripe width
+   2 [engineering] Duplicate valves in a pipeline -- p valve works, n valves in series
+   3 [biology and medicine] Two gene copies complementing along a pathway -- p copy intact, n genes all needed, per-gene backup versus whole-set backup
+   4 [social science] Deputy for each post versus reserve team -- p person present, n posts all needed
+R36  Two strong correlations confine the third to a narrow band.
+   formula: |r13 − r12·r23| ≤ sqrt((1 − r12²)(1 − r23²))
+   1 [economics and finance] Returns of three stocks -- r_ij correlation of returns of stocks i and j
+   2 [brain and mind] Shared fluctuations among three recorded neurons -- r_ij spike count correlation
+   3 [biology and medicine] Genetic correlations among three body traits -- r_ij genetic correlation of traits i and j
+   4 [earth and climate] Temperature agreement between three weather stations -- r_ij correlation of daily anomalies
+R37  Delay grows as busy share over idle share, more when service is irregular.
+   formula: W = ρ·S·(1 + c²) / (2(1 − ρ)), random arrivals, one server
+   1 [computing] Packets waiting at a router link -- ρ link utilisation, S mean send time, c variation of packet length
+   2 [biology and medicine] Walk-in patients seeing a single doctor -- ρ doctor's busy share, S mean consultation, c its variation
+   3 [engineering] Ships anchored awaiting one berth -- ρ berth occupancy, S mean unloading, c its variation
+   4 [economics and finance] Customers queuing for a lone bank teller -- ρ teller busy share, S mean transaction, c its variation
+R38  Among cases with at least one of two independent causes, they look opposed.
+   formula: C = A or B: P(A|B,C) = P(A) < P(A|C)
+   1 [biology and medicine] Disease associations among hospital patients -- A, B = two illnesses, C = admitted for either
+   2 [social science] College entry by grades or athletics -- A, B = the two merits, C = admitted
+   3 [computing] Alarm diagnosis with two possible faults -- A, B = faults, C = alarm raised
+   4 [brain and mind] Explaining away in causal reasoning -- A, B = candidate causes, C = the observed effect
+R39  Moving a member between groups raises both averages if its value lies between.
+   formula: mean_B < x < mean_A, move x from A to B: both means rise
+   1 [biology and medicine] Cancer stage migration after better scanning -- groups = stages, x = patient's survival
+   2 [social science] Pupils switching between ability classes -- groups = classes, x = pupil's mark
+   3 [economics and finance] Firms reclassified across size bands -- groups = bands, x = firm productivity
+   4 [physics] Galaxies reassigned between shape classes -- groups = morphological classes, x = galaxy property
+R40  Each rank is one plus the weighted mean rank of its sources.
+   formula: h_i = 1 + sum_j w_ij h_j, sum_j w_ij = 1 (0 for no sources)
+   1 [ecology] Trophic level in a food web -- w_ij = diet share of prey j
+   2 [economics and finance] Upstreamness of industries in supply chains -- w_ij = share of industry output going to buyer j (times the share not sold to final use)
+   3 [computing] Expected hops before a forwarded request exits -- w_ij = forwarding probability (weights may sum below one)
+   4 [social science] Expected remaining moves in a staff grade ladder -- w_ij = chance of moving from grade i to j, remainder leaves
+R41  Free motions minus locked-in stresses equals freedoms minus constraints.
+   formula: F − S = d·N − E − r (r rigid-body motions)
+   1 [engineering] Mechanisms and redundancy in bridge trusses -- N joints, E bars, F mechanisms, S self-stress states
+   2 [biology and medicine] Flexible regions of folded proteins -- N atoms, E bond and angle constraints, F internal motions, S redundant constraints
+   3 [chemistry] Floppy versus rigid network glasses -- N atoms, E bond constraints, F floppy modes, S stressed redundancies
+   4 [physics] Onset of stiffness in jammed grains -- N grains, E contacts, F zero modes, S contact force states
+R42  Joining two unlike stores releases half series capacity times gap squared.
+   formula: ΔE = ½·C1·C2/(C1 + C2)·(u1 − u2)²
+   1 [physics] Energy lost when colliding carts stick -- C masses, u velocities, ΔE heat
+   2 [computing] Charge sharing between memory chip capacitances -- C capacitances, u voltages, ΔE dissipated
+   3 [engineering] Clutch engaging two spinning shafts -- C moments of inertia, u angular speeds, ΔE clutch heat
+   4 [economics and finance] Welfare gain from linking two electricity markets -- C slopes of net supply with price, u isolated prices, ΔE total gain with straight-line curves
+R43  Small wishes are met fully, large ones cut to an equal ceiling.
+   formula: x_i = min(d_i, m), sum x_i = S
+   1 [social science] Dividing an estate too small for all creditors -- d = claims, S = estate
+   2 [engineering] Charging many cars from one weak supply -- d = wanted current, S = supply
+   3 [ecology] Allotting a catch limit among boats -- d = capacity of a boat, S = total catch
+   4 [biology and medicine] Distributing scarce vaccine doses to clinics -- d = orders, S = doses
+R44  Two quantities rising with one shared driver are never negatively related.
+   formula: cov(f(Z), g(Z)) ≥ 0 for increasing f and g
+   1 [earth and climate] Soil carbon dioxide and nitrous oxide release -- Z warmth, f and g the two emission rates where both rise with it
+   2 [chemistry] Yields of parallel first steps under stronger irradiation -- Z light intensity, f and g the two photoproduct rates below saturation
+   3 [brain and mind] Pupil width and reaction vigour with arousal -- Z arousal, f and g responses on the range where both increase
+   4 [computing] Processor temperature versus queue length under load -- Z workload, f and g the two monitored values, added noise independent
+R45  Greatest self-supporting length equals strength over weight per volume.
+   formula: H = σ / (ρ·g)
+   1 [earth and climate] Tallest possible rock pillar -- σ crushing strength of rock, ρ rock density
+   2 [engineering] Deepest mine hoist rope -- σ tensile strength of steel, H rope length before own weight breaks it
+   3 [biology and medicine] Longest hanging thread of spider silk -- σ silk strength, ρ silk density
+   4 [chemistry] Breaking length of a new polymer fibre -- σ fibre strength, ρ fibre density
+R46  Weight each found item by one over its chance of being found.
+   formula: Total = Σ y_i / π_i
+   1 [social science] Population totals from unequal-probability surveys -- y_i respondent's value, π_i chance of selection
+   2 [ecology] Forest timber estimate by angle-count plots -- y_i tree volume, π_i chance, proportional to trunk area
+   3 [physics] Galaxy abundance from a brightness-limited survey -- y_i one galaxy, π_i share of volume where it would be seen
+   4 [computing] Judging a new recommender from old logs -- y_i weighted reward, π_i logged chance of the shown item
+R47  Each piece's cost is split equally among all who depend on it.
+   formula: share_i = sum over pieces e used by i of c_e / n_e
+   1 [ecology] Evolutionary distinctiveness of a species -- c_e = branch length, n_e = species descending from it
+   2 [engineering] Upkeep of a shared irrigation ditch -- c_e = ditch segment upkeep, n_e = farms downstream of it
+   3 [economics and finance] Airport runway charges by aircraft type -- c_e = extra length cost, n_e = landings needing that extension
+   4 [computing] Proportional set size of process memory -- c_e = page size, n_e = processes mapping that page
+R48  Repeatedly removing members with too few partners leaves the largest self-supporting set.
+   formula: core = largest S with |N(i) in S| >= k for every i in S
+   1 [social science] Members quitting a community as friends leave -- i = member, k = friends needed to stay
+   2 [ecology] Collapse of plant-pollinator webs -- i = species, k = partners needed to persist (threshold model)
+   3 [physics] Bootstrap percolation culling on lattices -- i = occupied site, k = occupied neighbours needed to survive
+   4 [computing] Peeling decoder for erasure codes -- nodes = parity checks and unknowns, k = 2: stripping leaves the undecodable core
+R49  Each shared segment's cost is split equally among those who need it.
+   formula: x_i = Σ over segments e used by i of c_e / n_e
+   1 [economics and finance] Runway landing fees by aircraft size -- segments are runway lengths, n_e plane types needing that length
+   2 [engineering] Upkeep of an irrigation ditch -- segments are ditch reaches, n_e farms downstream of a reach
+   3 [computing] Charging receivers of a multicast stream -- segments are links of the delivery tree, n_e receivers below
+   4 [ecology] Evolutionary distinctiveness score of species -- c_e branch length, n_e species descending from the branch
+R50  Two inverse-square sources balance where distances go as roots of strengths.
+   formula: d1/d2 = sqrt(S1/S2), d1 + d2 = D
+   1 [economics and finance] Retail trade breaking point between two towns (Reilly) -- S town sizes, d distances from the breaking point to each town
+   2 [engineering] Equal illuminance spot between two street lamps -- S lamp intensities, d distances to each lamp, free point sources
+   3 [ecology] Where two singing birds sound equally loud -- S acoustic powers, d distances, open field spreading
+   4 [computing] Handover spot between two wireless transmitters -- S transmit powers, d distances, free-space path loss
+R51  An even set can be fully paired in odd-number-product many ways.
+   formula: W = (2n-1)!! = 1*3*5*...*(2n-1)
+   1 [physics] Wick contractions of quantum field operators -- 2n = field operators, each contraction is one pairing
+   2 [biology and medicine] Rejoining of broken chromosome ends -- 2n = free ends after n breaks, pairing includes restoring the original
+   3 [chemistry] Disulfide bond isomers of a protein -- 2n = cysteines, all bonded
+   4 [social science] Assigning students into double rooms -- 2n = students, rooms unlabelled
+R52  Average excess over a level is the area under the exceedance curve.
+   formula: E max(X - a, 0) = integral_a^inf P(X > x) dx
+   1 [economics and finance] Stop-loss reinsurance premium -- X = claim total, a = retention
+   2 [earth and climate] Expected river height above a levee -- X = flood peak, a = levee crest
+   3 [engineering] Unserved electricity demand beyond generating capacity -- X = load, a = capacity
+   4 [computing] Mean overflow past a buffer size -- X = burst size, a = buffer
+R53  Sliding starts when sideways push exceeds a fixed share of pressing force.
+   formula: stick while |T| ≤ μ·N
+   1 [earth and climate] Earthquake fault beginning to slip -- T shear stress, N effective normal stress, μ fault friction
+   2 [engineering] Bolted joint giving way in shear -- T transverse load, N clamping force
+   3 [physics] Steepest slope of a dry sand heap -- T weight along slope, N weight across it, tan angle = μ
+   4 [biology and medicine] Heel slipping in a fall while walking -- T horizontal foot force, N vertical foot force
+R54  Fewest neighbour swaps to reorder equals the number of pairs in wrong order.
+   formula: d = #{(i,j): i before j in one order, after in the other}
+   1 [computing] Bubble sort swap count -- orders = current array and sorted array
+   2 [social science] Disagreement between two voters' preference rankings -- orders = the two rankings, d = Kendall distance
+   3 [biology and medicine] Gene order distance under neighbouring transpositions -- orders = gene sequences of two genomes with the same genes once each
+   4 [engineering] Unavoidable wire crossings between two connector rows -- orders = pin order on each side, d = crossings of straight wires
+R55  Improving only a share of the whole leaves the rest as the limit.
+   formula: total speed-up = 1/(r + (1-r)/k), r = untouched share, k = improvement of the rest
+   1 [economics and finance] Halving wages in a plant where most cost is material -- r = material share, k = 2
+   2 [engineering] Better windows in a house losing heat mainly through walls -- r = share of walls
+   3 [biology and medicine] Quicker theatre turnover while patients mostly wait for beds -- r = share of bed waiting
+   4 [chemistry] Hastening one step of a long synthesis route -- r = share of the other steps
+R56  An average equals the area under the share-still-above curve.
+   formula: E[X] = ∫0^∞ P(X > x) dx, X ≥ 0
+   1 [economics and finance] Total willingness to pay under a demand curve -- X one buyer's highest price, P(X>x) share still buying at price x
+   2 [earth and climate] Expected yearly flood damage -- X damage in a year, P(X>x) chance the year's damage exceeds x
+   3 [ecology] Mean canopy height of a forest -- X top height above a ground point, P(X>x) share of ground with canopy above x
+   4 [biology and medicine] Average lifespan from a survival curve -- X age at death, P(X>x) share alive at age x
+R57  At most one in k can reach k times the average.
+   formula: P(X ≥ k·mean) ≤ 1/k, X ≥ 0
+   1 [earth and climate] Days a river runs far above mean discharge -- X daily discharge, k multiple of the mean, P share of days
+   2 [biology and medicine] Hosts carrying heavy parasite burdens -- X worms per host, P share of hosts at k times the mean
+   3 [computing] Overloaded servers in a cluster -- X load per server, P share of servers at k times average
+   4 [social science] Households earning many multiples of typical average income -- X nonnegative household income, P share at k times mean
+R58  Spread of a bounded quantity is largest when all sit at ends.
+   formula: var(x) ≤ (U − mean)(mean − L), L ≤ x ≤ U
+   1 [social science] Polarisation of opinions on a fixed scale -- x each person's rating, L and U the scale ends
+   2 [earth and climate] Patchiness of soil saturation across a field -- x saturation at a spot, L = 0, U = 1
+   3 [brain and mind] Variability of synaptic release from trial to trial -- x 0 or 1 per trial at one site, variance reaches the bound p(1−p)
+   4 [chemistry] Droplet-to-droplet differences in reaction conversion -- x converted fraction in a droplet, L = 0, U = 1
+   5 [economics and finance] Uncertainty of fractional loss on defaulted debt -- x loss fraction, L = 0, U = 1
+R59  Chance of any mishap never exceeds the summed separate chances.
+   formula: P(E1 or ... or En) ≤ min(1, Σ p_i)
+   1 [earth and climate] Town struck by any natural hazard this year -- p_i chance of each hazard, dependence arbitrary
+   2 [ecology] Losing at least one species from a reserve -- p_i extinction chance of each species
+   3 [economics and finance] Some borrower in a loan pool defaults -- p_i default chance of each borrower
+   4 [computing] Any bit flips in a stored memory word -- p_i flip chance of each bit
+R60  More varied wholes withstand shocks better.
+   formula: loss = a/k, k = number of kinds
+   1 [ecology] Meadows with many plant species in a drought -- k = species
+   2 [economics and finance] Towns living from several industries -- k = industries
+   3 [social science] Teams of people with different training -- k = trades
+   4 [computing] Networks running different operating systems -- k = systems
+R61  Place items so summed traffic times distance is least.
+   formula: min over placements π of Σ f_ij·d(π(i), π(j))
+   1 [biology and medicine] Arranging hospital departments -- f patient transfers, d walking distance between rooms
+   2 [computing] Placing blocks on a chip -- f number of wires, d distance between slots
+   3 [engineering] Factory machine layout -- f material flow, d transport distance
+   4 [economics and finance] Assigning interdependent plants to sites -- f goods traded, d shipping cost between sites
+R62  To minimise the worst miss, choose halfway between the two extremes.
+   formula: argmin_c max_i |x_i - c| = (max x + min x)/2
+   1 [social science] Siting one rural clinic along a single road -- x_i = village positions, c = clinic position
+   2 [engineering] Centring a machine setting within part scatter -- x_i = part offsets, c = correction, miss = worst deviation
+   3 [physics] Estimating a constant from readings with bounded error -- x_i = readings, c = minimax estimate
+   4 [computing] Storing a pixel block as one value -- x_i = pixel values, c = stored value with least maximum error
+R63  Average and middle value never differ by more than the spread.
+   formula: |mean − median| ≤ standard deviation
+   1 [biology and medicine] Length of hospital stay -- values are stays of patients
+   2 [economics and finance] House sale prices -- values are prices of sold homes
+   3 [earth and climate] Annual rainfall at a desert station -- values are yearly totals
+   4 [computing] Web request latency -- values are response delays
+R64  Weighting samples by probability ratio gives the other population's average.
+   formula: E_q[f] = E_p[(q/p) f]
+   1 [computing] Importance sampling in image rendering -- p = ray sampling density, q = target light integrand density, f = radiance
+   2 [chemistry] Free energy perturbation between two molecules -- p, q = Boltzmann ensembles, q/p = exp(-dU/T) up to normalisation
+   3 [biology and medicine] Inverse probability weighting in cohort studies -- p = observed treated population, q = whole population
+   4 [social science] Post-stratified opinion polls -- p = sample composition, q = census composition
+   5 [economics and finance] Risk-neutral pricing of derivatives -- p = real-world probabilities, q = risk-neutral ones, f = payoff
+R65  A jointly enjoyed level is best where summed marginal gains equal marginal cost.
+   formula: sum_i B_i'(g) = C'(g)
+   1 [economics and finance] Size of a public park -- g = park area, B_i = value to resident i, C = building cost
+   2 [biology and medicine] Helping effort that benefits several relatives at once -- g = effort, B_i = relatedness times benefit to relative i, C = fitness cost to helper
+   3 [computing] Speed tuning of a widely used library -- g = tuning work, B_i = run time saved for program i, C = developer cost
+   4 [engineering] Broadcast transmitter power -- g = power, B_i = reception value to listener i, C = energy cost

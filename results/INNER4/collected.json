@@ -1,0 +1,1712 @@
+[
+ {
+  "rules": [
+   {
+    "rule": "Output is zero up to a fixed upkeep, then a fixed share of the surplus.",
+    "formula": "y = k·max(0, x − m)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Laser light output against pumping current",
+      "this_is_that": "x pump current, m threshold current, k slope efficiency, y light power"
+     },
+     {
+      "field": "chemistry",
+      "name": "Flow of yield-stress paste (Bingham)",
+      "this_is_that": "x shear stress, m yield stress, k one over plastic viscosity, y shear rate"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Microbe growth on sugar with maintenance need",
+      "this_is_that": "x sugar uptake rate, m maintenance uptake, k biomass yield, y growth rate"
+     },
+     {
+      "field": "engineering",
+      "name": "Useful heat from a flat solar collector",
+      "this_is_that": "x absorbed sunlight, m heat loss at inlet temperature, k heat removal factor, y useful heat"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Household spending beyond subsistence (linear expenditure)",
+      "this_is_that": "x income, m cost of all subsistence amounts, k budget share, y spending on one good above its subsistence"
+     }
+    ]
+   },
+   {
+    "rule": "An average equals the area under the share-still-above curve.",
+    "formula": "E[X] = ∫0^∞ P(X > x) dx, X ≥ 0",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Total willingness to pay under a demand curve",
+      "this_is_that": "X one buyer's highest price, P(X>x) share still buying at price x"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Expected yearly flood damage",
+      "this_is_that": "X damage in a year, P(X>x) chance the year's damage exceeds x"
+     },
+     {
+      "field": "ecology",
+      "name": "Mean canopy height of a forest",
+      "this_is_that": "X top height above a ground point, P(X>x) share of ground with canopy above x"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Average lifespan from a survival curve",
+      "this_is_that": "X age at death, P(X>x) share alive at age x"
+     }
+    ]
+   },
+   {
+    "rule": "Moving a member between groups can raise both group averages.",
+    "formula": "mean_A < x < mean_B: move x from B to A, then mean_A and mean_B both rise",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Reclassifying a town from rural to urban",
+      "this_is_that": "x town's income, A urban places, B rural places, when urban mean < x < rural mean"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Regrading a loan between credit classes",
+      "this_is_that": "x loan's default risk, A safer class, B riskier class, move from B to A"
+     },
+     {
+      "field": "ecology",
+      "name": "Lake shifted across nutrient status categories",
+      "this_is_that": "x lake's phosphorus level, A poorer category, B richer category"
+     },
+     {
+      "field": "computing",
+      "name": "Request rerouted between fast and slow service tiers",
+      "this_is_that": "x request's delay, A fast tier, B slow tier"
+     }
+    ]
+   },
+   {
+    "rule": "Two inverse-square sources balance where distances go as roots of strengths.",
+    "formula": "d1/d2 = sqrt(S1/S2), d1 + d2 = D",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Retail trade breaking point between two towns (Reilly)",
+      "this_is_that": "S town sizes, d distances from the breaking point to each town"
+     },
+     {
+      "field": "engineering",
+      "name": "Equal illuminance spot between two street lamps",
+      "this_is_that": "S lamp intensities, d distances to each lamp, free point sources"
+     },
+     {
+      "field": "ecology",
+      "name": "Where two singing birds sound equally loud",
+      "this_is_that": "S acoustic powers, d distances, open field spreading"
+     },
+     {
+      "field": "computing",
+      "name": "Handover spot between two wireless transmitters",
+      "this_is_that": "S transmit powers, d distances, free-space path loss"
+     }
+    ]
+   },
+   {
+    "rule": "At most one in k can reach k times the average.",
+    "formula": "P(X ≥ k·mean) ≤ 1/k, X ≥ 0",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Days a river runs far above mean discharge",
+      "this_is_that": "X daily discharge, k multiple of the mean, P share of days"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Hosts carrying heavy parasite burdens",
+      "this_is_that": "X worms per host, P share of hosts at k times the mean"
+     },
+     {
+      "field": "computing",
+      "name": "Overloaded servers in a cluster",
+      "this_is_that": "X load per server, P share of servers at k times average"
+     },
+     {
+      "field": "social science",
+      "name": "Households earning many multiples of typical average income",
+      "this_is_that": "X nonnegative household income, P share at k times mean"
+     }
+    ]
+   },
+   {
+    "rule": "Spread of a bounded quantity is largest when all sit at ends.",
+    "formula": "var(x) ≤ (U − mean)(mean − L), L ≤ x ≤ U",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Polarisation of opinions on a fixed scale",
+      "this_is_that": "x each person's rating, L and U the scale ends"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Patchiness of soil saturation across a field",
+      "this_is_that": "x saturation at a spot, L = 0, U = 1"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Variability of synaptic release from trial to trial",
+      "this_is_that": "x 0 or 1 per trial at one site, variance reaches the bound p(1−p)"
+     },
+     {
+      "field": "chemistry",
+      "name": "Droplet-to-droplet differences in reaction conversion",
+      "this_is_that": "x converted fraction in a droplet, L = 0, U = 1"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Uncertainty of fractional loss on defaulted debt",
+      "this_is_that": "x loss fraction, L = 0, U = 1"
+     }
+    ]
+   },
+   {
+    "rule": "Average and middle value never differ by more than the spread.",
+    "formula": "|mean − median| ≤ standard deviation",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Length of hospital stay",
+      "this_is_that": "values are stays of patients"
+     },
+     {
+      "field": "economics and finance",
+      "name": "House sale prices",
+      "this_is_that": "values are prices of sold homes"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Annual rainfall at a desert station",
+      "this_is_that": "values are yearly totals"
+     },
+     {
+      "field": "computing",
+      "name": "Web request latency",
+      "this_is_that": "values are response delays"
+     }
+    ]
+   },
+   {
+    "rule": "No member can sit beyond root of count minus one spreads.",
+    "formula": "|x_i − mean| ≤ σ·sqrt(n − 1), σ computed with divisor n",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "chemistry",
+      "name": "Outlying titration among a few replicates",
+      "this_is_that": "x_i one titre, n number of replicates"
+     },
+     {
+      "field": "social science",
+      "name": "Exceptional pupil in a small class",
+      "this_is_that": "x_i one test score, n class size"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Dominant firm size within a narrow market",
+      "this_is_that": "x_i a firm's sales, n number of firms"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Extreme blood pressure reading from one patient",
+      "this_is_that": "x_i one reading, n number of readings"
+     }
+    ]
+   },
+   {
+    "rule": "Keeping only those with either merit makes independent merits look opposed.",
+    "formula": "A, B independent: P(A | B, A or B) = P(A) < P(A | A or B)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Mined ore deposits: rich or shallow",
+      "this_is_that": "A high grade, B near surface, only deposits with A or B are worked and recorded"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Approved drugs: potent or unusually safe",
+      "this_is_that": "A potent, B safe, approval if either"
+     },
+     {
+      "field": "ecology",
+      "name": "Persisting plants: strong competitors or good dispersers",
+      "this_is_that": "A competitive, B disperses well, survivors have at least one"
+     },
+     {
+      "field": "engineering",
+      "name": "Materials kept in catalogues: strong or cheap",
+      "this_is_that": "A strong, B cheap, listed if either"
+     },
+     {
+      "field": "computing",
+      "name": "Libraries still in use: fast or easy",
+      "this_is_that": "A fast, B easy to use, retained if either"
+     }
+    ]
+   },
+   {
+    "rule": "Chance of any mishap never exceeds the summed separate chances.",
+    "formula": "P(E1 or ... or En) ≤ min(1, Σ p_i)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Town struck by any natural hazard this year",
+      "this_is_that": "p_i chance of each hazard, dependence arbitrary"
+     },
+     {
+      "field": "ecology",
+      "name": "Losing at least one species from a reserve",
+      "this_is_that": "p_i extinction chance of each species"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Some borrower in a loan pool defaults",
+      "this_is_that": "p_i default chance of each borrower"
+     },
+     {
+      "field": "computing",
+      "name": "Any bit flips in a stored memory word",
+      "this_is_that": "p_i flip chance of each bit"
+     }
+    ]
+   },
+   {
+    "rule": "Two strong correlations confine the third to a narrow band.",
+    "formula": "|r13 − r12·r23| ≤ sqrt((1 − r12²)(1 − r23²))",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Returns of three stocks",
+      "this_is_that": "r_ij correlation of returns of stocks i and j"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Shared fluctuations among three recorded neurons",
+      "this_is_that": "r_ij spike count correlation"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Genetic correlations among three body traits",
+      "this_is_that": "r_ij genetic correlation of traits i and j"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Temperature agreement between three weather stations",
+      "this_is_that": "r_ij correlation of daily anomalies"
+     }
+    ]
+   },
+   {
+    "rule": "Two quantities rising with one shared driver are never negatively related.",
+    "formula": "cov(f(Z), g(Z)) ≥ 0 for increasing f and g",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Soil carbon dioxide and nitrous oxide release",
+      "this_is_that": "Z warmth, f and g the two emission rates where both rise with it"
+     },
+     {
+      "field": "chemistry",
+      "name": "Yields of parallel first steps under stronger irradiation",
+      "this_is_that": "Z light intensity, f and g the two photoproduct rates below saturation"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Pupil width and reaction vigour with arousal",
+      "this_is_that": "Z arousal, f and g responses on the range where both increase"
+     },
+     {
+      "field": "computing",
+      "name": "Processor temperature versus queue length under load",
+      "this_is_that": "Z workload, f and g the two monitored values, added noise independent"
+     }
+    ]
+   },
+   {
+    "rule": "Delay grows as busy share over idle share, more when service is irregular.",
+    "formula": "W = ρ·S·(1 + c²) / (2(1 − ρ)), random arrivals, one server",
+    "widely_stated": true,
+    "who_states_it": "Queueing theory texts (Pollaczek-Khinchine formula; Kleinrock, Queueing Systems)",
+    "situations": [
+     {
+      "field": "computing",
+      "name": "Packets waiting at a router link",
+      "this_is_that": "ρ link utilisation, S mean send time, c variation of packet length"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Walk-in patients seeing a single doctor",
+      "this_is_that": "ρ doctor's busy share, S mean consultation, c its variation"
+     },
+     {
+      "field": "engineering",
+      "name": "Ships anchored awaiting one berth",
+      "this_is_that": "ρ berth occupancy, S mean unloading, c its variation"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Customers queuing for a lone bank teller",
+      "this_is_that": "ρ teller busy share, S mean transaction, c its variation"
+     }
+    ]
+   },
+   {
+    "rule": "Free motions minus locked-in stresses equals freedoms minus constraints.",
+    "formula": "F − S = d·N − E − r (r rigid-body motions)",
+    "widely_stated": true,
+    "who_states_it": "Maxwell 1864, Calladine 1978; Thorpe on glasses and proteins",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Mechanisms and redundancy in bridge trusses",
+      "this_is_that": "N joints, E bars, F mechanisms, S self-stress states"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Flexible regions of folded proteins",
+      "this_is_that": "N atoms, E bond and angle constraints, F internal motions, S redundant constraints"
+     },
+     {
+      "field": "chemistry",
+      "name": "Floppy versus rigid network glasses",
+      "this_is_that": "N atoms, E bond constraints, F floppy modes, S stressed redundancies"
+     },
+     {
+      "field": "physics",
+      "name": "Onset of stiffness in jammed grains",
+      "this_is_that": "N grains, E contacts, F zero modes, S contact force states"
+     }
+    ]
+   },
+   {
+    "rule": "Each shared segment's cost is split equally among those who need it.",
+    "formula": "x_i = Σ over segments e used by i of c_e / n_e",
+    "widely_stated": true,
+    "who_states_it": "Littlechild and Owen 1973; Haake et al. 2008; multicast cost sharing literature",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Runway landing fees by aircraft size",
+      "this_is_that": "segments are runway lengths, n_e plane types needing that length"
+     },
+     {
+      "field": "engineering",
+      "name": "Upkeep of an irrigation ditch",
+      "this_is_that": "segments are ditch reaches, n_e farms downstream of a reach"
+     },
+     {
+      "field": "computing",
+      "name": "Charging receivers of a multicast stream",
+      "this_is_that": "segments are links of the delivery tree, n_e receivers below"
+     },
+     {
+      "field": "ecology",
+      "name": "Evolutionary distinctiveness score of species",
+      "this_is_that": "c_e branch length, n_e species descending from the branch"
+     }
+    ]
+   },
+   {
+    "rule": "A quarter-wave layer of geometric-mean impedance removes reflection.",
+    "formula": "z_m = sqrt(z1·z2), thickness = λ/4",
+    "widely_stated": true,
+    "who_states_it": "Wave physics, optics, transmission line and ultrasound textbooks",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Antireflection coating on a lens",
+      "this_is_that": "z impedances of air, film and glass"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Matching layer of an ultrasound probe",
+      "this_is_that": "z acoustic impedances of crystal, layer and skin"
+     },
+     {
+      "field": "engineering",
+      "name": "Microwave transformer section between cables",
+      "this_is_that": "z characteristic impedances of the lines"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Long water waves crossing an intermediate shelf step",
+      "this_is_that": "z one over wave admittance set by depth and width, step a quarter wavelength long"
+     }
+    ]
+   },
+   {
+    "rule": "Joining two unlike stores releases half series capacity times gap squared.",
+    "formula": "ΔE = ½·C1·C2/(C1 + C2)·(u1 − u2)²",
+    "widely_stated": true,
+    "who_states_it": "Physics textbooks liken charge sharing to perfectly inelastic collision",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Energy lost when colliding carts stick",
+      "this_is_that": "C masses, u velocities, ΔE heat"
+     },
+     {
+      "field": "computing",
+      "name": "Charge sharing between memory chip capacitances",
+      "this_is_that": "C capacitances, u voltages, ΔE dissipated"
+     },
+     {
+      "field": "engineering",
+      "name": "Clutch engaging two spinning shafts",
+      "this_is_that": "C moments of inertia, u angular speeds, ΔE clutch heat"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Welfare gain from linking two electricity markets",
+      "this_is_that": "C slopes of net supply with price, u isolated prices, ΔE total gain with straight-line curves"
+     }
+    ]
+   },
+   {
+    "rule": "Greatest self-supporting length equals strength over weight per volume.",
+    "formula": "H = σ / (ρ·g)",
+    "widely_stated": true,
+    "who_states_it": "Materials texts on breaking length; Weisskopf 1975 on mountain heights",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Tallest possible rock pillar",
+      "this_is_that": "σ crushing strength of rock, ρ rock density"
+     },
+     {
+      "field": "engineering",
+      "name": "Deepest mine hoist rope",
+      "this_is_that": "σ tensile strength of steel, H rope length before own weight breaks it"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Longest hanging thread of spider silk",
+      "this_is_that": "σ silk strength, ρ silk density"
+     },
+     {
+      "field": "chemistry",
+      "name": "Breaking length of a new polymer fibre",
+      "this_is_that": "σ fibre strength, ρ fibre density"
+     }
+    ]
+   },
+   {
+    "rule": "Sliding starts when sideways push exceeds a fixed share of pressing force.",
+    "formula": "stick while |T| ≤ μ·N",
+    "widely_stated": true,
+    "who_states_it": "Mechanics texts; Byerlee's law and Coulomb failure in geology and engineering",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Earthquake fault beginning to slip",
+      "this_is_that": "T shear stress, N effective normal stress, μ fault friction"
+     },
+     {
+      "field": "engineering",
+      "name": "Bolted joint giving way in shear",
+      "this_is_that": "T transverse load, N clamping force"
+     },
+     {
+      "field": "physics",
+      "name": "Steepest slope of a dry sand heap",
+      "this_is_that": "T weight along slope, N weight across it, tan angle = μ"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Heel slipping in a fall while walking",
+      "this_is_that": "T horizontal foot force, N vertical foot force"
+     }
+    ]
+   },
+   {
+    "rule": "Backing up every part beats backing up the whole chain.",
+    "formula": "(1 − (1−p)²)^n ≥ 1 − (1 − p^n)²",
+    "widely_stated": true,
+    "who_states_it": "Reliability theory (Barlow and Proschan); storage texts on RAID 10 versus 01",
+    "situations": [
+     {
+      "field": "computing",
+      "name": "Mirrored-then-striped versus striped-then-mirrored disks",
+      "this_is_that": "p disk survival, n stripe width"
+     },
+     {
+      "field": "engineering",
+      "name": "Duplicate valves in a pipeline",
+      "this_is_that": "p valve works, n valves in series"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Two gene copies complementing along a pathway",
+      "this_is_that": "p copy intact, n genes all needed, per-gene backup versus whole-set backup"
+     },
+     {
+      "field": "social science",
+      "name": "Deputy for each post versus reserve team",
+      "this_is_that": "p person present, n posts all needed"
+     }
+    ]
+   },
+   {
+    "rule": "Best toll equals the harm one more user does to all others.",
+    "formula": "τ = x·c'(x)",
+    "widely_stated": true,
+    "who_states_it": "Pigou; transport economics; Kelly on network congestion pricing",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Congestion charge on a busy road",
+      "this_is_that": "x vehicles, c travel cost per vehicle"
+     },
+     {
+      "field": "computing",
+      "name": "Price signal on a loaded network link",
+      "this_is_that": "x traffic, c delay per packet"
+     },
+     {
+      "field": "ecology",
+      "name": "Licence fee in a crowded fishery",
+      "this_is_that": "x boats, c cost per unit catch borne by each"
+     },
+     {
+      "field": "social science",
+      "name": "Entry fee at an overcrowded national park",
+      "this_is_that": "x visitors, c loss of enjoyment per visitor"
+     }
+    ]
+   },
+   {
+    "rule": "No unbiased estimate scatters less than one over the information.",
+    "formula": "var(estimate) ≥ 1/I(θ), I = E[(d ln p / dθ)²]",
+    "widely_stated": true,
+    "who_states_it": "Estimation theory; Cramér-Rao bound used in microscopy, radar, neural coding",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Locating a single fluorescent molecule",
+      "this_is_that": "θ molecule position, p photon arrival distribution"
+     },
+     {
+      "field": "engineering",
+      "name": "Radar measurement of target range",
+      "this_is_that": "θ echo delay, p noisy received signal"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Reading a stimulus from a neuron population",
+      "this_is_that": "θ stimulus, p spike count distribution"
+     },
+     {
+      "field": "physics",
+      "name": "Measuring source masses from gravitational waves",
+      "this_is_that": "θ mass, p noisy detector output"
+     }
+    ]
+   },
+   {
+    "rule": "Fewest neighbour swaps to reorder equals the pairs in wrong order.",
+    "formula": "swaps = #{i < j : π(i) > π(j)}",
+    "widely_stated": true,
+    "who_states_it": "Kendall tau as bubble-sort distance; algorithm and genome rearrangement texts",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Disagreement between two voters' rankings",
+      "this_is_that": "π one ranking relative to the other"
+     },
+     {
+      "field": "computing",
+      "name": "Sorting an array by adjacent exchanges",
+      "this_is_that": "π initial arrangement"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Gene order distance between related chromosomes",
+      "this_is_that": "π order of genes, swaps of adjacent genes"
+     },
+     {
+      "field": "engineering",
+      "name": "Crossings needed in two-row wire routing",
+      "this_is_that": "π order of far terminals, each crossing is one swap"
+     }
+    ]
+   },
+   {
+    "rule": "Weight each found item by one over its chance of being found.",
+    "formula": "Total = Σ y_i / π_i",
+    "widely_stated": true,
+    "who_states_it": "Sampling theory (Horvitz-Thompson); forestry and astronomy texts",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Population totals from unequal-probability surveys",
+      "this_is_that": "y_i respondent's value, π_i chance of selection"
+     },
+     {
+      "field": "ecology",
+      "name": "Forest timber estimate by angle-count plots",
+      "this_is_that": "y_i tree volume, π_i chance, proportional to trunk area"
+     },
+     {
+      "field": "physics",
+      "name": "Galaxy abundance from a brightness-limited survey",
+      "this_is_that": "y_i one galaxy, π_i share of volume where it would be seen"
+     },
+     {
+      "field": "computing",
+      "name": "Judging a new recommender from old logs",
+      "this_is_that": "y_i weighted reward, π_i logged chance of the shown item"
+     }
+    ]
+   },
+   {
+    "rule": "Size a shared thing until summed marginal gains equal marginal cost.",
+    "formula": "Σ_i f_i'(G) = c'(G)",
+    "widely_stated": true,
+    "who_states_it": "Public economics (Samuelson condition); public goods literature",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "How large a neighbourhood park should be",
+      "this_is_that": "G park area, f_i each resident's benefit, c cost"
+     },
+     {
+      "field": "engineering",
+      "name": "Height of a levee protecting many farms",
+      "this_is_that": "G height, f_i each farm's avoided loss, c building cost"
+     },
+     {
+      "field": "computing",
+      "name": "Size of a cache of commonly read data",
+      "this_is_that": "G cache size, f_i each program's time saved on shared data, c memory cost"
+     },
+     {
+      "field": "ecology",
+      "name": "Group-best size of a communal bird nest",
+      "this_is_that": "G nest size, f_i each occupant's fitness gain, c building effort"
+     }
+    ]
+   },
+   {
+    "rule": "Place items so summed traffic times distance is least.",
+    "formula": "min over placements π of Σ f_ij·d(π(i), π(j))",
+    "widely_stated": true,
+    "who_states_it": "Koopmans and Beckmann 1957; facility layout and chip placement literature",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Arranging hospital departments",
+      "this_is_that": "f patient transfers, d walking distance between rooms"
+     },
+     {
+      "field": "computing",
+      "name": "Placing blocks on a chip",
+      "this_is_that": "f number of wires, d distance between slots"
+     },
+     {
+      "field": "engineering",
+      "name": "Factory machine layout",
+      "this_is_that": "f material flow, d transport distance"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Assigning interdependent plants to sites",
+      "this_is_that": "f goods traded, d shipping cost between sites"
+     }
+    ]
+   },
+   {
+    "rule": "With diminishing returns, grabbing the best next gets most of optimum.",
+    "formula": "F(greedy k) ≥ (1 − (1 − 1/k)^k)·F(best k), F monotone submodular",
+    "widely_stated": true,
+    "who_states_it": "Nemhauser, Wolsey, Fisher 1978; Krause on sensors, Kempe on influence",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Placing contamination sensors in water pipes",
+      "this_is_that": "F scenarios detected, k sensors"
+     },
+     {
+      "field": "ecology",
+      "name": "Choosing nature reserves to cover species",
+      "this_is_that": "F species covered, k sites"
+     },
+     {
+      "field": "social science",
+      "name": "Picking seed people to spread an idea",
+      "this_is_that": "F expected people reached, k seeds"
+     },
+     {
+      "field": "computing",
+      "name": "Selecting representative sentences for document summaries",
+      "this_is_that": "F coverage of content, k sentences"
+     }
+    ]
+   },
+   {
+    "rule": "Three noisy readings of one thing reveal each instrument's own noise.",
+    "formula": "σ1² = E[(x1 − x2)(x1 − x3)], independent errors, common scale",
+    "widely_stated": true,
+    "who_states_it": "Triple collocation and three-cornered hat literature",
+    "situations": [
+     {
+      "field": "earth and climate",
+      "name": "Error of satellite soil moisture products",
+      "this_is_that": "x satellite, model and ground probe values"
+     },
+     {
+      "field": "engineering",
+      "name": "Separating noise of three radio receivers",
+      "this_is_that": "x outputs for the same incoming signal"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Comparing three blood pressure devices",
+      "this_is_that": "x simultaneous readings on one patient"
+     },
+     {
+      "field": "social science",
+      "name": "Error in three sources of reported income",
+      "this_is_that": "x survey, tax record and employer figure"
+     }
+    ]
+   },
+   {
+    "rule": "Random draws to see every kind: count times its harmonic sum.",
+    "formula": "E[draws] = M·(1 + 1/2 + ... + 1/M), equally likely kinds",
+    "widely_stated": true,
+    "who_states_it": "Probability texts (coupon collector), applied to libraries and test coverage",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Screening until every library variant appears",
+      "this_is_that": "M variants, draws are clones"
+     },
+     {
+      "field": "computing",
+      "name": "Random testing until all code branches run",
+      "this_is_that": "M equally likely branches, draws are test inputs"
+     },
+     {
+      "field": "ecology",
+      "name": "Trapping until all resident species are recorded",
+      "this_is_that": "M equally abundant species, draws are captures"
+     },
+     {
+      "field": "social science",
+      "name": "Interviewing random callers until every district answers",
+      "this_is_that": "M equal districts, draws are interviews"
+     }
+    ]
+   },
+   {
+    "rule": "Limited links per member cap how many lie within k steps.",
+    "formula": "n(k) ≤ 1 + d·Σ_{i=0}^{k−1} (d − 1)^i",
+    "widely_stated": true,
+    "who_states_it": "Graph theory Moore bound; network design and small-world literature",
+    "situations": [
+     {
+      "field": "chemistry",
+      "name": "Maximum size of a branched dendrimer molecule",
+      "this_is_that": "d bonds per branching unit, k generations"
+     },
+     {
+      "field": "computing",
+      "name": "Processors reachable in a parallel machine interconnect",
+      "this_is_that": "d ports per processor, k hops"
+     },
+     {
+      "field": "social science",
+      "name": "Acquaintances within a few degrees of separation",
+      "this_is_that": "d contacts per person, k degrees"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Electrically coupled cells within several junctions",
+      "this_is_that": "d junction partners per cell, k junctions crossed"
+     }
+    ]
+   }
+  ],
+  "stopped_because": "Stopped at 30 (12 marked not widely stated): more than ten further candidates in a row turned out to be on the list, special cases of it, excluded topics, or not exact in four fields. Written from memory only; novelty and \"not widely stated\" are my judgement and were not checked against any source."
+ },
+ {
+  "rules": [
+   {
+    "rule": "A jointly enjoyed level is best where summed marginal gains equal marginal cost.",
+    "formula": "sum_i B_i'(g) = C'(g)",
+    "widely_stated": true,
+    "who_states_it": "Public economics (Samuelson condition) and writing on kin selection and public goods",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Size of a public park",
+      "this_is_that": "g = park area, B_i = value to resident i, C = building cost"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Helping effort that benefits several relatives at once",
+      "this_is_that": "g = effort, B_i = relatedness times benefit to relative i, C = fitness cost to helper"
+     },
+     {
+      "field": "computing",
+      "name": "Speed tuning of a widely used library",
+      "this_is_that": "g = tuning work, B_i = run time saved for program i, C = developer cost"
+     },
+     {
+      "field": "engineering",
+      "name": "Broadcast transmitter power",
+      "this_is_that": "g = power, B_i = reception value to listener i, C = energy cost"
+     }
+    ]
+   },
+   {
+    "rule": "Cheapest way to merge everything into one: always join the two smallest.",
+    "formula": "min sum_i w_i * depth_i over binary merge trees; merge the two smallest w repeatedly",
+    "widely_stated": true,
+    "who_states_it": "Algorithm textbooks (Huffman coding, optimal merge pattern, plank cutting)",
+    "situations": [
+     {
+      "field": "computing",
+      "name": "Merging sorted files",
+      "this_is_that": "w_i = file length, each merge costs the combined length"
+     },
+     {
+      "field": "engineering",
+      "name": "Sawing a plank into ordered pieces",
+      "this_is_that": "w_i = piece length, each cut costs the length being cut; piece positions free"
+     },
+     {
+      "field": "chemistry",
+      "name": "Pooling liquid batches with least pumping",
+      "this_is_that": "w_i = batch volume, each pooling pumps the combined volume"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Consolidating freight lots under handling charges",
+      "this_is_that": "w_i = lot weight, each consolidation is charged on the joint weight"
+     }
+    ]
+   },
+   {
+    "rule": "Levels each costing their own branching: total is least near branching e.",
+    "formula": "T(n) = n * R^(1/n), least at n = ln R, branching per level = e",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Buffer chain driving a large capacitive load",
+      "this_is_that": "R = load over input capacitance, n = buffers, delay per buffer = its size ratio (no self-loading)"
+     },
+     {
+      "field": "computing",
+      "name": "Radix economy of number representation",
+      "this_is_that": "R = count of numbers to represent, n = digits, cost per digit = radix"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Menu breadth versus depth when scanning for items",
+      "this_is_that": "R = items, n = menu levels, scan cost per level = options shown"
+     },
+     {
+      "field": "social science",
+      "name": "Span of control when bosses poll subordinates one by one",
+      "this_is_that": "R = workers, n = ranks, delay per rank = number of direct reports"
+     }
+    ]
+   },
+   {
+    "rule": "Repeatedly removing members with too few partners leaves the largest self-supporting set.",
+    "formula": "core = largest S with |N(i) in S| >= k for every i in S",
+    "widely_stated": true,
+    "who_states_it": "Network science (k-core in percolation, social engagement, mutualistic ecology)",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Members quitting a community as friends leave",
+      "this_is_that": "i = member, k = friends needed to stay"
+     },
+     {
+      "field": "ecology",
+      "name": "Collapse of plant-pollinator webs",
+      "this_is_that": "i = species, k = partners needed to persist (threshold model)"
+     },
+     {
+      "field": "physics",
+      "name": "Bootstrap percolation culling on lattices",
+      "this_is_that": "i = occupied site, k = occupied neighbours needed to survive"
+     },
+     {
+      "field": "computing",
+      "name": "Peeling decoder for erasure codes",
+      "this_is_that": "nodes = parity checks and unknowns, k = 2: stripping leaves the undecodable core"
+     }
+    ]
+   },
+   {
+    "rule": "Each piece's cost is split equally among all who depend on it.",
+    "formula": "share_i = sum over pieces e used by i of c_e / n_e",
+    "widely_stated": true,
+    "who_states_it": "Cooperative cost-sharing papers (airport and ditch problems; fair proportion index as Shapley value)",
+    "situations": [
+     {
+      "field": "ecology",
+      "name": "Evolutionary distinctiveness of a species",
+      "this_is_that": "c_e = branch length, n_e = species descending from it"
+     },
+     {
+      "field": "engineering",
+      "name": "Upkeep of a shared irrigation ditch",
+      "this_is_that": "c_e = ditch segment upkeep, n_e = farms downstream of it"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Airport runway charges by aircraft type",
+      "this_is_that": "c_e = extra length cost, n_e = landings needing that extension"
+     },
+     {
+      "field": "computing",
+      "name": "Proportional set size of process memory",
+      "this_is_that": "c_e = page size, n_e = processes mapping that page"
+     }
+    ]
+   },
+   {
+    "rule": "Fewest neighbour swaps to reorder equals the number of pairs in wrong order.",
+    "formula": "d = #{(i,j): i before j in one order, after in the other}",
+    "widely_stated": true,
+    "who_states_it": "Algorithm and ranking texts (Kendall tau distance equals bubble sort distance)",
+    "situations": [
+     {
+      "field": "computing",
+      "name": "Bubble sort swap count",
+      "this_is_that": "orders = current array and sorted array"
+     },
+     {
+      "field": "social science",
+      "name": "Disagreement between two voters' preference rankings",
+      "this_is_that": "orders = the two rankings, d = Kendall distance"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Gene order distance under neighbouring transpositions",
+      "this_is_that": "orders = gene sequences of two genomes with the same genes once each"
+     },
+     {
+      "field": "engineering",
+      "name": "Unavoidable wire crossings between two connector rows",
+      "this_is_that": "orders = pin order on each side, d = crossings of straight wires"
+     }
+    ]
+   },
+   {
+    "rule": "Cheapest tour of all links repeats only the cheapest pairing of unbalanced junctions.",
+    "formula": "L_min = sum_e c_e + min over pairings M of odd nodes of sum dist(u,v)",
+    "widely_stated": true,
+    "who_states_it": "Operations research texts (Chinese postman problem); DNA origami routing papers",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Snow plough street coverage",
+      "this_is_that": "links = streets, c = length, odd nodes = junctions with odd street count"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Scaffold strand routing in DNA origami",
+      "this_is_that": "links = wireframe edges, repeats = doubled helices"
+     },
+     {
+      "field": "computing",
+      "name": "Test sequence exercising every protocol transition",
+      "this_is_that": "links = transitions (directed form pairs excess in with excess out)"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Least-cost refuse collection round",
+      "this_is_that": "c_e = driving cost of street e, repeats = deadheading"
+     }
+    ]
+   },
+   {
+    "rule": "Best efficiency of a coupled converter depends on one coupling number.",
+    "formula": "eta_max / eta_reversible = (sqrt(1+M) - 1) / (sqrt(1+M) + 1)",
+    "widely_stated": true,
+    "who_states_it": "Linear non-equilibrium thermodynamics (Kedem-Caplan) and thermoelectric literature",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Thermoelectric generator under small temperature difference",
+      "this_is_that": "M = figure of merit ZT, reversible limit = Carnot"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Mitochondrial oxidative phosphorylation",
+      "this_is_that": "M = q^2/(1-q^2), q = degree of coupling of oxidation to ATP synthesis"
+     },
+     {
+      "field": "engineering",
+      "name": "Wireless power transfer between resonant coils",
+      "this_is_that": "M = k^2 Q1 Q2, reversible limit = 1"
+     },
+     {
+      "field": "chemistry",
+      "name": "Electrokinetic conversion of pressure into electricity",
+      "this_is_that": "M = q^2/(1-q^2) from streaming coupling, hydraulic and electric conductances"
+     }
+    ]
+   },
+   {
+    "rule": "Weighting samples by probability ratio gives the other population's average.",
+    "formula": "E_q[f] = E_p[(q/p) f]",
+    "widely_stated": true,
+    "who_states_it": "Monte Carlo and statistical mechanics texts (importance sampling, free energy perturbation)",
+    "situations": [
+     {
+      "field": "computing",
+      "name": "Importance sampling in image rendering",
+      "this_is_that": "p = ray sampling density, q = target light integrand density, f = radiance"
+     },
+     {
+      "field": "chemistry",
+      "name": "Free energy perturbation between two molecules",
+      "this_is_that": "p, q = Boltzmann ensembles, q/p = exp(-dU/T) up to normalisation"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Inverse probability weighting in cohort studies",
+      "this_is_that": "p = observed treated population, q = whole population"
+     },
+     {
+      "field": "social science",
+      "name": "Post-stratified opinion polls",
+      "this_is_that": "p = sample composition, q = census composition"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Risk-neutral pricing of derivatives",
+      "this_is_that": "p = real-world probabilities, q = risk-neutral ones, f = payoff"
+     }
+    ]
+   },
+   {
+    "rule": "Area under the hit-versus-false-alarm curve is the chance of correct ordering.",
+    "formula": "integral H dF = P(X_signal > X_noise) (ties count half)",
+    "widely_stated": true,
+    "who_states_it": "Signal detection theory (Green's area theorem) and machine learning texts",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Diagnostic blood marker",
+      "this_is_that": "X = marker level in diseased and healthy"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Two-interval forced choice hearing accuracy",
+      "this_is_that": "X = internal response; percent correct equals yes-no curve area"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Discriminating power of credit scores",
+      "this_is_that": "X = score of defaulters and non-defaulters"
+     },
+     {
+      "field": "ecology",
+      "name": "Skill of a habitat suitability model",
+      "this_is_that": "X = predicted suitability at occupied and empty sites"
+     }
+    ]
+   },
+   {
+    "rule": "Work against proportionally rising resistance is half final force times distance.",
+    "formula": "W = F x / 2 = k x^2 / 2",
+    "widely_stated": true,
+    "who_states_it": "Physics and circuit textbooks (spring and capacitor energy)",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Stretched spring",
+      "this_is_that": "x = extension, F = tension"
+     },
+     {
+      "field": "engineering",
+      "name": "Charged capacitor",
+      "this_is_that": "x = charge, F = voltage"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Deadweight loss of a tax",
+      "this_is_that": "F = tax wedge, x = lost quantity, linear supply and demand"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Elastic work of breathing",
+      "this_is_that": "x = inhaled volume, F = elastic pressure, constant compliance"
+     }
+    ]
+   },
+   {
+    "rule": "Moving a member between groups raises both averages if its value lies between.",
+    "formula": "mean_B < x < mean_A, move x from A to B: both means rise",
+    "widely_stated": true,
+    "who_states_it": "Epidemiology (Will Rogers phenomenon, stage migration) and astronomy papers",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Cancer stage migration after better scanning",
+      "this_is_that": "groups = stages, x = patient's survival"
+     },
+     {
+      "field": "social science",
+      "name": "Pupils switching between ability classes",
+      "this_is_that": "groups = classes, x = pupil's mark"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Firms reclassified across size bands",
+      "this_is_that": "groups = bands, x = firm productivity"
+     },
+     {
+      "field": "physics",
+      "name": "Galaxies reassigned between shape classes",
+      "this_is_that": "groups = morphological classes, x = galaxy property"
+     }
+    ]
+   },
+   {
+    "rule": "Two copies with private noise: shared variance is covariance, private half squared difference.",
+    "formula": "V_shared = cov(x,y); V_private = E(x-y)^2 / 2 (equal means and noise)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Two-colour reporter measurement of gene noise",
+      "this_is_that": "x, y = two reporters in one cell; shared = extrinsic, private = intrinsic"
+     },
+     {
+      "field": "engineering",
+      "name": "Cross-correlating two amplifiers to reveal source noise",
+      "this_is_that": "x, y = two amplifier outputs; shared = source noise"
+     },
+     {
+      "field": "social science",
+      "name": "Parallel test forms of an attitude scale",
+      "this_is_that": "x, y = form scores; shared = true score variance"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Twin rain gauges at one station",
+      "this_is_that": "x, y = gauge readings; shared = real rainfall variation"
+     }
+    ]
+   },
+   {
+    "rule": "Act exactly when the weighted sum of yes inputs passes a quota.",
+    "formula": "y = 1 if sum_i w_i x_i >= q else 0",
+    "widely_stated": true,
+    "who_states_it": "Threshold logic and voting theory literature (neurons, weighted voting)",
+    "situations": [
+     {
+      "field": "brain and mind",
+      "name": "All-or-none McCulloch-Pitts neuron",
+      "this_is_that": "w = synaptic strengths, q = firing threshold"
+     },
+     {
+      "field": "social science",
+      "name": "Council decisions with weighted member votes",
+      "this_is_that": "w = member votes, q = passing quota"
+     },
+     {
+      "field": "computing",
+      "name": "Weighted quorum for replicated writes",
+      "this_is_that": "w = replica weights, q = write quorum"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Shareholder resolutions",
+      "this_is_that": "w = shareholdings, q = required share"
+     }
+    ]
+   },
+   {
+    "rule": "Among cases with at least one of two independent causes, they look opposed.",
+    "formula": "C = A or B: P(A|B,C) = P(A) < P(A|C)",
+    "widely_stated": true,
+    "who_states_it": "Causal inference texts (Berkson bias, collider, explaining away)",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Disease associations among hospital patients",
+      "this_is_that": "A, B = two illnesses, C = admitted for either"
+     },
+     {
+      "field": "social science",
+      "name": "College entry by grades or athletics",
+      "this_is_that": "A, B = the two merits, C = admitted"
+     },
+     {
+      "field": "computing",
+      "name": "Alarm diagnosis with two possible faults",
+      "this_is_that": "A, B = faults, C = alarm raised"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Explaining away in causal reasoning",
+      "this_is_that": "A, B = candidate causes, C = the observed effect"
+     }
+    ]
+   },
+   {
+    "rule": "Charging each chooser the harm done to others makes selfish choice optimal.",
+    "formula": "toll = x c'(x); selfish condition c(x) + x c'(x) = d(x c(x))/dx",
+    "widely_stated": true,
+    "who_states_it": "Pigou; transport economics and network routing literature",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Road congestion tolls",
+      "this_is_that": "x = vehicles on a road, c = travel cost per vehicle"
+     },
+     {
+      "field": "computing",
+      "name": "Congestion prices in data networks",
+      "this_is_that": "x = traffic on a link, c = delay per packet"
+     },
+     {
+      "field": "ecology",
+      "name": "Landing fees in a shared fishery",
+      "this_is_that": "x = boats, c = cost per unit catch"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Pollution emission tax",
+      "this_is_that": "x = emitters, c = damage each suffers per emitter"
+     }
+    ]
+   },
+   {
+    "rule": "To minimise the worst miss, choose halfway between the two extremes.",
+    "formula": "argmin_c max_i |x_i - c| = (max x + min x)/2",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Siting one rural clinic along a single road",
+      "this_is_that": "x_i = village positions, c = clinic position"
+     },
+     {
+      "field": "engineering",
+      "name": "Centring a machine setting within part scatter",
+      "this_is_that": "x_i = part offsets, c = correction, miss = worst deviation"
+     },
+     {
+      "field": "physics",
+      "name": "Estimating a constant from readings with bounded error",
+      "this_is_that": "x_i = readings, c = minimax estimate"
+     },
+     {
+      "field": "computing",
+      "name": "Storing a pixel block as one value",
+      "this_is_that": "x_i = pixel values, c = stored value with least maximum error"
+     }
+    ]
+   },
+   {
+    "rule": "Ways to share identical units among labelled kinds follow one count.",
+    "formula": "W = C(n + k - 1, n)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Einstein solid microstates",
+      "this_is_that": "n = energy quanta, k = oscillators"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Polyploid genotype count at one locus",
+      "this_is_that": "n = ploidy, k = alleles"
+     },
+     {
+      "field": "chemistry",
+      "name": "Possible compositions of short peptides",
+      "this_is_that": "n = chain length, k = amino acid types, order ignored"
+     },
+     {
+      "field": "social science",
+      "name": "Conceivable parliamentary seat splits",
+      "this_is_that": "n = seats, k = parties"
+     }
+    ]
+   },
+   {
+    "rule": "An even set can be fully paired in odd-number-product many ways.",
+    "formula": "W = (2n-1)!! = 1*3*5*...*(2n-1)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "physics",
+      "name": "Wick contractions of quantum field operators",
+      "this_is_that": "2n = field operators, each contraction is one pairing"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Rejoining of broken chromosome ends",
+      "this_is_that": "2n = free ends after n breaks, pairing includes restoring the original"
+     },
+     {
+      "field": "chemistry",
+      "name": "Disulfide bond isomers of a protein",
+      "this_is_that": "2n = cysteines, all bonded"
+     },
+     {
+      "field": "social science",
+      "name": "Assigning students into double rooms",
+      "this_is_that": "2n = students, rooms unlabelled"
+     }
+    ]
+   },
+   {
+    "rule": "Total separation over all pairs sums, per divider, side count times rest.",
+    "formula": "sum_{pairs} d(i,j) = sum_e k_e (N - k_e)",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "chemistry",
+      "name": "Wiener index of branched alkanes",
+      "this_is_that": "e = carbon bond, k_e = carbons on one side, N = carbons"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Pairwise DNA differences within a population sample",
+      "this_is_that": "e = two-allele site, k_e = sequences carrying one allele, N = sequences"
+     },
+     {
+      "field": "social science",
+      "name": "Disagreements among voters across yes-no questions",
+      "this_is_that": "e = question, k_e = yes voters, N = voters"
+     },
+     {
+      "field": "computing",
+      "name": "Summed Hamming distance among stored bit strings",
+      "this_is_that": "e = bit position, k_e = strings with a one, N = strings"
+     }
+    ]
+   },
+   {
+    "rule": "With rising returns, the best division gives everything to one.",
+    "formula": "f convex, f(0)=0: max sum f(x_i) with sum x_i = X is f(X)",
+    "widely_stated": true,
+    "who_states_it": "Economics of specialisation and evolutionary biology of division of labour",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Workers specialising when practice pays increasingly",
+      "this_is_that": "x_i = effort on task i, f = output"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Germ and body cell division of labour",
+      "this_is_that": "x = a cell's effort in one function, f = convex payoff"
+     },
+     {
+      "field": "ecology",
+      "name": "Separate sexes replacing hermaphrodites",
+      "this_is_that": "x = allocation to one sexual function, f = accelerating gain curve"
+     },
+     {
+      "field": "engineering",
+      "name": "Loading one efficient boiler fully instead of several partly",
+      "this_is_that": "x_i = fuel to boiler i, f = steam output with rising efficiency"
+     }
+    ]
+   },
+   {
+    "rule": "Average excess over a level is the area under the exceedance curve.",
+    "formula": "E max(X - a, 0) = integral_a^inf P(X > x) dx",
+    "widely_stated": true,
+    "who_states_it": "Actuarial and catastrophe-risk texts",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Stop-loss reinsurance premium",
+      "this_is_that": "X = claim total, a = retention"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Expected river height above a levee",
+      "this_is_that": "X = flood peak, a = levee crest"
+     },
+     {
+      "field": "engineering",
+      "name": "Unserved electricity demand beyond generating capacity",
+      "this_is_that": "X = load, a = capacity"
+     },
+     {
+      "field": "computing",
+      "name": "Mean overflow past a buffer size",
+      "this_is_that": "X = burst size, a = buffer"
+     }
+    ]
+   },
+   {
+    "rule": "A transfer from larger to smaller never raises any upward-curving total.",
+    "formula": "x_i > x_j, 0 < d <= x_i - x_j: f(x_i-d)+f(x_j+d) <= f(x_i)+f(x_j), f convex",
+    "widely_stated": true,
+    "who_states_it": "Majorisation theory (Marshall and Olkin); inequality and diversity literature",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Transfer principle for income inequality indices",
+      "this_is_that": "x = incomes, sum f = inequality index"
+     },
+     {
+      "field": "ecology",
+      "name": "Evenness of species abundances",
+      "this_is_that": "x = abundances, f = p ln p"
+     },
+     {
+      "field": "computing",
+      "name": "Moving jobs from busy to idle servers",
+      "this_is_that": "x = server load, f = convex delay cost"
+     },
+     {
+      "field": "physics",
+      "name": "Heat passing between identical bodies",
+      "this_is_that": "x = body energy, f = minus entropy"
+     }
+    ]
+   },
+   {
+    "rule": "At most one in k can hold k times the average or more.",
+    "formula": "x >= 0: share{x >= k mean} <= 1/k",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "social science",
+      "name": "Households earning many times average income",
+      "this_is_that": "x = household income"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Cortical neurons firing hard under an energy budget",
+      "this_is_that": "x = firing rate, mean fixed by energy supply"
+     },
+     {
+      "field": "computing",
+      "name": "Processes using many times typical memory",
+      "this_is_that": "x = memory use"
+     },
+     {
+      "field": "ecology",
+      "name": "Unusually abundant species in a community",
+      "this_is_that": "x = species abundance"
+     }
+    ]
+   },
+   {
+    "rule": "Any pairing that cannot be extended reaches half the largest possible.",
+    "formula": "|M_maximal| >= |M_max| / 2",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "chemistry",
+      "name": "Dimers adsorbing until no adjacent sites remain",
+      "this_is_that": "pair = dimer on two neighbouring sites"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Job matches made by accepting any suitable offer",
+      "this_is_that": "pair = worker and vacancy"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Kidney donor swaps arranged as they appear",
+      "this_is_that": "pair = two mutually compatible patient-donor couples"
+     },
+     {
+      "field": "computing",
+      "name": "Greedy scheduling of switch ports",
+      "this_is_that": "pair = input port and output port in one slot"
+     }
+    ]
+   },
+   {
+    "rule": "Each rank is one plus the weighted mean rank of its sources.",
+    "formula": "h_i = 1 + sum_j w_ij h_j, sum_j w_ij = 1 (0 for no sources)",
+    "widely_stated": true,
+    "who_states_it": "Network papers linking trophic level with production upstreamness",
+    "situations": [
+     {
+      "field": "ecology",
+      "name": "Trophic level in a food web",
+      "this_is_that": "w_ij = diet share of prey j"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Upstreamness of industries in supply chains",
+      "this_is_that": "w_ij = share of industry output going to buyer j (times the share not sold to final use)"
+     },
+     {
+      "field": "computing",
+      "name": "Expected hops before a forwarded request exits",
+      "this_is_that": "w_ij = forwarding probability (weights may sum below one)"
+     },
+     {
+      "field": "social science",
+      "name": "Expected remaining moves in a staff grade ladder",
+      "this_is_that": "w_ij = chance of moving from grade i to j, remainder leaves"
+     }
+    ]
+   },
+   {
+    "rule": "With bad values in minority, the middle value stays within good ones.",
+    "formula": "#bad < n/2: min good <= median <= max good",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "engineering",
+      "name": "Mid-value selection among redundant sensors",
+      "this_is_that": "values = sensor readings, bad = failed sensors"
+     },
+     {
+      "field": "economics and finance",
+      "name": "Benchmark rate taken from dealer quotes",
+      "this_is_that": "values = quotes, bad = manipulated quotes"
+     },
+     {
+      "field": "social science",
+      "name": "Grant panel middle score",
+      "this_is_that": "values = reviewer scores, bad = biased reviewers"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Cloud-free satellite composite by pixel median",
+      "this_is_that": "values = repeated pixel readings, bad = clouded passes"
+     }
+    ]
+   },
+   {
+    "rule": "Limited partners and limited steps cap how many can be reached.",
+    "formula": "N <= 1 + d * sum_{i=0}^{k-1} (d-1)^i",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "chemistry",
+      "name": "Dendrimer unit count by generation",
+      "this_is_that": "d = branching valence, k = generations (bound attained)"
+     },
+     {
+      "field": "computing",
+      "name": "Largest processor interconnect with few ports and hops",
+      "this_is_that": "d = ports per node, k = diameter"
+     },
+     {
+      "field": "biology and medicine",
+      "name": "Most people reachable along infection contact chains",
+      "this_is_that": "d = contacts per person, k = transmission generations"
+     },
+     {
+      "field": "social science",
+      "name": "Six degrees of acquaintance",
+      "this_is_that": "d = acquaintances per person, k = links in chain"
+     }
+    ]
+   },
+   {
+    "rule": "Nested bare majorities let the product of those fractions prevail.",
+    "formula": "f_min = product over levels l of (floor(n_l/2)+1)/n_l",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "economics and finance",
+      "name": "Control through a pyramid of holding companies",
+      "this_is_that": "level = ownership tier, f = capital share needed to control the bottom firm"
+     },
+     {
+      "field": "social science",
+      "name": "Gerrymandered two-tier elections",
+      "this_is_that": "levels = districts then assembly, f = smallest winning vote share"
+     },
+     {
+      "field": "computing",
+      "name": "Hierarchical quorum consensus",
+      "this_is_that": "levels = node, rack, region majorities, f = fewest replicas needed"
+     },
+     {
+      "field": "engineering",
+      "name": "Nested triple-voting redundancy",
+      "this_is_that": "levels = voters on voters, f = fewest faulty units that flip the output (4 of 9)"
+     }
+    ]
+   },
+   {
+    "rule": "Hits on matched empty decoys estimate the false ones among real hits.",
+    "formula": "E[false hits above c] = (n_real_null / n_decoy) E[decoy hits above c]",
+    "widely_stated": false,
+    "who_states_it": "",
+    "situations": [
+     {
+      "field": "biology and medicine",
+      "name": "Peptide identification with reversed protein sequences",
+      "this_is_that": "decoys = reversed sequences, c = match score cut"
+     },
+     {
+      "field": "earth and climate",
+      "name": "Small earthquake detection with time-reversed templates",
+      "this_is_that": "decoys = reversed waveforms, c = correlation cut"
+     },
+     {
+      "field": "physics",
+      "name": "Faint radio sources counted against negative peaks",
+      "this_is_that": "decoys = dips in the map (symmetric noise), c = flux cut"
+     },
+     {
+      "field": "brain and mind",
+      "name": "Spike sorting checked with polarity-flipped spike templates",
+      "this_is_that": "decoys = flipped templates under symmetric noise, c = match cut"
+     }
+    ]
+   }
+  ],
+  "stopped_because": "30 rules reached, 12 marked as not widely stated. After that, more than ten further tries in a row were on the known list, a restatement or special case of it, about change over time or an excluded subject, or not exact in four fields. All from memory: \"not widely stated\" means only that I know of no source, not that none exists. No file other than the known-rules list was read."
+ }
+]
