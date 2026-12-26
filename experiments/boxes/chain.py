@@ -54,7 +54,7 @@ class Shelf:
         return memo[q][0]
 
 class Live:
-    __slots__ = ("k", "q", "pre", "op", "post", "mem", "n", "told")
+    __slots__ = ("k", "q", "pre", "op", "post", "mem", "n", "told", "d")
     def __init__(s, k, q, S): s.k, s.q, s.pre, s.op, s.post, s.mem, s.n, s.told = k, q, S.tab[k[0]], S.steps[k[1]], S.tab[k[2]], {}, {}, 0
     def see(s, x, fx):
         d = s.op.know(s.pre[x], s.post[fx])

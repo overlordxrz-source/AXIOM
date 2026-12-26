@@ -1,0 +1,25 @@
+bees      ok, 3 steps
+printers  ok, 3 steps
+weavers   ok, 3 steps
+cairns    ok, 3 steps
+spice     ok, 3 steps
+choir     ok, 3 steps
+post      ok, 3 steps
+harbour   ok, 3 steps
+ropers    ok, 3 steps
+reapers   ok, 3 steps
+one      whole                    v1 {'right': 93, 'UNKNOWN': 7} | all ten notes {'right': 99, 'UNKNOWN': 1} | v0 (our structures) {'right': 100} | 0.35s
+        by move: {'belt UNKNOWN': 1, 'belt right': 25, 'digits UNKNOWN': 3, 'digits right': 1, 'jump UNKNOWN': 3, 'jump right': 42, 'steady right': 25}
+two      whole                    v1 {'right': 94, 'UNKNOWN': 5, 'WRONG': 1} | all ten notes {'right': 99, 'UNKNOWN': 1} | v0 (our structures) {'right': 100} | 0.32s
+        by move: {'belt UNKNOWN': 1, 'belt right': 36, 'digits UNKNOWN': 3, 'digits right': 2, 'jump UNKNOWN': 1, 'jump right': 31, 'steady WRONG': 1, 'steady right': 25}
+in-out   whole                    v1 {'right': 86, 'UNKNOWN': 14} | all ten notes {'right': 82, 'UNKNOWN': 18} | v0 (our structures) {'UNKNOWN': 100} | 0.60s
+        by move: {'belt right': 18, 'digits UNKNOWN': 13, 'digits right': 23, 'jump right': 28, 'steady UNKNOWN': 1, 'steady right': 17}
+stacked  whole                    v1 {'right': 98, 'WRONG': 2} | all ten notes {'right': 97, 'UNKNOWN': 2, 'WRONG': 1} | v0 (our structures) {'UNKNOWN': 99, 'WRONG': 1} | 0.82s
+        by move: {'belt right': 33, 'digits right': 3, 'jump right': 23, 'steady WRONG': 2, 'steady right': 39}
+in-out   whole    a piece lacking v1 {'UNKNOWN': 100} | all ten notes {} | v0 (our structures) {'UNKNOWN': 100} | 0.26s
+stacked  whole    a piece lacking v1 {'UNKNOWN': 99, 'right': 1} | all ten notes {} | v0 (our structures) {'UNKNOWN': 100} | 0.19s
+two      broken                   v1 {'UNKNOWN': 99, 'WRONG': 1} | all ten notes {'UNKNOWN': 99, 'WRONG': 1} | v0 (our structures) {'UNKNOWN': 100} | 1.93s
+in-out   broken                   v1 {'UNKNOWN': 99, 'WRONG': 1} | all ten notes {'UNKNOWN': 100} | v0 (our structures) {'UNKNOWN': 100} | 3.03s
+stacked  broken                   v1 {'UNKNOWN': 99, 'WRONG': 1} | all ten notes {'UNKNOWN': 100} | v0 (our structures) {'UNKNOWN': 100} | 3.95s
+one      lawless                  v1 {'UNKNOWN': 100} | all ten notes {'UNKNOWN': 100} | v0 (our structures) {'UNKNOWN': 100} | 4.36s
+candidates per shelf, mean 1860 ; all ten notes [10, 600, 7116]
