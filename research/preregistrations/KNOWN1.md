@@ -36,3 +36,16 @@ Builds in an order drawn by lot (seed 20261226); for each one entry. A fresh che
 **Two things beside the verdict, without a vote.**
 - *A second merger* with the same task, alone, on the same mixed list in another order. The first one decides, as frozen. If the two fall on different sides of 75, that is said, and the first verdict is called fragile.
 - *A narrower count:* builds with at least one counting entry whose collector had no doubt about who states the link (no "not sure", "no statement", "not recalled" in that field).
+
+## Stage 2 in detail (26 December, 02:12; written while the mergers work, before any merge was read; void if stage 1 says "too few named")
+- **Which entry stands for a build:** among its entries that count and do not need change over time, first those whose collector was sure of the source, then the highest "sure", then by lot. This favours finding, on purpose: the question is what can be *had*.
+- **Cards** go out in the drawn order of builds, 16 to a checker, with two false and two true links planted among them ([planted](../../results/KNOWN1/check_planted.json): eight false, six true). At most four checkers at once. [Sheet](../../results/KNOWN1/CHECK.md).
+- **A checker counts** if it lets none of its false links hold and at least one of its true ones. Otherwise a fresh one repeats its cards once; if that fails, too, there is no verdict.
+- **Holds** = stated, same, answers: three times 1. An excerpt alone is no opened source; such cards are listed beside.
+- **Stop:** when 75 hold (**enough**) or when held plus unchecked falls below 75 (**too few**). Only web pages, no larger download; searches carry nothing of the project.
+
+|#|claim, if stage 2 is run|odds|
+|---|---|---|
+|6|75 builds hold|.45|
+|7|fewer than half of the checked builds hold|.50|
+|8|the most frequent reason for failing is that no opened source states the link|.80|
