@@ -113,7 +113,7 @@ def show(hits, words, width=420):
 
 
 # ---------- hooks ----------
-def owner_messages(transcript, most=4, size=700):
+def owner_messages(transcript, most=4):
     """the owner's last messages, word for word, from the session's own record on this Mac"""
     try:
         with open(transcript, "rb") as f:
@@ -142,7 +142,7 @@ def owner_messages(transcript, most=4, size=700):
         t = re.sub(r"<system-reminder>.*?</system-reminder>", "", t, flags=re.S).strip()
         if t and not t.startswith(("<task-notification", "<agent-message", "[SYSTEM", "<command", "<local-command")) and t not in [x[1] for x in out]:
             out.append((d.get("timestamp", "")[:16], t))
-    return [(w, t if len(t) <= size else t[:size] + f" … ({len(t):,} characters; look in research/directives)") for w, t in out[-most:]]
+    return out[-most:]
 
 
 def facts():
@@ -159,9 +159,26 @@ def facts():
     return out
 
 
-def brief(transcript=None, why=""):
-    now = re.search(r"^## NOW.*?(?=^## |\Z)", open(os.path.join(ROOT, "HANDOFF.md"), encoding="utf-8").read(), re.S | re.M)
-    msgs = owner_messages(transcript)
+QUESTIONS = ("**HRLR**", "**VC**", "**Learning to discover**", "**Before the Ding**")
+
+
+def shorten(msgs, room=2300):
+    """the newest message gets most of the room; a long one keeps its start and its end, because orders often stand at the end"""
+    out = []
+    for n, (w, t) in enumerate(reversed(msgs)):
+        size = min(1500, room) if n == 0 else max(150, min(400, room // 2))
+        if len(t) > size:
+            t = t[:size // 3] + f" … ({len(t):,} characters; all of it in research/directives) … " + t[-(size - size // 3):]
+        room = max(0, room - len(t))
+        out.append((w, t))
+    return out[::-1]
+
+
+def brief(transcript=None, why="", msgs=None):
+    hand = open(os.path.join(ROOT, "HANDOFF.md"), encoding="utf-8").read()
+    now = re.search(r"^## NOW.*?(?=^## |\Z)", hand, re.S | re.M)
+    tried = re.search(r"^## TRIED.*?(?=^## |\Z)", hand, re.S | re.M)
+    msgs = shorten(owner_messages(transcript) if msgs is None else msgs)
     dirty = [l for l in git("status", "--short").split("\n") if l]
     tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", git("log", "-5", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip()[:900],
             f"Files not committed: {len(dirty)}" + (" (" + ", ".join(x[3:] for x in dirty[:6]) + ")" if dirty else "")]
@@ -170,7 +187,7 @@ def brief(transcript=None, why=""):
             "The live handoff is HANDOFF.md in the main folder. Copies under exports/ are old, whatever another start message says."]
     if msgs:
         head += ["", "The owner's last messages, word for word (times GMT):"] + [f"[{w}] {t}" for w, t in msgs]
-    body = "\n" + (now[0].strip() if now else "HANDOFF.md has no section NOW.")
+    body = "\n" + (tried[0].strip() + "\n\n" if tried else "") + (now[0].strip() if now else "HANDOFF.md has no section NOW.")
     text = "\n".join(head) + "\n" + body + "\n" + "\n".join(tail)
     if len(text) > LIMIT:
         room = LIMIT - len("\n".join(head)) - len("\n".join(tail)) - 60
@@ -301,8 +318,12 @@ def check():
                 bad.append(f"{p}: dead link {u}")
     if "## NOW" not in size("HANDOFF.md"):
         bad.append("HANDOFF.md: section '## NOW' is missing")
-    if len(brief()) > 10000:
+    full = brief(msgs=[("2026-01-01T00:00", "x" * 5000)] * 4)
+    if len(full) > 10000:
         bad.append("brief is over 10,000 characters")
+    if "(cut here; the rest" in full:
+        bad.append("the brief is cut off: shorten TRIED or NOW in HANDOFF.md, or the next session will not see the end of it")
+    bad += [f"brief: the question {q} is missing" for q in QUESTIONS if q not in full]
     print(*["BAD   " + b for b in bad], f"map and handoff: {len(bad)} faults", sep="\n")
     return not bad
 
@@ -335,6 +356,9 @@ def selftest():
     t = brief()
     ok(500 < len(t) <= LIMIT and "## NOW" in t, "brief")
     ok("commits were made after" in t and "PAIRS1" in t, "the brief reads the facts from the files")
+    ok(all(q in t for q in QUESTIONS), "all four questions stand in the brief")
+    m = shorten([("a", "old " * 400), ("b", "START" + "x" * 5000 + "THE ORDER")])
+    ok(m[1][1].startswith("START") and m[1][1].endswith("THE ORDER") and len(m[1][1]) < 1700 and len(m[0][1]) < 600, "a long message keeps its start and its end")
     print(f"selftest passed, {n} checks")
 
 

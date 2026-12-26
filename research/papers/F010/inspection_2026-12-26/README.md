@@ -1,6 +1,8 @@
 # Inspection of the eight-page F010 preprint (26 December 2026)
 Checked: `F010.tex`, sha256 `4e7725cd…`, written by Astra; **left untouched**. The owner handles publication. Nothing here is a human review.
 
+**Frozen on 26 December 2026, 21:46, by the owner's word:** no further work on the paper here. Astra's final review (same evening) approves the mathematics of this version and leaves two wordings and one citation (Novak 1995) to put in; they are **not** in the files below and stand ready to paste in her `F010-final-review.md`.
+
 |file|what it is|
 |---|---|
 |[F010_suggested.tex](F010_suggested.tex), [pdf](F010_suggested.pdf)|**the present suggested version**, ten pages (sha256 `f8baa5b5…`)|

@@ -1,5 +1,6 @@
 # AXIOM: rules for whoever works here
 The project is far larger than any memory (about 660 notes). A summary of an earlier conversation is not the project: before you explain or start something, look it up. State and next steps: `HANDOFF.md`, section NOW. Search: `python3 scripts/recall.py WORDS`.
+**Before you call anything first or new, or start a test, a tool or a new test world:** read `HANDOFF.md`, section TRIED, and write down the nearest thing already tried and what is different now (26 December: I announced "first" attempts at questions with dozens behind them). Add the outcome there when it is over.
 
 ## The questions, in the owner's meaning
 Read [AXIOM-FOUNDER-INTENT.md](AXIOM-FOUNDER-INTENT.md) first (Astra's synthesis, kept unchanged). Only the owner changes what these words mean; a result changes how far we trust them.
