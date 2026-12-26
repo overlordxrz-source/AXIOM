@@ -1,4 +1,4 @@
-# CARRY1: what must agree before a best method can be carried over? (26 December 2026, 20:16; corrected 20:27 after review)
+# CARRY1: what must agree before a best method can be carried over? (26 December 2026, 20:16; corrected 20:26 after review)
 *Exploratory, small, on finite grids. [Written before](../../research/preregistrations/CARRY1.md) · [program](../../experiments/vc/carry.py) · [table](table.txt) · other sizes: [program](../../experiments/vc/carry_more.py), `more_*.txt` (grids too coarse, see below) · **[reviewed by a fresh agent](../../research/reviews/REVIEW_CARRY1.md): arithmetic right, my main conclusion wrong** · [own check on finer grids](finer/).*
 
 ## Withdrawn (the first version said this, and the owner was told the first sentence)
