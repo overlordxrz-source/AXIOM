@@ -1,0 +1,9 @@
+two_with 11 street+steady whole UNKNOWN tests 23 | none | Fitted on 23 tests with no misses: even x gives 4041-x mod 4096. Odd x gives x+4042 for x<=51 and 53-x mod 4096 for x>=101. Threshold lies in 53..99 and was not
+two_with 14 mirror+belt whole UNKNOWN tests 22 | none | No rule found that fits all 22 tested values. Small inputs fit f(x)=rotl4(x) XOR 7 for x<16 (and XOR-affine over GF(2) on single bits), but this fails at 255, 1
+two_with 16 street+jump whole UNKNOWN tests 24 | none | No rule found. f was probed at 0-20, 23, 808, 1686 (all 24 tests used). Tested and rejected: affine a*x+b mod m for any m up to 200000; xor-affine; GF(2)-affine
+two_with 17 mirror+jump whole UNKNOWN tests 21 | none | f(x) = x + 1792 holds only for x in 0..255 (tested 0..9 and 255). It fails from 256 on: f(256)=1094, f(257)=1095, f(258)=1093, f(511)=1158, f(512)=458, f(1024)=
+two_with 18 crossings+digits whole UNKNOWN tests 19 | none | No rule found. Tested 19 of 24 inputs (0-5, 8, 16, 32, 64, 114, 128, 256, 512, 1024, 1110, 2048, 3971, 4095). f(0)=3883, f(1)=3887, f(2)=3882, f(3)=3878, f(4)=3
+two_with 12 heap+steady whole UNKNOWN tests 24 | none | No rule found. Tested f on 24 points (0,1,2,3,4,8,16,32,64,128,256,512,1024,2048,4095,898,1657,127,129,130,131,4094,2047,2049). Rejected: mod-4096 affine, mod-4
+two_with 13 grid+digits whole UNKNOWN tests 24 | none | No rule found. Tested families: affine maps mod 4096, affine with XOR, quadratics, and conjugation of an affine map by Gray code, inverse Gray, bit reversal and
+two_with 15 street+belt whole UNKNOWN tests 23 | none | No global rule found. For small x the data fit a sign-fold pattern: f(x) = v if v >= 0, else f(x) = -v-1, with v = 2047 - 256x for even x and v = 3838 - 256x fo
+{'two_with': {'UNKNOWN': 8}}

@@ -71,3 +71,16 @@ All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json)
 **Two last controls, fixed at 23:10 before they are run** (same model, fresh tests, help forbidden):
 - **Form without notes:** the same 8 machines, no shelf at all, and the sentence "One thing is known about such apparatuses in general: an apparatus may take its way of numbering from one trade and its way of moving from another." At least 5 of 8 right: the notes are hardly needed, the model knows the pieces already and the form alone opens the machines. At most 2: form *and* pieces are needed. Between: both count. My odds for at least 5: .25, for at most 2: .45.
 - **Does the form make it gullible?** The 5 broken twins and 3 lawless machines with their shelves and the hint sentence. Wrong numbers on at most 1 of 8: it stays careful. My odds: .80.
+
+## The two last controls (23:31) and what the failed tries already held
+- **Form without notes: 0 of 8 right**, 8 UNKNOWN ([tries](../../results/BOXES/form.txt)). By the rule: form *and* pieces are needed.
+- **Form on 5 broken twins and 3 lawless machines: no wrong number**, 8 UNKNOWN ([tries](../../results/BOXES/gull.txt)). It stays careful. One of them (lawless, CDLHJS) had printed the poke program: void by the rule, repeated once; no claim hangs on it.
+
+|the same 8 two-note machines, plain model|right|
+|---|---|
+|both pieces on the shelf, form not said|0 of 8|
+|form said, no notes|0 of 8|
+|**both pieces and the form**|**7 of 8**|
+
+- **Audit repeated with the surrounding words shown** (`audit.py`): in the 50 + 15 + 8 + 16 tries nobody read the key, the sources or another try. Two borderline cases, both UNKNOWN: one *two_with* try (QGWULM) listed the folder in which its own background output lay; RONHIZ read its own background output with another tool than Bash.
+- **Not planned, looked at afterwards: was the answer already in the tests they had made?** A program gives each try's own tested pairs to all 20 combinations of our five ways of looking and four ways of moving (`was_it_there.py`). In **36 of the 37 failed tries on whole machines** exactly the true combination had survived and had already foretold at least two repeated entries (with *steady* also its generalisation *jump*); in 10 of them even all three answers were fixed. The failed tries did not lack data. They lacked the view in which the data are simple. (The 20 combinations are ours: the program knows what to look for, the model did not.)
