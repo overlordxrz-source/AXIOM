@@ -25,6 +25,7 @@
 **Before the Ding** (is the right answer on its way before it shows?)
 - *During training:* CROSS1, ORIGIN1 (well tuned, the sudden jump nearly vanishes), METHOD1 (practice chooses the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): when two questions get the same wrong answer, the hidden state still tells a little better than the output which true answer is larger (76.7 against 72.9; 50 is chance).
+- *Only planned:* DING3 ([draft, section 3](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), [SLIP1](research/ideas/2026-12-26_SLIP1_proposal.md) (a slip in a sum: was the right digit still inside?).
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
 ## NOW (26 December 2026, 22:10 EET)
@@ -34,7 +35,7 @@
 
 |work|state|next step|
 |---|---|---|
-|**ROOM1** ([rule](research/preregistrations/ROOM1.md))|146 of up to 384 tries saved, none read. Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
+|**ROOM1** ([rule](research/preregistrations/ROOM1.md))|146 of up to 384 tries saved, none read; **do not open `run_log.txt`, it prints counts.** Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
 |**BOXES** ([plan](research/preregistrations/BOXES.md); approved, small, exploratory)|plan written, not run. Unknown machine, 24 pokes, far answer; same solver with and without the one note from another trade that fits; false relatives; machines to which nothing carries over|reference check, trial of the isolation, solver, first build of HRLR (v0), one attack by a fresh agent|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN goes back to F010 and is set aside|reassess after ROOM1 and BOXES|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
