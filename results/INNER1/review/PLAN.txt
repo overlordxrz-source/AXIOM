@@ -1,0 +1,8 @@
+Written before any alternative measure was computed (reviewer, INNER1).
+Alternative label-free measures, each applied after subtracting the mean over the 206 texts of the kind, then cosine:
+ A plain (registered)   B each component divided by its spread (sd over 206)   C ranks of each component over the 206 texts, centred
+ D1 D3 D10 D30: leave out the 1/3/10/30 components with the largest variance   E state times the model's final-norm weight, then centred
+ F each token-averaged state scaled to length 1 before centring
+For each: verdict 1 (against words bare) and 2 (against mixed), (i) at step 42, (ii) with the step chosen again by the same rule on the 48 sides.
+Expectation: B/C raise bare from 45 to 50-60; P(any turns verdict 1 to p<=.05) = .12; verdict 2 turns in at least one: .75.
+Sat Dec 26 12:17:03 EET 2026
