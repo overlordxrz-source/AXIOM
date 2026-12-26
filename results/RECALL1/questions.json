@@ -1,0 +1,2182 @@
+[
+ {
+  "card": "001",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Electron stuck in a disordered thin wire",
+  "target": "Water waves stopped by an irregular sea bed",
+  "text": "Electron stuck in a disordered thin wire. Quantities: random impurities; electron energy; resistance growth.",
+  "batch": 2,
+  "no": 12
+ },
+ {
+  "card": "001",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Electron stuck in a disordered thin wire",
+  "target": "Water waves stopped by an irregular sea bed",
+  "text": "Electron stuck in a disordered thin wire. Quantities: random impurities; electron energy; resistance growth. Rule: Repeated random scattering along a line traps waves exponentially.",
+  "batch": 15,
+  "no": 9
+ },
+ {
+  "card": "002",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Oxygen passing into blood in fish gills",
+  "target": "Heat passing between two opposite streams in an exchanger",
+  "text": "Oxygen passing into blood in fish gills. Quantities: oxygen pressure; water and blood; gill diffusing capacity.",
+  "batch": 8,
+  "no": 6
+ },
+ {
+  "card": "002",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Oxygen passing into blood in fish gills",
+  "target": "Heat passing between two opposite streams in an exchanger",
+  "text": "Oxygen passing into blood in fish gills. Quantities: oxygen pressure; water and blood; gill diffusing capacity. Rule: Exchange between two counter-running lines in proportion to local difference.",
+  "batch": 15,
+  "no": 8
+ },
+ {
+  "card": "003",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Goods held in a warehouse",
+  "target": "Salt or an element dissolved in the ocean",
+  "text": "Goods held in a warehouse. Quantities: stock; deliveries per time; mean storage time.",
+  "batch": 8,
+  "no": 2
+ },
+ {
+  "card": "003",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Goods held in a warehouse",
+  "target": "Salt or an element dissolved in the ocean",
+  "text": "Goods held in a warehouse. Quantities: stock; deliveries per time; mean storage time. Rule: Mean number present equals entry rate times mean stay.",
+  "batch": 10,
+  "no": 3
+ },
+ {
+  "card": "004",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Thin coating that removes glare from a lens",
+  "target": "Quarter-wave section matching two electrical lines",
+  "text": "Thin coating that removes glare from a lens. Quantities: refractive index; coating thickness; glare.",
+  "batch": 4,
+  "no": 4
+ },
+ {
+  "card": "004",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Thin coating that removes glare from a lens",
+  "target": "Quarter-wave section matching two electrical lines",
+  "text": "Thin coating that removes glare from a lens. Quantities: refractive index; coating thickness; glare. Rule: Reflected share is impedance difference over impedance sum.",
+  "batch": 10,
+  "no": 6
+ },
+ {
+  "card": "005",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Eastward-only waves along the equator",
+  "target": "One-way currents along the edge of a topological insulator",
+  "text": "Eastward-only waves along the equator. Quantities: Coriolis effect; equator; sign change of rotation.",
+  "batch": 6,
+  "no": 4
+ },
+ {
+  "card": "005",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Eastward-only waves along the equator",
+  "target": "One-way currents along the edge of a topological insulator",
+  "text": "Eastward-only waves along the equator. Quantities: Coriolis effect; equator; sign change of rotation. Rule: Difference of bulk integers equals number of one-way boundary waves.",
+  "batch": 12,
+  "no": 14
+ },
+ {
+  "card": "006",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Boiler or pipe wall under pressure",
+  "target": "Bulging artery wall",
+  "text": "Boiler or pipe wall under pressure. Quantities: steam pressure; boiler radius; plate thickness.",
+  "batch": 4,
+  "no": 12
+ },
+ {
+  "card": "006",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Boiler or pipe wall under pressure",
+  "target": "Bulging artery wall",
+  "text": "Boiler or pipe wall under pressure. Quantities: steam pressure; boiler radius; plate thickness. Rule: Hoop stress equals inner push times radius over thickness.",
+  "batch": 9,
+  "no": 13
+ },
+ {
+  "card": "007",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Time for a task falling with practice (power law of practice)",
+  "target": "Cost of aircraft falling with number built (Wright)",
+  "text": "Time for a task falling with practice (power law of practice). Quantities: repetitions; time per task; exponent of practice; new task.",
+  "batch": 3,
+  "no": 8
+ },
+ {
+  "card": "007",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Time for a task falling with practice (power law of practice)",
+  "target": "Cost of aircraft falling with number built (Wright)",
+  "text": "Time for a task falling with practice (power law of practice). Quantities: repetitions; time per task; exponent of practice; new task. Rule: Each doubling of experience cuts effort by the same fraction.",
+  "batch": 12,
+  "no": 10
+ },
+ {
+  "card": "009",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Production needing inputs in fixed proportions",
+  "target": "Crop limited by the scarcest nutrient",
+  "text": "Production needing inputs in fixed proportions. Quantities: input available; input coefficient; bottleneck input.",
+  "batch": 7,
+  "no": 5
+ },
+ {
+  "card": "009",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Production needing inputs in fixed proportions",
+  "target": "Crop limited by the scarcest nutrient",
+  "text": "Production needing inputs in fixed proportions. Quantities: input available; input coefficient; bottleneck input. Rule: Output is the smallest of the ratios supply over need.",
+  "batch": 13,
+  "no": 11
+ },
+ {
+  "card": "010",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Double helix or protein helix melting",
+  "target": "Magnetic chain with neighbour coupling",
+  "text": "Double helix or protein helix melting. Quantities: helical or open unit; cooperativity; melting bias.",
+  "batch": 8,
+  "no": 7
+ },
+ {
+  "card": "010",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Double helix or protein helix melting",
+  "target": "Magnetic chain with neighbour coupling",
+  "text": "Double helix or protein helix melting. Quantities: helical or open unit; cooperativity; melting bias. Rule: Two-state units in a row, favouring equal neighbours.",
+  "batch": 16,
+  "no": 5
+ },
+ {
+  "card": "013",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Profit as a function of price instead of output",
+  "target": "Gibbs energy as a function of pressure instead of volume",
+  "text": "Profit as a function of price instead of output. Quantities: price; output; cost function; profit function.",
+  "batch": 4,
+  "no": 14
+ },
+ {
+  "card": "013",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Profit as a function of price instead of output",
+  "target": "Gibbs energy as a function of pressure instead of volume",
+  "text": "Profit as a function of price instead of output. Quantities: price; output; cost function; profit function. Rule: One curve is described by its tangents: slope becomes the new variable.",
+  "batch": 14,
+  "no": 9
+ },
+ {
+  "card": "016",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Magnet treated with neighbour-exact mean fields",
+  "target": "Decoding a sparse check code by passing messages",
+  "text": "Magnet treated with neighbour-exact mean fields. Quantities: local field from one neighbour; spin; multi-spin coupling.",
+  "batch": 5,
+  "no": 7
+ },
+ {
+  "card": "016",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Magnet treated with neighbour-exact mean fields",
+  "target": "Decoding a sparse check code by passing messages",
+  "text": "Magnet treated with neighbour-exact mean fields. Quantities: local field from one neighbour; spin; multi-spin coupling. Rule: Local beliefs exchanged along links until they agree.",
+  "batch": 11,
+  "no": 10
+ },
+ {
+  "card": "017",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Rubber block under load",
+  "target": "Slow creep of hot rock in the Earth's mantle",
+  "text": "Rubber block under load. Quantities: displacement; shear stiffness; strain; pressure.",
+  "batch": 2,
+  "no": 9
+ },
+ {
+  "card": "017",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Rubber block under load",
+  "target": "Slow creep of hot rock in the Earth's mantle",
+  "text": "Rubber block under load. Quantities: displacement; shear stiffness; strain; pressure. Rule: k∇²u = ∇p − load, ∇·u = 0.",
+  "batch": 13,
+  "no": 7
+ },
+ {
+  "card": "018",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Water vapour leaving a leaf in wind",
+  "target": "Heat leaving a hot plate in air stream",
+  "text": "Water vapour leaving a leaf in wind. Quantities: vapour difference; vapour diffusivity; Sherwood number.",
+  "batch": 2,
+  "no": 4
+ },
+ {
+  "card": "018",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Water vapour leaving a leaf in wind",
+  "target": "Heat leaving a hot plate in air stream",
+  "text": "Water vapour leaving a leaf in wind. Quantities: vapour difference; vapour diffusivity; Sherwood number. Rule: Passive quantity carried by the same flow follows the same law.",
+  "batch": 12,
+  "no": 6
+ },
+ {
+  "card": "020",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Placing programs of given size on servers",
+  "target": "Cutting ordered lengths from standard steel bars",
+  "text": "Placing programs of given size on servers. Quantities: server; program demand; idle capacity.",
+  "batch": 7,
+  "no": 9
+ },
+ {
+  "card": "020",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Placing programs of given size on servers",
+  "target": "Cutting ordered lengths from standard steel bars",
+  "text": "Placing programs of given size on servers. Quantities: server; program demand; idle capacity. Rule: Items of given sizes into the fewest containers of equal size.",
+  "batch": 9,
+  "no": 10
+ },
+ {
+  "card": "021",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Mixture of bacterial strains with different growth rates",
+  "target": "Heat bath sample of energy states as temperature falls",
+  "text": "Mixture of bacterial strains with different growth rates. Quantities: growth rate; time; share of a strain; variance of growth rates.",
+  "batch": 2,
+  "no": 8
+ },
+ {
+  "card": "021",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Mixture of bacterial strains with different growth rates",
+  "target": "Heat bath sample of energy states as temperature falls",
+  "text": "Mixture of bacterial strains with different growth rates. Quantities: growth rate; time; share of a strain; variance of growth rates. Rule: weights exp(rate × t): the mean rate changes by exactly the variance of rates.",
+  "batch": 15,
+  "no": 13
+ },
+ {
+  "card": "022",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Magnetic moments aligned by a field",
+  "target": "DNA-like flexible chain pulled at its ends",
+  "text": "Magnetic moments aligned by a field. Quantities: magnetic field; magnetic moment; relative magnetisation.",
+  "batch": 8,
+  "no": 1
+ },
+ {
+  "card": "022",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Magnetic moments aligned by a field",
+  "target": "DNA-like flexible chain pulled at its ends",
+  "text": "Magnetic moments aligned by a field. Quantities: magnetic field; magnetic moment; relative magnetisation. Rule: Independent rods align with an outer pull against thermal agitation.",
+  "batch": 11,
+  "no": 12
+ },
+ {
+  "card": "026",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Telephone line with noise",
+  "target": "Light-sensing cell of a fly",
+  "text": "Telephone line with noise. Quantities: signal power; line noise; band of the line; bits per second.",
+  "batch": 7,
+  "no": 3
+ },
+ {
+  "card": "026",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Telephone line with noise",
+  "target": "Light-sensing cell of a fly",
+  "text": "Telephone line with noise. Quantities: signal power; line noise; band of the line; bits per second. Rule: rate = ∫ log₂(1 + signal/noise) over frequency.",
+  "batch": 10,
+  "no": 14
+ },
+ {
+  "card": "028",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Steam power station",
+  "target": "Hurricane driven by warm sea and cold upper air",
+  "text": "Steam power station. Quantities: boiler; condenser; work output.",
+  "batch": 2,
+  "no": 3
+ },
+ {
+  "card": "028",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Steam power station",
+  "target": "Hurricane driven by warm sea and cold upper air",
+  "text": "Steam power station. Quantities: boiler; condenser; work output. Rule: Greatest usable share is one minus lower over upper absolute temperature.",
+  "batch": 15,
+  "no": 2
+ },
+ {
+  "card": "030",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Magnetic field around current-carrying wires",
+  "target": "Air flow induced by the trailing vortices of a wing",
+  "text": "Magnetic field around current-carrying wires. Quantities: wire; current; magnetic field; field of a horseshoe-shaped wire.",
+  "batch": 6,
+  "no": 2
+ },
+ {
+  "card": "030",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Magnetic field around current-carrying wires",
+  "target": "Air flow induced by the trailing vortices of a wing",
+  "text": "Magnetic field around current-carrying wires. Quantities: wire; current; magnetic field; field of a horseshoe-shaped wire. Rule: Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "batch": 15,
+  "no": 4
+ },
+ {
+  "card": "031",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Consumer choosing with limited attention",
+  "target": "Compressing a signal with limited capacity and least distortion",
+  "text": "Consumer choosing with limited attention. Quantities: state of the world; action; loss from a wrong choice; attention.",
+  "batch": 1,
+  "no": 8
+ },
+ {
+  "card": "031",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Consumer choosing with limited attention",
+  "target": "Compressing a signal with limited capacity and least distortion",
+  "text": "Consumer choosing with limited attention. Quantities: state of the world; action; loss from a wrong choice; attention. Rule: minimise mean loss plus price × mutual information.",
+  "batch": 14,
+  "no": 1
+ },
+ {
+  "card": "033",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Greatest height of a free-standing mast",
+  "target": "Greatest height of a tree of given thickness",
+  "text": "Greatest height of a free-standing mast. Quantities: steel stiffness; mast diameter; top load.",
+  "batch": 6,
+  "no": 13
+ },
+ {
+  "card": "033",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Greatest height of a free-standing mast",
+  "target": "Greatest height of a tree of given thickness",
+  "text": "Greatest height of a free-standing mast. Quantities: steel stiffness; mast diameter; top load. Rule: Upright body bends under its own load beyond a critical length.",
+  "batch": 10,
+  "no": 7
+ },
+ {
+  "card": "035",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Order of tests to find the cause of a complaint",
+  "target": "Order of checks to find the faulty part of a machine",
+  "text": "Order of tests to find the cause of a complaint. Quantities: possible cause; chance of the cause; price of the test.",
+  "batch": 3,
+  "no": 13
+ },
+ {
+  "card": "035",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Order of tests to find the cause of a complaint",
+  "target": "Order of checks to find the faulty part of a machine",
+  "text": "Order of tests to find the cause of a complaint. Quantities: possible cause; chance of the cause; price of the test. Rule: Check possibilities in falling order of probability divided by cost.",
+  "batch": 16,
+  "no": 10
+ },
+ {
+  "card": "036",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Software errors not yet found by random testing",
+  "target": "Butterfly species not yet caught",
+  "text": "Software errors not yet found by random testing. Quantities: test input; program path; paths seen once; testing time.",
+  "batch": 1,
+  "no": 10
+ },
+ {
+  "card": "036",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Software errors not yet found by random testing",
+  "target": "Butterfly species not yet caught",
+  "text": "Software errors not yet found by random testing. Quantities: test input; program path; paths seen once; testing time. Rule: Chance that the next draw is new equals share of kinds seen exactly once.",
+  "batch": 13,
+  "no": 9
+ },
+ {
+  "card": "037",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Chance that two random animals are the same species",
+  "target": "Market concentration index",
+  "text": "Chance that two random animals are the same species. Quantities: species; share of individuals; effective number of species.",
+  "batch": 4,
+  "no": 2
+ },
+ {
+  "card": "037",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Chance that two random animals are the same species",
+  "target": "Market concentration index",
+  "text": "Chance that two random animals are the same species. Quantities: species; share of individuals; effective number of species. Rule: Sum of squared shares; its inverse is an effective number.",
+  "batch": 11,
+  "no": 13
+ },
+ {
+  "card": "038",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Trade between regions with transport costs",
+  "target": "Current in a network with diodes and voltage sources",
+  "text": "Trade between regions with transport costs. Quantities: price; shipment; transport cost.",
+  "batch": 3,
+  "no": 6
+ },
+ {
+  "card": "038",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Trade between regions with transport costs",
+  "target": "Current in a network with diodes and voltage sources",
+  "text": "Trade between regions with transport costs. Quantities: price; shipment; transport cost. Rule: Flow runs only where the potential difference covers a fixed cost.",
+  "batch": 10,
+  "no": 13
+ },
+ {
+  "card": "039",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Fresh water pressed from sea water through a membrane",
+  "target": "Fluid leaving blood capillaries",
+  "text": "Fresh water pressed from sea water through a membrane. Quantities: pump pressure; osmotic pressure of salt; desalination membrane.",
+  "batch": 8,
+  "no": 5
+ },
+ {
+  "card": "039",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Fresh water pressed from sea water through a membrane",
+  "target": "Fluid leaving blood capillaries",
+  "text": "Fresh water pressed from sea water through a membrane. Quantities: pump pressure; osmotic pressure of salt; desalination membrane. Rule: Flow proportional to pressure difference minus effective osmotic difference.",
+  "batch": 9,
+  "no": 5
+ },
+ {
+  "card": "042",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Number of hidden faults in a program from two inspectors",
+  "target": "Number of fish in a lake from two catches",
+  "text": "Number of hidden faults in a program from two inspectors. Quantities: faults found by the first; faults found by the second; faults found by both.",
+  "batch": 5,
+  "no": 5
+ },
+ {
+  "card": "042",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Number of hidden faults in a program from two inspectors",
+  "target": "Number of fish in a lake from two catches",
+  "text": "Number of hidden faults in a program from two inspectors. Quantities: faults found by the first; faults found by the second; faults found by both. Rule: Overlap of two independent samples reveals the unseen total.",
+  "batch": 12,
+  "no": 13
+ },
+ {
+  "card": "045",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "target": "Two liquids that do not mix, such as oil and water",
+  "text": "Mixed embryonic cells sorting into layers (Steinberg). Quantities: tissue; cell adhesion; tissue surface tension; inner tissue.",
+  "batch": 3,
+  "no": 3
+ },
+ {
+  "card": "045",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "target": "Two liquids that do not mix, such as oil and water",
+  "text": "Mixed embryonic cells sorting into layers (Steinberg). Quantities: tissue; cell adhesion; tissue surface tension; inner tissue. Rule: Arrangement settles that minimises border areas weighted by border tension.",
+  "batch": 16,
+  "no": 3
+ },
+ {
+  "card": "046",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Retina sending contrast against the surroundings",
+  "target": "Picture compression by prediction from neighbouring points",
+  "text": "Retina sending contrast against the surroundings. Quantities: surround signal; cell output; noisy dim light.",
+  "batch": 8,
+  "no": 4
+ },
+ {
+  "card": "046",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Retina sending contrast against the surroundings",
+  "target": "Picture compression by prediction from neighbouring points",
+  "text": "Retina sending contrast against the surroundings. Quantities: surround signal; cell output; noisy dim light. Rule: Send only input minus weighted average of neighbours.",
+  "batch": 16,
+  "no": 4
+ },
+ {
+  "card": "047",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Assembly line",
+  "target": "Processor working on several instructions in stages",
+  "text": "Assembly line. Quantities: car body; work station; missing part.",
+  "batch": 2,
+  "no": 11
+ },
+ {
+  "card": "047",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Assembly line",
+  "target": "Processor working on several instructions in stages",
+  "text": "Assembly line. Quantities: car body; work station; missing part. Rule: Output rate set by the slowest stage, passage time by the sum.",
+  "batch": 10,
+  "no": 9
+ },
+ {
+  "card": "050",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Charged particle drifting in crossed fields",
+  "target": "Wind blowing along lines of equal pressure",
+  "text": "Charged particle drifting in crossed fields. Quantities: magnetic force; electric force; gyration circle.",
+  "batch": 7,
+  "no": 2
+ },
+ {
+  "card": "050",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Charged particle drifting in crossed fields",
+  "target": "Wind blowing along lines of equal pressure",
+  "text": "Charged particle drifting in crossed fields. Quantities: magnetic force; electric force; gyration circle. Rule: Turning force perpendicular to velocity balances a steady push.",
+  "batch": 13,
+  "no": 4
+ },
+ {
+  "card": "051",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Loading the most valuable cargo within a weight limit",
+  "target": "Choosing projects within a fixed budget",
+  "text": "Loading the most valuable cargo within a weight limit. Quantities: cargo item; weight; value.",
+  "batch": 6,
+  "no": 6
+ },
+ {
+  "card": "051",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Loading the most valuable cargo within a weight limit",
+  "target": "Choosing projects within a fixed budget",
+  "text": "Loading the most valuable cargo within a weight limit. Quantities: cargo item; weight; value. Rule: Choose whole items of greatest total value within one limit.",
+  "batch": 15,
+  "no": 1
+ },
+ {
+  "card": "052",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Searching a map for hidden ore",
+  "target": "Diagnosing a disease from symptoms",
+  "text": "Searching a map for hidden ore. Quantities: map cell; ore present; geological sign; share of cells with ore.",
+  "batch": 6,
+  "no": 11
+ },
+ {
+  "card": "052",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Searching a map for hidden ore",
+  "target": "Diagnosing a disease from symptoms",
+  "text": "Searching a map for hidden ore. Quantities: map cell; ore present; geological sign; share of cells with ore. Rule: log-odds after = log-odds before + sum of the weights of independent signs.",
+  "batch": 16,
+  "no": 9
+ },
+ {
+  "card": "053",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Laser starting to shine",
+  "target": "Microphone howling in front of its loudspeaker",
+  "text": "Laser starting to shine. Quantities: light round trip; pumped medium; mirror loss; laser line.",
+  "batch": 2,
+  "no": 1
+ },
+ {
+  "card": "053",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Laser starting to shine",
+  "target": "Microphone howling in front of its loudspeaker",
+  "text": "Laser starting to shine. Quantities: light round trip; pumped medium; mirror loss; laser line. Rule: self-oscillation starts when round-trip gain is one and phases agree.",
+  "batch": 16,
+  "no": 6
+ },
+ {
+  "card": "054",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Placement of parts on a chip to save wire",
+  "target": "Placement of brain areas to save nerve wiring",
+  "text": "Placement of parts on a chip to save wire. Quantities: circuit block; wire; fixed pads.",
+  "batch": 2,
+  "no": 5
+ },
+ {
+  "card": "054",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Placement of parts on a chip to save wire",
+  "target": "Placement of brain areas to save nerve wiring",
+  "text": "Placement of parts on a chip to save wire. Quantities: circuit block; wire; fixed pads. Rule: Positions minimise total weighted connection length between parts.",
+  "batch": 16,
+  "no": 12
+ },
+ {
+  "card": "056",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Static star-forming gas ball at uniform temperature",
+  "target": "Reacting solid heating itself up",
+  "text": "Static star-forming gas ball at uniform temperature. Quantities: minus potential; gas density; gravity strength.",
+  "batch": 1,
+  "no": 14
+ },
+ {
+  "card": "056",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Static star-forming gas ball at uniform temperature",
+  "target": "Reacting solid heating itself up",
+  "text": "Static star-forming gas ball at uniform temperature. Quantities: minus potential; gas density; gravity strength. Rule: Laplacian of a field equals minus a constant times its exponential.",
+  "batch": 13,
+  "no": 14
+ },
+ {
+  "card": "060",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Liquid layer coming off a wall",
+  "target": "Double-stranded DNA opening with heat",
+  "text": "Liquid layer coming off a wall. Quantities: contact with the wall; excursion away from the wall; unbinding.",
+  "batch": 5,
+  "no": 4
+ },
+ {
+  "card": "060",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Liquid layer coming off a wall",
+  "target": "Double-stranded DNA opening with heat",
+  "text": "Liquid layer coming off a wall. Quantities: contact with the wall; excursion away from the wall; unbinding. Rule: Bound stretches alternate with loops of power-law weight.",
+  "batch": 10,
+  "no": 12
+ },
+ {
+  "card": "061",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Electronic amplifier with feedback",
+  "target": "Warming strengthened by water vapour and melting ice",
+  "text": "Electronic amplifier with feedback. Quantities: open-loop output; loop gain; closed-loop output.",
+  "batch": 4,
+  "no": 7
+ },
+ {
+  "card": "061",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Electronic amplifier with feedback",
+  "target": "Warming strengthened by water vapour and melting ice",
+  "text": "Electronic amplifier with feedback. Quantities: open-loop output; loop gain; closed-loop output. Rule: Output returns a share f to the input: total is 1/(1-f).",
+  "batch": 14,
+  "no": 12
+ },
+ {
+  "card": "062",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Share of seeds that germinate this year in an uncertain climate",
+  "target": "Share of wealth put into a risky investment each round",
+  "text": "Share of seeds that germinate this year in an uncertain climate. Quantities: germinating share; dormant seeds; good or bad year.",
+  "batch": 8,
+  "no": 11
+ },
+ {
+  "card": "062",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Share of seeds that germinate this year in an uncertain climate",
+  "target": "Share of wealth put into a risky investment each round",
+  "text": "Share of seeds that germinate this year in an uncertain climate. Quantities: germinating share; dormant seeds; good or bad year. Rule: Repeated multiplication: maximise expected logarithm of growth, not expected growth.",
+  "batch": 14,
+  "no": 10
+ },
+ {
+  "card": "063",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Programs each waiting for a resource another holds",
+  "target": "Cars blocking each other around a city block",
+  "text": "Programs each waiting for a resource another holds. Quantities: program; locked resource; circular wait.",
+  "batch": 5,
+  "no": 14
+ },
+ {
+  "card": "063",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Programs each waiting for a resource another holds",
+  "target": "Cars blocking each other around a city block",
+  "text": "Programs each waiting for a resource another holds. Quantities: program; locked resource; circular wait. Rule: Closed ring of units, each holding what the next one needs.",
+  "batch": 14,
+  "no": 13
+ },
+ {
+  "card": "064",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Light passing through a coloured solution",
+  "target": "Sunlight passing down through a plant canopy",
+  "text": "Light passing through a coloured solution. Quantities: dye concentration times path; absorption coefficient; transmitted light; thin slice of liquid.",
+  "batch": 2,
+  "no": 14
+ },
+ {
+  "card": "064",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Light passing through a coloured solution",
+  "target": "Sunlight passing down through a plant canopy",
+  "text": "Light passing through a coloured solution. Quantities: dye concentration times path; absorption coefficient; transmitted light; thin slice of liquid. Rule: part surviving = exp(−accumulated loss rate).",
+  "batch": 12,
+  "no": 12
+ },
+ {
+  "card": "065",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Domain wall in a magnet or ordered alloy",
+  "target": "Hybrid zone between two races with weak hybrids",
+  "text": "Domain wall in a magnet or ordered alloy. Quantities: magnetisation; energy barrier; stiffness; pinned wall.",
+  "batch": 6,
+  "no": 10
+ },
+ {
+  "card": "065",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Domain wall in a magnet or ordered alloy",
+  "target": "Hybrid zone between two races with weak hybrids",
+  "text": "Domain wall in a magnet or ordered alloy. Quantities: magnetisation; energy barrier; stiffness; pinned wall. Rule: Spreading plus two stable states gives a border of fixed width.",
+  "batch": 11,
+  "no": 1
+ },
+ {
+  "card": "066",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Ground creeping beside a locked earthquake fault",
+  "target": "Dislocation in a metal crystal",
+  "text": "Ground creeping beside a locked earthquake fault. Quantities: fault slip; lower edge of the locked part; ground displacement.",
+  "batch": 2,
+  "no": 10
+ },
+ {
+  "card": "066",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Ground creeping beside a locked earthquake fault",
+  "target": "Dislocation in a metal crystal",
+  "text": "Ground creeping beside a locked earthquake fault. Quantities: fault slip; lower edge of the locked part; ground displacement. Rule: Elastic field of a cut whose sides are shifted by a constant.",
+  "batch": 16,
+  "no": 7
+ },
+ {
+  "card": "067",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Hospital ward turning patients away when all beds are taken",
+  "target": "Telephone exchange with a limited number of lines",
+  "text": "Hospital ward turning patients away when all beds are taken. Quantities: bed; admission; length of stay.",
+  "batch": 8,
+  "no": 3
+ },
+ {
+  "card": "067",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Hospital ward turning patients away when all beds are taken",
+  "target": "Telephone exchange with a limited number of lines",
+  "text": "Hospital ward turning patients away when all beds are taken. Quantities: bed; admission; length of stay. Rule: Random arrivals, limited places, no waiting: those finding all full are lost.",
+  "batch": 11,
+  "no": 6
+ },
+ {
+  "card": "069",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Electrons and ions around a charge in a plasma",
+  "target": "Ions around a charged particle in salt water (Debye-Hueckel)",
+  "text": "Electrons and ions around a charge in a plasma. Quantities: plasma particles; plasma density; vacuum constant; Debye length.",
+  "batch": 8,
+  "no": 10
+ },
+ {
+  "card": "069",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Electrons and ions around a charge in a plasma",
+  "target": "Ions around a charged particle in salt water (Debye-Hueckel)",
+  "text": "Electrons and ions around a charge in a plasma. Quantities: plasma particles; plasma density; vacuum constant; Debye length. Rule: Mobile units gather by exponential weight and weaken the very field they answer to.",
+  "batch": 13,
+  "no": 6
+ },
+ {
+  "card": "073",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Fixed number of bosons over energy levels",
+  "target": "Fixed number of jobs circulating among servers",
+  "text": "Fixed number of bosons over energy levels. Quantities: particle; energy level; exp(−energy/kT); lowest level.",
+  "batch": 8,
+  "no": 13
+ },
+ {
+  "card": "073",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Fixed number of bosons over energy levels",
+  "target": "Fixed number of jobs circulating among servers",
+  "text": "Fixed number of bosons over energy levels. Quantities: particle; energy level; exp(−energy/kT); lowest level. Rule: probability is proportional to the product of weight^number, with a fixed total.",
+  "batch": 15,
+  "no": 11
+ },
+ {
+  "card": "075",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Stone arch",
+  "target": "Hanging chain",
+  "text": "Stone arch. Quantities: push along the arch; weight of stones; line of thrust; loading the arch.",
+  "batch": 7,
+  "no": 7
+ },
+ {
+  "card": "075",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Stone arch",
+  "target": "Hanging chain",
+  "text": "Stone arch. Quantities: push along the arch; weight of stones; line of thrust; loading the arch. Rule: H y'' = load per length, with the sign of the force reversed.",
+  "batch": 15,
+  "no": 12
+ },
+ {
+  "card": "081",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Molecule in energy levels at a temperature",
+  "target": "Traveller choosing among routes or modes with random tastes",
+  "text": "Molecule in energy levels at a temperature. Quantities: minus energy; temperature; free energy.",
+  "batch": 2,
+  "no": 2
+ },
+ {
+  "card": "081",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Molecule in energy levels at a temperature",
+  "target": "Traveller choosing among routes or modes with random tastes",
+  "text": "Molecule in energy levels at a temperature. Quantities: minus energy; temperature; free energy. Rule: Long-run shares proportional to exp(value over noise level).",
+  "batch": 11,
+  "no": 14
+ },
+ {
+  "card": "084",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Magnetic resonance picture of the body",
+  "target": "Radio image from an array of telescopes",
+  "text": "Magnetic resonance picture of the body. Quantities: gradient setting; signal value; missing settings.",
+  "batch": 6,
+  "no": 8
+ },
+ {
+  "card": "084",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Magnetic resonance picture of the body",
+  "target": "Radio image from an array of telescopes",
+  "text": "Magnetic resonance picture of the body. Quantities: gradient setting; signal value; missing settings. Rule: Each measurement is one Fourier component of the unknown map.",
+  "batch": 10,
+  "no": 1
+ },
+ {
+  "card": "085",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Shot noise of electron current in a vacuum tube",
+  "target": "Tiny voltage noise of transmitter acting on a muscle fibre",
+  "text": "Shot noise of electron current in a vacuum tube. Quantities: charge of one electron; mean current; noise power.",
+  "batch": 1,
+  "no": 13
+ },
+ {
+  "card": "085",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Shot noise of electron current in a vacuum tube",
+  "target": "Tiny voltage noise of transmitter acting on a muscle fibre",
+  "text": "Shot noise of electron current in a vacuum tube. Quantities: charge of one electron; mean current; noise power. Rule: Many independent small pulses: variance over mean gives the pulse size.",
+  "batch": 12,
+  "no": 1
+ },
+ {
+  "card": "088",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Combined output of several learned predictors",
+  "target": "Guess of a crowd compared with its members",
+  "text": "Combined output of several learned predictors. Quantities: predictor; ensemble output; ambiguity.",
+  "batch": 3,
+  "no": 1
+ },
+ {
+  "card": "088",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Combined output of several learned predictors",
+  "target": "Guess of a crowd compared with its members",
+  "text": "Combined output of several learned predictors. Quantities: predictor; ensemble output; ambiguity. Rule: Squared error of the average equals mean squared error minus spread.",
+  "batch": 14,
+  "no": 6
+ },
+ {
+  "card": "090",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Order of a stream in a river network (Horton-Strahler)",
+  "target": "Registers needed to compute an expression (Ershov number)",
+  "text": "Order of a stream in a river network (Horton-Strahler). Quantities: source stream; confluence; stream order; river mouth.",
+  "batch": 1,
+  "no": 1
+ },
+ {
+  "card": "090",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Order of a stream in a river network (Horton-Strahler)",
+  "target": "Registers needed to compute an expression (Ershov number)",
+  "text": "Order of a stream in a river network (Horton-Strahler). Quantities: source stream; confluence; stream order; river mouth. Rule: Joining takes the larger value, plus one if both are equal.",
+  "batch": 14,
+  "no": 7
+ },
+ {
+  "card": "091",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Ordering DNA fragments by the markers they carry",
+  "target": "Ordering graves by the types of goods in them (Petrie)",
+  "text": "Ordering DNA fragments by the markers they carry. Quantities: fragment; marker; stretch of chromosome; order along the chromosome.",
+  "batch": 2,
+  "no": 7
+ },
+ {
+  "card": "091",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Ordering DNA fragments by the markers they carry",
+  "target": "Ordering graves by the types of goods in them (Petrie)",
+  "text": "Ordering DNA fragments by the markers they carry. Quantities: fragment; marker; stretch of chromosome; order along the chromosome. Rule: Each feature occupies one unbroken run in the true order.",
+  "batch": 10,
+  "no": 10
+ },
+ {
+  "card": "094",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Magma stiffened by crystals",
+  "target": "Cement paste or paint thickened by solid grains",
+  "text": "Magma stiffened by crystals. Quantities: crystals; melt; eruptible limit.",
+  "batch": 6,
+  "no": 1
+ },
+ {
+  "card": "094",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Magma stiffened by crystals",
+  "target": "Cement paste or paint thickened by solid grains",
+  "text": "Magma stiffened by crystals. Quantities: crystals; melt; eruptible limit. Rule: Flow resistance rises with share of rigid inclusions, diverging near close packing.",
+  "batch": 9,
+  "no": 12
+ },
+ {
+  "card": "098",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Loaded ships floating in water",
+  "target": "Mountains with deep light roots",
+  "text": "Loaded ships floating in water. Quantities: ship; water; unloading.",
+  "batch": 3,
+  "no": 4
+ },
+ {
+  "card": "098",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Loaded ships floating in water",
+  "target": "Mountains with deep light roots",
+  "text": "Loaded ships floating in water. Quantities: ship; water; unloading. Rule: Displaced heavier medium weighs as much as the body resting on it.",
+  "batch": 16,
+  "no": 13
+ },
+ {
+  "card": "100",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Route of a drill over all holes of a circuit board",
+  "target": "Ordering markers along a chromosome",
+  "text": "Route of a drill over all holes of a circuit board. Quantities: hole; travel distance; shortest route.",
+  "batch": 7,
+  "no": 11
+ },
+ {
+  "card": "100",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Route of a drill over all holes of a circuit board",
+  "target": "Ordering markers along a chromosome",
+  "text": "Route of a drill over all holes of a circuit board. Quantities: hole; travel distance; shortest route. Rule: Visit all items once at least total step cost.",
+  "batch": 9,
+  "no": 8
+ },
+ {
+  "card": "101",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Radar operator deciding whether an echo is present",
+  "target": "Physician reading a scan for disease",
+  "text": "Radar operator deciding whether an echo is present. Quantities: echo plus noise; false alarm; threshold setting.",
+  "batch": 7,
+  "no": 12
+ },
+ {
+  "card": "101",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Radar operator deciding whether an echo is present",
+  "target": "Physician reading a scan for disease",
+  "text": "Radar operator deciding whether an echo is present. Quantities: echo plus noise; false alarm; threshold setting. Rule: One threshold cuts two overlapping distributions; trade-off curve independent of the threshold.",
+  "batch": 12,
+  "no": 9
+ },
+ {
+  "card": "102",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "X-rays reflected from a crystal",
+  "target": "Radar echo from the sea surface",
+  "text": "X-rays reflected from a crystal. Quantities: crystal plane spacing; X-ray wavelength; reflection peak.",
+  "batch": 8,
+  "no": 8
+ },
+ {
+  "card": "102",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "X-rays reflected from a crystal",
+  "target": "Radar echo from the sea surface",
+  "text": "X-rays reflected from a crystal. Quantities: crystal plane spacing; X-ray wavelength; reflection peak. Rule: Echoes from equally spaced layers add up when path difference is whole waves.",
+  "batch": 10,
+  "no": 4
+ },
+ {
+  "card": "103",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Unused capacity of a message source with unequal signs",
+  "target": "Income inequality measured by Theil",
+  "text": "Unused capacity of a message source with unequal signs. Quantities: sign probability; equally likely signs; redundancy.",
+  "batch": 7,
+  "no": 1
+ },
+ {
+  "card": "103",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Unused capacity of a message source with unequal signs",
+  "target": "Income inequality measured by Theil",
+  "text": "Unused capacity of a message source with unequal signs. Quantities: sign probability; equally likely signs; redundancy. Rule: Log of number minus sum of share times log one over share.",
+  "batch": 16,
+  "no": 1
+ },
+ {
+  "card": "104",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Algae competing for one nutrient (Tilman)",
+  "target": "Modes competing in a uniformly broadened laser",
+  "text": "Algae competing for one nutrient (Tilman). Quantities: nutrient; species; nutrient level at break-even; dilution.",
+  "batch": 1,
+  "no": 11
+ },
+ {
+  "card": "104",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Algae competing for one nutrient (Tilman)",
+  "target": "Modes competing in a uniformly broadened laser",
+  "text": "Algae competing for one nutrient (Tilman). Quantities: nutrient; species; nutrient level at break-even; dilution. Rule: Of several consumers of one supply, the one breaking even lowest displaces all others.",
+  "batch": 14,
+  "no": 3
+ },
+ {
+  "card": "108",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Swimming predators meeting prey",
+  "target": "Molecules colliding in a gas",
+  "text": "Swimming predators meeting prey. Quantities: detection radius; swimming speeds; encounters per time.",
+  "batch": 4,
+  "no": 9
+ },
+ {
+  "card": "108",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Swimming predators meeting prey",
+  "target": "Molecules colliding in a gas",
+  "text": "Swimming predators meeting prey. Quantities: detection radius; swimming speeds; encounters per time. Rule: Meetings equal density times cross-section times relative speed.",
+  "batch": 14,
+  "no": 4
+ },
+ {
+  "card": "109",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Lung picture from electrodes around the chest",
+  "target": "Ground survey with electrodes along the surface",
+  "text": "Lung picture from electrodes around the chest. Quantities: tissue conductivity; chest electrodes; air-filled lung.",
+  "batch": 7,
+  "no": 13
+ },
+ {
+  "card": "109",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Lung picture from electrodes around the chest",
+  "target": "Ground survey with electrodes along the surface",
+  "text": "Lung picture from electrodes around the chest. Quantities: tissue conductivity; chest electrodes; air-filled lung. Rule: Voltages at the edge under injected currents reveal inner conductivity.",
+  "batch": 16,
+  "no": 8
+ },
+ {
+  "card": "111",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Disordered magnet freezing",
+  "target": "Random protein chain stuck in one of many folds",
+  "text": "Disordered magnet freezing. Quantities: spin arrangement; coupling disorder; freezing temperature.",
+  "batch": 3,
+  "no": 9
+ },
+ {
+  "card": "111",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Disordered magnet freezing",
+  "target": "Random protein chain stuck in one of many folds",
+  "text": "Disordered magnet freezing. Quantities: spin arrangement; coupling disorder; freezing temperature. Rule: Very many states with independent random energies.",
+  "batch": 15,
+  "no": 7
+ },
+ {
+  "card": "112",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Drug molecules occupying receptors on a cell",
+  "target": "Gas molecules adsorbing on a solid surface",
+  "text": "Drug molecules occupying receptors on a cell. Quantities: drug concentration; share of receptors occupied; dissociation constant.",
+  "batch": 1,
+  "no": 2
+ },
+ {
+  "card": "112",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Drug molecules occupying receptors on a cell",
+  "target": "Gas molecules adsorbing on a solid surface",
+  "text": "Drug molecules occupying receptors on a cell. Quantities: drug concentration; share of receptors occupied; dissociation constant. Rule: Independent identical sites fill reversibly; occupied share is supply over supply plus constant.",
+  "batch": 11,
+  "no": 4
+ },
+ {
+  "card": "114",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Assigning variables to processor registers",
+  "target": "Assigning radio frequencies to transmitters",
+  "text": "Assigning variables to processor registers. Quantities: variable; register; used at the same moment.",
+  "batch": 1,
+  "no": 9
+ },
+ {
+  "card": "114",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Assigning variables to processor registers",
+  "target": "Assigning radio frequencies to transmitters",
+  "text": "Assigning variables to processor registers. Quantities: variable; register; used at the same moment. Rule: Conflicting items need different labels; use the fewest labels.",
+  "batch": 12,
+  "no": 3
+ },
+ {
+  "card": "115",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Light passing from air into glass",
+  "target": "Goods sent partly by land and partly by sea",
+  "text": "Light passing from air into glass. Quantities: slowness of light in a medium; light path; surface of glass; travel time.",
+  "batch": 3,
+  "no": 7
+ },
+ {
+  "card": "115",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Light passing from air into glass",
+  "target": "Goods sent partly by land and partly by sea",
+  "text": "Light passing from air into glass. Quantities: slowness of light in a medium; light path; surface of glass; travel time. Rule: rate₁ × sin(angle₁) = rate₂ × sin(angle₂) at the crossing.",
+  "batch": 10,
+  "no": 2
+ },
+ {
+  "card": "116",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Breeding value of a bull judged by its daughters",
+  "target": "Insurance premium from own and collective experience (credibility)",
+  "text": "Breeding value of a bull judged by its daughters. Quantities: daughters' milk; number of daughters; herd average; reliability weight.",
+  "batch": 1,
+  "no": 6
+ },
+ {
+  "card": "116",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Breeding value of a bull judged by its daughters",
+  "target": "Insurance premium from own and collective experience (credibility)",
+  "text": "Breeding value of a bull judged by its daughters. Quantities: daughters' milk; number of daughters; herd average; reliability weight. Rule: Own deviation counts by true share of variance; the rest falls back to group mean.",
+  "batch": 12,
+  "no": 5
+ },
+ {
+  "card": "120",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Electric charge held by a conductor",
+  "target": "Bacterium catching food molecules with scattered receptors",
+  "text": "Electric charge held by a conductor. Quantities: potential; charge; small conducting discs.",
+  "batch": 1,
+  "no": 4
+ },
+ {
+  "card": "120",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Electric charge held by a conductor",
+  "target": "Bacterium catching food molecules with scattered receptors",
+  "text": "Electric charge held by a conductor. Quantities: potential; charge; small conducting discs. Rule: Steady flux from a potential field that solves Laplace's equation.",
+  "batch": 14,
+  "no": 5
+ },
+ {
+  "card": "122",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Water content of soil on wetting and drying",
+  "target": "Magnetic material made of switching domains (Preisach)",
+  "text": "Water content of soil on wetting and drying. Quantities: pore; filling and emptying suction; suction; water content.",
+  "batch": 5,
+  "no": 6
+ },
+ {
+  "card": "122",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Water content of soil on wetting and drying",
+  "target": "Magnetic material made of switching domains (Preisach)",
+  "text": "Water content of soil on wetting and drying. Quantities: pore; filling and emptying suction; suction; water content. Rule: Many switches with separate on and off limits follow one common input.",
+  "batch": 13,
+  "no": 12
+ },
+ {
+  "card": "123",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Value of an extra coin falling with wealth",
+  "target": "Just noticeable difference growing with stimulus",
+  "text": "Value of an extra coin falling with wealth. Quantities: wealth; utility; relative gain.",
+  "batch": 5,
+  "no": 12
+ },
+ {
+  "card": "123",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Value of an extra coin falling with wealth",
+  "target": "Just noticeable difference growing with stimulus",
+  "text": "Value of an extra coin falling with wealth. Quantities: wealth; utility; relative gain. Rule: Equal relative increases give equal added effect, so response is logarithmic.",
+  "batch": 9,
+  "no": 14
+ },
+ {
+  "card": "124",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "One-dimensional gas of hard rods beside a wall",
+  "target": "Protein spools packed along DNA next to a barrier",
+  "text": "One-dimensional gas of hard rods beside a wall. Quantities: rod; wall; gas density.",
+  "batch": 7,
+  "no": 10
+ },
+ {
+  "card": "124",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "One-dimensional gas of hard rods beside a wall",
+  "target": "Protein spools packed along DNA next to a barrier",
+  "text": "One-dimensional gas of hard rods beside a wall. Quantities: rod; wall; gas density. Rule: Non-overlapping segments placed at equilibrium on a line.",
+  "batch": 13,
+  "no": 5
+ },
+ {
+  "card": "126",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Two countries trading goods",
+  "target": "Plant and fungus trading sugar for phosphorus",
+  "text": "Two countries trading goods. Quantities: two goods; labour cost; terms of trade.",
+  "batch": 4,
+  "no": 5
+ },
+ {
+  "card": "126",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Two countries trading goods",
+  "target": "Plant and fungus trading sugar for phosphorus",
+  "text": "Two countries trading goods. Quantities: two goods; labour cost; terms of trade. Rule: Two producers with different cost ratios both gain by specialising.",
+  "batch": 9,
+  "no": 9
+ },
+ {
+  "card": "133",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Cars parking at random along a kerb",
+  "target": "Molecules sticking for good on a chain or surface",
+  "text": "Cars parking at random along a kerb. Quantities: car; kerb; space too short.",
+  "batch": 4,
+  "no": 11
+ },
+ {
+  "card": "133",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Cars parking at random along a kerb",
+  "target": "Molecules sticking for good on a chain or surface",
+  "text": "Cars parking at random along a kerb. Quantities: car; kerb; space too short. Rule: Random irreversible placement without overlap.",
+  "batch": 15,
+  "no": 10
+ },
+ {
+  "card": "134",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "People choosing under pressure to conform",
+  "target": "Magnet with every spin feeling the average",
+  "text": "People choosing under pressure to conform. Quantities: choice; private preference; social pressure.",
+  "batch": 6,
+  "no": 12
+ },
+ {
+  "card": "134",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "People choosing under pressure to conform",
+  "target": "Magnet with every spin feeling the average",
+  "text": "People choosing under pressure to conform. Quantities: choice; private preference; social pressure. Rule: Mean equals hyperbolic tangent of own bias plus influence times mean.",
+  "batch": 13,
+  "no": 2
+ },
+ {
+  "card": "135",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Electric transformer between two circuits",
+  "target": "Small bones and eardrum of the middle ear",
+  "text": "Electric transformer between two circuits. Quantities: primary voltage; current; turns ratio; load.",
+  "batch": 3,
+  "no": 5
+ },
+ {
+  "card": "135",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Electric transformer between two circuits",
+  "target": "Small bones and eardrum of the middle ear",
+  "text": "Electric transformer between two circuits. Quantities: primary voltage; current; turns ratio; load. Rule: Push rises as flow falls by the same ratio, their product kept.",
+  "batch": 11,
+  "no": 11
+ },
+ {
+  "card": "136",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Correcting the starting state of a weather forecast",
+  "target": "Training a layered artificial neural network",
+  "text": "Correcting the starting state of a weather forecast. Quantities: time step; starting state; misfit to observations.",
+  "batch": 8,
+  "no": 9
+ },
+ {
+  "card": "136",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Correcting the starting state of a weather forecast",
+  "target": "Training a layered artificial neural network",
+  "text": "Correcting the starting state of a weather forecast. Quantities: time step; starting state; misfit to observations. Rule: Gradient of a final cost found by one backward sweep.",
+  "batch": 9,
+  "no": 1
+ },
+ {
+  "card": "139",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Blood flow through the organs of the body",
+  "target": "Current through a network of resistors",
+  "text": "Blood flow through the organs of the body. Quantities: pressure difference; vascular resistance; organs side by side.",
+  "batch": 1,
+  "no": 7
+ },
+ {
+  "card": "139",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Blood flow through the organs of the body",
+  "target": "Current through a network of resistors",
+  "text": "Blood flow through the organs of the body. Quantities: pressure difference; vascular resistance; organs side by side. Rule: Flow proportional to potential difference; flows balance at every junction.",
+  "batch": 10,
+  "no": 11
+ },
+ {
+  "card": "141",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Light in a layer of paint",
+  "target": "Sunlight in a cloud",
+  "text": "Light in a layer of paint. Quantities: pigment grains; paint whiteness; hiding power.",
+  "batch": 3,
+  "no": 12
+ },
+ {
+  "card": "141",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Light in a layer of paint",
+  "target": "Sunlight in a cloud",
+  "text": "Light in a layer of paint. Quantities: pigment grains; paint whiteness; hiding power. Rule: Two opposite beams exchange by back-scattering and lose by absorption.",
+  "batch": 11,
+  "no": 5
+ },
+ {
+  "card": "143",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Risk of a fund with many equally correlated shares",
+  "target": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "text": "Risk of a fund with many equally correlated shares. Quantities: shares; return variance; correlation; fund.",
+  "batch": 4,
+  "no": 1
+ },
+ {
+  "card": "143",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Risk of a fund with many equally correlated shares",
+  "target": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "text": "Risk of a fund with many equally correlated shares. Quantities: shares; return variance; correlation; fund. Rule: Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "batch": 12,
+  "no": 4
+ },
+ {
+  "card": "147",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Solid breaking under steady load after a delay",
+  "target": "Bond between two cells pulled apart",
+  "text": "Solid breaking under steady load after a delay. Quantities: stress; time to fracture; activation volume.",
+  "batch": 5,
+  "no": 9
+ },
+ {
+  "card": "147",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Solid breaking under steady load after a delay",
+  "target": "Bond between two cells pulled apart",
+  "text": "Solid breaking under steady load after a delay. Quantities: stress; time to fracture; activation volume. Rule: Rate grows exponentially with applied force over thermal energy.",
+  "batch": 12,
+  "no": 2
+ },
+ {
+  "card": "148",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Contrast enhancement of images (histogram equalisation)",
+  "target": "Response curve of a nerve cell in the fly eye",
+  "text": "Contrast enhancement of images (histogram equalisation). Quantities: pixel brightness; output grey level; cumulative histogram; full use of grey levels.",
+  "batch": 1,
+  "no": 5
+ },
+ {
+  "card": "148",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Contrast enhancement of images (histogram equalisation)",
+  "target": "Response curve of a nerve cell in the fly eye",
+  "text": "Contrast enhancement of images (histogram equalisation). Quantities: pixel brightness; output grey level; cumulative histogram; full use of grey levels. Rule: Input is mapped through its own cumulative distribution, so all outputs are equally frequent.",
+  "batch": 10,
+  "no": 8
+ },
+ {
+  "card": "150",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Acid and base in water",
+  "target": "Doped semiconductor",
+  "text": "Acid and base in water. Quantities: hydrogen and hydroxide ions; added acid; neutral water.",
+  "batch": 1,
+  "no": 12
+ },
+ {
+  "card": "150",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Acid and base in water",
+  "target": "Doped semiconductor",
+  "text": "Acid and base in water. Quantities: hydrogen and hydroxide ions; added acid; neutral water. Rule: Product of the two opposite carriers is constant; charges balance.",
+  "batch": 13,
+  "no": 1
+ },
+ {
+  "card": "153",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Dissolved sugar pulling water into a plant cell",
+  "target": "Gas pressing on the walls of a vessel",
+  "text": "Dissolved sugar pulling water into a plant cell. Quantities: osmotic pressure; dissolved molecules; cell volume.",
+  "batch": 5,
+  "no": 2
+ },
+ {
+  "card": "153",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Dissolved sugar pulling water into a plant cell",
+  "target": "Gas pressing on the walls of a vessel",
+  "text": "Dissolved sugar pulling water into a plant cell. Quantities: osmotic pressure; dissolved molecules; cell volume. Rule: Pressure times volume equals amount times RT.",
+  "batch": 14,
+  "no": 11
+ },
+ {
+  "card": "155",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Ions crossing a cell membrane channel",
+  "target": "Electrons and holes crossing a semiconductor region",
+  "text": "Ions crossing a cell membrane channel. Quantities: ion concentration; membrane voltage; permeability.",
+  "batch": 5,
+  "no": 10
+ },
+ {
+  "card": "155",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Ions crossing a cell membrane channel",
+  "target": "Electrons and holes crossing a semiconductor region",
+  "text": "Ions crossing a cell membrane channel. Quantities: ion concentration; membrane voltage; permeability. Rule: Steady flux by diffusion plus uniform drift between two fixed end values.",
+  "batch": 12,
+  "no": 8
+ },
+ {
+  "card": "156",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Amplifier's gain and phase shift",
+  "target": "Glass absorbing and slowing light",
+  "text": "Amplifier's gain and phase shift. Quantities: gain slope at all frequencies; phase; output cannot precede input; flat gain.",
+  "batch": 5,
+  "no": 13
+ },
+ {
+  "card": "156",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Amplifier's gain and phase shift",
+  "target": "Glass absorbing and slowing light",
+  "text": "Amplifier's gain and phase shift. Quantities: gain slope at all frequencies; phase; output cannot precede input; flat gain. Rule: response never precedes cause, so one part at all frequencies fixes the other.",
+  "batch": 15,
+  "no": 3
+ },
+ {
+  "card": "159",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Recalling members of a category from memory",
+  "target": "Animal foraging in patches",
+  "text": "Recalling members of a category from memory. Quantities: group of related memories; items recalled; switching to another group; recall slowing down.",
+  "batch": 5,
+  "no": 1
+ },
+ {
+  "card": "159",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Recalling members of a category from memory",
+  "target": "Animal foraging in patches",
+  "text": "Recalling members of a category from memory. Quantities: group of related memories; items recalled; switching to another group; recall slowing down. Rule: Stop when momentary yield has fallen to the average yield including changeover time.",
+  "batch": 9,
+  "no": 6
+ },
+ {
+  "card": "163",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Cleaning a noisy black-and-white picture",
+  "target": "Lowest-energy state of a magnet with random local fields",
+  "text": "Cleaning a noisy black-and-white picture. Quantities: pixel; noisy grey value; smoothness reward.",
+  "batch": 6,
+  "no": 3
+ },
+ {
+  "card": "163",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Cleaning a noisy black-and-white picture",
+  "target": "Lowest-energy state of a magnet with random local fields",
+  "text": "Cleaning a noisy black-and-white picture. Quantities: pixel; noisy grey value; smoothness reward. Rule: Cheapest cut separating two poles equals the greatest flow between them.",
+  "batch": 16,
+  "no": 11
+ },
+ {
+  "card": "168",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Rubber sliding with bonds forming and breaking",
+  "target": "Muscle pulling by short-lived molecular bridges",
+  "text": "Rubber sliding with bonds forming and breaking. Quantities: surface bond; sliding speed; bonding rate.",
+  "batch": 5,
+  "no": 8
+ },
+ {
+  "card": "168",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Rubber sliding with bonds forming and breaking",
+  "target": "Muscle pulling by short-lived molecular bridges",
+  "text": "Rubber sliding with bonds forming and breaking. Quantities: surface bond; sliding speed; bonding rate. Rule: Links attach, are stretched by the motion, and detach at given rates.",
+  "batch": 12,
+  "no": 7
+ },
+ {
+  "card": "169",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Semi-stiff polymer chain in solution",
+  "target": "Crawling cell that keeps its direction for a while",
+  "text": "Semi-stiff polymer chain in solution. Quantities: contour of the chain; persistence length; end-to-end distance.",
+  "batch": 8,
+  "no": 12
+ },
+ {
+  "card": "169",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Semi-stiff polymer chain in solution",
+  "target": "Crawling cell that keeps its direction for a while",
+  "text": "Semi-stiff polymer chain in solution. Quantities: contour of the chain; persistence length; end-to-end distance. Rule: Direction forgets itself exponentially along the path.",
+  "batch": 9,
+  "no": 7
+ },
+ {
+  "card": "171",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Tiny cloud droplets",
+  "target": "Very fine drug grains",
+  "text": "Tiny cloud droplets. Quantities: vapour pressure over the droplet; surface tension; liquid volume per molecule; oversaturated air.",
+  "batch": 2,
+  "no": 6
+ },
+ {
+  "card": "171",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Tiny cloud droplets",
+  "target": "Very fine drug grains",
+  "text": "Tiny cloud droplets. Quantities: vapour pressure over the droplet; surface tension; liquid volume per molecule; oversaturated air. Rule: ln(ratio) = 2 g V/(r k T): small bodies escape more easily.",
+  "batch": 9,
+  "no": 4
+ },
+ {
+  "card": "176",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Heavy ashes sinking in fingers inside a star",
+  "target": "Salt fingers in the warm salty ocean",
+  "text": "Heavy ashes sinking in fingers inside a star. Quantities: heavier elements; heat; slow spreading of elements; accreted or burnt matter above.",
+  "batch": 4,
+  "no": 13
+ },
+ {
+  "card": "176",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Heavy ashes sinking in fingers inside a star",
+  "target": "Salt fingers in the warm salty ocean",
+  "text": "Heavy ashes sinking in fingers inside a star. Quantities: heavier elements; heat; slow spreading of elements; accreted or burnt matter above. Rule: two properties set density and spread at different speeds.",
+  "batch": 11,
+  "no": 8
+ },
+ {
+  "card": "181",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Water vapour losing heavy molecules as it rains out",
+  "target": "Liquid boiled away in a still",
+  "text": "Water vapour losing heavy molecules as it rains out. Quantities: remaining vapour; rain; isotope ratio; fractionation factor.",
+  "batch": 4,
+  "no": 3
+ },
+ {
+  "card": "181",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Water vapour losing heavy molecules as it rains out",
+  "target": "Liquid boiled away in a still",
+  "text": "Water vapour losing heavy molecules as it rains out. Quantities: remaining vapour; rain; isotope ratio; fractionation factor. Rule: R/R₀ = f^(a − 1), removed part always a times the remaining ratio.",
+  "batch": 13,
+  "no": 8
+ },
+ {
+  "card": "182",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Place and momentum of a quantum particle (Heisenberg)",
+  "target": "Length and bandwidth of a radio or sound pulse",
+  "text": "Place and momentum of a quantum particle (Heisenberg). Quantities: spread in place; spread in momentum; matter wave; spreading wave packet.",
+  "batch": 7,
+  "no": 6
+ },
+ {
+  "card": "182",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Place and momentum of a quantum particle (Heisenberg)",
+  "target": "Length and bandwidth of a radio or sound pulse",
+  "text": "Place and momentum of a quantum particle (Heisenberg). Quantities: spread in place; spread in momentum; matter wave; spreading wave packet. Rule: Spread of a profile times spread of its wave content has a least value.",
+  "batch": 15,
+  "no": 6
+ },
+ {
+  "card": "184",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Family tree of species from differences between them",
+  "target": "Hidden branching of a computer network from end-to-end delays",
+  "text": "Family tree of species from differences between them. Quantities: species; number of changes on a branch; common ancestor.",
+  "batch": 5,
+  "no": 11
+ },
+ {
+  "card": "184",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Family tree of species from differences between them",
+  "target": "Hidden branching of a computer network from end-to-end delays",
+  "text": "Family tree of species from differences between them. Quantities: species; number of changes on a branch; common ancestor. Rule: Distances add along a tree; four ends suffice to fix each split.",
+  "batch": 13,
+  "no": 10
+ },
+ {
+  "card": "192",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Epidemic on a network of contacts",
+  "target": "Fluid finding a way through a porous rock with random open passages",
+  "text": "Epidemic on a network of contacts. Quantities: contact that transmits; everyone finally infected; transmission probability; epidemic threshold.",
+  "batch": 6,
+  "no": 9
+ },
+ {
+  "card": "192",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Epidemic on a network of contacts",
+  "target": "Fluid finding a way through a porous rock with random open passages",
+  "text": "Epidemic on a network of contacts. Quantities: contact that transmits; everyone finally infected; transmission probability; epidemic threshold. Rule: links open at random with probability p; reached set is the connected cluster.",
+  "batch": 9,
+  "no": 3
+ },
+ {
+  "card": "193",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Failures that bring down a plant (fault tree)",
+  "target": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "text": "Failures that bring down a plant (fault tree). Quantities: component; working path; minimal cut set; single point of failure.",
+  "batch": 3,
+  "no": 10
+ },
+ {
+  "card": "193",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Failures that bring down a plant (fault tree)",
+  "target": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "text": "Failures that bring down a plant (fault tree). Quantities: component; working path; minimal cut set; single point of failure. Rule: Smallest sets that hit every working route.",
+  "batch": 10,
+  "no": 5
+ },
+ {
+  "card": "196",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Width of blood vessels",
+  "target": "Width of oil pipelines with slow, smooth flow",
+  "text": "Width of blood vessels. Quantities: blood volume upkeep; heart work; vessel radius; branching vessels.",
+  "batch": 3,
+  "no": 2
+ },
+ {
+  "card": "196",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Width of blood vessels",
+  "target": "Width of oil pipelines with slow, smooth flow",
+  "text": "Width of blood vessels. Quantities: blood volume upkeep; heart work; vessel radius; branching vessels. Rule: minimise a r² + b Q²/r⁴: flow goes as radius cubed.",
+  "batch": 12,
+  "no": 11
+ },
+ {
+  "card": "198",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Sluice or orifice plate in a pipe",
+  "target": "Narrowed heart valve",
+  "text": "Sluice or orifice plate in a pipe. Quantities: orifice area; pressure drop; water flow.",
+  "batch": 4,
+  "no": 8
+ },
+ {
+  "card": "198",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Sluice or orifice plate in a pipe",
+  "target": "Narrowed heart valve",
+  "text": "Sluice or orifice plate in a pipe. Quantities: orifice area; pressure drop; water flow. Rule: Flow equals opening area times root of pressure drop.",
+  "batch": 16,
+  "no": 2
+ },
+ {
+  "card": "200",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Distance measured with several radio or light wavelengths",
+  "target": "Position coded by grid cells of several spacings",
+  "text": "Distance measured with several radio or light wavelengths. Quantities: wavelength; measured phase; distance; ambiguity.",
+  "batch": 7,
+  "no": 4
+ },
+ {
+  "card": "200",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Distance measured with several radio or light wavelengths",
+  "target": "Position coded by grid cells of several spacings",
+  "text": "Distance measured with several radio or light wavelengths. Quantities: wavelength; measured phase; distance; ambiguity. Rule: Only remainders after several periods are known; together they fix the value.",
+  "batch": 14,
+  "no": 8
+ },
+ {
+  "card": "202",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Pooling blood samples to find few infected people",
+  "target": "Finding few faulty parts by testing groups in series",
+  "text": "Pooling blood samples to find few infected people. Quantities: blood sample; pooled test; infected person; retesting a positive pool.",
+  "batch": 5,
+  "no": 3
+ },
+ {
+  "card": "202",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Pooling blood samples to find few infected people",
+  "target": "Finding few faulty parts by testing groups in series",
+  "text": "Pooling blood samples to find few infected people. Quantities: blood sample; pooled test; infected person; retesting a positive pool. Rule: one test tells only whether a group contains at least one positive.",
+  "batch": 13,
+  "no": 13
+ },
+ {
+  "card": "206",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Waves trapped along the equator",
+  "target": "Quantum particle in a spring-like well",
+  "text": "Waves trapped along the equator. Quantities: distance from equator; change of Coriolis effect with latitude; wave type number.",
+  "batch": 1,
+  "no": 3
+ },
+ {
+  "card": "206",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Waves trapped along the equator",
+  "target": "Quantum particle in a spring-like well",
+  "text": "Waves trapped along the equator. Quantities: distance from equator; change of Coriolis effect with latitude; wave type number. Rule: Bending term plus parabolic confinement gives evenly spaced levels.",
+  "batch": 13,
+  "no": 3
+ },
+ {
+  "card": "207",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Pendulum swinging",
+  "target": "Thin strip bent into a loop by end forces",
+  "text": "Pendulum swinging. Quantities: swing angle; time; gravity over length.",
+  "batch": 6,
+  "no": 7
+ },
+ {
+  "card": "207",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Pendulum swinging",
+  "target": "Thin strip bent into a loop by end forces",
+  "text": "Pendulum swinging. Quantities: swing angle; time; gravity over length. Rule: Second derivative of an angle is minus a constant times its sine.",
+  "batch": 11,
+  "no": 9
+ },
+ {
+  "card": "211",
+  "arm": "situation",
+  "kind": "link",
+  "shown": "Voltages around the loops of a circuit",
+  "target": "Exchange rates without risk-free profit",
+  "text": "Voltages around the loops of a circuit. Quantities: voltage difference; node potential; closed loop.",
+  "batch": 6,
+  "no": 5
+ },
+ {
+  "card": "211",
+  "arm": "rule",
+  "kind": "link",
+  "shown": "Voltages around the loops of a circuit",
+  "target": "Exchange rates without risk-free profit",
+  "text": "Voltages around the loops of a circuit. Quantities: voltage difference; node potential; closed loop. Rule: Sum around every closed loop is zero, so a potential exists.",
+  "batch": 11,
+  "no": 7
+ },
+ {
+  "card": "008",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "steady heat conduction through a wall of several layers",
+  "target": "current through resistors in a row",
+  "text": "steady heat conduction through a wall of several layers. Quantities: temperature difference; heat stream; thickness over conductivity.",
+  "batch": 3,
+  "no": 11
+ },
+ {
+  "card": "008",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "steady heat conduction through a wall of several layers",
+  "target": "current through resistors in a row",
+  "text": "steady heat conduction through a wall of several layers. Quantities: temperature difference; heat stream; thickness over conductivity. Rule: the same stream passes every layer; each takes a drop proportional to it.",
+  "batch": 11,
+  "no": 2
+ },
+ {
+  "card": "014",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "target": "lowest energy of spins with couplings of both signs",
+  "text": "dividing the nodes of a weighted network into two parts with the most weight between them. Quantities: part; weight; cut weight.",
+  "batch": 7,
+  "no": 8
+ },
+ {
+  "card": "014",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "target": "lowest energy of spins with couplings of both signs",
+  "text": "dividing the nodes of a weighted network into two parts with the most weight between them. Quantities: part; weight; cut weight. Rule: two-valued units; best sum of pairwise wishes to be alike or different.",
+  "batch": 9,
+  "no": 11
+ },
+ {
+  "card": "032",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "share of the places on a catalyst taken by a gas at a given pressure",
+  "target": "share of receptors filled by a drug at a given dose",
+  "text": "share of the places on a catalyst taken by a gas at a given pressure. Quantities: pressure; place; half-filling pressure.",
+  "batch": 4,
+  "no": 6
+ },
+ {
+  "card": "032",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "share of the places on a catalyst taken by a gas at a given pressure",
+  "target": "share of receptors filled by a drug at a given dose",
+  "text": "share of the places on a catalyst taken by a gas at a given pressure. Quantities: pressure; place; half-filling pressure. Rule: share filled = amount / (amount + constant).",
+  "batch": 11,
+  "no": 3
+ },
+ {
+  "card": "040",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "shares of buyers who choose goods of different worth",
+  "target": "shares of molecules in states of different energy",
+  "text": "shares of buyers who choose goods of different worth. Quantities: worth of a good; spread of tastes; market share.",
+  "batch": 4,
+  "no": 10
+ },
+ {
+  "card": "040",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "shares of buyers who choose goods of different worth",
+  "target": "shares of molecules in states of different energy",
+  "text": "shares of buyers who choose goods of different worth. Quantities: worth of a good; spread of tastes; market share. Rule: share of an option proportional to the exponential of its score divided by a noise level.",
+  "batch": 15,
+  "no": 5
+ },
+ {
+  "card": "080",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "water flowing slowly through a network of pipes",
+  "target": "current in a network of resistors",
+  "text": "water flowing slowly through a network of pipes. Quantities: pressure difference; flow; narrowness of a pipe.",
+  "batch": 2,
+  "no": 13
+ },
+ {
+  "card": "080",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "water flowing slowly through a network of pipes",
+  "target": "current in a network of resistors",
+  "text": "water flowing slowly through a network of pipes. Quantities: pressure difference; flow; narrowness of a pipe. Rule: flow in each branch proportional to a difference; what enters a junction leaves it.",
+  "batch": 14,
+  "no": 2
+ },
+ {
+  "card": "092",
+  "arm": "situation",
+  "kind": "famous",
+  "shown": "rate of an enzyme at a given amount of substrate",
+  "target": "prey eaten by a predator at a given density of prey",
+  "text": "rate of an enzyme at a given amount of substrate. Quantities: substrate; enzyme busy with a molecule; top rate.",
+  "batch": 3,
+  "no": 14
+ },
+ {
+  "card": "092",
+  "arm": "rule",
+  "kind": "famous",
+  "shown": "rate of an enzyme at a given amount of substrate",
+  "target": "prey eaten by a predator at a given density of prey",
+  "text": "rate of an enzyme at a given amount of substrate. Quantities: substrate; enzyme busy with a molecule; top rate. Rule: output rises in proportion at first and levels off because each server is busy with one item.",
+  "batch": 9,
+  "no": 2
+ }
+]
