@@ -9,8 +9,8 @@ Programs: `experiments/layer/taught.py`, `share.py`. Forecasts #362 to #367 (fou
 |the same with half / a quarter of those laws|.417 / .417|+.002 / +.002|
 |taught by lot|.410|-.005|
 
-1. **The layer does learn from the pairs, but what it learns is the laws it was shown.** The step from "other laws only" to "the asked law too" is +.034 (p .001). A lesson that carries over to other laws is not shown. So LAYER1's no is not a map that fails to learn.
+1. **The layer does learn something from the pairs; it helps where the asked law itself was taught.** *(Being checked since 16:57, `experiments/layer/relatives.py`: "all laws" also kept close relatives of the asked law, and some "new situations" may be a taught thing in other words.)* The step from "other laws only" to "the asked law too" is +.034 (p .001). A lesson that carries over to other laws is not shown. So LAYER1's no is probably not a map that fails to learn at all.
 2. **Made-up states:** when 24 of 256 directions carry the law more than the rest, a map told those directions gains .09 to .16; the taught one reaches a tenth to a fifth of that with 137 laws, a quarter to a half with 1,000 or 3,000. More laws alone would help slowly.
 3. **A second form of map** (directions weighed by their law share) is no better with 137 laws: 0 to a tenth of the told gain; on the real states +.005 for other laws (p .03, tiny, second form tried after the result), +.028 when the asked law is taught too.
 
-**Reading.** Two simple linear maps, about 137 laws: no useful general lesson. To find a weak one, many hundreds of laws would be needed, and even then a part only. **This line rests;** no third form on these texts. Not touched by this: maps that are not linear, training inside the model, and links the layer is shown directly.
+**Reading.** Two simple linear maps, about 137 laws: a useful general lesson is not shown. To find a weak one, many hundreds of laws would be needed, and even then a part only. **This line rests;** no third form on these texts. Not touched by this: maps that are not linear, training inside the model, and links the layer is shown directly.
