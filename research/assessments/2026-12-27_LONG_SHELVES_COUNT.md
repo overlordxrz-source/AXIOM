@@ -1,4 +1,4 @@
-# Would long shelves force a system to *see* a likeness? A count before building (27 December 2026, 00:25; not reviewed)
+# Would long shelves force a system to *see* a likeness? A count before building (27 December 2026, 00:21; not reviewed)
 **Why asked:** the reviewer of BOXES noted that with four notes one can try them all, so nothing shows that a likeness is *seen*. HRLR would need that among thousands. My plan was a world with long shelves. **The count stops it.**
 
 **Nearest tried:** E001 to E003b ("where an answer is cheap to check, trying everything beats recognising the structure"), the canonical-form cache in [X8](../preregistrations/X8_DESIGN.md), X8's result.
