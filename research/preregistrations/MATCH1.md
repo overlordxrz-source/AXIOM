@@ -45,3 +45,12 @@ Chance is about 5 of 158. All 103 links: reader 155 bare, 142 plain, of 206; wor
 
 ## Addendum: the reader sees the names only (registered 08:36, before the run)
 The reviewer's gap. Same groups, same pools, same order, same words of the question; instead of a description only the name of each situation. 15 calls. *Descriptions help a reader* if bare or plain, each tested alone against names (one-sided sign test over the 79 links), has p ≤ .025. If names do as well, the reader's 65 to 73% may be recognition of the things, and only the figures for word overlap show a gain from describing. Beside: the same over the 57 links whose names do not already tell the story (the reviewer's list, made after the hits were seen). Forecast: bare beats names .55; plain beats names .35; names find at least 79 of 158 .50.
+
+### Result of the addendum (08:40; not reviewed)
+|sides found by the reader|names only|plain|bare|
+|---|---|---|---|
+|79 links, 158 sides (decides)|**98**|103|115|
+|57 links whose names are not alike in sense, 114 sides|57|60|72|
+|all 103, 206 sides|141|142|155|
+
+Bare against names 21 to 9, p = .021: by the rule (.025) *descriptions help a reader*, narrowly; plain against names 18 to 12, p = .18: not shown. ([output](../../results/MATCH1/names.txt), the reviewer's list was committed before scoring.) **So most of what the reader finds, 62 of the 73 in a hundred, it finds from the names alone, by knowing the things.** The descriptions add at most a little, and only the bare ones measurably. The figures for word overlap (3 to 58) concern a look-up that knows nothing. Two of 206 lines had only four numbers. Forecasts: .55 yes, .35 no, .50 yes.
