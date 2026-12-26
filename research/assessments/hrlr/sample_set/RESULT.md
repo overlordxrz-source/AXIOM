@@ -18,7 +18,7 @@
 - *The dictionary is no longer blind.* I shortened it knowing the solutions. In future the blind writer gets the limit of length at the start.
 - *The far relative never was blind.* One agent wrote it together with the problem and was told to show the view that solves it, and my own change moved it still nearer. That is rival 6 in its strongest form. In a real set somebody who has not seen the problem must write it.
 - *Length:* the rule says 200 words per part. The dictionary has 271, the worked parts 306 to 321 with their solutions.
-**Not repaired:** *nobody has measured whether a solver finds 77 without any help.* A computer tries all 2,048 cases at once; five random starts with single improvements hit it in about two of three cases. Such a trial is a model run and needs the owner's yes.
+**Not repaired:** *nobody has measured whether a solver finds 77 without any help.* A computer tries all 2,048 cases at once; five random starts with single improvements hit it in about two of three cases. Such a trial is a model run and needs the owner's yes. **Made on 26 December, 07:09, after the owner's yes: Claude Haiku solves it alone in 10 of 10 tries ([BARE1](../../../preregistrations/BARE1.md)). Too easy; this set can show no help for this solver.**
 
 **What it cost.** Three agent runs, about 19 minutes one after another, about 300,000 tokens. Seventy-five such sets: about a day one after another, about six hours with four agents at once, some 23 million tokens, before repairs and discarded sets. **So writing is not the wall.** What is:
 1. **75 truly different builds,** each with an exact twin in a far field. We have one.

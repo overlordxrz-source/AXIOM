@@ -9,3 +9,8 @@
 - **1 to 6: room left.** - **0: room left, but it may be out of reach with help, too.**
 Ten tries are few: 7 of 10 fits a true share anywhere from 35 to 93%.
 **Forecast:** 7 or more right: .60. No try right: .10.
+
+## Result (26 December 2026, 07:09)
+**10 of 10 right. By the rule: too easy as it stands.** ([all answers](../../results/BARE1/tries.json)) No try used a tool (the transcripts show only the call that hands the answer back). Each took about ten minutes and 11,000 to 21,000 tokens of thinking, and most found the key by themselves: an odd number of saving pairs round a closed chain forces a loss.
+**What follows.** With this problem no example could show any help: there is nothing left to gain, and the solver already has the view the far relative was meant to give. The true share of right answers is at least 69% (95%). It says nothing about whether HRLR works. For the [coarse look](../assessments/hrlr/COARSE_LOOK.md) it moves the wall: *not only different builds are needed, but for each a problem that today's smallest Claude model fails alone and could solve with the other field's method.* Ways: larger cases of the same build (trying and hand search grow quickly, the right view does not), less room to think, or a weaker solver. Each must be fixed before it is tried.
+**Forecasts:** 7 or more right (.60): yes. None right (.10): no.
