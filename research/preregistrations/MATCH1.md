@@ -25,4 +25,4 @@
 
 ## Run (26 December 2026)
 *08:24, before any text was compared:* the 103 rules form 102 groups; only 007 and 181 count as one law.
-*08:28, before any text was compared:* 32 of 32 writing calls answered, no tool used, all 412 texts there.
+*08:28, before any text was compared:* 32 of 32 writing calls answered, no tool used, all 412 texts there. The file with the questions was too large for the tool; it now builds the same 31 questions itself (checked: 31 of 31 equal, letter for letter).
