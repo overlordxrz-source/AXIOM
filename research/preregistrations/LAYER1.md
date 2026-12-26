@@ -1,6 +1,18 @@
 # LAYER1: can a small trained map on a frozen model bring together situations of the same law, for laws it never saw?
 *DRAFT, 26 December 2026. Not registered. Programs `experiments/layer/{layer1,calib}.py`. No text written, no inner state computed.*
 
+
+> **14:10, attacked by two fresh agents before registration ([all objections](../../results/LAYER1/check/objections.json), scripts beside it): do not register as written.** The core holds (no leak of tested laws found). To be repaired, all accepted:
+> 1. **Cousin laws** left in training give a false yes (3 of 3 made-up worlds; 33 of 71 links have a close cousin). *Whole families held out*, outer and inner folds. Two agents, each alone, list close pairs from [the laws](../../results/LAYER1/laws_for_sorting.txt) before anything is computed; a pair counts if either names it.
+> 2. **The broad kind of law** ("an optimum", "a balance") passes for the law (7 of 7 worlds). *The partner is also ranked within its own kind;* "law" may be said only if trained beats untrained there too. Kinds sorted by the same agents, beforehand.
+> 3. **Written side by side:** each tested link was written down by one author in one entry (3 of 3 worlds). *Partners from another entry only.*
+> 4. **The shuffle was too kind:** wordings of one thing in one field must move together, and one lot per shuffle must serve all folds (gate passed 5 of 12 and 9 to 20 of 100 worlds without law).
+> 5. **One verdict, V1.** V2 and V3 can say yes when nothing was learned; they go beside, with the untrained figures.
+> 6. *All laws decide,* not only the 71 links, which are too few and were looked at; the 71 are reported beside.
+> 7. "Not shown" is never read as "absent": give gain and interval. One control on real states, *law shown* (other members of the tested law stay in training).
+> 8. Arms added beside: *reworded* (learns only from pairs of one field), *names only*. Smaller shrinkage .03 added. "About 446 things and 467 law-with-two-fields combinations" goes beside "788 and 2,802". Fields are not new, laws are: a *relative* of arm A+, not A+.
+> 9. The header is out of date: the texts exist, and [INNER2](INNER2.md) has scored untrained states of 553 of the 788 on them.
+
 **The owner's question** (26 December): does HRLR have to be in the training, or can a layer be added to an already trained model? **This test answers a first part only:** can the likeness "same law, other field" be *learned* on top of a frozen model from examples of some laws, so that it holds for *other* laws? It is arm A+ of test T3 ([assessment](../assessments/hrlr/ASSESSMENT.md), section 6): an ordinary map, trained **with** supplied pairs.
 **It does not test** whether the space must be a *second* one beside the model's own, whether the model can read it and write back, whether such links can be found *without* being told pairs (which is what HRLR asks), or whether a link helps to solve anything.
 

@@ -1,0 +1,122 @@
+block   71 iso asis d 64 lam 0.8 {'s': 3.0, 'fs': 15.0} worlds 60 shuffles 19 | trained 0.082 untrained 0.072 shuffled 0.082 | sd of trained-shuffled over worlds 0.0022, sd among shuffles 0.0021, mean z 0.11 sd z 1.14 | shuffle gate p<=.05: 3 (0.050) | untrained gate: 8 (0.133) | V1 YES: 0 (0.000)
+all   71 iso asis d 64 lam 0.8 {'s': 3.0, 'fs': 15.0} worlds 60 shuffles 19 | trained 0.096 untrained 0.072 shuffled 0.082 | sd of trained-shuffled over worlds 0.0092, sd among shuffles 0.0021, mean z 7.26 sd z 4.95 | shuffle gate p<=.05: 51 (0.850) | untrained gate: 25 (0.417) | V1 YES: 24 (0.400)
+===== fields seed 1 shuffles 19 {'fs': 8.0}
+  trained           0.032 | 0.033
+  untrained         0.032 | 0.033
+  shuffled laws: mean 0.043, highest 0.053, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 1.000, against untrained p 0.5308 -> not shown
+===== fields seed 2 shuffles 19 {'fs': 8.0}
+  trained           0.055 | 0.056
+  untrained         0.042 | 0.041
+  shuffled laws: mean 0.045, highest 0.067, sd 0.009
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.150, against untrained p 0.2303 -> not shown
+===== fields seed 3 shuffles 19 {'fs': 8.0}
+  trained           0.093 | 0.086
+  untrained         0.123 | 0.106
+  shuffled laws: mean 0.084, highest 0.099, sd 0.007
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.200, against untrained p 0.9958 -> not shown
+===== fields seed 4 shuffles 19 {'fs': 8.0}
+  trained           0.025 | 0.029
+  untrained         0.039 | 0.037
+  shuffled laws: mean 0.019, highest 0.025, sd 0.003
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.200, against untrained p 0.8514 -> not shown
+===== fields seed 5 shuffles 19 {'fs': 8.0}
+  trained           0.040 | 0.043
+  untrained         0.053 | 0.050
+  shuffled laws: mean 0.048, highest 0.056, sd 0.006
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.800, against untrained p 0.8031 -> not shown
+===== fields seed 6 shuffles 19 {'fs': 8.0}
+  trained           0.056 | 0.053
+  untrained         0.039 | 0.034
+  shuffled laws: mean 0.054, highest 0.063, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.450, against untrained p 0.1272 -> not shown
+===== fields seed 7 shuffles 19 {'fs': 8.0}
+  trained           0.033 | 0.043
+  untrained         0.014 | 0.019
+  shuffled laws: mean 0.037, highest 0.046, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.800, against untrained p 0.0824 -> not shown
+===== fields seed 8 shuffles 19 {'fs': 8.0}
+  trained           0.065 | 0.065
+  untrained         0.056 | 0.050
+  shuffled laws: mean 0.046, highest 0.062, sd 0.008
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.3506 -> not shown
+===== fields seed 9 shuffles 19 {'fs': 8.0}
+  trained           0.058 | 0.054
+  untrained         0.025 | 0.029
+  shuffled laws: mean 0.064, highest 0.077, sd 0.006
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.950, against untrained p 0.0215 -> not shown
+===== fields seed 10 shuffles 19 {'fs': 8.0}
+  trained           0.026 | 0.022
+  untrained         0.039 | 0.030
+  shuffled laws: mean 0.029, highest 0.046, sd 0.008
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.650, against untrained p 0.9092 -> not shown
+===== fields seed 11 shuffles 19 {'fs': 8.0}
+  trained           0.049 | 0.046
+  untrained         0.065 | 0.053
+  shuffled laws: mean 0.042, highest 0.063, sd 0.009
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.300, against untrained p 0.9491 -> not shown
+===== fields seed 12 shuffles 19 {'fs': 8.0}
+  trained           0.035 | 0.045
+  untrained         0.042 | 0.052
+  shuffled laws: mean 0.031, highest 0.039, sd 0.004
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.300, against untrained p 0.8781 -> not shown
+===== fieldtwins seed 1 shuffles 19 {'fs': 8.0}
+  trained           0.051 | 0.052
+  untrained         0.049 | 0.050
+  shuffled laws: mean 0.047, highest 0.053, sd 0.004
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.350, against untrained p 0.4993 -> not shown
+===== fieldtwins seed 2 shuffles 19 {'fs': 8.0}
+  trained           0.039 | 0.046
+  untrained         0.055 | 0.053
+  shuffled laws: mean 0.039, highest 0.049, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.600, against untrained p 0.9251 -> not shown
+===== fieldtwins seed 3 shuffles 19 {'fs': 8.0}
+  trained           0.056 | 0.058
+  untrained         0.035 | 0.030
+  shuffled laws: mean 0.037, highest 0.046, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.0661 -> not shown
+===== fieldtwins seed 4 shuffles 19 {'fs': 8.0}
+  trained           0.051 | 0.058
+  untrained         0.014 | 0.018
+  shuffled laws: mean 0.037, highest 0.046, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.0121 -> YES
+===== fieldtwins seed 5 shuffles 19 {'fs': 8.0}
+  trained           0.021 | 0.029
+  untrained         0.018 | 0.020
+  shuffled laws: mean 0.025, highest 0.032, sd 0.004
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.800, against untrained p 0.4245 -> not shown
+===== fieldtwins seed 6 shuffles 19 {'fs': 8.0}
+  trained           0.033 | 0.046
+  untrained         0.035 | 0.043
+  shuffled laws: mean 0.026, highest 0.032, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.6601 -> not shown
+===== fieldtwins seed 7 shuffles 19 {'fs': 8.0}
+  trained           0.090 | 0.079
+  untrained         0.106 | 0.091
+  shuffled laws: mean 0.078, highest 0.088, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.8435 -> not shown
+===== fieldtwins seed 8 shuffles 19 {'fs': 8.0}
+  trained           0.051 | 0.053
+  untrained         0.044 | 0.043
+  shuffled laws: mean 0.040, highest 0.049, sd 0.006
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.050, against untrained p 0.3887 -> not shown
+===== fieldtwins seed 9 shuffles 19 {'fs': 8.0}
+  trained           0.032 | 0.035
+  untrained         0.033 | 0.027
+  shuffled laws: mean 0.024, highest 0.033, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.150, against untrained p 0.6422 -> not shown
+===== fieldtwins seed 10 shuffles 19 {'fs': 8.0}
+  trained           0.016 | 0.023
+  untrained         0.037 | 0.049
+  shuffled laws: mean 0.023, highest 0.032, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 1.000, against untrained p 0.8570 -> not shown
+===== fieldtwins seed 11 shuffles 19 {'fs': 8.0}
+  trained           0.042 | 0.053
+  untrained         0.028 | 0.041
+  shuffled laws: mean 0.038, highest 0.049, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.200, against untrained p 0.1390 -> not shown
+===== fieldtwins seed 12 shuffles 19 {'fs': 8.0}
+  trained           0.032 | 0.035
+  untrained         0.035 | 0.035
+  shuffled laws: mean 0.030, highest 0.040, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.450, against untrained p 0.5811 -> not shown

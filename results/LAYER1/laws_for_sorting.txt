@@ -1,0 +1,548 @@
+L108
+  form (first note): turning_force: dv/dt = F + f·v×k: force at right angles to speed
+  form (second note): sideways_force: v' = push + f v x k: force at right angles to speed
+  situations: [physics] Charged particle drifting in crossed fields; [earth and climate] Wind blowing along lines of equal pressure
+L104
+  form (first note): hidden_score_threshold: event when sqrt(c) G + sqrt(1-c) e < limit, G shared
+  form (second note): shared_normal_limit: y = sqrt(r) M + sqrt(1-r) e < c
+  situations: [biology and medicine] Inherited liability to a yes-or-no disease; [economics and finance] Loan defaults linked through the general economy
+L098
+  form (first note): selected_extreme: true mean of selected noisy values is lower: E[t|x] = x + s² d ln f/dx
+  form (second note): selection_bias: E true = x + s^2 d ln f/dx: chosen noisy values overstate
+  situations: [biology and medicine] Overrated effects of genes found by genome-wide search (winner's curse); [physics] Too bright stars in a survey with measuring errors (Eddington bias)
+L105
+  form (first note): least_cost_path: T(v) = min over u of (T(u) + c(u,v)); smooth: |grad T| = 1/c, sines over speeds equal
+  form (second note): shortest_path: D(p) = min over q (D(q) + c(q,p)) (or max); slope = 1/speed, n1 sin a1 = n2 sin a2
+  situations: [biology and medicine] Aligning two protein or DNA sequences by score; [engineering] Decoding a signal protected by a convolutional code; [physics] Elastic line in a disordered material (directed polymer); [biology and medicine] Finding genes in a DNA strand by hidden states; [computing] Finding quickest routes in a road or data network (Dijkstra); [earth and climate] First arrival of earthquake waves through uneven rock; [economics and finance] Freight route crossing from sea to land; [economics and finance] Goods sent partly by land and partly by sea; [physics] Light passing from air into glass; [earth and climate] Matching rock layers between two boreholes; [biology and medicine] Matching two related DNA strands; [physics] Refraction of light at a surface (Snell, Fermat)
+L048
+  form (first note): particle_pressure: p V = n R T
+  form (second note): ideal_pressure: p = n k T
+  situations: [biology and medicine] Dissolved sugar pulling water into a plant cell; [physics] Gas pressing on the walls of a vessel; [physics] Ideal gas in a box; [chemistry] Osmotic pressure of a dilute solution; [physics] Pressure of a thin gas; [chemistry] Sugar solution behind a membrane that lets only water pass
+L087
+  form (first note): recipe_closure: item available once all ingredients of one of its recipes are available
+  form (second note): recipe_closure: item available once all ingredients of one recipe are
+  situations: [computing] Which programs can be built from given packages (forward chaining); [biology and medicine] Which substances a cell can make from given nutrients (network scope)
+L047
+  form (first note): peaked_rate: y = x/(a + b x + c x²)
+  form (second note): hump_quadratic: y = x/(a + b x + c x^2)
+  situations: [computing] Computer system slowed by coordination among processors; [biology and medicine] Enzyme slowed by too much of its own substrate; [biology and medicine] Enzyme slowed by too much of its substrate (Haldane, Andrews); [computing] Work done by a computer against number of processors (Gunther)
+L009
+  form (first note): diffusion_with_loss: u_t = D lap u - k u; steady: D lap u = k u // charge_screening: lap f = -q sum of n_i z_i exp(-z_i f/T): field weakened by mobile charges, reach 1/k
+  form (second note): cable: u_t = D lap u - k u (steady: lap u = u/l^2): spreading plus proportional loss
+  situations: [engineering] Cooling fin on an engine; [physics] Electrons and ions around a charge in a plasma; [engineering] Heat flowing out along a cooling fin; [engineering] Heat running along a cooling fin while lost to air; [chemistry] Ions around a charged particle in salt water (Debye-Hueckel); [biology and medicine] Near-infrared light in living tissue; [physics] Nuclear fusion rate raised by surrounding star plasma; [chemistry] Reactant diffusing into a catalyst pore while reacting; [chemistry] Reacting molecules diffusing into a catalyst pore; [chemistry] Reaction inside a porous catalyst grain (Thiele); [chemistry] Reaction rate between ions raised by dissolved salt; [biology and medicine] Signal protein spreading from its source in an embryo while degraded; and 2 more
+L071
+  form (first note): edge_wave_count: one-way edge modes = difference of bulk integers
+  form (second note): one_way_edge_modes: number of one-way border waves = jump of an integer index
+  situations: [earth and climate] Eastward-only waves along the equator; [physics] Electrons running one way along the edge of a topological insulator; [physics] One-way currents along the edge of a topological insulator; [earth and climate] Waves running only eastward along the equator (Kelvin, Yanai)
+L069
+  form (first note): flip_parity: r = ½ (1 - exp(-2 d)): only odd number of flips shows
+  form (second note): odd_flips: r = (1 - e^(-2d))/2
+  situations: [computing] Binary signal through a chain of noisy relays; [computing] Bit errors through a chain of noisy relays; [computing] Bit passed on through many error-prone stations; [biology and medicine] Genes on one chromosome separated by crossing over; [biology and medicine] Recombination between distant genes on a chromosome; [biology and medicine] Two genes on a chromosome with random crossovers (Haldane map)
+L025
+  form (first note): diffusion: u_t = D u_xx; under oscillation i w u = D u'', depth sqrt(2D/w)
+  form (second note): diffusion: u_t = D u_xx; periodic drive gives depth sqrt(2D/w)
+  situations: [physics] Alternating current in a thick conductor; [earth and climate] Wind-driven surface layer of the ocean
+L003
+  form (first note): pull_against_jitter: mean alignment = coth(u) - 1/u, u = pull/thermal energy
+  form (second note): aligned_rods: <cos> = coth u - 1/u
+  situations: [chemistry] DNA-like flexible chain pulled at its ends; [physics] Gas of small magnets in an outer field; [physics] Magnetic moments aligned by a field; [chemistry] Rubber or DNA strand of free links being pulled
+L054
+  form (first note): load_on_survivors: load = N x (1 - F(x)), greatest at max of x (1 - F(x))
+  form (second note): level_times_survivors: L = x (1 - F(x)): greatest load on survivors
+  situations: [economics and finance] Best single price when buyers differ in what they would pay; [engineering] Rope of parallel fibres under a load (fibre bundle); [computing] Server farm where failed machines pass their load to the rest; [engineering] Strength of a bundle of threads of unequal strength
+L041
+  form (first note): stores_in_row: x_i' = k_(i-1) x_(i-1) - k_i x_i: first-order steps one after another (gamma when equal)
+  form (second note): gamma_chain: n equal steps at rate k: P(n-th step by t) = P(Poisson(kt) >= n)
+  situations: [biology and medicine] Cells killed by radiation; [chemistry] Darkening of a photographic grain by several light quanta; [brain and mind] Eye cells and brain reporting a very faint flash; [brain and mind] Seeing a very faint flash (Hecht, Shlaer, Pirenne)
+L070
+  form (first note): best_load: max sum v_i z_i with sum w_i z_i <= W, z_i = 0 or 1
+  form (second note): one_limit_choice: max sum v_i, sum w_i <= W, whole items
+  situations: [economics and finance] Choosing projects within a fixed budget; [engineering] Loading the most valuable cargo within a weight limit
+L031
+  form (first note): mixed_exponentials: Z(t) = sum p_i exp(-k_i t): -d ln Z/dt = mean k, falling at the variance of k
+  form (second note): exponential_mixture: S = sum p_i e^(-r_i t): -(ln S)' = mean r, falls at variance
+  situations: [economics and finance] Bond price, duration and convexity; [physics] Energy levels in heat: partition function, mean energy, heat capacity
+L051
+  form (first note): two_state_pair_energy: s_i = ±1, energy = -sum J_ij s_i s_j - sum h_i s_i (or products of more), low energy favoured
+  form (second note): ising_energy: lowest or thermal state of E = -sum J s_i s_j(..) - sum h s, s = +-1
+  situations: [physics] Chain of magnetic atoms with neighbour coupling; [chemistry] Coiled and helical stretches in a protein chain (Zimm-Bragg); [computing] Decoding a message from noisy check signals; [computing] Decoding a message sent over a noisy channel with a parity-check code; [physics] Disordered magnet with random couplings; [engineering] Dividing a circuit between two chips with fewest wires; [biology and medicine] Double helix or protein helix melting; [physics] Lowest-energy state of a magnet with mixed couplings; [physics] Magnet forced to have equal numbers of up and down spins; [physics] Magnet with many mixed couplings (spin glass); [physics] Magnet with random couplings among groups of spins; [physics] Magnet with random many-spin couplings; and 8 more
+L093
+  form (first note): potential_network: flow_ij = g_ij (v_i - v_j + b_ij), flows balance at every node; layers in series, divider // pressure_minus_osmotic: J = L (dp - s·dq)
+  form (second note): resistor_network: i = g (v_a - v_b - e), sum i = 0 at nodes; series: difference/sum of resistances
+  situations: [biology and medicine] Bacterial growth limited by nutrient supply and by protein making; [biology and medicine] Blood flow through the organs of the body; [engineering] Cold vessel guarded by several thin metal shields; [physics] Current through a network of resistors; [physics] Current through two resistors in series; [physics] Electric current through resistors in series; [biology and medicine] Fluid leaving blood capillaries; [engineering] Fresh water pressed from sea water through a membrane; [earth and climate] Greenhouse layers of an atmosphere (layer model); [biology and medicine] Growth rate of bacteria limited by nutrient supply and protein making; [earth and climate] Heights of points from many levelling measurements; [engineering] Reflecting-free foil shields around a cold vessel; and 5 more
+L015
+  form (first note): common_tangent: min mean f at fixed mean x, f non-convex: two states on one tangent
+  form (second note): common_tangent: min average f(x) at fixed mean x: two states on one tangent
+  situations: [chemistry] Liquid mixture splitting into two phases; [ecology] Region dividing its land between farming and nature
+L084
+  form (first note): random_trapping: transmission along line falls as exp(-L/x) by random scattering
+  form (second note): random_localisation: repeated random scattering on a line: amplitude ~ exp(-x/l)
+  situations: [physics] Electron stuck in a disordered thin wire; [earth and climate] Water waves stopped by an irregular sea bed
+L085
+  form (first note): random_pairs: p², 2pq, q²: mixed² = 4 × product of pure
+  form (second note): random_pairs: p^2, 2pq, q^2: mixed^2 = 4 x product
+  situations: [biology and medicine] Genotypes in a randomly mating population; [biology and medicine] Genotypes under random mating; [biology and medicine] Genotypes under random mating (Hardy-Weinberg); [chemistry] Hydrogen and deuterium mixed to H2, HD and D2; [chemistry] Hydrogen molecules after full mixing of light and heavy hydrogen; [chemistry] Molecules of light and heavy hydrogen after free exchange of atoms
+L018
+  form (first note): comparative_advantage: trade pays both when own cost ratios a1/b1 ≠ a2/b2
+  form (second note): constant_yield_specialise: each specialises where its cost ratio is lower
+  situations: [biology and medicine] Plant and fungus trading sugar for phosphorus; [economics and finance] Two countries trading goods
+L092
+  form (first note): remainders_fix_value: x mod p_i known for several periods p_i fixes x
+  form (second note): residues_code: x known modulo several periods p_i; together fixes x
+  situations: [engineering] Distance measured with several radio or light wavelengths; [brain and mind] Position coded by grid cells of several spacings
+L080
+  form (first note): pressure_as_speed_squared: force per area p = k v² (or flow = area × root of pressure drop)
+  form (second note): pressure_speed_squared: p = c v^2: load per area or pressure drop goes with speed squared
+  situations: [engineering] Cruising speed of aircraft; [biology and medicine] Cruising speed of birds and insects; [biology and medicine] Narrowed heart valve; [engineering] Sluice or orifice plate in a pipe
+L115
+  form (first note): sphere_mixture: (c - m)/(c + 2m) = share × (g - m)/(g + 2m)
+  form (second note): sphere_mixture: (c-m)/(c+2m) = f (g-m)/(g+2m)
+  situations: [biology and medicine] Blood with its cells conducting electricity; [engineering] Dielectric constant of a composite material; [biology and medicine] Electrical conductivity of blood; [biology and medicine] Electrical conductivity of blood with cells; [earth and climate] Permeability of sandstone with clay lumps; [engineering] Rubber or plastic filled with grains conducting heat
+L086
+  form (first note): loss_plus_information: min E[loss] + b·I(x; y)
+  form (second note): rate_limited_information: min loss + price x mutual information
+  situations: [computing] Compressing a signal with limited capacity and least distortion; [economics and finance] Consumer choosing with limited attention
+L035
+  form (first note): constant_product_of_carriers: n·p = K, n - p = D fixed surplus charge
+  form (second note): fixed_ion_product: n p = K, n - p = fixed surplus
+  situations: [chemistry] Acid and base in water; [chemistry] Acid or base in water; [biology and medicine] Cell or cartilage with charged molecules that cannot leave; [physics] Doped semiconductor; [physics] Electrons and holes in a semiconductor; [chemistry] Ion-exchange resin in salt water; [chemistry] Salt solution next to a membrane-bound charge (Donnan); [chemistry] Water splitting into acid and base ions
+L095
+  form (first note): running_sum_of_squares: V(T)² T = sum v_i² t_i, so layer value from differences
+  form (second note): running_square_sum: V^2 T = sum v_i^2 t_i
+  situations: [economics and finance] Expected volatility between two dates, from option prices; [earth and climate] Seismic velocity of one rock layer, from reflections (Dix)
+L032
+  form (first note): used_fractions_add: integral r(x) dt = 1, r(x) = 1/life at level x; with r = (x-x0)/K or R^(x-x0)
+  form (second note): fatigue_fractions: sum t_i/L(level_i) = 1: used shares of life add
+  situations: [biology and medicine] Animal exposed to several poisons that act alike; [biology and medicine] Joint effect of similar drugs or poisons (Loewe additivity); [engineering] Metal fatigue under mixed loads (Miner); [engineering] Metal part loaded at several stress levels
+L101
+  form (first note): share_entropy: H = -sum p ln p, also ln n - H; splits between and within groups
+  form (second note): share_log_share: H = -sum p ln p (and ln n - H)
+  situations: [ecology] Diversity of species in a community (Shannon); [chemistry] Entropy of mixing of ideal gases or alloys; [economics and finance] Income inequality among persons (Theil index); [economics and finance] Income inequality measured by Theil; [chemistry] Mixing of different gases; [computing] Shortest storage of a stream of sensor readings; [computing] Unused capacity of a message source with unequal signs
+L081
+  form (first note): act_above_cost_ratio: act when p > C/(C + B), C needless-action cost, B net benefit
+  form (second note): probability_cost_rule: act iff p > C/L
+  situations: [biology and medicine] Bodily alarm such as fever, vomiting or flight (smoke-detector principle); [biology and medicine] Doctor treating a patient whose illness is uncertain; [earth and climate] Farmer protecting a crop against forecast frost; [earth and climate] Protecting an orchard against forecast frost (cost-loss model); [economics and finance] Stocking perishable goods for unknown demand (newsvendor); [biology and medicine] Treating a patient whose diagnosis is uncertain; [earth and climate] When to protect against forecast bad weather; [biology and medicine] When to treat a patient whose illness is uncertain
+L124
+  form (first note): self_consistent_mean: m = F(h + J m), F an S-shaped share function such as tanh or a spread of thresholds
+  form (second note): mean_field_tanh: m = tanh(b(h + J m)): units follow the average // threshold_share: x = F(x + h), F = distribution of own limits
+  situations: [physics] Disordered magnet flipping in avalanches (zero-temperature random field); [physics] Ferromagnet in which each atom feels the average magnetisation; [social science] Joining a riot once enough others have joined (Granovetter); [physics] Magnet in which every atom feels the average (Curie-Weiss); [physics] Magnet with every spin feeling the average; [physics] Magnet with random local fields flipping in avalanches; [social science] Opinions or habits under social pressure (Brock-Durlauf); [social science] People choosing under pressure to conform; [social science] People making a yes-or-no choice who want to conform; [social science] Riot or fashion in which each person joins once enough others have; [social science] Riot or fashion starting when enough others join; [physics] Slowly driven magnet with random local fields (crackling noise)
+L021
+  form (first note): covering_sets: fewest or smallest set of j with sum_j a_ij z_j >= 1 for every i
+  form (second note): covering_sets: fewest (smallest) set meeting every requirement
+  situations: [engineering] Choosing few fire station sites that reach all districts; [biology and medicine] Choosing few gene markers that stand for all others; [engineering] Failures that bring down a plant (fault tree); [biology and medicine] Gene deletions that stop a metabolic function (minimal cut sets)
+L040
+  form (first note): fewer_fixed_more_response: |dx/dp| with y free >= |dx/dp| with y fixed at an optimum
+  form (second note): freed_response: response at optimum larger the fewer things are fixed
+  situations: [chemistry] Chemical balance reacting to pressure with reaction blocked or free; [physics] Compressing a gas quickly or slowly; [economics and finance] Demand in the short and long run; [economics and finance] Firm reacting to a price with fixed or free machinery; [economics and finance] Firm reacting to prices in the short and long run; [physics] Gas heated at fixed volume or at fixed pressure
+L039
+  form (first note): frequency_samples: y(k) = integral f(x) exp(-i k x) dx for some k: find f
+  form (second note): fourier_samples: each measurement = one component F(k) = int f e^(-ikx)
+  situations: [biology and medicine] Magnetic resonance imaging; [biology and medicine] Magnetic resonance picture of the body; [biology and medicine] Magnetic resonance pictures of the body; [physics] Pictures of the sky from pairs of radio telescopes; [physics] Radio image from an array of telescopes; [physics] Radio telescope made of many dishes
+L103
+  form (first note): variance_of_sum: var(sum) = sum of variances + covariances; mean: s²(1/n + (1-1/n) c)
+  form (second note): shared_noise_average: Var(mean) = s^2 (1/n + (1-1/n) c)
+  situations: [brain and mind] Average of many nerve cells whose noise is partly shared; [brain and mind] Averaging many nerve cells with shared noise; [brain and mind] Averaging many neurons with common noise; [economics and finance] Portfolio of many shares moving with the market; [economics and finance] Portfolio of many stocks; [economics and finance] Risk of a fund with many equally correlated shares; [ecology] Steadier yield of a meadow with many species; [ecology] Steadiness of total catch from many fish stocks (portfolio effect)
+L016
+  form (first note): one_of_two_is_zero: x >= 0, y >= 0, x·y = 0, y = slack at x
+  form (second note): complementarity: x >= 0, y >= 0, x y = 0
+  situations: [engineering] Bodies pressed together where they touch; [physics] Current in a network with diodes and voltage sources; [physics] Elastic skin stretched over an obstacle; [physics] Electric circuit with diodes and batteries; [economics and finance] Markets for goods that may be in excess supply; [economics and finance] Option that may be used at any time before expiry; [economics and finance] Trade between regions with transport costs; [economics and finance] Trade of one good between regions with freight costs
+L121
+  form (first note): take_if_above_average: take type i exactly when e_i/h_i > best overall rate
+  form (second note): take_if_above_average: take type i iff e_i/h_i > best overall rate
+  situations: [ecology] Animal deciding which prey types to take; [economics and finance] Contractor deciding which jobs to accept; [ecology] Predator choosing which prey to take; [economics and finance] Single contractor choosing which orders to accept
+L065
+  form (first note): minus_neighbours: y_i = x_i - sum w_ij x_j
+  form (second note): neighbour_subtraction: y = x - sum w x_neighbours
+  situations: [computing] Picture compression by prediction from neighbouring points; [brain and mind] Retina sending contrast against the surroundings; [brain and mind] Retina subtracting the average of the surroundings; [computing] Video or image compression sending only prediction errors
+L122
+  form (first note): tangent_transform: g(p) = max over x of (p x - f(x))
+  form (second note): tangent_transform: g(p) = max_x (p x - f(x))
+  situations: [physics] Gibbs energy as a function of pressure instead of volume; [economics and finance] Profit as a function of price instead of output
+L046
+  form (first note): x_exp_minus_x: y = x exp(-b x)
+  form (second note): hump_exponential: y = x e^(-b x)
+  situations: [computing] Computers sending at random on a shared radio channel; [biology and medicine] Contigs in random piecing together of a genome; [computing] Messages sent at random slots over one radio channel; [biology and medicine] Number of unjoined pieces in random DNA sequencing (Lander-Waterman); [physics] Particle counter in which each particle prolongs the blind time; [physics] Pulses recorded by a counter whose dead time is prolonged by each hit; [physics] Radiation counter whose dead time restarts (paralysable); [ecology] Recruits from young animals settling on random sites, crowded sites failing; [ecology] Salmon eggs suffering more from more parents; [computing] Shared radio channel without coordination (slotted ALOHA); [ecology] Young fish surviving from many spawners (Ricker)
+L050
+  form (first note): least_border_energy: min sum g_ij A_ij over arrangements of regions
+  form (second note): interface_energy: min sum of areas x border tensions
+  situations: [biology and medicine] Mixed cells of two tissues sorting themselves out; [biology and medicine] Mixed embryonic cells sorting into layers (Steinberg); [biology and medicine] Mixed embryonic cells sorting themselves into layers; [physics] Mixed immiscible liquids separating into drop within drop; [physics] Oil and water separating; [physics] Two liquids that do not mix, such as oil and water
+L110
+  form (first note): waves_in_a_well: i u_t = -a u_zz + V(z) u; steady: -a u'' + V u = E u
+  form (second note): schrodinger: i u_t = -a u_zz + V(z) u; parabolic V: levels (2n+1) b // slab_guide: tan(k h) = ratio x g/k: slow layer traps waves at certain angles
+  situations: [earth and climate] Earthquake waves with sideways motion in a soft surface layer; [physics] Light guided in a flat glass layer; [physics] Quantum particle in a spring-like well; [earth and climate] Waves trapped along the equator
+L094
+  form (first note): held_part_of_time: speed = v/(1 + k), (1 + k) c_t + v c_x = D c_xx
+  form (second note): retardation: speed = v/(1+k), k = held share/moving share
+  situations: [earth and climate] Pollutant moving with groundwater; [earth and climate] Pollutant slowed by sticking to soil grains; [brain and mind] Slow supply of skeleton proteins along a nerve fibre; [chemistry] Substance band in a chromatography column; [chemistry] Substance moving through a separation column
+L123
+  form (first note): sum_of_two_way_switches: y = sum of switches, each on above a_i, off below b_i
+  form (second note): threshold_loops: y = sum of on-off switches, each with own up and down limit
+  situations: [economics and finance] Exporters that enter and leave a market at different exchange rates; [economics and finance] Firms entering and leaving a market as the exchange rate changes; [economics and finance] Firms entering and leaving an export market; [physics] Magnetic material made of switching domains (Preisach); [physics] Magnetic material taken through changing fields; [physics] Magnetised iron with memory of past fields; [earth and climate] Soil holding different water when wetting or drying; [earth and climate] Water content of soil on wetting and drying
+L136
+  form (first note): strip_on_soft_bed: K w'''' + k w = load
+  form (second note): winkler_beam: K w'''' + k w = load
+  situations: [earth and climate] Bending of the earth's crust under a volcano or ice; [earth and climate] Earth's crust bending under a volcano; [earth and climate] Ocean floor bent under a volcanic island; [engineering] Railway rail bending under a wheel; [engineering] Railway rail on ballast (Winkler); [engineering] Railway rail resting on ballast under a wheel
+L058
+  form (first note): exponential_weights: n_i proportional to exp(v_i/T); same as v_i - v_j = T ln(n_i/n_j) // log_response: dy = k dx/x, y = k ln(x/x0)
+  form (second note): exponential_weights: p_i = e^(v_i/T)/sum e^(v_j/T) // log_ratio: dy = k dx/x: y2 - y1 = k ln(x2/x1)
+  situations: [chemistry] Battery made of two different concentrations of a salt; [economics and finance] Benefit felt from more money (Daniel Bernoulli); [brain and mind] Brightness or weight as felt; [economics and finance] Choice among products (multinomial logit); [social science] Commuting trips between zones of a city; [chemistry] Electrode measuring acidity across a glass film; [physics] Energy of molecules exchanging in collisions; [physics] Energy passed around in molecular collisions; [biology and medicine] Genotypes in a small population under mutation, selection and drift; [brain and mind] Just noticeable difference growing with stimulus; [biology and medicine] Long-run genotype of a small population under weak mutation; [physics] Molecule in energy levels at a temperature; and 17 more
+L013
+  form (first note): information_rate: R = integral log2(1 + S/N) df
+  form (second note): channel_rate: C = int log2(1 + S/N) df
+  situations: [brain and mind] Light-sensing cell of a fly; [engineering] Telephone line with noise
+L036
+  form (first note): floating_balance: weight of displaced medium = weight of body
+  form (second note): floating_balance: weight of body = weight of displaced medium
+  situations: [engineering] Loaded ships floating in water; [earth and climate] Mountains with deep light roots
+L076
+  form (first note): random_links_cluster: links open with probability p; giant cluster above threshold p_c
+  form (second note): percolation: links open with probability p: giant cluster beyond threshold
+  situations: [chemistry] Branching molecules linking into a gel; [biology and medicine] Epidemic among people who each have the same number of contacts; [biology and medicine] Epidemic on a network of contacts; [earth and climate] Fluid finding a way through a porous rock with random open passages; [earth and climate] Fluid soaking a porous rock with randomly open pores; [chemistry] Gel formation from branched units; [ecology] Habitat patches left connected after random clearing; [computing] Internet falling apart when routers fail at random; [biology and medicine] Large outbreak on a random contact network; [chemistry] Liquid turning into gel when branched molecules join (Flory-Stockmayer); [physics] Metal grains conducting through an insulating mix; [ecology] Plant disease spreading between neighbours in an orchard
+L029
+  form (first note): own_distribution_map: y = F(x), F the cumulative distribution of x: y uniform
+  form (second note): equalised_response: y = F(x), F = cumulative distribution of x
+  situations: [computing] Contrast enhancement of a digital picture; [computing] Contrast enhancement of images (histogram equalisation); [brain and mind] Fly's eye cell turning contrast into voltage; [computing] Picture adjusted so that all grey levels are used equally; [brain and mind] Response curve of a fly's contrast-sensitive eye cell; [brain and mind] Response curve of a nerve cell in the fly eye
+L129
+  form (first note): two_opposite_beams: dI/dx = -(K+S) I + S J, -dJ/dx = -(K+S) J + S I
+  form (second note): two_stream: I' = -(k+s) I + s J, -J' = -(k+s) J + s I
+  situations: [earth and climate] Cloud layer over the ground; [engineering] Light in a layer of paint; [engineering] Paint layer over a wall; [earth and climate] Sunlight in a cloud
+L045
+  form (first note): hoop_stress: s = p r/h
+  form (second note): hoop_stress: s = p r/t
+  situations: [engineering] Boiler or pipe wall under pressure; [biology and medicine] Bulging artery wall
+L006
+  form (first note): two_stable_states_front: u_t = D u_xx + k u (1 - u)(u - a)
+  form (second note): bistable_front: u_t = D u_xx + k u(1-u)(u-a): border between two stable states
+  situations: [physics] Domain wall in a magnet or ordered alloy; [biology and medicine] Hybrid zone between two races with weak hybrids
+L135
+  form (first note): least_weighted_distance: min sum w_ij |x_i - x_j|, some points fixed
+  form (second note): weighted_distance_point: min sum w |x - p|: unit pulls times weights balance
+  situations: [brain and mind] Placement of brain areas to save nerve wiring; [engineering] Placement of parts on a chip to save wire
+L075
+  form (first note): sine_pull: m x'' + d x' + K sin x = F (m, d or F may be zero)
+  form (second note): pendulum: m x'' + d x' + K sin x = P (m, d or P may be 0)
+  situations: [physics] Heavy spinning top; [physics] Pendulum swinging; [engineering] Shape of a strongly bent thin rod (Euler elastica); [physics] Swinging of a pendulum (Kirchhoff analogy); [engineering] Thin strip bent into a loop by end forces; [biology and medicine] Twisted and bent DNA strand
+L030
+  form (first note): exponential_change: dx/ds = r x, x = x0 exp(integral r ds); untouched share = exp(-mean hits)
+  form (second note): exponential: dN/dx = -k N: N = N0 e^(-mean hits or summed rate); growth with sign reversed
+  situations: [other] Aircraft searching the sea at random for a boat; [computing] Counting distinct entries in a data stream by a bit table; [biology and medicine] Counting molecules by random tags or droplets; [ecology] Fish removed from a pond by repeated catches (Leslie, DeLury); [engineering] Gas field emptied by production (pressure decline); [computing] Hash table filled at random; [ecology] Hosts escaping randomly searching parasitoid wasps (Nicholson-Bailey); [ecology] Hosts that escape all searching parasites; [economics and finance] Jobseekers applying at random to vacancies (urn-ball matching); [physics] Light passing straight through a haze; [chemistry] Light passing through a coloured solution; [ecology] Parasitic wasps searching at random for hosts; and 4 more
+L117
+  form (first note): stock_flow_stay: L = q·W: amount present = flow × mean stay
+  form (second note): stock_flow_time: stock = flow x mean stay
+  situations: [biology and medicine] Blood in an organ, flow and transit time (central volume principle); [engineering] Customers waiting in a system; [economics and finance] Goods held in a warehouse; [economics and finance] Money circulating in an economy; [economics and finance] Money stock and yearly spending (velocity of money); [engineering] Number of customers in a queueing system; [biology and medicine] Number of people living with a disease; [biology and medicine] People living with a disease; [computing] Requests inside a computer system (Little); [earth and climate] Salt or an element dissolved in the ocean; [earth and climate] Water in a lake with inflow and outflow; [earth and climate] Water vapour in the air and its residence time
+L012
+  form (first note): chance_over_cost_order: check in falling order of p_i/c_i
+  form (second note): chance_per_cost_order: check in falling order of p_i/c_i
+  situations: [engineering] Order of checks to find the faulty part of a machine; [biology and medicine] Order of tests to find the cause of a complaint
+L128
+  form (first note): two_bells_one_cut: hit = P(x > c | signal), false alarm = P(x > c | noise), c free
+  form (second note): two_noisy_piles: yes iff x > c: P = 1 - F(c) under noise or signal
+  situations: [brain and mind] Person deciding whether a faint tone was heard; [brain and mind] Person deciding whether a faint tone was there (signal detection); [biology and medicine] Physician reading a scan for disease; [engineering] Radar deciding between echo and noise; [engineering] Radar operator deciding whether an echo is present
+L010
+  form (first note): no_answer_before_cause: real part = principal integral of imaginary part over all frequencies
+  form (second note): causal_pair: Re F(w) = (1/pi) P int Im F/(w'-w): causality links both parts
+  situations: [engineering] Amplifier's gain and phase shift; [physics] Glass absorbing and slowing light
+L017
+  form (first note): inside_from_edge_voltages: div(c grad u) = 0: find c from edge currents and voltages
+  form (second note): conductivity_from_edge: div(c grad u) = 0: find c from edge currents and voltages
+  situations: [earth and climate] Finding ground layers by currents through electrodes in the soil; [earth and climate] Ground survey with electrodes along the surface; [biology and medicine] Imaging the lungs by currents through the skin; [biology and medicine] Lung picture from electrodes around the chest
+L027
+  form (first note): split_share: x²/(1 - x) = K/c, that is a·b/ab = K
+  form (second note): dissociation_square: x^2/(1-x) = K/c
+  situations: [physics] Atoms losing electrons in a star's atmosphere; [physics] Atoms losing electrons in stars (Saha); [physics] Hydrogen gas ionised in a star; [chemistry] Weak acid splitting in water; [chemistry] Weak acid splitting in water (Ostwald dilution law)
+L091
+  form (first note): reservation_level: accept x >= r with cost = E[max(x - r, 0)]
+  form (second note): reservation_level: stop at first x > r, cost = E (x - r)+
+  situations: [ecology] Animal inspecting mates one after another at a cost; [ecology] Female choosing among males met one after another; [ecology] Female inspecting males one after another; [economics and finance] Jobseeker with a reservation wage; [economics and finance] Person looking for a job, wage by wage; [economics and finance] Unemployed worker looking through wage offers
+L127
+  form (first note): tree_distances: d(i,j) = sum of branch lengths on path; four-point condition
+  form (second note): tree_distances: d(a,b) = sum of branch lengths; four-point condition
+  situations: [biology and medicine] Family tree of species from differences between them; [biology and medicine] Finding the family tree of species from their differences; [computing] Finding the hidden tree of routers from losses at the receivers; [computing] Hidden branching of a computer network from end-to-end delays
+L056
+  form (first note): field_round_a_line: v = s/(2 pi r), pieces add as dl × r/r³
+  form (second note): line_source_field: field circles a line: B = k I/(2 pi r), pieces inverse square
+  situations: [engineering] Air flow induced by the trailing vortices of a wing; [engineering] Air swirling around the trailing vortex of a wing; [physics] Magnetic field around a wire; [physics] Magnetic field around current-carrying wires
+L024
+  form (first note): neighbours_differ: c_i ≠ c_j for every linked pair, few labels
+  form (second note): different_neighbours: linked units need different labels out of q
+  situations: [physics] Antiferromagnet with several spin states (Potts); [engineering] Assigning radio frequencies to transmitters; [computing] Assigning variables to processor registers; [engineering] Giving radio channels to stations so that neighbours differ
+L042
+  form (first note): gamma_mixed_counts: count Poisson with gamma rate: variance = m + m²/k
+  form (second note): gamma_mixed_counts: counts with gamma-spread rate: var = m + m^2/k
+  situations: [biology and medicine] Offspring infections per case in uneven outbreaks; [physics] Photons counted from fluctuating thermal light; [social science] Repeated accidents of drivers of different proneness; [biology and medicine] Worms per host, unevenly spread
+L067
+  form (first note): difference_of_normals: P(X > Y) = Phi((m1 - m2)/sqrt(s1² + s2²))
+  form (second note): noisy_comparison: P(X>Y) = Phi((a-b)/sqrt(s^2+t^2))
+  situations: [engineering] Failure of a part whose strength and load both vary; [brain and mind] Preferring one of two things on repeated comparison (Thurstone)
+L020
+  form (first note): counterflow_exchange: C1 T1' = -U (T1 - T2), C2 T2' = -U (T1 - T2), streams opposed
+  form (second note): counterflow_exchange: dA/dx = k(B-A), streams opposite: exchange by local difference
+  situations: [engineering] Counterflow heat exchanger; [biology and medicine] Fish gill with blood and water in opposite directions; [biology and medicine] Gills of a fish; [engineering] Heat exchanger with opposite streams; [engineering] Heat passing between two opposite streams in an exchanger; [biology and medicine] Oxygen passing into blood in fish gills
+L007
+  form (first note): even_spacing_interference: N equal sources or reflectors at spacing d add when path difference = whole waves
+  form (second note): bragg_spacing: equal spacing d: contributions add when 2 d sin a = n l
+  situations: [earth and climate] Radar echo from the sea surface; [engineering] Radio antenna made of many equal elements in a row; [earth and climate] Sea waves reflected by a row of sandbars; [physics] X-ray reflections from a crystal; [physics] X-rays reflected by layers of atoms; [physics] X-rays reflected from a crystal
+L133
+  form (first note): tube_radius: min a r² + b q²/r⁴: q proportional to r³
+  form (second note): upkeep_drive_width: min a r^2 + b Q^2/r^4: Q ~ r^3
+  situations: [engineering] Cheapest width of an oil pipeline with smooth flow; [biology and medicine] Width of blood vessels; [biology and medicine] Width of blood vessels (Murray); [engineering] Width of oil pipelines with slow, smooth flow
+L061
+  form (first note): local_belief_passing: message i to j = combination of all other messages to i, iterated until consistent
+  form (second note): message_passing: local belief m_ij = f(h_i, m_ki): sent along links until they agree
+  situations: [computing] Decoding a sparse check code by passing messages; [physics] Magnet treated with neighbour-exact mean fields
+L112
+  form (first note): small_bodies_escape: ln(c/c0) = 2 g V/(r k T)
+  form (second note): small_body_escape: ln(ratio) = 2 g V/(r k T)
+  situations: [earth and climate] Tiny cloud droplets; [chemistry] Very fine drug grains
+L004
+  form (first note): leave_at_average_rate: max g(t)/(t + d): g'(t) = g(t)/(t + d)
+  form (second note): average_rate_stop: max g(t)/(t + T): g'(t) = g/(t+T)
+  situations: [ecology] Animal feeding in patches with travel between them; [ecology] Animal foraging in patches; [ecology] Animal leaving a patch that runs empty (marginal value theorem); [engineering] Batch filter that clogs and must be cleaned; [engineering] Batch reactor that must be emptied and cleaned between runs; [economics and finance] Forest cut repeatedly for the largest average yield; [brain and mind] Recalling members of a category from memory; [ecology] When a foraging animal should leave a food patch; [engineering] When to stop a batch reactor and refill it
+L088
+  form (first note): held_at_zero: W(n+1) = max(0, W(n) + X(n)); mean step negative: exponential profile
+  form (second note): reflected_walk: W -> max(0, W + step), mean step < 0: tail ~ e^(-c w)
+  situations: [physics] Air above the ground held by gravity; [physics] Air density falling with height; [physics] Air or fine particles above the ground held by gravity; [social science] City sizes with random growth and a minimum size; [engineering] Waiting line in a nearly overloaded service; [economics and finance] Wealth above a minimum income floor
+L062
+  form (first note): two_source_mixture: m = f a + (1 - f) b, f = (m - b)/(a - b)
+  form (second note): mixture_line: m = f a + (1-f) b
+  situations: [biology and medicine] Share of each breath that takes no part in gas exchange; [earth and climate] Share of old ground water in a river flood, from isotopes; [earth and climate] Share of old groundwater in a flooding stream; [ecology] Shares of two foods in an animal's diet found from isotopes; [chemistry] Shares of two phases at a point of a phase diagram; [engineering] Shares of two phases in an alloy (lever rule)
+L044
+  form (first note): greatest_work_share: share <= 1 - Tc/Th
+  form (second note): heat_engine_limit: usable share = 1 - T2/T1
+  situations: [earth and climate] Hurricane driven by warm sea and cold upper air; [engineering] Steam power station
+L130
+  form (first note): unbroken_runs: order rows so that each column's ones are consecutive
+  form (second note): unbroken_runs: order in which each feature fills one unbroken run
+  situations: [biology and medicine] Ordering DNA fragments by the markers they carry; [social science] Ordering graves by the types of goods in them (Petrie)
+L118
+  form (first note): marginal_growth_is_discount: F'(x) = d
+  form (second note): stock_interest_rule: f'(x) = d
+  situations: [economics and finance] Capital stock of an economy in long-run optimum; [ecology] Fish stock kept by an owner who discounts the future
+L052
+  form (first note): larger_plus_one_if_equal: s = max(a, b), or a + 1 if a = b
+  form (second note): join_order_number: join(a,b) = max(a,b), or a+1 if a = b
+  situations: [earth and climate] Order of a stream in a river network (Horton-Strahler); [computing] Registers needed to compute an expression (Ershov number)
+L063
+  form (first note): log_odds_add: log odds after = log odds before + sum of evidence weights
+  form (second note): multiplied_shares: p_i' = p_i w_i/sum p_j w_j (two kinds: log-odds add up)
+  situations: [biology and medicine] Diagnosing a disease from symptoms; [earth and climate] Searching a map for hidden ore
+L096
+  form (first note): saturation: y = x/(1+x), same as y/(1-y) = x or share a/(a+b): places or servers that can be busy
+  form (second note): saturation: y = x/(1+x): odds y/(1-y) = x (x = supply/constant, on-rate/off-rate, e^(a-b))
+  situations: [chemistry] Acid group losing its proton; [biology and medicine] Drug and blocking drug competing for one receptor; [biology and medicine] Drug molecules occupying receptors on a cell; [chemistry] Gas molecules adsorbing on a solid surface; [chemistry] Gas molecules covering a surface (Langmuir); [physics] Geiger counter with a fixed dead time after each count; [biology and medicine] Ion channel opening and closing; [engineering] Machine that breaks down and is repaired; [engineering] Mean number waiting at a busy server; [biology and medicine] Molecule binding to a single site; [brain and mind] Nerve cell firing with an absolute refractory period; [physics] Occupation of electron states in a solid; and 14 more
+L119
+  form (first note): rate_for_amount: k lap u = grad p - load, div u = 0, u shift or speed
+  form (second note): stokes_elastic: k lap u = grad p - load, div u = 0 (u displacement or velocity)
+  situations: [engineering] Buckling of an elastic plate in a softer medium; [earth and climate] Folding of rock layers over millions of years; [engineering] Rubber block under load; [earth and climate] Slow creep of hot rock in the Earth's mantle
+L066
+  form (first note): noise_through_stages: F = F1 + (F2-1)/g1 + (F3-1)/(g1 g2)
+  form (second note): noise_chain: F = F1 + (F2-1)/g1 + (F3-1)/(g1 g2)
+  situations: [engineering] Radio receiver made of several amplifiers in a row; [biology and medicine] X-ray picture chain: screen, lens, camera
+L005
+  form (first note): barrier_exponential: k = A exp(-E/T), E may fall linearly with force; d ln k/dT = E/T²
+  form (second note): barrier_exponential: k = A exp(-E/kT), E lowered by force; ln k has slope E/kT^2
+  situations: [biology and medicine] Drug binding strength against temperature; [earth and climate] Water vapour in saturated air against temperature
+L077
+  form (first note): fading_direction: <R²> = 2 P L - 2 P² (1 - exp(-L/P)): direction memory exp(-s/P)
+  form (second note): persistent_walk: <R^2> = 2PL - 2P^2(1 - e^(-L/P))
+  situations: [biology and medicine] Cell crawling with slowly changing direction; [biology and medicine] Crawling cell that keeps its direction for a while; [chemistry] Semi-stiff polymer chain in solution; [chemistry] Stiff polymer chain
+L055
+  form (first note): quadratic_peak: y = x (a - b x) = a x - b x², top a²/(4b) at x = a/(2b)
+  form (second note): linear_drop_product: y = x (a - b x): greatest at half // line_nucleus: E = a r - b r^2: barrier at r = a/(2b)
+  situations: [physics] Battery feeding a load; [physics] Battery giving greatest power to a load; [engineering] Crack in a loaded plate (Griffith); [engineering] Crack in a stretched glass plate; [ecology] Fish stock with logistic growth; [biology and medicine] Hole opening in a stretched cell membrane; [physics] Island of a new layer on a crystal face; [ecology] Largest lasting catch from a fish stock; [physics] Largest power drawn from a battery with inner resistance; [economics and finance] Largest sales revenue with a falling demand line; [engineering] Largest traffic flow on a road; [economics and finance] Monopolist facing a straight demand line; and 6 more
+L111
+  form (first note): stages_in_line: output rate = 1/max t_i, passage time = sum t_i
+  form (second note): slowest_stage: rate = min stage rate, passage = sum of stage times
+  situations: [engineering] Assembly line; [computing] Processor working on several instructions in stages
+L008
+  form (first note): self_made_exponential_source: lap u = -d exp(u)
+  form (second note): burn_exponential_source: lap u = -d e^u: source exponential in the potential it makes
+  situations: [physics] Ball of gas at one temperature held by its own gravity; [physics] Gas ball of even temperature held by its own gravity; [chemistry] Heat building up in a ball of self-heating explosive; [chemistry] Reacting solid heating itself up; [chemistry] Self-heating material before it catches fire (Frank-Kamenetskii); [physics] Static star-forming gas ball at uniform temperature
+L060
+  form (first note): bound_runs_and_loops: Z: bound runs weight w^l alternate with loops of weight s^l/l^c
+  form (second note): loops_in_chain: bound stretches alternate with loops of weight s^n/n^c
+  situations: [biology and medicine] Double-stranded DNA opening with heat; [physics] Liquid layer coming off a wall
+L134
+  form (first note): weight_gives_inward_pull: v² <= g r
+  form (second note): walking_limit: v^2 <= g r
+  situations: [engineering] Car speed at which wheels leave a humped bridge; [biology and medicine] Walking pace at which a person must start to run
+L100
+  form (first note): settling_speed: v = d² (r1 - r2) g/(18 n)
+  form (second note): settling_speed: v = 2 r^2 (d1-d2) g/(9 m)
+  situations: [biology and medicine] Cells or viruses sinking in a centrifuge; [earth and climate] Volcanic ash sinking through air
+L102
+  form (first note): variance_between_groups: F = var(p)/(m (1 - m))
+  form (second note): share_variance_ratio: F = var(p)/(p(1-p))
+  situations: [biology and medicine] Genetic difference between populations; [biology and medicine] Genetic division of a species into subpopulations (Wright); [social science] Residential segregation of a minority; [social science] Residential segregation of two groups (variance ratio index)
+L072
+  form (first note): marked_share: N = M·n/m: total = marked amount / marked share in sample
+  form (second note): overlap_estimate: N = n1 n2/m
+  situations: [chemistry] Amount of a substance found by adding a labelled portion; [computing] Faults left in a program after two independent testers; [chemistry] Isotope-labelled substance added to a sample; [ecology] Marked fish in a lake; [ecology] Number of fish in a lake from marked fish; [ecology] Number of fish in a lake from two catches; [ecology] Number of fish in a lake (Lincoln-Petersen); [computing] Number of hidden faults in a program from two inspectors; [social science] People missed by a census (dual-system estimate); [computing] Two inspectors looking for errors in a program; [biology and medicine] Two lists of patients with a disease, both incomplete
+L131
+  form (first note): spread_product: dx·dk >= ½
+  form (second note): uncertainty_width: spread(x) x spread(k) >= 1/2 for a function and its wave content
+  situations: [engineering] Length and bandwidth of a radio or sound pulse; [physics] Place and momentum of a quantum particle (Heisenberg)
+L023
+  form (first note): flow_equals_cut: greatest flow from s to t = least capacity of a cut between s and t
+  form (second note): cutset_flow: max flow = min cut
+  situations: [engineering] Best final shape of an open-pit mine; [computing] Cleaning a noisy black-and-white picture; [engineering] Greatest flow through a transport or data network; [physics] Lowest-energy state of a magnet with random fields; [physics] Lowest-energy state of a magnet with random local fields; [physics] Magnet with random fixed local fields at zero temperature; [engineering] Rail network between two regions; [computing] Separating an object from the background in a picture
+L083
+  form (first note): random_energies: 2^N states with independent normal energies: freezing at finite T
+  form (second note): random_energies: 2^N states with independent random energies: freezing
+  situations: [physics] Disordered magnet freezing; [biology and medicine] Random protein chain stuck in one of many folds
+L001
+  form (first note): drift_diffusion_between_ends: D u'' = v u', u fixed at both ends: (1-exp(-a x))/(1-exp(-a L)), steady flux // carried_and_spread: v·grad c = D lap c (+ source)
+  form (second note): advection_diffusion: v.grad u = D lap u (+ source); in one dimension u = (1-e^(-ax))/(1-e^(-aL))
+  situations: [biology and medicine] Chance that a gene variant takes over (Kimura); [brain and mind] Choice between two answers by adding up noisy evidence; [brain and mind] Choice between two options by accumulating noisy evidence; [engineering] Cooling of a hot turbine blade by an air stream; [physics] Electrons and holes crossing a semiconductor region; [physics] Electrons crossing a barrier layer in a rectifier (Mott); [physics] Electrons crossing the barrier layer of a rectifier; [chemistry] Evaporation of a solid or liquid into an air stream; [biology and medicine] Fate of a gene variant with constant advantage; [chemistry] Gas washed by liquid in a column with trays; [earth and climate] Heat carried and conducted through a clay layer with seeping groundwater; [engineering] Heat leaving a hot plate in air stream; and 12 more
+L011
+  form (first note): sum_of_squared_shares: H = sum p_i², effective number = 1/H
+  form (second note): chance_of_same: sum p_i^2; inverse = effective number
+  situations: [ecology] Chance that two random animals are the same species; [economics and finance] Concentration of an industry (Herfindahl index); [biology and medicine] Expected homozygosity at a gene; [economics and finance] Market concentration index
+L019
+  form (first note): ratio_plus_product: min c + a/x + b x: x = sqrt(a/b)
+  form (second note): cost_sum_x_and_1_over_x: min c + a/x + b x: x = sqrt(a/b)
+  situations: [chemistry] Best flow speed in a chromatography column (van Deemter); [chemistry] Best flow speed in a separation column; [economics and finance] Best order size for goods in stock; [economics and finance] Best order size for stock (economic order quantity); [engineering] Best thickness of an electric power line; [engineering] Cheapest thickness of a power cable; [engineering] Drag of an aircraft in level flight; [chemistry] Flow speed for sharpest separation in a column; [computing] How often a long computation should save its state; [computing] Interval between safety copies of a long computation (Young); [economics and finance] Order size that balances ordering and storage costs; [engineering] Speed of an aircraft with least drag; and 1 more
+L000
+  form (first note): backward_sensitivity: L_k = (df_k/dx_k)^T L_(k+1): gradient by one backward pass
+  form (second note): adjoint_sweep: p_n = J_n^T p_(n+1): gradient by one backward sweep
+  situations: [earth and climate] Correcting the starting state of a weather forecast; [earth and climate] Fitting a weather forecast to past observations (adjoint method); [earth and climate] Fitting a weather model to observations (4D-Var); [computing] Training a layered artificial neural network; [computing] Training a many-layered network; [computing] Training a neural network (backpropagation)
+L114
+  form (first note): one_part_faster: gain = 1/((1-p) + p/s)
+  form (second note): speed_up_limit: gain = 1/((1-p) + p/s)
+  situations: [computing] Computer program with a part that cannot be sped up; [economics and finance] Economy with a sector whose productivity stands still; [biology and medicine] Metabolic flow when one enzyme is increased; [computing] Program of which only part can be speeded up; [biology and medicine] Raising the amount of one enzyme in a pathway; [biology and medicine] Rise of a metabolic flux when one enzyme is increased; [computing] Speed-up of a program when one part runs faster (Amdahl); [computing] Speeding up one part of a computer program
+L022
+  form (first note): crowded_suspension: viscosity = v0 (1 - f/f_max)^(-n)
+  form (second note): crowded_viscosity: m = m0 (1 - f/fm)^(-n)
+  situations: [engineering] Cement paste or paint thickened by solid grains; [earth and climate] Magma stiffened by crystals
+L074
+  form (first note): fixed_ratio_depletion: dx/x = a dy/y, so x/x0 = (y/y0)^a
+  form (second note): paired_power_law: dx/x = a dy/y: x = const y^a (a of either sign)
+  situations: [engineering] Alloy bar freezing from one end; [chemistry] Liquid boiled away in a still; [earth and climate] Magma crystallising and leaving its crystals behind; [earth and climate] Water vapour losing heavy molecules as it rains out
+L043
+  form (first note): compressed_float: lift = d g V, V = V0 P0/P(depth)
+  form (second note): gas_buoyancy: V = V0 p0/p(depth): buoyancy falls with depth
+  situations: [biology and medicine] Fish with a gas-filled swim bladder; [engineering] Submarine or bottle diver containing gas
+L106
+  form (first note): shortest_tour: order visiting all items with least total step cost
+  form (second note): shortest_tour: order of all items with least summed step cost
+  situations: [biology and medicine] Ordering markers along a chromosome; [engineering] Route of a drill over all holes of a circuit board
+L125
+  form (first note): amount_over_curve: flow = M / integral of c dt
+  form (second note): tracer_flow: Q = amount/int c dt
+  situations: [biology and medicine] Blood flow of the heart from an injected dye; [biology and medicine] Heart output found by injecting dye; [biology and medicine] Output of the heart by injected dye (Stewart-Hamilton); [earth and climate] River discharge by salt tracer; [earth and climate] River discharge found by pouring in salt; [earth and climate] River discharge from injected salt
+L107
+  form (first note): shrink_to_mean: estimate = m + cov/var × (y - m), = V/(V+E)·(y - m) for true variance V, error E
+  form (second note): shrink_to_mean: best guess = m + (cov/var)(x - m), = m + V/(V+N)(x - m)
+  situations: [biology and medicine] Breeding value of a bull judged by its daughters; [biology and medicine] Breeding values of related animals; [engineering] Computer tracking a spacecraft from noisy signals; [economics and finance] Fair premium of a customer judged from n years of claims; [economics and finance] Gain in work output from hiring by a test; [biology and medicine] Gain of offspring from selected parents; [economics and finance] Hedging a stock of goods with futures; [economics and finance] Insurance premium from own and collective experience (credibility); [earth and climate] Ore grade between drill holes; [brain and mind] Person sensing the position of a moving hand in the dark; [biology and medicine] Removing the mother's heartbeat from a foetal recording; [biology and medicine] Response of livestock to breeding selection; and 4 more
+L038
+  form (first note): two_way_barrier: rate = k (exp(a F) - exp(-(1-a) F)), symmetric: 2k sinh(F/2)
+  form (second note): forward_backward_barrier: rate = k(e^(a u) - e^(-(1-a)u)); symmetric: 2k sinh(u/2)
+  situations: [chemistry] Current at an electrode against voltage (Butler-Volmer); [chemistry] Electrode current with symmetric barrier; [chemistry] Electrode reaction driven by overvoltage; [physics] Plastic flow of a glassy polymer; [physics] Slow flow of polymers or metals under stress (Eyring); [brain and mind] Voltage-gated channel opening and closing
+L073
+  form (first note): random_packets: sum of random independent pulses: variance/mean = packet size
+  form (second note): packet_noise: variance/mean = packet size for independent arrivals
+  situations: [engineering] Camera chip under steady light; [brain and mind] Nerve ending releasing packets of transmitter; [physics] Shot noise of an electric current (Schottky); [physics] Shot noise of electron current in a vacuum tube; [brain and mind] Tiny voltage noise of transmitter acting on a muscle fibre; [economics and finance] Total claims of an insurer in a year; [earth and climate] Total rain of a month; [brain and mind] Voltage steps at a nerve-muscle junction (quantal release)
+L126
+  form (first note): push_flow_exchange: p2 = n p1, q2 = q1/n, Z seen = Z/n²
+  form (second note): transformer: push x n, flow / n: impedance seen changes by n^2
+  situations: [biology and medicine] Bones and drum of the middle ear; [engineering] Electric transformer between source and load; [engineering] Electric transformer between two circuits; [engineering] Electrical transformer between unlike lines; [biology and medicine] Small bones and eardrum of the middle ear; [biology and medicine] Small bones of the middle ear
+L078
+  form (first note): group_test: group result positive exactly if at least one member is
+  form (second note): pooled_check: positive iff at least one member is
+  situations: [engineering] Finding few faulty parts by testing groups in series; [biology and medicine] Finding rare infected people by testing pooled blood; [computing] Finding the few active stations on a shared line; [engineering] Leak testing of many sealed devices in one chamber; [biology and medicine] Pooled blood tests for a rare infection (Dorfman); [biology and medicine] Pooling blood samples to find few infected people
+L064
+  form (first note): equilibrium_exclusion: weight of arrangement = z^N if no overlap, else 0
+  form (second note): rods_on_line: non-overlapping segments on a line, equal weight for all placements // neighbour_exclusion: weight = z^n, no two occupied neighbours
+  situations: [physics] Beads or gas molecules in a channel one particle wide (Tonks); [chemistry] Gas adsorbed on a surface where neighbouring sites exclude each other; [physics] Gas of hard rods on a line near a wall; [biology and medicine] Nucleosomes lined up along DNA beside a barrier; [physics] One-dimensional gas of hard rods beside a wall; [biology and medicine] Protein spools packed along DNA next to a barrier; [computing] Radio stations that keep silent while a neighbour sends (CSMA); [biology and medicine] Spools of protein along a DNA thread
+L057
+  form (first note): best_share_at_risk: max over f of mean ln((1-f)·a + f·R): share for greatest long-run growth
+  form (second note): log_growth_share: max over f of E ln((1-f) s + f r)
+  situations: [ecology] Share of seeds that germinate each year in an uncertain climate; [ecology] Share of seeds that germinate this year in an uncertain climate; [ecology] Share of seeds that should sprout in a year of uncertain rain; [economics and finance] Share of wealth put into a risky asset for greatest long-run growth; [economics and finance] Share of wealth put into a risky investment each round; [economics and finance] Share of wealth to put into a risky investment
+L113
+  form (first note): scarcest_input: y = min over i of x_i/a_i
+  form (second note): smallest_ratio: y = min(a_i/b_i)
+  situations: [biology and medicine] Crop limited by the scarcest nutrient; [biology and medicine] Plant growth under the law of the minimum (Liebig); [economics and finance] Production needing inputs in fixed proportions; [economics and finance] Production with fixed proportions (Leontief); [economics and finance] Production with inputs needed in fixed proportions; [chemistry] Reaction whose yield is set by the reactant that runs out first
+L120
+  form (first note): subset_rule: passing allowed exactly when marks(giver) subset of marks(receiver)
+  form (second note): subset_permission: allowed iff set A is subset of set B
+  situations: [biology and medicine] Blood that may be given only to matching patients; [computing] Secret documents that may flow only to cleared persons (Denning lattice)
+L026
+  form (first note): shifted_cut: u = (s/pi) atan(x/d): elastic field of a cut with constant offset
+  form (second note): dislocation: elastic field of a cut with constant offset: u = (s/pi) arctan(x/d)
+  situations: [physics] Dislocation in a metal crystal; [earth and climate] Ground creeping beside a locked earthquake fault
+L034
+  form (first note): fewest_containers: fewest bins of size C holding all items w_i
+  form (second note): fewest_containers: items of size s_i into fewest boxes of size C
+  situations: [engineering] Cutting ordered lengths from standard steel bars; [computing] Placing programs of given size on servers
+L079
+  form (first note): smooth_minimum: y = (a^-n + b^-n)^(-1/n)
+  form (second note): power_mean_output: y = (a^n + b^n)^(1/n), n < 0
+  situations: [economics and finance] Output made from two partly replaceable inputs; [earth and climate] Yearly evaporation limited by rain and by sun
+L082
+  form (first note): random_cuts: whole cut at n random points; shares are the pieces
+  form (second note): random_cuts: n random points cut a whole: pieces shared one each
+  situations: [computing] Keys shared among servers at random points of a ring (consistent hashing); [ecology] Resources shared among species (MacArthur broken stick)
+L037
+  form (first note): choked_flow: steady flow Q limited where u = own small-wave speed c(A), narrowest place
+  form (second note): flow_choking: steady flow Q limited to wave speed at narrowest place: v = c
+  situations: [biology and medicine] Breathing out as hard as possible; [biology and medicine] Forced breathing out limited by collapsing airways; [physics] Gas flow through a nozzle at the speed of sound; [earth and climate] River flowing over a weir
+L116
+  form (first note): spread_plus_offset: mean (x_i - c)² = mean (x_i - m)² + (m - c)²
+  form (second note): spread_about_point: mean (x-a)^2 = variance + (mean - a)^2
+  situations: [computing] Combined output of several learned predictors; [social science] Guess of a crowd compared with its members; [physics] Swinging body turned about an axis off its centre
+L014
+  form (first note): ring_of_waiting: blocked exactly when waits-for links form a closed ring
+  form (second note): circular_wait: closed ring: each holds what the next needs
+  situations: [economics and finance] Banks each waiting for incoming payments before paying; [engineering] Cars blocking each other around a city block; [computing] Programs blocking each other by held locks (deadlock); [computing] Programs each waiting for a resource another holds; [engineering] Streets blocked around a block of houses (gridlock)
+L090
+  form (first note): rent_until_price: pay per use until sum = one-off price: at most twice the best
+  form (second note): rent_or_buy: pay per use until sum = one-off cost, then buy
+  situations: [computing] Processor waiting actively or switching to other work; [economics and finance] Renting or buying a tool of unknown use
+L059
+  form (first note): loops_close: product of g_ij round every loop = 1 exactly when g_ij = v_i/v_j (signs or logs too)
+  form (second note): loop_potential: sum (product) round every loop trivial <=> g_ij = v_i - v_j
+  situations: [chemistry] Equilibrium constants around a cycle of reactions (Wegscheider); [economics and finance] Exchange rates among many currencies; [economics and finance] Exchange rates without arbitrage; [economics and finance] Exchange rates without risk-free profit; [social science] Friendly and hostile ties in a group (Heider balance); [social science] Friendship and enmity in a group; [physics] Magnet with couplings of both signs (frustration); [chemistry] Rate constants in a cycle of reactions at equilibrium; [chemistry] Rate constants round a ring of chemical reactions; [physics] Spin glass whose bonds may be satisfied all together or not; [physics] Voltages around the loops of a circuit; [physics] Voltages in a circuit; and 1 more
+L068
+  form (first note): product_form_fixed_total: P(n) proportional to product of x_i^(n_i), sum n_i = N; exit rate depends on own n_i
+  form (second note): occupancy_product: closed set of units: P(n) ~ product w_i^(n_i), sum n fixed
+  situations: [physics] Fixed number of bosons over energy levels; [computing] Fixed number of jobs circulating among servers
+L132
+  form (first note): once_seen_share: P(next is new) = kinds seen once / draws
+  form (second note): unseen_share: P(new) = f1/n
+  situations: [ecology] Butterfly species not yet caught; [computing] Software errors not yet found by random testing
+L049
+  form (first note): independent_product: share getting through all = product of the shares s_i getting through each // all_targets_hit: P = (1 - exp(-x))^n
+  form (second note): independent_product: P(all) = product P_i, or 1-P = product (1-P_i); n alike: p^n
+  situations: [engineering] Breaking of a brittle bar with many flaws; [biology and medicine] Death of a cell with several targets under radiation (multi-target law); [computing] False alarm of a Bloom filter; [biology and medicine] Insect deaths under poison corrected for natural deaths; [economics and finance] Output of a team where any mistake spoils the product (O-ring, Kremer); [chemistry] Overall yield of a many-step synthesis; [brain and mind] Seeing a faint pattern through many independent detectors; [engineering] Several independent safety barriers in a plant; [engineering] System with several equal parts working side by side; [social science] Test answers corrected for lucky guessing; [biology and medicine] Three drugs given together against a mutating virus; [biology and medicine] Two drugs acting independently on cells; and 1 more
+L002
+  form (first note): sampling_alias: samples at step d: frequencies f and f + n/d look the same
+  form (second note): aliasing: samples every T cannot tell f from f + n/T
+  situations: [brain and mind] Cones of the retina sampling the image; [engineering] Digital sound recorder sampling a wave; [engineering] Sound sampled at even steps (Nyquist limit); [physics] Vibration of atoms in a crystal (Brillouin zone)
+L089
+  form (first note): relative_growth_is_shrink_rate: max w(t) exp(-r t): w'/w = r
+  form (second note): relative_growth_stop: max e^(-r t) V(t): V'/V = r
+  situations: [ecology] Best age to harvest a year class of fish; [economics and finance] Best time to sell maturing wine
+L097
+  form (first note): amounts_times_marginals: f(s x) = s f(x), so f = sum x_i f_i and elasticities add to one
+  form (second note): scaling_sum: F(cx) = c F(x): F = sum x_i dF/dx_i, elasticities add to one
+  situations: [biology and medicine] Control of a metabolic flux shared among enzymes (Kacser-Burns); [biology and medicine] Control of flux shared among the enzymes of a pathway; [economics and finance] Economy with constant returns and its input prices; [biology and medicine] Enzymes sharing control over a metabolic flow; [economics and finance] Inputs sharing the output of an economy; [physics] Internal energy of a homogeneous body; [chemistry] Mixture and its chemical potentials; [economics and finance] Output elasticities under constant returns; [economics and finance] Output shared among inputs paid their marginal products; [economics and finance] Output shares of labour and capital at constant returns
+L053
+  form (first note): source_free_field: lap u = 0, flux = -k grad u, fixed values on boundaries; catch of a body = its capacity // sources_from_outside_field: lap f = 0 outside: find hidden sources from outer field
+  form (second note): laplace: lap u = 0 outside sources, flux = -k grad u: potential field and its fluxes
+  situations: [biology and medicine] Bacterium catching food molecules with scattered receptors; [brain and mind] Brain currents sought from magnetic fields outside the head; [physics] Charge near a grounded metal plate; [physics] Charge stored on a conductor of the same shape; [earth and climate] Cloud droplet growing from vapour; [physics] Electric charge held by a conductor; [physics] Electric current in a conducting sheet; [earth and climate] Growth of a snow crystal from vapour; [earth and climate] Ore bodies sought from gravity at the ground; [physics] Point charge beside a grounded metal plate; [earth and climate] Pumped well beside a river; [earth and climate] Pumped well near a river; and 2 more
+L099
+  form (first note): self_buckling: critical length³ proportional to stiffness / weight per length
+  form (second note): self_buckling: B y''' + w (L-x) y' = 0: critical height ~ (B/w)^(1/3)
+  situations: [engineering] Greatest height of a free-standing mast; [biology and medicine] Greatest height of a tree of given thickness
+L109
+  form (first note): size_weighted_mean: mean under size-weighted draw = mean(n²)/mean(n) = m + var/m
+  form (second note): size_weighted_mean: E x^2/E x = m + var/m
+  situations: [chemistry] Average chain mass of a polymer by number and by weight; [social science] Friends of people have more friends than people do; [biology and medicine] Screening finds slowly growing tumours; [economics and finance] Snapshot of the unemployed shows long spells; [chemistry] Weight average exceeds number average of polymer mass; [chemistry] Weight-average molar mass of a polymer above its number average; [social science] Your friends have more friends than you (Feld); [social science] Your friends have on average more friends than you
+L033
+  form (first note): returned_fraction: total = a/(1 - f) = a (1 + f + f² + ...)
+  form (second note): fed_back_total: x = d + f x: x = d/(1-f) (f number or table)
+  situations: [engineering] Amplifier with part of its output fed back; [economics and finance] Deposits created by repeated bank lending; [biology and medicine] Drug level building up under repeated equal doses; [physics] Echo building up in a room or line fed with repeated pulses; [engineering] Electronic amplifier with feedback; [economics and finance] Income created by an extra round of public spending; [economics and finance] Income created by extra government spending; [physics] Neutrons from a source in a reactor just below criticality; [physics] Neutrons from a steady source in a not quite critical assembly; [physics] Neutrons in a subcritical reactor with a source; [economics and finance] Spending multiplier of Keynes and Kahn; [earth and climate] Warming of the Earth with water vapour and ice responding; and 2 more
+L028
+  form (first note): encounter_rate: rate = density × target size × mean relative speed
+  form (second note): encounter_rate: rate = n x width (cross-section) x relative speed
+  situations: [ecology] Animals meeting predators or camera traps; [ecology] Animals meeting while roaming; [physics] Molecules colliding in a gas; [ecology] Swimming predators meeting prey

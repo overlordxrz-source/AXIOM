@@ -1,0 +1,19 @@
+heavy 0 {'s': 0.8} per card trained 0.764 untrained 0.433 step0 0.701 shuffled 0.413 max 0.447 | ps 0.050 pu 0.0000 p0 0.1555
+heavy 0 {'s': 0.8} per law trained 0.763 untrained 0.432 step0 0.692 shuffled 0.412 max 0.447 | ps 0.050 pu 0.0000 p0 0.1278
+  chosen (size, shrinkage): trained {(256, 0.1): 20} | untrained {(256, 0.1): 20} | shuffled {(256, 0.1): 380}
+heavy 1 {'s': 0.8} per card trained 0.736 untrained 0.438 step0 0.718 shuffled 0.414 max 0.449 | ps 0.050 pu 0.0000 p0 0.3969
+heavy 1 {'s': 0.8} per law trained 0.742 untrained 0.443 step0 0.719 shuffled 0.418 max 0.453 | ps 0.050 pu 0.0000 p0 0.3548
+  chosen (size, shrinkage): trained {(256, 0.1): 20} | untrained {(256, 0.1): 20} | shuffled {(256, 0.1): 380}
+yes 0 {'s': 0.6} per card trained 0.488 untrained 0.290 step0 0.410 shuffled 0.283 max 0.294 | ps 0.100 pu 0.0000 p0 0.1506
+yes 0 {'s': 0.6} per law trained 0.486 untrained 0.292 step0 0.402 shuffled 0.283 max 0.295 | ps 0.100 pu 0.0000 p0 0.1330
+  chosen (size, shrinkage): trained {(256, 0.1): 20} | untrained {(256, 0.1): 20} | shuffled {(256, 0.1): 180}
+plain0 0 {} per card trained 0.060 untrained 0.049 step0 0.058 shuffled 0.053 max 0.060 | ps 0.200 pu 0.1517 p0 0.5009
+plain0 0 {} per law trained 0.055 untrained 0.045 step0 0.060 shuffled 0.049 max 0.056 | ps 0.300 pu 0.1517 p0 0.5686
+  chosen (size, shrinkage): trained {(64, 0.1): 6, (64, 0.4): 1, (256, 0.1): 4, (256, 0.4): 8, (256, 0.8): 1} | untrained {(64, 0.1): 3, (256, 0.1): 9, (256, 0.4): 8} | shuffled {(64, 0.1): 27, (64, 0.4): 8, (64, 0.8): 1, (256, 0.1): 38, (256, 0.4): 95, (256, 0.8): 11}
+twins 0 {} per card trained 0.021 untrained 0.025 step0 0.039 shuffled 0.026 max 0.040 | ps 0.900 pu 0.6150 p0 0.7822
+twins 0 {} per law trained 0.022 untrained 0.025 step0 0.040 shuffled 0.026 max 0.042 | ps 0.900 pu 0.6148 p0 0.7848
+  chosen (size, shrinkage): trained {(64, 0.1): 6, (64, 0.8): 6, (256, 0.1): 7, (256, 0.4): 1} | untrained {(64, 0.8): 2, (256, 0.1): 17, (256, 0.4): 1} | shuffled {(64, 0.1): 11, (64, 0.4): 2, (64, 0.8): 20, (256, 0.1): 139, (256, 0.4): 2, (256, 0.8): 6}
+twins 1 {} per card trained 0.039 untrained 0.037 step0 0.032 shuffled 0.040 max 0.051 | ps 0.600 pu 0.5025 p0 0.4188
+twins 1 {} per law trained 0.036 untrained 0.032 step0 0.033 shuffled 0.035 max 0.044 | ps 0.400 pu 0.3773 p0 0.4671
+  chosen (size, shrinkage): trained {(64, 0.8): 3, (256, 0.1): 11, (256, 0.4): 2, (256, 0.8): 4} | untrained {(64, 0.1): 1, (64, 0.8): 1, (256, 0.1): 14, (256, 0.4): 1, (256, 0.8): 3} | shuffled {(64, 0.1): 11, (64, 0.4): 3, (64, 0.8): 15, (256, 0.1): 102, (256, 0.4): 16, (256, 0.8): 33}
+strength 0.45 seed 0 V1 YES | trained, untrained 0.257 0.137 | against shuffled laws p 0.050, against untrained p 0.0001 -> YES

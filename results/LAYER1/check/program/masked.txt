@@ -1,0 +1,34 @@
+as written yes 0 {'s': 0.6} V1 YES trained 0.488 untrained 0.290 shuffled laws: mean 0.288, highest 0.312, sd 0.010 | against shuffled laws p 0.050, against untrained p 0.0000 -> YES
+as written yes 1 {'s': 0.6} V1 YES trained 0.488 untrained 0.289 shuffled laws: mean 0.284, highest 0.308, sd 0.013 | against shuffled laws p 0.050, against untrained p 0.0000 -> YES
+as written author 0 {'s': 5.0} V1 no trained 0.116 untrained 0.118 shuffled laws: mean 0.119, highest 0.129, sd 0.004 | against shuffled laws p 0.800, against untrained p 0.7721 -> not shown
+as written batch 0 {'s': 2.0} V1 no trained 0.033 untrained 0.030 shuffled laws: mean 0.033, highest 0.044, sd 0.006 | against shuffled laws p 0.500, against untrained p 0.3780 -> not shown
+as written fields 0 {'fs': 8.0} V1 no trained 0.074 untrained 0.040 shuffled laws: mean 0.084, highest 0.099, sd 0.007 | against shuffled laws p 1.000, against untrained p 0.0356 -> not shown
+ModuleNotFoundError: No module named 'lm'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/723110316957/scratchpad/layer_check_a/masked.py", line 8, in <module>
+    with contextlib.redirect_stdout(b): y=prog.test(G(states(w,sd,3,**kw)),19)
+                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/723110316957/scratchpad/layer_check_a/layer1_masked.py", line 115, in test
+    with get_context('fork').Pool(4) as P: Z=P.map(one,[(s,f,nsh,G) for s in range(SPLITS) for f in range(FOLDS)],chunksize=1)
+                                             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/pool.py", line 774, in get
+    raise self._value
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/pool.py", line 540, in _handle_tasks
+    put(task)
+    ~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 216, in send
+    self._send_bytes(_ForkingPickler.dumps(obj))
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+_pickle.PicklingError: Can't pickle <function one at 0x10d6dd4e0>: No module named 'lm'
+when serializing tuple item 0
+when serializing tuple item 0
+when serializing tuple item 3

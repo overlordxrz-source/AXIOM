@@ -1,0 +1,13 @@
+/private/tmp/claude-501/s/723110316957/scratchpad/layer_check_a/strip2.py:82: RuntimeWarning: divide by zero encountered in divide
+  z=(R[:,1]-R[:,3])/R[:,4]; ps,pu=R[:,5],R[:,6]
+/opt/homebrew/lib/python3.14/site-packages/numpy/_core/_methods.py:188: RuntimeWarning: invalid value encountered in subtract
+  x = um.subtract(arr, arrmean, out=...)
+   71 yes asis d 256 lam 0.1 {'s': 0.6} worlds 8 shuffles 2 | trained 0.449 untrained 0.284 shuffled 0.279 | sd of trained-shuffled over worlds 0.0371, sd among shuffles 0.0072, mean z inf sd z nan | shuffle gate p<=.05: 0 (0.000) | untrained gate: 8 (1.000) | V1 YES: 0 (0.000)
+/private/tmp/claude-501/s/723110316957/scratchpad/layer_check_a/strip2.py:82: RuntimeWarning: divide by zero encountered in divide
+  z=(R[:,1]-R[:,3])/R[:,4]; ps,pu=R[:,5],R[:,6]
+/opt/homebrew/lib/python3.14/site-packages/numpy/_core/_methods.py:188: RuntimeWarning: invalid value encountered in subtract
+  x = um.subtract(arr, arrmean, out=...)
+   71 yes asis d 256 lam 0.03 {'s': 0.6} worlds 8 shuffles 2 | trained 0.527 untrained 0.309 shuffled 0.296 | sd of trained-shuffled over worlds 0.0269, sd among shuffles 0.0081, mean z inf sd z nan | shuffle gate p<=.05: 0 (0.000) | untrained gate: 8 (1.000) | V1 YES: 0 (0.000)
+   71 yes asis d 256 lam 0.01 {'s': 0.6} worlds 8 shuffles 2 | trained 0.523 untrained 0.290 shuffled 0.271 | sd of trained-shuffled over worlds 0.0286, sd among shuffles 0.0100, mean z 59.98 sd z 56.45 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 8 (1.000) | V1 YES: 0 (0.000)
+   71 yes group d 256 lam 0.4 {'s': 0.6} worlds 12 shuffles 19 | trained 0.207 untrained 0.173 shuffled 0.169 | sd of trained-shuffled over worlds 0.0141, sd among shuffles 0.0076, mean z 4.91 sd z 1.41 | shuffle gate p<=.05: 11 (0.917) | untrained gate: 10 (0.833) | V1 YES: 10 (0.833)
+   71 yes atomsgroup d 256 lam 0.4 {'s': 0.6} worlds 12 shuffles 19 | trained 0.202 untrained 0.168 shuffled 0.169 | sd of trained-shuffled over worlds 0.0146, sd among shuffles 0.0104, mean z 3.07 sd z 1.32 | shuffle gate p<=.05: 8 (0.667) | untrained gate: 10 (0.833) | V1 YES: 8 (0.667)

@@ -1,0 +1,41 @@
+   71 fields asis d 64 lam 0.4 {} worlds 12 shuffles 9 | trained 0.045 untrained 0.045 shuffled 0.046 | sd of trained-shuffled over worlds 0.0055, sd among shuffles 0.0031, mean z -0.43 sd z 1.60 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+   71 fields asis d 64 lam 0.1 {} worlds 12 shuffles 9 | trained 0.040 untrained 0.041 shuffled 0.043 | sd of trained-shuffled over worlds 0.0081, sd among shuffles 0.0038, mean z -0.81 sd z 2.32 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+   71 fields asis d 64 lam 0.4 {'fs': 8.0} worlds 12 shuffles 9 | trained 0.044 untrained 0.038 shuffled 0.044 | sd of trained-shuffled over worlds 0.0030, sd among shuffles 0.0023, mean z -0.28 sd z 1.40 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+   71 fieldtwins asis d 64 lam 0.4 {} worlds 12 shuffles 9 | trained 0.042 untrained 0.044 shuffled 0.042 | sd of trained-shuffled over worlds 0.0046, sd among shuffles 0.0031, mean z 0.09 sd z 2.00 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+   71 fieldtwins asis d 64 lam 0.1 {'fs': 8.0} worlds 12 shuffles 9 | trained 0.040 untrained 0.044 shuffled 0.043 | sd of trained-shuffled over worlds 0.0053, sd among shuffles 0.0038, mean z -0.65 sd z 1.55 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+===== yes {'s': 0.8}
+training situations, tested situations, questions per fold: from (572, 114, 28) to (673, 214, 44) | pool 87 to 208 | by chance 0.039
+laws that decide 71 | share of partners among the first five: deciding laws | all checked laws
+  trained           0.748 | 0.742
+  untrained         0.391 | 0.382
+  trained step 0    0.727 | 0.728
+  untrained step 0  0.431 | 0.421
+  words             0.801 | 0.840
+  plain cosine      0.120 | 0.109
+  shuffled laws: mean 0.390, highest 0.401, sd 0.009
+V1 the map learns law and carries it to new laws: against shuffled laws p 0.250, against untrained p 0.0000 -> not shown
+V2 trained map against shared words: p 0.9137 -> not shown | other way p 0.1015
+V3 inner states against word vectors, both trained: p 0.3656 -> not shown | other way p 0.6572
+beside: trained word vectors against untrained ones p 0.0000, against words p 0.9304 | per-law sd of trained minus untrained 0.378
+chosen (inner quality, step, size, shrinkage), first split: [(0.699, 5.0, 256.0, 0.1), (0.768, 2.0, 256.0, 0.1), (0.748, 5.0, 256.0, 0.1), (0.705, 5.0, 256.0, 0.1), (0.716, 6.0, 256.0, 0.1)]
+===== plain0 {}
+training situations, tested situations, questions per fold: from (572, 114, 28) to (673, 214, 44) | pool 87 to 208 | by chance 0.039
+laws that decide 71 | share of partners among the first five: deciding laws | all checked laws
+  trained           0.044 | 0.068
+  untrained         0.053 | 0.071
+  trained step 0    0.021 | 0.030
+  untrained step 0  0.018 | 0.030
+  words             0.801 | 0.840
+  plain cosine      0.033 | 0.042
+  shuffled laws: mean 0.050, highest 0.056, sd 0.005
+V1 the map learns law and carries it to new laws: against shuffled laws p 1.000, against untrained p 0.8909 -> not shown
+V2 trained map against shared words: p 1.0000 -> not shown | other way p 0.0000
+V3 inner states against word vectors, both trained: p 0.1757 -> not shown | other way p 0.8638
+beside: trained word vectors against untrained ones p 0.3728, against words p 1.0000 | per-law sd of trained minus untrained 0.071
+chosen (inner quality, step, size, shrinkage), first split: [(0.091, 5.0, 256.0, 0.8), (0.088, 5.0, 64.0, 0.1), (0.094, 5.0, 256.0, 0.8), (0.086, 5.0, 256.0, 0.8), (0.081, 3.0, 256.0, 0.8)]
+   71 entry asis d 256 lam 0.4 {'s': 1.0} worlds 12 shuffles 19 | trained 0.462 untrained 0.415 shuffled 0.401 | sd of trained-shuffled over worlds 0.0231, sd among shuffles 0.0086, mean z 7.04 sd z 2.32 | shuffle gate p<=.05: 12 (1.000) | untrained gate: 10 (0.833) | V1 YES: 10 (0.833)
+ MASK  71 entry asis d 256 lam 0.4 {'s': 1.0} worlds 12 shuffles 19 | trained 0.395 untrained 0.415 shuffled 0.401 | sd of trained-shuffled over worlds 0.0143, sd among shuffles 0.0088, mean z -0.68 sd z 1.73 | shuffle gate p<=.05: 1 (0.083) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+  OTHER 48 entry asis d 256 lam 0.4 {'s': 1.0} worlds 12 shuffles 19 | trained 0.144 untrained 0.144 shuffled 0.145 | sd of trained-shuffled over worlds 0.0073, sd among shuffles 0.0075, mean z -0.19 sd z 1.00 | shuffle gate p<=.05: 0 (0.000) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+   71 yes asis d 256 lam 0.4 {'s': 0.6} worlds 12 shuffles 19 | trained 0.207 untrained 0.173 shuffled 0.168 | sd of trained-shuffled over worlds 0.0138, sd among shuffles 0.0065, mean z 6.12 sd z 2.19 | shuffle gate p<=.05: 11 (0.917) | untrained gate: 10 (0.833) | V1 YES: 10 (0.833)
+ MASK  71 yes asis d 256 lam 0.4 {'s': 0.6} worlds 12 shuffles 19 | trained 0.201 untrained 0.173 shuffled 0.168 | sd of trained-shuffled over worlds 0.0141, sd among shuffles 0.0065, mean z 5.08 sd z 2.06 | shuffle gate p<=.05: 10 (0.833) | untrained gate: 8 (0.667) | V1 YES: 8 (0.667)
+  OTHER 48 yes asis d 256 lam 0.4 {'s': 0.6} worlds 12 shuffles 19 | trained 0.449 untrained 0.397 shuffled 0.390 | sd of trained-shuffled over worlds 0.0192, sd among shuffles 0.0096, mean z 6.22 sd z 2.17 | shuffle gate p<=.05: 12 (1.000) | untrained gate: 11 (0.917) | V1 YES: 11 (0.917)

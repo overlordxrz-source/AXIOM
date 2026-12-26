@@ -1,0 +1,2 @@
+plain0 asis d 64 lam 0.4 {} worlds 100 shuffles 39 | trained 0.043 untrained 0.042 shuffled 0.042 | sd of trained-shuffled over worlds 0.0047, sd among shuffles 0.0033, mean z 0.19 sd z 1.37 | shuffle gate p<=.05: 9 (0.090) | untrained gate: 1 (0.010) | V1 YES: 1 (0.010)
+iso asis d 64 lam 0.4 {'s': 0.3} worlds 100 shuffles 39 | trained 0.044 untrained 0.043 shuffled 0.043 | sd of trained-shuffled over worlds 0.0045, sd among shuffles 0.0033, mean z 0.28 sd z 1.36 | shuffle gate p<=.05: 10 (0.100) | untrained gate: 1 (0.010) | V1 YES: 1 (0.010)

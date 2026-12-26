@@ -1,0 +1,180 @@
+[
+ {
+  "objections": [
+   {
+    "severity": "must change before registering",
+    "place": "layer1.py, one(): found() (lines 97-100) and the training pairs in within() (lines 71-73); draft, reading 'V1 yes: law can be learned ... and holds for laws not shown'",
+    "failure": "V1 says YES when the states hold no law, only a mark shared by the two situations that one author wrote down side by side in one entry of KNOWN1. All 71 deciding links are such written pairs. In training, pairs from one entry are 14.5% of the pairs but 27% of the weight (a law counts n-1 however many pairs it has). The map can learn 'written together' from training entries and find the tested partner by it. Neither the shuffled maps nor the untrained arm catches this.",
+    "shown_by": "UNMODIFIED test() on a world with zero law and an entry mark (24 shared directions, strength 1), 19 shuffles: V1 YES in 3 of 3 seeds (trained .688/.704/.734, untrained .577/.588/.660, shuffled mean .542/.575/.630). A stripped version of the test: 10 of 12 worlds. LIMIT: I made up the strength. At .6 (stripped, 8 worlds) trained and untrained were level, .193 against .191. In the real NAMES of the deciding links I found no clear parallel wording: likeness of small words .178 for the written pair against .160 for the same law from another entry, p .33. So this shows that the design cannot tell the two apart, not that the real texts carry such a mark. Files: /private/tmp/claude-501/s/723110316957/scratchpad/layer_check_a/worlds.py, real.py, job1.txt, names2.py.",
+    "repair": "Leave training as it is and add one more score. The right answer is then the best partner of the same law from ANOTHER entry whose name shares no stem; the written partner and all others of the law leave the pool. 89 of the 142 sides have one (48 links, 46 laws). Register: 'V1 yes' may be read as 'law' only if this score passes the same two gates; otherwise say 'law or written-together, not separated'. Tried in a patched copy of the full program (layer1_other.py): entry world 0 of 3 YES, honest YES world 2 of 2 YES. Say that these partners were grouped by agents and not looked up. Not enough alone: leaving one-entry pairs out of training and of the choice still gave 1 false YES in 3, because the choice of settings then becomes luck."
+   },
+   {
+    "severity": "must change before registering",
+    "place": "layer1.py lines 105-108 (the shuffle) and 123-125 (place among the shuffled maps read as p <= .05)",
+    "failure": "The shuffle is not a fair null; its gate passes far more often than 5% when there is no law. Reason 1, the larger one: situations of the same law AND the same field are often one thing in two wordings. The true labels keep them together, the lot scatters them, so the true map rests on fewer independent examples and varies more. 77% of the 788 situations have such a sibling. Reason 2: every shuffled map draws a new lot in each of the 20 folds, so its luck averages out, while the true labels are one draw used 20 times. The outcome is a false V1 YES whenever the untrained arm happens to be weak, for example when removing loud fields alone helps. That is exactly the case the shuffle is there to catch.",
+    "shown_by": "UNMODIFIED test(), 19 shuffles, loud fields plus near-copies inside law and field, nothing across fields: the shuffle gate passes in 5 of 12 seeds and V1 says YES in 1 of 12 (seed 4: trained .051, untrained .014, p .050 and .0121). Stripped version, 100 worlds each, 39 shuffles: gate passes 9 (nothing in the states), 10 (weak even law part), 20 (near-copies). V1 as a whole was 1, 1 and 0 of 100, because there the untrained gate held. With loud fields and no copies the untrained gate passed in 2 of 13 seeds, so it is no full protection. The draft's '0 of 6' only excludes a false-YES rate above about 40%, and its made-up states contain no such copies. Files: strip.py, cal1.txt, cal2.txt, job7.txt in the scratch folder.",
+    "repair": "Smallest: in line 107 let situations of one law and one field move together: u,b=np.unique(lt[k],return_inverse=True); sh[k]=u[g.permutation(len(u))][b]. On the same 12 seeds the gate then passes 1 instead of 5, and the honest YES world still gives 2 of 2; that one was again seed 4, so V1 stays at 1 of 12. Better: also cut the laws once into ten fixed tenths, build every fold from two of them, and draw ONE lot per shuffle for all divisions and folds, inside field and tenth: 0 of 12, honest YES 2 of 2. Stripped: 5 of 120 false passes, consistent with 5%; some power is lost (8 of 12 against 10 of 12 in a weak YES world). One lot per division alone does not help (11 of 100). Both repairs are in layer1_group.py and layer1_atoms.py, results in rep.txt. Add near-copies and loud fields to the registered controls."
+   },
+   {
+    "severity": "must change before registering",
+    "place": "Draft, header ('No text written, no inner state computed'), 'Texts' (reason for plain: 64 against 45) and forecasts still to be made",
+    "failure": "The statement is no longer true, so registering it would put a false claim of blindness on record. The 788 texts were committed at 12:40 (ed72af6). INNER2 then computed inner states on them and scored 553 of the 788 situations (499e843, 13:23), at the same steps LAYER1 uses.",
+    "shown_by": "git log; results/LAYER1/texts.json; INNER2.md, which reports shared words .351, step 42 .358 and, looked at afterwards, steps 29 and 36 in the lead (.495, .462). INNER2.md also says that the reason '64 against 45' fell with the review. Checked from its selection rule and the plan, without opening any state: all 184 sides of LAYER1's links are among the 206 that INNER2 left out, so the tested sides themselves are unscored. Other situations of the same laws were scored.",
+    "repair": "Text only: say what exists and what was seen, that the tested sides were not scored, that steps and settings were fixed in the draft of 12:24 before INNER2's result, and drop the withdrawn reason. Make the forecasts with this knowledge stated. Do not narrow the list of steps to 29 and 36."
+   },
+   {
+    "severity": "should change",
+    "place": "layer1.py line 16-17 (good() is applied to the first merger only) against the draft: 'links that both mergers call exact, own on both sides'",
+    "failure": "The program never looks at 'exact', 'own' or the fields of the second merger, so links that the second merger rejects are used and two of them decide.",
+    "shown_by": "Of the 455 entries used, the second merger calls 451 exact and 450 own. Deciding card 156 is not exact for it and deciding card 124 is not own. 17 situations come only from such entries.",
+    "repair": "Either correct the sentence ('exact and own by the first merger; neither merger marks it reserved or needing time'), or let cards 124 and 156 not decide (69 left). The first needs no new texts."
+   },
+   {
+    "severity": "should change",
+    "place": "layer1.py line 9, LAM=(.1,.4,.8)",
+    "failure": "The list of shrinkages stops too early. When something is there to learn, the best value lies below the smallest one offered, so the test is weaker than it need be and an honest effect can come out as 'not shown'.",
+    "shown_by": "In the three worlds with a law part where I recorded the choices, all arms chose 256 directions and .1, the corner of the grid, in 20 of 20 folds. Stripped version, 8 worlds, 256 directions: trained .449 at .1, .527 at .03, .523 at .01 (untrained .284, .309, .290).",
+    "repair": "LAM=(.03,.1,.4,.8) for every arm alike."
+   },
+   {
+    "severity": "note",
+    "place": "layer1.py lines 81, 91 and 106-108: choice of step, size and shrinkage for the shuffled maps",
+    "failure": "The choice is not quite the same for real and shuffled maps. The inner folds are cut by the true laws, so a shuffled law loses members there and the true one does not. In the outer fit both have the same number of pairs, laws and fields.",
+    "shown_by": "Average over the 20 folds: outer fit 2,238 pairs for both; inner fits 1,492 pairs for the true laws, 999 for the shuffled ones. No harm seen: wherever there was signal both chose the same setting.",
+    "repair": "State it, or cut the inner folds along the same tenths as in the repair of the shuffle."
+   },
+   {
+    "severity": "note",
+    "place": "layer1.py line 120-121 and draft 'measured per law'",
+    "failure": "The program averages and flips signs per card, not per law. The 71 deciding cards belong to 69 laws (resistor_network and log_ratio have two each), so the printed 'laws that decide 71' is wrong and four values are not independent.",
+    "shown_by": "Count from plan.json. I computed both ways on 6 made-up worlds; no verdict changed (largest move of the untrained p: .50 to .38).",
+    "repair": "Group by law before val() and flip(), or write 'per link (71 links in 69 laws)'."
+   },
+   {
+    "severity": "note",
+    "place": "layer1.py line 99, rank = number strictly above + 1",
+    "failure": "Ties count for the partner. For shared words a partner with NO common word is 'found' whenever fewer than five pool texts share a word with the question.",
+    "shown_by": "With the bare names as stand-in texts, words 'find' .801 of the deciding partners although every overlap is exactly 0; with ties counted half it is .000. It cannot happen with the texts now written: every question has at least 12 pool texts with some overlap (736 questions counted, partner not looked at).",
+    "repair": "Add half of the ties to the rank, or assert at least five positive overlaps per question."
+   },
+   {
+    "severity": "note",
+    "place": "calib.py and planted(); run()",
+    "failure": "The controls never exercise V2 (without texts, 'words' is only a copy of the untrained step 0) and never put law at step 0, so V3 was never asked where the honest answer is no. run() also takes the situations from KNOWN1 anew and checks only the number of texts, not that they still match plan.json.",
+    "shown_by": "Reading of planted() and lines 103 and 130-132. I ran both missing cases myself (see held). The rebuilt situations equal plan.json today.",
+    "repair": "Add one control with equal signal at step 0 and one with texts; in run() assert that the situations equal those in plan.json."
+   }
+  ],
+  "held": [
+   "Leakage of tested laws or links: none found. In all 20 folds training and tested situations share no law and no name-twin of a tested side is left in training. Standardising, directions, step, size and shrinkage use training rows only.",
+   "Selection replays exactly: 788 situations, 92 links and 137 laws equal plan.json. Joining laws over all 891 entries instead of the 455 used would join no further laws. The 11 lost cards are all explained (10 need time according to the second merger, 1 law was taken out whole).",
+   "Deciding links: no pair of names shares a stem. No writing call holds two situations of one law. All 61 prompts match the plan, and the parser put 788 of 788 stand-in answers in the right place, including answers with a preamble, bars at both ends, or 'N.' instead of a bar.",
+   "Pool: own field and other members of the law are left out as described (87 to 208, chance .039).",
+   "The committed control 'strength .45, seed 0' replays to the digit (.257, .137, p .050 and .0001).",
+   "Honest YES worlds are recognised: law part of strength .6, V1 YES in 2 of 2 unmodified runs (.488 against .29). With eight huge heavy-tailed components and very unequal scales both V1 gates pass in 2 of 2 seeds (.764 and .736 against .43).",
+   "Writer's batch mark, no law: no false YES (unmodified, 19 shuffles, 1 seed: trained .033, shuffled .033; stripped, 8 worlds: .045 against .041).",
+   "Author mark, no law: no false YES even when strong (unmodified, 19 shuffles, 1 seed: .116 against .119), although true partners share an author more often than shuffled ones (.43 against .35 of the weight).",
+   "Loud fields with the real uneven spread of laws, no law in the states: V1 YES in 0 of 13 unmodified runs with 19 shuffles.",
+   "I could not build a no-law world without an entry mark in which V1 as a whole says YES often: 1, 1 and 0 of 100 in the stripped version, 0 of 13 and 1 of 12 in the full program. The untrained gate does most of that work.",
+   "V3 gave no false YES in the 7 worlds I read with equal signal at step 0 (smallest p .077). A small number.",
+   "run() works end to end in a copy with stand-in texts and made-up states. With no law in the states V2 said 'not shown', as it should. That run had 3 shuffles, so V1 could not have said YES there.",
+   "Not done: I loaded no model, opened no real inner state and computed no arm on the real texts. I only counted how many pool texts share a word with each question. No project file was changed."
+  ],
+  "verdict": "Do not register as written. The core of the program is sound: I found no leak from tested laws into training or into the choice of settings, and honest signals are recognised. Three things must change first. (1) V1 cannot tell 'same law' from 'written side by side by one author': it said YES in 3 of 3 worlds without any law. A second score on partners from another entry removes this (0 of 3, honest YES kept in 2 of 2). Whether the real texts carry such a mark is open; I found no clear sign of it in the names. (2) The shuffle is not a fair null, because near-copies inside one law and field are scattered by the lot and each fold gets a new lot. Its gate passed 5 of 12 no-law worlds in the full program and 9 to 20 of 100 in a stripped one; moving such groups together, best with one lot for all folds, repairs it. V1 as a whole was mostly protected by the untrained gate (1 of 12). (3) The header is out of date: the texts exist, and INNER2 has scored 553 of the 788 situations on them, though none of the tested sides. Also worth changing: the sentence about both mergers, and one smaller shrinkage value. The two program repairs were each tried in separate copies, not together; rerun the controls once both are in."
+ },
+ {
+  "objections": [
+   {
+    "severity": "must change before registering",
+    "place": "LAYER1.md, 'Held out: whole laws' and 'Limits: laws held out can have cousins in training'; layer1.py, one(): split(range(law.max()+1),...) and the inner split",
+    "failure": "V1 says YES although the map carries nothing to a truly new law, only to laws whose near twin it was trained on. The draft files this under limits, but it concerns almost half of the deciding links.",
+    "shown_by": "I read the 137 laws with their situations and the formulas in rules.json and rules_second.json. Criterion fixed before counting. STRICT = the same equation with one term added or dropped, a limiting case, or the same thing filed under both laws. LOOSE = the same family of model.\n\nCount: 33 of 71 deciding links have a strict cousin law. In the program's own four divisions it is left in training for 31, 31, 26 and 29 links. Strict or loose: 65 of 71. Without any: heat_engine_limit, circular_wait, join_order_number, adjoint_sweep, causal_pair, tree_distances. This is one reader's list (reasons per pair in cousins.py in my scratch folder).\n\nWorst cases:\n- Link 016 (decoding a check code || magnet) while ising_energy, with 'Decoding a message ... with a parity-check code' and spin glasses, stays in training.\n- 036 (software errors || butterfly species) with overlap_estimate (hidden faults in a program || fish in a lake).\n- 206 and 005: equatorial waves are filed under both laws.\n- 111, 060, 163, 134 with ising_energy.\n- 026 and 148: the same fly-eye cell.\ntwins() misses these, because it needs half of the name to be equal.\n\nMade-up states in which only strict cousins share a place (2 divisions, 19 shuffles, strength .5 to .6): V1 YES in 3 of 3 worlds. Gain over untrained was +.27 to +.38 for links with a strict cousin and -.01 to +.02 for the others. With whole families held out: V1 'not shown' in 3 of 3. At the weaker strength .38, run without shuffles, trained beat untrained at .05 in only 1 of 3 worlds.",
+    "repair": "Hold out whole cousin families, in the outer and in the inner folds. A fresh agent writes the list of cousins from the laws and situations and it is committed before any state is computed; laws joined by a strict cousin go into one fold. With my list this gives 102 families, the largest of 8 laws; pools 65 to 278, chance still 4%, 99 to 116 laws in training. In made-up worlds where the law itself is present it cost nothing measurable (trained .438, .357, .356 against .444, .350, .368). Report V1 beside for links with and without a cousin. Merely dropping the tested laws' cousins from training helps less.\n\nLimits of this repair: my variant left the inner folds by law. Held-out cousins now sit in the pool and count as wrong picks. A coarse family likeness can still carry over: in one of three weaker worlds trained still beat untrained at p .008, without shuffles."
+   },
+   {
+    "severity": "must change before registering",
+    "place": "LAYER1.md, 'Reading': 'V1 yes: law can be learned on a frozen, already trained model and holds for laws not shown'",
+    "failure": "A map that only recognises the broad KIND of law (an optimum, a chance or estimation rule, a field equation, a wave, a balance) passes V1. The partner then lands in the first five because the pool shrinks from about 130 to its own kind. No arm separates this from recognising the law: the shuffled partners destroy law and kind together.",
+    "shown_by": "Made-up states in which laws have no place of their own, only their kind has one, through the unchanged program (2 divisions, 19 shuffles).\n- 8 kinds dealt by lot: V1 YES in 4 of 4 (trained .30 to .39, untrained .09 to .12, shuffled .09 to .12).\n- 7 kinds assigned to the real 137 laws by my reading: V1 YES in 3 of 3 (trained .33 to .36, untrained .11 to .12).\n\nThe texts, written at 12:40, make this likely. I read those of five laws that hold no checked link. They share stock phrases for the kind of behaviour: 'peaks, then falls' (hump_exponential) and 'total is lowest where the two balance' (cost_sum).",
+    "repair": "Before any state exists, a fresh agent sorts the 137 laws into about 7 to 10 kinds. Beside V1, the same maps rank the partner only among situations of its own kind (median pool 21, chance .5). 'Law' may be said only if trained beats untrained there too. Otherwise the reading is 'the broad kind of law is brought together'.\n\nTried: kinds-only worlds give .49 to .51 and no yes in 3 of 3. Worlds with the law itself give .88 to .89 against .78 to .81 untrained, p .0002, in 3 of 3. The labels were the ones that made the world, so this guards only against kinds written down beforehand."
+   },
+   {
+    "severity": "must change before registering",
+    "place": "LAYER1.md, verdicts V2 and V3, the paragraph 'Plain, not bare', and the reading (no line for 'V1 no, V2 yes' or 'V1 no, V3 yes')",
+    "failure": "V2 and V3 compare the trained map with untrained rivals, so both can say YES when training added nothing. Their untrained halves are already nearly known on the same 71 links. The likeliest pattern, 'V1 no, V2 yes', has no reading and would be told as 'the map is a better address than words'.",
+    "shown_by": "results/INNER1/recheck_divided.txt and the INNER1 review came after the draft. Divided by their spread, which is LAYER1's first step, the untrained states find 81 (step 42) and 93 (step 30) of 158 sides on plain texts against 50 for shared words; links 25 to 7 and 31 to 6. All 71 deciding links are among those 79.\n\nINNER2 is registered on the same file LAYER1/texts.json: its verdict 1 is the untrained half of V2, its verdict 3 the untrained half of V3.\n\nV3 on made-up states where the law is clearer inside than at step 0 and nothing can be learned: V3 YES at p < .001 in 3 of 3 while trained did not beat untrained.\n\nThe stated reason for plain texts (64 against 45) has fallen: divided it is 81 plain against 87 bare. 'That favours the untrained states as much as the trained ones' is true for V1 only. For V2 it matters that plain is where words are weaker (50 against 58 on bare).",
+    "repair": "Keep V1 as the only verdict. Move V2 and V3 to 'beside', always printed with the untrained figures next to them. Add the line: 'V1 no, V2 or V3 yes: the untouched model already does this; nothing was learned.' Correct the paragraph on plain texts and 'no text written'. Register before INNER2 is scored, or write down what was seen.\n\nDo not simply replace V3 by 'gain inside minus gain at step 0': in 6 worlds with the same law in both places that form gave p at or below .05 twice, because all links share one map. If it is used, only when V1 is yes."
+   },
+   {
+    "severity": "must change before registering",
+    "place": "LAYER1.md, 'V1 no: ... a map of this simple kind does not carry law over' and 'V3 no: what is learned could as well be learned from word vectors'",
+    "failure": "'Not shown' is read as 'shown to be absent'. If the map really gains 5 to 8 points, V1 will usually say no and the draft would then record a false negative statement. There is also little room above the untrained line, so a 'no' may be a ceiling.",
+    "shown_by": "The draft contradicts itself. Its own controls miss a law that is present in 3 of 3 cases at strength .3 and in 1 of 3 at .45, and it says 'a small effect will be missed'.\n\nRoom: untrained divided states already find 51 to 59% of the sides on plain texts, and the reader who saw the whole pool found 65% (103 of 158). The gain needed is 8 to 11 points.\n\nMy worlds with an average true gain of about 9 points at untrained .28 to .51: the 71 links show it against untrained alone in 5 of 8 (2 divisions, no shuffles).\n\nThere is no positive control on real states, so a 'no' cannot be told from faulty texts. Some descriptions miss their law. Under reservation_level one says to skip the first third and then take the first better one, which is another rule.",
+    "repair": "V1 no: 'not shown; the gain over untrained is X points (95% ... to ...); gains below about 10 points cannot be excluded.' V3 no: 'not shown that the inside is needed.'\n\nAdd one positive control on real states, 'law shown': the same links, but the other members of the tested law stay in training (no twins of either side). This is possible for 39 of the 71 links and needs one more fit per fold. If even that does not beat untrained, V1 no says nothing about new laws."
+   },
+   {
+    "severity": "should change",
+    "place": "LAYER1.md, 'Smallest gain that would show ... about 8 to 11 points (spread per law .25 to .35)'; 'measured per law'",
+    "failure": "The figure holds roughly for V1 against untrained only. For V2 and V3 it is too hopeful, so 71 links cannot carry three verdicts. The unit is also described wrongly.",
+    "shown_by": "From results/INNER1/found.json on exactly the 71 links, the spread per link is .54 for inside minus words (plain) and .51 for inside minus step 0. That needs 16 and 15 points for 8 of 10 cases (2.486 x spread / root of 71). These come from the undivided cosine and one pool per link, so they are a guide only. On made-up states the spread of trained inside minus trained step 0 was mostly .35 to .5.\n\nThe program takes one value per link (val() sorts cards): 71 links in 69 laws. log_ratio and resistor_network count twice.",
+    "repair": "Give the smallest gain per comparison (V1 about 8 to 11, up to 13 at spread .45; V2 and V3 about 15). Average the two links of one law, or write 'per link'."
+   },
+   {
+    "severity": "should change",
+    "place": "LAYER1.md, 'Test links: the sourced links of KNOWN1 that are left, 92; 71 decide'",
+    "failure": "The test throws away most of its power. It also decides on the very links on which plain texts and the division by spread were looked at.",
+    "shown_by": "The same folds and maps can score every pair from different fields without a shared word stem: 2,502 pairs in 119 laws, averaged per law. In the 8 worlds with a gain of about 9 points this showed the gain against untrained in 8 of 8; the 71 links showed it in 5 of 8.",
+    "repair": "Score all 119 laws in the same run and report them beside V1, or let them decide and keep the 71 sourced links as the check. Say plainly that most of these pairs were never looked up. If they decide, the cousin list must be completed first, since mine starts from the deciding laws only."
+   },
+   {
+    "severity": "should change",
+    "place": "LAYER1.md, 'It is arm A+ of test T3'",
+    "failure": "A V1 yes would be booked as T3's upper mark, which it is not.",
+    "shown_by": "ASSESSMENT section 6: 'Whole fields are left out, not single problems', and A+ is trained 'with supplied pairs, from the training fields only'. LAYER1 holds out laws. Every field of a tested link is in training, so the map has seen how those fields differ. The shuffled arm controls the plain field difference but does not make the fields new.",
+    "repair": "Write: 'a relative of arm A+; laws are new, fields are not.' Optional and cheap: a second pass beside V1 whose training pairs leave out every pair touching either field of the tested link."
+   },
+   {
+    "severity": "should change",
+    "place": "LAYER1.md, 'Partners of the same field teach nothing: they are often one situation in two wordings', and '788 situations, 2,802 pairs'",
+    "failure": "The first half is asserted, not tested, and it hides the most informative free arm. If a map trained on rewordings of one thing does as well, no link between fields has to be supplied. That is closer to what HRLR asks than V1 is. The second half overstates the material.",
+    "shown_by": "The plan holds 781 same-law, same-field pairs in 86 laws; 528 of them share a stem. In the program's own made-up world, such a map reached .532 at strength .8 and .803 at strength 1.0, against untrained .472 and .542, though it did worse than untrained at .6 (.225 against .324).\n\nCounting same law, same field and shared stem once, the 788 situations are about 446 things. There are 385 (law, field) cells and only 467 different law-with-two-fields combinations behind the 2,802 pairs.",
+    "repair": "Add an arm 'reworded': the same fit, pairs of the same law and same field only, reported beside V1. Replace 'teach nothing' by 'left out of the trained map'. State the 446 and 467 next to the 788 and 2,802."
+   },
+   {
+    "severity": "should change",
+    "place": "LAYER1.md, 'Controls on made-up states'; calib.py; planted()",
+    "failure": "The controls run where the real test will not be. With no law in the states, untrained lies at chance (.03 to .06), while the real untrained line will probably lie near .5. Neither of the two rivals that do break V1 was planted, and V2 has no control at all because planted() passes no words.",
+    "shown_by": "controls.txt; planted() returns test((A,law,field,C,N,None,None),n), so 'words' is a copy of 'untrained step 0', and step 0 never holds law. 0 of 6 false yeses only bounds the rate below about 39%.\n\nI ran the missing null, law visible to all alike with nothing to learn (untrained .41 to .48, 19 shuffles): 0 of 3 false V1.",
+    "repair": "Add three planted worlds to calib.py before registering: law already visible with nothing to learn, only kinds of law, only cousins. V1 with its repairs must stay silent in each."
+   },
+   {
+    "severity": "note",
+    "place": "LAYER1.md, 'for laws it never saw', and the writer as a source of the likeness",
+    "failure": "'Never saw' is true of the map only. The frozen model may know the links from its reading, and the likeness may come from the writer's wording instead of the model.",
+    "shown_by": "Of the 71 deciding links, 44 were named by Haiku in RECALL1 when shown one side or the rule; 27 were named in neither way (unnamed.json). 19 of the 71 are links whose two names already tell the same story by the MATCH1 reviewer's list. In the five laws I read, descriptions of one law often share a stock phrase.",
+    "repair": "Write 'laws the map never saw'. Report V1 beside for the 27 unnamed links and for links whose names are not alike. INNER2 computes states of the 788 names at step 42 anyway: fit the same map on them as a names-only arm. A gain there cannot come from the writer. A trained map on word stems is optional, since trained step 0 is already a trained bag of words."
+   },
+   {
+    "severity": "note",
+    "place": "LAYER1.md, 'V1 yes: ... An ordinary map did it: nothing here calls for a second space'",
+    "failure": "This is a conclusion in one direction without an arm behind it. The draft itself says above that the test does not address a second space.",
+    "shown_by": "All arms are one linear re-weighting of the model's own directions. Such a map can only bring out what the frozen states and the text already hold. No arm with a separate space exists to compare.",
+    "repair": "Write: 'the likeness was already in the frozen states and a re-weighting brings it out; this says nothing for or against a second space.'"
+   }
+  ],
+  "held": [
+   "Numbers of the material: rebuilding it gives plan.json identically (situations, links, laws). 137 laws, 788 situations, 2,802 pairs from different fields, 92 links and 71 deciding all recounted.",
+   "Pools of 87 to 208 and chance of 3.9% confirmed over all 20 folds. Training holds 572 to 673 situations and 109 to 110 laws, so 'about 110 laws' is right.",
+   "No writing call contains two situations of one law (0 of all same-law pairs), so call style cannot tie partners together.",
+   "I tried to get a false V1 from states where the law is already visible to everybody and nothing can be learned (untrained .41 to .48, 19 shuffles): 0 of 3. The shuffled arm does its job against 'any second training helps' and 'it only removes the field'. It is needed: trained beat untrained alone at .05 in 2 of 6 further worlds built to offer little or nothing to learn.",
+   "I tried to get a false V3 when step 0 holds the law as well as the inside does, although the inside may choose among more steps: 0 of 6 at .05 (one at .052). V3 fails only when the inside is clearer without any training.",
+   "The first idea that a single global map cannot profit from cousins, because it stores no law, was wrong: it does profit. That objection stands on computation, not on suspicion.",
+   "The arithmetic '8 to 11 points at spread .25 to .35' is right for V1 against untrained (I get 7.4 to 10.3).",
+   "The deciding links really have no shared word stem, and of the tested ends only 2 have a twin by name in another law; twins() takes those out of training.",
+   "Group labels made by the same kind of agent: no arm removes this. The draft says so, and I found no cheap arm that would. The deciding links at least have an opened source each.",
+   "Is there a cheaper or more telling form? Yes, the same run with no further writing: one verdict (V1), cousin families held out whole, all 119 laws scored, ranking within the own kind beside it, plus the 'law shown', 'reworded' and names-only arms. INNER2 already carries the comparisons of the untrained states with words, word vectors and names.",
+   "What I did and did not touch: made-up states only, no map fitted to real states, no 3B model, no project file changed. While I worked, the 788 texts were written and committed (ed72af6). I read those of five laws without any checked link: hump_exponential, cost_sum_x_and_1_over_x, gamma_mixed_counts, reservation_level, probability_cost_rule. If all 119 laws are to decide, those five have been seen by me. I also used the setup's built-in adviser tool twice for comments on my plan and draft; the counts and runs are mine. Most of my worlds used 2 divisions and few seeds. My last run was stopped after 6 of 8 lines because the machine was overloaded. Scripts and logs: /private/tmp/claude-501/s/723110316957/scratchpad/layer_check_b/"
+  ],
+  "verdict": "Not ready to register as drafted, but repairable without new material and mostly without new computing. The program's V1 is sound against the rivals the draft names. It is not sound against two it leaves open. Cousin laws in training alone gave a false YES in 3 of 3 made-up worlds, and 33 of the 71 deciding links have a close cousin, left in training for 26 to 31 of them per division. The broad kind of law alone gave a false YES in 7 of 7. Holding out whole cousin families and ranking the partner within its own kind stopped both in my trials, though both lists must be written by a fresh agent before any state is computed. V2 and V3 should stop being verdicts: the untrained states already beat words on these same links, INNER2 tests exactly that on the same texts, and a yes would say nothing about training. 71 links can carry one verdict, V1, with a smallest visible gain of about 10 points; they cannot carry three. The reading overclaims in both directions: 'law can be learned' where only the kind may have been, and 'does not carry over' where only 'not shown' is justified."
+ }
+]

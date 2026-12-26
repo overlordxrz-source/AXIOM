@@ -1,0 +1,2 @@
+ twins asis d 64 lam 0.4 {} worlds 100 shuffles 39 | trained 0.045 untrained 0.044 shuffled 0.044 | sd of trained-shuffled over worlds 0.0072, sd among shuffles 0.0033, mean z 0.17 sd z 2.17 | shuffle gate p<=.05: 20 (0.200) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)
+block iso asis d 256 lam 0.4 {'s': 1.0} worlds 24 shuffles 19 | trained 0.708 untrained 0.736 shuffled 0.703 | sd of trained-shuffled over worlds 0.0088, sd among shuffles 0.0082, mean z 0.60 sd z 1.07 | shuffle gate p<=.05: 3 (0.125) | untrained gate: 0 (0.000) | V1 YES: 0 (0.000)

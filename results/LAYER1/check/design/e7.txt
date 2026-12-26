@@ -1,0 +1,26 @@
+law in the quiet part .55, seed 0, folds orig t 0.444 u 0.329 sh nan sd 0.221 ps 1.000 pu 0.000 V1 no t0 0.016 u0 0.005 p3 0.000 sd3 0.415 7s
+law in the quiet part .55, seed 0, folds fam t 0.438 u 0.347 sh nan sd 0.220 ps 1.000 pu 0.000 V1 no t0 0.012 u0 0.012 p3 0.000 sd3 0.389 14s
+law in the quiet part .55, seed 0, folds drop t 0.433 u 0.319 sh nan sd 0.220 ps 1.000 pu 0.000 V1 no t0 0.019 u0 0.007 p3 0.000 sd3 0.402 19s
+law in the quiet part .55, seed 1, folds orig t 0.350 u 0.303 sh nan sd 0.252 ps 1.000 pu 0.074 V1 no t0 0.042 u0 0.046 p3 0.000 sd3 0.380 25s
+law in the quiet part .55, seed 1, folds fam t 0.357 u 0.283 sh nan sd 0.242 ps 1.000 pu 0.006 V1 no t0 0.028 u0 0.037 p3 0.000 sd3 0.386 32s
+law in the quiet part .55, seed 1, folds drop t 0.322 u 0.285 sh nan sd 0.256 ps 1.000 pu 0.143 V1 no t0 0.046 u0 0.044 p3 0.000 sd3 0.388 39s
+law in the quiet part .55, seed 2, folds orig t 0.368 u 0.234 sh nan sd 0.194 ps 1.000 pu 0.000 V1 no t0 0.044 u0 0.044 p3 0.000 sd3 0.383 43s
+law in the quiet part .55, seed 2, folds fam t 0.356 u 0.254 sh nan sd 0.252 ps 1.000 pu 0.001 V1 no t0 0.048 u0 0.040 p3 0.000 sd3 0.376 46s
+law in the quiet part .55, seed 2, folds drop t 0.380 u 0.234 sh nan sd 0.201 ps 1.000 pu 0.000 V1 no t0 0.044 u0 0.042 p3 0.000 sd3 0.389 48s
+same law in step 0 and inside, seed 0 t 0.363 u 0.419 sh nan sd 0.369 ps 1.000 pu 0.908 V1 no t0 0.423 u0 0.423 p3 0.836 sd3 0.551 V3 asked as gain inside minus gain at step 0: -0.056 p 0.8510
+same law in step 0 and inside, seed 1 t 0.511 u 0.423 sh nan sd 0.311 ps 1.000 pu 0.015 V1 no t0 0.447 u0 0.500 p3 0.200 sd3 0.597 V3 asked as gain inside minus gain at step 0: +0.141 p 0.0055
+same law in step 0 and inside, seed 2 t 0.475 u 0.507 sh nan sd 0.278 ps 1.000 pu 0.858 V1 no t0 0.419 u0 0.423 p3 0.215 sd3 0.541 V3 asked as gain inside minus gain at step 0: -0.028 p 0.7561
+same law in step 0 and inside, seed 3 t 0.380 u 0.380 sh nan sd 0.343 ps 1.000 pu 0.540 V1 no t0 0.380 u0 0.387 p3 0.531 sd3 0.552 V3 asked as gain inside minus gain at step 0: +0.007 p 0.4689
+same law in step 0 and inside, seed 4 t 0.440 u 0.387 sh nan sd 0.222 ps 1.000 pu 0.038 V1 no t0 0.377 u0 0.387 p3 0.205 sd3 0.603 V3 asked as gain inside minus gain at step 0: +0.063 p 0.0305
+same law in step 0 and inside, seed 5 t 0.461 u 0.433 sh nan sd 0.220 ps 1.000 pu 0.182 V1 no t0 0.349 u0 0.345 p3 0.052 sd3 0.559 V3 asked as gain inside minus gain at step 0: +0.025 p 0.2512
+law clearer inside, nothing to learn, seed 0 t 0.377 u 0.394 sh nan sd 0.289 ps 1.000 pu 0.731 V1 no t0 0.113 u0 0.116 p3 0.000 sd3 0.458 V3 asked as gain inside minus gain at step 0: -0.014 p 0.6793 60s
+law clearer inside, nothing to learn, seed 1 t 0.380 u 0.391 sh nan sd 0.301 ps 1.000 pu 0.659 V1 no t0 0.130 u0 0.144 p3 0.000 sd3 0.510 V3 asked as gain inside minus gain at step 0: +0.004 p 0.5066 61s
+law clearer inside, nothing to learn, seed 2 t 0.412 u 0.380 sh nan sd 0.214 ps 1.000 pu 0.131 V1 no t0 0.173 u0 0.204 p3 0.000 sd3 0.488 V3 asked as gain inside minus gain at step 0: +0.063 p 0.0527 63s
+moderate gain, seed 0: 71 links t 0.394 u 0.349 sh nan sd 0.447 ps 1.000 pu 0.202 V1 no t0 0.077 u0 0.074 p3 0.000 sd3 0.460 | every law, all pairs without a shared stem: laws 119 trained 0.434 untrained 0.368 sd 0.270 p 0.0042 68s
+moderate gain, seed 1: 71 links t 0.637 u 0.514 sh nan sd 0.268 ps 1.000 pu 0.000 V1 no t0 0.039 u0 0.042 p3 0.000 sd3 0.453 | every law, all pairs without a shared stem: laws 119 trained 0.548 untrained 0.471 sd 0.152 p 0.0002 73s
+moderate gain, seed 2: 71 links t 0.507 u 0.394 sh nan sd 0.393 ps 1.000 pu 0.013 V1 no t0 0.018 u0 0.018 p3 0.000 sd3 0.494 | every law, all pairs without a shared stem: laws 119 trained 0.484 untrained 0.387 sd 0.220 p 0.0002 77s
+moderate gain, seed 3: 71 links t 0.599 u 0.486 sh nan sd 0.271 ps 1.000 pu 0.001 V1 no t0 0.039 u0 0.060 p3 0.000 sd3 0.470 | every law, all pairs without a shared stem: laws 119 trained 0.457 untrained 0.359 sd 0.203 p 0.0002 82s
+moderate gain, seed 4: 71 links t 0.324 u 0.278 sh nan sd 0.223 ps 1.000 pu 0.062 V1 no t0 0.035 u0 0.021 p3 0.000 sd3 0.410 | every law, all pairs without a shared stem: laws 119 trained 0.306 untrained 0.250 sd 0.107 p 0.0002 90s
+moderate gain, seed 5: 71 links t 0.475 u 0.359 sh nan sd 0.271 ps 1.000 pu 0.000 V1 no t0 0.046 u0 0.042 p3 0.000 sd3 0.438 | every law, all pairs without a shared stem: laws 119 trained 0.424 untrained 0.330 sd 0.193 p 0.0002 101s
+moderate gain, seed 6: 71 links t 0.356 u 0.292 sh nan sd 0.388 ps 1.000 pu 0.106 V1 no t0 0.039 u0 0.014 p3 0.000 sd3 0.442 | every law, all pairs without a shared stem: laws 119 trained 0.378 untrained 0.290 sd 0.242 p 0.0002 112s
+moderate gain, seed 7: 71 links t 0.486 u 0.384 sh nan sd 0.441 ps 1.000 pu 0.035 V1 no t0 0.021 u0 0.028 p3 0.000 sd3 0.470 | every law, all pairs without a shared stem: laws 119 trained 0.516 untrained 0.365 sd 0.310 p 0.0002 122s
