@@ -25,3 +25,20 @@ All naming calls are told the field to avoid.
 ## Run (26 December 2026)
 *08:03, after the first round, before anything was graded:* 80 of 80 calls answered, none used a tool. Seven had another layout ("1." for "1 |", or the call's own wrapper round the text); the reader now takes these as well, nothing else was changed. All 206 stripped and all 206 reworded texts are there (median 28 and 27 words).
 *08:08, before grading:* second round answered, 32 of 32, no tool used. The reader now keeps a field that is written in brackets before a name; it had cut it off for the first name.
+
+## Result (26 December 2026, 08:12; not reviewed yet): STOP
+**The bare build, written by the solver itself, leads to no more partners than asking again.** Controls hold: 0 of 40 wrong targets called named; the four graders agree on 23 of 24 shared items. ([score](../../results/STRIP1/score.txt), [beside](../../results/STRIP1/beside.txt))
+|what the naming call saw|partners named, of 206|beyond D1|
+|---|---|---|
+|the situation (D1)|106|–|
+|the situation, asked again (D2)|115|23|
+|**the bare build**|**95**|**20**|
+|its own field's words, 30 of them|113|29|
+|our rule from the card|111|38|
+
+Per link: build against D2 more in 7, less in 9 (p = .77); against reworded 9 to 17 (p = .96). Without the 86 stripped texts that hold a field word: 10 beyond D1 against 14, the same verdict.
+**Reading, by the sentence fixed beforehand:** *our rule* alone beats asking again (21 links to 9, p = .021). So a bare build can be an address for this solver, and Haiku's own are bad ones. **Its limit:** our rules were written by agents who knew *both* sides; they may simply say what the two have in common, and that is not to be had from one side. Which of the two it is, better stripping or knowing the partner, this test does not tell.
+**Looked at afterwards, exploratory:** a description in the field's *own* words did at least as well as any other way (113) and better than the bare build (17 links to 9). Taking the field's words away cost partners here, it did not uncover any. Only 4 partners were found by the bare build and by no other way of asking, 14 by reworded alone. 37 of 206 were named in no way at all.
+**What it means for HRLR.** The simplest form of "strip it, then look up what is built alike", inside one small model with ordinary words as the address, does **not** help it find links. That counts against this form of the step. It says nothing about a learned space, a larger model or the use of links.
+**Do not compare with RECALL1's 40%:** other graders, both sides, field in brackets.
+**Forecasts:** pass (.28) no; stop (.20) yes; build beats asking again (.50) no; our rule does (.65) yes; controls (.88) yes. *I had thought stop the least likely of the three.*

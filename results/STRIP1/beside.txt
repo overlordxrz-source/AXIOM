@@ -1,0 +1,6 @@
+all 206 questions | {'D1': 106, 'D2': 115, 'build': 95, 'reworded': 113, 'ourrule': 111} | beyond D1 {'D2': 23, 'build': 20, 'reworded': 29, 'ourrule': 38} | STOP; build against D2 7:9 p 0.7728; against reworded 9:17 p 0.9622
+stripped text without a field word 120 questions | {'D1': 59, 'D2': 65, 'build': 54, 'reworded': 63, 'ourrule': 65} | beyond D1 {'D2': 14, 'build': 10, 'reworded': 16, 'ourrule': 22} | STOP; build against D2 4:7 p 0.8867; against reworded 5:10 p 0.9408
+with one 86 questions | {'D1': 47, 'D2': 50, 'build': 41, 'reworded': 50, 'ourrule': 46} | beyond D1 {'D2': 9, 'build': 10, 'reworded': 13, 'ourrule': 16} | UNDECIDED; build against D2 3:2 p 0.5000; against reworded 4:7 p 0.8867
+three names against three names: build over D1 16:25 p 0.9414 | D1 over build 25:16 p 0.1055 | reworded over D1 26:19 p 0.1856 | build over reworded 17:33 p 0.9923 | our rule over build 35:22 p 0.0556 | our rule over D1 27:21 p 0.2354
+found by build, by neither D1, D2 nor reworded: 4 | by D2 only of these four 4 | by reworded only 14 | by none of all five 37
+union of D1 and one more: {'D2': 129, 'build': 126, 'reworded': 135, 'ourrule': 144} of 206
