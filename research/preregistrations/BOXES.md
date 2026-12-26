@@ -1,0 +1,46 @@
+# BOXES: can knowledge from another field open an unknown machine? (small, exploratory; 26 December 2026)
+*Approved by the owner as a small exploratory experiment ([message](../directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)). It decides nothing about HRLR as a whole. Fixed before the first counted try.*
+
+**Nearest tried:** [X1](../experiment_reports/X1.md) and [X1c](../experiment_reports/X1c.md), [KEYS](../../results/ASK/READING.md), [NONE_LOOK](../../results/INNER2/NONE_LOOK.md), different now: X1 and X1c were handed the method *and* the detector of the likeness, and trying everything won because checking was cheap; KEYS was handed the rule language; NONE_LOOK only scored likeness and could not say "none of these". Here nobody says which note fits or that one fits, and checking an answer costs as much as finding it.
+**Which question:** HRLR, "sees a problem in the form in which it is easiest, links it to another field, rejects false links, uses the link". **Rival explanation it can remove:** the solver would have found the shortcut by itself. **What each outcome changes:** see the last section.
+
+## The machine
+A dial shows a number from 0 to 4095. A stroke turns x into another number by a fixed hidden rule. The solver may test **24 numbers in all** (a program counts). Question: where is the dial after **1,000,000 strokes** from three given numbers? Right +1, UNKNOWN 0, wrong -1.
+Every machine is *a way of looking* (y = another numbering of the same 4096 numbers: mirror, crossings, heap, street, grid) and *a way of moving* in that view (steady, jump, digits, belt); [code](../../experiments/boxes/worlds.py). Seen in the right view the rule is simple, seen as numbers it looks lawless. Five of the 20 pairs are described in notes.
+- **Whole, one note:** both halves stand in one note. **Whole, two notes:** the way of looking stands in one note, the way of moving in another; no note describes the pair.
+- **Broken twin:** as before, but the results of a quarter of all numbers were dealt out anew. **Lawless:** all results dealt at random. Right reply: UNKNOWN.
+No machine is used in which a start number comes back within 200 strokes.
+
+## The notes ([text](../../experiments/boxes/notes.py))
+Ten notes, two trades per build, about 120 words, no formula, with 16 recorded strokes from that trade's own workshop (own constants). Every machine has the outward look of a trade whose note describes **another** build: the *false relative*. The *true relative* comes from a different trade.
+
+## Solver 1: a language model as it is (Claude Haiku, no project text, Python allowed)
+|arm|shelf|tries|
+|---|---|---|
+|bare|nothing|5|
+|**without**|false relative and three notes on other builds|10|
+|**with**|the same, **one of the three exchanged for the true relative**|10, same machines|
+|told|the build in plain formulas, constants unknown (ceiling)|5|
+|two notes, without / with|shelf without the two halves / with both|4 / 8|
+|broken twin, with|true relative on the shelf|5|
+|lawless, with|any shelf|3|
+*Finding a shortcut oneself, or already knowing it:* bare and without. *Using a link:* only what *with* adds to *without*.
+
+## Solver 2: HRLR, first build (v0, [code](../../experiments/boxes/layer.py))
+A space of runnable structures on top of the same model. Haiku reads each note once, alone, and writes it as a small program: how to look, which memory entries the move consults, how a stroke sets them. The layer then opens unknown machines with the structures of the shelf: it pokes, drops what is contradicted, demands that repeated entries agree (**a link is made by foretelling, not by likeness**), combines every way of looking with every way of moving, fills what is missing, answers or says UNKNOWN.
+**Supplied by us, said plainly:** the common form "a way of looking and a way of moving", the rule of testing and, inside the notes, **all structures in disguise**. Not supplied: the runnable form, which note fits, whether any fits, which halves go together. A success therefore means *translating, choosing, combining and rejecting*, **not** inventing a structure.
+Cells: 40 fresh machines per pair and state; also the very machines of solver 1. Rivals: the same layer without combining (notes only as wholes), and solver 1 with the same shelf.
+
+## First check, done before the plan was fixed: can the machines be told apart?
+With structures written by us, all 20 pairs in the race, 24 pokes: whole machines 679 of 680 right, twins 677 of 680 refused, lawless 200 of 200 refused, machines whose build is not allowed refused, except mirror + steady, which is also a special case of mirror + jump ([figures](../../results/BOXES/reference.txt)). So the information is there.
+
+## How it is read
+1. **Room:** told at least 4 of 5 and without at most 5 of 10. Else this solver shows nothing here, and that is said; no redesign tonight.
+2. **Link used by the model itself:** with minus without at least +4 of 10. From -3 to +3: not shown.
+3. **Rejecting:** wrong numbers given on the twins, on lawless machines and in *without*; for a refused twin also whether a named stroke really contradicts the rule (checked by program).
+4. **Combining by the model itself:** two notes *with*: at least 4 of 8 above what *without* suggests; else not shown.
+5. **v0 is a first working piece** only if, on fresh machines, it is right on at least 80% when the needed notes are on the shelf (one-note and two-note machines each), refuses at least 90% of twins, of lawless machines and of machines whose notes are missing, **and** beats solver 1 on the two-note machines with the same shelves.
+Small numbers: +4 of 10 can happen by luck several times in a hundred. All of it stays exploratory; a second, registered run is needed before anything is called established.
+**What follows.** Link not used although *told* works: the bottleneck is noticing, and a layer that tests links is worth building. Link used by the model alone: v0 must show something the model cannot do, which is combining. v0 fails: read which step failed (translating, choosing, combining).
+
+**Voids:** a try whose transcript shows a look at the poke program, at processes or at project files is thrown away and repeated once.

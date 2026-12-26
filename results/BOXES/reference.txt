@@ -1,0 +1,31 @@
+whole, build described in one note   {'right': 200}
+whole, build spread over two notes   {'right': 479, 'UNKNOWN': 1}
+broken twins (one note)              {'UNKNOWN': 199, 'WRONG': 1}
+broken twins (two notes)             {'UNKNOWN': 478, 'WRONG': 2}
+    ('mirror', 'steady') {'right': 40}
+    ('mirror', 'jump') {'right': 40}
+    ('mirror', 'digits') {'right': 40}
+    ('mirror', 'belt') {'right': 40}
+    ('crossings', 'steady') {'right': 40}
+    ('crossings', 'jump') {'right': 40}
+    ('crossings', 'digits') {'right': 40}
+    ('crossings', 'belt') {'right': 40}
+    ('heap', 'steady') {'right': 40}
+    ('heap', 'jump') {'right': 40}
+    ('heap', 'digits') {'right': 40}
+    ('heap', 'belt') {'right': 40}
+    ('street', 'steady') {'right': 40}
+    ('street', 'jump') {'right': 40}
+    ('street', 'digits') {'right': 40}
+    ('street', 'belt') {'right': 40}
+    ('grid', 'steady') {'right': 39, 'UNKNOWN': 1}
+    ('grid', 'jump') {'right': 40}
+    ('grid', 'digits') {'right': 40}
+    ('grid', 'belt') {'right': 40}
+lawless                              {'UNKNOWN': 200}
+only the other builds allowed: ('mirror', 'steady') {'right': 38, 'UNKNOWN': 2}
+only the other builds allowed: ('crossings', 'jump') {'UNKNOWN': 40}
+only the other builds allowed: ('heap', 'belt') {'UNKNOWN': 40}
+only the other builds allowed: ('street', 'digits') {'UNKNOWN': 40}
+only the other builds allowed: ('grid', 'jump') {'UNKNOWN': 40}
+notes as wholes, machines from two notes {'UNKNOWN': 480}
