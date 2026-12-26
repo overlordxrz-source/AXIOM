@@ -1,0 +1,154 @@
+[
+ {
+  "n": 3,
+  "card": "153",
+  "asked": "Gas pressing on the walls of a vessel",
+  "other": "Dissolved sugar pulling water into a plant cell",
+  "same": [
+   "osmotic pressure = gas pressure",
+   "dissolved molecules = gas molecules",
+   "cell volume = vessel volume"
+  ],
+  "rule": "Pressure times volume equals amount times RT",
+  "known": "Pressure measurement gives molar mass in both cases.",
+  "formulas": "solution (dilute): Pi*V=n*R*T | gas (ideal): p*V=n*R*T; n = moles of dissolved or gas particles",
+  "example": "Sugar at 0.3 mol/L and 298 K: 7.4 bar, as for a gas; 10 g/L giving 0.724 bar means 342 g/mol"
+ },
+ {
+  "n": 6,
+  "card": "066",
+  "asked": "Dislocation in a metal crystal",
+  "other": "Ground creeping beside a locked earthquake fault",
+  "same": [
+   "fault slip = Burgers vector",
+   "lower edge of the locked part = dislocation line",
+   "ground displacement = lattice displacement"
+  ],
+  "rule": "Elastic field of a cut whose sides are shifted by a constant",
+  "known": "Arctangent displacement curve gives locking depth and slip rate.",
+  "formulas": "crystal, screw line at depth D under a free surface: u = (b/pi) arctan(x/D); fault slipping below D: v = (V/pi) arctan(x/D); jump b = slip V",
+  "example": "V = 30 mm/yr, locked to 15 km, station 15 km from the fault: 30/pi x pi/4 = 7.5 mm/yr."
+ },
+ {
+  "n": 9,
+  "card": "134",
+  "asked": "Magnet with every spin feeling the average",
+  "other": "People choosing under pressure to conform",
+  "same": [
+   "choice = spin direction",
+   "private preference = outside field",
+   "social pressure = coupling"
+  ],
+  "rule": "Mean equals hyperbolic tangent of own bias plus influence times mean",
+  "known": "Above critical coupling two self-supporting averages exist and sudden switches occur.",
+  "formulas": "Choices +1/-1: m = tanh(b*(h + J*m)), b = inverse spread of logistic tastes. Magnet (Weiss): m = tanh((H + J*m)/kT). Same with b = 1/kT, h = H.",
+  "example": "No private bias, b*J = 1.5 (critical value 1): m = tanh(1.5m) gives m = +0.859 or -0.859, i.e. 93 percent on one side."
+ },
+ {
+  "n": 12,
+  "card": "143",
+  "asked": "Risk of a fund with many equally correlated shares",
+  "other": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "same": [
+   "shares = local stocks",
+   "return variance = yearly variance of a stock",
+   "correlation = common response to climate",
+   "fund = whole fishery"
+  ],
+  "rule": "Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "known": "Diversification formula tells how much steadier total catch is, and that growing synchrony destroys the gain.",
+  "formulas": "fund: Var(mean return)=s^2[r+(1-r)/n] | fishery: Var(total catch)/n^2=s^2[r+(1-r)/n]; both tend to r*s^2 for large n and to s^2 for r=1",
+  "example": "10 stocks, each varying 50% a year, correlation 0.2: total varies 0.5*sqrt(0.28) = 26%; with correlation 1 it stays 50%"
+ },
+ {
+  "n": 15,
+  "card": "207",
+  "asked": "Thin strip bent into a loop by end forces",
+  "other": "Pendulum swinging",
+  "same": [
+   "tangent angle = swing angle",
+   "length along the strip = time",
+   "end force over stiffness = gravity over length"
+  ],
+  "rule": "Second derivative of an angle is minus a constant times its sine",
+  "known": "Elliptic-function solution gives every bent form from one swing.",
+  "formulas": "Strip: B theta''(s) = -P sin theta, theta measured from the line of the end force. Pendulum: theta''(t) = -(g/L) sin theta. P/B = g/L; a pinned (moment-free) end is a turning point of the swing.",
+  "example": "Pinned strip, end angle 60 degrees: half swing at 60 degrees takes 3.3715 against 3.1416, so the force is 1.152 times the buckling force."
+ },
+ {
+  "n": 18,
+  "card": "198",
+  "asked": "Sluice or orifice plate in a pipe",
+  "other": "Narrowed heart valve",
+  "same": [
+   "valve area = orifice area",
+   "pressure gradient = pressure drop",
+   "blood flow = water flow"
+  ],
+  "rule": "Flow equals opening area times root of pressure drop",
+  "known": "Area is found from flow and pressure alone; halving area quadruples the drop.",
+  "formulas": "Valve: Q=C*A*44.3*sqrt(dP in mmHg). Orifice: Q=Cd*A*sqrt(2*dp/rho). Same with C<->Cd, constant absorbs units and density; Q is the flow while the valve is open; plate small against the pipe.",
+  "example": "300 mL/s through the open valve at 50 mmHg: A=300/(44.3*sqrt 50)=0.96 cm2; half the area at equal flow needs 200 mmHg."
+ },
+ {
+  "n": 21,
+  "card": "136",
+  "asked": "Correcting the starting state of a weather forecast",
+  "other": "Training a layered artificial neural network",
+  "same": [
+   "layer = time step",
+   "weights or input = starting state",
+   "training error = misfit to observations"
+  ],
+  "rule": "Gradient of a final cost found by one backward sweep",
+  "known": "All sensitivities cost only a few forward runs, however many unknowns.",
+  "formulas": "Net: x_(k+1) = f_k(x_k, w_k), L(x_N); g_k = (df_k/dx)^T g_(k+1); dL/dw_k = (df_k/dw)^T g_(k+1). Forecast: x_(k+1) = M_k(x_k), J = sum of misfits; a_k = M_k'^T a_(k+1) + dJ/dx_k, dJ/dx_0 = a_0.",
+  "example": "Forecast doubles its state twice from 1 to 4, observed 5, cost (4-5)^2/2: the backward sweep gives -1*2*2 = -4 for the starting state; finite differences agree."
+ },
+ {
+  "n": 24,
+  "card": "169",
+  "asked": "Crawling cell that keeps its direction for a while",
+  "other": "Semi-stiff polymer chain in solution",
+  "same": [
+   "path of the cell = contour of the chain",
+   "persistence time = persistence length",
+   "net distance = end-to-end distance"
+  ],
+  "rule": "Direction forgets itself exponentially along the path",
+  "known": "Same formula for mean square distance, from straight to random.",
+  "formulas": "Cell at constant speed: <r^2> = 2 v^2 T [t - T(1 - e^(-t/T))]. Chain: <R^2> = 2 P [L - P(1 - e^(-L/P))]. With L = v t, P = v T identical; so persistence time matches persistence length divided by speed.",
+  "example": "Persistence time 1, speed 1, time 2: <r^2> = 2.27, the chain value for P = 1, L = 2."
+ },
+ {
+  "n": 27,
+  "card": "102",
+  "asked": "X-rays reflected from a crystal",
+  "other": "Radar echo from the sea surface",
+  "same": [
+   "crystal plane spacing = ocean wavelength",
+   "X-ray wavelength = radar wavelength",
+   "reflection peak = resonant sea echo"
+  ],
+  "rule": "Echoes from equally spaced layers add up when path difference is whole waves",
+  "known": "Echo comes only from waves half the radar wavelength long at grazing view.",
+  "formulas": "Crystal: 2 d sin(theta)=n lambda_X, theta measured from the planes; Sea: 2 L cos(grazing angle)=n lambda_radar (beam against the crests; theta=90 deg minus grazing angle). First order, grazing view: L=lambda_radar/2.",
+  "example": "Radar at 13.56 MHz has a wavelength of 22.1 m; at grazing view the echo comes from sea waves 11.1 m long."
+ },
+ {
+  "n": 30,
+  "card": "122",
+  "asked": "Magnetic material made of switching domains (Preisach)",
+  "other": "Water content of soil on wetting and drying",
+  "same": [
+   "pore = domain",
+   "filling and emptying suction = up and down switching fields",
+   "suction = outer field",
+   "water content = magnetisation"
+  ],
+  "rule": "Many switches with separate on and off limits follow one common input.",
+  "known": "From two main curves all inner loops follow: predicts water content after any wet-dry history.",
+  "formulas": "Soil: theta(psi) = double integral of f(psi_d,psi_w)*g(psi), g = full/empty switch, empties at psi_d, fills at psi_w < psi_d. Magnet: M(H) = double integral of P(a,b)*g(H), up at a, down at b < a. Same with H = -psi (high suction acts like a low field).",
+  "example": "Thresholds spread evenly over 0<=psi_w<=psi_d<=1: from full, dry to 0.5, rewet to 0.25; the switch sum gives water share 0.8125 (main drying curve at 0.5: 0.75)."
+ }
+]

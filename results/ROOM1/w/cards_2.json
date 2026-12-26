@@ -1,0 +1,157 @@
+[
+ {
+  "n": 2,
+  "card": "193",
+  "asked": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "other": "Failures that bring down a plant (fault tree)",
+  "same": [
+   "component = enzyme",
+   "working path = flux route",
+   "minimal cut set = smallest deadly deletion",
+   "single point of failure = essential gene"
+  ],
+  "rule": "Smallest sets that hit every working route.",
+  "known": "Duality: cut sets follow from routes and the other way round; same algorithms rank weak points.",
+  "formulas": "Plant: cut set C minimal with C meeting every minimal working path. Cell: C minimal with C meeting every elementary flux mode that uses the target reaction. Both: minimal hitting sets, and hitting twice gives the routes back. Flux routes come from stoichiometry, not simple graph paths.",
+  "example": "Routes {1,2} and {1,3,4}: least cut sets {1}, {2,3}, {2,4}, so 3 sets, 1 single point of failure; hitting again returns both routes."
+ },
+ {
+  "n": 5,
+  "card": "206",
+  "asked": "Quantum particle in a spring-like well",
+  "other": "Waves trapped along the equator",
+  "same": [
+   "distance from equator = displacement",
+   "change of Coriolis effect with latitude = spring constant",
+   "wave type number = energy level"
+  ],
+  "rule": "Bending term plus parabolic confinement gives evenly spaced levels",
+  "known": "Known level formula and Gauss-Hermite shapes give all wave types.",
+  "formulas": "Wave: -v'' + (beta/c)^2 y^2 v = (w^2/c^2 - k^2 - beta k/w) v, so the bracket = (2n+1) beta/c. Oscillator: -psi'' + (m W/hbar)^2 x^2 psi = (2mE/hbar^2) psi, E = hbar W (n+1/2). beta^2 plays the spring constant.",
+  "example": "c = 3 m/s, k = 0, n = 1: w = sqrt(3 beta c) = 1.43e-5 per second, period 5.1 days."
+ },
+ {
+  "n": 8,
+  "card": "156",
+  "asked": "Glass absorbing and slowing light",
+  "other": "Amplifier's gain and phase shift",
+  "same": [
+   "absorption at all frequencies = gain slope at all frequencies",
+   "refractive index = phase",
+   "light cannot leave before arriving = output cannot precede input",
+   "clear window = flat gain"
+  ],
+  "rule": "response never precedes cause, so one part at all frequencies fixes the other",
+  "known": "Kramers–Kronig and Bode: steep gain cut-off forces a phase lag, limiting stable feedback.",
+  "formulas": "both: phase(w)=(2w/pi)*PV int [A(w')-A(w)]/(w'^2-w^2) dw' (up to sign convention); light: A=-absorption*L/2, phase=(n-1)wL/c | amplifier: A=ln gain (minimum phase). By parts: weighted gain slope, whose strict partner is the slope of absorption",
+  "example": "Gain falling 20 dB per decade everywhere forces 90 degrees lag; simple low-pass at its corner: integral gives 45 degrees"
+ },
+ {
+  "n": 11,
+  "card": "026",
+  "asked": "Telephone line with noise",
+  "other": "Light-sensing cell of a fly",
+  "same": [
+   "signal power = contrast response power",
+   "line noise = membrane noise",
+   "band of the line = frequency range of the cell",
+   "bits per second = bits per second"
+  ],
+  "rule": "rate = ∫ log₂(1 + signal/noise) over frequency",
+  "known": "Shannon's formula gives the greatest information the cell can send, about a thousand bits per second.",
+  "formulas": "line: C = integral over band of log2(1 + S(f)/N(f)) df, Gaussian signal and noise | photoreceptor: I = integral of log2(1 + S(f)/N(f)) df, S = contrast-response spectrum, N = membrane-noise spectrum, taken as Gaussian, additive, linear",
+  "example": "Cell with 100 Hz band and signal-to-noise power ratio 1000 throughout: 100 x log2(1001) = 997 bits per second."
+ },
+ {
+  "n": 14,
+  "card": "009",
+  "asked": "Crop limited by the scarcest nutrient",
+  "other": "Production needing inputs in fixed proportions",
+  "same": [
+   "nutrient supply = input available",
+   "nutrient need per kilogram = input coefficient",
+   "limiting nutrient = bottleneck input"
+  ],
+  "rule": "Output is the smallest of the ratios supply over need",
+  "known": "Only the scarcest item has a marginal value; the others are worth zero.",
+  "formulas": "Crop: Y = min_i(N_i/a_i), N_i nutrient supply, a_i need per kg yield. Production: q = min(z1/a, z2/b). Identical; marginal value of a non-limiting item is 0 (unless two are tied).",
+  "example": "N 120 kg at 0.025 per kg, P 15 kg at 0.004: yield min(4800, 3750)=3750 kg; one more kg P gives 250 kg, one more kg N gives 0."
+ },
+ {
+  "n": 17,
+  "card": "051",
+  "asked": "Choosing projects within a fixed budget",
+  "other": "Loading the most valuable cargo within a weight limit",
+  "same": [
+   "cargo item = project",
+   "weight = cost",
+   "value = expected return"
+  ],
+  "rule": "Choose whole items of greatest total value within one limit",
+  "known": "Stepwise recursion is exact; ranking by value per cost is near-optimal for small items.",
+  "formulas": "Cargo: max Sum v_i x_i, Sum w_i x_i <= W, x_i in {0,1}. Projects: max Sum r_i x_i, Sum c_i x_i <= B, x_i in {0,1}. Same (returns add, projects independent and indivisible).",
+  "example": "Costs 3, 4, 5, returns 4, 5, 7, budget 7: recursion gives projects one and two, return 9 (third alone 7)."
+ },
+ {
+  "n": 20,
+  "card": "159",
+  "asked": "Animal foraging in patches",
+  "other": "Recalling members of a category from memory",
+  "same": [
+   "group of related memories = patch",
+   "items recalled = food gained",
+   "switching to another group = travel",
+   "recall slowing down = depletion"
+  ],
+  "rule": "Stop when momentary yield has fallen to the average yield including changeover time.",
+  "known": "Marginal value theorem predicts switching when recall rate falls to the person's long-run average.",
+  "formulas": "animal: leave at t* with g'(t*)=g(t*)/(t*+T), T=travel time | memory: switch at t* with r'(t*)=r(t*)/(t*+T), r=items recalled in a cluster, T=time to find the next",
+  "example": "Cluster of 10 words recalled at rate 0.1/s each, 5 s to switch: change after 8.6 s, when recall is 0.42 words/s"
+ },
+ {
+  "n": 23,
+  "card": "060",
+  "asked": "Liquid layer coming off a wall",
+  "other": "Double-stranded DNA opening with heat",
+  "same": [
+   "paired stretch = contact with the wall",
+   "open loop = excursion away from the wall",
+   "melting = unbinding"
+  ],
+  "rule": "Bound stretches alternate with loops of power-law weight",
+  "known": "Loop exponent decides: no transition below 1, smooth up to 2, abrupt above 2.",
+  "formulas": "DNA: Z = sum over chains of paired stretches (weight w per contact) and loops of length n, weight s^n/n^c. Wall: same sum, contacts w, excursions s^n/n^c (c = 3/2 for a line interface). Threshold in both: w*Sum n^-c = 1 (s^n absorbed in the free part).",
+  "example": "Interface excursions with c = 3/2: threshold contact weight 1/zeta(1.5) = 1/2.612 = 0.383; 1 < c < 2, so unbinding is smooth."
+ },
+ {
+  "n": 26,
+  "card": "115",
+  "asked": "Goods sent partly by land and partly by sea",
+  "other": "Light passing from air into glass",
+  "same": [
+   "slowness of light in a medium = freight cost per kilometre",
+   "light path = cheapest route",
+   "surface of glass = coast",
+   "travel time = total cost"
+  ],
+  "rule": "rate₁ × sin(angle₁) = rate₂ × sin(angle₂) at the crossing",
+  "known": "Law of refraction gives the port where goods should reach the coast.",
+  "formulas": "Light: minimise n1 d1+n2 d2 over the crossing point, so n1 sin(a1)=n2 sin(a2); goods: minimise r1 d1+r2 d2, so r1 sin(a1)=r2 sin(a2). Straight coast, uniform rates, port anywhere, no transfer fee depending on place; angles from the perpendicular to the coast.",
+  "example": "Rates 2 on land, 1 at sea; 100 km inland, 100 km offshore, 100 km sideways: port at 29.9 km along the coast, cost 330.9 (straight line 335.4)."
+ },
+ {
+  "n": 29,
+  "card": "037",
+  "asked": "Market concentration index",
+  "other": "Chance that two random animals are the same species",
+  "same": [
+   "firm = species",
+   "market share = share of individuals",
+   "equivalent number of firms = effective number of species"
+  ],
+  "rule": "Sum of squared shares; its inverse is an effective number",
+  "known": "Doubling property: merging equal halves halves the index and doubles the number.",
+  "formulas": "market: H = sum s_i^2, equivalent number of firms 1/H | animals: L = sum p_i^2 = P(two random draws, with replacement, are one species), effective number of species 1/L",
+  "example": "Shares 0.5, 0.3, 0.2: index 0.38, number 2.63; joining an equal market without common firms: 0.19 and 5.26."
+ }
+]

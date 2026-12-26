@@ -1,0 +1,153 @@
+[
+ {
+  "n": 1,
+  "card": "016",
+  "asked": "Magnet treated with neighbour-exact mean fields",
+  "other": "Decoding a sparse check code by passing messages",
+  "same": [
+   "message = local field from one neighbour",
+   "bit = spin",
+   "parity check = multi-spin coupling"
+  ],
+  "rule": "Local beliefs exchanged along links until they agree",
+  "known": "Fixed points are stationary points of the Bethe free energy; exact without loops.",
+  "formulas": "Decoder: tanh(m_out/2) = product of tanh(m_in/2) over the other bits of a check; bit log-ratio = channel term + sum of m. Spins: tanh(u) = tanh(J)*product of tanh(h_k), h = field + sum of u (in units of temperature). Equal with m=2u and check coupling J to infinity.",
+  "example": "Three bits, one even check, flip chance 0.1, received 1,0,0: cavity-field sum gives first bit mean -0.328, chance of 1 is 0.664; full enumeration agrees."
+ },
+ {
+  "n": 4,
+  "card": "030",
+  "asked": "Air flow induced by the trailing vortices of a wing",
+  "other": "Magnetic field around current-carrying wires",
+  "same": [
+   "vortex = wire",
+   "circulation = current",
+   "air velocity = magnetic field",
+   "downwash = field of a horseshoe-shaped wire"
+  ],
+  "rule": "Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "known": "Field formulas of wires give downwash and induced drag of wings.",
+  "formulas": "vortex: dv = G/(4 pi) dl x r / r^3 | wire: dB = mu0 I/(4 pi) dl x r / r^3; G = mu0 I turns one into the other (both fields divergence-free, curl confined to the line)",
+  "example": "Horseshoe, circulation 100 m2/s, span 20 m: two half-infinite legs give downwash 2 x 100/(4 pi x 10) = 1.59 m/s mid-span."
+ },
+ {
+  "n": 7,
+  "card": "123",
+  "asked": "Just noticeable difference growing with stimulus",
+  "other": "Value of an extra coin falling with wealth",
+  "same": [
+   "stimulus = wealth",
+   "sensation = utility",
+   "Weber fraction = relative gain"
+  ],
+  "rule": "Equal relative increases give equal added effect, so response is logarithmic",
+  "known": "Bernoulli's logarithm: a sure geometric mean equals a fair gamble in felt value.",
+  "formulas": "Sensation: dE = c*dS/S, so E = c*ln(S/S0). Utility: dU = b*dW/W, so U = b*ln(W/W0).",
+  "example": "Even chance of 50 or 200 coins is felt like a sure sqrt(50*200) = 100; likewise the tone felt midway between intensities 50 and 200 is 100."
+ },
+ {
+  "n": 10,
+  "card": "047",
+  "asked": "Processor working on several instructions in stages",
+  "other": "Assembly line",
+  "same": [
+   "instruction = car body",
+   "stage = work station",
+   "stall = missing part"
+  ],
+  "rule": "Output rate set by the slowest stage, passage time by the sum",
+  "known": "Balance the stages: gain is at most the number of stages.",
+  "formulas": "Line: rate = 1/max(t_i), passage = Sum t_i, gain = Sum t_i/max(t_i) <= n. Pipeline: rate = 1/max(t_i), passage = Sum t_i (balanced stages; with a common clock n*max t_i, as in a paced line), gain <= n.",
+  "example": "Stages of 2, 3 and 5 ns: one instruction per 5 ns instead of per 10 ns, gain 2, below the limit 3."
+ },
+ {
+  "n": 13,
+  "card": "001",
+  "asked": "Water waves stopped by an irregular sea bed",
+  "other": "Electron stuck in a disordered thin wire",
+  "same": [
+   "random impurities = random bed steps",
+   "electron energy = wave frequency",
+   "resistance growth = loss of transmitted wave"
+  ],
+  "rule": "Repeated random scattering along a line traps waves exponentially",
+  "known": "Transmission falls exponentially with length even without any absorption.",
+  "formulas": "Electron: (t, r) from a product of random 2x2 transfer matrices, <ln T> = -L/xi, resistance ~ (1-T)/T. Water: (g h(x) eta')' + w^2 eta = 0 over random steps, again a product of random 2x2 matrices, <ln T> = -L/xi. Energy corresponds to w^2 (through wavenumber); lossless idealisation, one channel.",
+  "example": "Random-phase chain rule: 40 bed steps between 4 m and 1 m depth, r=1/3 each: typical T=(8/9)^40=0.009 (direct simulation of ln T: -4.69 against -4.71)."
+ },
+ {
+  "n": 16,
+  "card": "005",
+  "asked": "Eastward-only waves along the equator",
+  "other": "One-way currents along the edge of a topological insulator",
+  "same": [
+   "Coriolis effect = magnetic field",
+   "equator = edge between two materials",
+   "sign change of rotation = change of band number"
+  ],
+  "rule": "Difference of bulk integers equals number of one-way boundary waves",
+  "known": "Such waves cannot be scattered back or removed by smooth disturbances.",
+  "formulas": "Both: number of one-way boundary modes in the gap = C(side 1) - C(side 2). Insulator: Chern numbers of electron bands, field B. Ocean: Chern numbers of shallow-water bands with Coriolis parameter f; f changes sign at the equator. Meant is the insulator with broken time reversal (quantum Hall kind); protection only inside the frequency gap.",
+  "example": "Band number changes by 2 across the equator: 2 one-way waves. Check at frequency 0.5 (beta-plane units): only Kelvin k=0.5 and Yanai k=-1.5 cross."
+ },
+ {
+  "n": 19,
+  "card": "108",
+  "asked": "Swimming predators meeting prey",
+  "other": "Molecules colliding in a gas",
+  "same": [
+   "detection radius = collision radius",
+   "swimming speeds = molecular speeds",
+   "encounters per time = collision rate"
+  ],
+  "rule": "Meetings equal density times cross-section times relative speed",
+  "known": "With both sides moving, root of summed squared speeds replaces the single speed.",
+  "formulas": "Gas: Z=n sigma v_rel, sigma=pi d^2, v_rel=sqrt(u^2+v^2) for Maxwell speeds; animals: E=n pi R^2 v_rel, same average over random directions. The root rule is exact for Maxwell-distributed speeds (mean speeds u,v); for fixed speeds it is (u^2+3v^2)/(3v), a few per cent less.",
+  "example": "Mean speeds 3 and 4 mm/s, radius 2 mm, 0.001 prey per mm^3: relative speed 5, so 0.001*pi*4*5=0.063 meetings per second."
+ },
+ {
+  "n": 22,
+  "card": "103",
+  "asked": "Unused capacity of a message source with unequal signs",
+  "other": "Income inequality measured by Theil",
+  "same": [
+   "income share = sign probability",
+   "perfect equality = equally likely signs",
+   "inequality = redundancy"
+  ],
+  "rule": "Log of number minus sum of share times log one over share",
+  "known": "Splits exactly into between-group and within-group parts.",
+  "formulas": "Theil: T=ln N - sum s_i ln(1/s_i), s_i income shares; source: R=log n - sum p_i log(1/p_i), p_i sign probabilities. Same function (absolute redundancy, not divided by log n; unit depends on the base).",
+  "example": "Income shares 0.7, 0.2, 0.1: log2(3) minus entropy = 1.585-1.157 = 0.428 bit = 0.297 in natural units, the Theil value."
+ },
+ {
+  "n": 25,
+  "card": "141",
+  "asked": "Light in a layer of paint",
+  "other": "Sunlight in a cloud",
+  "same": [
+   "cloud droplets = pigment grains",
+   "cloud albedo = paint whiteness",
+   "optical depth = hiding power"
+  ],
+  "rule": "Two opposite beams exchange by back-scattering and lose by absorption",
+  "known": "Reflectance formula of an infinitely thick layer depends only on absorption over scattering.",
+  "formulas": "cloud: dI/dt=-g1*I+g2*J, dJ/dt=g1*J-g2*I | paint: dI/dx=-(K+S)I+SJ, dJ/dx=(K+S)J-SI; g1=K+S, g2=S; both: R_inf=1+K/S-sqrt((K/S)^2+2K/S)",
+  "example": "Very thick cloud or paint layer with absorption/back-scatter K/S = 0.01: R_inf = 1.01 - sqrt(0.0201) = 0.868"
+ },
+ {
+  "n": 28,
+  "card": "124",
+  "asked": "One-dimensional gas of hard rods beside a wall",
+  "other": "Protein spools packed along DNA next to a barrier",
+  "same": [
+   "nucleosome = rod",
+   "bound barrier protein = wall",
+   "nucleosome density = gas density"
+  ],
+  "rule": "Non-overlapping segments placed at equilibrium on a line",
+  "known": "Exact gas solution gives the decaying oscillation of positions near a barrier.",
+  "formulas": "Both: weight of a placement = 1 if all x_(k+1)-x_k >= a, else 0, at fixed pressure; mean free gap g gives start density n(x) = sum_k (1/g)*exp(-y/g)*(y/g)^k/k!, y = x-k*a >= 0 from the wall.",
+  "example": "Rod 147 base pairs, mean linker 40: the gas formula puts start density at the barrier at 187/40 = 4.7 times average; next peaks 1.8 and 1.4 times."
+ }
+]

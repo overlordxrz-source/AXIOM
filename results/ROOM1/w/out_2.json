@@ -1,0 +1,112 @@
+[
+ {
+  "n": 2,
+  "made": true,
+  "problem": "A bacterium makes an essential amino acid with the help of seven enzymes, A to G, each encoded by its own gene. Several alternative routes lead to the product. A route works only if every one of its enzymes is present, and one intact route is enough for growth. The routes themselves are unknown, but a complete deletion screen has been done. Growth stops after deleting A alone, B and E together, D and G together, C and E together, or B and F together. In each of these pairs, deleting only one of the two genes is harmless. Every other deletion that stops growth contains at least one of these five. Count routes as different when their sets of enzymes differ, and count only routes without a superfluous enzyme. How many different routes does the bacterium have?",
+  "view": "A deletion stops growth exactly when it takes at least one enzyme from every route. Turned round: the routes are exactly the enzyme sets that share at least one member with every deadly deletion and lose this property when any enzyme is left out.",
+  "answer": 6,
+  "whole": true,
+  "unit": "routes",
+  "solution": "A is in every route, since deleting A alone is deadly.\nWith B: pairs B-E and B-F are met; still needed are one of D, G and one of C, E: 2 x 2 = 4 routes (ABCD, ABCG, ABDE, ABEG).\nWithout B: E and F are both needed; E also meets C-E; still needed is one of D, G: 2 routes (ADEF, AEFG).\nNone of the six contains another one.\nTotal 4 + 2 = 6.",
+  "why_not": ""
+ },
+ {
+  "n": 5,
+  "made": true,
+  "problem": "An electron-like particle can move along one line only. A trap pulls it back towards the centre with a force that grows in proportion to its distance from the centre, however far out it goes. In its lowest quantum state the particle has a total energy of 3.7 meV, measured from the bottom of the trap, where the potential energy is zero. The particle is now replaced by another one that is 2.3 times as heavy. The trap stays exactly the same: at any given distance the heavier particle feels the same force as the first one did. Spin, friction and all other particles may be neglected. Counting the lowest state as the first, what is the total energy, in meV, of the heavier particle in its fourth state, again measured from the bottom of the trap?",
+  "view": "Levels are evenly spaced by Planck's constant over 2π times the square root of (force per unit distance divided by mass). The lowest lies half a spacing above the bottom of the trap, and each further level one full spacing higher.",
+  "answer": 17.078,
+  "whole": false,
+  "unit": "meV",
+  "solution": "First particle: half a spacing = 3.7 meV, so the spacing is 7.4 meV.\nSame force per distance, mass 2.3 times larger: spacing divided by sqrt(2.3) = 1.51658, giving 4.87941 meV.\nFourth state: 3.5 spacings above the bottom.\nEnergy = 3.5 x 4.87941 = 17.08 meV.",
+  "why_not": ""
+ },
+ {
+  "n": 8,
+  "made": true,
+  "problem": "A glassy material is perfectly clear at all light frequencies except in two narrow absorption lines. The first lies at 9.0 × 10^13 Hz. Its absorption coefficient (the fraction of intensity lost per metre in a very thin slice), added up over frequency across the line, gives an area of 2.5 × 10^19 Hz per metre. The second lies at 2.0 × 10^15 Hz and has an area of 6.0 × 10^22 Hz per metre. Both lines are so narrow that their widths may be neglected. The material is non-magnetic, responds in proportion to the light's field, and has a refractive index of 1 at extremely high frequencies. The speed of light is 2.998 × 10^8 m/s. By how much does its refractive index exceed 1 for light of frequency 1.2 × 10^14 Hz?",
+  "view": "Absorption at all frequencies fixes the refractive index: index minus one at frequency f equals c/(2π²) times the sum, over all absorption lines, of line area divided by (line frequency squared minus f squared). Lines below f therefore count negatively; c is the speed of light.",
+  "answer": 0.168374,
+  "whole": false,
+  "unit": "pure number (refractive index minus 1)",
+  "solution": "c/(2π²) = 2.998e8/19.7392 = 1.51880e7 m/s.\nFirst line: 9.0e13² - 1.2e14² = -6.3e27; 2.5e19/(-6.3e27) = -3.96825e-9; times c/(2π²): -0.06027.\nSecond line: 2.0e15² - 1.2e14² = 3.9856e30; 6.0e22/3.9856e30 = 1.50542e-8; times c/(2π²): +0.22864.\nSum: 0.1684.",
+  "why_not": ""
+ },
+ {
+  "n": 11,
+  "made": true,
+  "problem": "A telephone line passes only frequencies from 300 to 3400 Hz. At the receiving end the signal power is 400 pW per hertz between 300 and 1200 Hz, 250 pW per hertz between 1200 and 2600 Hz, and 120 pW per hertz between 2600 and 3400 Hz. This distribution is fixed by the equipment and cannot be changed. The line adds noise of 0.5, 5 and 60 pW per hertz in the same three ranges. The noise is purely random (Gaussian), independent of the signal and steady; the signal may take any waveform with the stated powers, and there is no other disturbance or distortion. However cleverly the data are encoded, and with any delay allowed, what is the largest number of bits per second that can be sent with errors as rare as one likes?",
+  "view": "Each hertz of bandwidth can carry at most log₂(1 + signal power/noise power) bits per second, taken with the signal and noise at that frequency. The limit of the line is the sum of this over all frequencies passed, range by range.",
+  "answer": 17890.5,
+  "whole": false,
+  "unit": "bits per second",
+  "solution": "Signal over noise: 800, 50 and 2 in the three ranges; widths 900, 1400 and 800 Hz.\nlog2(801) = 9.64566; times 900 = 8681.1.\nlog2(51) = 5.67243; times 1400 = 7941.4.\nlog2(3) = 1.58496; times 800 = 1268.0.\nSum: 17890 bits per second.",
+  "why_not": ""
+ },
+ {
+  "n": 14,
+  "made": true,
+  "problem": "A wheat field of one hectare can supply its crop with 108 kg of nitrogen, 25.5 kg of phosphorus and 140 kg of potassium in a season. For every kilogram of grain harvested, the plants must take up 21 g of nitrogen, 3.8 g of phosphorus and 18.5 g of potassium; they cannot make do with less, and none of the three can stand in for another. Water, light, warmth and all other nutrients are plentiful, and whatever is not needed simply stays in the soil. The farmer now considers spreading 80 kg of extra nitrogen on the field, of which 60% would reach the plants while the rest is washed out. Nothing else would change. By how many kilograms would the grain harvest of this hectare rise?",
+  "view": "For each nutrient, divide the supply by the need per kilogram of grain; the harvest equals the smallest of these quotients, and the other nutrients add nothing. Do this before and after a change in supply, because a different nutrient may then give the smallest quotient.",
+  "answer": 1567.67,
+  "whole": false,
+  "unit": "kg of grain",
+  "solution": "Before: nitrogen 108/0.021 = 5142.86 kg; phosphorus 25.5/0.0038 = 6710.53 kg; potassium 140/0.0185 = 7567.57 kg. Harvest 5142.86 kg.\nExtra nitrogen reaching the plants: 0.60 x 80 = 48 kg, so the supply becomes 156 kg.\nAfter: nitrogen 156/0.021 = 7428.57 kg; phosphorus still 6710.53 kg. Harvest 6710.53 kg.\nRise: 6710.53 - 5142.86 = 1567.7 kg.",
+  "why_not": ""
+ },
+ {
+  "n": 17,
+  "made": true,
+  "problem": "A company has 100 thousand euros to spend on new projects this year and cannot borrow more. Six projects have been proposed. Their costs and expected returns, in thousand euros, are: P costs 52 and returns 54; Q costs 21 and returns 50; R costs 28 and returns 64; S costs 55 and returns 91; T costs 21 and returns 44; U costs 35 and returns 19. The returns are all paid at the same time and are equally certain. A project is either funded in full or not at all, because a partly funded one returns nothing, and none can be done twice. The projects do not influence one another, and unspent money brings no return. What is the greatest total return the company can expect, in thousand euros?",
+  "view": "Of all combinations of whole projects whose costs together stay within the budget, take the one with the greatest summed return; ranking by return per euro can miss it. Going project by project, keep for every sum of money the better of leaving that project out or putting it in.",
+  "answer": 185,
+  "whole": true,
+  "unit": "thousand euros",
+  "solution": "Without S: Q, R, T cost 70 and return 158; no further project fits (U would make 105). Swapping in P or U gives less.\nWith S, 45 thousand euros are left for the others.\nIn 45 fit: Q + T (cost 42, return 94), or R alone (64), or U alone (19).\nS + Q + T costs 97 and returns 91 + 94 = 185.\n185 exceeds 158, so the greatest return is 185.",
+  "why_not": ""
+ },
+ {
+  "n": 20,
+  "made": true,
+  "problem": "A small bird feeds on seeds in bushes that are all alike and far apart. Flying from one bush to the next always takes 3.5 minutes, and during the flight it eats nothing. When it lands on a fresh bush it finds seeds at a rate of 24 per minute. As the bush is emptied, this rate falls steadily, in a straight line with time, and after 30 minutes on the bush it would reach zero. There are always enough untouched bushes, the bird never returns to a used one, and the effort of flying and searching as well as danger from predators may be neglected. The bird behaves so that over a long day it gets as many seeds as possible. How many minutes does it stay on each bush?",
+  "view": "The bird should leave when the rate at which it is finding food at that moment has fallen to its overall average rate: all food gained on the bush so far, divided by the time on the bush plus the flight time.",
+  "answer": 11.4081,
+  "whole": false,
+  "unit": "minutes",
+  "solution": "After t minutes the rate is 24(1 - t/30), and the seeds eaten are 24(t - t²/60).\nLeaving condition: (1 - t/30)(t + 3.5) = t - t²/60; the 24 cancels.\nMultiplying by 60 and collecting: t² + 7t - 210 = 0.\nt = -3.5 + sqrt(12.25 + 210) = -3.5 + 14.9081 = 11.41 minutes.",
+  "why_not": ""
+ },
+ {
+  "n": 23,
+  "made": true,
+  "problem": "A liquid film covers a very long wall. Its outer edge is a fluctuating line that touches the wall at some sites and swings away in between. From one touch to the next it advances n sites along the wall, where n can be 1, 2, 3 and so on. Relative to an equally long piece of free edge, such a stretch has the statistical weight 0.24 for n = 1, 0.085 for n = 2 and 0.046 for n = 3; for larger n the weights go on falling slowly, and those for all n above 3 add up to 0.256. These weights do not depend on temperature. Each touch lowers the energy by 1.9 × 10^-21 J; no other forces act. Boltzmann's constant is 1.381 × 10^-23 J/K. The film is slowly warmed. At what temperature, in kelvin, does its edge come off the wall?",
+  "view": "The edge comes off when this product has fallen to exactly one: the weight of a single touch, e^(energy gain/(k × temperature)), times the summed weights of all possible stretches from one touch to the next. While the product is larger, the edge stays bound; k is Boltzmann's constant.",
+  "answer": 294.728,
+  "whole": false,
+  "unit": "K",
+  "solution": "Summed weight of all stretches: 0.24 + 0.085 + 0.046 + 0.256 = 0.627.\nAt the point of coming off, the weight of one touch is 1/0.627 = 1.59490.\nIts logarithm: ln 1.59490 = 0.46681 = energy gain/(kT).\nEnergy gain/k = 1.9e-21/1.381e-23 = 137.581 K.\nT = 137.581/0.46681 = 294.7 K.",
+  "why_not": ""
+ },
+ {
+  "n": 26,
+  "made": true,
+  "problem": "A mine lies 80 km inland from a long straight coast. Its ore goes by lorry straight to a port on the coast and from there by ship straight to a smelter on an island 60 km offshore. Along the coast, the island lies 145 km further east than the mine. Lorries can drive in any direction at the same price, 0.15 euros per tonne and kilometre; ships also charge a fixed price per tonne and kilometre, the same in every direction. A port could be set up anywhere on the coast, and loading costs are the same everywhere. The company has worked out where the port makes the whole transport cheapest: 35 km east of the point on the coast nearest to the mine. What do the ships charge, in euros per tonne and kilometre?",
+  "view": "At the cheapest port, price per kilometre times the sine of the angle between route and the perpendicular to the coast is the same on land and at sea. That sine is the distance covered along the coast divided by the length of that leg.",
+  "answer": 0.0684852,
+  "whole": false,
+  "unit": "euros per tonne and kilometre",
+  "solution": "Land leg: sqrt(80² + 35²) = 87.3212 km; sine = 35/87.3212 = 0.400819.\nAlong the coast the ship covers 145 - 35 = 110 km.\nSea leg: sqrt(60² + 110²) = 125.2996 km; sine = 110/125.2996 = 0.877896.\nSea price = 0.15 x 0.400819/0.877896 = 0.06849 euros per tonne and kilometre.",
+  "why_not": ""
+ },
+ {
+  "n": 29,
+  "made": true,
+  "problem": "Five firms share the whole market for a certain product. Their yearly sales are 318, 96, 90, 78 and 18 million euros. The third and the fourth firm now merge into one company, which keeps all the customers of both; the sales of the other firms stay as they are. No other suppliers exist, imports play no part, and the firms are otherwise independent of one another. An economist measures the concentration of the new market with the index that competition authorities usually apply in merger cases. To make the result easy to picture, she then asks how many firms, all of exactly the same size, would give a market with the same value of the index. What number does she find? It need not be a whole number.",
+  "view": "Concentration is measured by squaring each firm's share of total sales and adding the squares. A market of equal firms with the same concentration has a number of firms equal to one divided by this sum.",
+  "answer": 2.59202,
+  "whole": false,
+  "unit": "firms (equivalent number of equal size)",
+  "solution": "Total sales 600; after the merger the firms have 318, 96, 168 and 18.\nShares: 0.53, 0.16, 0.28, 0.03.\nSquares: 0.2809 + 0.0256 + 0.0784 + 0.0009 = 0.3858.\nEquivalent number: 1/0.3858 = 2.592.",
+  "why_not": ""
+ }
+]

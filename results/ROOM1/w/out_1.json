@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "made": true,
+  "problem": "A magnetic molecule holds thirteen ions, each with a moment that can only point up or down. The central ion is bonded to four inner ions, and each inner ion is also bonded to two outer ions of its own. There are no other bonds, so there are no closed rings. All energies are given in units of the thermal energy at the temperature of the experiment. A bond lowers the energy by 0.7 when its two moments are parallel and raises it by 0.7 when they are opposed. An applied field lowers the energy of every up moment by 0.12 and raises that of every down moment by 0.12. The molecule is in thermal equilibrium and nothing else acts on it. What is the average moment of the central ion, as a fraction of its full value (up counts as +1, down as −1)?",
+  "view": "Working inwards, each ion gives its inner neighbour an extra field u, where tanh u = tanh(bond energy) × tanh(all field on the giver, without that neighbour's share). Extra fields add to the applied field, and average moment = tanh(total field), all energies in thermal units.",
+  "answer": 0.635342,
+  "whole": false,
+  "unit": "fraction of the full moment",
+  "solution": "Outer to inner: tanh u1 = tanh 0.7 × tanh 0.12 = 0.07218, u1 = 0.07230\nField on an inner ion without the centre: 0.12 + 2 u1 = 0.26461\nInner to centre: tanh u2 = tanh 0.7 × tanh 0.26461 = 0.15629, u2 = 0.15758\nField on the centre: 0.12 + 4 u2 = 0.75032\nAverage moment = tanh 0.75032 = 0.6353",
+  "why_not": ""
+ },
+ {
+  "n": 4,
+  "made": true,
+  "problem": "A light aircraft flies level through still air. For the air around it, the wing may be replaced by one straight, thin vortex line, 16 m long from tip to tip. At each tip the line turns and trails straight back, along the flight direction, to a very great distance. The circulation is 27 m²/s along the whole line. The centre of the tailplane lies 6 m behind the wing line, in the same plane as all the vortex lines and midway between the trailing ones. The wing line and both trailing lines all count. Viscosity, rolling-up of the wake, the fuselage and the lift of the tailplane itself are neglected. At what speed, in m/s, does the air at the centre of the tailplane move downwards because of the vortex line?",
+  "view": "A straight vortex piece gives, at distance d from its line, air speed circulation/(4πd) × (cos A + cos B), and pieces add. A and B are the angles at its ends between the piece and the direction to the point; for an endlessly distant end the cosine is one.",
+  "answer": 1.43239,
+  "whole": false,
+  "unit": "m/s",
+  "solution": "Distance from the tailplane centre to a wing tip: √(8² + 6²) = 10 m\nWing line: d = 6 m, both cosines 0.8: 27/(4π × 6) × 1.6 = 0.5730 m/s\nEach trailing line: d = 8 m, cosines 0.6 and 1: 27/(4π × 8) × 1.6 = 0.4297 m/s\nAll three push the air down: 0.5730 + 2 × 0.4297 = 1.4324 m/s",
+  "why_not": ""
+ },
+ {
+  "n": 7,
+  "made": true,
+  "problem": "In an experiment on the sense of heaviness, a person holding 150 g in the hand just notices when 6 g are added; any smaller addition goes unnoticed. The experimenter now starts with 320 g in the same hand. She adds the smallest amount that the person just notices, waits until the new heaviness has become familiar, then again adds the smallest amount that is just noticed on top of the new weight, and so on, 18 additions in all. All weights lie in the middle range, in which this person's sense of heaviness follows one and the same rule throughout. Tiredness and chance differences between trials are neglected. How heavy, in grams, is the load in the hand after the last addition?",
+  "view": "The just noticeable addition is a fixed fraction of the weight already in the hand, not a fixed amount. Each just noticeable step therefore multiplies the load by the same factor, and heaviness is felt as the logarithm of the weight.",
+  "answer": 648.261,
+  "whole": false,
+  "unit": "g",
+  "solution": "Just noticeable fraction: 6/150 = 0.04\nEach addition multiplies the load by 1.04\nAfter 18 additions: 1.04^18 = 2.02582\nLoad: 320 × 2.02582 = 648.3 g",
+  "why_not": ""
+ },
+ {
+  "n": 10,
+  "made": true,
+  "problem": "A processor works on several instructions at once. They pass one behind another through stages that need 180, 250, 320, 210 and 240 picoseconds. The designers now cut the stage of 320 picoseconds into two successive stages of 160 picoseconds each. Each stage can hold only one instruction at a time. An instruction moves on as soon as its work in a stage is finished and the next stage is free; there is no common beat, and moving on takes no time. A short program of 20 instructions is run. All of them are ready at the start, no instruction has to wait for the result of another, and all stages are empty at first. How many picoseconds pass from the moment the first instruction enters the first stage until the last instruction has left the last stage?",
+  "view": "The first instruction takes the sum of all stage times. After it, finished instructions follow one another at intervals equal to the time of the slowest stage, not the average stage time.",
+  "answer": 5950,
+  "whole": true,
+  "unit": "picoseconds",
+  "solution": "Stages after the cut: 180, 250, 160, 160, 210, 240 ps\nFirst instruction: the sum, 1200 ps\nSlowest stage: 250 ps, so the other 19 follow at intervals of 250 ps\n19 × 250 = 4750 ps\nTotal: 1200 + 4750 = 5950 ps",
+  "why_not": ""
+ },
+ {
+  "n": 13,
+  "made": true,
+  "problem": "Long, low water waves of one fixed period run along a straight channel of constant width. In one stretch the bed has 24 abrupt steps, up and down in turn between the same two depths. The distances between the steps are irregular and vary over many wavelengths. The typical share of the arriving wave energy that gets past this stretch is 0.30. (Typical share means the geometric mean over many beds of this kind.) No energy is lost to friction or breaking; whatever does not get past is sent back. The stretch is now lengthened to 60 steps of the same kind and the same irregularity. What typical share of the arriving wave energy gets past now, as a number between 0 and 1?",
+  "view": "Waves thrown to and fro between irregular steps interfere. Even without any loss, the logarithm of the typical passing share is proportional to the number of steps, so the share falls exponentially with the length of the stretch, not merely in inverse proportion to it.",
+  "answer": 0.049295,
+  "whole": false,
+  "unit": "share of the arriving energy (between 0 and 1)",
+  "solution": "Logarithm of the typical share for 24 steps: ln 0.30 = -1.20397\nIt grows in proportion to the number of steps: 60/24 = 2.5\nFor 60 steps: 2.5 × (-1.20397) = -3.00993\nTypical share: e^(-3.00993) = 0.04930",
+  "why_not": ""
+ },
+ {
+  "n": 16,
+  "made": true,
+  "problem": "In a model ocean on a rotating planet the motion splits into three vertical modes. Consider a window of frequencies in which, far from the equator, no mode has free waves. For the fast waves above the window, the phase relation between currents and pressure turns round as wavelength and direction run through all values. For every mode this winding number is +1 far to the north and −1 far to the south. Waves bound to the equator do cross the window; without a mean current all their branches carry energy eastward. Now a smooth jet flows along the equator. It leaves the distant waters, and the window there, unchanged. With the jet, exactly one bound branch in the window carries energy westward. Counting all modes together, how many bound branches in the window carry energy eastward?",
+  "view": "Summed over all modes, the number of bound branches carrying energy eastward minus the number carrying it westward equals the summed winding number far to the north minus that far to the south. A smooth current near the equator cannot alter this difference.",
+  "answer": 7,
+  "whole": true,
+  "unit": "wave branches",
+  "solution": "Per mode: winding number north minus south = 1 − (−1) = 2\nThree modes: eastward minus westward = 3 × 2 = 6\nThe jet leaves this difference as it is\nOne westward branch: eastward = 6 + 1 = 7",
+  "why_not": ""
+ },
+ {
+  "n": 19,
+  "made": true,
+  "problem": "A small predator swims in still sea water that holds 6 prey animals per litre, scattered at random. Prey are replaced, so their number per litre stays the same. The predator notices every prey animal that comes within 3.5 mm of it, in whatever direction. Predator and prey swim at random and take no notice of each other's course. For each animal, the three components of velocity vary independently and are normally distributed about zero. The mean swimming speed is 2.2 mm/s for the predator and 1.7 mm/s for the prey. Paths stay straight over distances much longer than 3.5 mm. Each approach to within 3.5 mm counts as one meeting. How many meetings does the predator have in 24 hours on average?",
+  "view": "Meetings per time = prey per volume × π × noticing distance squared × mean relative speed. When both animals move at random, the mean relative speed is the square root of the sum of their squared mean speeds, not the sum and not the predator's speed alone.",
+  "answer": 55.4678,
+  "whole": false,
+  "unit": "meetings per 24 hours",
+  "solution": "Mean relative speed: √(2.2² + 1.7²) = 2.78029 mm/s\nTarget area: π × 3.5² = 38.4845 mm²\nPrey per volume: 6 per litre = 0.000006 per mm³\nMeetings per second: 0.000006 × 38.4845 × 2.78029 = 0.0006420\nIn 86 400 seconds: 55.47",
+  "why_not": ""
+ },
+ {
+  "n": 22,
+  "made": true,
+  "problem": "A measuring buoy reports its state over a line that makes no errors. At each step it sends one of six different signals. In the long run the six occur with the shares 44%, 24%, 11%, 11%, 5% and 5%, and each signal is independent of those sent before. The line carries all six equally well and would accept them in any order and any mixture. Compare what the line could convey at best, with the same six signals and the same number of steps, with what the buoy's signals really convey on average. Any way of combining long runs of signals is allowed when judging what is possible at best. How many bits of the line's capacity stay unused over 1000 signals?",
+  "view": "Unused capacity per signal = base-two logarithm of the number of different signals, minus the average information per signal. That average is the sum, over all signals, of share × base-two logarithm of (one divided by the share).",
+  "answer": 436.915,
+  "whole": false,
+  "unit": "bits (over 1000 signals)",
+  "solution": "At best per signal: log2 6 = 2.58496 bits\nShares 0.44 and 0.24: 0.44 × 1.18442 + 0.24 × 2.05889 = 1.01528\nShares 0.11 (twice) and 0.05 (twice): 0.22 × 3.18442 + 0.1 × 4.32193 = 1.13277\nReally conveyed per signal: 2.14805 bits\nUnused: 0.43691 per signal, 436.9 bits over 1000 signals",
+  "why_not": ""
+ },
+ {
+  "n": 25,
+  "made": true,
+  "problem": "A white paint is laid on so thickly that nothing of the ground beneath shows through; an even thicker coat would look the same. In light of one colour it reflects 84% of what falls on it. A little dark pigment is then stirred in. Per unit of depth, the paint now absorbs three times as much light as before, while it scatters just as much light back as before. The new coat is again thick enough to hide the ground completely. The light inside the coat is fully diffuse, both on its way down and on its way up, and reflection at the outer surface of the coat is neglected. What percentage of the light falling on it does the new coat reflect?",
+  "view": "In a hiding coat, reflectance R depends only on q = absorption divided by back-scattering, both per depth: q = (1 − R)²/(2R), or, solved for the reflectance, R = 1 + q − √(q² + 2q).",
+  "answer": 73.9907,
+  "whole": false,
+  "unit": "percent",
+  "solution": "Old coat: q = 0.16²/(2 × 0.84) = 0.015238\nAbsorption threefold, back-scattering unchanged: q = 0.045714\nq² + 2q = 0.093518, root 0.305808\nR = 1 + 0.045714 − 0.305808 = 0.7399, that is 73.99%",
+  "why_not": ""
+ },
+ {
+  "n": 28,
+  "made": true,
+  "problem": "Stiff thin rods, each 8 nm long, lie in a straight groove so narrow that they can only slide along it. They cannot overlap or pass one another, and apart from that they exert no forces on each other or on the groove. A hard wall closes the groove at one end; in the other direction it is very long and holds very many rods. The rods jiggle by thermal motion and are in equilibrium. Far from the wall, the centres of neighbouring rods are on average 12 nm apart. For every rod, look at the end that faces the wall. At the place 11 nm from the wall, what is the average density of such ends, in ends per micrometre of groove?",
+  "view": "Free gaps are independent and exponentially distributed; their mean g is mean spacing minus rod length. A rod with k others between it and the wall adds, at distance x, the density (1/g)·(y/g)^k·e^(−y/g)/k!, with y = x − k × rod length positive; sum over k.",
+  "answer": 104.551,
+  "whole": false,
+  "unit": "ends per micrometre",
+  "solution": "Mean free gap: 12 − 8 = 4 nm\nFirst rod (y = 11 nm): (1/4) × e^(−2.75) = 0.015982 per nm\nSecond rod (y = 11 − 8 = 3 nm): (1/4) × 0.75 × e^(−0.75) = 0.088569 per nm\nA third rod cannot start before 16 nm\nSum: 0.104551 per nm = 104.6 per micrometre",
+  "why_not": ""
+ }
+]

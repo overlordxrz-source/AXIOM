@@ -3,6 +3,20 @@ Own loop, because the model runs its 22 layers twice: one memory per layer STEP 
 import os,sys,time; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','inner')); import nb, mlx.core as mx, mlx.nn as nn
 from mlx_lm.models.cache import KVCache
 END='<|im_end|>'
+class Turn(nn.Module):
+    """mlx 0.29.3 turns the words of every copy but the first wrongly when one word per copy is fed (found 26 December: gap 0 for copy 1, about 3 for the others). Copies are therefore passed as extra heads of one copy; all copies stand at the same place"""
+    def __init__(self,r): super().__init__(); self.r=r
+    def __call__(self,x,offset=0): b,h,n,d=x.shape; return self.r(x.reshape(1,b*h,n,d),offset=offset).reshape(b,h,n,d)
+_plain=nn.QuantizedLinear.__call__
+def _together(self,x):
+    """one word for each of several copies: as several rows of ONE copy. Same numbers, but the machine then reads the weights once and not once per copy"""
+    if x.ndim==3 and x.shape[1]==1 and x.shape[0]>1: return _plain(self,x.reshape(1,x.shape[0],-1)).reshape(x.shape[0],1,-1)
+    return _plain(self,x)
+nn.QuantizedLinear.__call__=_together
+def load():
+    m,tok,c=nb.load()
+    for l in m.model.layers: l.self_attn.rope=Turn(l.self_attn.rope)
+    return m,tok
 def ask(m,tok,prompt,copies,limit,seed,temp=.6,top_k=20,top_p=.95):
     """-> list of (text, tokens written, ended by itself). Settings of the model's own generation_config; temp=0: always the likeliest word"""
     ids=tok.encode(prompt,add_special_tokens=False).ids; stop=tok.token_to_id(END); mx.random.seed(seed); mem=[KVCache() for _ in range(2*len(m.model.layers))]
@@ -14,7 +28,7 @@ def ask(m,tok,prompt,copies,limit,seed,temp=.6,top_k=20,top_p=.95):
         return m.lm_head(h[:,-1]).astype(mx.float32)
     def draw(z):
         if temp==0: return mx.argmax(z,-1)
-        k=mx.argsort(-z,-1)[:,:top_k]; v=mx.take_along_axis(z,k,-1); p=mx.softmax(v,-1); v=mx.where(mx.cumsum(p,-1)-p<top_p,v,-1e9); return mx.take_along_axis(k,mx.random.categorical(v/temp)[:,None],-1)[:,0]      # top_p before the temperature, as printed probabilities
+        k=mx.argpartition(-z,top_k,-1)[:,:top_k]; v=mx.take_along_axis(z,k,-1); o=mx.argsort(-v,-1); k=mx.take_along_axis(k,o,-1); v=mx.take_along_axis(v,o,-1); p=mx.softmax(v,-1); v=mx.where(mx.cumsum(p,-1)-p<top_p,v,-1e9); return mx.take_along_axis(k,mx.random.categorical(v/temp)[:,None],-1)[:,0]      # top_p before the temperature, as printed probabilities
     y=draw(step(mx.array([ids]*copies))); mx.eval(y); out=[[] for _ in range(copies)]; done=[False]*copies
     for n in range(limit):
         nxt=draw(step(y[:,None])) if n+1<limit else y; mx.async_eval(nxt)
@@ -25,10 +39,13 @@ def ask(m,tok,prompt,copies,limit,seed,temp=.6,top_k=20,top_p=.95):
         if all(done): break
         y=nxt
     return [(tok.decode(o,skip_special_tokens=False),len(o),d) for o,d in zip(out,done)]
+def likely(m,tok,prompt,text):
+    """mean log chance of each word of an answer, computed in one go without memory: a wrong memory or a wrong turn shows as a low figure"""
+    p=tok.encode(prompt,add_special_tokens=False).ids; a=tok.encode(text,add_special_tokens=False).ids; _,h=nb.states(m,p+a,2,False); z=m.lm_head(h)[0,len(p)-1:-1].astype(mx.float32); z=z-mx.logsumexp(z,-1,keepdims=True); return float(mx.take_along_axis(z,mx.array(a)[:,None],-1).mean())
+def chat(q): return '<|im_start|>user\n'+q+END+'\n<|im_start|>assistant\n<think>\n'
 if __name__=='__main__':
-    m,tok,_=nb.load(); P=lambda q:'<|im_start|>user\n'+q+END+'\n<|im_start|>assistant\n<think>\n'
-    # check: with memory and without memory the same likeliest words
-    ids=tok.encode(P('Name three rivers in France.'),add_special_tokens=False).ids; x=ids[:]
-    for _ in range(12): _,h=nb.states(m,x,2,False); x.append(int(mx.argmax(m.lm_head(h)[0,-1]).item()))
-    a=ask(m,tok,P('Name three rivers in France.'),2,12,1,temp=0); print('same with memory:',a[0][0]==tok.decode(x[len(ids):],skip_special_tokens=False),'| both copies equal:',a[0][0]==a[1][0])
-    for c in(1,4,8): t=time.time(); r=ask(m,tok,P('A shop sells pens at 3 coins and books at 7 coins. Somebody buys 11 things and pays 49 coins. How many books? Last line: ANSWER: number.'),c,1500,c); s=time.time()-t; print(c,'copies: tokens',[x[1] for x in r],'ended',[x[2] for x in r],'seconds %.0f, tokens a second %.0f'%(s,sum(x[1] for x in r)/s),'| peak GB %.1f'%(mx.get_peak_memory()/1e9),'| ends',[x[0][-22:] for x in r][:4],flush=True)
+    m,tok=load(); q=chat('A shop sells pens at 3 coins and books at 7 coins. Somebody buys 11 things and pays 49 coins. How many books? Last line: ANSWER: number.')
+    for c in(1,4,8):
+        t=time.time(); r=ask(m,tok,q,c,1200,c); s=time.time()-t
+        print(c,'copies: tokens',[x[1] for x in r],'ended',[x[2] for x in r],'| %.0f tokens a second'%(sum(x[1] for x in r)/s),'| peak GB %.1f'%(mx.get_peak_memory()/1e9),'| log chance per word, each copy',[round(likely(m,tok,q,x[0]),2) for x in r],'| ends',[x[0][-10:] for x in r],flush=True)
+    x=ask(m,tok,q,1,60,3)[0][0].split(' '); import random; random.Random(1).shuffle(x); print('to compare: the words of an answer in mixed order',round(likely(m,tok,q,' '.join(x)),2))

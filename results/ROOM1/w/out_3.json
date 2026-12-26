@@ -1,0 +1,112 @@
+[
+ {
+  "n": 3,
+  "made": true,
+  "problem": "Two rigid steel bulbs, one of 5.0 litres and one of 2.0 litres, are joined by a thin open tube whose own volume may be neglected. They hold the same gas, sealed in, and at first everything is at 290 K with an absolute pressure of 1.20 bar. Then the small bulb is heated to 680 K and kept there, while the large bulb is held at 290 K. Gas can pass through the tube until nothing moves any more. The gas is so thin that its particles take up no room and do not attract each other; none leaks out and none sticks to the walls, and the bulbs do not expand. What is the absolute pressure in the bulbs at the end, in bar?",
+  "view": "For a thin gas, pressure times volume equals amount of gas times a fixed constant times absolute temperature. This holds for each joined vessel by itself, with one common pressure, while the total amount stays the same.",
+  "answer": 1.43518,
+  "whole": false,
+  "unit": "bar",
+  "solution": "Amount in a bulb is proportional to p*V/T; the total stays the same.\nBefore: 1.20*7.0/290 = 0.028966\nAfter: p*(5.0/290 + 2.0/680) = p*0.020183\np = 0.028966/0.020183 = 1.4352 bar",
+  "why_not": ""
+ },
+ {
+  "n": 6,
+  "made": true,
+  "problem": "In a thick metal crystal a single screw dislocation runs dead straight and level beneath the flat free surface. Its Burgers vector is 0.256 nm. The slipped part of its upright glide plane reaches from the dislocation line downwards, deep into the crystal; above the line nothing has slipped, so the surface shows no step. Surface atoms are shifted only along the direction of the line. All shifts are counted from the surface point right above the line. At a surface point 60 nm to the side of it, the shift is 0.030 nm. How far to the same side is the surface point whose shift is 0.090 nm? Treat the crystal as linearly elastic and alike in all directions, with no other defects and all other surfaces very far away. Give the distance in nm.",
+  "view": "Counted from the surface point above the line, the shift of a surface point equals the Burgers vector divided by pi, times the arctangent, in radians, of (sideways distance divided by the depth of the line).",
+  "answer": 309.013,
+  "whole": false,
+  "unit": "nm",
+  "solution": "Shift = (b/pi)*arctan(x/D), D = depth of the line.\nFirst point: pi*0.030/0.256 = 0.36816 rad, tan = 0.38574, so D = 60/0.38574 = 155.54 nm\nSecond point: pi*0.090/0.256 = 1.10447 rad, tan = 1.98666\nx = 155.54*1.98666 = 309.0 nm",
+  "why_not": ""
+ },
+ {
+  "n": 9,
+  "made": true,
+  "problem": "In a large sample of a magnetic material every atom carries one spin that can point only up or down along a fixed axis. Each spin is coupled equally strongly to all the others, in the sense that favours pointing the same way, and the strength of this coupling does not change with temperature. There is no outside field. The sample is in thermal equilibrium and is magnetised as a whole in one direction, without being split into regions. At 400 K its magnetisation is 90 percent of the value it would have with all spins aligned. The sample is now slowly heated. At what temperature, in kelvin, has the magnetisation fallen to 50 percent of the fully aligned value?",
+  "view": "The average alignment equals the hyperbolic tangent of a ratio: the energy a spin gains from its neighbours, which is a fixed coupling times that same average alignment, divided by Boltzmann's constant times absolute temperature.",
+  "answer": 595.588,
+  "whole": false,
+  "unit": "K",
+  "solution": "m = tanh(J*m/(k*T)), so J/k = T*artanh(m)/m.\nAt 400 K: artanh(0.90) = 1.47222, J/k = 400*1.47222/0.90 = 654.32 K\nAt m = 0.50: artanh(0.50) = 0.54931\nT = 654.32*0.50/0.54931 = 595.6 K",
+  "why_not": ""
+ },
+ {
+  "n": 12,
+  "made": true,
+  "problem": "A fund holds 5 shares, with the same amount of money in each. The yearly return of every single share scatters with a standard deviation of 40 percent, and every pair of shares has the same correlation, which nobody has written down. The yearly return of the whole fund scatters with a standard deviation of 25 percent. The manager now spreads the same money equally over 30 shares. The added shares are of the same kind: each scatters by 40 percent a year, and each has with every other share, old or new, the same correlation as before. Costs are neglected and nothing else changes. What is the standard deviation of the yearly return of the enlarged fund, in percent?",
+  "view": "The variance of an equally divided fund equals the variance of one share times [r + (1 - r)/n], where r is the common correlation and n the number of shares. Only the part (1 - r) is thinned out by adding shares.",
+  "answer": 20.5396,
+  "whole": false,
+  "unit": "percent",
+  "solution": "Variance ratio of the small fund: (25/40)^2 = 0.390625 = r + (1 - r)/5\nr = (0.390625 - 0.2)/0.8 = 0.238281\nWith 30 shares: r + (1 - r)/30 = 0.263672\nStandard deviation = 40*sqrt(0.263672) = 20.54 percent",
+  "why_not": ""
+ },
+ {
+  "n": 15,
+  "made": true,
+  "problem": "A thin, springy steel strip, straight when free, has a small hinge at each end. The two hinges are pushed towards each other along the line that joins them, with a force of 5.0 N each, and the strip stands bent out to one side in a single even bow, at rest. At each hinge the strip sets off at an angle of 110 degrees to the direction that leads straight to the other hinge, so the bow bulges out beyond both hinges. The bending stiffness of the strip (bending moment divided by curvature) is 0.020 N m². The hinges turn without friction, the strip does not stretch, its weight does not matter and it stays elastic. What is the radius of curvature at the middle of the strip, where it is bent most sharply? Give it in mm.",
+  "view": "Along the strip, the second derivative of its angle to the force line is minus (force/stiffness) times the sine of that angle. Hence half the squared curvature minus (force/stiffness) times the cosine of the angle stays constant; at a free hinge the curvature is zero.",
+  "answer": 38.6043,
+  "whole": false,
+  "unit": "mm",
+  "solution": "Constant along the strip: (1/2)*curvature^2 - (P/B)*cos(angle), with P/B = 5.0/0.020 = 250 per m²\nHinge: curvature 0, angle 110 degrees; middle: angle 0\ncurvature^2 = 2*250*(1 - cos 110°) = 500*1.34202 = 671.01 per m²\ncurvature = 25.904 per m, radius = 38.60 mm",
+  "why_not": ""
+ },
+ {
+  "n": 18,
+  "made": true,
+  "problem": "A wide, level water pipe can be fitted with thin plates, each with a sharp-edged round hole that is small against the pipe. A pump keeps the pressure difference between the two ends of the pipe section at one fixed value. With only plate A in place, 8.0 litres of water per second pass through. With only plate B in place, which has a smaller hole, 6.5 litres per second pass. Now both plates are put in, one behind the other, so far apart that the jet from the first has fully died out and the water fills the pipe quietly again before it reaches the second. The pressure difference across the whole section is the same as before. Friction along the pipe wall may be neglected, and the flow is fast enough for the stickiness of the water not to matter. How many litres per second pass now?",
+  "view": "The flow through a hole equals a fixed coefficient times the hole's area times the square root of (twice the pressure drop divided by the density). So the pressure drop at each plate grows with the square of the flow.",
+  "answer": 5.04474,
+  "whole": false,
+  "unit": "litres per second",
+  "solution": "Drop at a plate = constant*Q^2; the same Q passes both plates and the two drops add up to the fixed total.\n(Q/8.0)^2 + (Q/6.5)^2 = 1\n1/64 + 1/42.25 = 0.0392936\nQ = 1/sqrt(0.0392936) = 5.045 litres per second",
+  "why_not": ""
+ },
+ {
+  "n": 21,
+  "made": true,
+  "problem": "A weather forecast describes a low by one number, its depth in hPa below the surrounding pressure. For small changes around the present forecast, a change in the depth is multiplied by 1.6 from 0 to 6 h, by 1.4 from 6 to 12 h, by 0.7 from 12 to 18 h and by 1.9 from 18 to 24 h. The depth was observed three times: the forecast is 0.5 hPa too deep at 6 h, 0.8 hPa too shallow at 18 h and 1.2 hPa too deep at 24 h. All three observations are equally trustworthy. The total misfit is defined as half the sum of the three squared differences. The depth assumed at 0 h is to be corrected. At what rate does the total misfit change per hPa by which this starting depth is increased? Count growth of the misfit as positive.",
+  "view": "Begin with the last miss (forecast minus observation) and go backwards: multiply by the growth factor of each step and, wherever there is an observation, add the miss of that hour. What arrives at the start is the wanted rate.",
+  "answer": 3.12064,
+  "whole": false,
+  "unit": "hPa² per hPa",
+  "solution": "Backwards from 24 h: miss +1.2\n18 h: 1.2*1.9 - 0.8 = 1.4800\n12 h (no observation): 1.4800*0.7 = 1.0360\n6 h: 1.0360*1.4 + 0.5 = 1.9504\n0 h: 1.9504*1.6 = 3.1206 hPa² per hPa",
+  "why_not": ""
+ },
+ {
+  "n": 24,
+  "made": true,
+  "problem": "A single cell crawls on a flat, uniform dish at a constant speed of 0.50 micrometres per minute; it never stops. It keeps its heading for a while, but small chance swerves, equally likely to the left and to the right, gradually turn it. The swerves go on at the same steady rate all the time, and each is independent of the earlier ones. Nothing in the dish favours any direction. From many films one finds that the angle between the heading at one moment and the heading 5 minutes later has an average cosine of 0.80. Many such cells are followed for 60 minutes each. What is the root-mean-square straight-line distance between start and end point, in micrometres?",
+  "view": "The average cosine between two headings falls off exponentially with the time between them, as e^(-t/T), T being the persistence time. At speed v, the mean square distance after time t is 2 v² T [t - T (1 - e^(-t/T))].",
+  "answer": 20.9386,
+  "whole": false,
+  "unit": "micrometres",
+  "solution": "Persistence time: e^(-5/T) = 0.80, T = 5/0.22314 = 22.407 min\n1 - e^(-60/T) = 1 - 0.06872 = 0.93128\n60 - 22.407*0.93128 = 39.133 min\nMean square distance = 2*0.50²*22.407*39.133 = 438.4 square micrometres\nRoot = 20.94 micrometres",
+  "why_not": ""
+ },
+ {
+  "n": 27,
+  "made": true,
+  "problem": "A narrow beam of X-rays of one single wavelength falls on a crystal that can be turned. One set of parallel, equally spaced atomic planes is studied. As the crystal is turned and the detector follows, the first strong reflection from these planes, the one of first order, is found when the reflected beam leaves at 32.0 degrees to the direction of the incoming beam, as measured by the detector. Wavelength and crystal stay the same, and the bending of the beam on entering the crystal may be neglected. By how many degrees is the reflected beam turned away from the direction of the incoming beam in the third-order reflection from the same set of planes?",
+  "view": "A reflection of order n appears when twice the plane spacing times the sine of the angle between beam and planes equals n wavelengths. The beam is turned away from its old direction by double that angle.",
+  "answer": 111.566,
+  "whole": false,
+  "unit": "degrees",
+  "solution": "The turn of the beam is twice the angle to the planes: first order 32.0/2 = 16.0 degrees\nsin 16.0° = 0.275637 = wavelength/(2*spacing)\nThird order: sine = 3*0.275637 = 0.826912, angle to the planes 55.783 degrees\nTurn = 2*55.783 = 111.57 degrees",
+  "why_not": ""
+ },
+ {
+  "n": 30,
+  "made": true,
+  "problem": "A magnetic core is built of very many domains that do not influence each other. Its magnetisation changes only because domains flip, and it does not matter how fast the field changes. Every run starts from complete negative saturation, at -480 kA/m. Run 1: the field is raised to 80 mT, giving 297 kA/m, then lowered to -20 mT, giving 36 kA/m. Run 2: raised only to 40 mT, giving -72 kA/m, then lowered to -20 mT, giving -159 kA/m. Run 3: raised to 40 mT, again giving -72 kA/m, then lowered to 10 mT, giving -101 kA/m. In run 4 the field is raised to 80 mT, lowered to -20 mT, raised to 40 mT and lowered to 10 mT. What is the magnetisation at the end of run 4, in kA/m?",
+  "view": "Each domain flips up when the rising field passes its own upper limit and down when the falling field passes its own lower limit. So, between two turning points inside the earlier range, the change is equally large up or down, whatever came before.",
+  "answer": 94,
+  "whole": true,
+  "unit": "kA/m",
+  "solution": "Raised to 80 and lowered to -20 mT: 36 kA/m (run 1)\nFrom -20 up to 40 mT the domains with both limits in this range flip, the same ones as in run 2 on the way down: -72 - (-159) = 87\nAt 40 mT: 36 + 87 = 123 kA/m\nFrom 40 down to 10 mT as in run 3: -101 - (-72) = -29\nEnd: 123 - 29 = 94 kA/m",
+  "why_not": ""
+ }
+]
