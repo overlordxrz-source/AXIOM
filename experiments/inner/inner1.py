@@ -14,6 +14,7 @@ def states(out):
     for s in D['plain'][:60]: x=e(s); y=x[:]; r.shuffle(y); L.append((loss(m,b+x),loss(m,b+y),loss(m,x)))
     print('loss per token, 60 plain texts: as written %.2f, same tokens shuffled %.2f, without the first token %.2f'%tuple(sum(z)/60 for z in zip(*L)))
     for k,v in D.items():
+        if os.path.exists(os.path.join(out,k.replace(' ','_')+'.npy')): print(k,'kept from the run that was stopped'); continue
         A=np.zeros((206,45,c['hidden_size']),np.float32)
         for i,s in enumerate(v): h,_=S(m,b+e(s)); A[i]=np.array(mx.stack([x[0,1:].astype(mx.float32).mean(0) for x in h]))
         assert np.isfinite(A).all(); np.save(os.path.join(out,k.replace(' ','_')+'.npy'),A); print(k,A.shape,'largest value %.1f'%abs(A).max(),flush=True)

@@ -15,3 +15,6 @@
 **Withdrawn before the run:** I told the owner that the distance from this figure to 73% is what an HRLR layer would have to close. It is not: 73% is another, stronger model *reading the whole pool*, and 62% of it comes from the names alone.
 **Limits.** One model, changed by others and rounded to 4 bits; known links; about 176 candidates with the partner always there; averages lose order within a text.
 **Forecasts:** inside finds more sides than words .60; (1) .42; (2) .40; names alone inside at least 24 of 158 .60; no void .85.
+
+## Run (26 December 2026)
+*09:05, nothing scored yet:* the run was stopped by the owner at about 08:46, after the states of the bare texts, plain texts and names were written in full (size checked). The program now keeps finished files and computes only what is missing; nothing else was changed.
