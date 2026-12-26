@@ -1,0 +1,1919 @@
+[
+ {
+  "laws": [
+   {
+    "entries": [
+     "R1"
+    ],
+    "rule": "Any pairing that cannot be extended reaches at least half the largest possible number of pairs. // |M_maximal| >= |M_max| / 2",
+    "situations": [
+     "R1.1",
+     "R1.2",
+     "R1.3",
+     "R1.4"
+    ],
+    "near_known": [
+     125,
+     139,
+     140,
+     171,
+     172
+    ]
+   },
+   {
+    "entries": [
+     "R2",
+     "R32"
+    ],
+    "rule": "A limited number of links per member caps how many can lie within k steps. // n(k) <= 1 + d * sum_{i=0}^{k-1} (d-1)^i",
+    "situations": [
+     "R2.1",
+     "R32.2",
+     "R2.3",
+     "R2.4",
+     "R32.3"
+    ],
+    "near_known": [
+     50,
+     153,
+     156,
+     189,
+     196
+    ]
+   },
+   {
+    "entries": [
+     "R3"
+    ],
+    "rule": "When every level costs its own branching number, the total is least at a branching of e per level. // T(n) = n R^(1/n), least at n = ln R",
+    "situations": [
+     "R3.1",
+     "R3.2",
+     "R3.3",
+     "R3.4"
+    ],
+    "near_known": [
+     89,
+     101,
+     156,
+     189
+    ]
+   },
+   {
+    "entries": [
+     "R4",
+     "R54"
+    ],
+    "rule": "The fewest neighbour swaps that turn one order into another equals the number of pairs standing in opposite order. // d = #{i < j : pi(i) > pi(j)}",
+    "situations": [
+     "R4.1",
+     "R4.2",
+     "R54.3",
+     "R4.4"
+    ],
+    "near_known": [
+     79,
+     107,
+     138,
+     193
+    ]
+   },
+   {
+    "entries": [
+     "R5"
+    ],
+    "rule": "The area under the hit-versus-false-alarm curve equals the chance that a random signal case scores above a random noise case. // integral H dF = P(X_signal > X_noise), ties count half",
+    "situations": [
+     "R5.1",
+     "R5.2",
+     "R5.3",
+     "R5.4"
+    ],
+    "near_known": [
+     31,
+     51,
+     60,
+     69
+    ]
+   },
+   {
+    "entries": [
+     "R6"
+    ],
+    "rule": "Work done against a resistance that rises in proportion is half the final force times the distance. // W = F x / 2 = k x^2 / 2",
+    "situations": [
+     "R6.1",
+     "R6.2",
+     "R6.3",
+     "R6.4"
+    ],
+    "near_known": [
+     40,
+     88
+    ]
+   },
+   {
+    "entries": [
+     "R7"
+    ],
+    "rule": "The expected number of random draws until every equally likely kind has been seen is the number of kinds times its harmonic sum. // E[draws] = M (1 + 1/2 + ... + 1/M)",
+    "situations": [
+     "R7.1",
+     "R7.2",
+     "R7.3",
+     "R7.4"
+    ],
+    "near_known": [
+     128,
+     129,
+     154,
+     182,
+     191
+    ]
+   },
+   {
+    "entries": [
+     "R8"
+    ],
+    "rule": "With diminishing returns, always taking the best next item gets at least a fixed large share (about 63 percent) of the best possible. // F(greedy k) >= (1 - (1 - 1/k)^k) F(best k), F monotone submodular",
+    "situations": [
+     "R8.1",
+     "R8.2",
+     "R8.3",
+     "R8.4"
+    ],
+    "near_known": [
+     15,
+     33,
+     147,
+     179,
+     194
+    ]
+   },
+   {
+    "entries": [
+     "R9"
+    ],
+    "rule": "With rising returns, the best division of a fixed total gives everything to one use. // f convex, f(0) = 0: max sum f(x_i) with sum x_i = X is f(X)",
+    "situations": [
+     "R9.1",
+     "R9.3",
+     "R9.4"
+    ],
+    "near_known": [
+     19,
+     22,
+     144,
+     147,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R10"
+    ],
+    "rule": "For two copies with equal private noise, the shared variance is their covariance and the private variance is half the mean squared difference. // V_shared = cov(x,y); V_private = E(x-y)^2 / 2",
+    "situations": [
+     "R10.1",
+     "R10.2",
+     "R10.3",
+     "R10.4"
+    ],
+    "near_known": [
+     36,
+     94,
+     109,
+     123,
+     143,
+     170
+    ]
+   },
+   {
+    "entries": [
+     "R11"
+    ],
+    "rule": "The total separation over all pairs is the sum, over dividers, of the number on one side times the number on the other. // sum_{pairs} d(i,j) = sum_e k_e (N - k_e)",
+    "situations": [
+     "R11.1",
+     "R11.2",
+     "R11.3",
+     "R11.4"
+    ],
+    "near_known": [
+     21,
+     65,
+     100,
+     182,
+     193
+    ]
+   },
+   {
+    "entries": [
+     "R12",
+     "R33"
+    ],
+    "rule": "The best toll equals the harm one more user does to all the others; with it, selfish choice becomes the best choice for all. // toll = x c'(x), since c(x) + x c'(x) = d(x c(x))/dx",
+    "situations": [
+     "R12.1",
+     "R12.2",
+     "R12.3",
+     "R12.4"
+    ],
+    "near_known": [
+     80,
+     147,
+     148,
+     160,
+     178,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R13"
+    ],
+    "rule": "As long as bad values are in the minority, the middle value stays within the range of the good ones. // #bad < n/2: min good <= median <= max good",
+    "situations": [
+     "R13.1",
+     "R13.2",
+     "R13.3",
+     "R13.4"
+    ],
+    "near_known": [
+     157,
+     158,
+     165,
+     175,
+     188,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R14"
+    ],
+    "rule": "The whole acts exactly when the weighted sum of its yes inputs reaches a quota. // y = 1 if sum_i w_i x_i >= q, else 0",
+    "situations": [
+     "R14.1",
+     "R14.2",
+     "R14.3",
+     "R14.4"
+    ],
+    "near_known": [
+     2,
+     15,
+     32,
+     82,
+     113,
+     158,
+     165,
+     175,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R15"
+    ],
+    "rule": "Hits on matched empty decoys, scaled by numbers, estimate the false ones among the real hits. // E[false hits above c] = (n_real_null / n_decoy) E[decoy hits above c]",
+    "situations": [
+     "R15.1",
+     "R15.2",
+     "R15.3"
+    ],
+    "near_known": [
+     3,
+     31,
+     60,
+     95
+    ]
+   },
+   {
+    "entries": [
+     "R16"
+    ],
+    "rule": "The number of ways to share n identical units among k labelled kinds is one fixed count. // W = C(n + k - 1, n)",
+    "situations": [
+     "R16.1",
+     "R16.2",
+     "R16.3",
+     "R16.4"
+    ],
+    "near_known": [
+     127,
+     154,
+     156,
+     189
+    ]
+   },
+   {
+    "entries": [
+     "R17"
+    ],
+    "rule": "Output is zero up to a fixed upkeep, then a fixed share of the surplus. // y = k max(0, x - m)",
+    "situations": [
+     "R17.1",
+     "R17.2",
+     "R17.3",
+     "R17.4",
+     "R17.5"
+    ],
+    "near_known": [
+     37,
+     64,
+     76,
+     163
+    ]
+   },
+   {
+    "entries": [
+     "R18"
+    ],
+    "rule": "With nested bare majorities, the smallest share that prevails is the product of the majority fractions of the levels. // f_min = product over levels l of (floor(n_l/2)+1)/n_l",
+    "situations": [
+     "R18.1",
+     "R18.2",
+     "R18.3",
+     "R18.4"
+    ],
+    "near_known": [
+     129,
+     158,
+     165,
+     175,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R19"
+    ],
+    "rule": "The best efficiency of a coupled converter, relative to the loss-free limit, depends on one coupling number only. // eta_max / eta_reversible = (sqrt(1+M) - 1) / (sqrt(1+M) + 1)",
+    "situations": [
+     "R19.1",
+     "R19.2",
+     "R19.3",
+     "R19.4"
+    ],
+    "near_known": [
+     78,
+     88,
+     112,
+     145,
+     169
+    ]
+   },
+   {
+    "entries": [
+     "R20",
+     "R39"
+    ],
+    "rule": "Moving a member whose value lies between two group averages from the higher group to the lower one raises both averages (the reverse move lowers both). // mean_A < x < mean_B: move x from B to A, then mean_A and mean_B both rise",
+    "situations": [
+     "R39.1",
+     "R39.2",
+     "R39.3",
+     "R39.4",
+     "R20.2",
+     "R20.3"
+    ],
+    "near_known": [
+     94,
+     123,
+     142,
+     181
+    ]
+   },
+   {
+    "entries": [
+     "R21",
+     "R38"
+    ],
+    "rule": "Among cases kept because at least one of two independent features is present, the two features look opposed. // A, B independent, C = A or B: P(A|B,C) = P(A) < P(A|C)",
+    "situations": [
+     "R38.1",
+     "R38.2",
+     "R38.3",
+     "R38.4",
+     "R21.1"
+    ],
+    "near_known": [
+     3,
+     82,
+     113,
+     129,
+     181
+    ]
+   },
+   {
+    "entries": [
+     "R22"
+    ],
+    "rule": "A layer a quarter wavelength thick, with impedance the geometric mean of its two neighbours, removes the reflection. // z_m = sqrt(z1 z2), thickness = lambda/4",
+    "situations": [
+     "R22.1",
+     "R22.2",
+     "R22.3",
+     "R22.4"
+    ],
+    "near_known": [
+     43,
+     71,
+     112,
+     145
+    ]
+   },
+   {
+    "entries": [
+     "R23",
+     "R65"
+    ],
+    "rule": "A level enjoyed jointly by all is best where the summed marginal gains of all users equal the marginal cost. // sum_i B_i'(g) = C'(g)",
+    "situations": [
+     "R65.1",
+     "R23.2",
+     "R23.3",
+     "R23.4",
+     "R65.2",
+     "R65.3",
+     "R65.4"
+    ],
+    "near_known": [
+     80,
+     147,
+     160,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R24"
+    ],
+    "rule": "The cheapest way to merge everything into one, when each merge costs the combined size, is always to join the two smallest (or, reversed, to split in that pattern). // min sum_i w_i depth_i over binary merge trees; merge the two smallest w repeatedly",
+    "situations": [
+     "R24.1",
+     "R24.2",
+     "R24.3",
+     "R24.4"
+    ],
+    "near_known": [
+     30,
+     107,
+     119,
+     150,
+     156,
+     177,
+     189
+    ]
+   },
+   {
+    "entries": [
+     "R25"
+    ],
+    "rule": "No member of a group of n can lie further from the mean than the square root of n minus one standard deviations. // |x_i - mean| <= sigma sqrt(n - 1), sigma with divisor n",
+    "situations": [
+     "R25.1",
+     "R25.2",
+     "R25.3",
+     "R25.4"
+    ],
+    "near_known": [
+     3,
+     36,
+     100,
+     123
+    ]
+   },
+   {
+    "entries": [
+     "R27"
+    ],
+    "rule": "The cheapest closed tour of all links repeats only the cheapest pairing of the unbalanced junctions. // L_min = sum_e c_e + min over pairings M of odd nodes of sum dist(u,v)",
+    "situations": [
+     "R27.1",
+     "R27.2",
+     "R27.3"
+    ],
+    "near_known": [
+     4,
+     107,
+     139,
+     155,
+     172,
+     192,
+     196
+    ]
+   },
+   {
+    "entries": [
+     "R28"
+    ],
+    "rule": "No unbiased estimate scatters less than one over the information in the data. // var(estimate) >= 1/I(theta), I = E[(d ln p / d theta)^2]",
+    "situations": [
+     "R28.1",
+     "R28.2",
+     "R28.3",
+     "R28.4"
+    ],
+    "near_known": [
+     96,
+     109,
+     151,
+     152,
+     164,
+     199
+    ]
+   },
+   {
+    "entries": [
+     "R29",
+     "R57"
+    ],
+    "rule": "At most one in k can hold k times the average or more. // x >= 0: share{x >= k mean} <= 1/k",
+    "situations": [
+     "R29.1",
+     "R29.2",
+     "R29.3",
+     "R29.4",
+     "R57.1",
+     "R57.2",
+     "R57.3"
+    ],
+    "near_known": [
+     13,
+     100,
+     135,
+     144
+    ]
+   },
+   {
+    "entries": [
+     "R31"
+    ],
+    "rule": "Three readings of one thing with independent errors reveal each instrument's own noise. // sigma1^2 = E[(x1 - x2)(x1 - x3)]",
+    "situations": [
+     "R31.1",
+     "R31.2",
+     "R31.3",
+     "R31.4"
+    ],
+    "near_known": [
+     36,
+     94,
+     109,
+     123,
+     143
+    ]
+   },
+   {
+    "entries": [
+     "R34"
+    ],
+    "rule": "A transfer from a larger to a smaller holder, no greater than their gap, never raises a total of upward-curving terms. // x_i > x_j, 0 < d <= x_i - x_j: f(x_i-d) + f(x_j+d) <= f(x_i) + f(x_j), f convex",
+    "situations": [
+     "R34.1",
+     "R34.2",
+     "R34.3",
+     "R34.4"
+    ],
+    "near_known": [
+     30,
+     100,
+     138,
+     144,
+     147,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R35"
+    ],
+    "rule": "When all parts are needed, backing up every part is at least as safe as backing up the whole chain. // (1 - (1-p)^2)^n >= 1 - (1 - p^n)^2",
+    "situations": [
+     "R35.1",
+     "R35.2",
+     "R35.3",
+     "R35.4"
+    ],
+    "near_known": [
+     113,
+     129,
+     158,
+     175
+    ]
+   },
+   {
+    "entries": [
+     "R36"
+    ],
+    "rule": "Two strong correlations confine the third to a narrow band. // |r13 - r12 r23| <= sqrt((1 - r12^2)(1 - r23^2))",
+    "situations": [
+     "R36.1",
+     "R36.2",
+     "R36.3",
+     "R36.4"
+    ],
+    "near_known": [
+     36,
+     126,
+     143,
+     165,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R37"
+    ],
+    "rule": "With random arrivals at one server, the mean wait grows as busy share over idle share, and more when service is irregular. // W = rho S (1 + c^2) / (2 (1 - rho))",
+    "situations": [
+     "R37.1",
+     "R37.2",
+     "R37.3",
+     "R37.4"
+    ],
+    "near_known": [
+     58,
+     76,
+     83,
+     135,
+     136,
+     183
+    ]
+   },
+   {
+    "entries": [
+     "R40"
+    ],
+    "rule": "Each member's rank is one plus the weighted mean rank of those it is linked to, with the outside counted as rank zero. // h_i = 1 + sum_j w_ij h_j, sum_j w_ij <= 1",
+    "situations": [
+     "R40.1",
+     "R40.2",
+     "R40.3",
+     "R40.4"
+    ],
+    "near_known": [
+     18,
+     58,
+     81,
+     102,
+     136
+    ]
+   },
+   {
+    "entries": [
+     "R41"
+    ],
+    "rule": "Free motions minus locked-in stresses equals freedoms minus constraints. // F - S = d N - E - r, r rigid-body motions",
+    "situations": [
+     "R41.1",
+     "R41.2",
+     "R41.3",
+     "R41.4"
+    ],
+    "near_known": [
+     166,
+     167,
+     173,
+     196,
+     197
+    ]
+   },
+   {
+    "entries": [
+     "R42"
+    ],
+    "rule": "Joining two stores at unlike levels releases half their series capacity times the squared gap. // dE = (1/2) C1 C2/(C1 + C2) (u1 - u2)^2",
+    "situations": [
+     "R42.1",
+     "R42.2",
+     "R42.3",
+     "R42.4"
+    ],
+    "near_known": [
+     18,
+     22,
+     77,
+     94,
+     123
+    ]
+   },
+   {
+    "entries": [
+     "R44"
+    ],
+    "rule": "Two quantities that both rise with one shared driver are never negatively related. // cov(f(Z), g(Z)) >= 0 for increasing f and g",
+    "situations": [
+     "R44.1",
+     "R44.2",
+     "R44.3",
+     "R44.4"
+    ],
+    "near_known": [
+     36,
+     138,
+     143,
+     144,
+     181
+    ]
+   },
+   {
+    "entries": [
+     "R46",
+     "R64"
+    ],
+    "rule": "Weighting each drawn item by its wanted chance over its actual chance of being drawn gives the wanted population's average; with one over the chance of being found it gives the full total. // E_q[f] = E_p[(q/p) f]; Total = sum_i y_i / pi_i",
+    "situations": [
+     "R46.1",
+     "R46.2",
+     "R46.3",
+     "R46.4",
+     "R64.1",
+     "R64.2",
+     "R64.3",
+     "R64.5"
+    ],
+    "near_known": [
+     47,
+     95,
+     135,
+     142,
+     180,
+     181,
+     186,
+     191
+    ]
+   },
+   {
+    "entries": [
+     "R47",
+     "R49"
+    ],
+    "rule": "The cost of each piece is split equally among all who depend on it, and each one's share is the sum over the pieces it uses. // share_i = sum over pieces e used by i of c_e / n_e",
+    "situations": [
+     "R47.1",
+     "R47.2",
+     "R49.1",
+     "R47.4",
+     "R49.3"
+    ],
+    "near_known": [
+     65,
+     132,
+     184,
+     185
+    ]
+   },
+   {
+    "entries": [
+     "R48"
+    ],
+    "rule": "Repeatedly removing members with too few partners leaves the largest self-supporting set, whatever the order of removal. // core = largest S with |N(i) in S| >= k for every i in S",
+    "situations": [
+     "R48.1",
+     "R48.2",
+     "R48.3",
+     "R48.4"
+    ],
+    "near_known": [
+     6,
+     32,
+     50,
+     73,
+     124
+    ]
+   },
+   {
+    "entries": [
+     "R50"
+    ],
+    "rule": "Two inverse-square sources balance at the point where the distances go as the square roots of the strengths. // d1/d2 = sqrt(S1/S2), d1 + d2 = D",
+    "situations": [
+     "R50.1",
+     "R50.2",
+     "R50.3",
+     "R50.4"
+    ],
+    "near_known": [
+     24,
+     66,
+     148,
+     163
+    ]
+   },
+   {
+    "entries": [
+     "R51"
+    ],
+    "rule": "An even set can be fully paired up in as many ways as the product of the odd numbers below its size. // W = (2n-1)!! = 1*3*5*...*(2n-1)",
+    "situations": [
+     "R51.1",
+     "R51.2",
+     "R51.3",
+     "R51.4"
+    ],
+    "near_known": [
+     140,
+     154,
+     171,
+     172,
+     182
+    ]
+   },
+   {
+    "entries": [
+     "R52",
+     "R56"
+    ],
+    "rule": "The average excess over a level is the area under the share-still-above curve beyond that level; from level zero it is the average itself. // E max(X - a, 0) = integral_a^inf P(X > x) dx; a = 0, X >= 0: E[X] = integral_0^inf P(X > x) dx",
+    "situations": [
+     "R52.1",
+     "R52.2",
+     "R52.3",
+     "R52.4",
+     "R56.1",
+     "R56.2",
+     "R56.3",
+     "R56.4"
+    ],
+    "near_known": [
+     13,
+     51,
+     58,
+     64,
+     108
+    ]
+   },
+   {
+    "entries": [
+     "R53"
+    ],
+    "rule": "Sliding starts when the sideways push exceeds a fixed share of the pressing force. // stick while |T| <= mu N",
+    "situations": [
+     "R53.1",
+     "R53.2",
+     "R53.3",
+     "R53.4"
+    ],
+    "near_known": [
+     37,
+     56,
+     92
+    ]
+   },
+   {
+    "entries": [
+     "R58"
+    ],
+    "rule": "The variance of a bounded quantity with a given mean is largest when all values sit at the two ends. // var(x) <= (U - mean)(mean - L), L <= x <= U",
+    "situations": [
+     "R58.1",
+     "R58.2",
+     "R58.3",
+     "R58.4",
+     "R58.5"
+    ],
+    "near_known": [
+     36,
+     94,
+     100,
+     123
+    ]
+   },
+   {
+    "entries": [
+     "R59"
+    ],
+    "rule": "The chance that at least one of several mishaps happens never exceeds the sum of their separate chances, however they depend on each other. // P(E1 or ... or En) <= min(1, sum p_i)",
+    "situations": [
+     "R59.1",
+     "R59.2",
+     "R59.3",
+     "R59.4"
+    ],
+    "near_known": [
+     113,
+     129,
+     165,
+     182,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R62"
+    ],
+    "rule": "To make the worst miss as small as possible, choose the point halfway between the two extremes. // argmin_c max_i |x_i - c| = (max x + min x)/2",
+    "situations": [
+     "R62.1",
+     "R62.2",
+     "R62.3",
+     "R62.4"
+    ],
+    "near_known": [
+     55,
+     123,
+     149,
+     176,
+     194
+    ]
+   },
+   {
+    "entries": [
+     "R63"
+    ],
+    "rule": "The average and the middle value never differ by more than one standard deviation. // |mean - median| <= sigma",
+    "situations": [
+     "R63.1",
+     "R63.2",
+     "R63.3",
+     "R63.4"
+    ],
+    "near_known": [
+     36,
+     123,
+     144
+    ]
+   }
+  ],
+  "thrown_out": [
+   {
+    "entry": "R26",
+    "reason": "inexact",
+    "why": "Scarcity raising value is only a tendency; v = a/q is not an exact law for prices, standing of professions, mate choice or food liking."
+   },
+   {
+    "entry": "R30",
+    "reason": "known",
+    "known_number": 58,
+    "why": "Number inside = arrivals per unit times mean stay is the stock-flow-stay rule L = q W in other words."
+   },
+   {
+    "entry": "R43",
+    "reason": "known",
+    "known_number": 184,
+    "why": "x_i = min(d_i, m) with sum x_i = S is exactly the rule of capping everyone at one common level."
+   },
+   {
+    "entry": "R45",
+    "reason": "too few situations",
+    "why": "Hoist rope, spider silk thread and polymer fibre are one and the same situation (a hanging line breaking under its own weight) in three materials; with the rock pillar only two different situations remain. It is also close to known rule 168 (weight of the column above) solved for height."
+   },
+   {
+    "entry": "R55",
+    "reason": "known",
+    "known_number": 103,
+    "why": "1/(r + (1-r)/k) is the one-part-faster rule 1/((1-p) + p/s) with r = 1-p and k = s."
+   },
+   {
+    "entry": "R60",
+    "reason": "inexact",
+    "why": "That varied wholes withstand shocks better is a loose tendency; loss = a/k does not hold exactly in any of the fields named."
+   },
+   {
+    "entry": "R61",
+    "reason": "known",
+    "known_number": 55,
+    "why": "Placing items so that summed traffic times distance is least is the least-weighted-distance rule min sum w_ij |x_i - x_j|, here with a fixed set of slots."
+   }
+  ]
+ },
+ {
+  "laws": [
+   {
+    "entries": [
+     "R1"
+    ],
+    "rule": "Any pairing that cannot be extended by one more pair reaches at least half the size of the largest possible pairing: |M_maximal| >= |M_max|/2.",
+    "situations": [
+     "R1.1",
+     "R1.2",
+     "R1.3",
+     "R1.4"
+    ],
+    "near_known": [
+     140,
+     171,
+     172,
+     139,
+     97,
+     33,
+     125
+    ]
+   },
+   {
+    "entries": [
+     "R2",
+     "R32"
+    ],
+    "rule": "If each member has at most d links, the number of members within k steps is at most 1 + d*sum_{i=0}^{k-1} (d-1)^i.",
+    "situations": [
+     "R2.1",
+     "R2.2",
+     "R2.3",
+     "R2.4",
+     "R32.3"
+    ],
+    "near_known": [
+     156,
+     189,
+     153,
+     50
+    ]
+   },
+   {
+    "entries": [
+     "R3"
+    ],
+    "rule": "When R cases are split over n levels and each level costs its own branching, the total n*R^(1/n) is least at n = ln R, that is at branching e per level.",
+    "situations": [
+     "R3.1",
+     "R3.2",
+     "R3.4"
+    ],
+    "near_known": [
+     156,
+     189,
+     101
+    ]
+   },
+   {
+    "entries": [
+     "R4",
+     "R54"
+    ],
+    "rule": "The fewest swaps of neighbours that turn one order into another equals the number of pairs standing in opposite order in the two.",
+    "situations": [
+     "R54.1",
+     "R54.2",
+     "R54.3",
+     "R54.4"
+    ],
+    "near_known": [
+     138,
+     107,
+     79
+    ]
+   },
+   {
+    "entries": [
+     "R5"
+    ],
+    "rule": "The area under the curve of hits against false alarms equals the chance that a random signal case scores higher than a random noise case (ties count half).",
+    "situations": [
+     "R5.1",
+     "R5.2",
+     "R5.3",
+     "R5.4"
+    ],
+    "near_known": [
+     60,
+     69,
+     2,
+     31,
+     51
+    ]
+   },
+   {
+    "entries": [
+     "R6"
+    ],
+    "rule": "Work done against a resistance that rises in proportion to the displacement is half the final force times the displacement: W = F x/2 = k x^2/2.",
+    "situations": [
+     "R6.1",
+     "R6.2",
+     "R6.3",
+     "R6.4"
+    ],
+    "near_known": [
+     88,
+     40
+    ]
+   },
+   {
+    "entries": [
+     "R7"
+    ],
+    "rule": "With M equally likely kinds, the expected number of random draws until every kind has been seen is M*(1 + 1/2 + ... + 1/M).",
+    "situations": [
+     "R7.1",
+     "R7.2",
+     "R7.4"
+    ],
+    "near_known": [
+     128,
+     129,
+     154,
+     191
+    ]
+   },
+   {
+    "entries": [
+     "R8"
+    ],
+    "rule": "When gains diminish (monotone submodular F), taking the best next item k times gets at least the share 1 - (1 - 1/k)^k of the best possible with k items.",
+    "situations": [
+     "R8.1",
+     "R8.2",
+     "R8.3",
+     "R8.4"
+    ],
+    "near_known": [
+     33,
+     194,
+     15,
+     147,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R9"
+    ],
+    "rule": "With rising returns (f convex, f(0) = 0), the best division of a fixed total gives everything to one use: max sum f(x_i) = f(X).",
+    "situations": [
+     "R9.1",
+     "R9.3",
+     "R9.4"
+    ],
+    "near_known": [
+     147,
+     179,
+     19,
+     144
+    ]
+   },
+   {
+    "entries": [
+     "R10"
+    ],
+    "rule": "For two copies with equal independent private noise, the shared variance is their covariance and the private variance is half the mean squared difference.",
+    "situations": [
+     "R10.1",
+     "R10.2",
+     "R10.3",
+     "R10.4"
+    ],
+    "near_known": [
+     36,
+     109,
+     143,
+     123,
+     94
+    ]
+   },
+   {
+    "entries": [
+     "R11"
+    ],
+    "rule": "The total separation over all pairs equals the sum over dividers of the count on one side times the count on the other: sum_e k_e (N - k_e).",
+    "situations": [
+     "R11.1",
+     "R11.2",
+     "R11.3",
+     "R11.4"
+    ],
+    "near_known": [
+     65,
+     100,
+     21,
+     94,
+     196
+    ]
+   },
+   {
+    "entries": [
+     "R12",
+     "R33"
+    ],
+    "rule": "The toll that makes selfish choice best for all equals the harm one more user does to all the others: toll = x*c'(x), taken at the best x.",
+    "situations": [
+     "R12.1",
+     "R12.2",
+     "R12.3",
+     "R12.4"
+    ],
+    "near_known": [
+     148,
+     178,
+     147,
+     179
+    ]
+   },
+   {
+    "entries": [
+     "R13"
+    ],
+    "rule": "As long as fewer than half of the values are bad, the median lies between the smallest and the largest good value.",
+    "situations": [
+     "R13.1",
+     "R13.2",
+     "R13.3",
+     "R13.4"
+    ],
+    "near_known": [
+     158,
+     175,
+     157,
+     188,
+     165,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R14"
+    ],
+    "rule": "The whole acts exactly when the weighted sum of its yes inputs reaches a quota: y = 1 if sum w_i x_i >= q, else 0.",
+    "situations": [
+     "R14.1",
+     "R14.2",
+     "R14.3"
+    ],
+    "near_known": [
+     158,
+     175,
+     113,
+     2,
+     82,
+     31
+    ]
+   },
+   {
+    "entries": [
+     "R15"
+    ],
+    "rule": "The expected number of false hits above a cut equals the hits on matched empty decoys above the same cut, scaled by the ratio of true-null cases to decoys.",
+    "situations": [
+     "R15.1",
+     "R15.2",
+     "R15.3",
+     "R15.4"
+    ],
+    "near_known": [
+     60,
+     95
+    ]
+   },
+   {
+    "entries": [
+     "R16"
+    ],
+    "rule": "The number of ways to share n identical units among k labelled kinds is C(n + k - 1, n).",
+    "situations": [
+     "R16.1",
+     "R16.2",
+     "R16.3",
+     "R16.4"
+    ],
+    "near_known": [
+     127,
+     156,
+     189
+    ]
+   },
+   {
+    "entries": [
+     "R17"
+    ],
+    "rule": "Output is zero until the input covers a fixed upkeep m, and beyond that a fixed share of the surplus: y = k*max(0, x - m).",
+    "situations": [
+     "R17.1",
+     "R17.2",
+     "R17.3",
+     "R17.4"
+    ],
+    "near_known": [
+     37,
+     103,
+     83,
+     64
+    ]
+   },
+   {
+    "entries": [
+     "R18"
+    ],
+    "rule": "With majorities nested in levels, the smallest share of the base that can prevail is the product over levels of (floor(n_l/2)+1)/n_l.",
+    "situations": [
+     "R18.1",
+     "R18.2",
+     "R18.3",
+     "R18.4"
+    ],
+    "near_known": [
+     158,
+     175,
+     165,
+     195,
+     129
+    ]
+   },
+   {
+    "entries": [
+     "R19"
+    ],
+    "rule": "The best efficiency of a linear coupled converter, as a share of the reversible limit, depends on one coupling number M only: (sqrt(1+M) - 1)/(sqrt(1+M) + 1).",
+    "situations": [
+     "R19.1",
+     "R19.2",
+     "R19.3",
+     "R19.4"
+    ],
+    "near_known": [
+     78,
+     112,
+     145,
+     88
+    ]
+   },
+   {
+    "entries": [
+     "R20",
+     "R39"
+    ],
+    "rule": "Moving a member whose value lies between the two group means from the higher group to the lower one raises both means (and lowers both when moved the other way).",
+    "situations": [
+     "R20.2",
+     "R20.3",
+     "R39.1",
+     "R39.2",
+     "R39.3",
+     "R39.4"
+    ],
+    "near_known": [
+     142,
+     181
+    ]
+   },
+   {
+    "entries": [
+     "R21",
+     "R38"
+    ],
+    "rule": "If two independent features each suffice for being included, they look opposed among the included cases: with C = A or B, P(A|B,C) = P(A) < P(A|C).",
+    "situations": [
+     "R38.1",
+     "R38.2",
+     "R38.3",
+     "R38.4",
+     "R21.1"
+    ],
+    "near_known": [
+     3,
+     113,
+     82,
+     143,
+     190
+    ]
+   },
+   {
+    "entries": [
+     "R22"
+    ],
+    "rule": "A layer a quarter wavelength thick whose impedance is the geometric mean of its two neighbours removes the reflection: z_m = sqrt(z1*z2).",
+    "situations": [
+     "R22.1",
+     "R22.2",
+     "R22.3",
+     "R22.4"
+    ],
+    "near_known": [
+     145,
+     71,
+     112
+    ]
+   },
+   {
+    "entries": [
+     "R23",
+     "R65"
+    ],
+    "rule": "A thing enjoyed jointly has its best size where the summed marginal gains of all users equal its marginal cost: sum_i B_i'(g) = C'(g).",
+    "situations": [
+     "R65.1",
+     "R23.2",
+     "R23.3",
+     "R23.4",
+     "R65.2",
+     "R65.4"
+    ],
+    "near_known": [
+     147,
+     179,
+     162,
+     80
+    ]
+   },
+   {
+    "entries": [
+     "R25"
+    ],
+    "rule": "No member of a set of n values can lie further from the mean than sqrt(n - 1) standard deviations (divisor n).",
+    "situations": [
+     "R25.1",
+     "R25.2",
+     "R25.3",
+     "R25.4"
+    ],
+    "near_known": [
+     123,
+     36,
+     3
+    ]
+   },
+   {
+    "entries": [
+     "R27"
+    ],
+    "rule": "The cheapest closed tour over all links costs the sum of all links plus the cheapest pairing of the unbalanced (odd) junctions by shortest paths.",
+    "situations": [
+     "R27.1",
+     "R27.2",
+     "R27.3"
+    ],
+    "near_known": [
+     155,
+     192,
+     107,
+     172,
+     139,
+     196
+    ]
+   },
+   {
+    "entries": [
+     "R28"
+    ],
+    "rule": "No unbiased estimate has a variance below one over the Fisher information: var >= 1/I(theta).",
+    "situations": [
+     "R28.1",
+     "R28.2",
+     "R28.3",
+     "R28.4"
+    ],
+    "near_known": [
+     96,
+     151,
+     164,
+     199
+    ]
+   },
+   {
+    "entries": [
+     "R29",
+     "R57"
+    ],
+    "rule": "For quantities that are never negative, at most a share 1/k of the cases can reach k times the average or more.",
+    "situations": [
+     "R29.1",
+     "R29.2",
+     "R29.4",
+     "R57.1",
+     "R57.2",
+     "R57.3"
+    ],
+    "near_known": [
+     13,
+     135,
+     51
+    ]
+   },
+   {
+    "entries": [
+     "R31"
+    ],
+    "rule": "From three readings of the same thing with independent errors on a common scale, each instrument's own error variance follows: s1^2 = E[(x1 - x2)(x1 - x3)].",
+    "situations": [
+     "R31.1",
+     "R31.2",
+     "R31.3",
+     "R31.4"
+    ],
+    "near_known": [
+     36,
+     143,
+     109,
+     123
+    ]
+   },
+   {
+    "entries": [
+     "R34"
+    ],
+    "rule": "A transfer from a larger to a smaller holder, no greater than their gap, never raises the sum of a convex function of the holdings.",
+    "situations": [
+     "R34.1",
+     "R34.2",
+     "R34.3",
+     "R34.4"
+    ],
+    "near_known": [
+     144,
+     147,
+     179,
+     30,
+     100,
+     138
+    ]
+   },
+   {
+    "entries": [
+     "R35"
+    ],
+    "rule": "Doubling every part of a chain is at least as reliable as doubling the whole chain: (1 - (1-p)^2)^n >= 1 - (1 - p^n)^2.",
+    "situations": [
+     "R35.1",
+     "R35.2",
+     "R35.3",
+     "R35.4"
+    ],
+    "near_known": [
+     129,
+     158,
+     175,
+     113
+    ]
+   },
+   {
+    "entries": [
+     "R36"
+    ],
+    "rule": "Two correlations confine the third: |r13 - r12*r23| <= sqrt((1 - r12^2)(1 - r23^2)).",
+    "situations": [
+     "R36.1",
+     "R36.2",
+     "R36.3",
+     "R36.4"
+    ],
+    "near_known": [
+     36,
+     143,
+     165,
+     195
+    ]
+   },
+   {
+    "entries": [
+     "R37"
+    ],
+    "rule": "With random arrivals at one server, the mean wait is W = rho*S*(1 + c^2)/(2(1 - rho)): busy share over idle share, more when service times are irregular.",
+    "situations": [
+     "R37.1",
+     "R37.2",
+     "R37.3",
+     "R37.4"
+    ],
+    "near_known": [
+     58,
+     76,
+     183,
+     135,
+     83,
+     136
+    ]
+   },
+   {
+    "entries": [
+     "R40"
+    ],
+    "rule": "Each member's rank is one plus the weighted mean rank of those it is linked to, any remaining weight counting as rank zero: h_i = 1 + sum_j w_ij h_j, sum_j w_ij <= 1.",
+    "situations": [
+     "R40.1",
+     "R40.2",
+     "R40.3",
+     "R40.4"
+    ],
+    "near_known": [
+     136,
+     81,
+     102
+    ]
+   },
+   {
+    "entries": [
+     "R41"
+    ],
+    "rule": "Free motions minus independent locked-in stresses equals degrees of freedom minus constraints minus rigid-body motions: F - S = d*N - E - r.",
+    "situations": [
+     "R41.1",
+     "R41.2",
+     "R41.3",
+     "R41.4"
+    ],
+    "near_known": [
+     167,
+     173,
+     166,
+     197
+    ]
+   },
+   {
+    "entries": [
+     "R42"
+    ],
+    "rule": "Joining two stores at unequal levels releases half their series capacity times the squared gap: dE = (1/2)*C1*C2/(C1 + C2)*(u1 - u2)^2.",
+    "situations": [
+     "R42.1",
+     "R42.2",
+     "R42.3",
+     "R42.4"
+    ],
+    "near_known": [
+     123,
+     18,
+     161,
+     169
+    ]
+   },
+   {
+    "entries": [
+     "R44"
+    ],
+    "rule": "Two quantities that both rise with one shared driver never have a negative covariance: cov(f(Z), g(Z)) >= 0 for increasing f and g.",
+    "situations": [
+     "R44.1",
+     "R44.2",
+     "R44.3",
+     "R44.4"
+    ],
+    "near_known": [
+     138,
+     143,
+     36,
+     144
+    ]
+   },
+   {
+    "entries": [
+     "R45"
+    ],
+    "rule": "The greatest length of an even column or thread that carries its own weight is strength over weight per volume: H = s/(rho*g).",
+    "situations": [
+     "R45.1",
+     "R45.2",
+     "R45.3"
+    ],
+    "near_known": [
+     134,
+     168,
+     53
+    ]
+   },
+   {
+    "entries": [
+     "R46",
+     "R64"
+    ],
+    "rule": "Weighting each sampled item by its target frequency over its chance of being sampled gives the target total or average: E_q[f] = E_p[(q/p) f]; for totals, sum y_i/pi_i.",
+    "situations": [
+     "R46.1",
+     "R46.2",
+     "R46.3",
+     "R46.4",
+     "R64.1",
+     "R64.2",
+     "R64.3",
+     "R64.5"
+    ],
+    "near_known": [
+     181,
+     186,
+     142,
+     135,
+     95,
+     180,
+     47
+    ]
+   },
+   {
+    "entries": [
+     "R47",
+     "R49"
+    ],
+    "rule": "Each piece's cost is split equally among all who depend on it, so a user's share is the sum over the pieces it uses of c_e/n_e.",
+    "situations": [
+     "R47.1",
+     "R47.2",
+     "R47.3",
+     "R47.4",
+     "R49.3"
+    ],
+    "near_known": [
+     65,
+     184,
+     185,
+     132
+    ]
+   },
+   {
+    "entries": [
+     "R48"
+    ],
+    "rule": "Removing again and again every member with fewer than k partners left ends, in any order, at the largest set in which everyone has at least k partners inside the set.",
+    "situations": [
+     "R48.1",
+     "R48.2",
+     "R48.3",
+     "R48.4"
+    ],
+    "near_known": [
+     6,
+     50,
+     124,
+     32
+    ]
+   },
+   {
+    "entries": [
+     "R50"
+    ],
+    "rule": "Between two sources whose effect falls with the square of distance, the balance point divides the distance in the ratio of the square roots of their strengths: d1/d2 = sqrt(S1/S2).",
+    "situations": [
+     "R50.1",
+     "R50.2",
+     "R50.3",
+     "R50.4"
+    ],
+    "near_known": [
+     66,
+     133,
+     101,
+     24
+    ]
+   },
+   {
+    "entries": [
+     "R51"
+    ],
+    "rule": "A set of 2n members can be split completely into pairs in 1*3*5*...*(2n-1) ways.",
+    "situations": [
+     "R51.1",
+     "R51.2",
+     "R51.3",
+     "R51.4"
+    ],
+    "near_known": [
+     172,
+     154,
+     182,
+     171
+    ]
+   },
+   {
+    "entries": [
+     "R52",
+     "R56"
+    ],
+    "rule": "The average excess over a level equals the area under the exceedance curve beyond that level: E max(X - a, 0) = integral from a of P(X > x) dx; with a = 0 and X >= 0 this is the average itself.",
+    "situations": [
+     "R52.1",
+     "R52.3",
+     "R52.4",
+     "R56.1",
+     "R56.2",
+     "R56.3",
+     "R56.4"
+    ],
+    "near_known": [
+     64,
+     13,
+     51
+    ]
+   },
+   {
+    "entries": [
+     "R53"
+    ],
+    "rule": "Contact holds as long as the sideways force stays within a fixed share of the pressing force, |T| <= mu*N, and slides beyond it.",
+    "situations": [
+     "R53.1",
+     "R53.2",
+     "R53.3",
+     "R53.4"
+    ],
+    "near_known": [
+     37,
+     56,
+     92
+    ]
+   },
+   {
+    "entries": [
+     "R58"
+    ],
+    "rule": "The variance of a quantity bounded between L and U is at most (U - mean)(mean - L), reached when all values sit at the two ends.",
+    "situations": [
+     "R58.1",
+     "R58.2",
+     "R58.3",
+     "R58.4",
+     "R58.5"
+    ],
+    "near_known": [
+     94,
+     36,
+     123,
+     100,
+     21
+    ]
+   },
+   {
+    "entries": [
+     "R59"
+    ],
+    "rule": "The chance that at least one of several events happens never exceeds the sum of their separate chances, however they depend on each other.",
+    "situations": [
+     "R59.1",
+     "R59.2",
+     "R59.3",
+     "R59.4"
+    ],
+    "near_known": [
+     165,
+     195,
+     129,
+     113
+    ]
+   },
+   {
+    "entries": [
+     "R62"
+    ],
+    "rule": "The single value that makes the largest miss smallest lies halfway between the two extremes: c = (max x + min x)/2.",
+    "situations": [
+     "R62.1",
+     "R62.2",
+     "R62.3",
+     "R62.4"
+    ],
+    "near_known": [
+     194,
+     123,
+     55,
+     149,
+     176
+    ]
+   },
+   {
+    "entries": [
+     "R63"
+    ],
+    "rule": "The mean and the median never differ by more than one standard deviation.",
+    "situations": [
+     "R63.1",
+     "R63.2",
+     "R63.3",
+     "R63.4"
+    ],
+    "near_known": [
+     123,
+     36,
+     144
+    ]
+   }
+  ],
+  "thrown_out": [
+   {
+    "entry": "R24",
+    "reason": "too few situations",
+    "why": "The rule is exact (always merge the two smallest), but only merging sorted files has the needed cost under usual assumptions. A saw cut does not normally cost the length of the piece being cut, pooling liquids does not normally move the combined volume, and freight can be consolidated many lots at once instead of two by two."
+   },
+   {
+    "entry": "R26",
+    "reason": "inexact",
+    "why": "That scarce things are valued more is a tendency. The value v = a/q is not an exact law for prices, standing of professions, mate choice or liking of foods."
+   },
+   {
+    "entry": "R30",
+    "reason": "known",
+    "known_number": 58,
+    "why": "Amount present = inflow times mean stay is the known rule stock_flow_stay in other words."
+   },
+   {
+    "entry": "R43",
+    "reason": "known",
+    "known_number": 184,
+    "why": "x_i = min(d_i, m) with m set so that the shares use up the scarce total is the known rule of capping everyone at one common level."
+   },
+   {
+    "entry": "R55",
+    "reason": "known",
+    "known_number": 103,
+    "why": "1/(r + (1-r)/k) is the known rule one_part_faster with the untouched share written as r."
+   },
+   {
+    "entry": "R60",
+    "reason": "inexact",
+    "why": "That more varied wholes withstand shocks better is a loose tendency. The loss a/k does not hold exactly for meadows, towns, teams or networks."
+   },
+   {
+    "entry": "R61",
+    "reason": "known",
+    "known_number": 55,
+    "why": "Placing items so that the sum of traffic times distance is least is the known rule least_weighted_distance, here with a fixed set of slots as the allowed positions."
+   }
+  ]
+ }
+]
