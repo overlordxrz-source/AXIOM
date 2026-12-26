@@ -1,15 +1,18 @@
 """STRIP1: is the bare build, written by the solver itself, a good address for partners from other fields?   Rule: research/preregistrations/STRIP1.md
 python3 -B strip1.py make | second WRITTEN.json | grade ANSWERS1.json ANSWERS2.json | score GRADES... | power"""
-import json,random,sys,os,collections,math
+import json,random,sys,os,collections,math,re
 H=os.path.dirname(os.path.abspath(__file__)); R=H+'/../../results/KNOWN1/'; O=H+'/../../results/STRIP1/'
 from recall1 import pool
 ARMS=('D1','D2','build','reworded','ourrule')
 def tail(n,k,adj=0): return sum(math.comb(n,i) for i in range(k,n+1))/2**n if n else 1.0
 def lines(a,keep=3):
-    D={}
-    for l in str(a).splitlines():
-        x=[y.strip() for y in l.strip().strip('|').split('|')]; t=x[0].rstrip('.')
-        if t.isdigit() and len(x)>1: D[int(t)]=x[1:1+keep]
+    """NUMBER | first | second | third; also as "1. first | second", "1. [field] | first", and with the call's own wrapper around it"""
+    D={}; a=re.sub(r'^\s*SubagentHandback\(\{\s*message:\s*["`\']','',str(a)); a=re.sub(r'["`\']\s*\}\)\s*$','',a).replace('\\n','\n')
+    for l in a.splitlines():
+        m=re.match(r'\s*\|?\s*(\d+)\s*(?:\.?\s*\||[.:)])\s*(.*)$',l)
+        if m:
+            x=[y.strip() for y in re.sub(r'^\[[^\]]*\]\s*\|?\s*','',m[2].strip().strip('|').strip()).split('|')]
+            if any(x): D[int(m[1])]=x[:keep]
     return D
 NAME="For each one name up to three situations from OTHER fields that have exactly the same mathematical form, the closest first. Name the field and the kind of thing meant, in at most fifteen words each. The field in square brackets is the one to avoid. Do not solve anything, do not use any tool, answer from memory. If you know none, write \"none\". Reply only with one line per number, in this form:\nNUMBER | first | second | third\n\n"
 ASK={'situation':"Below are %d situations from different fields. They have nothing to do with each other. "+NAME,'text':"Below are %d short descriptions of situations. They have nothing to do with each other. "+NAME,

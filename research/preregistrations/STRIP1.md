@@ -21,3 +21,6 @@ All naming calls are told the field to avoid.
 **Beside:** a fresh agent marks every stripped text that holds a word special to some field; the comparison is printed without them, too. If the writer thinks of the partner while stripping, that is no cheating, but then the build *alone* is not the address.
 **Can it tell?** 2,000 made-up runs each, chances among the partners D1 misses: all arms 15%: passes .8%. Build 22, others 15: 19%. Build 30: 72%. Build 38: 97%. Reworded as good as build (28, D2 12): 4%.
 **Forecast:** pass .28, stop .20, undecided .52. Build beats D2 (p at most .05): .50. Our rule alone beats D2: .65. Controls hold: .88.
+
+## Run (26 December 2026)
+*08:03, after the first round, before anything was graded:* 80 of 80 calls answered, none used a tool. Seven had another layout ("1." for "1 |", or the call's own wrapper round the text); the reader now takes these as well, nothing else was changed. All 206 stripped and all 206 reworded texts are there (median 28 and 27 words).
