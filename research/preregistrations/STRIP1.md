@@ -48,3 +48,15 @@ Per link: build against D2 more in 7, less in 9 (p = .77); against reworded 9 to
 **What it means for HRLR.** The simplest form of "strip it, then look up what is built alike", inside one small model with ordinary words as the address, does **not** help it find links. That counts against this form of the step. It says nothing about a learned space, a larger model or the use of links.
 **Do not compare with RECALL1's 40%:** other graders, both sides, field in brackets.
 **Forecasts:** pass (.28) no; stop (.20) yes; build beats asking again (.50) no; our rule does (.65) yes; controls (.88) yes. *I had thought stop the least likely of the three.*
+
+### Repaired count (08:19, a fresh grader for the 78 lost names, blind to the arm): still STOP
+|what the naming call saw|named, of 206|beyond D1|
+|---|---|---|
+|the situation (D1)|~~106~~ 113|–|
+|asked again (D2)|115|~~23~~ 19|
+|**the bare build**|~~95~~ **99**|~~20~~ **17**|
+|its own field's words|~~113~~ 119|~~29~~ 27|
+|our rule|111|~~38~~ 33|
+
+Per link: build against D2 8 to 9 (p = .69), against reworded 8 to 17 (p = .98); our rule against D2 21 to 9 (p = .02), against reworded 17 to 13 (p = .29). Marks of names that had been graded before stay; the fresh grader agrees with them on 436 of 447. With this grader's marks for all names of the 36 questions: the same verdict. Found by one way only: bare build 4, reworded 9, our rule 17; by no way 35. ([output](../../results/STRIP1/repaired.txt), `experiments/known/strip1_repaired.py`)
+**What stands after review and repair:** *asked to describe a situation by what acts on what, without its field's words, Claude Haiku writes texts that lead a fresh Haiku to no more true partners than asking again. A large gain is excluded, a small one is not.* Everything about why our rules reach other partners is open.

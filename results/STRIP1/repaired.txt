@@ -1,0 +1,7 @@
+grader 5 against the first marks on names both saw: 436 of 447 alike
+lost names {'D1': 26, 'D2': 0, 'build': 26, 'reworded': 26, 'ourrule': 0} of these on target {'D1': 8, 'D2': 0, 'build': 4, 'reworded': 8, 'ourrule': 0}
+as first counted 206 {'D1': 106, 'D2': 115, 'build': 95, 'reworded': 113, 'ourrule': 111} beyond D1 {'D2': 23, 'build': 20, 'reworded': 29, 'ourrule': 38} STOP | build:D2 7:9 p 0.773 | build:reworded 9:17 p 0.962 | our rule:D2 21:9 p 0.021 | our rule:reworded 20:13 p 0.148
+a repaired 206 {'D1': 113, 'D2': 115, 'build': 99, 'reworded': 119, 'ourrule': 111} beyond D1 {'D2': 19, 'build': 17, 'reworded': 27, 'ourrule': 33} STOP | build:D2 8:9 p 0.685 | build:reworded 8:17 p 0.978 | our rule:D2 21:9 p 0.021 | our rule:reworded 17:13 p 0.292
+b grader 5 for the 36 206 {'D1': 112, 'D2': 116, 'build': 99, 'reworded': 119, 'ourrule': 111} beyond D1 {'D2': 20, 'build': 17, 'reworded': 29, 'ourrule': 35} STOP | build:D2 8:10 p 0.760 | build:reworded 8:19 p 0.990 | our rule:D2 22:9 p 0.015 | our rule:reworded 17:12 p 0.229
+a, stripped text without a field word 120 {'D1': 61, 'D2': 65, 'build': 58, 'reworded': 64, 'ourrule': 65} beyond D1 {'D2': 13, 'build': 11, 'reworded': 14, 'ourrule': 20} STOP | build:D2 6:7 p 0.709 | build:reworded 7:9 p 0.773 | our rule:D2 13:6 p 0.084 | our rule:reworded 13:7 p 0.132
+found by one way only {'D1': 1, 'D2': 3, 'build': 4, 'reworded': 9, 'ourrule': 17} | by none 35
