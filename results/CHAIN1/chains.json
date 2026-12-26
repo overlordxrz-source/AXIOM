@@ -1,0 +1,72 @@
+[
+ {
+  "id": "VJZMY",
+  "r": {
+   "code": "STEPS = [\n    (\"fixed\", lambda x: x // 2 if x % 2 == 0 else 2048 + (4095 - x) // 2),\n    (\"open\",\n     lambda y: [\"F%d\" % ((y >> 8) & 15), \"C%d\" % ((y >> 4) & 15), \"R%d\" % (y & 15)],\n     lambda y, y2: {\"F%d\" % ((y >> 8) & 15): (y2 >> 8) & 15,\n                    \"C%d\" % ((y >> 4) & 15): (y2 >> 4) & 15,\n                    \"R%d\" % (y & 15): y2 & 15},\n     lambda y, mem: (mem[\"F%d\" % ((y >> 8) & 15)] << 8)\n                    | (mem[\"C%d\" % ((y >> 4) & 15)] << 4)\n                    | mem[\"R%d\" % (y & 15)]),\n    (\"fixed\", lambda t: 2 * t if t < 2048 else 8191 - 2 * t),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "ZWSAQ",
+  "r": {
+   "code": "N = 4096\n\n\ndef transpose(c):\n    # Card number c = 64*line + pos. Cutting number = 64*pos + line.\n    # This map is its own inverse, so it serves both fixed steps.\n    line, pos = divmod(c, 64)\n    return pos * 64 + line\n\n\nSTEPS = [\n    (\"fixed\", transpose),\n    (\"open\",\n     lambda y: [\"gap_\" + str(y % 16)],\n     lambda y, y2: {\"gap_\" + str(y % 16): (y2 - y) % N},\n     lambda y, mem: (y + mem[\"gap_\" + str(y % 16)]) % N),\n    (\"fixed\", transpose),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "HWBFD",
+  "r": {
+   "code": "def _gray(x):\n    return x ^ (x >> 1)\n\ndef _inv_gray(g):\n    x = 0\n    while g:\n        x ^= g\n        g >>= 1\n    return x\n\ndef _slot(y):\n    return \"raise_%d\" % (y % 16)\n\nSTEPS = [\n    # 1. threads -> crossings (Gray code: crossing = thread XOR its left neighbour, leftmost vs. 0)\n    (\"fixed\", lambda x: _gray(x) % 4096),\n    # 2. each pass raises the crossing number by an amount fixed by (crossing number mod 16)\n    (\"open\",\n     _slot_list := (lambda y: [_slot(y)]),\n     lambda y, y2: {_slot(y): (y2 - y) % 4096},\n     lambda y, mem: (y + mem[_slot(y)]) % 4096),\n    # 3. crossings -> threads (inverse Gray code)\n    (\"fixed\", lambda g: _inv_gray(g) % 4096),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "MRHNT",
+  "r": {
+   "code": "W = [(x*(x+1)//2) % 4096 for x in range(4096)]\nWINV = [0]*4096\nfor _x, _w in enumerate(W):\n    WINV[_w] = _x\n\ndef _slots(y):\n    return [\"d%d\" % ((y >> 4) & 15)]\n\ndef _learn(y, y2):\n    b = (y >> 4) & 15\n    return {\"d%d\" % b: ((y2 >> 8) - (y & 15)) % 16}\n\ndef _move(y, mem):\n    a = y >> 8\n    b = (y >> 4) & 15\n    c = y & 15\n    return (((c + mem[\"d%d\" % b]) % 16) << 8) | (a << 4) | b\n\nSTEPS = [\n    (\"fixed\", lambda x: W[x]),\n    (\"open\", _slots, _learn, _move),\n    (\"fixed\", lambda y: WINV[y]),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "DUHAZ",
+  "r": {
+   "code": "T = [(x*(x+1)//2) % 4096 for x in range(4096)]\nINV = [0]*4096\nfor _x, _v in enumerate(T):\n    INV[_v] = _x\n\nSTEPS = [\n    # Fixed: chest number x holds 1+2+...+x pinches, kept mod 4096 (a permutation of 0..4095).\n    (\"fixed\", lambda x: (x*(x+1)//2) % 4096),\n    # Open: the market-day rotation of the three hex signs (large, medium, small).\n    # The small sign gets an addition that depends on the medium sign (16 unknown values, mod 16).\n    (\"open\",\n     lambda y: [\"add%d\" % ((y >> 4) & 15)],\n     lambda y, y2: {\"add%d\" % ((y >> 4) & 15): ((y2 >> 8) - (y & 15)) % 16},\n     lambda y, mem: ((((y & 15) + mem[\"add%d\" % ((y >> 4) & 15)]) % 16) << 8)\n                    | (((y >> 8) & 15) << 4) | ((y >> 4) & 15)),\n    # Fixed: read the leftover back to the chest whose leftover it is (inverse of the triangular map).\n    (\"fixed\", lambda y: INV[y]),\n]\n\ndef _check():\n    pass\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "GPJFN",
+  "r": {
+   "code": "N = 4096\n\n\ndef gray(x):\n    # change marks: bit k of the change count is x_k XOR x_(k+1), i.e. the binary-to-Gray code\n    return x ^ (x >> 1)\n\n\ndef igray(y):\n    # inverse of gray(): prefix XOR of the bits, from the top bit down\n    y ^= y >> 1\n    y ^= y >> 2\n    y ^= y >> 4\n    y ^= y >> 8\n    return y\n\n\ndef slot_name(y):\n    # the step is decided by the last four change marks, i.e. the low four bits of the change count\n    return \"step_%d\" % (y & 15)\n\n\nSTEPS = [\n    (\"fixed\", gray),\n    (\"open\",\n     lambda y: [slot_name(y)],\n     lambda y, y2: {slot_name(y): (y2 - y) % N},\n     lambda y, mem: (y + mem[slot_name(y)]) % N),\n    (\"fixed\", igray),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "FCEVQ",
+  "r": {
+   "code": "def walk_index(h):\n    # Place of house h in the postman's walk: evens 0..4094 first, then odds from 4095 down to 1.\n    if h % 2 == 0:\n        return h // 2\n    return 2048 + (4095 - h) // 2\n\ndef walk_house(p):\n    # Inverse of walk_index: the house standing at place p in the walk.\n    if p < 2048:\n        return 2 * p\n    return 4095 - 2 * (p - 2048)\n\ndef digits(y):\n    # Three base-16 figures of a place, most significant first.\n    return [(y >> 8) & 15, (y >> 4) & 15, y & 15]\n\ndef slots(y):\n    # One unknown entry per figure: which exchange of that figure's list applies to its current digit.\n    return [f\"fig{i}_{d}\" for i, d in enumerate(digits(y))]\n\ndef learn(y, y2):\n    # From a step y -> y2, the exchange each figure used.\n    return {f\"fig{i}_{d}\": e for i, (d, e) in enumerate(zip(digits(y), digits(y2)))}\n\ndef move(y, mem):\n    # Apply each figure's exchange and reassemble the three figures into a place.\n    d = digits(y)\n    out = 0\n    for i in range(3):\n        out = out * 16 + mem[f\"fig{i}_{d[i]}\"]\n    return out\n\nSTEPS = [\n    (\"fixed\", walk_index),\n    (\"open\", slots, learn, move),\n    (\"fixed\", walk_house),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "EAGFK",
+  "r": {
+   "code": "def rev(v):\n    # 12-bit bit reversal: the seaward/landward lamp order is flipped between the keeper and the clockwork\n    return int(format(v, '012b')[::-1], 2)\n\nSTEPS = [\n    # fixed: read the lamps from the other end (keeper's log number -> clockwork count)\n    (\"fixed\", rev),\n    # open: the clockwork adds one unknown constant, mod 4096\n    (\"open\", lambda y: [\"c\"],\n             lambda y, y2: {\"c\": (y2 - y) % 4096},\n             lambda y, mem: (y + mem[\"c\"]) % 4096),\n    # fixed: read the lamps back from the sea end (clockwork count -> new log number)\n    (\"fixed\", rev),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "LGTXW",
+  "r": {
+   "code": "def rev(x):\n    # reverse the 12 binary places: the rightmost place counts 1 when read from the right,\n    # and the leftmost place counts 1 when read from the left\n    return int(format(x, '012b')[::-1], 2)\n\nSTEPS = [\n    # the shop number is the cord's binary value read from the right; the damp number is the same cord read from the left\n    (\"fixed\", lambda x: rev(x)),\n    # the night adds one fixed, unknown amount to the damp number, modulo 4096\n    (\"open\", lambda y: [\"damp_shift\"],\n             lambda y, y2: {\"damp_shift\": (y2 - y) % 4096},\n             lambda y, mem: (y + mem[\"damp_shift\"]) % 4096),\n    # knotting the new damp number and reading it from the right gives the new shop number\n    (\"fixed\", lambda y: rev(y)),\n]\n",
+   "strokes_foretold": "16"
+  }
+ },
+ {
+  "id": "GFYNK",
+  "r": {
+   "code": "N = 4096\n\n# Plots are sown row by row (sowing number = row*64 + col) and reaped column by\n# column (reaping number = col*64 + row). The fixed steps convert between the two\n# numberings; the open step is the foreman's jump, which depends only on the\n# reaping number mod 16 and is 0 mod 4096 wrap-around.\n\ndef sow_to_reap(x):\n    row, col = divmod(x, 64)\n    return col * 64 + row\n\ndef reap_to_sow(r):\n    col, row = divmod(r, 64)\n    return row * 64 + col\n\nSTEPS = [\n    (\"fixed\", sow_to_reap),\n    (\"open\",\n     lambda y: [\"jump_\" + str(y % 16)],\n     lambda y, y2: {\"jump_\" + str(y % 16): (y2 - y) % N},\n     lambda y, mem: (y + mem[\"jump_\" + str(y % 16)]) % N),\n    (\"fixed\", reap_to_sow),\n]\n",
+   "strokes_foretold": "16"
+  }
+ }
+]
