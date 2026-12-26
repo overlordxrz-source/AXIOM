@@ -1,5 +1,5 @@
 # LAYER1: can a small trained map on a frozen model bring together situations of the same law, for laws it never saw?
-*Third version, 26 December 2026. REGISTERED: see the last line of this block. The first draft (commit 30edf56, 12:24) was attacked by two fresh agents and is replaced by this text. A second version was stopped by my own rule at 14:48 (see Controls). Programs: `experiments/layer/{layer2,worlds,calibrate,tenths}.py`; `layer1.py` still supplies the material.*
+*Third version, 26 December 2026. REGISTERED: see the last line of this block. The first draft (commit 30edf56, 12:24) was attacked by two fresh agents and is replaced by this text. A second version was stopped by my own rule at 14:48; the third was attacked once more by a fresh agent at 15:24 and tightened ([objections](../../results/LAYER1/check/objections_third.json), all accepted). Programs: `experiments/layer/{layer2,worlds,calibrate,tenths}.py`; `layer1.py` still supplies the material.*
 *No map has been fitted to a real inner state when this was written. What I already know is listed under "Known beforehand".*
 @@REG@@
 
@@ -14,7 +14,7 @@
 ## The test
 1. **Ten parts of whole laws,** cut so that few relatives lie outside a part. When a part is tested, **every law that either agent calls a close relative of one of its laws is left out of everything, in every arm alike**, as is every situation whose name is half the same as a tested one. Left to learn from: 316 to 642 situations, 68 to 107 laws. *Families could not simply be held out whole: chained together, the 382 pairs make one single family.*
 2. **Question:** a situation of the part. **Right:** a situation of the same law from another field, no common word stem in the names, **never written down in the same entry by the same author**. Pool: all of the part from other fields. 84 laws have such a question; 653 questions, 2,201 right pairs; pools of 48 to 87. *A question's pool holds its law's close relatives as wrong answers: hard on purpose.*
-3. **Map:** each component divided by its spread, the 64 or 256 strongest directions, then every direction is weighed. The untrained map takes the directions and weights from the spread of *all* situations; the trained map moves from there towards the spread of the *differences between partners*, by a share of .3, .6 or 1. Weights follow one of 16 curves. Closed form, no random start. **Step, size, share and curve are chosen for every arm in the same way,** part by part inside the training laws, by their true partners. *So "untrained" is tuned: no pair shapes its map, but known pairs pick its few settings.*
+3. **Map:** each component divided by its spread, the 64 or 256 strongest directions, then every direction is weighed. The untrained map takes the directions and weights from the spread of *all* situations; the trained map moves from there towards the spread of the *differences between partners*, by a share of .3, .6 or 1. Weights follow one of 16 curves. Closed form, no random start. **Step, size, share and curve are chosen for every arm in the same way,** part by part inside the training laws, by their true partners (there also partners from the same entry or with a common word stem: an easier question than the tested one). *So "untrained" is tuned: no pair shapes its map, but known pairs pick its few settings.*
 4. **Figure:** 1 / place of the first right partner, averaged per law. Beside it the share among the first five.
 
 |arm|what it answers|
@@ -23,18 +23,22 @@
 |**partners by lot**, 99 times|the same with laws dealt anew inside each field and part; all wordings of one law in one field move together; one lot serves all ten parts: "any second training helps", "it only removes the field"|
 |**untrained**|the same freedom, but no pair shapes the map|
 |**only divided**|no map at all|
-|beside: *self-taught*: partners are guessed (mutual nearest under the untrained map), nobody tells|can the pairs be done without? A first look at what HRLR asks|
+|beside: *self-taught*: partners are guessed (among each other's three nearest under the tuned untrained map), nobody tells which belong together|can the pairs be done without? A first look at what HRLR asks|
+|beside: *same kind 1, 2*: taught only by pairs of one broad kind, other law, other field, once per sorting|is it only the kind? (They also decide, in stage two)|
+|beside: *phrasing out*: small words, length and signs (64 figures) taken out of every state component, then trained and untrained again|is it only how a law's texts are worded?|
 |beside: words, step 0 trained and untrained, *reworded* (learns only from pairs of one field), *names only*|cheap addresses; is the inside needed; are cross-field pairs needed; is it only the writer's wording|
 
 ## One verdict, in two stages
-- **V1 yes** if trained beats partners by lot (place among 100 at most .05) **and** untrained, *by more than .035*, **and** only divided (sign-flip test, each at most .05). *What changes sign together is a whole part, because its laws share one map and one pool: ten units, all 1,024 patterns.* By single laws: beside.
-  *The comparison with untrained carries the weight.* Partners by lot is the weaker hurdle once the untrained states are good: lots learn from fewer pairs (about 1.5 to 1.9 times fewer).
-- **LAW yes** if V1 is yes **and**, when partners are ranked only among situations of their *own broad kind*, trained beats both untrained and only divided at .05, under **both** sortings.
+- **V1 yes** if trained beats partners by lot (place among 100 at most .05) **and** untrained, *by more than .035, also when any one of the ten parts is left out*, **and** only divided (sign-flip test, each at most .05). *What changes sign together is a whole part, because its laws share one map and one pool: ten units, all 1,024 patterns.* By single laws: beside.
+  *The comparison with untrained carries the weight.* Partners by lot is the weaker hurdle once the untrained states are good: lots learn from fewer pairs (1.4 to 1.8 times fewer).
+- **LAW yes** if V1 is yes **and**, when partners are ranked only among situations of their *own broad kind*, trained beats untrained, only divided **and both same-kind maps** at .05, under **both** sortings. (Figure there: the share of wrong ones of the own kind that lie behind a right one, over all right ones; 75 and 71 laws have such a question.)
 Everything else is beside and decides nothing.
 
 ## Reading, fixed now
 - **LAW yes** (the name means "finer than the broad kind", no more: groups of about five laws would pass too)**:** examples of some laws teach a frozen, already trained model's layer something that helps with laws it never saw, finer than the broad kind. *A layer on top can learn a part of this; the training of the model itself need not be touched for that part.* It says nothing for or against a second space, and "never saw" is true of the map, not of the model.
-- **V1 yes, LAW no:** what carries over is shown only for the broad kind of law.
+- **V1 yes, LAW no:** something carries over; *not shown to be finer than the broad kind, and not shown to be the kind* either. "The kind" is said only if the same-kind maps too beat untrained.
+- *A V1 yes with a gain near the margin, or with untrained above .85 among the first five, is weak evidence and is called so.*
+- *Which arm does as well?* ("As well" = trained does not beat it at .05 by parts.) Reworded: "no link between fields was needed; it learned meaning against wording." Trained word vectors (step 0): "the inside was not needed." No gain on names only: "the writer's wording is not excluded." Gain gone with phrasing out: "what was learned may be phrasing."
 - **V1 no:** *not shown*; the gain with its interval is reported, never "absent". If trained does not beat untrained but both beat words: "the untouched model already does this; nothing was learned". What a no can exclude is read from the interval and from the smallest planted gain that was found (Controls). *Law shown* (half of a tested law's situations may be learned from) is printed beside and is insensitive: with a strongly planted law it moved by .02 only.
 - *LAW yes, but no gain when the partner is ranked against close relatives only:* "finer than the broad kind, not shown to tell a law from its relatives".
 - *V1 yes, but self-taught does as well as trained:* the pairs were not needed. *Self-taught beats untrained* is a lead for a test of its own, never a result here.
@@ -55,8 +59,10 @@ All in `results/LAYER1/worlds/` (same situations, laws, fields and entries, inve
 **So a planted average gain of about .15 is found safely, one of .06 in 6 of 10.** A smaller true gain will probably be missed.
 **The complete program once through every kind of world, 19 lots** (`full_a`, `full_b`): *hidden* law found in 3 of 3 (gain about .15, LAW yes); only the kind shared: V1 yes, LAW no; nothing (2), copies of one thing (1), one author's mark (2), relatives left out (1): silent in 6 of 6; law plain to all: silent in 1, **a false yes in 1** (gain .051 at a very good untrained state). So over all fresh worlds with a plain law 3 of 42 passed. *A yes with a gain near the margin is therefore weak evidence and will be called so.*
 
+@@THIRD@@
+
 ## Known beforehand
-[INNER1](INNER1.md) and [INNER2](INNER2.md) scored *untrained, only divided* states on these texts: at step 29 the partner is among the first five for .495, at step 36 for .462, words .351 (553 of the 788 situations, other pools). So untrained states will probably beat words at a middle step; that is why this is not a verdict. While trying the program from start to end on made-up states I saw the figure for shared words on the real texts with the present questions: .426 (first five .561). I have not seen any trained map, any figure per law, or the names at steps other than 42.
+[INNER1](INNER1.md) and [INNER2](INNER2.md) scored *untrained, only divided* states on these texts: at step 29 the partner is among the first five for .495, at step 36 for .462, words .351 (553 of the 788 situations, other pools). So untrained states will probably beat words at a middle step; that is why this is not a verdict. While trying the program from start to end on made-up states I saw the figure for shared words on the real texts with the present questions: .426 (first five .561). The third checker found, on the real texts without any state, that small words, length and signs alone bring partners forward (1/place .274 against .168 by chance, p .002; inside the own kind .587 and .584 against .5): phrasing is a possible route. I have not seen any trained map, any figure per law, or the names at steps other than 42.
 
 ## Forecasts
 V1 yes **.25**; LAW yes **.15**; self-taught beats untrained (beside) .15; trained beats shared words (beside) .60; the trained map chooses step 22, 29 or 36 in at least six of the ten parts .75; on names only, trained beats untrained (beside) .30. *V1 stood at .45 for the stopped version, whose rival was badly tuned. Some 530 noisy situations are few for such a map, and a well tuned untrained state leaves little room.*
