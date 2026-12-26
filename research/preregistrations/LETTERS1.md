@@ -13,3 +13,6 @@ The same reading at half right stands beside it; if it differs, the verdict is c
 **Can it tell?** 200 made-up worlds each: join only → "join" 94%; letters only → "letters" 68%, undecided 27%, wrongly "both" 6%; half and half → "both" 83%; no effect → stopped at the first gate 94%. (Assumed spread .35 per run; the effect of ROUTE1.)
 **What it cannot say.** It does not separate the join from what else came with practising that pair first. The networks are the same 16 as before, so F coming back is a repeat of the transfer, not of the training.
 **Forecast:** join .30 · letters .15 · both .25 · undecided or not read .30. The two marks agree: .60.
+
+## Result (07:08, not reviewed yet)
+**Verdict: join, firm** (D 8 of 8 pairs at both marks), but the four forms without the product are far from zero one by one, so "the product is the whole cause" is not shown. [Reading](../../results/DING2/ROUTE.md), last section.

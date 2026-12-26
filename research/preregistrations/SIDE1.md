@@ -7,3 +7,6 @@
 **Verdict.** R > 0 with p ≤ .05 (exact one-sided sign-flip test, 8 pairs) at .95 right: **supported on new words.** Else: **not shown.** *Firm* if half right says the same. Made-up worlds: no effect passes in 4.5%, a factor of 1.6 in 90%.
 **Rivals it leaves open.** (1) Words with b first might just be hard, and hardness might stretch the ratio; printed beside: the same for words that begin with a, c and d. (2) The same 16 networks: that *training* leaves a side behind is not repeated, only the transfer. (3) What inside the network carries the side is not looked at.
 **Forecast:** supported .80; firm, if supported, .85.
+
+## Result (07:08, not reviewed yet)
+**Verdict: not shown, firm** (R = -.21, p = .82; half right +.09, p = .35). The guess is dropped. 118 of 240 runs hit the limit of 3,000 updates. [Reading](../../results/DING2/ROUTE.md), last section.

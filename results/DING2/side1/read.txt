@@ -1,0 +1,14 @@
+runs 240 of 240, not finished within 3,000: 118 arm ab 81
+mark .95 right (decides)
+  mean log(time arm ab / time arm bc) per word: {'bacd': 0.28, 'badc': 0.87, 'bdac': 0.01, 'bdca': 1.2, 'acbd': 1.66, 'acdb': 0.37, 'adcb': 0.34, 'cadb': 0.0, 'cbad': 1.1, 'cbda': 1.16, 'cdba': 0.31, 'dacb': 1.17, 'dbac': 0.95, 'dbca': 0.91, 'dcba': 0.86}
+  b first minus the rest: mean -0.21, p 0.8242, 95% upper end 0.31 | -0.43 0.49 -0.92 -0.98 -0.58 0.69 0.22 -0.20
+   words that begin with a 0.79
+   words that begin with c 0.64
+   words that begin with d 0.97
+mark .5 right (beside)
+  mean log(time arm ab / time arm bc) per word: {'bacd': 0.01, 'badc': 0.78, 'bdac': 0.86, 'bdca': 1.75, 'acbd': 1.17, 'acdb': -0.31, 'adcb': 0.56, 'cadb': -0.23, 'cbad': 0.73, 'cbda': 1.72, 'cdba': 0.14, 'dacb': 1.31, 'dbac': 0.28, 'dbca': 1.87, 'dcba': 1.08}
+  b first minus the rest: mean 0.09, p 0.3477, 95% upper end 0.65 | -0.42 0.15 -0.11 -0.88 -0.31 0.97 0.95 0.40
+   words that begin with a 0.48
+   words that begin with c 0.59
+   words that begin with d 1.13
+VERDICT: NOT SHOWN | firm
