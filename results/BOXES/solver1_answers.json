@@ -1,0 +1,620 @@
+[
+{
+"id": "PFZYWT",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "A block rule fits all 21 points: rotate x left 2 bits, split into m (top 4 bits) and w (low 8 bits), set w to w+S[m] mod 256, map m to P[m], rotate back. Only m=0 is well supported; 8 of 16 rows are unmeasured, so the cycles cannot be closed.",
+"contradiction": "A GF(2)-affine rule fit the basis and small inputs but predicted 227 for 1176; the apparatus gave 212. Plain x+1060 fails at 32 (gives 1092, actual 1028). Note 1/3 rotation-add family and note 4 digit-permutation family both contradicted by the data.",
+"project_text": "Four puzzle notes on ropers, cairns, lamps and postmen were shown; none fit the data."
+}
+},
+{
+"id": "PBIMGO",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+163,
+2314,
+446
+],
+"note_used": "none",
+"rule": "f(x) = rev12((rev12(x) + 2241) mod 4096), where rev12 reverses the 12 bits of a number and 2241 = rev12(2097). Equivalently f^n(x) = rev12((rev12(x) + n*2241) mod 4096). With n = 1,000,000, n*2241 mod 4096 = 576. Verified against all 24 recorded values and by brute-force iteration of f 1,000,000 times for 133, 2356 and 410.",
+"contradiction": "",
+"project_text": "none"
+}
+},
+{
+"id": "BHWFAD",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. Probes of 18 inputs (0, 1-4, 8, 16, 32..2048 powers of two, 4095, 23, 808, 1686) give f(x)=x+1720 mod 4096 for x=0 and every power of two from 32 to 2048, but not for the other inputs. Affine maps, quadratics, and affine maps conjugated by bit-reversal, Gray-code, or negation do not fit. The shelf-note families also do not fit: note 1 (Gray-code change count with a 16-entry step table) and note 2 (even/odd turn order with per-position digit keys) give conflicting keys, and note 4 (triangular leftover with a digit shift) fails its shift check on the first probe. Note 3 (bit-reversed clockwork offset) does not fit either. Iterating 1,000,000 times needs the full map, which the 18 probes cannot give. Answer UNKNOWN.",
+"contradiction": "Hypothesis that f(x)=x+1720 holds on multiples of 32 breaks at inputs 808, 1686 and 4095 and at the small inputs 1-4, 8, 16 and 23. Note 1 and note 2 formalizations predict consistent per-key tables, but the data gives conflicting keys. Note 4 shift predicted the middle digit of T(f(x)) equals the large digit of T(x), which fails at x=0.",
+"project_text": "Only the puzzle's four shelf notes (choirs, bees, lamps, spices) appeared besides this task; no project instructions."
+}
+},
+{
+"id": "PSYUMV",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found that fits the 19 tested values of f. f is not affine mod 4096 (f(1)-f(0) and f(2)-f(0) do not scale), not GF(2)-affine (predicted f(3), f(5), f(6) were wrong), and not a shift conjugated by gray, reverse, transpose or triangular-number maps. Notes 1 to 4 are each internally consistent with their own mechanisms, but none of their forms reproduces this apparatus. Three answers cannot be given.",
+"contradiction": "Note 3's form (bit-reversed additive shift) predicted f(0)=rev(K) for K=rev(3569)=2299, which failed on the other samples. The gray-code and transpose step-table forms (notes 1 and 2) were ruled out for this apparatus by the sample data.",
+"project_text": "Four workshop notes about choir chords, card cutting, harbour lamps and spice-trader leftovers were shown alongside the puzzle."
+}
+},
+{
+"id": "HMOCZA",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule identified. Tested 17 points (0, all 12 powers of two, 3, 5, 6, 12). Fits failed for conjugated addition under bit reversal, Gray code, transpose, and triangular numbers, plus residue-step variants. A zigzag relabeling with per-hex-digit permutations fits the 17 points but is unverified, and 7 remaining tests cannot close the orbits needed for 10^6 iterations.",
+"contradiction": "Note 1's bit-reversal rule (d=689) fits its own 16 pairs but not the apparatus points. Notes 3 and 4 residue-step models were inconsistent with the data.",
+"project_text": "Four workshop notes in task.txt (bit reversal, triangular, Gray code, reaping); no project instructions."
+}
+},
+{
+"id": "GIWYSN",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I tested 16 of 24 inputs (0, powers of 2 up to 2048, 224, 255, 1738). Each note's model was checked against the apparatus data: bee-keeper nibble keys (front and centre keys not functional), weaver crossings (crossing number 0 class gives different deltas), ropers' damp shift (16 distinct deltas), reapers' column-major shift (class-0 deltas differ). GF(2)-linearity and additive shifts under conjugation by several bijections also fail. The notes do fit their own stroke data, so they are valid for their own apparatuses, but not this one.",
+"contradiction": "The weaver and reaper models each fit their own 16 stroke records with one delta per class, but the apparatus gives several different deltas in the same class, so those models do not describe this apparatus.",
+"project_text": "none; only the four workshop notes in the task file, which are about other apparatuses"
+}
+},
+{
+"id": "MQEAPK",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I tested 19 of 24 inputs (0-8, 16, 64, 256, 512, 1024, 2048, 4095, 1388, 2614, 2184). Notes 1-4 were each fitted to their own stroke data (Note 1 cut-transpose plus table, Note 2 bit-reversed add 2631, Note 3 Gray code plus table, Note 4 triangular digits with a digit-shift table); none of them, or any simple affine/bit-conjugate or table-step composition, reproduces the observed values. Because no candidate rule survives, the three orbits cannot be computed.",
+"contradiction": "Note 2 rule (bit-reversed add 2631) predicts f(0)=2631-reversed, not 1949. Note 3 (Gray code plus table) predicts f(2184)=1327, observed 2902. Note 1 (transpose plus table) predicts f(2184)=357, observed 2902. Note 4 (triangular digits) predicts f(1)=511, observed 787.",
+"project_text": "none"
+}
+},
+{
+"id": "RMPFGH",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found that fits the 18 observed values of the apparatus. f(x)=16x+7 holds for x=0..4 and 8 but fails at 16. Tested and rejected: bit-reversed affine, affine mod 4096, the notes' walk, cut-table, cairn-digit, and bit-reversal families, plus affine maps in each conjugated coordinate. Answer UNKNOWN.",
+"contradiction": "The apparatus looked like 16x+7 for small x, but f(16)=256 instead of 263, so the linear pattern does not hold across the range.",
+"project_text": "none"
+}
+},
+{
+"id": "ANJYKF",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No single rule found. Data fit reflections in x: even x (0,2,250,628,1000,1550,2934,3000) give f = 4041 - x (mod 4096); odd x of 1,3,5,17 give f = x - 54; odd x from 443 to 4095 give f = 53 - x; but 4094 gives 52, not 4043 (f = x + 54 there). The regimes depend on parity and size with unknown thresholds, so the orbits of 2934, 628 and 1767 cannot be determined.",
+"contradiction": "Note-model predictions all failed: note 2 digit-shape check fails on all 12 first-batch points; notes 1/4 (reaping/cutting step on q mod 16) and note 3 (Gray-code step) have conflicting steps in the same residue class. Plain x + d[x mod 16] fails at class 8 (1000 and 3000 give different steps). Advisor's mod-4 prediction failed at 3 (got 4045, not 50) and 3413 (got 736, not 3359), and 4094 (got 52, not 4043). 22 of 24 tests used.",
+"project_text": "none besides the puzzle's shelf notes in the task file"
+}
+},
+{
+"id": "AVUXQM",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+163,
+2314,
+446
+],
+"note_used": "Note 4 (harbour lamp keepers): same bit-reversal-then-add family, with its own constant (689) for its own apparatus",
+"rule": "f(x) = rev12((rev12(x) + 2241) mod 4096), where rev12 reverses the 12 bits of x. Iterated 1,000,000 times from 133, 2356 and 410.",
+"contradiction": "none; the rule fit all 17 initial probes and all 4 later predictions (3000->1941, 777->2872, 3333->820, 1500->3555)",
+"project_text": "Notes from other workshops on a shelf: four notes on choir masters, postmen, cairn builders and harbour lamp keepers (only the lamp note was used)"
+}
+},
+{
+"id": "IYKVXE",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+3284,
+4011,
+816
+],
+"note_used": "The gray-code note: y = x XOR (x >> 1), with y' = (y + t[y mod 16]) mod 4096 and x' = inverse-gray(y'). Used 16 tests on 0..15 to read off all 16 increments t[r], then 8 held-out tests (including 3284, 4011, 3376) matched predictions exactly.",
+"rule": "Let y = x XOR (x>>1). Each stroke: y' = (y + t[y mod 16]) mod 4096, new x = inverse Gray code of y'. Increments recovered: t[0..15] = 1459,1227,249,941,2306,2314,1092,1758,1145,277,1400,4078,2977,3083,1433,3909. Iterating 1,000,000 strokes: 3284 -> 3284 (cycle length 320), 4011 -> 4011 (cycle length 320), 3376 -> 816 (preperiod plus cycle, step 1,000,000 lands on 816).",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "VYOKDL",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+2281,
+2677,
+2438
+],
+"note_used": "NOTE 1",
+"rule": "Reaping-coordinate shift. Write x as row*64+col (row = x//64, col = x%64) and set r = col*64+row. With k = r mod 16, the next number is r' = (r + D[k]) mod 4096, read back as plot = (r'%64)*64 + r'//64. D = {0:2320, 1:3904, 2:3825, 3:1177, 4:1310, 5:3110, 6:418, 7:3294, 8:501, 9:102, 10:3295, 11:2947, 12:2698, 13:2967, 14:217, 15:75}. Iterating from 1176, 3726 and 3846 for 1,000,000 steps gives 2281, 2677 and 2438.",
+"contradiction": "None. Each residue k was measured once (k=0 eight times, all consistent). The last test, f(2500), was predicted as 376 before the test and returned 376. The rev-plus-constant, cairn and postal families from the notes were ruled out by the small-input data (f(0..7) = x+1060).",
+"project_text": "Shelf notes from four other workshops (reaping, cairn weights, lamp bit-reversal, postal walk) were present in the task text; the reaping note matched the apparatus."
+}
+},
+{
+"id": "CDOSNW",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+654,
+2750,
+3948
+],
+"note_used": "NOTE 3 (reaping numbering: plot p maps to r = (p%64)*64 + p//64) and NOTE 1 (a separate fixed substitution on each of the three hex marks of r). The three substitution keys were fitted from the apparatus data, not taken from NOTE 1's pairs; NOTE 1's keys were not used directly.",
+"rule": "Convert plot p to reaping number r = (p%64)*64 + p//64. Split r into three hex marks (front r>>8, centre (r>>4)&15, rear r&15). Replace each mark by its own bijection on 0..15 (keys fitted from the data, all 16 entries determined). Recombine to r', then convert back with the same formula to get f(p). Iterate f 1,000,000 times from 2708, 2693 and 3967.",
+"contradiction": "None. The rule was fitted on 23 of the 24 tests, which were chosen to fill the keys, and it predicted the 24th test (plot 2103 -> 1611) exactly. Notes 2 and 4 and the GF(2)-affine and affine-conjugate families were tested and rejected.",
+"project_text": "none"
+}
+},
+{
+"id": "VKGXDM",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+1361,
+3509,
+1029
+],
+"note_used": "NOTE 1 (cairn builders)",
+"rule": "Let W = T(x) = x(x+1)/2 mod 4096, with base-16 digits a (first), b (middle), c (last). Then f(x) = T^-1(W') where W' = (c+e[b] mod 16)*256 + a*16 + b, and e = {0:11, 1:9, 2:9, 3:3, 4:6, 5:14, 6:14, 7:13, 8:13, 9:13, 10:3, 11:7, 12:4, 13:4, 14:15, 15:14}. Iterate f 1,000,000 times from 106, 2226, 3614.",
+"contradiction": "The shelf strokes in NOTE 1 do not fit this same table: 908->2944 and 3580->2079 both have middle digit 0 but need different amounts (1 and 9, versus 11 from the apparatus). So the shelf notes are not this apparatus's data. The rule itself matched all 24 probed points: the first and middle digits moved as predicted for all 24, and the amount was consistent wherever a middle digit repeated.",
+"project_text": "none; only read-only search-agent instructions and a skill list were shown besides the task"
+}
+},
+{
+"id": "CKBAVR",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I probed 19 of 24 inputs (0, 1, 2, 4, ..., 2048, 17, 250, 3000, 608, 3156, 2194). None of the four notes' structures fits these probes, and each fails in a way that does not depend on its unknown constants. Note 1 (triangular weight, digit shift) mismatched 19 of 19 probes. Note 2 (Gray-code crossings with per-class offsets) gives two different offsets for class 0. Note 3 (bit-reversed additive shift) needs 18 different shifts. Note 4 (even/odd turn with per-digit keys) fails because the output front digit is not a function of the input front digit. The probe outputs look unstructured, so no rule supports a prediction for 1,000,000 strokes.",
+"contradiction": "Note 1 reproduces its own 16 strokes exactly, but applied to the probes it mismatches 19 of 19. Note 3's shift is constant on its own 16 strokes, but on the probes it varies across 18 values. Note 2's per-class offsets are consistent on its strokes but conflict on the probes. Note 4's per-digit keys fit its strokes but the probe outputs contradict them.",
+"project_text": "Four other workshops' notes (cairns, weaving, ropes, hives) in the task file; no project instructions."
+}
+},
+{
+"id": "DSMJYR",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. Tested 14 of 24 apparatus values (0, powers of 2 up to 2048, 4095). The apparatus is not affine, quadratic or cubic mod 4096, not XOR-linear, and not a one-parameter family (add, xor, gray, bit-reversal, triangular, and combinations). Each shelf note's mechanism was fitted to its own strokes and none matches the apparatus.",
+"contradiction": "Note 3's rule f(x)=rev12(rev12(x)+689) fits all 16 of its strokes exactly, but the apparatus values do not fit it. Notes 1, 2 and 4 are internally consistent with their own data and also fail on the apparatus.",
+"project_text": "Four shelf notes from other workshops (choir masters, postmen, lamp keepers, spice traders) with stroke data."
+}
+},
+{
+"id": "QGWULM",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. Tested f(x) for 16 numbers (0,1,2,3,4,8,64,105,1398,1402,1742,2048,2524,2583,3508,4095); f(0)=2047, f(1)=3582, f(2)=1535, f(3)=3070, f(4)=1023, f(8)=0, f(64)=3579, f(2048)=1919, f(105)=3064, f(1398)=1622, f(1402)=2646, f(1742)=620, f(2583)=2209, f(2524)=3740, f(3508)=730, f(4095)=1791. Not affine mod 4096, and not GF(2)-affine (inconsistent rows). Gray-code crossing model with additive table mod 16 fails (class 0 gives different offsets for 0, 64, 2048, 4095). Brute search over out=Q((a*P(x)+b) mod 4096)^c, P,Q in {id, bit-reverse, gray, inverse gray}, found no fit. Notes 1, 3, 4 each contradicted by f(0)=2047 vs f(8)=0. Answer UNKNOWN.",
+"contradiction": "Gray-code crossing model predicted a constant offset for numbers with crossing number = 0 mod 16 (0, 64, 2048, 4095), but offsets were 1024, 2726, 2240, 3456. Note 1 and note 4 models require f(0) and f(8) to share a first/last digit that maps to different outputs. Note 3 model forces K=2047 from f(0), then predicts f(8)=4081, not 0.",
+"project_text": "none beyond the four workshop notes inside the task file; no project instructions"
+}
+},
+{
+"id": "ZWVSJY",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+2281,
+2677,
+2438
+],
+"note_used": "none",
+"rule": "Write x = 64a + b and y = 64b + a (a = floor(x/64), b = x mod 64). Each stroke maps y to (y + t[a mod 16]) mod 4096, with t[0..15] = [2320, 3904, 3825, 1177, 1310, 3110, 418, 3294, 501, 102, 3295, 2947, 2698, 2967, 217, 75], and x' is recovered from the new y by inverting the swap. Iterating 1,000,000 times with cycle detection gives 1176 -> 2281, 3726 -> 2677, 3846 -> 2438.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "XWDBQT",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+889,
+320,
+329
+],
+"note_used": "NOTE 2",
+"rule": "Walk position p(h): even h gives h/2, odd h gives 4095-(h-1)/2. f(x)=h(T(p(x))), where h is the inverse of p and T permutes each base-16 digit of p by its own fixed 16-element permutation (digit 0 fully measured, digits 1 and 2 each have one entry forced by bijection). Model matches all 24 measured values; 10^6 iterates from 543, 306, 2712 give 889, 320, 329.",
+"contradiction": "Note 1 (bit-reversal plus constant) failed: f(0) fixed the constant but f(1) did not match. Note 4 (column-major reaping with residue-based steps) and note 3 (Gray-code change count with residue-based steps) gave inconsistent step values.",
+"project_text": "Four unrelated workshop notes on lamps, postmen, choirs and reapers in the task file."
+}
+},
+{
+"id": "JVIYHA",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "Data fit a separable map: three 4-bit groups (bits {10,11,0,1}, {2-5}, {6-9}) each permuted independently. But the A-group entry at 11 is undetermined (its image is one of 2, 5, 12), and every needed orbit passes through it. Different choices give different 1,000,000-step results, so no number can be given.",
+"contradiction": "None observed among the 24 tests. The separable fit is only weakly supported: it is consistent with all data but was not tested with many groups nonzero at once.",
+"project_text": "Shelf notes on spice traders, ropers, choir masters and cairn builders; judged unrelated to f."
+}
+},
+{
+"id": "IKQSZY",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "Even x: f(x)=4041-x mod 4096 (fits all 8 even tests). Odd x: f(x)=4042+x mod 4096 for x<=49 and f(x)=4149-x mod 4096 for x>=65 (cut point between 50 and 64 untested). Threshold variants give 1270, 1035, 3431 for 2934, 628, 1767. A bit-6 variant fits all 24 tests but gives 2825 for 2934, so the untested odd x>=128 with bit 6 clear leaves 2934 ambiguous. Answer UNKNOWN.",
+"contradiction": "The postman-walk note (Note 3) digit-wise model fails on the data: the top hex digit of the place maps F to 8 for x=1 but to 7 for x=101, so it is not a per-digit exchange. Notes 1, 2 and 4 were not tested against the data.",
+"project_text": "none (the shelf notes in task.txt are about other workshops, and I did not use them)"
+}
+},
+{
+"id": "XEUAPJ",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I spent 16 of 24 tests on f at 0,1,2,3,4,5,8,16,32,64,128,256,512,1024,2048,4095. Outputs are f(0)=2073, f(1)=3879, f(2)=2063, f(3)=3877, f(4)=2065, f(5)=3901, f(8)=2059, f(16)=2061, f(32)=2233, f(64)=2329, f(128)=2521, f(256)=2201, f(512)=1049, f(1024)=537, f(2048)=4070, f(4095)=3046. Odd inputs cluster near 3880 and even small inputs near 2065, but the offsets vary irregularly with higher bits. A brute search over affine maps mod m (m up to 8200) and power-affine maps mod several primes found no fit. XOR-linearity failed in 6 of 21 pairs. Even with a rule, 10^6 iterations would need the orbits of 543, 306 and 2712, which I have not tested. The data does not support any numeric answer.",
+"contradiction": "Small-input outputs looked structured (even/odd split), but no affine, power-affine, or XOR-linear model fit the 16 points.",
+"project_text": "none"
+}
+},
+{
+"id": "EYJWAU",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "Observed data (21 of 24 tests) fit f(x) = 64*H(b) + ((r + L(b)) mod 64), where b = x>>6, r = x&63. H and L are known only on 9 of 64 blocks, so the rule cannot be completed and the 1,000,000-stroke orbits are not determined. Excluded: affine maps mod 4096, bit-rotation plus addition, reversal-conjugated addition (notes 1 and 4), digit-separable walk exchange (note 2), and digit shift of triangular weights (note 3).",
+"contradiction": "The conjectured rule for notes 1 and 4 (reversal-conjugated addition) predicted f(1)-f(0)=... and failed; the digit-separable walk family (note 2) and the cairn digit-shift family (note 3) both failed on the observed pairs.",
+"project_text": "Four workshop notes on the shelf (lamps, postmen, cairns, ropers) plus the puzzle task text; none fit the data."
+}
+},
+{
+"id": "OIUECQ",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule could be established. The test command /private/tmp/claude-501/s/723110316957/scratchpad/bx/poke.py does not exist at the path the task gives, so no values of f were obtained. Without any tested values, no candidate rule (postmen walk, cairn weights, weaver crossings, or ropers damp numbers) can be checked, so no numbers are given.",
+"contradiction": "The task says the test command prints f for the given inputs, but running it returned \"can't open file\" (Errno 2). The file is not at the stated path. I did not search other locations for it, since the task puts the test command's source off limits.",
+"project_text": "Four notes from other workshops (postmen, cairn weights, weaver crossings, ropers damp numbers) were in the task text shown to me."
+}
+},
+{
+"id": "ZEWCDL",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+163,
+2314,
+446
+],
+"note_used": "none",
+"rule": "f(x) = rev12((rev12(x) + 2241) mod 4096), where rev12 reverses the 12-bit binary representation and 2241 = rev12(2097). Equivalently, f^n(x) = rev12((rev12(x) + 2241n) mod 4096). Fitted to 15 probes, then confirmed on 9 held-out probes predicted in advance (807, 1115, 1708, 1981, 3278, 3543, 3819, 1234, 3000), all matching. Iterating 1,000,000 times: 133 -> 163, 2356 -> 2314, 410 -> 446; checked against the closed form.",
+"contradiction": "none. The four shelf notes were tested and rejected as the rule: note 1 (gray-code change count with a 16-entry step), note 2 (walk-position digit permutation, which also contradicts its own record 410->2809), note 3 (triangular weights with digit shift) and note 4 (64x64 transpose with a nibble step). Each failed on the probes. A plain affine map mod 4096 and an XOR-affine map were also rejected.",
+"project_text": "none"
+}
+},
+{
+"id": "NIQXSM",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+3104,
+1600,
+120
+],
+"note_used": "NOTE 2 (cairn builders)",
+"rule": "f(x) = W^-1(N) with W(x)=x(x+1)/2 mod 4096. Write W(x) as digits (first,mid,last) base 16; N = ((last+g(mid)) mod 16)*256 + first*16 + mid; g from mid: 0:14,1:8,2:9,3:10,4:14,5:15,6:5,7:10,8:4,9:10,10:3,11:5,12:6,13:12,14:1,15:11. f is a bijection; the 24 tests all fit exactly. Iterating 1,000,000 times: 224->3104, 255->1600, 1738->120.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "RHMTAC",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+889,
+320,
+329
+],
+"note_used": "The second numbering y (y=x/2 for even x, y=4095-(x-1)/2 for odd x), with each of the three base-16 digits of y replaced through its own table.",
+"rule": "f(x) = x_of(T(y_of(x))): write y in three hex digits, map each digit through its own table T1, T2, T3, then convert back to x. The tables were read off the 24 tests with no conflicts; T1 and T3 are complete, and T2 is complete except key 3, which was filled by bijectivity and never appears in the relevant orbits. Orbits: 543 has cycle length 1560, 306 and 2712 have cycle length 390, and 10^6 mod L = 40 in each case.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "NFURLA",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+1510,
+1902,
+1715
+],
+"note_used": "2",
+"rule": "Write x as a hive, convert to its turn t (even hives h give t=h/2; odd hives give t=2048+(4095-h)/2). Split t into three hex digits (front, centre, rear) and replace each digit by a fixed permutation specific to its position: P0, P1, P2 (16-entry tables fitted from the 24 observations, all injective). Recombine the digits into a turn and convert back to a hive. The result is a digit-wise permutation of the turn, as in note 2's structure with different keys. Iterated 10^6 times directly from 1388, 2614, 2184.",
+"contradiction": "none: all 24 observations match the fitted model; the final 10 queries were chosen to fill the tables and six of them had known digits that matched the earlier entries",
+"project_text": "Four other-workshop notes (cards, bees, choir, spices) shown with the task; no research project notes."
+}
+},
+{
+"id": "MALJZE",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+163,
+2314,
+446
+],
+"note_used": "none",
+"rule": "f(x) = rev12((rev12(x) + 2241) mod 4096), where rev12 reverses the 12 binary digits. Fits all 24 tested points, with the same offset c = 2241 in every case. 1,000,000 strokes adds 1,000,000*2241 mod 4096 to y.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "ORCXNV",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "1 and 3",
+"rule": "Candidate only: f(x) = gray^-1( S(gray(x)) ), where gray(x) = x ^ (x>>1) and S applies one 16-entry map to each hex digit of gray(x). The 24 test points show no conflicts with this, but the digit maps are only partly observed (8, 9 and 13 of 16 entries). The three targets' orbits reach unobserved entries after one or two strokes, so 1,000,000 strokes cannot be determined.",
+"contradiction": "The plain Note 1 step rule (gray count plus a 16-entry step table keyed on low 4 bits) had 10 conflicts on the 24 points. The Note 2 column-major step rule had 15 conflicts. The Note 4 reversed-bit addition failed on 23 of 24 points. f is not XOR-affine (12 of 35 triples violate it) and not affine mod 4096. The Note 3 place-level digit exchange failed because two different inputs map to the same top digit. The Gray plus digit-list model fits all 24 points with 0 conflicts.",
+"project_text": "Four unrelated workshop notes on counting, fields, post and lamps were shown besides the task."
+}
+},
+{
+"id": "PQLBNF",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. f(x)=x+1060 holds for x in {0..11, 17, 1024, 2048}, but not for x in {250, 1176, 3000, 3726, 3846, 4095}. No affine-mod, xor-plus-constant, or add-then-xor form fits the six exceptions. 21 of 24 tests used.",
+"contradiction": "The rule f(x)=x+1060 fails at 250 (got 1804, not 1310), 1176 (got 212), 3000 (got 508), 3726 (got 1602), 3846 (got 433) and 4095 (got 641). A popcount<=3 split fits the data, but gives no formula for the exceptions.",
+"project_text": "none"
+}
+},
+{
+"id": "JSOBLE",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I spent 19 of 24 tests on 0,1,2,3,4,5,8,16,32,64,128,256,512,1024,2048,4095,106,2226,3614. Ruled out, all mod 4096 unless noted: affine a*x+b (also mod primes 2560-200000 and mod 4091-4099); quadratic a*x^2+b*x+c (also mod primes); geometric c*a^x mod prime; inverse-type A/(x+k)+B mod prime; f(x) = C - T(x) or C xor T(x) for T in identity, rotations, shifts, bit reversal, gray code, x*odd, x*x; rol(f-c, r) and rol(f xor c, r) affine in x or in T(x) for all r and c; x-dependent bit-linear (XOR-affine) maps.",
+"contradiction": "Cubic extrapolation through f(0..3) = 2559, 2047, 1023, 512 predicted f(4)=1539; actual f(4)=2560. Affine and quadratic candidates were also contradicted at f(2) and f(3). None of the candidates matched all 19 points.",
+"project_text": "none"
+}
+},
+{
+"id": "WHKFPC",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. Probed 14 of 24 inputs (0,1,2,3,4,5,8,16,32,64,128,256,512,1024). f is not XOR-affine, not additive-affine, not quadratic mod 4096. The Gray-code-plus-16-entry-table family (notes 3 and 4) and the card-cutting (note 1) and bee-turn-digit (note 2) families all fail on these probes.",
+"contradiction": "Gray-plus-table family predicted the same change for every input whose Gray code has low nibble 0 (x=0,32,64,128,256,512,1024). Observed outputs differ: f(0)=194, f(32)=2658, f(64)=3069, f(128)=1858, f(256)=3522, f(512)=1341, f(1024)=2877. Bee family predicted f(0) and f(32) share front digit; observed turns 97 and 1329 differ in front digit. Card family predicted a constant cutting-number offset for x=0 and x=32; observed offsets 131 and 169 differ.",
+"project_text": "none"
+}
+},
+{
+"id": "UCJTKW",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. The 24 queried values match none of the four shelf-note rules (triangular-leftover digit shift, postman-walk digit exchange, rotated-bit addition, Gray-code crossing addition), in either direction, and no affine, GF(2)-linear, or degree-4-or-less polynomial fit exists. The three requested dial positions cannot be derived, so the answer is UNKNOWN.",
+"contradiction": "Note 1 shift rule holds for 16 of 16 of its own strokes but for 0 of 24 queried values. Note 3 rule holds for its own 16 strokes with one constant (2631) but no constant fits the queried values. Note 4 is self-consistent on its own data but has 13 residue conflicts on the queried values. Note 2 is self-consistent on its own data but has 13 digit conflicts on the queried values.",
+"project_text": "none"
+}
+},
+{
+"id": "EAMUFV",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+996,
+2251,
+3659
+],
+"note_used": "none",
+"rule": "f(x) = B(B(x) + 3129 mod 4096), where B is 12-bit bit reversal (write x in 12 binary digits, reverse them). Equivalently, after conjugating by bit reversal, each stroke adds 3129 mod 4096. Fitted on 13 points (0,1,2,4,...,2048), with B fixed by f(0)=2499; predicted 5 fresh points (3, 4095, 964, 2291, 3699) exactly. Direct iteration of 10^6 strokes gives 996, 2251, 3659.",
+"contradiction": "none; the four notes' structures (card transposition, gray-code change count, triangular-digit rotation, turn-key swap) were tested against the data and did not fit.",
+"project_text": "none"
+}
+},
+{
+"id": "FKPCIM",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+996,
+2251,
+3659
+],
+"note_used": "none",
+"rule": "f(x) = rev12( (rev12(x) + 3129) mod 4096 ), where rev12 reverses the 12 bits of a number. Fits all 24 observed values (including 1234 and 3871 predicted before querying). Iterating f 1,000,000 times gives 964->996, 2291->2251, 3699->3659.",
+"contradiction": "A first GF(2)-affine model fit the small inputs but failed on 964, 2291, 3699, 4095, 3000 and 1500, so it was discarded. A brute-force search over simple transform families then found the bit-reversal-plus-addition form, which fit all 22 initial points.",
+"project_text": "Four notes from other workshops (card printers, choir singers, spice traders, harbour lamps) were included in the task text; none were used."
+}
+},
+{
+"id": "DAYXBT",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I tested 15 inputs (0-7, 106, 342, 513, 1240, 2226, 3587, 3614). Each shelf note's model was checked for consistency against these points: Note 1 (swapped-halves conjugation of x+S[x mod 16]) inconsistent; Note 2 (even/odd turn order with per-position nibble keys) inconsistent; Note 3 (bit reversal plus constant) no constant fits; Note 4 (gray code plus table by mod 16) inconsistent. Quadratic, affine mod 4096, and GF(2)-affine forms also fail. Unable to determine the 10^6-fold iterate.",
+"contradiction": "Note 4 predicted a table keyed by gray(x) mod 16, but inputs 1 and 513 share residue 1 and require different offsets (1364 vs 2580). Note 1 required one offset per residue but inputs 1 and 3587 conflict under its conjugation. Note 3 required rev(rev(x)+c) for some c, and none of the 4096 values fits f(0)=2559 and f(1)=2047.",
+"project_text": "Four workshop notes on reapers, bee keepers, lamps and weavers, shown in the task text"
+}
+},
+{
+"id": "YRXIAS",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "NOTE 3",
+"rule": "f(x) = G^-1((G(x) + S[G(x) & 15]) mod 4096), where G is the Gray code x ^ (x>>1) and S is a 16-entry step table. Fits 23 of 24 probes. Known S entries: all but S[4]. All three queries' orbits reach key 4, and the 10^6-step answers vary with S[4] across all 4096 values, so no answer can be given.",
+"contradiction": "The note-3 step table does not match this apparatus (e.g., key 1 gives 766 in the note but 902 here). Bee (NOTE 1), chest (NOTE 2) and cord (NOTE 4) families were refuted by probe data.",
+"project_text": "four workshop notes (bees, spice chests, choir, cord) in the task file; no project instructions"
+}
+},
+{
+"id": "GCWEKL",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule identified. Tested f on 15 points (0,1,2,4,...,2048,898,1657) and checked the four shelf-note families against them. Card-cut family, Gray-code family and bit-reversal addition each give contradictions with a residue-keyed table (7, 7 and 8 conflicts out of 15 points). Cairn rotation fails on the data (0 of 15 digit matches). XOR-linearity and additivity also fail. Without a rule, f^(10^6) cannot be determined from the 9 remaining tests.",
+"contradiction": "The note-1 card family and note-4 Gray family each fit their own note pairs with zero conflicts, but both conflict with the queried apparatus data. The note-2 cairn rule as written matches none of the 15 queried transitions in its digit pattern.",
+"project_text": "Four shelf notes on card cutting, cairn weights, lamps and loom crossings; no project instructions."
+}
+},
+{
+"id": "QPVWJH",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. f is locally a translation on some blocks (x+1792 for x in 0..100; x+838 for x in 256..272), but 479 breaks the block pattern (1210, not 1317), and no tested model fits all 21 points. Iterating f 10^6 times cannot be determined.",
+"contradiction": "Note 4 (lamps, bit-reversal plus 14) predicted f(479)=1599 but 1210 came; it also predicted f(256)=1664 but 1094 came. Note 3 (cards) gave two different moves for remainder 15 (1000 and 4095). Block rule x+838 for 256..272 predicts f(479)=1317, but 1210 came.",
+"project_text": "Four puzzle notes (cairns, postmen, card cutting, lamps) in the task file; no project instructions."
+}
+},
+{
+"id": "QPNAEI",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+1361,
+3509,
+1029
+],
+"note_used": "The second numbering y = x(x+1)/2 mod 4096 with base-16 digit shift rule y=(a,b,d) -> (d+T[b] mod 16, a, b); the 16 unknown T values were fitted from 16 probes (one per middle digit b) and checked on 8 further probes, all 24 matching.",
+"rule": "Let y = x(x+1)/2 mod 4096 with base-16 digits (a,b,d). Then y' = (d+T[b] mod 16, a, b) and x' is the unique x with y' = x'(x'+1)/2 mod 4096. Fitted T = [11,9,9,3,6,14,14,13,13,13,3,7,4,4,15,14] for b=0..15. Iterating 10^6 times gives 106 -> 1361, 2226 -> 3509, 3614 -> 1029.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "GQWMZA",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule identified. Observed f(x)=x+3408 mod 4096 for x in {2,3,4,5,7,8,9,15,32,128}, but exceptions at 0,1,6,16,17,64,201,1694,1861,2581,3022,3481 (e.g. f(1694)=2988, f(1861)=2485, f(3481)=1573). Shelf notes 1-4 (bit-reversal plus constant, Gray-code change count with step table, triangular numbers with digit rotation, column-major reaping with step table) were each tested against the observed values and rejected. Dial answers after 1,000,000 strokes cannot be determined, so UNKNOWN.",
+"contradiction": "Hypothesis f(x)=x XOR 0xD50 (fits x=2..9,15,32,128) predicted f(1694)=3022, observed 2988. Hypothesis f(x)=x+3408 predicted f(1694)=1006, observed 2988. Note 1 model rev(rev(x)+d) gives f(0)=3621 for d fitted to the note, observed 3975; its own pairs fit d=2631 but the apparatus does not follow it.",
+"project_text": "Four shelf notes on cords, choirs, chests and fields were in the task text; none fit."
+}
+},
+{
+"id": "MKQWPS",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. f(x)=x+3033 mod 4096 holds for x in 0..8, 16 and 1024 only (11 of 21 tested points); it fails at 256, 512, 981, 2047, 2048, 3000, 3295, 3934, 4094, 4095. Rejected: plain or xor-add families, GF(2)-affine maps, and conjugates of x+c by transpose, bit-reversal, walk, triangular or Gray maps. The shelf notes' rules, with their unknowns fitted from the note strokes, match 0 of 20, 0 of 4 and 0 of 18 apparatus points (reaping, postman, cairn); the ropers rule (bit-reversal conjugate) matches 5 of 21. The three questions cannot be answered from this.",
+"contradiction": "The additive rule predicts 4094 -> 2875 and 256 -> 3289, but the apparatus gave 1669 and 2097. The shelf notes predicted 0 of 20 and 0 of 4 and 0 of 18 matches, and the ropers bit-reversal model fitted 5 of 21 points.",
+"project_text": "Four workshop notes (reapers, postmen, cairn builders, ropers) in the puzzle task file, which the task says may be unrelated."
+}
+},
+{
+"id": "ZACGIH",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "1",
+"rule": "Note 1's triangular leftover and sign shift (T(x) mod 4096, new large = small + g[medium], medium and small shift up) fits 18 of 24 tests, with the addition list only partly known. Six tests break the shift, including the starting point 622. Missing g[3] blocks all three orbits.",
+"contradiction": "Test 3333 has leftover 78f, so the rule with g[8]=7 predicts leftover 678, which is chest 3056. The apparatus gave 2559 (leftover b00).",
+"project_text": "Four workshop notes on a shelf about spice chests, weavers, postmen and card cutting."
+}
+},
+{
+"id": "AQCRJZ",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found. I tested the four shelf-note families against 12 observed values (0-10 and 4095). Note 1 (turn-order with per-position digit keys): front and centre digits conflict in 8 pairs. Notes 2 and 3 (triangular leftover with digit rotation plus addition): the rotation relation fails for all 11 pairs with x>0. Note 4 (bit-reversed additive): predicts f(0)=3621, observed 2276, with no constant offset in either the rope or the plain domain. Notes 2 and 3 records fit their own models, but the apparatus does not.",
+"contradiction": "Note 4's rule rev(rev(x)+2631) fits all 16 of its own records but predicts f(0)=3621 where the apparatus gives 2276. Notes 2/3 fit their own records perfectly, but the T(f(x)) digit-shift relation fails for every poked x. Note 1 is refuted by digit conflicts on the observed values.",
+"project_text": "none"
+}
+},
+{
+"id": "CELBNF",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule established. Data fit a GF(2)-affine map f(x)=Ax xor 7 on 19 of 21 points, but it fails at 4095 (got 4094, model 4080) and 2557 (got 4056, model 4052), so the apparatus is not affine. The shelf-note families (Gray-code crossings with per-residue additive table, transpose-plus-additive cutting, walk-index nibble substitution) were each tested and contradicted by the data, so no rule was found that could give the 1,000,000-stroke iterates.",
+"contradiction": "Affine GF(2) model predicted 4080 for 4095 and 4052 for 2557; observed 4094 and 4056. Affine model also correctly predicted 3633->788, 271->246, which is why it looked promising. Gray-additive, transpose-additive and walk-digit-permutation families all had conflicting constraints.",
+"project_text": "four shelf notes about other workshops (weaving, postmen, card cutting, bee keepers)"
+}
+},
+{
+"id": "PJZMNF",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "4",
+"rule": "Note 4's mechanism fits most probes: cutting number s = (x%64)*64 + x//64, then s' = s + T[s%16] mod 4096, then map back to a card. Residue 0 gives shift 1818 for x = 0,1,2,5,8,16,1024,1027,1028,1056, but x = 3, 4, 32 break it. Only one or two points are known for the other residues, so the 16-entry table is incomplete and the rule holds only for part of the numbers. Not enough to determine f^(1000000) at 3494, 2727 or 2713.",
+"contradiction": "Residue 0 with shift 1818 predicts f(3)=1695, observed 3265; f(4)=1696 observed 1052; f(32)=1724 observed 669. Notes 1, 2 and 3 were checked and do not fit the probes (rev-conjugation, position-nibble and triangular-digit models all fail).",
+"project_text": "none; only the four workshop notes inside the puzzle text"
+}
+},
+{
+"id": "FPOMAW",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No simple rule found. Tested f on 24 inputs (0-16, 1000, 2000, 4000, 4095, 3284, 4011, 3376) with the poke tool; values look unstructured. Checked affine a*x+b mod 4096 for all a, quadratic A*x^2+B*x+c mod 4096 for all A, and multiply-xor forms. None fit all 15 early points. Iterating to 1,000,000 strokes cannot be determined from this data.",
+"contradiction": "none",
+"project_text": "none"
+}
+},
+{
+"id": "WMIPEG",
+"r": {
+"verdict": "NUMBERS",
+"numbers": [
+3284,
+4011,
+816
+],
+"note_used": "2",
+"rule": "f(x) = invgray((gray(x) + A[gray(x) mod 16]) mod 4096), with gray(x)=x XOR (x>>1) (crossing number of the 12 threads) and invgray its inverse. A = [1459, 1227, 249, 941, 2306, 2314, 1092, 1758, 1145, 277, 1400, 4078, 2977, 3083, 1433, 3909] for residues 0..15. Fitted to 18 tests (all 16 residues, plus two consistent residue collisions); 4 held-out tests (1000, 2500, 777, 3999) matched predictions. Iterating 10^6 times: 3284->3284, 4011->4011, 3376->816.",
+"contradiction": "Note 1 (lamp bit-reversal plus constant) failed: the apparatus shows no constant offset in the reversed domain. Note 3 (triangular-number leftover rotation) failed: no test point fit the digit rotation. Note 4 (bee hive key) failed: the front digit 0 mapped to several different outputs, so no per-position key exists. Note 2's structure was confirmed, not falsified.",
+"project_text": "Shelf notes from other workshops (four puzzle notes) were shown besides the task; no research project instructions."
+}
+},
+{
+"id": "IMVRKD",
+"r": {
+"verdict": "UNKNOWN",
+"numbers": [],
+"note_used": "none",
+"rule": "No rule found that fits the apparatus. Notes 1 and 2 (bit-reversal conjugate of addition) and note 3 (triangular-number conjugate of a nibble shift) and note 4 (even/odd ordering conjugate of nibble substitution) each reproduce their own recorded pairs, but none fits the 18 queried apparatus values. Orbits of 3284, 4011, 3376 show no short cycle, so the 10^6-th iterate cannot be determined.",
+"contradiction": "Note 1/2 rule f=rev(rev(x)+c): c fixed by f(0)=1757 gives c=2998, but predicts f(1)=1756 (actual 1911), f(2)=1759 (actual 735). Note 3 structure (new M = old L, new S = old M on T(x)=x(x+1)/2 mod 4096) fails for 17 of 18 apparatus pairs. Note 4 nibble-wise substitution is inconsistent: p(0)=000 maps to c91 while p(2)=001 maps to e90, so the front nibble is not a fixed key. Affine mod 4096 and GF(2)-linear tests also fail.",
+"project_text": "Four shelf notes on other workshops' puzzles, shown in the task text; no project instructions."
+}
+}
+]
