@@ -1,0 +1,137 @@
+[
+ {
+  "id": "NELRU",
+  "k": 1,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke is a permutation with cycle type 640^4 768^2. This rules out any simple rule that is affine over Z/4096, affine over GF(2) or GF(2^k), or a conjugate of those, because their fixed-point counts would be powers of 2 and the 640 cycles are not. The raw coordinates are not XOR-affine after an affine map, and there are no block-preserving bit structures. No second numbering passing the full test was identified."
+  }
+ },
+ {
+  "id": "WSZEF",
+  "k": 1,
+  "r": {
+   "found": true,
+   "code": "J = [0, 2, 13, 6, 8, 7, 15, 1, 10, 9, 11, 3, 4, 12, 5]\n\ndef look(x):\n    j = (x >> 6) & 15\n    q = (x >> 10) & 3\n    o = x & 63\n    k = 15 if j == 14 else J.index(j)\n    return 256 * k + 4 * o + q\n\ndef slots(y):\n    return [\"t%d\" % (y // 256)]\n\ndef learn(y, y2):\n    return {slots(y)[0]: (y2 % 256 - y % 256) % 256}\n\ndef move(y, mem):\n    k = y // 256\n    k2 = (k + 1) % 15 if k < 15 else 15\n    return 256 * k2 + (y % 256 + mem[slots(y)[0]]) % 256\n",
+   "rule": "Write x as block B = x>>6 (offset o = x&63, q = (x>>10)&3, j = (x>>6)&15). On the 16 residues j the stroke acts as a 15-cycle plus a fixed point j=14, so number the 15 cycle residues in cycle order (table J) as k=0..14 and j=14 as k=15. The second numbering is y = 256k + (4o+q). In it the stroke moves block k to k+1 (mod 15; block 15 stays) and shifts the low 8 bits by an amount depending only on the block k. Slot t_k holds that shift, learned as the low-8-bit difference of one stroke."
+  }
+ },
+ {
+  "id": "SUOIM",
+  "k": 1,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "No simple second numbering was found. The stroke map is a single permutation with cycle lengths 3501, 587, 3, 3, 1, 1, so it is not affine or a plain translation in any linear numbering. Tests with affine offsets, XOR-affine maps, bit influence, residue consistency, arithmetic-progression affinity and xorshift-multiply numberings all failed."
+  }
+ },
+ {
+  "id": "NELRU",
+  "k": 2,
+  "r": {
+   "found": true,
+   "code": "def look(x):\n    # Gray-code numbering: y = x XOR (x >> 1). One-to-one on 0..4095.\n    return (x ^ (x >> 1)) % 4096\n\ndef slots(y):\n    # The stroke from y adds one amount, selected by y mod 16.\n    return [\"d%d\" % (y % 16)]\n\ndef learn(y, y2):\n    # Learn the single amount used from this y: the difference mod 4096.\n    return {\"d%d\" % (y % 16): (y2 - y) % 4096}\n\ndef move(y, mem):\n    # Add the amount for y mod 16, modulo 4096.\n    return (y + mem[\"d%d\" % (y % 16)]) % 4096\n",
+   "rule": "Number the dial by Gray code, y = x XOR (x >> 1). In that numbering every stroke adds a fixed amount mod 4096, and the amount depends only on y mod 16: y goes to y + d[y mod 16] (mod 4096). There are 16 slots, one per residue class, each learned as (y2 - y) mod 4096 from a single stroke. Test passed on all 4096 strokes."
+  }
+ },
+ {
+  "id": "WSZEF",
+  "k": 2,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke is a permutation with cycles of lengths 1920, 1920, 256. It splits x = 64b + o into 64 aligned blocks, each mapped to one block with an in-block rotation by a block-dependent shift. Block index b = 16q + r has q shifted by a function of r, and r is permuted by a 15-cycle fixing r=14. No canonical look or 64-slot rule that passes the full test was established within the budget."
+  }
+ },
+ {
+  "id": "SUOIM",
+  "k": 2,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke f is a permutation of 0..4095 with cycle type 3501, 587, 3, 3, 1, 1 (two fixed points). Any simple form must share this cycle type, which rules out affine maps mod 4096 (their cycles are powers of 2), GF(2)-affine maps, and residue-class translations. Tested numberings that failed to make f simple: affine x->a*x+b, Gray code, bit reversal, modular powers mod primes near 4096, and XOR/add composites as the stroke form. The big cycles are not intervals in any affine numbering tested. No passing program was produced."
+  }
+ },
+ {
+  "id": "TLXKB",
+  "k": 3,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke map is a single permutation of 0..4095 with cycle type 240 (x16), 16 (x8), 48, 80, and no fixed points. Tested and rejected as the second numbering: affine maps mod 4096, 4095, 4097 and nearby moduli; GF(2)-affine and xor-affine forms; affine-then-xor and xor-then-affine; multiplicative relabelings y = k*x mod 4096; and bit-mixing relabelings (xorshift, Gray code, bit reversal, multiply-then-shift). No congruence block system and no piecewise-affine structure by residue class or interval was found. Partial structure observed: f^15 has 256 orbits of size 16, and the induced block permutation has cycle type 15^16, 1^8, 3, 5. The second numbering was not identified, so no look, slots, learn or move was written."
+  }
+ },
+ {
+  "id": "SUOIM",
+  "k": 3,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The strokes map is a permutation of 0..4095 with cycle lengths 3501, 587, 3, 3, 1, 1 (fixed points 1762 and 3395). It is not affine mod 4096 and not GF(2)-affine, and it commutes only with the identity among affine and XOR symmetries. No multiplicative (x*a mod 4096), bit-reversal or Gray-code numbering made it a piecewise translation with few pieces, and no small modulus class gave a class-wise translation. The only conjugacy I could verify is the cycle numbering (blocks of consecutive numbers rotated within each cycle), which needs a 4096-entry table, so it does not give a compact rule with learnable amounts. The test is therefore not passed."
+  }
+ },
+ {
+  "id": "PGEZO",
+  "k": 1,
+  "r": {
+   "found": true,
+   "code": "def look(x):\n    # second numbering: 12-bit bit reversal of x (one-to-one on 0..4095)\n    y = 0\n    for i in range(12):\n        y = (y << 1) | ((x >> i) & 1)\n    return y\n\ndef slots(y):\n    # the single fixed amount the stroke adds, in the bit-reversed numbering\n    return [\"step\"]\n\ndef learn(y, y2):\n    # amount that carries y to y2 mod 4096\n    return {\"step\": (y2 - y) % 4096}\n\ndef move(y, mem):\n    # stroke: add the learned step mod 4096\n    return (y + mem[\"step\"]) % 4096\n",
+   "rule": "Number the dial by the 12-bit bit-reversal of x (look). In that numbering every stroke is a plain shift: y goes to (y + c) mod 4096, with one fixed amount c (learned as one slot \"step\" from any stroke). Verified on all 4096 strokes: look is one-to-one, the step value is the same for every stroke (3001 on this apparatus), and move with the learned value reproduces every f(x)."
+  }
+ },
+ {
+  "id": "TLXKB",
+  "k": 1,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "No simple second numbering was found within the command budget, so no program is given. The stroke map is a permutation of 0..4095 with cycle type 16 cycles of length 240, 8 of length 16, and one each of length 48 and 80. That cycle type rules out any map that is affine over Z/4096 or a translation, since those have 2-power cycle lengths. It also rules out the stroke being affine over GF(2) under any numbering of the form x -> a*x+b mod 4096 (all 2048*4096 pairs tested, including xor-translated versions). The stroke is also not GF(2)-affine in the given numbering, and no simple modular class of x determines its displacement. The 15, 3 and 5 factors suggest a GF(16)/nibble-based simple stroke with a nonlinear second numbering, which was not found."
+  }
+ },
+ {
+  "id": "PGEZO",
+  "k": 2,
+  "r": {
+   "found": true,
+   "code": "def look(x):\n    return int(format(x, '012b')[::-1], 2)\n\ndef slots(y):\n    return [\"step\"]\n\ndef learn(y, y2):\n    return {\"step\": (y2 - y) % 4096}\n\ndef move(y, mem):\n    return (y + mem[\"step\"]) % 4096\n",
+   "rule": "Renumber the dial by reversing the 12 binary digits of x (look). In that numbering every stroke adds the same constant mod 4096 (3001 for this apparatus), so the single slot \"step\" holds that amount, learned as (y2 - y) mod 4096 from any stroke, and move adds it back mod 4096. The test passed: look is a bijection, the learned step is identical for all 4096 strokes, and move reproduces all 4096."
+  }
+ },
+ {
+  "id": "TLXKB",
+  "k": 2,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke is a permutation with 26 cycles: 16 of length 240, 8 of length 16, one of 48 and one of 80. Consistent with a state (level t mod 16, wire, phase mod m) advancing by 1 per stroke, with m=15 for 16 wires and m=1,3,5 for the rest. No affine, GF(2)-linear, xorshift, or Z/4097 relabeling reproduces the numbering, so look() is not a closed-form rule."
+  }
+ },
+ {
+  "id": "NELRU",
+  "k": 3,
+  "r": {
+   "found": true,
+   "code": "def look(x):\n    return (x ^ (x >> 1)) & 4095\n\ndef slots(y):\n    return [\"amt%d\" % (y & 15)]\n\ndef learn(y, y2):\n    return {\"amt%d\" % (y & 15): (y2 - y) % 4096}\n\ndef move(y, mem):\n    return (y + mem[\"amt%d\" % (y & 15)]) % 4096\n",
+   "rule": "Second numbering is the Gray code y = x XOR (x>>1), which is one-to-one on 0..4095. In that numbering the stroke is an addition mod 4096: y2 = y + a[y mod 16] mod 4096, where the amount depends only on the low four bits of y. So there are 16 slots, one per low-nibble class, each learned as (y2 - y) mod 4096 from any stroke starting in that class. The full test passed: look is one-to-one, every slot has one consistent value over all 4096 strokes, and move with the learned values reproduces every stroke. I did not use advisor or any other agent."
+  }
+ },
+ {
+  "id": "PGEZO",
+  "k": 3,
+  "r": {
+   "found": true,
+   "code": "def look(x):\n    r = 0\n    for i in range(12):\n        r = (r << 1) | ((x >> i) & 1)\n    return r\n\ndef slots(y):\n    return [\"shift\"]\n\ndef learn(y, y2):\n    return {\"shift\": (y2 - y) % 4096}\n\ndef move(y, mem):\n    return (y + mem[\"shift\"]) % 4096\n",
+   "rule": "Number each dial value by its 12-bit reversal, look(x)=bitreverse(x). In that numbering every stroke is a plain addition mod 4096 by one constant shift (3001 for this apparatus). learn takes the shift as (y2-y) mod 4096 from any one stroke; move adds it."
+  }
+ },
+ {
+  "id": "WSZEF",
+  "k": 3,
+  "r": {
+   "found": false,
+   "code": "",
+   "rule": "Not found. The stroke is a permutation with cycles of length 1920, 1920 and 256. Labelling each cycle consecutively would make it +1 mod 1920 on two pieces and +1 mod 256 on one, but I found no closed-form look giving that labelling. Affine, multiplicative, quadratic, transposed, Gray and bit-reversal numberings all failed, so no program was written."
+  }
+ }
+]

@@ -20,3 +20,18 @@
 
 ## A fairer rival (26 December 2026, added after the hint control of BOXES, before any clean study try was read)
 In BOXES the plain model opened 0 of 8 two-note machines without and **7 of 8 with one sentence saying that machines mix two trades**. The layer has that form built in. The text rival of point 4 as first planned would therefore lose for lack of one sentence, and the layer would look better than it is. **It now runs in two arms on the same 8 machines:** (i) its own finds as text, as planned; (ii) the same and the sentence. *The layer counts as adding an ability only if it beats arm (ii) by at least 3 of 8;* otherwise what it adds is the form, a lower price and refusal, and that is what will be said. The rule for "first complete loop" is unchanged. Even if it is met, the form itself was supplied by us, so the open question moves one step up: **can a system find the form itself, "these worlds are put together from pieces that can be exchanged", from several opened machines?**
+
+## Result (26 December 2026, 23:30; not reviewed)
+15 clean tries, no call for help, no look at the key or the sources ([finds](../../results/STUDY1/finds.json), [read](../../results/STUDY1/read.txt)). The program accepted 6 of 15 finds: mirror+steady three times, crossings+jump twice, grid+jump once. Heap+belt and street+digits: nothing in three tries each.
+
+|fresh machines, 24 tests|right|UNKNOWN|wrong|limit|
+|---|---|---|---|---|
+|a same build, fresh constants|80 of 120 (**66.7%**)|40|0|80%: **missed**|
+|b new pair (mirror + jump)|40 of 40|0|0|80%: met|
+|the same, layer may not combine|0 of 40|40|0||
+|c a piece is lacking|-|519 of 520|1|90%: met|
+|d twins, e lawless|-|280 of 280|0|90%: met|
+
+**By the rule: "first complete loop" is not met, because of a. It stays not met.** None of the other two named readings fits either (I had not foreseen this case). Looked up afterwards, find by find on 100 fresh machines of the same build: five finds foretell 100 of 100, **the sixth (grid+jump) 0 of 100**. It is not a structure but a memory: its "way of looking" contains a list of 15 numbers read off that one machine (`J = [0, 2, 13, ...]`), so it is right on all 4,096 strokes of the machine it came from and on no sister. My acceptance test let it through: it asked only for few *learned* entries and did not count what was written into the program. The layer did no harm with it (UNKNOWN 40 of 40).
+**What may be said:** on two of five builds the model found the true structure itself, and with these two finds alone the layer opened all 80 sister machines and all 40 machines of a combination nobody had shown. That is one new pair in a world whose form we supplied; both true finds (reversing binary digits, Gray code) are textbook tricks that the model knows from its training, so "found" means *recognised unasked*, not invented; the two less usual ones (triangular numbers, up one side and down the other) were not found.
+**What it teaches:** fitting one case completely, even all 4,096 points of it, does not tell a structure from a memory; a second case with other constants does. The test for the next version is therefore: *accepted only if it also foretells a sister machine it was not made from.* This changes nothing about the result above.

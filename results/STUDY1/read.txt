@@ -1,0 +1,25 @@
+try 1 crossings+jump: said found=False -> nothing handed in | Not found. The stroke is a permutation with cycle type 640^4 768^2. This rules out any simple rule that is affine over Z/4096, affine over GF(2) or GF(2^k), or a conjugat
+try 1 grid+jump: said found=True -> accepted, 16 entries | Write x as block B = x>>6 (offset o = x&63, q = (x>>10)&3, j = (x>>6)&15). On the 16 residues j the stroke acts as a 15-cycle plus a fixed point j=14, so number the 15 cy
+try 1 heap+belt: said found=False -> nothing handed in | No simple second numbering was found. The stroke map is a single permutation with cycle lengths 3501, 587, 3, 3, 1, 1, so it is not affine or a plain translation in any l
+try 1 mirror+steady: said found=True -> accepted, 1 entries | Number the dial by the 12-bit bit-reversal of x (look). In that numbering every stroke is a plain shift: y goes to (y + c) mod 4096, with one fixed amount c (learned as o
+try 1 street+digits: said found=False -> nothing handed in | No simple second numbering was found within the command budget, so no program is given. The stroke map is a permutation of 0..4095 with cycle type 16 cycles of length 240
+try 2 crossings+jump: said found=True -> accepted, 16 entries | Number the dial by Gray code, y = x XOR (x >> 1). In that numbering every stroke adds a fixed amount mod 4096, and the amount depends only on y mod 16: y goes to y + d[y 
+try 2 grid+jump: said found=False -> nothing handed in | Not found. The stroke is a permutation with cycles of lengths 1920, 1920, 256. It splits x = 64b + o into 64 aligned blocks, each mapped to one block with an in-block rot
+try 2 heap+belt: said found=False -> nothing handed in | Not found. The stroke f is a permutation of 0..4095 with cycle type 3501, 587, 3, 3, 1, 1 (two fixed points). Any simple form must share this cycle type, which rules out 
+try 2 mirror+steady: said found=True -> accepted, 1 entries | Renumber the dial by reversing the 12 binary digits of x (look). In that numbering every stroke adds the same constant mod 4096 (3001 for this apparatus), so the single s
+try 2 street+digits: said found=False -> nothing handed in | Not found. The stroke is a permutation with 26 cycles: 16 of length 240, 8 of length 16, one of 48 and one of 80. Consistent with a state (level t mod 16, wire, phase mod
+try 3 street+digits: said found=False -> nothing handed in | Not found. The stroke map is a single permutation of 0..4095 with cycle type 240 (x16), 16 (x8), 48, 80, and no fixed points. Tested and rejected as the second numbering:
+try 3 heap+belt: said found=False -> nothing handed in | Not found. The strokes map is a permutation of 0..4095 with cycle lengths 3501, 587, 3, 3, 1, 1 (fixed points 1762 and 3395). It is not affine mod 4096 and not GF(2)-affi
+try 3 crossings+jump: said found=True -> accepted, 16 entries | Second numbering is the Gray code y = x XOR (x>>1), which is one-to-one on 0..4095. In that numbering the stroke is an addition mod 4096: y2 = y + a[y mod 16] mod 4096, w
+try 3 mirror+steady: said found=True -> accepted, 1 entries | Number each dial value by its 12-bit reversal, look(x)=bitreverse(x). In that numbering every stroke is a plain addition mod 4096 by one constant shift (3001 for this app
+try 3 grid+jump: said found=False -> nothing handed in | Not found. The stroke is a permutation with cycles of length 1920, 1920 and 256. Labelling each cycle consecutively would make it +1 mod 1920 on two pieces and +1 mod 256
+
+found and accepted: {'A': ('mirror', 'steady'), 'B': ('crossings', 'jump'), 'E': ('grid', 'jump')}
+a  same build, fresh constants                             {'UNKNOWN': '40 (33.3%)', 'right': '80 (66.7%)'}
+b  pairs never seen together                               {'right': '40 (100.0%)'}
+      {'mirror+jump': 40} of 40
+   the same, layer may not combine                         {'UNKNOWN': '40 (100.0%)'}
+c  a piece is lacking                                      {'UNKNOWN': '519 (99.8%)', 'WRONG': '1 (0.2%)'}
+d  broken twins of a                                       {'UNKNOWN': '120 (100.0%)'}
+d  broken twins of b                                       {'UNKNOWN': '40 (100.0%)'}
+e  lawless                                                 {'UNKNOWN': '120 (100.0%)'}
