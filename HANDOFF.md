@@ -37,7 +37,7 @@
 |work|state|next step|
 |---|---|---|
 |**ROOM1** ([result](research/preregistrations/ROOM1.md))|**too hard**: 1 of 24 usable; small model dropped as solver in this form|24 owed tries on problem 11 running (`results/ROOM1/after.jsonl`, `room_after.py read`), then review with WHY1|
-|**WHY1** ([rule](research/preregistrations/WHY1.md))|two sorters at work on `results/WHY1/room1/`|save as `sorted_1.json`, `sorted_2.json`, check ids, `why.py score`; 4 or more: register a calculator run|
+|**WHY1** ([result](research/preregistrations/WHY1.md))|read: the rule helps the method, method still fails most; by the rule a calculator run is due|write, register, check and make it (CALC1), after SLIP1|
 |**INNER4** ([plan](research/preregistrations/INNER4.md))|registered; new laws being collected|plant 5, merge (`merge.js`), describe, states, score with `RUN=INNER4 ONLYNEW=1`; review together with INNER3|
 |**SLIP1** ([plan](research/preregistrations/SLIP1.md), Ding)|pilot running|write 1,200 chains (about 100 min), states, read|
 |**BOXES, STUDY1, FORM1, CHAIN1** ([list](research/EXPERIMENTS.jsonl))|done, reviewed ([1](research/reviews/REVIEW_BOXES.md), [2](research/reviews/REVIEW_NIGHT1.md)), corrected|-|

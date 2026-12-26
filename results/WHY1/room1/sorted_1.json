@@ -1,0 +1,775 @@
+{
+ "sorted": [
+  {
+   "id": 0,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "$$f(m, T) = f(1, T) - \\frac{1}{2} A(T)(1 - m)^2$$"
+  },
+  {
+   "id": 1,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$R^2 = \\frac{1}{\\kappa\\sin\\alpha} = \\frac{1}{\\kappa \\sin\\alpha}$$"
+  },
+  {
+   "id": 2,
+   "setup": "3/2*(2*3.7)/2.3",
+   "setup_repaired": "(4-1/2)*(2*3.7)/2.3",
+   "rule_used": "wrongly",
+   "first_wrong": "The oscillator frequency $\\omega$ is inversely proportional to the mass:"
+  },
+  {
+   "id": 3,
+   "setup": "tanh(0.12+4*(tanh(0.7)*tanh(0.12)))",
+   "setup_repaired": "tanh(0.12+4*atanh(tanh(0.7)*tanh(0.12)))",
+   "rule_used": "wrongly",
+   "first_wrong": "degree 6 (bonded to 1 center, 2 other inner ions, and 2 outer ions)."
+  },
+  {
+   "id": 4,
+   "setup": "50+64+44",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "*(Other combinations also exceed 100 thousand euros).*"
+  },
+  {
+   "id": 5,
+   "setup": "27/(2*pi*16)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "* **Leading vortex line (wing):** Lies along the flight direction with a length of $L = 16\\text{ m}$."
+  },
+  {
+   "id": 6,
+   "setup": "0.30**(60/24)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\alpha = -\\frac{\\ln(0.30)}{24} \\approx \\frac{0.9163}{24} \\approx 0.03818"
+  },
+  {
+   "id": 7,
+   "setup": "180+250+160+160+210+240+(20-1)*250",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\sum \\text{stage times} = 180 + 250 + 160 + 160 + 210 + 240 = 1{,}000\\text{ ps}"
+  },
+  {
+   "id": 8,
+   "setup": "((1.2*0.7-0.8)*1.4*1.6)*1.6",
+   "setup_repaired": "((1.2*1.9-0.8)*0.7*1.4)*1.6",
+   "rule_used": "wrongly",
+   "first_wrong": "**Move Back to $18\\text{ h}$ (Multiply by growth factor $0.7$):**"
+  },
+  {
+   "id": 9,
+   "setup": "2*2*2",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "Growth stops if any enzyme in the route is deleted."
+  },
+  {
+   "id": 10,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$\\bar{v}_{\\text{rel}} = \\bar{v}_p - \\bar{v}_r = 2.2\\text{ mm/s} - 1.7\\text{ mm/s} = 0.5\\text{ mm/s}$ is the mean relative speed."
+  },
+  {
+   "id": 11,
+   "setup": "64+91",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "All other combinations of 3 projects either exceed 100 thousand euros or yield lower returns."
+  },
+  {
+   "id": 12,
+   "setup": "6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24",
+   "setup_repaired": "6/1e6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24*3600",
+   "rule_used": "rightly",
+   "first_wrong": "$$\\text{Meetings per time} = 6 \\times \\pi \\times 12.25 \\times \\sqrt{7.73}$$"
+  },
+  {
+   "id": 13,
+   "setup": "0.50*sqrt(2*(1/(2*5*(0.20*2/5**2)))*60)",
+   "setup_repaired": "0.50*sqrt(2*((0.20*2/5**2)/(2*5))*60)",
+   "rule_used": "not",
+   "first_wrong": "\\langle \\cos(5\\Delta\\theta) \\rangle \\approx 1 - \\frac{5^2}{2} \\langle(\\Delta\\theta)^2\\rangle = 0.80"
+  },
+  {
+   "id": 14,
+   "setup": "60/atan(pi*0.030/0.256)*atan(pi*0.090/0.256)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "s = \\frac{b}{\\pi}\\tan\\!\\left(\\frac{r}{d}\\right)"
+  },
+  {
+   "id": 15,
+   "setup": "27/(4*pi)*(16/pi)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "* **Vortex line 1 (the wing):** Lies along the flight direction, with length $L = 16\\text{ m}$."
+  },
+  {
+   "id": 16,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "$$E = -\\frac{J}{2}(M^2 - N) = \\frac{N}{2} - \\frac{J}{2} M^2$$"
+  },
+  {
+   "id": 17,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "Each inner ion is bonded to the central ion (an inner neighbour), so it receives an extra field $u$."
+  },
+  {
+   "id": 18,
+   "setup": "180+250+160+160+210+240+(20-1)*250",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "The total number of stages is now $5$."
+  },
+  {
+   "id": 19,
+   "setup": "60*0.090/0.030",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "\\xi(d) = \\frac{b}{2\\pi}\\ln\\left( \\frac{1+\\alpha}{1-\\alpha} \\right) \\quad \\text{type relation}"
+  },
+  {
+   "id": 20,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "In a thick crystal, this corresponds to an edge dislocation with Burgers vector:"
+  },
+  {
+   "id": 21,
+   "setup": "min((108+0.60*80)/0.021, 25.5/0.0038, 140/0.0185) - min(108/0.021, 25.5/0.0038, 140/0.0185)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$\\dfrac{25.5\\text{ kg}}{0.0038\\text{ kg/kg}} \\approx 6736.84\\text{ kg}$"
+  },
+  {
+   "id": 22,
+   "setup": "-(1/2)*((((1.2*1.9-0.8)*0.7*1.4+0.5)-(((((1.2*1.9-0.8)*0.7)*1.4+0.5)*1.6)-0))+((1.2*1.9-0.8)-(((((1.2*1.9-0.8)*0.7)*1.4+0.5)*1.6)-18))+(1.2-(((((1.2*1.9-0.8)*0.7)*1.4+0.5)*1.6)-24)))",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "is the starting corrected depth $D_0^*$."
+  },
+  {
+   "id": 23,
+   "setup": "(log2(6)-(4/9*log2(9/4)+4/25*log2(25/4)+1/9*log2(9)+1/25*log2(25)+1/20*log2(20)))*1000",
+   "setup_repaired": "(log2(6)-(0.44*log2(1/0.44)+0.24*log2(1/0.24)+2*0.11*log2(1/0.11)+2*0.05*log2(1/0.05)))*1000",
+   "rule_used": "rightly",
+   "first_wrong": "- $\\log_2(4/9) \\approx 0.4094$"
+  },
+  {
+   "id": 24,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\Delta = (\\text{eastward}) - (\\text{westward}) = W_{\\text{far, N}} - W_{\\text{far, S}} = (+1) - (-1) = +2"
+  },
+  {
+   "id": 25,
+   "setup": "3*(+1)-3*(-1)+1",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": ""
+  },
+  {
+   "id": 26,
+   "setup": "3*32.0",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The order of the reflection multiplies the angle."
+  },
+  {
+   "id": 27,
+   "setup": "0.50*sqrt(60**2/3+60/6)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Due to rotational symmetry, $\\langle (\\hat{\\mathbf{n}}(t))^2 \\rangle = \\frac{1}{2}$"
+  },
+  {
+   "id": 28,
+   "setup": "1/((318**2+96**2+(90+78)**2+18**2)/(318+96+(90+78)+18)**2)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "Total = 318 + 96 + 168 + 18 = 590."
+  },
+  {
+   "id": 29,
+   "setup": "sqrt((0.50*60)**2+2*0.80*60)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "$$\\langle \\Delta\\theta^2 \\rangle \\propto \\langle \\cos \\Delta\\theta \\rangle = 0.80$$"
+  },
+  {
+   "id": 30,
+   "setup": "300*log2(1+400/0.5)+(2600-1200)*log2(1+250/5)+(3400-2600)*log2(1+120/60)",
+   "setup_repaired": "(1200-300)*log2(1+400/0.5)+(2600-1200)*log2(1+250/5)+(3400-2600)*log2(1+120/60)",
+   "rule_used": "rightly",
+   "first_wrong": "**300 Hz to 1200 Hz (300 Hz):**"
+  },
+  {
+   "id": 31,
+   "setup": "min(8.0, 6.5/8.0*8.0)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Water passes through plate A at rate $Q_A = 8.0\\text{ litres per second}$."
+  },
+  {
+   "id": 32,
+   "setup": "8+8",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "does **not** contain any of the five \"deadly\" deletion pairs: $\\{A, B\\}$, $\\{D, G\\}$, $\\{C, E\\}$, $\\{B, F\\}$, $\\{C, E\\}$."
+  },
+  {
+   "id": 33,
+   "setup": "1.9e-21/1.381e-23",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "with $\\sum_{n=1}^\\infty w_n = 0.256$"
+  },
+  {
+   "id": 34,
+   "setup": "64+91",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "* **Q + R + S** (Cost = 49, Return = 205)"
+  },
+  {
+   "id": 35,
+   "setup": "tanh(0.12+0.095)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "Energy per bond depends on the relative orientation of the two ions: $E_{\\text{bond}} = -1.4 \\times \\text{alignment}$."
+  },
+  {
+   "id": 36,
+   "setup": "min((108+0.60*80)/0.021, 25.5/0.0038, 140/0.0185) - min(108/0.021, 25.5/0.0038, 140/0.0185)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "From Phosphorus: $G \\le \\frac{25.5}{0.0038} = 673.68\\text{ kg}$"
+  },
+  {
+   "id": 37,
+   "setup": "91+50+44",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "**Projects with Cost ≥ 35 (P, S):**"
+  },
+  {
+   "id": 38,
+   "setup": "8.0*sqrt(1-(6.5/8.0)**2)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$\\dot{V} \\propto \\sqrt{A \\cdot \\Delta P}$$"
+  },
+  {
+   "id": 39,
+   "setup": "min((108+80)*0.60*1000/21, 25.5*1000/3.8, 140*1000/18.5) - min(108*1000/21, 25.5*1000/3.8, 140*1000/18.5)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\dfrac{25500\\text{ g}}{3.8\\text{ g/kg}} \\approx 6736.84\\text{ kg}"
+  },
+  {
+   "id": 40,
+   "setup": "(1/2+3)*(2*3.7)*2.3",
+   "setup_repaired": "(1/2+3)*(2*3.7)*sqrt(1/2.3)",
+   "rule_used": "wrongly",
+   "first_wrong": "Consequently, the spacing parameter for the heavier particle is directly proportional to its mass:"
+  },
+  {
+   "id": 41,
+   "setup": "2*degrees(asin(3*sin(radians(32.0/2))))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$\\theta_3 = \\arcsin(0.8269) = 52.1^\\circ$."
+  },
+  {
+   "id": 42,
+   "setup": "max(54*p+50*q+64*r+91*s+44*t+19*u for p in range(2) for q in range(2) for r in range(2) for s in range(2) for t in range(2) for u in range(2) if 52*p+21*q+28*r+55*s+21*t+35*u<=100)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "* P & Q & S: Cost = 98, Return = 198"
+  },
+  {
+   "id": 43,
+   "setup": "7/2*(2*3.7)*sqrt(1/2.3)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\approx 7.4 \\times 0.658509 = 4.86396\\text{ meV}"
+  },
+  {
+   "id": 44,
+   "setup": "2.998e8/(2*pi**2)*(2.5e19/((9.0e13)**2-(1.2e14)**2)+6.0e22/((2.0e15)**2-(1.2e14)**2))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\approx \\frac{3.8224 \\times 10^8}{-6.3 \\times 10^{27}} \\times 2.5 \\times 10^{19} \\approx -1.505 \\times 10^{-10}"
+  },
+  {
+   "id": 45,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "- $(A, B)$, $(D, G)$, $(C, E)$, and $(B, F)$."
+  },
+  {
+   "id": 46,
+   "setup": "((2.0/5.0*(680/290))/(1+2.0/5.0*(680/290)))*((5.0+2.0)/1.20)/2.0",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\frac{V_{\\text{small}}}{V_{\\text{large}}} = \\frac{5.0\\text{ litres}}{2.0\\text{ litres}} = 2.5"
+  },
+  {
+   "id": 47,
+   "setup": "320+18*6",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "a person notices additional weight only when the added mass reaches a minimum threshold of $+6\\text{ g}$."
+  },
+  {
+   "id": 48,
+   "setup": "sqrt(2*0.50**2*(5/-log(0.80))*(60-(5/-log(0.80))*(1-exp(-60/(5/-log(0.80))))))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$e^{-t/T} = e^{-60/22.403} = e^{-2.67783} \\approx 0.06927$"
+  },
+  {
+   "id": 49,
+   "setup": "(log2(6)-(0.44*log2(1/0.44)+0.24*log2(1/0.24)+2*0.11*log2(1/0.11)+2*0.05*log2(1/0.05)))*1000",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "0.44 \\times \\log_2\\left(\\frac{25}{11}\\right) \\approx 0.44 \\times 1.465113 \\approx 0.635050"
+  },
+  {
+   "id": 50,
+   "setup": "(20-1)*180+(180+250+160+160+210+240)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "New total stage time: $180 + 250 + 160 + 160 + 210 + 240 = 1100\\text{ ps}$."
+  },
+  {
+   "id": 51,
+   "setup": "91+64",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "**Projects with Cost > 50 (cannot be combined with other projects):**"
+  },
+  {
+   "id": 52,
+   "setup": "0.30**(60/24)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "there exists a constant of proportionality $k > 0$ such that:"
+  },
+  {
+   "id": 53,
+   "setup": "2.998e8/(2*pi**2)*(2.5e19/((9.0e13)**2-(1.2e14)**2)+6.0e22/((2.0e15)**2-(1.2e14)**2))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\frac{2.998 \\times 10^8}{19.7401} \\times (1.1055 \\times 10^{-8}) \\approx \\frac{1.5196 \\times 10^8}{19.7401} \\times 1.1055 \\times 10^{-8} \\approx 0.0819"
+  },
+  {
+   "id": 54,
+   "setup": "sqrt(40*(30+(1-(25**2-5*40)/(5*4*40))/30))",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "- $\\mathrm{Var}(X_i) = 40\\%$ for every individual share."
+  },
+  {
+   "id": 55,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "\\Delta E_{C-I} = -0.7 (s_C s_{I_i}) + 0.12 (s_C - s_{I_i})"
+  },
+  {
+   "id": 56,
+   "setup": "91+64",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "obtained by funding projects **R** and **S** (or alternatively, R, Q, and T), yielding **155 thousand euros**."
+  },
+  {
+   "id": 57,
+   "setup": "180+250+320+210+240+(20-1)*250",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$$180 + 250 + 320 + 210 + 240 = 1300\\text{ ps}$$"
+  },
+  {
+   "id": 58,
+   "setup": "(1.20*(5.0+2.0)/(0.08314*290))/(5.0/(0.08314*290)+2.0/(0.08314*680))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\frac{1.20 \\times 5.0}{0.08314 \\times 290} \\approx 0.2673\\text{ mol}"
+  },
+  {
+   "id": 59,
+   "setup": "400*atanh(0.90)/0.90*0.50/atanh(0.50)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\frac{1}{2}\\ln(19) \\approx 1.9776"
+  },
+  {
+   "id": 60,
+   "setup": "(0.5*1.6+(-0.8)*0.7+1.2*1.9+1.6**2+0.7**2+1.9**2)/2",
+   "setup_repaired": "(2*(0.5*1.6+(-0.8)*0.7+1.2*1.9)+1.6**2+0.7**2+1.9**2)/2",
+   "rule_used": "not",
+   "first_wrong": "\\Delta(h) = k(h) \\times \\Delta D = k(h) \\times \\left(D(h) - \\frac{D(h)}{k(h)}\\right)"
+  },
+  {
+   "id": 61,
+   "setup": "min(8.0, 6.5)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Because the plates are far apart and the jet from plate A has fully died out, plate A does not restrict plate B's flow rate."
+  },
+  {
+   "id": 62,
+   "setup": "(1200-300)*log2(1+400/0.5)+(2600-1200)*log2(1+250/5)+(3400-2600)*log2(1+120/60)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$$\\log_2(801) \\approx 9.660239946$$"
+  },
+  {
+   "id": 63,
+   "setup": "3-1",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The total number of bound branches across all modes in the window is $3$."
+  },
+  {
+   "id": 64,
+   "setup": "8.0*sqrt(8.0**2/6.5**2)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\Delta p = \\frac{C^2 \\rho}{2} F^2 \\frac{A^2}{A^2}"
+  },
+  {
+   "id": 65,
+   "setup": "(log2(6)-(0.44*log2(1/0.44)+0.24*log2(1/0.24)+2*0.11*log2(1/0.11)+2*0.05*log2(1/0.05)))*1000",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "0.44 \\times \\log_2(1/0.44) \\approx 0.44 \\times 0.7790 = 0.34376"
+  },
+  {
+   "id": 66,
+   "setup": "6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24*3600",
+   "setup_repaired": "6/1e6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24*3600",
+   "rule_used": "rightly",
+   "first_wrong": "\\text{Rate} = 6 \\times \\pi \\times 12.25 \\times \\sqrt{7.73} \\approx 6 \\times 3.14159 \\times 12.25 \\times 2.77997 \\approx 190.68 \\text{ meetings/sec}"
+  },
+  {
+   "id": 67,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The tangent direction is perpendicular to the line joining the two hinges."
+  },
+  {
+   "id": 68,
+   "setup": "(12.8-sqrt(12.8**2-4*0.4*(24*3.5)))/(2*0.4)",
+   "setup_repaired": "(-(24*3.5/30)+sqrt((24*3.5/30)**2+4*0.4*(24*3.5)))/(2*0.4)",
+   "rule_used": "rightly",
+   "first_wrong": "$$11.2t + 84 - 0.8t^2 = 24t - 0.4t^2$$"
+  },
+  {
+   "id": 69,
+   "setup": "27/(4*pi*6)*(1-1)+2*27/(4*pi*6)*(0+0)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "Lies along the flight direction from tip to tip, extending forward to infinity."
+  },
+  {
+   "id": 70,
+   "setup": "0.15*((145-35)/sqrt(60**2+(145-35)**2))/(35/sqrt(80**2+35**2))",
+   "setup_repaired": "0.15*(35/sqrt(80**2+35**2))/((145-35)/sqrt(60**2+(145-35)**2))",
+   "rule_used": "rightly",
+   "first_wrong": "Solving for c: c = 0.15 * 0.8779/0.4008 = 0.3286."
+  },
+  {
+   "id": 71,
+   "setup": "2.998e8*6.0e22/(2*2.0e15)/1e-11",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Substituting $\\operatorname{Im}(\\varepsilon_r) = 2\\kappa = 2(\\tilde{n} - 1)$, we obtain:"
+  },
+  {
+   "id": 72,
+   "setup": "180+250+160+210+240+160",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Because each stage can hold at most one instruction at a time, instructions cannot pass through the system simultaneously."
+  },
+  {
+   "id": 73,
+   "setup": "1.6**2+(1.4*1.6)**2+(1.9*1.4*1.6)**2",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$\\text{Miss}_{24} = -1.2\\text{ hPa}$$"
+  },
+  {
+   "id": 74,
+   "setup": "320+18*6",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Therefore, the smallest noticeable increment (the \"smallest amount that the person just notices\") is $6\\text{ g}$."
+  },
+  {
+   "id": 75,
+   "setup": "min(24*2.5, 30)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "To maximize the number of seeds, we maximize $E(t)$ over $0 \\le t \\le 30$."
+  },
+  {
+   "id": 76,
+   "setup": "1.20*680/290",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$p \\times 5.0 = p_0 \\times 5.0 \\times \\frac{290}{290}$$"
+  },
+  {
+   "id": 77,
+   "setup": "1.20*sqrt(5.0/2.0)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "The total amount of gas is conserved and can be calculated from either bulb:"
+  },
+  {
+   "id": 78,
+   "setup": "0.30**(60/24)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": ""
+  },
+  {
+   "id": 79,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "cannot tell",
+   "first_wrong": "$$P_{S'} = \\frac{n_{S}' T_S}{V_S} = \\frac{n_{S}' \\cdot 680\\text{ K}}{2.0\\text{ L}}$$"
+  },
+  {
+   "id": 80,
+   "setup": "(log2(6)-(0.44*log2(1/0.44)+0.24*log2(1/0.24)+2*0.11*log2(1/0.11)+2*0.05*log2(1/0.05)))*1000",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$0.44 \\times \\log_2(1/0.44) \\approx 0.44 \\times 0.9544345 \\approx 0.420051$ bits"
+  },
+  {
+   "id": 81,
+   "setup": "-(0.7*4+0.12*4)-(0.7*4+0.12*4)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "$$\\Delta E_{\\text{field}} = -0.12 |s_i| = -0.12 s_i \\quad \\text{for all } i$$"
+  },
+  {
+   "id": 82,
+   "setup": "(1200-300)*log2(1+400/0.5)+(2600-1200)*log2(1+250/5)+(3400-2600)*log2(1+120/60)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "900 \\log_2(801) \\approx 900 \\times 9.9743 = 8977.0\\text{ bits/s}"
+  },
+  {
+   "id": 83,
+   "setup": "320+18*6",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Thus, the minimum noticeable increment $\\Delta = 6\\text{ g}$."
+  },
+  {
+   "id": 84,
+   "setup": "(3.400e4-3.054e4)/(3.400e4+3.054e4)",
+   "setup_repaired": null,
+   "rule_used": "cannot tell",
+   "first_wrong": "Central-inner bond is parallel, so each of the 4 inner ions has an additional energy penalty of $-0.7$:"
+  },
+  {
+   "id": 85,
+   "setup": "400*atanh(0.90)/atanh(0.50)",
+   "setup_repaired": "400*atanh(0.90)/0.90*0.50/atanh(0.50)",
+   "rule_used": "wrongly",
+   "first_wrong": "\\xi_T = \\frac{E(T)}{k_B T} = \\frac{E(400\\text{ K})}{k_B T}"
+  },
+  {
+   "id": 86,
+   "setup": "3*1",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "the **number of bound branches carrying energy eastward** corresponds to the **absolute value of the winding number far to the north**"
+  },
+  {
+   "id": 87,
+   "setup": "8.0",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The upstream pressure difference remains the same: $\\Delta P = \\Delta P_A = \\Delta P_B$."
+  },
+  {
+   "id": 88,
+   "setup": "1.20/(5.0/290+2.0/680)",
+   "setup_repaired": "2*(1.20*5.0/290)/(5.0/290+2.0/680)",
+   "rule_used": "wrongly",
+   "first_wrong": "Since the volume and temperature are identical, the number of moles in the large bulb"
+  },
+  {
+   "id": 89,
+   "setup": "6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24*3600",
+   "setup_repaired": "6/1e6*pi*3.5**2*sqrt(2.2**2+1.7**2)*24*3600",
+   "rule_used": "rightly",
+   "first_wrong": "\\text{Meetings per second} = 73.5 \\times \\pi \\times \\sqrt{7.73} \\approx 73.5 \\times 3.14159265 \\times 2.7799 \\approx 650.55\\text{ meetings/s}"
+  },
+  {
+   "id": 90,
+   "setup": "min((108+0.60*80)/0.021, 25.5/0.038, 140/0.0185) - min(108/0.021, 25.5/0.038, 140/0.0185)",
+   "setup_repaired": "min((108+0.60*80)/0.021, 25.5/0.0038, 140/0.0185) - min(108/0.021, 25.5/0.0038, 140/0.0185)",
+   "rule_used": "rightly",
+   "first_wrong": "- **Nitrogen (N):** $\\frac{108\\text{ kg}}{0.021\\text{ kg/kg}} = 5{,}190.476\\text{ kg}$"
+  },
+  {
+   "id": 91,
+   "setup": "100-3*(100-84)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "With three times the absorption the new one absorbs 3 * 16% = 48%."
+  },
+  {
+   "id": 92,
+   "setup": "(comb(4,0)+comb(4,1)+comb(4,2)+comb(4,3)+comb(4,4))+factorial(3)+1",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "This indicates that any active route must contain **both** genes of $\\{B, E\\}$, $\\{D, G\\}$, $\\{C, E\\}$, and $\\{B, F\\}$"
+  },
+  {
+   "id": 93,
+   "setup": "1/2*log2(400/0.5)+1/2*log2(250/5)+1/2*log2(120/60)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$C = k \\ln_2 \\left(\\frac{S}{N}\\right)$$"
+  },
+  {
+   "id": 94,
+   "setup": "(+1)-(-1)+1",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "W_+ - W_- = (+1) - (-1) = 2"
+  },
+  {
+   "id": 95,
+   "setup": "0.60*80/0.21",
+   "setup_repaired": "0.60*80/0.021",
+   "rule_used": "wrongly",
+   "first_wrong": "- Requirement per kg grain = $21\\text{ g}$ ($0.21\\text{ kg}$)."
+  },
+  {
+   "id": 96,
+   "setup": "40*sqrt(abs(30*(1+(30-1)/2*((0.25**2/5-1)/2))))",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\text{Var}\\left(\\sum_{i=1}^N R_i\\right) = N\\sigma^2\\left(1 + \\frac{N-1}{2}\\rho\\right)"
+  },
+  {
+   "id": 97,
+   "setup": "1/12*1000",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "the wall does not change the mean number per length."
+  },
+  {
+   "id": 98,
+   "setup": "1.20*5.0**2/(290*680)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "The total amount of gas is calculated from the larger bulb (5.0 litres):"
+  },
+  {
+   "id": 99,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The circulation theorem states that the circulation around any closed curve $\\Gamma_{\\text{loop}}$ moving with the fluid is equal to the net viscous force across the loop:"
+  },
+  {
+   "id": 100,
+   "setup": "(+1)-(-1)+1",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\Delta = (+1) - (-1) = +2"
+  },
+  {
+   "id": 101,
+   "setup": "180+250+160+160+210+210+240",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "**Instruction 2 enters Stage 1 at $t = 0$:**"
+  },
+  {
+   "id": 102,
+   "setup": "2.998e8/(2*pi**2)*(2.5e19/((9.0e13)**2-(1.2e14)**2)+6.0e22/((2.0e15)**2-(1.2e14)**2))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "-\\frac{50}{126} \\times 10^{-9} \\approx -4.0 \\times 10^{-9}"
+  },
+  {
+   "id": 103,
+   "setup": "(log2(6)-(0.44*log2(1/0.44)+0.24*log2(1/0.24)+2*0.11*log2(1/0.11)+2*0.05*log2(1/0.05)))*1000",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$0.44 \\times \\log_2(1 / 0.44) \\approx 0.44 \\times 0.9666 \\approx 0.4253$"
+  },
+  {
+   "id": 104,
+   "setup": null,
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "$$\\ln\\left(\\frac{S(N)}{S(1)}\\right) = -k N$$"
+  },
+  {
+   "id": 105,
+   "setup": "0.020/(5.0*1.0)*1000",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "$$M_{\\text{hinge}} = \\frac{F L}{\\sin\\alpha} = \\frac{5.0 \\times L}{\\sin 110^\\circ}$$"
+  },
+  {
+   "id": 106,
+   "setup": "0.020*1.0/(2*5.0*sin(radians(110)))*1000",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The tangent makes an angle $\\alpha$ with the line connecting the hinges."
+  },
+  {
+   "id": 107,
+   "setup": "400*atanh(0.50)/atanh(0.90)",
+   "setup_repaired": "400*atanh(0.90)/0.90*0.50/atanh(0.50)",
+   "rule_used": "wrongly",
+   "first_wrong": "\\frac{M}{M_{\\text{max}}} = \\tanh\\left(\\frac{K M}{k_B T M_{\\text{max}} \\cdot M_{\\text{max}}}\\right)"
+  },
+  {
+   "id": 119,
+   "setup": "((1/(12-8))*exp(-11/(12-8))+(1/(12-8))*((11-8)/(12-8))*exp(-(11-8)/(12-8)))*100",
+   "setup_repaired": "((1/(12-8))*exp(-11/(12-8))+(1/(12-8))*((11-8)/(12-8))*exp(-(11-8)/(12-8)))*1000",
+   "rule_used": "rightly",
+   "first_wrong": "One micrometre is 100 nm"
+  },
+  {
+   "id": 149,
+   "setup": "0.15*(35/sqrt(80**2+35**2))/((145-35)/sqrt(60**2+(145-35)**2))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "Sea leg: sqrt(60^2 + 110^2) = 115.3 km"
+  }
+ ],
+ "notes": "All 110 ids are covered. Every line was evaluated in Python, and every quote was checked to be a literal piece of the attempt's text and at most 30 words. Only sheet_1.json was opened; working files are in the session scratchpad. An automatic advisor (a reviewer model that sees this conversation) commented on the draft once. After it I changed the setups of 50 and 84 and the quotes of 21, 37, 39, 43, 48 and 102.\n\nJudgement calls a second reader might make differently:\n- Invented intermediate numbers are taken literally: 15 (16/pi), 35 (0.095), 71 (line width 1e-11), 84 (the two partition sums), 105 and 106 (length 1 m). In 84 the attempt describes a full Boltzmann sum but only asserts its values. In 71 the exact value of the line is nowhere near the stated 4500.\n- setup is null in 10 (the answer 1000 does not follow from the attempt's own unfinished expression), 45, 55, 67 and 99 (an argument or assertion, no calculation), and 0, 1, 16, 17, 20, 24, 79 and 104 (cut off with no evident completion).\n- Cut-off attempts completed in the evident way: 9 (count of the 8 listed routes), 19 (proportional, 180), 101 (stays at 1410).\n- setup_repaired in 40, 85 and 107: the attempt writes the right relation, then draws a wrong scaling from it. I counted this as wrongly solving its own equation; a stricter reader would put null.\n- setup_repaired in 2, 3, 8, 60, 88 and 95 undoes only the slip or slips; another fault remains in the line. In 88 several slips are undone together.\n- 30: the width 300 for the first band is treated as a miscopied number. If it is read as a wrong subtraction, setup equals the repaired line.\n- 22: the line keeps the leading minus sign of the attempt's stated formula, which its own evaluation dropped.\n- 50: the third stage is labelled 160+160 but advanced by only 180; I wrote the addition of the stage times itself, giving 4620 against the stated 4480.\n- 36 and 42: exact arithmetic changes which item is the minimum or maximum, so the value of the line differs strongly from the stated answer. 42 uses loop variables inside a comprehension.\n- 56: the attempt lists 158 but names 155 as the maximum; the line follows its final answer.\n- 4, 11, 34, 51, 56: the right selection principle, but a feasible combination is missed; marked 'wrongly'.\n- first_wrong includes plain number errors, also ones without effect on the answer (39, 48, 90). Deviations of about 0.01 percent were ignored. In 37 the only fault found is a heading that leaves out project U."
+}

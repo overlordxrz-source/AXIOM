@@ -1,0 +1,34 @@
+sorter 1: planted tries sorted rightly 8 of 8 []
+sorter 2: planted tries sorted rightly 8 of 8 []
+both sorters agree on 47 of 51
+alone wrong {'E1': 6, 'E2': 0, 'M': 54, 'N': 11, 'split': 1} | METHOD RIGHT, carried out wrongly 6 · METHOD WRONG 54 · CANNOT BE TOLD 12 | rule used: {'cannot tell': 2, 'not': 41, 'rightly': 7, 'split': 2, 'wrongly': 20}
+alone right {'E1': 2, 'E2': 0, 'M': 1, 'N': 0, 'split': 0} | METHOD RIGHT, carried out wrongly 2 · METHOD WRONG 1 · CANNOT BE TOLD 0 | rule used: {'rightly': 2, 'wrongly': 1}
+told wrong {'E1': 14, 'E2': 13, 'M': 36, 'N': 4, 'split': 3} | METHOD RIGHT, carried out wrongly 27 · METHOD WRONG 36 · CANNOT BE TOLD 7 | rule used: {'rightly': 28, 'wrongly': 42}
+told right {'E1': 8, 'E2': 0, 'M': 1, 'N': 0, 'split': 0} | METHOD RIGHT, carried out wrongly 8 · METHOD WRONG 1 · CANNOT BE TOLD 0 | rule used: {'rightly': 7, 'wrongly': 2}
+alone of these cut off: {'E1': 0, 'E2': 0, 'M': 3, 'N': 5, 'split': 0}
+told of these cut off: {'E1': 0, 'E2': 0, 'M': 1, 'N': 4, 'split': 0}
+  1 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+  2 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 1.0 
+  3 with perfect arithmetic, right of 8 (estimate): alone 3.3, told 0.0 
+  4 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+  5 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 2.7 
+  6 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 2.7 
+  7 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 2.7 
+  8 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 8.0 WOULD BE USABLE
+  9 with perfect arithmetic, right of 8 (estimate): alone 2.7, told 0.0 
+ 10 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 8.0 WOULD BE USABLE
+ 11 with perfect arithmetic, right of 8 (estimate): alone 1.0, told 6.7 WOULD BE USABLE
+ 12 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 13 with perfect arithmetic, right of 8 (estimate): alone 5.3, told 4.0 
+ 14 with perfect arithmetic, right of 8 (estimate): alone 2.7, told 1.0 
+ 15 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 16 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 2.0 
+ 17 with perfect arithmetic, right of 8 (estimate): alone 1.0, told 2.2 
+ 18 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 1.0 
+ 19 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 20 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 21 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 22 with perfect arithmetic, right of 8 (estimate): alone 2.7, told 5.7 WOULD BE USABLE
+ 23 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 24 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 5.3 WOULD BE USABLE
+with every number computed rightly in both arms: told would lead on 5 problems, alone on 0 | difference 5 -> A CALCULATOR RUN IS WORTH MAKING
