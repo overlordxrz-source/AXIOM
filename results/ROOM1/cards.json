@@ -1,0 +1,460 @@
+[
+ {
+  "n": 1,
+  "card": "016",
+  "asked": "Magnet treated with neighbour-exact mean fields",
+  "other": "Decoding a sparse check code by passing messages",
+  "same": [
+   "message = local field from one neighbour",
+   "bit = spin",
+   "parity check = multi-spin coupling"
+  ],
+  "rule": "Local beliefs exchanged along links until they agree",
+  "known": "Fixed points are stationary points of the Bethe free energy; exact without loops.",
+  "formulas": "Decoder: tanh(m_out/2) = product of tanh(m_in/2) over the other bits of a check; bit log-ratio = channel term + sum of m. Spins: tanh(u) = tanh(J)*product of tanh(h_k), h = field + sum of u (in units of temperature). Equal with m=2u and check coupling J to infinity.",
+  "example": "Three bits, one even check, flip chance 0.1, received 1,0,0: cavity-field sum gives first bit mean -0.328, chance of 1 is 0.664; full enumeration agrees."
+ },
+ {
+  "n": 2,
+  "card": "193",
+  "asked": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "other": "Failures that bring down a plant (fault tree)",
+  "same": [
+   "component = enzyme",
+   "working path = flux route",
+   "minimal cut set = smallest deadly deletion",
+   "single point of failure = essential gene"
+  ],
+  "rule": "Smallest sets that hit every working route.",
+  "known": "Duality: cut sets follow from routes and the other way round; same algorithms rank weak points.",
+  "formulas": "Plant: cut set C minimal with C meeting every minimal working path. Cell: C minimal with C meeting every elementary flux mode that uses the target reaction. Both: minimal hitting sets, and hitting twice gives the routes back. Flux routes come from stoichiometry, not simple graph paths.",
+  "example": "Routes {1,2} and {1,3,4}: least cut sets {1}, {2,3}, {2,4}, so 3 sets, 1 single point of failure; hitting again returns both routes."
+ },
+ {
+  "n": 3,
+  "card": "153",
+  "asked": "Gas pressing on the walls of a vessel",
+  "other": "Dissolved sugar pulling water into a plant cell",
+  "same": [
+   "osmotic pressure = gas pressure",
+   "dissolved molecules = gas molecules",
+   "cell volume = vessel volume"
+  ],
+  "rule": "Pressure times volume equals amount times RT",
+  "known": "Pressure measurement gives molar mass in both cases.",
+  "formulas": "solution (dilute): Pi*V=n*R*T | gas (ideal): p*V=n*R*T; n = moles of dissolved or gas particles",
+  "example": "Sugar at 0.3 mol/L and 298 K: 7.4 bar, as for a gas; 10 g/L giving 0.724 bar means 342 g/mol"
+ },
+ {
+  "n": 4,
+  "card": "030",
+  "asked": "Air flow induced by the trailing vortices of a wing",
+  "other": "Magnetic field around current-carrying wires",
+  "same": [
+   "vortex = wire",
+   "circulation = current",
+   "air velocity = magnetic field",
+   "downwash = field of a horseshoe-shaped wire"
+  ],
+  "rule": "Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "known": "Field formulas of wires give downwash and induced drag of wings.",
+  "formulas": "vortex: dv = G/(4 pi) dl x r / r^3 | wire: dB = mu0 I/(4 pi) dl x r / r^3; G = mu0 I turns one into the other (both fields divergence-free, curl confined to the line)",
+  "example": "Horseshoe, circulation 100 m2/s, span 20 m: two half-infinite legs give downwash 2 x 100/(4 pi x 10) = 1.59 m/s mid-span."
+ },
+ {
+  "n": 5,
+  "card": "206",
+  "asked": "Quantum particle in a spring-like well",
+  "other": "Waves trapped along the equator",
+  "same": [
+   "distance from equator = displacement",
+   "change of Coriolis effect with latitude = spring constant",
+   "wave type number = energy level"
+  ],
+  "rule": "Bending term plus parabolic confinement gives evenly spaced levels",
+  "known": "Known level formula and Gauss-Hermite shapes give all wave types.",
+  "formulas": "Wave: -v'' + (beta/c)^2 y^2 v = (w^2/c^2 - k^2 - beta k/w) v, so the bracket = (2n+1) beta/c. Oscillator: -psi'' + (m W/hbar)^2 x^2 psi = (2mE/hbar^2) psi, E = hbar W (n+1/2). beta^2 plays the spring constant.",
+  "example": "c = 3 m/s, k = 0, n = 1: w = sqrt(3 beta c) = 1.43e-5 per second, period 5.1 days."
+ },
+ {
+  "n": 6,
+  "card": "066",
+  "asked": "Dislocation in a metal crystal",
+  "other": "Ground creeping beside a locked earthquake fault",
+  "same": [
+   "fault slip = Burgers vector",
+   "lower edge of the locked part = dislocation line",
+   "ground displacement = lattice displacement"
+  ],
+  "rule": "Elastic field of a cut whose sides are shifted by a constant",
+  "known": "Arctangent displacement curve gives locking depth and slip rate.",
+  "formulas": "crystal, screw line at depth D under a free surface: u = (b/pi) arctan(x/D); fault slipping below D: v = (V/pi) arctan(x/D); jump b = slip V",
+  "example": "V = 30 mm/yr, locked to 15 km, station 15 km from the fault: 30/pi x pi/4 = 7.5 mm/yr."
+ },
+ {
+  "n": 7,
+  "card": "123",
+  "asked": "Just noticeable difference growing with stimulus",
+  "other": "Value of an extra coin falling with wealth",
+  "same": [
+   "stimulus = wealth",
+   "sensation = utility",
+   "Weber fraction = relative gain"
+  ],
+  "rule": "Equal relative increases give equal added effect, so response is logarithmic",
+  "known": "Bernoulli's logarithm: a sure geometric mean equals a fair gamble in felt value.",
+  "formulas": "Sensation: dE = c*dS/S, so E = c*ln(S/S0). Utility: dU = b*dW/W, so U = b*ln(W/W0).",
+  "example": "Even chance of 50 or 200 coins is felt like a sure sqrt(50*200) = 100; likewise the tone felt midway between intensities 50 and 200 is 100."
+ },
+ {
+  "n": 8,
+  "card": "156",
+  "asked": "Glass absorbing and slowing light",
+  "other": "Amplifier's gain and phase shift",
+  "same": [
+   "absorption at all frequencies = gain slope at all frequencies",
+   "refractive index = phase",
+   "light cannot leave before arriving = output cannot precede input",
+   "clear window = flat gain"
+  ],
+  "rule": "response never precedes cause, so one part at all frequencies fixes the other",
+  "known": "Kramers–Kronig and Bode: steep gain cut-off forces a phase lag, limiting stable feedback.",
+  "formulas": "both: phase(w)=(2w/pi)*PV int [A(w')-A(w)]/(w'^2-w^2) dw' (up to sign convention); light: A=-absorption*L/2, phase=(n-1)wL/c | amplifier: A=ln gain (minimum phase). By parts: weighted gain slope, whose strict partner is the slope of absorption",
+  "example": "Gain falling 20 dB per decade everywhere forces 90 degrees lag; simple low-pass at its corner: integral gives 45 degrees"
+ },
+ {
+  "n": 9,
+  "card": "134",
+  "asked": "Magnet with every spin feeling the average",
+  "other": "People choosing under pressure to conform",
+  "same": [
+   "choice = spin direction",
+   "private preference = outside field",
+   "social pressure = coupling"
+  ],
+  "rule": "Mean equals hyperbolic tangent of own bias plus influence times mean",
+  "known": "Above critical coupling two self-supporting averages exist and sudden switches occur.",
+  "formulas": "Choices +1/-1: m = tanh(b*(h + J*m)), b = inverse spread of logistic tastes. Magnet (Weiss): m = tanh((H + J*m)/kT). Same with b = 1/kT, h = H.",
+  "example": "No private bias, b*J = 1.5 (critical value 1): m = tanh(1.5m) gives m = +0.859 or -0.859, i.e. 93 percent on one side."
+ },
+ {
+  "n": 10,
+  "card": "047",
+  "asked": "Processor working on several instructions in stages",
+  "other": "Assembly line",
+  "same": [
+   "instruction = car body",
+   "stage = work station",
+   "stall = missing part"
+  ],
+  "rule": "Output rate set by the slowest stage, passage time by the sum",
+  "known": "Balance the stages: gain is at most the number of stages.",
+  "formulas": "Line: rate = 1/max(t_i), passage = Sum t_i, gain = Sum t_i/max(t_i) <= n. Pipeline: rate = 1/max(t_i), passage = Sum t_i (balanced stages; with a common clock n*max t_i, as in a paced line), gain <= n.",
+  "example": "Stages of 2, 3 and 5 ns: one instruction per 5 ns instead of per 10 ns, gain 2, below the limit 3."
+ },
+ {
+  "n": 11,
+  "card": "026",
+  "asked": "Telephone line with noise",
+  "other": "Light-sensing cell of a fly",
+  "same": [
+   "signal power = contrast response power",
+   "line noise = membrane noise",
+   "band of the line = frequency range of the cell",
+   "bits per second = bits per second"
+  ],
+  "rule": "rate = ∫ log₂(1 + signal/noise) over frequency",
+  "known": "Shannon's formula gives the greatest information the cell can send, about a thousand bits per second.",
+  "formulas": "line: C = integral over band of log2(1 + S(f)/N(f)) df, Gaussian signal and noise | photoreceptor: I = integral of log2(1 + S(f)/N(f)) df, S = contrast-response spectrum, N = membrane-noise spectrum, taken as Gaussian, additive, linear",
+  "example": "Cell with 100 Hz band and signal-to-noise power ratio 1000 throughout: 100 x log2(1001) = 997 bits per second."
+ },
+ {
+  "n": 12,
+  "card": "143",
+  "asked": "Risk of a fund with many equally correlated shares",
+  "other": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "same": [
+   "shares = local stocks",
+   "return variance = yearly variance of a stock",
+   "correlation = common response to climate",
+   "fund = whole fishery"
+  ],
+  "rule": "Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "known": "Diversification formula tells how much steadier total catch is, and that growing synchrony destroys the gain.",
+  "formulas": "fund: Var(mean return)=s^2[r+(1-r)/n] | fishery: Var(total catch)/n^2=s^2[r+(1-r)/n]; both tend to r*s^2 for large n and to s^2 for r=1",
+  "example": "10 stocks, each varying 50% a year, correlation 0.2: total varies 0.5*sqrt(0.28) = 26%; with correlation 1 it stays 50%"
+ },
+ {
+  "n": 13,
+  "card": "001",
+  "asked": "Water waves stopped by an irregular sea bed",
+  "other": "Electron stuck in a disordered thin wire",
+  "same": [
+   "random impurities = random bed steps",
+   "electron energy = wave frequency",
+   "resistance growth = loss of transmitted wave"
+  ],
+  "rule": "Repeated random scattering along a line traps waves exponentially",
+  "known": "Transmission falls exponentially with length even without any absorption.",
+  "formulas": "Electron: (t, r) from a product of random 2x2 transfer matrices, <ln T> = -L/xi, resistance ~ (1-T)/T. Water: (g h(x) eta')' + w^2 eta = 0 over random steps, again a product of random 2x2 matrices, <ln T> = -L/xi. Energy corresponds to w^2 (through wavenumber); lossless idealisation, one channel.",
+  "example": "Random-phase chain rule: 40 bed steps between 4 m and 1 m depth, r=1/3 each: typical T=(8/9)^40=0.009 (direct simulation of ln T: -4.69 against -4.71)."
+ },
+ {
+  "n": 14,
+  "card": "009",
+  "asked": "Crop limited by the scarcest nutrient",
+  "other": "Production needing inputs in fixed proportions",
+  "same": [
+   "nutrient supply = input available",
+   "nutrient need per kilogram = input coefficient",
+   "limiting nutrient = bottleneck input"
+  ],
+  "rule": "Output is the smallest of the ratios supply over need",
+  "known": "Only the scarcest item has a marginal value; the others are worth zero.",
+  "formulas": "Crop: Y = min_i(N_i/a_i), N_i nutrient supply, a_i need per kg yield. Production: q = min(z1/a, z2/b). Identical; marginal value of a non-limiting item is 0 (unless two are tied).",
+  "example": "N 120 kg at 0.025 per kg, P 15 kg at 0.004: yield min(4800, 3750)=3750 kg; one more kg P gives 250 kg, one more kg N gives 0."
+ },
+ {
+  "n": 15,
+  "card": "207",
+  "asked": "Thin strip bent into a loop by end forces",
+  "other": "Pendulum swinging",
+  "same": [
+   "tangent angle = swing angle",
+   "length along the strip = time",
+   "end force over stiffness = gravity over length"
+  ],
+  "rule": "Second derivative of an angle is minus a constant times its sine",
+  "known": "Elliptic-function solution gives every bent form from one swing.",
+  "formulas": "Strip: B theta''(s) = -P sin theta, theta measured from the line of the end force. Pendulum: theta''(t) = -(g/L) sin theta. P/B = g/L; a pinned (moment-free) end is a turning point of the swing.",
+  "example": "Pinned strip, end angle 60 degrees: half swing at 60 degrees takes 3.3715 against 3.1416, so the force is 1.152 times the buckling force."
+ },
+ {
+  "n": 16,
+  "card": "005",
+  "asked": "Eastward-only waves along the equator",
+  "other": "One-way currents along the edge of a topological insulator",
+  "same": [
+   "Coriolis effect = magnetic field",
+   "equator = edge between two materials",
+   "sign change of rotation = change of band number"
+  ],
+  "rule": "Difference of bulk integers equals number of one-way boundary waves",
+  "known": "Such waves cannot be scattered back or removed by smooth disturbances.",
+  "formulas": "Both: number of one-way boundary modes in the gap = C(side 1) - C(side 2). Insulator: Chern numbers of electron bands, field B. Ocean: Chern numbers of shallow-water bands with Coriolis parameter f; f changes sign at the equator. Meant is the insulator with broken time reversal (quantum Hall kind); protection only inside the frequency gap.",
+  "example": "Band number changes by 2 across the equator: 2 one-way waves. Check at frequency 0.5 (beta-plane units): only Kelvin k=0.5 and Yanai k=-1.5 cross."
+ },
+ {
+  "n": 17,
+  "card": "051",
+  "asked": "Choosing projects within a fixed budget",
+  "other": "Loading the most valuable cargo within a weight limit",
+  "same": [
+   "cargo item = project",
+   "weight = cost",
+   "value = expected return"
+  ],
+  "rule": "Choose whole items of greatest total value within one limit",
+  "known": "Stepwise recursion is exact; ranking by value per cost is near-optimal for small items.",
+  "formulas": "Cargo: max Sum v_i x_i, Sum w_i x_i <= W, x_i in {0,1}. Projects: max Sum r_i x_i, Sum c_i x_i <= B, x_i in {0,1}. Same (returns add, projects independent and indivisible).",
+  "example": "Costs 3, 4, 5, returns 4, 5, 7, budget 7: recursion gives projects one and two, return 9 (third alone 7)."
+ },
+ {
+  "n": 18,
+  "card": "198",
+  "asked": "Sluice or orifice plate in a pipe",
+  "other": "Narrowed heart valve",
+  "same": [
+   "valve area = orifice area",
+   "pressure gradient = pressure drop",
+   "blood flow = water flow"
+  ],
+  "rule": "Flow equals opening area times root of pressure drop",
+  "known": "Area is found from flow and pressure alone; halving area quadruples the drop.",
+  "formulas": "Valve: Q=C*A*44.3*sqrt(dP in mmHg). Orifice: Q=Cd*A*sqrt(2*dp/rho). Same with C<->Cd, constant absorbs units and density; Q is the flow while the valve is open; plate small against the pipe.",
+  "example": "300 mL/s through the open valve at 50 mmHg: A=300/(44.3*sqrt 50)=0.96 cm2; half the area at equal flow needs 200 mmHg."
+ },
+ {
+  "n": 19,
+  "card": "108",
+  "asked": "Swimming predators meeting prey",
+  "other": "Molecules colliding in a gas",
+  "same": [
+   "detection radius = collision radius",
+   "swimming speeds = molecular speeds",
+   "encounters per time = collision rate"
+  ],
+  "rule": "Meetings equal density times cross-section times relative speed",
+  "known": "With both sides moving, root of summed squared speeds replaces the single speed.",
+  "formulas": "Gas: Z=n sigma v_rel, sigma=pi d^2, v_rel=sqrt(u^2+v^2) for Maxwell speeds; animals: E=n pi R^2 v_rel, same average over random directions. The root rule is exact for Maxwell-distributed speeds (mean speeds u,v); for fixed speeds it is (u^2+3v^2)/(3v), a few per cent less.",
+  "example": "Mean speeds 3 and 4 mm/s, radius 2 mm, 0.001 prey per mm^3: relative speed 5, so 0.001*pi*4*5=0.063 meetings per second."
+ },
+ {
+  "n": 20,
+  "card": "159",
+  "asked": "Animal foraging in patches",
+  "other": "Recalling members of a category from memory",
+  "same": [
+   "group of related memories = patch",
+   "items recalled = food gained",
+   "switching to another group = travel",
+   "recall slowing down = depletion"
+  ],
+  "rule": "Stop when momentary yield has fallen to the average yield including changeover time.",
+  "known": "Marginal value theorem predicts switching when recall rate falls to the person's long-run average.",
+  "formulas": "animal: leave at t* with g'(t*)=g(t*)/(t*+T), T=travel time | memory: switch at t* with r'(t*)=r(t*)/(t*+T), r=items recalled in a cluster, T=time to find the next",
+  "example": "Cluster of 10 words recalled at rate 0.1/s each, 5 s to switch: change after 8.6 s, when recall is 0.42 words/s"
+ },
+ {
+  "n": 21,
+  "card": "136",
+  "asked": "Correcting the starting state of a weather forecast",
+  "other": "Training a layered artificial neural network",
+  "same": [
+   "layer = time step",
+   "weights or input = starting state",
+   "training error = misfit to observations"
+  ],
+  "rule": "Gradient of a final cost found by one backward sweep",
+  "known": "All sensitivities cost only a few forward runs, however many unknowns.",
+  "formulas": "Net: x_(k+1) = f_k(x_k, w_k), L(x_N); g_k = (df_k/dx)^T g_(k+1); dL/dw_k = (df_k/dw)^T g_(k+1). Forecast: x_(k+1) = M_k(x_k), J = sum of misfits; a_k = M_k'^T a_(k+1) + dJ/dx_k, dJ/dx_0 = a_0.",
+  "example": "Forecast doubles its state twice from 1 to 4, observed 5, cost (4-5)^2/2: the backward sweep gives -1*2*2 = -4 for the starting state; finite differences agree."
+ },
+ {
+  "n": 22,
+  "card": "103",
+  "asked": "Unused capacity of a message source with unequal signs",
+  "other": "Income inequality measured by Theil",
+  "same": [
+   "income share = sign probability",
+   "perfect equality = equally likely signs",
+   "inequality = redundancy"
+  ],
+  "rule": "Log of number minus sum of share times log one over share",
+  "known": "Splits exactly into between-group and within-group parts.",
+  "formulas": "Theil: T=ln N - sum s_i ln(1/s_i), s_i income shares; source: R=log n - sum p_i log(1/p_i), p_i sign probabilities. Same function (absolute redundancy, not divided by log n; unit depends on the base).",
+  "example": "Income shares 0.7, 0.2, 0.1: log2(3) minus entropy = 1.585-1.157 = 0.428 bit = 0.297 in natural units, the Theil value."
+ },
+ {
+  "n": 23,
+  "card": "060",
+  "asked": "Liquid layer coming off a wall",
+  "other": "Double-stranded DNA opening with heat",
+  "same": [
+   "paired stretch = contact with the wall",
+   "open loop = excursion away from the wall",
+   "melting = unbinding"
+  ],
+  "rule": "Bound stretches alternate with loops of power-law weight",
+  "known": "Loop exponent decides: no transition below 1, smooth up to 2, abrupt above 2.",
+  "formulas": "DNA: Z = sum over chains of paired stretches (weight w per contact) and loops of length n, weight s^n/n^c. Wall: same sum, contacts w, excursions s^n/n^c (c = 3/2 for a line interface). Threshold in both: w*Sum n^-c = 1 (s^n absorbed in the free part).",
+  "example": "Interface excursions with c = 3/2: threshold contact weight 1/zeta(1.5) = 1/2.612 = 0.383; 1 < c < 2, so unbinding is smooth."
+ },
+ {
+  "n": 24,
+  "card": "169",
+  "asked": "Crawling cell that keeps its direction for a while",
+  "other": "Semi-stiff polymer chain in solution",
+  "same": [
+   "path of the cell = contour of the chain",
+   "persistence time = persistence length",
+   "net distance = end-to-end distance"
+  ],
+  "rule": "Direction forgets itself exponentially along the path",
+  "known": "Same formula for mean square distance, from straight to random.",
+  "formulas": "Cell at constant speed: <r^2> = 2 v^2 T [t - T(1 - e^(-t/T))]. Chain: <R^2> = 2 P [L - P(1 - e^(-L/P))]. With L = v t, P = v T identical; so persistence time matches persistence length divided by speed.",
+  "example": "Persistence time 1, speed 1, time 2: <r^2> = 2.27, the chain value for P = 1, L = 2."
+ },
+ {
+  "n": 25,
+  "card": "141",
+  "asked": "Light in a layer of paint",
+  "other": "Sunlight in a cloud",
+  "same": [
+   "cloud droplets = pigment grains",
+   "cloud albedo = paint whiteness",
+   "optical depth = hiding power"
+  ],
+  "rule": "Two opposite beams exchange by back-scattering and lose by absorption",
+  "known": "Reflectance formula of an infinitely thick layer depends only on absorption over scattering.",
+  "formulas": "cloud: dI/dt=-g1*I+g2*J, dJ/dt=g1*J-g2*I | paint: dI/dx=-(K+S)I+SJ, dJ/dx=(K+S)J-SI; g1=K+S, g2=S; both: R_inf=1+K/S-sqrt((K/S)^2+2K/S)",
+  "example": "Very thick cloud or paint layer with absorption/back-scatter K/S = 0.01: R_inf = 1.01 - sqrt(0.0201) = 0.868"
+ },
+ {
+  "n": 26,
+  "card": "115",
+  "asked": "Goods sent partly by land and partly by sea",
+  "other": "Light passing from air into glass",
+  "same": [
+   "slowness of light in a medium = freight cost per kilometre",
+   "light path = cheapest route",
+   "surface of glass = coast",
+   "travel time = total cost"
+  ],
+  "rule": "rate₁ × sin(angle₁) = rate₂ × sin(angle₂) at the crossing",
+  "known": "Law of refraction gives the port where goods should reach the coast.",
+  "formulas": "Light: minimise n1 d1+n2 d2 over the crossing point, so n1 sin(a1)=n2 sin(a2); goods: minimise r1 d1+r2 d2, so r1 sin(a1)=r2 sin(a2). Straight coast, uniform rates, port anywhere, no transfer fee depending on place; angles from the perpendicular to the coast.",
+  "example": "Rates 2 on land, 1 at sea; 100 km inland, 100 km offshore, 100 km sideways: port at 29.9 km along the coast, cost 330.9 (straight line 335.4)."
+ },
+ {
+  "n": 27,
+  "card": "102",
+  "asked": "X-rays reflected from a crystal",
+  "other": "Radar echo from the sea surface",
+  "same": [
+   "crystal plane spacing = ocean wavelength",
+   "X-ray wavelength = radar wavelength",
+   "reflection peak = resonant sea echo"
+  ],
+  "rule": "Echoes from equally spaced layers add up when path difference is whole waves",
+  "known": "Echo comes only from waves half the radar wavelength long at grazing view.",
+  "formulas": "Crystal: 2 d sin(theta)=n lambda_X, theta measured from the planes; Sea: 2 L cos(grazing angle)=n lambda_radar (beam against the crests; theta=90 deg minus grazing angle). First order, grazing view: L=lambda_radar/2.",
+  "example": "Radar at 13.56 MHz has a wavelength of 22.1 m; at grazing view the echo comes from sea waves 11.1 m long."
+ },
+ {
+  "n": 28,
+  "card": "124",
+  "asked": "One-dimensional gas of hard rods beside a wall",
+  "other": "Protein spools packed along DNA next to a barrier",
+  "same": [
+   "nucleosome = rod",
+   "bound barrier protein = wall",
+   "nucleosome density = gas density"
+  ],
+  "rule": "Non-overlapping segments placed at equilibrium on a line",
+  "known": "Exact gas solution gives the decaying oscillation of positions near a barrier.",
+  "formulas": "Both: weight of a placement = 1 if all x_(k+1)-x_k >= a, else 0, at fixed pressure; mean free gap g gives start density n(x) = sum_k (1/g)*exp(-y/g)*(y/g)^k/k!, y = x-k*a >= 0 from the wall.",
+  "example": "Rod 147 base pairs, mean linker 40: the gas formula puts start density at the barrier at 187/40 = 4.7 times average; next peaks 1.8 and 1.4 times."
+ },
+ {
+  "n": 29,
+  "card": "037",
+  "asked": "Market concentration index",
+  "other": "Chance that two random animals are the same species",
+  "same": [
+   "firm = species",
+   "market share = share of individuals",
+   "equivalent number of firms = effective number of species"
+  ],
+  "rule": "Sum of squared shares; its inverse is an effective number",
+  "known": "Doubling property: merging equal halves halves the index and doubles the number.",
+  "formulas": "market: H = sum s_i^2, equivalent number of firms 1/H | animals: L = sum p_i^2 = P(two random draws, with replacement, are one species), effective number of species 1/L",
+  "example": "Shares 0.5, 0.3, 0.2: index 0.38, number 2.63; joining an equal market without common firms: 0.19 and 5.26."
+ },
+ {
+  "n": 30,
+  "card": "122",
+  "asked": "Magnetic material made of switching domains (Preisach)",
+  "other": "Water content of soil on wetting and drying",
+  "same": [
+   "pore = domain",
+   "filling and emptying suction = up and down switching fields",
+   "suction = outer field",
+   "water content = magnetisation"
+  ],
+  "rule": "Many switches with separate on and off limits follow one common input.",
+  "known": "From two main curves all inner loops follow: predicts water content after any wet-dry history.",
+  "formulas": "Soil: theta(psi) = double integral of f(psi_d,psi_w)*g(psi), g = full/empty switch, empties at psi_d, fills at psi_w < psi_d. Magnet: M(H) = double integral of P(a,b)*g(H), up at a, down at b < a. Same with H = -psi (high suction acts like a low field).",
+  "example": "Thresholds spread evenly over 0<=psi_w<=psi_d<=1: from full, dry to 0.5, rewet to 0.25; the switch sum gives water share 0.8125 (main drying curve at 0.5: 0.75)."
+ }
+]
