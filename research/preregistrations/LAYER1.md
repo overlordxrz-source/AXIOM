@@ -53,7 +53,7 @@ All in `results/LAYER1/worlds/` (same situations, laws, fields and entries, inve
 |only the broad kind shared in this way|.49|+.076|5 of 10; **LAW 0 of 10**|
 |only groups of about five laws shared|.60|+.099|8 of 10; *LAW 6 of 10: the word means "finer than the kind"*|
 **So a planted average gain of about .15 is found safely, one of .06 in 6 of 10.** A smaller true gain will probably be missed.
-@@FULL@@
+**The complete program once through every kind of world, 19 lots** (`full_a`, `full_b`): *hidden* law found in 3 of 3 (gain about .15, LAW yes); only the kind shared: V1 yes, LAW no; nothing (2), copies of one thing (1), one author's mark (2), relatives left out (1): silent in 6 of 6; law plain to all: silent in 1, **a false yes in 1** (gain .051 at a very good untrained state). So over all fresh worlds with a plain law 3 of 42 passed. *A yes with a gain near the margin is therefore weak evidence and will be called so.*
 
 ## Known beforehand
 [INNER1](INNER1.md) and [INNER2](INNER2.md) scored *untrained, only divided* states on these texts: at step 29 the partner is among the first five for .495, at step 36 for .462, words .351 (553 of the 788 situations, other pools). So untrained states will probably beat words at a middle step; that is why this is not a verdict. While trying the program from start to end on made-up states I saw the figure for shared words on the real texts with the present questions: .426 (first five .561). I have not seen any trained map, any figure per law, or the names at steps other than 42.

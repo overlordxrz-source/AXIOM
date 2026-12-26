@@ -1,0 +1,231 @@
+##### nothing seed 12 strength 1
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.157 | 0.240
+  untrained         0.182 | 0.264
+  only divided      0.142 | 0.193
+  trained step 0    0.182 | 0.262
+  untrained step 0  0.175 | 0.245
+  reworded          0.160 | 0.232
+  words             0.175 | 0.245
+  self-taught       0.171 | 0.268
+  partners by lot   0.170, highest 0.184, spread 0.007
+V1 against partners by lot p 0.950; against untrained -0.025 (95% -0.046 to -0.004), laws 38 to 45, p 0.9922; against only divided +0.015 (95% -0.003 to +0.034), laws 45 to 39, p 0.0537 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.9985, against only divided p 0.0952
+   within the own kind, sorter 1 (.5 = by chance): trained 0.479, untrained 0.495, only divided 0.486, words 0.487 | trained against the better proof of both: p 0.9717
+   within the own kind, sorter 2 (.5 = by chance): trained 0.485, untrained 0.498, only divided 0.488, words 0.487 | trained against the better proof of both: p 0.9619
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.494, untrained 0.502, only divided 0.483, words 0.477 | p 0.8574
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.204 against 0.212 when not shown, 69 laws, p 0.9941
+beside
+   trained against words: -0.018 (95% -0.043 to +0.007), laws 40 to 44, p 0.9385
+   untrained against words: +0.007 (95% -0.022 to +0.036), laws 43 to 41, p 0.2803
+   only divided against words: -0.033 (95% -0.062 to -0.004), laws 39 to 45, p 0.9834
+   trained against trained step 0: -0.024 (95% -0.048 to +0.000), laws 40 to 44, p 0.9766
+   untrained against untrained step 0: +0.007 (95% -0.022 to +0.036), laws 43 to 41, p 0.2803
+   trained step 0 against untrained step 0: +0.006 (95% -0.031 to +0.043), laws 40 to 44, p 0.3643
+   reworded against untrained: -0.022 (95% -0.050 to +0.006), laws 36 to 48, p 0.9492
+   trained against reworded: -0.003 (95% -0.032 to +0.026), laws 45 to 39, p 0.6104
+   self-taught against untrained: -0.011 (95% -0.031 to +0.009), laws 36 to 47, p 0.8809
+   trained against self-taught: -0.014 (95% -0.027 to -0.000), laws 43 to 41, p 0.9775
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.063, untrained 0.085, only divided 0.035, words 0.063 | 1/place: trained 0.064, untrained 0.088, only divided 0.050, words 0.070
+   chosen by "trained" (step, size, share of partners, curve): [((2, 64, 0.3, (0.1, 2)), 2), ((1, 256, 0.3, (0.03, 3)), 1), ((2, 64, 0.3, (0.03, 2)), 1), ((2, 64, 0.3, (0.1, 3)), 1)] | guessed partners that are right: 0.02 | "untrained": [((2, 64, 0, (0.1, 3)), 3), ((2, 64, 0, (0.03, 3)), 3), ((1, 256, 0, (0.03, 3)), 2)] | "only divided", step: [(1, 6), (2, 4)]
+
+##### entry seed 12 strength 1.5
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.179 | 0.270
+  untrained         0.179 | 0.271
+  only divided      0.189 | 0.275
+  trained step 0    0.168 | 0.253
+  untrained step 0  0.163 | 0.269
+  reworded          0.177 | 0.266
+  words             0.163 | 0.269
+  self-taught       0.174 | 0.262
+  partners by lot   0.176, highest 0.184, spread 0.005
+V1 against partners by lot p 0.450; against untrained +0.000 (95% -0.012 to +0.012), laws 39 to 44, p 0.4971; against only divided -0.010 (95% -0.045 to +0.025), laws 43 to 41, p 0.7236 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.4975, against only divided p 0.7187
+   within the own kind, sorter 1 (.5 = by chance): trained 0.491, untrained 0.506, only divided 0.532, words 0.490 | trained against the better proof of both: p 0.8936
+   within the own kind, sorter 2 (.5 = by chance): trained 0.493, untrained 0.505, only divided 0.527, words 0.504 | trained against the better proof of both: p 0.8867
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.507, untrained 0.516, only divided 0.548, words 0.489 | p 0.9629
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.240 against 0.238 when not shown, 69 laws, p 0.3887
+beside
+   trained against words: +0.016 (95% -0.018 to +0.050), laws 44 to 40, p 0.1504
+   untrained against words: +0.016 (95% -0.012 to +0.044), laws 48 to 36, p 0.1084
+   only divided against words: +0.026 (95% +0.003 to +0.048), laws 42 to 42, p 0.0156
+   trained against trained step 0: +0.011 (95% -0.015 to +0.038), laws 37 to 47, p 0.1875
+   untrained against untrained step 0: +0.016 (95% -0.012 to +0.044), laws 48 to 36, p 0.1084
+   trained step 0 against untrained step 0: +0.005 (95% -0.013 to +0.022), laws 39 to 45, p 0.3486
+   reworded against untrained: -0.002 (95% -0.008 to +0.004), laws 45 to 39, p 0.7510
+   trained against reworded: +0.002 (95% -0.008 to +0.012), laws 41 to 43, p 0.3467
+   self-taught against untrained: -0.005 (95% -0.025 to +0.015), laws 42 to 41, p 0.6035
+   trained against self-taught: +0.005 (95% -0.019 to +0.029), laws 41 to 42, p 0.3232
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.711, untrained 0.754, only divided 0.444, words 0.077 | 1/place: trained 0.589, untrained 0.624, only divided 0.312, words 0.069
+   chosen by "trained" (step, size, share of partners, curve): [((1, 256, 0.3, (0.8, 3)), 2), ((2, 256, 0.3, (0.4, 2)), 2), ((1, 256, 0.3, (0.4, 2)), 2), ((2, 256, 0.6, (0.4, 2)), 1)] | guessed partners that are right: 0.06 | "untrained": [((1, 256, 0, (0.4, 2)), 4), ((2, 256, 0, (0.4, 2)), 3), ((1, 256, 0, (0.8, 3)), 3)] | "only divided", step: [(1, 10)]
+
+##### open seed 11 strength .2
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.513 | 0.663
+  untrained         0.504 | 0.673
+  only divided      0.197 | 0.307
+  trained step 0    0.174 | 0.249
+  untrained step 0  0.177 | 0.257
+  reworded          0.512 | 0.678
+  words             0.177 | 0.257
+  self-taught       0.514 | 0.664
+  partners by lot   0.503, highest 0.517, spread 0.006
+V1 against partners by lot p 0.100; against untrained +0.009 (95% -0.018 to +0.036), laws 48 to 33, p 0.2461; against only divided +0.316 (95% +0.274 to +0.358), laws 75 to 9, p 0.0010 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.2547, against only divided p 0.0000
+   within the own kind, sorter 1 (.5 = by chance): trained 0.831, untrained 0.822, only divided 0.542, words 0.510 | trained against the better proof of both: p 0.0186
+   within the own kind, sorter 2 (.5 = by chance): trained 0.815, untrained 0.811, only divided 0.534, words 0.510 | trained against the better proof of both: p 0.0801
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.820, untrained 0.820, only divided 0.525, words 0.501 | p 0.4727
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.493 against 0.483 when not shown, 69 laws, p 0.0049
+beside
+   trained against words: +0.336 (95% +0.279 to +0.393), laws 79 to 5, p 0.0010
+   untrained against words: +0.327 (95% +0.265 to +0.389), laws 77 to 7, p 0.0010
+   only divided against words: +0.020 (95% -0.008 to +0.049), laws 43 to 41, p 0.0605
+   trained against trained step 0: +0.338 (95% +0.282 to +0.394), laws 80 to 4, p 0.0010
+   untrained against untrained step 0: +0.327 (95% +0.265 to +0.389), laws 77 to 7, p 0.0010
+   trained step 0 against untrained step 0: -0.002 (95% -0.009 to +0.004), laws 39 to 45, p 0.7754
+   reworded against untrained: +0.009 (95% -0.030 to +0.047), laws 41 to 41, p 0.3164
+   trained against reworded: +0.000 (95% -0.023 to +0.024), laws 45 to 37, p 0.4844
+   self-taught against untrained: +0.010 (95% -0.007 to +0.028), laws 39 to 42, p 0.1201
+   trained against self-taught: -0.002 (95% -0.025 to +0.022), laws 48 to 32, p 0.5566
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.465, untrained 0.479, only divided 0.113, words 0.099 | 1/place: trained 0.334, untrained 0.345, only divided 0.106, words 0.086
+   chosen by "trained" (step, size, share of partners, curve): [((1, 256, 0.3, (0.1, 3)), 3), ((2, 256, 0.3, (0.1, 3)), 3), ((1, 256, 0.6, (0.1, 3)), 2), ((2, 256, 0.6, (0.1, 3)), 2)] | guessed partners that are right: 0.26 | "untrained": [((2, 256, 0, (0.1, 3)), 6), ((1, 256, 0, (0.1, 3)), 4)] | "only divided", step: [(1, 9), (2, 1)]
+
+##### open seed 12 strength .25
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.721 | 0.856
+  untrained         0.669 | 0.799
+  only divided      0.169 | 0.239
+  trained step 0    0.182 | 0.262
+  untrained step 0  0.175 | 0.245
+  reworded          0.671 | 0.800
+  words             0.175 | 0.245
+  self-taught       0.683 | 0.826
+  partners by lot   0.672, highest 0.696, spread 0.011
+V1 against partners by lot p 0.050; against untrained +0.051 (95% -0.006 to +0.109), laws 41 to 27, p 0.0264; against only divided +0.551 (95% +0.506 to +0.597), laws 83 to 1, p 0.0010 -> YES
+   sign tests by parts; by the other unit: against untrained p 0.0021, against only divided p 0.0000
+   within the own kind, sorter 1 (.5 = by chance): trained 0.921, untrained 0.905, only divided 0.495, words 0.487 | trained against the better proof of both: p 0.0938
+   within the own kind, sorter 2 (.5 = by chance): trained 0.919, untrained 0.901, only divided 0.511, words 0.487 | trained against the better proof of both: p 0.0303
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.912, untrained 0.896, only divided 0.505, words 0.477 | p 0.0117
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.742 against 0.730 when not shown, 69 laws, p 0.0820
+beside
+   trained against words: +0.545 (95% +0.496 to +0.594), laws 82 to 2, p 0.0010
+   untrained against words: +0.494 (95% +0.447 to +0.541), laws 79 to 5, p 0.0010
+   only divided against words: -0.006 (95% -0.021 to +0.008), laws 47 to 37, p 0.8145
+   trained against trained step 0: +0.539 (95% +0.490 to +0.588), laws 81 to 3, p 0.0010
+   untrained against untrained step 0: +0.494 (95% +0.447 to +0.541), laws 79 to 5, p 0.0010
+   trained step 0 against untrained step 0: +0.006 (95% -0.031 to +0.043), laws 40 to 44, p 0.3643
+   reworded against untrained: +0.001 (95% -0.045 to +0.048), laws 37 to 37, p 0.4736
+   trained against reworded: +0.050 (95% +0.002 to +0.098), laws 45 to 27, p 0.0078
+   self-taught against untrained: +0.013 (95% -0.019 to +0.046), laws 32 to 29, p 0.2627
+   trained against self-taught: +0.038 (95% -0.009 to +0.085), laws 42 to 21, p 0.0127
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.606, untrained 0.585, only divided 0.099, words 0.063 | 1/place: trained 0.487, untrained 0.467, only divided 0.076, words 0.070
+   chosen by "trained" (step, size, share of partners, curve): [((2, 256, 0.6, (0.1, 3)), 6), ((2, 256, 0.3, (0.1, 3)), 3), ((1, 256, 0.6, (0.1, 3)), 1)] | guessed partners that are right: 0.40 | "untrained": [((2, 256, 0, (0.1, 3)), 6), ((1, 256, 0, (0.1, 3)), 3), ((2, 256, 0, (0.03, 2)), 1)] | "only divided", step: [(1, 6), (2, 4)]
+
+##### cousins-in seed 11 strength .4
+training situations, laws, tested situations, questions, smallest and largest pool: from (697, 120, 70, 50, 48, 66) to (718, 128, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.670 | 0.866
+  untrained         0.638 | 0.805
+  only divided      0.506 | 0.680
+  trained step 0    0.135 | 0.184
+  untrained step 0  0.135 | 0.197
+  reworded          0.631 | 0.813
+  words             0.135 | 0.197
+  self-taught       0.644 | 0.810
+  partners by lot   0.639, highest 0.648, spread 0.005
+V1 against partners by lot p 0.050; against untrained +0.032 (95% +0.006 to +0.058), laws 51 to 23, p 0.0107; against only divided +0.163 (95% +0.119 to +0.207), laws 68 to 15, p 0.0010 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.0421, against only divided p 0.0000
+   within the own kind, sorter 1 (.5 = by chance): trained 0.905, untrained 0.885, only divided 0.830, words 0.456 | trained against the better proof of both: p 0.0049
+   within the own kind, sorter 2 (.5 = by chance): trained 0.896, untrained 0.879, only divided 0.829, words 0.477 | trained against the better proof of both: p 0.0137
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.866, untrained 0.843, only divided 0.775, words 0.466 | p 0.0215
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.695 against 0.704 when not shown, 69 laws, p 0.8672
+beside
+   trained against words: +0.534 (95% +0.491 to +0.577), laws 82 to 2, p 0.0010
+   untrained against words: +0.502 (95% +0.455 to +0.550), laws 83 to 1, p 0.0010
+   only divided against words: +0.371 (95% +0.305 to +0.437), laws 80 to 4, p 0.0010
+   trained against trained step 0: +0.535 (95% +0.497 to +0.573), laws 82 to 2, p 0.0010
+   untrained against untrained step 0: +0.502 (95% +0.455 to +0.550), laws 83 to 1, p 0.0010
+   trained step 0 against untrained step 0: -0.001 (95% -0.010 to +0.009), laws 44 to 39, p 0.5615
+   reworded against untrained: -0.007 (95% -0.021 to +0.008), laws 36 to 33, p 0.8125
+   trained against reworded: +0.038 (95% +0.001 to +0.076), laws 46 to 27, p 0.0215
+   self-taught against untrained: +0.007 (95% -0.017 to +0.030), laws 31 to 33, p 0.3242
+   trained against self-taught: +0.025 (95% -0.004 to +0.055), laws 47 to 24, p 0.0449
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.599, untrained 0.606, only divided 0.472, words 0.092 | 1/place: trained 0.426, untrained 0.397, only divided 0.326, words 0.087
+   chosen by "trained" (step, size, share of partners, curve): [((1, 256, 1, (0.1, 1)), 7), ((2, 256, 1, (0.1, 1)), 1), ((1, 256, 0.3, (0.1, 1)), 1), ((1, 256, 0.6, (0.1, 1)), 1)] | guessed partners that are right: 0.23 | "untrained": [((1, 256, 0, (0.1, 1)), 10)] | "only divided", step: [(1, 10)]
+
+##### hidden seed 13 strength .8
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.671 | 0.794
+  untrained         0.526 | 0.699
+  only divided      0.523 | 0.687
+  trained step 0    0.158 | 0.240
+  untrained step 0  0.160 | 0.239
+  reworded          0.591 | 0.740
+  words             0.160 | 0.239
+  self-taught       0.538 | 0.696
+  partners by lot   0.535, highest 0.552, spread 0.009
+V1 against partners by lot p 0.050; against untrained +0.145 (95% +0.075 to +0.215), laws 58 to 22, p 0.0010; against only divided +0.148 (95% +0.077 to +0.219), laws 63 to 19, p 0.0020 -> YES
+   sign tests by parts; by the other unit: against untrained p 0.0000, against only divided p 0.0000
+   within the own kind, sorter 1 (.5 = by chance): trained 0.896, untrained 0.814, only divided 0.822, words 0.473 | trained against the better proof of both: p 0.0010
+   within the own kind, sorter 2 (.5 = by chance): trained 0.895, untrained 0.813, only divided 0.822, words 0.479 | trained against the better proof of both: p 0.0010
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.900, untrained 0.831, only divided 0.837, words 0.482 | p 0.0010
+   may be called LAW, not only the broad kind: YES
+control (insensitive), the tested law shown in training: 0.686 against 0.695 when not shown, 69 laws, p 0.8535
+beside
+   trained against words: +0.511 (95% +0.427 to +0.594), laws 81 to 3, p 0.0010
+   untrained against words: +0.366 (95% +0.301 to +0.430), laws 77 to 7, p 0.0010
+   only divided against words: +0.363 (95% +0.281 to +0.444), laws 76 to 8, p 0.0010
+   trained against trained step 0: +0.513 (95% +0.444 to +0.582), laws 82 to 2, p 0.0010
+   untrained against untrained step 0: +0.366 (95% +0.301 to +0.430), laws 77 to 7, p 0.0010
+   trained step 0 against untrained step 0: -0.002 (95% -0.042 to +0.038), laws 39 to 30, p 0.5498
+   reworded against untrained: +0.065 (95% +0.025 to +0.104), laws 54 to 26, p 0.0039
+   trained against reworded: +0.080 (95% +0.015 to +0.146), laws 49 to 28, p 0.0020
+   self-taught against untrained: +0.011 (95% -0.018 to +0.041), laws 42 to 34, p 0.2441
+   trained against self-taught: +0.134 (95% +0.062 to +0.205), laws 58 to 21, p 0.0010
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.676, untrained 0.472, only divided 0.507, words 0.063 | 1/place: trained 0.469, untrained 0.329, only divided 0.350, words 0.066
+   chosen by "trained" (step, size, share of partners, curve): [((1, 256, 1, (0.4, 2)), 4), ((1, 256, 1, (0.8, 3)), 2), ((2, 256, 1, (0.8, 3)), 2), ((2, 256, 1, (0.8, 2)), 1)] | guessed partners that are right: 0.22 | "untrained": [((2, 256, 0, (0.4, 0.5)), 4), ((2, 256, 0, (0.8, 1)), 3), ((2, 256, 0, (0.8, 2)), 2)] | "only divided", step: [(2, 9), (1, 1)]
+
+##### hgroups seed 11 strength .8
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.491 | 0.672
+  untrained         0.428 | 0.592
+  only divided      0.432 | 0.590
+  trained step 0    0.172 | 0.268
+  untrained step 0  0.163 | 0.243
+  reworded          0.486 | 0.672
+  words             0.163 | 0.243
+  self-taught       0.450 | 0.598
+  partners by lot   0.432, highest 0.443, spread 0.006
+V1 against partners by lot p 0.050; against untrained +0.063 (95% +0.023 to +0.103), laws 60 to 22, p 0.0039; against only divided +0.060 (95% +0.019 to +0.101), laws 58 to 23, p 0.0039 -> YES
+   sign tests by parts; by the other unit: against untrained p 0.0032, against only divided p 0.0049
+   within the own kind, sorter 1 (.5 = by chance): trained 0.746, untrained 0.683, only divided 0.682, words 0.524 | trained against the better proof of both: p 0.0020
+   within the own kind, sorter 2 (.5 = by chance): trained 0.778, untrained 0.718, only divided 0.718, words 0.536 | trained against the better proof of both: p 0.0020
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.812, untrained 0.745, only divided 0.746, words 0.517 | p 0.0029
+   may be called LAW, not only the broad kind: YES
+control (insensitive), the tested law shown in training: 0.564 against 0.561 when not shown, 69 laws, p 0.3750
+beside
+   trained against words: +0.329 (95% +0.251 to +0.406), laws 79 to 5, p 0.0010
+   untrained against words: +0.266 (95% +0.194 to +0.338), laws 69 to 15, p 0.0010
+   only divided against words: +0.269 (95% +0.191 to +0.347), laws 67 to 17, p 0.0010
+   trained against trained step 0: +0.320 (95% +0.229 to +0.410), laws 76 to 8, p 0.0010
+   untrained against untrained step 0: +0.266 (95% +0.194 to +0.338), laws 69 to 15, p 0.0010
+   trained step 0 against untrained step 0: +0.009 (95% -0.010 to +0.028), laws 36 to 46, p 0.1865
+   reworded against untrained: +0.057 (95% +0.030 to +0.085), laws 57 to 24, p 0.0010
+   trained against reworded: +0.006 (95% -0.034 to +0.045), laws 49 to 33, p 0.3838
+   self-taught against untrained: +0.021 (95% +0.007 to +0.036), laws 49 to 24, p 0.0049
+   trained against self-taught: +0.042 (95% -0.000 to +0.083), laws 58 to 22, p 0.0293
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.514, untrained 0.430, only divided 0.444, words 0.106 | 1/place: trained 0.382, untrained 0.300, only divided 0.299, words 0.099
+   chosen by "trained" (step, size, share of partners, curve): [((2, 64, 1, (0.4, 3)), 4), ((2, 256, 1, (0.8, 3)), 3), ((2, 64, 1, (0.1, 2)), 2), ((2, 64, 1, (0.03, 1)), 1)] | guessed partners that are right: 0.14 | "untrained": [((2, 256, 0, (0.8, 0.5)), 10)] | "only divided", step: [(2, 10)]
+
