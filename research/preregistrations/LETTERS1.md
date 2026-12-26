@@ -14,5 +14,8 @@ The same reading at half right stands beside it; if it differs, the verdict is c
 **What it cannot say.** It does not separate the join from what else came with practising that pair first. The networks are the same 16 as before, so F coming back is a repeat of the transfer, not of the training.
 **Forecast:** join .30 · letters .15 · both .25 · undecided or not read .30. The two marks agree: .60.
 
+## Review (08:11)
+[Established with caveats](../reviews/REVIEW_LETTERS_SIDE.md). The rule says "join", but it cannot tell a ready product from a kept order of the letters, so the word is not used as a finding. The runs behind F were on record before the freeze ("new examples" was wrong for them); with new ones the verdict is the same. Safe: the letters in *any* order do not carry the advantage.
+
 ## Result (07:08, not reviewed yet)
 **Verdict: join, firm** (D 8 of 8 pairs at both marks), but the four forms without the product are far from zero one by one, so "the product is the whole cause" is not shown. *Added 07:17: in the form that keeps the order and only puts d between (xdy) most of the advantage stays, 1.13 against 1.35; the verdict leans on the reversed forms ([numbers](../../results/DING2/side1/capped.txt)).* [Reading](../../results/DING2/ROUTE.md), last section.

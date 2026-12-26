@@ -8,5 +8,8 @@
 **Rivals it leaves open.** (1) Words with b first might just be hard, and hardness might stretch the ratio; printed beside: the same for words that begin with a, c and d. (2) The same 16 networks: that *training* leaves a side behind is not repeated, only the transfer. (3) What inside the network carries the side is not looked at.
 **Forecast:** supported .80; firm, if supported, .85.
 
+## Review (08:11)
+[The verdict "not shown" stands, "firm" does not](../reviews/REVIEW_LETTERS_SIDE.md): the test was too weak (about 12% for a factor of 1.6, not 90%). "All 15 orders" was wrong: 14; dbca contains bc.
+
 ## Result (07:08, not reviewed yet)
 **Verdict: not shown, firm** (R = -.21, p = .82; half right +.09, p = .35). ~~The guess is dropped.~~ 118 of 240 runs hit the limit of 3,000 updates. *Corrected 07:17: the limit bends both marks, so this is "not supported", not "refuted" ([numbers](../../results/DING2/side1/capped.txt)).* [Reading](../../results/DING2/ROUTE.md), last section.
