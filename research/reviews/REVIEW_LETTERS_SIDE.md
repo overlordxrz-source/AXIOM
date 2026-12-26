@@ -19,3 +19,4 @@
 6. PENDING.
 
 **Found besides:** LETTERS1 calls its seed-22 examples "new". All 64 runs on the fitting words with seed 22 were already on record since 25 December (`results/DING2/route1_review/main.txt`, `fine.txt`; 64 of 64 half-right counts equal). So the first gate (F) was decided before the rule was frozen; only N was new. My run with seed 31 is pending.
+**In so far:** own loop, all 192 LETTERS1 runs equal to the raw file. Limit 15,000: JOIN, F 1.41, N -.90, D 2.31, xdy 1.53. New examples (seed 31): JOIN, F 1.41 (8 of 8), N -.78, D 2.19 (7 of 8), xdy 1.05.

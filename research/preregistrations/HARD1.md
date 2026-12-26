@@ -12,3 +12,14 @@
 **Beside:** two separate calls, one per size, show a bare problem and ask, without solving, which problems outside computing have the same form. Does the solver already name magnets with mixed couplings (spin glass, Ising)? Then the far relative of the sample set brings it no new *link*, at most a reminder.
 **Bad tries.** A try that used a tool, or came back without the last line, is repeated once; the second time it counts as wrong. The transcripts are searched for tool calls. All tries see the start-up text of this project, the same in both arms.
 **Forecast:** 24 arrays, bare at least 3 of 4: .60. 40 arrays, bare at most 2 of 4: .65. Stage 1 picks a size: .40. "Usable" in the end: .28. Both side calls name spin glass or Ising: .90.
+
+## Result (26 December 2026, 07:43): no size picked; by the rule, size is the wrong knob for this solver
+|arrays|bare|told|
+|---|---|---|
+|24|3 of 4|4 of 4|
+|40|1 of 4|2 of 4|
+
+At 24 the problem is too easy alone; at 40 told has 2 of 4 where 3 were asked for. So stage 2 and the size 60 are **not** run ([tries](../../results/HARD1), score with `experiments/hard/score1.py`; no try used a tool, every one gave a number). Four problems per size are few: this stops the search over sizes, it does *not* show that no good size exists.
+**Why, as far as the texts show (read afterwards):** the method was often not used as told. To use it one must first draw the picture from a list of 56 pairs; that is as long and as error-prone as the search it replaces, and told took no fewer tokens than bare (at 24: 23, 40, 40, 66 thousand against 40, 21, 23, 40). *The right view helps only if it makes the work short.* That is a demand on the choice of the build, not of the size.
+**Both side calls named the spin glass first.** For this link a far relative could only remind Haiku of what it knows.
+**Forecasts:** 24 bare at least 3 (.60) yes; 40 bare at most 2 (.65) yes; a size picked (.40) no; usable (.28) no; side calls (.90) yes.
