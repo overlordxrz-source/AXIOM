@@ -24,3 +24,4 @@ All naming calls are told the field to avoid.
 
 ## Run (26 December 2026)
 *08:03, after the first round, before anything was graded:* 80 of 80 calls answered, none used a tool. Seven had another layout ("1." for "1 |", or the call's own wrapper round the text); the reader now takes these as well, nothing else was changed. All 206 stripped and all 206 reworded texts are there (median 28 and 27 words).
+*08:08, before grading:* second round answered, 32 of 32, no tool used. The reader now keeps a field that is written in brackets before a name; it had cut it off for the first name.

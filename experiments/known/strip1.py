@@ -11,7 +11,7 @@ def lines(a,keep=3):
     for l in a.splitlines():
         m=re.match(r'\s*\|?\s*(\d+)\s*(?:\.?\s*\||[.:)])\s*(.*)$',l)
         if m:
-            x=[y.strip() for y in re.sub(r'^\[[^\]]*\]\s*\|?\s*','',m[2].strip().strip('|').strip()).split('|')]
+            x=[y.strip() for y in re.sub(r'^\[[^\]]*\]\s*\|\s*' if keep==3 else r'^\[[^\]]*\]\s*\|?\s*','',m[2].strip().strip('|').strip()).split('|')]   # names keep a field written before them
             if any(x): D[int(m[1])]=x[:keep]
     return D
 NAME="For each one name up to three situations from OTHER fields that have exactly the same mathematical form, the closest first. Name the field and the kind of thing meant, in at most fifteen words each. The field in square brackets is the one to avoid. Do not solve anything, do not use any tool, answer from memory. If you know none, write \"none\". Reply only with one line per number, in this form:\nNUMBER | first | second | third\n\n"
