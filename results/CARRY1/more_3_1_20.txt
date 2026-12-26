@@ -1,0 +1,10 @@
+n=3 K=1 grid 21: insertion best 0.075 first [1]
+  reconstruction                     first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread 1.200
+  weighted sum                       first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread 2.000
+  random slot                        first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread 1.250
+  budget +1                          first [2]        opening loss 1.250  copying loss 1.250 to 1.250  spread -
+  weights 1/3                        first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread 2.250
+  weights 2/3 (outside the theorem)  first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread 1.778
+  threshold known, 1/4               first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread none
+  threshold known, 1/2               first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread none
+  threshold known, 3/4               first [1]        opening loss 1.000  copying loss 1.000 to 1.000  spread none

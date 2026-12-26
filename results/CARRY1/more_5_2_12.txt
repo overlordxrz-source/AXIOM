@@ -1,0 +1,10 @@
+n=5 K=2 grid 13: insertion best 0.030 first [2]
+  reconstruction                     first [2]        opening loss 1.000  copying loss 1.000 to 1.222  spread 1.273
+  weighted sum                       first [2]        opening loss 1.000  copying loss 1.000 to 1.143  spread 2.438
+  random slot                        first [2]        opening loss 1.000  copying loss 1.125 to 1.125  spread 1.375
+  budget +1                          first [1, 3]     opening loss 1.111  copying loss 1.111 to 1.481  spread -
+  weights 1/3                        first [2]        opening loss 1.000  copying loss 1.523 to 1.523  spread 5.062
+  weights 2/3 (outside the theorem)  first [2]        opening loss 1.000  copying loss 1.221 to 1.221  spread 3.160
+  threshold known, 1/4               first [2]        opening loss 1.000  copying loss 1.000 to 1.000  spread none
+  threshold known, 1/2               first [2]        opening loss 1.000  copying loss 1.750 to 1.750  spread none
+  threshold known, 3/4               first [2]        opening loss 1.000  copying loss 2.000 to 2.000  spread none

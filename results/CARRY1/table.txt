@@ -1,0 +1,25 @@
+base: insertion, n=4, K=2: best 3/104  continuous game 3/104 = 0.029  first queries [2]
+changed ingredient               first query  best       opening loss     copying loss (least, greatest)
+CONTROL loss times 3             [2]          0.087      1.000 to 1.000   1.000 to 1.000
+objective: reconstruction        [2]          0.025      1.000 to 1.000   1.100 to 1.154
+objective: weighted sum          [2]          0.037      1.000 to 1.000   1.058 to 1.410
+slot drawn at random             [2]          0.016      1.000 to 1.000   1.071 to 1.099
+budget 3 instead of 2            [1, 3]       0.013      1.062 to 1.062   1.062 to 2.000
+budget 1 instead of 2            [1]          0.080      1.571 to 1.571   -
+weights shrink by 1/3            [2]          0.013      1.000 to 1.000   2.038 to 2.138
+weights equal                    [1, 2, 3, 4] 0.062      1.000 to 1.000   1.000 to 1.026
+CONTROL weights reversed         [3]          0.028      2.222 to 2.222   4.444 to 4.444
+threshold known before reading:
+   t=0.1 first query [2]            best 0.003 opening loss 1.000 copying loss 8.000 to 8.000
+   t=0.2 first query [2]            best 0.006 opening loss 1.000 copying loss 1.000 to 1.231
+   t=0.3 first query [2]            best 0.009 opening loss 1.000 copying loss 1.000 to 1.333
+   t=0.4 first query [2]            best 0.013 opening loss 1.000 copying loss 1.125 to 1.500
+   t=0.5 first query [2]            best 0.016 opening loss 1.000 copying loss 1.500 to 1.615
+   t=0.6 first query [2]            best 0.013 opening loss 1.000 copying loss 2.000 to 2.000
+   t=0.7 first query [2]            best 0.009 opening loss 1.000 copying loss 2.000 to 2.000
+   t=0.8 first query [2]            best 0.006 opening loss 1.000 copying loss 2.750 to 2.846
+   t=0.9 first query [2]            best 0.003 opening loss 1.000 copying loss 3.000 to 3.000
+grid of 9 values: base 0.028 [2] | average over lists and thresholds: first query [2] best 0.001 by first query ['1.377', '1.000', '1.733', '2.754'] opening loss 1.000 copying loss 1.043 to 1.128
+CONTROL n=3, K=2, insertion to reconstruction ['1.000', '1.000', '1.000', '1.000']
+CONTROL n=3, K=2, insertion to weighted sum ['1.000', '1.000', '1.000', '1.000']
+python3 -B experiments/vc/carry.py  6.16s user 0.14s system 96% cpu 6.549 total

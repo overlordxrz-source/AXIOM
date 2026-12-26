@@ -1,0 +1,10 @@
+n=4 K=2 grid 24: insertion best 0.029 first [2]
+  reconstruction                     first [2]        opening loss 1.000  copying loss 1.100 to 1.154  spread 1.200
+  weighted sum                       first [2]        opening loss 1.000  copying loss 1.058 to 1.410  spread 2.000
+  random slot                        first [2]        opening loss 1.000  copying loss 1.071 to 1.099  spread 1.250
+  budget +1                          first [1, 3]     opening loss 1.062  copying loss 1.062 to 2.000  spread -
+  weights 1/3                        first [2]        opening loss 1.000  copying loss 2.038 to 2.138  spread 3.375
+  weights 2/3 (outside the theorem)  first [2]        opening loss 1.000  copying loss 1.190 to 1.221  spread 2.370
+  threshold known, 1/4               first [2]        opening loss 1.000  copying loss 1.000 to 1.200  spread none
+  threshold known, 1/2               first [2]        opening loss 1.000  copying loss 1.500 to 1.615  spread none
+  threshold known, 3/4               first [2]        opening loss 1.000  copying loss 2.000 to 2.077  spread none
