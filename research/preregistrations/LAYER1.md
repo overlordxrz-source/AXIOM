@@ -30,4 +30,5 @@
 - *V1 yes, V2 no:* the map learns something, but is no better address than words.
 - *V3 no:* what is learned could as well be learned from word vectors.
 **Smallest gain that would show** in 8 of 10 cases: about 8 to 11 points (spread per law .25 to .35).
+**Controls on made-up states** ([output](../../results/LAYER1/controls.txt); same laws, fields and links, 2 divisions, 19 shuffles): no law in the states: V1 says yes in 0 of 6; weak (.3): 0 of 3; stronger (.45): 2 of 3. *So a small effect will be missed.*
 **Limits, known now.** Laws held out can have cousins in training (diffusion, diffusion with loss). One small model. Texts, grouping and links all come from Claude. Known links only.
