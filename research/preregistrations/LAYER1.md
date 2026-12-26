@@ -79,6 +79,33 @@ V1 yes **.25**; LAW yes **.15**; self-taught beats untrained (beside) .15; train
 One small model. Texts, grouping, relatives and kinds all come from Claude agents. Known links only; the fields are not new, the laws are: a *relative* of arm A+ of test T3 ([assessment](../assessments/hrlr/ASSESSMENT.md), section 6), not A+. "Finer than the broad kind" means finer than those two sortings.
 
 ---
+## Result (26 December, run 16:02 to 16:14, one run, 99 lots, no error line; [printout](../../results/LAYER1/score.txt); not yet reviewed)
+**V1: no. LAW: no. "Not shown", and by the reading fixed above: *the untouched model already does this; nothing was learned.***
+|arm|1/place of the first right partner|first five|
+|---|---|---|
+|**trained**|**.571**|.756|
+|**untrained, tuned**|**.563**|.745|
+|only divided by the spread|.589|.766|
+|partners by lot (99)|.567, highest .579||
+|reworded / self-taught|.563 / .571|.747 / .769|
+|taught by one broad kind, sorting 1 / 2|.568 / .561|.745 / .749|
+|word vectors (step 0), trained / untrained|.420 / .421|.558 / .557|
+|names only, trained / untrained|.311 / .308|.442 / .426|
+|shared words|.426|.561|
+
+- **Verdict figures.** Against untrained +.008 (95% -.004 to +.019), p .082, with any part left out at least +.005 (asked: above .035). Against lots p .15. Against *only divided* -.018 (95% -.048 to +.012), p .88. None of the three holds.
+- **What this no excludes.** The interval leaves room for a gain of about .02 for this kind of map, this model and this material, not for a large one. In made-up worlds a planted law was found in 10 of 10 at an average gain of .144 and in 7 of 10 at .058. It does not say that a different layer (not linear, more examples, trained inside the model) learns nothing.
+- **Within the own broad kind** (.5 = by chance): trained .773 and .762, untrained .772 and .758, words .653 and .644. No p at or below .05 for trained against any rival.
+- **Beside, no verdict:** untrained beats words by +.137 (95% +.101 to +.173, 58 laws to 24, p .001) and its own word vectors by +.142 (p .001). This was expected from INNER2, on largely the same texts, and its settings (step, size, curve) were chosen with known pairs of *other* laws. All ten parts of *only divided* chose step 29.
+- **Phrasing is part of it.** With small words, length and signs taken out, untrained falls from .563 to .481 (+.082, p .001), trained to .485. Small words carry some meaning too, so this does not say how much is mere wording. Whether .481 still beats shared words (.426) was not tested.
+- *Self-taught* does not beat untrained (+.007, p .30): no lead there. On names only nothing is gained (+.003, p .41).
+- *The 71 looked-up links:* partner among the first five for .711 trained, .718 untrained, .430 words.
+
+**Forecasts:** V1 yes .25: no. LAW yes .15: no. Self-taught .15: no. Names .30: no. Trained beats words .60: yes. Step 22, 29 or 36 in at least six parts .75: yes (step 29 in at least seven).
+
+**In plain words.** A finished model that nobody taught this already puts situations of one law from different fields closer together than their words do. A simple layer taught with examples of some laws did not make that better for other laws.
+
+---
 ## The attack on the first draft, and what was accepted
 > **14:10, attacked by two fresh agents before registration ([all objections](../../results/LAYER1/check/objections.json), scripts beside it): do not register as written.** The core holds (no leak of tested laws found). To be repaired, all accepted:
 > 1. **Cousin laws** left in training give a false yes (3 of 3 made-up worlds; 33 of 71 links have a close cousin). *Whole families held out*, outer and inner folds. Two agents, each alone, list close pairs from [the laws](../../results/LAYER1/laws_for_sorting.txt) before anything is computed; a pair counts if either names it.

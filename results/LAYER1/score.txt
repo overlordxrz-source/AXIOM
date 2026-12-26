@@ -1,0 +1,42 @@
+training situations, laws, tested situations, questions, smallest and largest pool: from (316, 68, 70, 50, 48, 66) to (642, 107, 89, 87, 64, 87) | laws that decide 84
+1 / place of the first right partner, averaged per law | share among the first five
+  trained           0.571 | 0.756
+  untrained         0.563 | 0.745
+  only divided      0.589 | 0.766
+  same kind 1       0.568 | 0.745
+  same kind 2       0.561 | 0.749
+  trained step 0    0.420 | 0.558
+  untrained step 0  0.421 | 0.557
+  reworded          0.563 | 0.747
+  words             0.426 | 0.561
+  self-taught       0.571 | 0.769
+  names, trained    0.311 | 0.442
+  names, untrained  0.308 | 0.426
+  trained, phrasing out0.485 | 0.655
+  untrained, phrasing out0.481 | 0.644
+  partners by lot   0.567, highest 0.579, spread 0.004
+V1 against partners by lot p 0.150; against untrained +0.008 (95% -0.004 to +0.019), laws 37 to 27, p 0.0820; against only divided -0.018 (95% -0.048 to +0.012), laws 40 to 36, p 0.8838 -> not shown
+   sign tests by parts; by the other unit: against untrained p 0.1286, against only divided p 0.9655
+   gain when any one part is left out: at least +0.005 (must exceed 0.035); gain by part: -0.004 -0.011 +0.001 +0.028 +0.033 -0.013 +0.010 +0.028 +0.001 +0.006
+   within the own kind, sorter 1 (share of wrong ones behind a right one, .5 = by chance, 75 laws): trained 0.773, untrained 0.772, only divided 0.777, same kind 1 0.770, same kind 2 0.771, words 0.653 | p of trained against untrained 0.4297, only divided 0.7402, same kind 1 0.4004, same kind 2 0.4346
+   within the own kind, sorter 2 (share of wrong ones behind a right one, .5 = by chance, 71 laws): trained 0.762, untrained 0.758, only divided 0.761, same kind 1 0.756, same kind 2 0.757, words 0.644 | p of trained against untrained 0.1602, only divided 0.3809, same kind 1 0.0547, same kind 2 0.1533
+   kind only, all questions: same kind 1 against untrained +0.005 (95% -0.006 to +0.016), laws 26 to 26, p 0.1982, same kind 2 against untrained -0.002 (95% -0.006 to +0.002), laws 18 to 26, p 0.8662
+   beside, against close relatives only (.5 = by chance, 81 laws): trained 0.754, untrained 0.749, only divided 0.759, words 0.652 | p 0.8281
+   may be called LAW, not only the broad kind: no
+control (insensitive), the tested law shown in training: 0.603 against 0.597 when not shown, 69 laws, p 0.0273
+beside
+   trained against words: +0.145 (95% +0.103 to +0.187), laws 56 to 26, p 0.0010
+   untrained against words: +0.137 (95% +0.101 to +0.173), laws 58 to 24, p 0.0010
+   only divided against words: +0.163 (95% +0.112 to +0.213), laws 61 to 19, p 0.0010
+   trained against trained step 0: +0.151 (95% +0.115 to +0.186), laws 60 to 19, p 0.0010
+   untrained against untrained step 0: +0.142 (95% +0.103 to +0.181), laws 62 to 18, p 0.0010
+   trained step 0 against untrained step 0: -0.001 (95% -0.012 to +0.010), laws 38 to 37, p 0.5742
+   reworded against untrained: +0.000 (95% -0.008 to +0.009), laws 25 to 28, p 0.4922
+   trained against reworded: +0.008 (95% -0.004 to +0.019), laws 43 to 22, p 0.0811
+   self-taught against untrained: +0.007 (95% -0.019 to +0.034), laws 26 to 25, p 0.2998
+   trained against self-taught: +0.000 (95% -0.028 to +0.029), laws 37 to 26, p 0.4795
+   names, trained against names, untrained: +0.003 (95% -0.025 to +0.030), laws 47 to 35, p 0.4141
+   trained, phrasing out against untrained, phrasing out: +0.004 (95% -0.007 to +0.016), laws 36 to 25, p 0.1895
+   untrained against untrained, phrasing out: +0.082 (95% +0.043 to +0.121), laws 61 to 20, p 0.0010
+   the 71 looked-up links (both sides written by one author), share of sides with the partner among the first five: trained 0.711, untrained 0.718, only divided 0.725, words 0.430 | 1/place: trained 0.578, untrained 0.571, only divided 0.574, words 0.328
+   chosen by "trained" (step, size, share of partners, curve): [((4, 256, 1, (0.8, 2)), 3), ((4, 256, 0.3, (0.4, 0.5)), 2), ((4, 256, 0.3, (0.8, 0.5)), 1), ((4, 256, 1, (0.8, 1)), 1)] | guessed partners that are right: 0.40 | "untrained": [((4, 256, 0, (0.8, 0.5)), 4), ((4, 256, 0, (0.4, 0.5)), 3), ((4, 256, 0, (0.8, 1)), 2)] | "only divided", step: [(4, 10)]
