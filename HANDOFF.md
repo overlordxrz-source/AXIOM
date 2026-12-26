@@ -11,7 +11,7 @@
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
 - *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100.
 - *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1.
-- *Made-up machines (26 December):* BOXES, STUDY1: a plain model uses one fitting note from another trade by itself; two only when told that pieces can be exchanged. STUDY1 is the nearest miss of the line below: 2 of 5 structures found by the model, combined by the layer; limit missed, form supplied by us.
+- *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself; two only when *told* that pieces can be exchanged. STUDY1 is the nearest miss of the line below. CHAIN1's layer finds links by trying a complete list, not by seeing them; [such worlds cannot test seeing](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md).
 - **Never done: one run in which a system finds the link itself, throws out a false one and solves something with it.**
 
 **VC** (every question has N best ways; shared structure decides which)
@@ -29,7 +29,7 @@
 - *Only planned:* DING3 ([draft, section 3](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), [SLIP1](research/ideas/2026-12-26_SLIP1_proposal.md) (a slip in a sum: was the right digit still inside?).
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (26 December 2026, 23:44 EET)
+## NOW (27 December 2026, 00:23 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work since tonight:** state lives in files, not in a chat (this one was compressed 36 times). One unit of work at a time, done by a fresh agent or chat that starts from this page. A program refuses a commit when this page is cut off, or when a registration names nothing already tried or has no line in the list.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. ROOM1 and WHY1 finish as registered. Then real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
@@ -37,10 +37,10 @@
 |work|state|next step|
 |---|---|---|
 |**ROOM1** ([rule](research/preregistrations/ROOM1.md))|running, up to 384 tries, none read; **do not open `run_log.txt`, it prints counts.** Pauses itself below 15% battery on a weak charger, goes on at 30%|at the end: `room.py doubtful`, a fresh agent reads the unclear ones, resume, `room.py read`; then [WHY1](research/preregistrations/WHY1.md) (`why.py pack`, two fresh sorters, `score`), review|
-|**BOXES** ([plan, results](research/preregistrations/BOXES.md), [reviewed](research/reviews/REVIEW_BOXES.md))|Plain Haiku: fitting note 8 of 10, without 1. Two notes needed: pieces alone 0, form alone 0, both 7 of 8. Layer v0: 8, 0, 8 of 8. **Withdrawn:** "they lacked the view, not the data"|open: form against mere pointer; long shelves|
-|**STUDY1** ([plan, result](research/preregistrations/STUDY1.md), reviewed)|**"first complete loop" not met** (66.7%, limit 80%): 2 of 5 true structures found, combined 40 of 40|rival (16 tries, server 48223, `boxkeep/rival_*`): `score_extra.py`, `was_it_there.py`, layer on the same 8|
-|**FORM1** ([plan](research/preregistrations/FORM1.md))|8 tries running (server 48222): is one *shown* exchange enough?|score, apply the rule|
-|**CHAIN1** ([plan](research/preregistrations/CHAIN1.md))|second build of the layer: chains of steps, stretches exchanged. Haiku writes the notes as chains|`chain_read.py CHAINS IDS cells 100`; `make`, 8 tries of the told model, `same8`|
+|**BOXES** ([plan, results](research/preregistrations/BOXES.md), [reviewed](research/reviews/REVIEW_BOXES.md))|Haiku: fitting note 8 of 10, without 1. Two notes: 0; told the form 7 of 8. Layer v0 8 of 8|done|
+|**STUDY1** ([result](research/preregistrations/STUDY1.md))|**"first complete loop" not met** (66.7%, limit 80%). New pair: layer 8, model 3 of 8 (saw it, ran out of tests)|last part under review|
+|**FORM1** ([result](research/preregistrations/FORM1.md))|3 of 16: one shown exchange is not enough|under review|
+|**CHAIN1** ([result](research/preregistrations/CHAIN1.md))|second layer: A yes at the limit, B yes (8 of 8; told model 0 and 1)|`REVIEW_NIGHT1.md` coming ([packet](research/reviews/PACKET_NIGHT1.md)): correct what it overturns|
 |**SLIP1** ([plan](research/preregistrations/SLIP1.md), Ding)|program ready, not run|after ROOM1: `slip1.py pilot`, write, states, read|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN is set aside|reassess|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
