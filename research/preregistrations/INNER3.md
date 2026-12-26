@@ -18,3 +18,13 @@ Beside, no gate: steps 8 to 43, step 42, macOS sentence vectors, words and step 
 
 ## Added 27 December, 00:33: the rules are in (33 and 30), nothing merged, no text written
 Seen by me: their titles and formulas. Added before the merge: (a) five planted entries for the merger, three known rules in other words (at least two must be thrown out as known) and two inexact ones (both must be thrown out), otherwise a fresh merger repeats; (b) a second merger, alone, same list; **the first decides**, the second is reported beside it; if they lead to different verdicts, the result is called fragile.
+
+
+## Result (27 December 2026, 00:46): **VOID by its own control**
+Laws dealt anew needed .77 of the blind tries (limit .80; second merger .78). So the registered run gives **no verdict** on (1), (2), (3). What it printed, for the record only ([score](../../results/INNER3/score.txt), [second merger](../../results/INNER3/score_second.txt)): mean tries blind 151, shared words 47, step 0 30, step 29 13.
+**Why it is void ([look afterwards](../../results/INNER3/why_void.txt), exploratory).** All partners are new texts, but most candidates are old ones, and place and scale were taken from the old texts only. The new texts carry a common mark (written in one go), so the model's inside puts new near new, whatever the law. This helped step 29 (.78) and step 0 (.83) but not shared words (.98): **it leaned towards the arm I expected to win.** My trial on made-up data could not show it, because its "new" texts were drawn from the old ones.
+**With the fault removed, two ways, both chosen after seeing the result:** only new candidates: blind 41, words 12.9, step 0 10.0, step 29 5.3 (controls .97 to .99; words / step 29 geometric 2.2, 1.7 to 2.8); new texts centred on themselves: 15.9 against 46.8 (control .99). So the lead does not look like a product of the fault, but that is a reading after the fact and not a result. The earlier figures (154, 65, 22) pass the same control: 1.03 ([added now](../../results/INNER2/tries_dealt.txt)).
+**Not told by any of this:** 40 of the 42 laws are "widely stated", so *the model has read these likenesses* stays open.
+**Correction to the text above (27 December):** "this matters only where every try costs an experiment of its own" is too narrow; the [review](../reviews/REVIEW_NIGHT1.md) shows that computing time per link is such a cost too, once chains are deep.
+**Next:** one repeat with new laws and one repair fixed beforehand (candidates only from texts of the same run): INNER4.
+Forecasts: void .12, came true. The other three are scored as worded (they "came true") with the note that a void run is no evidence.

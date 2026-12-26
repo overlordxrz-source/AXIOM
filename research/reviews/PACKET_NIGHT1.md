@@ -23,3 +23,5 @@ You did not make this work. Be sceptical: your verdict decides what is passed on
 5. Is the told rival a fair one? What did it know less than the layer? Did its tool or its server hinder it?
 6. Is "thorough searching, not understanding" the right name for the lead?
 7. Is the argument in `research/assessments/2026-12-27_LONG_SHELVES_COUNT.md` sound? It stopped a plan.
+
+*Added after the review: claim 3 also had 3 wrong numbers on 400 true machines; in claim 4 "told everything" should read "told the forms". See [REVIEW_NIGHT1.md](REVIEW_NIGHT1.md).*

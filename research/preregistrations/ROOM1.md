@@ -36,3 +36,11 @@ Tries stop as soon as no further try can change this label (checked against all 
 *After the trial, 19:16, still before any counted try:* room .04; costly .22; no verdict .02; too easy .05; too hard .25; too few .42. These go into the ledger.
 
 *Noted 26 December 2026, 22:14: an agent that was only testing the project's start page opened `results/ROOM1/run_log.txt` for the running speed and saw counts of about the first ten problems, arm alone. It passed no figure on, has no part in this run, and nothing here was changed.*
+
+
+## Result (27 December 2026, 00:43): **too hard**
+352 tries ([all](../../results/ROOM1/tries.jsonl), [log](../../results/ROOM1/run_log.txt)). **1 of 24 usable** (problem 11), 1 open (2), 21 hard, 1 other (8), none easy; [reading](../../results/ROOM1/read.txt), the same [before the corrections](../../results/ROOM1/read_before_corrections.txt). Six doubtful answers were read by a fresh agent; all six stayed as the program had read them, so no further try was needed.
+Alone 3 right of 192 tries, told 17 of 160 (tries stop early, so these shares only describe). Usable by kind of view: formula written out 1 of 15, rule in words 0 of 9.
+**By the rule:** this solver, in this form, is dropped for the coarse look; no second set of problems is written for it. **What it says:** with the right rule put into its hand, this small model still fails almost every one of these problems. Whether a *far relative* would help cannot be tested with a solver that does not even profit from the rule itself. **What it does not say:** anything about HRLR, or about a stronger solver. Whether method or sums failed is WHY1's question.
+**Still owed by the rule, without a gate:** 24 new tries on problem 11 (told, alone, a true but useless rule).
+Forecasts: too hard .25, came true; room .04, costly .22, too few .42, easy or no verdict .07 did not.

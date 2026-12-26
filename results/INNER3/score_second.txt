@@ -1,0 +1,19 @@
+new situations 216 | questions 216 | laws 45 | candidates 584 to 734 | control: laws dealt anew need 0.78 of the blind tries (limit .80)
+blind order (exact)                mean tries  152.6
+shared words                       mean tries   45.0  geometric   11.9  half of the questions within   12  over 100: 0.13
+step 0                             mean tries   31.3  geometric    8.0  half of the questions within    6  over 100: 0.07
+step 8                             mean tries   16.3  geometric    4.0  half of the questions within    2  over 100: 0.03
+step 15                            mean tries   21.3  geometric    5.1  half of the questions within    3  over 100: 0.05
+step 22                            mean tries   24.9  geometric    6.3  half of the questions within    5  over 100: 0.07
+step 29                            mean tries   12.0  geometric    3.5  half of the questions within    2  over 100: 0.02
+step 36                            mean tries   17.5  geometric    4.1  half of the questions within    2  over 100: 0.04
+step 42                            mean tries   19.7  geometric    5.5  half of the questions within    4  over 100: 0.04
+step 43                            mean tries   19.2  geometric    5.6  half of the questions within    4  over 100: 0.03
+words and step 29, places added    mean tries   17.8  geometric    5.1  half of the questions within    4  over 100: 0.04
+macOS sentence vectors             mean tries   65.9  geometric   24.6  half of the questions within   29  over 100: 0.23
+(1) DECIDES: step 29 against shared words    tries divided by 3.38 (95% 2.52 to 4.55), laws 39 to 5, p 0.00005 -> YES
+(2) step 29 against word vectors             tries divided by 2.28 (95% 1.75 to 2.97), laws 35 to 8, p 0.00005 -> YES
+(3) step 29 needs 0.08 of the blind tries -> YES
+VOID
+beside, link widely stated: 42 laws, blind 151, words 42, step 29 11
+beside, link not: 3 laws, blind 176, words 89, step 29 31
