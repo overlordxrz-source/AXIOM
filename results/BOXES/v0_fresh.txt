@@ -1,0 +1,21 @@
+note ropers    build A ('mirror', 'steady'): right
+note harbour   build A ('mirror', 'steady'): right
+note weavers   build B ('crossings', 'jump'): right
+note choir     build B ('crossings', 'jump'): right
+note cairns    build C ('heap', 'belt'): right
+note spice     build C ('heap', 'belt'): right
+note post      build D ('street', 'digits'): right
+note bees      build D ('street', 'digits'): right
+note reapers   build E ('grid', 'jump'): contradicted: 2493
+note printers  build E ('grid', 'jump'): right
+notes turned into a right structure: 9 of 10
+one note, on the shelf                                             {'UNKNOWN': '16 (8%)', 'right': '184 (92%)'}
+one note, NOT on the shelf (nothing carries over)                  {'UNKNOWN': '200 (100%)'}
+two notes, both on the shelf                                       {'UNKNOWN': '35 (7%)', 'right': '445 (93%)'}
+     per pair: {'mirror+jump': 30, 'mirror+belt': 40, 'crossings+digits': 40, 'crossings+belt': 40, 'heap+steady': 40, 'heap+jump': 29, 'heap+digits': 40, 'street+steady': 38, 'street+jump': 28, 'street+belt': 40, 'grid+digits': 40, 'grid+belt': 40} of 40
+two notes, both on the shelf, layer may NOT combine                {'UNKNOWN': '480 (100%)'}
+two notes, only the way of looking on the shelf                    {'UNKNOWN': '403 (84%)', 'right': '77 (16%)'}
+two notes, only the way of moving on the shelf                     {'UNKNOWN': '480 (100%)'}
+broken twin, one note on the shelf                                 {'UNKNOWN': '198 (99%)', 'WRONG': '2 (1%)'}
+broken twin, both notes on the shelf                               {'UNKNOWN': '479 (100%)', 'WRONG': '1 (0%)'}
+lawless                                                            {'UNKNOWN': '200 (100%)'}
