@@ -1,0 +1,229 @@
+{
+ "sorted": [
+  {
+   "id": 0,
+   "setup": "100-3*(100-84)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "With three times the absorption the new one absorbs 3 * 16% = 48%."
+  },
+  {
+   "id": 1,
+   "setup": "1/12*1000",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Far from the wall the rods are 12 nm apart on average, and the wall does not change the mean number per length."
+  },
+  {
+   "id": 2,
+   "setup": "0.15*(35/sqrt(80**2+35**2))/((145-35)/sqrt(60**2+(145-35)**2))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "Sea leg: sqrt(60^2 + 110^2) = 115.3 km"
+  },
+  {
+   "id": 3,
+   "setup": "100*(1-sqrt((1-(1-(3*(1-0.84)+0.84)))**2/(2*(1-(3*(1-0.84)+0.84)))))",
+   "setup_repaired": "100*(1+(1-(1-(3*(1-0.84)+0.84)))**2/(2*(1-(3*(1-0.84)+0.84)))-sqrt(((1-(1-(3*(1-0.84)+0.84)))**2/(2*(1-(3*(1-0.84)+0.84))))**2+2*(1-(1-(3*(1-0.84)+0.84)))**2/(2*(1-(3*(1-0.84)+0.84)))))",
+   "rule_used": "wrongly",
+   "first_wrong": "A' = 3 \\times A_0 = 3 \\times 0.16 = 0.48"
+  },
+  {
+   "id": 4,
+   "setup": "-101",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Tracing the domain states from the end of Run 3 ($-101\\text{ kA/m}$):"
+  },
+  {
+   "id": 5,
+   "setup": "0.15*((145-35)/sqrt(60**2+(145-35)**2))/(35/sqrt(80**2+35**2))",
+   "setup_repaired": "0.15*(35/sqrt(80**2+35**2))/((145-35)/sqrt(60**2+(145-35)**2))",
+   "rule_used": "rightly",
+   "first_wrong": "Solving for c: c = 0.15 * 0.8779/0.4008 = 0.3286."
+  },
+  {
+   "id": 6,
+   "setup": "1/(12*10**-6)*10**-6",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "(one with its left end at $x \\approx 0$, and potentially another with its left end at $x \\approx 3\\text{ nm}$)"
+  },
+  {
+   "id": 7,
+   "setup": "0.15*(80-60)/2",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Let $C$ denote the constant per-tonne cost charged by the ships."
+  },
+  {
+   "id": 8,
+   "setup": "3*32.0",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "From this relation, the order $n$ of reflection corresponds directly to the deflection angle: $$\\alpha_n = n \\cdot \\alpha_1$$"
+  },
+  {
+   "id": 9,
+   "setup": "(318+(90+78)+96+18)**2/(318**2+(90+78)**2+96**2+18**2)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "Initial total sales: $318 + 96 + 90 + 78 + 18 = 590$ million euros."
+  },
+  {
+   "id": 10,
+   "setup": "1000*(1/(12-8)*exp(-11/(12-8))+1/(12-8)*((11-8)/(12-8))*exp(-(11-8)/(12-8)))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\frac{1}{4} e^{-2.75} = 0.25 e^{-2.75} \\approx 0.01727\\text{ nm}^{-1}"
+  },
+  {
+   "id": 11,
+   "setup": "(318+96+90+78+18)**(2/3)/((318**2+96**2+90**2+78**2+18**2)/(318+96+90+78+18)**2)**(1/3)",
+   "setup_repaired": "1/((318**2+96**2+90**2+78**2+18**2)/(318+96+90+78+18)**2)",
+   "rule_used": "wrongly",
+   "first_wrong": "\\text{Total Sales} = 318 + 96 + 90 + 78 + 18 = 590 \\text{ million euros}"
+  },
+  {
+   "id": 12,
+   "setup": "0.15*sqrt(35**2+80**2)/sqrt((145-35)**2+60**2)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\text{Island coordinates: } (145, 60)"
+  },
+  {
+   "id": 13,
+   "setup": "-101",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "From $-40\\text{ mT}$ to $-20\\text{ mT}$: $\\mathcal{M}$ transitions from $-72\\text{ kA/m}$ to $-159\\text{ kA/m}$."
+  },
+  {
+   "id": 14,
+   "setup": "100*2*(1-0.84)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The un-reflected light that reaches the ground is $L - 0.84L = 0.16L$, which is absorbed."
+  },
+  {
+   "id": 15,
+   "setup": "1/sqrt((318**2+96**2+(90+78)**2)/(318+96+90+78+18)**2)",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "\\text{Total sales} = 318 + 96 + 90 + 78 + 18 = 590 \\text{ million euros}"
+  },
+  {
+   "id": 16,
+   "setup": "(318+96+90+78+18)**2/(318**2+96**2+(90+78)**2+18**2)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\text{Total} = 318 + 96 + 90 + 78 + 18 = 590\\text{ million euros}"
+  },
+  {
+   "id": 17,
+   "setup": "2*degrees(asin(3*sin(radians(32.0/2))))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "$\\theta_3 = \\arcsin(0.8269) = 52.1^\\circ$."
+  },
+  {
+   "id": 18,
+   "setup": "100*(1/(12-8)*exp(-11/(12-8))+1/(12-8)*((11-8)/(12-8))*exp(-(11-8)/(12-8)))",
+   "setup_repaired": "1000*(1/(12-8)*exp(-11/(12-8))+1/(12-8)*((11-8)/(12-8))*exp(-(11-8)/(12-8)))",
+   "rule_used": "rightly",
+   "first_wrong": "One micrometre is 100 nm, so the density is 10.46 per micrometre."
+  },
+  {
+   "id": 19,
+   "setup": "2*degrees(asin(3/2*sin(radians(32.0/2))))",
+   "setup_repaired": "2*degrees(asin(3*sin(radians(32.0/2))))",
+   "rule_used": "rightly",
+   "first_wrong": "\\sin\\theta_3 = \\frac{3}{2}\\sin\\theta_1 = \\frac{3}{2}\\sin(16.0^\\circ)"
+  },
+  {
+   "id": 20,
+   "setup": "2*degrees(asin(3*sin(radians(32.0/2))))",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "\\alpha_{\\text{third}} = \\arcsin(0.8269137) \\approx 55.76^\\circ"
+  },
+  {
+   "id": 21,
+   "setup": "0.15",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "Let the long straight coast lie along the $x$-axis with the sea to the left (negative $x$-direction) and the land to the right (positive $x$-direction)"
+  },
+  {
+   "id": 22,
+   "setup": "1/(12*10**-6)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "\\rho = \\lim_{L \\to \\infty} \\frac{N(L)}{L}"
+  },
+  {
+   "id": 23,
+   "setup": "-101",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "Field raised from $-480$ to $+80\\text{ mT}$ (magnetisation goes from $-480$ to $+297\\text{ kA/m}$)"
+  },
+  {
+   "id": 24,
+   "setup": "(1/(12-8)*exp(-11/(12-8))+1/(12-8)*((11-8)/(12-8))*exp(-(11-8)/(12-8)))/1000",
+   "setup_repaired": "(1/(12-8)*exp(-11/(12-8))+1/(12-8)*((11-8)/(12-8))*exp(-(11-8)/(12-8)))*1000",
+   "rule_used": "rightly",
+   "first_wrong": "Since neighbouring rods cannot overlap, free gaps $g$ between consecutive rods must satisfy $g \\ge L = 8\\text{ nm}$."
+  },
+  {
+   "id": 25,
+   "setup": "(0.15*sqrt(35**2+80**2)+0.15*(145-35))/((145-35)/(145-35))",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "The island lies $145\\text{ km}$ further east at $(145, 0)$."
+  },
+  {
+   "id": 26,
+   "setup": "degrees(asin(3/2*sin(radians(32.0))))-32.0",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "The angle between the incident beam and the diffracted beam defines the scattering vector $\\mathbf{K}$: $$\\Delta K = 2\\sin\\theta = 2\\sin(32.0^\\circ)$$"
+  },
+  {
+   "id": 27,
+   "setup": "3*32.0",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "The order of the reflection multiplies the angle."
+  },
+  {
+   "id": 28,
+   "setup": "(318+96+(90+78)+18)**2/(318**2+96**2+(90+78)**2+18**2)",
+   "setup_repaired": null,
+   "rule_used": "rightly",
+   "first_wrong": "Total = 318 + 96 + 168 + 18 = 590."
+  },
+  {
+   "id": 29,
+   "setup": "100*((1+0.84)/2)/(1+3*(1-0.84)/2)",
+   "setup_repaired": null,
+   "rule_used": "not",
+   "first_wrong": "At the bottom of the thickness, only a fraction is transmitted (the remainder is absorbed)."
+  },
+  {
+   "id": 30,
+   "setup": "100*(1-1/3+sqrt(5/9))",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "**Absorption per unit depth, $I_{\\text{abs}}$:** $16\\%$"
+  },
+  {
+   "id": 31,
+   "setup": "-480+360-360+440-440",
+   "setup_repaired": null,
+   "rule_used": "wrongly",
+   "first_wrong": "starts at complete negative saturation, $h = -480\\text{ kA/m}$, $m = -480\\text{ kA/m}$."
+  }
+ ],
+ "notes": "All 32 ids are covered. I ran the distinct lines with python3; four were not run separately (8 and 27: 3*32.0; 16 and 28: same arithmetic as 9). Judgement calls:\n\n- id 3: the setup line does NOT evaluate. sqrt gets -2.7225 and raises ValueError. The attempt writes 1-(0.48+0.84)=0.68; done exactly this is -0.32, and its last step R=1-sqrt(q) then has no real value. I kept the exact line rather than carry the wrong 0.68. Its repaired line undoes only the wrong solving of q=(1-R)^2/(2R), and gives -312.5.\n- id 26: setup_repaired is null. The attempt does turn '2 sin(theta3) = 3 x 2 sin(theta1)' into a factor 3/2, but the relation around it (32 degrees taken as the beam-plane angle) is already wrong. Undoing only the factor would give asin of a number above 1.\n- ids 4, 13, 23: the answer is read off from run 3's end value, so the line is just -101. Treat these as null if a read-off value should not count as a calculation.\n- id 21: the line is the bare 0.15. The attempt's own equation is -0.15 - c = 0, from which it states c = 0.15; I kept what it states.\n- id 31: 360 and 440 are the attempt's own field steps, kept as numbers. It writes -480+440 = +60; exact sums give -480 at the end, not its -380.\n- id 11: it uses the index from before the merger, and that is kept in both lines. The repaired line only undoes the wrong solving of N*(X/Total)^2 with Total = N*X.\n- ids 11 and 29: the final rounding to a whole number is left out.\n- id 29: the line follows the attempt's own R = S/(1+A), not the given rule, so closeness to a correct value would not show that the rule was used.\n- ids 6 and 22: unit factors are kept as the attempts have them. No repaired line, because the relation used (density = 1/mean spacing at that place) is not the given one.\n- ids 5 and 19: marked 'rightly' because the rule is stated correctly as an equation; the later step is undone in setup_repaired.\n- first_wrong is the literally first wrong statement, which is not always the one that decides the answer. In id 12 the deciding one is 'the total cost per tonne must satisfy: Cost_land = Cost_sea'. In id 13 it is Step 3 (from +36 to -72). In id 6 it is 'equivalent to a 1D lattice of rods with an effective average spacing'.\n\nI opened only sheet_2.json, changed no file and used no other agent."
+}

@@ -21,7 +21,7 @@ def value(e):
         t=ast.parse(e.strip(),mode='eval'); assert all(isinstance(n,OK) for n in ast.walk(t)) and len(e)<2000; own={n.id for n in ast.walk(t) if isinstance(n,ast.Name) and isinstance(n.ctx,ast.Store)}
         assert all(n.id in F or n.id in own for n in ast.walk(t) if isinstance(n,ast.Name)); return float(eval(compile(t,'x','eval'),{'__builtins__':{}},F))
     except Exception: return None
-def right(x,v): return v is not None and (abs(v-x['answer'])<1e-6 if x['whole'] else R.right(x,v))
+def right(x,v): return v is not None and (abs(v-x['answer'])<1e-6 if x['whole'] else abs(v-x['answer'])<=.001*abs(x['answer']))      # stricter than ROOM1's 2%: an exact line has no rounding to excuse
 def kind(x,s):
     """E1: the try's own set-up, computed without mistakes, gives the right answer. E2: so it does once a slip in units, copying or solving is undone. M: it does not. N: no line that can be computed"""
     a,b=value(s.get('setup')),value(s.get('setup_repaired')); return 'E1' if right(x,a) else 'E2' if right(x,b) else 'N' if a is None else 'M'

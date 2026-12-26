@@ -1,0 +1,16 @@
+sorter 1: planted tries sorted rightly 8 of 8 []
+sorter 2: planted tries sorted rightly 8 of 8 []
+both sorters agree on 24 of 24
+alone wrong {'E1': 1, 'E2': 0, 'M': 10, 'N': 0, 'split': 0} | METHOD RIGHT, carried out wrongly 1 · METHOD WRONG 10 · CANNOT BE TOLD 0 | rule used: {'not': 7, 'rightly': 1, 'wrongly': 3}
+alone right {'E1': 1, 'E2': 0, 'M': 0, 'N': 0, 'split': 0} | METHOD RIGHT, carried out wrongly 1 · METHOD WRONG 0 · CANNOT BE TOLD 0 | rule used: {'not': 1}
+told wrong {'E1': 2, 'E2': 2, 'M': 6, 'N': 1, 'split': 0} | METHOD RIGHT, carried out wrongly 4 · METHOD WRONG 6 · CANNOT BE TOLD 1 | rule used: {'rightly': 4, 'wrongly': 7}
+told right {'E1': 1, 'E2': 0, 'M': 0, 'N': 0, 'split': 0} | METHOD RIGHT, carried out wrongly 1 · METHOD WRONG 0 · CANNOT BE TOLD 0 | rule used: {'rightly': 1}
+alone of these cut off: {'E1': 0, 'E2': 0, 'M': 0, 'N': 0, 'split': 0}
+told of these cut off: {'E1': 0, 'E2': 0, 'M': 0, 'N': 0, 'split': 0}
+ 25 with perfect arithmetic, right of 8 (estimate): alone 4.0, told 0.0 
+ 26 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+ 27 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 4.0 
+ 28 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 4.0 
+ 29 with perfect arithmetic, right of 8 (estimate): alone 4.0, told 4.0 
+ 30 with perfect arithmetic, right of 8 (estimate): alone 0.0, told 0.0 
+with every number computed rightly in both arms: told would lead on 0 problems, alone on 0 | difference 0 -> no calculator run on these grounds

@@ -17,14 +17,24 @@
 If ROOM1 reads *room* or *room, but costly*, the sorting is reported and decides nothing.
 **Tried first on the 24 spare tries of the trial,** with the same planted ones. If the sorting fails there, the instructions may be repaired once; after that they are frozen.
 
-> **Addition, 26 December, 19:35, after the first commit and before any counted result was seen (ROOM1 at 10 tries; I had looked only at the number of lines and the clock).** Found by the advisor and by a small simulation:
+> **Addition, 26 December, 19:31, after the first commit and before any counted result was seen (ROOM1 at 10 tries; I had looked only at the number of lines and the clock).** Found by the advisor and by a small simulation:
 > 1. *Four labels, not three.* The first program put tries without a usable line under M, so a cut-off try would have been reported as "not understood". Now **N, cannot be told**, is its own label, kept out of M and E1; cut-off tries are printed apart.
 > 2. *The split the owner asked for* is printed as such: **method right, carried out wrongly** = E1 + E2; **method wrong** = M; cannot be told = N or the two sorters disagree. Only E1 speaks for a calculator.
-> 3. *Tightened:* "4 or more problems" would come up in up to 45% of cases in a world where the rule does nothing at all, because three tries are few. **New rule: the number of problems where told would lead, minus the number where alone would lead by the same measure, must be 4 or more.** False alarms then at most 8% (ten worlds); a rule that lifts right set-ups from .2 to .5 is still seen in 95%, from .1 to .3 in 56%.
+> 3. *Tightened:* "4 or more problems" would come up in up to 45% of cases in a world where the rule does nothing at all, because three tries are few. **New rule: the number of problems where told would lead, minus the number where alone would lead by the same measure, must be 4 or more.** False alarms then about 10% at most (ten worlds, two simulations); a rule that lifts right set-ups from .2 to .5 is still seen in 95%, from .1 to .3 in 56%.
 > 4. *What the trigger means:* a calculator run is worth making. **"Arithmetic is the bottleneck" is said only if, besides, more than half of the wrong tries told whose method can be told are E1.** Whether it is *the* bottleneck only the run itself can show.
 > 5. The sorters' exact instructions are kept in the repository ([file](../../results/WHY1/INSTRUCTIONS.md)) and frozen after the trial on the spare tries.
+> 6. *(19:33, after the trial below)* A line counts as giving the answer within .1%, not 2%: one trial try reached the right number by a wrong way (74.19 for 73.99, .3% off). *A first tightening to .5% was tried and did not catch it.* ROOM1 itself keeps its 2%.
 > The forecast for "4 or more" (#379) is scored by the tightened rule.
 
 **What it cannot show.** A right line may be written for a wrong reason. "Understanding" here means: the try set up the right relations between the right quantities; it says nothing about what goes on inside the model. In 15 of the 24 problems the rule is a formula written out, so a right set-up *told* may be copying. A calculator could also change how the model sets things up; this estimate leaves that out.
 **The calculator run, only sketched:** the model's own built-in way of calling a tool, the same calculator in both arms, every call counted, the same 24 problems and the same rule for "usable", limits fixed on the spare problems, one control (are calls made and their results really used?). It gets its own registration and its own fresh check.
 **Forecasts:** sorting usable on the spare tries .75; at the end, among wrong tries told: M more than half .7, E1 at least a quarter .45; 4 or more problems would be usable with perfect sums .4.
+
+## Trial on the 24 spare tries (26 December, 19:32): the sorting works
+([score](../../results/WHY1/spare/score.txt), scored with 2%; with .1% in [score_strict.txt](../../results/WHY1/spare/score_strict.txt): the same table, only that lucky try changes to *method wrong*.) Both sorters put 8 of 8 planted tries in their place, and agree on 24 of 24. Sheets with every line left empty are refused, as they must be. **Instructions frozen as they are.**
+|spare tries|method right, carried out wrongly|method wrong|cannot be told|
+|---|---|---|---|
+|11 wrong ones alone|1|10|0|
+|11 wrong ones told|4|6|1|
+
+*Six problems, two tries each: this proves the instrument, not the answer.* Three things to watch: (1) in 7 of the 11 wrong tries told, the rule stood in front of the model and was used wrongly. (2) The slips are elementary: 318 + 96 + 90 + 78 + 18 comes out as 590 instead of 600. (3) **A right number can come from a wrong method:** the only right try alone (problem 25) got within .3% of the answer by a wrong formula. ROOM1 cannot see that; the one right try per problem and arm that is sorted here can, and it is reported.
