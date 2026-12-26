@@ -5,6 +5,7 @@
 ## NOW (26 December 2026, 00:07 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account), by the owner's word of 25 December ([message](research/directives/2026-12-25_PRIMARY_AGAIN_WIPE_AND_ASTRA.md)). Any other session: do not write, commit or start programs.
 **The owner's open requests, newest first:**
+-1. **"Everything yes, you have full autonomy"** ([message and what it covers](research/directives/2026-12-26_EVERYTHING_YES.md), 26 December): small local training for roadmap questions and tries of Claude models on the HRLR test problems are allowed, each registered first. Not: publication, money, larger downloads, sealed fields, the two lines stopped by a safety filter.
 0. **Yes to both questions, passed on as Astra's draft** ([message](research/directives/2026-12-25_YES_TO_OEIS_AND_CLOSING.md), 17:13): loop field closed for the wipe test; look into OEIS, read-only, a few megabytes, about 200 entries, reserved fields respected; four levels kept apart (same numbers, same build, method carries over, best method carries over); when does a cheapest route exist; VC as two separate propositions; prepare for independent review. **No training.** Astra's [review of v3](research/external/astra_2026-12-25_v3/AXIOM-v3-outside-review.md) of the five HRLR tests.
 1. VC and HRLR restated ([message](research/directives/2026-12-25_VC_AND_HRLR_RESTATED.md), 12:43): done, see the table. Older requests of 25 December (stop forgetting, Astra's v2, count only): done and told.
 
