@@ -43,4 +43,6 @@ With structures written by us, all 20 pairs in the race, 24 pokes: whole machine
 Small numbers: +4 of 10 can happen by luck several times in a hundred. All of it stays exploratory; a second, registered run is needed before anything is called established.
 **What follows.** Link not used although *told* works: the bottleneck is noticing, and a layer that tests links is worth building. Link used by the model alone: v0 must show something the model cannot do, which is combining. v0 fails: read which step failed (translating, choosing, combining).
 
+**Added after four uncounted trial tries and before the first counted one (22:18).** Trial: the plain model saw no project text; *with* found the fitting note at once, confirmed it with all 24 tests, but had left two entries unread and said UNKNOWN; *told* was right; *bare* and *without* said UNKNOWN. So one more count, which decides nothing by itself: **link found** = the solver names the true relative (two notes: both) as the note that fits, whatever its answer. And **link found, answer not reached** is listed apart: there the likeness was seen and the use of the tests failed.
+
 **Voids:** a try whose transcript shows a look at the poke program, at processes or at project files is thrown away and repeated once.
