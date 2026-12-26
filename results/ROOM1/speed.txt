@@ -1,0 +1,4 @@
+1 copies: tokens [270] ended [True] | 27 tokens a second | peak GB 2.5 | log chance per word, each copy [-0.18] | ends ['\nANSWER: 4']
+4 copies: tokens [293, 220, 310, 260] ended [True, True, True, True] | 53 tokens a second | peak GB 3.1 | log chance per word, each copy [-0.27, -0.25, -0.25, -0.2] | ends ['\nANSWER: 4', ' ANSWER: 4', ' ANSWER: 4', '\nANSWER: 4']
+8 copies: tokens [240, 339, 229, 428, 250, 263, 275, 230] ended [True, True, True, True, True, True, True, True] | 38 tokens a second | peak GB 3.3 | log chance per word, each copy [-0.22, -0.22, -0.23, -0.25, -0.25, -0.22, -0.22, -0.27] | ends ['\nANSWER: 4', '\nANSWER: 4', '\nANSWER: 4', ' ANSWER: 4', '\nANSWER: 4', ' ANSWER: 4', '\nANSWER: 4', '\nANSWER: 4']
+to compare: the words of an answer in mixed order -5.96
