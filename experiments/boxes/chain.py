@@ -119,6 +119,8 @@ def shelf_for(m, r, lack=False):
     """builds on the shelf (four of the five), with every piece needed or, if lack, with one needed piece missing"""
     has = lambda sh: {BUILDS[b][0] for b in sh} >= set(m["looks"]) and m["move"] in {BUILDS[b][1] for b in sh}
     ok = [sh for k in (4, 3) for sh in itertools.combinations(BUILDS, k) if has(sh) != lack and (k == 4 or lack)]
+    if lack:      # a piece that is not really lacking: steady is jump with equal amounts; mirror next to digits is digits again
+        ok = [sh for sh in ok if not (m["move"] == "steady" and m["move"] not in {BUILDS[b][1] for b in sh} and "jump" in {BUILDS[b][1] for b in sh}) and not (m["move"] == "digits" and m["form"] != "in-out" and m["looks"][-1] == "mirror")]
     return r.choice([s for s in ok if len(s) == max(map(len, ok))]) if ok else None
 def own_chains():
     """written by us, only to test this program: note k -> looking, moving, back"""

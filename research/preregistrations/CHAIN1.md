@@ -1,4 +1,4 @@
-# CHAIN1: the layer without a built-in form (second build of the HRLR layer, small, exploratory; 26 December 2026, fixed at 23:45)
+# CHAIN1: the layer without a built-in form (second build of the HRLR layer, small, exploratory; 26 December 2026, fixed at 23:38)
 **Nearest tried:** [BOXES](BOXES.md), [EXTEND1](EXTEND1.md), [MAPS1](MAPS1.md), [X6_reuse](../reviews/REVIEW_X6_reuse.md), different now: the first layer (v0, BOXES) had "a way of looking and a way of moving" built in, and exactly this form was what the plain model lacked. In MAPS1 an editor that changes stored rules piece by piece was the strong rival nobody beat; **this layer is such an editor**, across trades. X6_reuse left correct *pieces* untested.
 **Which question:** HRLR as an architecture: how little has to be built in for structures from different fields to be put together and tried? **Rival explanations:** (1) it works only because the world has the form we built in: so there are forms v0 cannot express; (2) a plain model that is told the same form in words does as well: it is told. **What the outcome changes:** if the layer only equals the told model, its use is price and refusal, and the next step is a model *with* the layer; if it leads, we have a first thing the layer can do and the model cannot.
 
@@ -14,7 +14,7 @@ A known solution is a **chain of steps**; a step is fixed (one-to-one on 0 to 40
 |**in-out**|look in by one numbering, move, go out by **another**|1 or 2|no|
 |**stacked**|two numberings one after the other, move, both back|1 or 2|no|
 
-Shelves of four notes from four builds with every needed piece; false ones: a needed piece lacking, broken twins (a quarter of the results dealt anew), lawless. The chains are written by Claude Haiku from the ten notes of BOXES (told: "write what happens to the number as steps one after the other"; not told: looking and moving). A program throws out a chain that contradicts the note's own 16 strokes; no repair by hand.
+Shelves of four notes from four builds with every needed piece; false ones: a needed piece lacking (cases left out in which another piece can stand in for it: *steady* is *jump* with equal amounts; *mirror* next to *digits* is *digits* again), broken twins (a quarter of the results dealt anew), lawless. The chains are written by Claude Haiku from the ten notes of BOXES (told: "write what happens to the number as steps one after the other"; not told: looking and moving). A program throws out a chain that contradicts the note's own 16 strokes; no repair by hand.
 
 ## Reading, fixed before the chains are written
 100 machines per cell.
