@@ -27,3 +27,12 @@ Builds in an order drawn by lot (seed 20261226); for each one entry. A fresh che
 |3|strict count at least 75|.20|
 |4|wide count at least 75|.40|
 |5|more than a third of the builds need change over time|.60|
+
+## Added on 26 December, 02:10: the lists are in, nothing is merged or counted yet
+**What came in:** 269, 344 and 278 entries, 891 in all; by their own count the collectors see 209, 252 and 203 different rules. I have seen their form, their reports and these totals, not the entries. That is far more than I expected; forecast 3 was probably far too low. Nothing in the verdict is changed for it.
+**Deviations.**
+1. *Not purely from memory.* Collectors 1 and 3 asked the stronger adviser model that belongs to this setup. Collector 3 got a list of candidate links from it before starting (66 of its 278 entries); collector 1 got headings and later deletions. So "alone" was not kept.
+2. *"Known" is weaker than the title says.* In about 200 entries the collector cannot name who states the link, and for 68 of them collector 3 recalls nobody who does: these are its own pairings. The frozen rule for an entry does not ask for a source; that is stage 2's first question. So a high count here says "can be named", **not** "is known".
+**Two things beside the verdict, without a vote.**
+- *A second merger* with the same task, alone, on the same mixed list in another order. The first one decides, as frozen. If the two fall on different sides of 75, that is said, and the first verdict is called fragile.
+- *A narrower count:* builds with at least one counting entry whose collector had no doubt about who states the link (no "not sure", "no statement", "not recalled" in that field).
