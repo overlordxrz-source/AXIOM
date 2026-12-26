@@ -49,3 +49,18 @@ Small numbers: +4 of 10 can happen by luck several times in a hundred. All of it
 
 ## Outside help found in 14 tries (26 December 2026, 22:46; written before the repeats)
 All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json), [scored](../../results/BOXES/solver1.txt)). **Fault of mine:** the agents had an "advisor" at hand, a stronger model, and 14 of the 50 asked it once. One lawless try mistyped the path and made no test. "The same solver" does not hold for these 15. **Rule, for all 15 whatever they answered:** each is repeated once on the same machine with the same text, fresh tests, and calls for help forbidden; the repeat takes its place in the main table. Both tables are shown. Of STUDY1 five tries had begun, four with such a call: all are void, the study starts anew with the same ban.
+
+## Clean table (23:02) and one further control, fixed before it is run
+|arm|right|wrong|UNKNOWN|the layer v0 on the very same machines and shelves|
+|---|---|---|---|---|
+|bare|0 of 5|0|5|-|
+|without the fitting note|1 of 10|0|9|0 right, 10 refused|
+|**with** it|**8 of 10**|0|2|8 right, 2 UNKNOWN|
+|told|5 of 5|0|0|-|
+|two notes needed, not on the shelf|0 of 4|0|4|0 right, 4 refused|
+|two notes needed, **both on the shelf**|**0 of 8**|0|8|**8 right**|
+|broken twins|-|0 of 5|5|5 refused|
+|lawless|-|0 of 3|3|3 refused|
+
+([scored](../../results/BOXES/solver1_clean.txt); first table with the 15 spoiled tries: without 2, with 8, bare 1, two notes 1.) By the rules above: room yes; link used by the model itself yes (+7 of 10; all seven machines that differ speak for *with*); combining by the model itself not shown; v0 meets its limits.
+**The most obvious objection:** the layer was *built* to combine a way of looking with a way of moving; the plain model was never told that such a thing is possible. So: **hint control**, the same 8 machines and shelves, fresh tests, and one more sentence in the task: "One thing is known about such apparatuses in general: an apparatus may take its way of numbering from one workshop and its way of moving from another." *At least 4 of 8 right:* the model can combine once it knows the form; then v0 adds only the form and the bookkeeping. *At most 1:* carrying it out is beyond it as well. Between: undecided. My odds for at least 4: .55.
