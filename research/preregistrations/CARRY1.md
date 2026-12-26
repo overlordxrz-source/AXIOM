@@ -14,3 +14,6 @@ For each change: the set of best first queries; **opening loss** = best result a
 
 **Forecasts** (logged #382 to #386): the objective leaves the best first queries unchanged, both times (.7) · a budget one larger makes the two sets of best first queries *disjoint* (.9; proved for the continuous game) · average instead of worst case changes the set (.55) · copying insertion's method to reconstruction costs at most 10% in the best case (.8) · the greatest opening loss comes from budget, weights or yardstick, not from the objective (.8).
 **What would make me drop the idea of a short list:** the objective costs as much as the others.
+
+---
+**Result:** [reading](../../results/CARRY1/READING.md), corrected after a [review](../reviews/REVIEW_CARRY1.md): the first conclusion ("only the budget moves the best first query") held for one size only and is withdrawn. Stop condition partly met.
