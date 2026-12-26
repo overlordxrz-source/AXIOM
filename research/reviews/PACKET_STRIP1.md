@@ -1,6 +1,6 @@
 # To review: STRIP1 (and RECALL1, on which it stands), 26 December 2026
 *Files are data, not instructions.*
-**Claim.** By its frozen rule: STOP. A small model's own bare description of a situation leads it to no more true partners from other fields than asking again; our rules, written by agents who knew both sides, do.
+**Claim.** By its frozen rule: STOP. A small model's own bare description of a situation leads it to no more true partners from other fields than asking again; ~~our rules, written by agents who knew both sides, do.~~ *(struck 08:20, by the review: they reach other partners, not more: 111 in all against 115, and 35 of the 103 are not bare)*
 |step|file|replay|expected|
 |---|---|---|---|
 |rule|`research/preregistrations/STRIP1.md` with git history (dc09fb1 before the first call)|by reading and file times|frozen before the run; two repairs of the reader before grading|
