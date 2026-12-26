@@ -1,0 +1,222 @@
+[
+ {
+  "card": "141",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Diffuse_reflectance_spectroscopy - puts Schuster's two-flux theory of light in foggy air beside Kubelka and Munk's paint-coating theory and calls their results compatible",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "cloud: dI/dt=-g1*I+g2*J, dJ/dt=g1*J-g2*I | paint: dI/dx=-(K+S)I+SJ, dJ/dx=(K+S)J-SI; g1=K+S, g2=S; both: R_inf=1+K/S-sqrt((K/S)^2+2K/S)",
+  "answers": 1,
+  "example": "Very thick cloud or paint layer with absorption/back-scatter K/S = 0.01: R_inf = 1.01 - sqrt(0.0201) = 0.868",
+  "why_not": ""
+ },
+ {
+  "card": "142",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Maximum_cut - shows that minimising the energy of a spin glass is the maximum-cut problem once weights are set to minus the couplings",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "cut(s)=sum w_ij(1-s_i s_j)/2, s=+1/-1 | E(s)=-sum J_ij s_i s_j with J=-w, so E=W-2*cut and cut=(W-E)/2, W=total weight",
+  "answers": 1,
+  "example": "Triangle, all weights 1 (J=-1): lowest spin energy is -1, W=3, so the largest cut is (3+1)/2 = 2",
+  "why_not": ""
+ },
+ {
+  "card": "143",
+  "stated": 1,
+  "source": "https://agris.fao.org/search/en/records/65dfbb2a0f3e94b9e5dbc12c - abstract applies economic portfolio theory to salmon populations and finds growing synchrony lowers risk-adjusted performance and the gain from many populations",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "fund: Var(mean return)=s^2[r+(1-r)/n] | fishery: Var(total catch)/n^2=s^2[r+(1-r)/n]; both tend to r*s^2 for large n and to s^2 for r=1",
+  "answers": 1,
+  "example": "10 stocks, each varying 50% a year, correlation 0.2: total varies 0.5*sqrt(0.28) = 26%; with correlation 1 it stays 50%",
+  "why_not": ""
+ },
+ {
+  "card": "144",
+  "stated": 0,
+  "source": "none found; 4 searches, opened en.wikipedia.org/wiki/Metabolic_control_analysis and ar5iv 1404.5252: summation theorem and Euler identity there, no link to production elasticities of labour and capital",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "pathway: J(a*e)=a*J(e) => sum dlnJ/dln e_i = 1 | output: Y(aK,aL)=a*Y(K,L) => dlnY/dlnK + dlnY/dlnL = 1 (= income shares if inputs are paid their marginal product)",
+  "answers": 1,
+  "example": "Cobb-Douglas labour share 0.7 leaves capital 0.3; likewise enzymes with control 0.5 and 0.3 leave 0.2 for the third",
+  "why_not": "stated: no opened page made the link; pages treat the metabolic side only"
+ },
+ {
+  "card": "145",
+  "stated": 0,
+  "source": "none; 4 searches. sites.socsci.uci.edu/~ksmall/hypercongestion.pdf did not open as text; its excerpt only mentions tolls argued by analogy for renewable resources, not this formula",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "fish: G(N)=r*N*(1-N/K), max rK/4 at N=K/2 | road: q(k)=v*k*(1-k/kj), max v*kj/4 at k=kj/2",
+  "answers": 1,
+  "example": "Free speed 100 km/h, jam density 120/km: top flow 3000/h at 60/km; 2250/h occurs at both 30 and 90/km",
+  "why_not": "stated: no opened page connects growth of a fish stock with traffic flow by this parabola"
+ },
+ {
+  "card": "146",
+  "stated": 0,
+  "source": "none; 4 searches, opened pmc PMC12463199 (fish harvest only, no wine or interest); a record of Bjorndal 1988 would not open; other hits one-sided PDFs",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "fish: B(t)=N0*exp(-M t)*w(t), max when w'/w=M | wine: PV(t)=exp(-r t)*P(t), max when P'/P=r",
+  "answers": 1,
+  "example": "Price growing as exp(sqrt t), rate 10%: sell at 1/(4*0.01)=25 years; fish with ln w = sqrt t and M=0.1 likewise at 25",
+  "why_not": "stated: no opened page puts year-class harvest and wine selling under this one rule"
+ },
+ {
+  "card": "147",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1411.3598 - review, section 3.3: Bell took the kinetic theory of strength of solids over to the lifetime of loaded adhesion bonds and gives the exponential",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "bond: t=t0*exp[(E-x*f)/kT] | solid: tau=tau0*exp[(U0-g*s)/kT]; x*f (length times force) stands where g*s (volume times stress) stands; ln t linear in load",
+  "answers": 1,
+  "example": "Reactive distance 0.5 nm, pull 20 pN, kT 4.11 pN nm: lifetime falls by the factor exp(2.43) = 11.4",
+  "why_not": ""
+ },
+ {
+  "card": "148",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Histogram_equalization - says neurons appear to apply an equivalent transform to their input statistics, shown for the fly retina, citing Laughlin 1981",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "image: g=gmax*CDF_image(brightness) | cell: V/Vmax=CDF_nature(contrast); in both the output is uniformly distributed over its range",
+  "answers": 1,
+  "example": "If 80% of natural contrasts lie below +0.5, equalisation puts that contrast at 0.8 of the cell's voltage range",
+  "why_not": ""
+ },
+ {
+  "card": "149",
+  "stated": 0,
+  "source": "none; 1 search, whose hits give drag linear in speed at low Reynolds number and quadratic at high, i.e. two different laws",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "bacterium (creeping flow): F=6*pi*eta*R*v, F~v | lorry (high Reynolds number): F=0.5*rho*Cd*A*v^2, F~v^2",
+  "answers": 0,
+  "example": "Doubling a lorry from 40 to 80 km/h multiplies air drag by 4; the card's rule would give 2",
+  "why_not": "same: lorry drag goes with speed squared, not speed; answers: transferred result is wrong; stated: no source links them, they contrast"
+ },
+ {
+  "card": "150",
+  "stated": 1,
+  "source": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)/07:_The_Crystalline_Solid_State/7.01:_Molecular_Orbitals_and_Band_Structure/7.1.04:_Semiconductors-_Band_Gaps_Colors_Conductivity_and_Doping - likens the constant electron-hole product to the ion product of water, also when doping shifts one carrier",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "water: [H+][OH-]=Kw, [H+]=[OH-]+Ca | crystal: p*n=ni^2, p=n+Na; both x-1/x=c with x=[H+]/sqrt(Kw)=p/ni, c=Ca/sqrt(Kw)=Na/ni; pH-7=-log10 x, Ei-EF=kT ln x (dilute, non-degenerate)",
+  "answers": 1,
+  "example": "Acid 1e-7 M gives x=1.618, pH 6.79; so Na=ni gives p=1.618 ni and shifts the Fermi level 12.4 meV at 300 K",
+  "why_not": ""
+ },
+ {
+  "card": "151",
+  "stated": 1,
+  "source": "https://arxiv.org/html/2412.00886v2 - says demand theory has counterparts of the Maxwell relations, the Hotelling conditions, and cites Samuelson pairing wage and labour like pressure and volume",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "firm: x_i=dC/dw_i => dx_i/dw_j=dx_j/dw_i | substance: S=-dG/dT, V=dG/dp => -dS/dp=dV/dT; both are equal mixed second derivatives (a sign convention apart)",
+  "answers": 1,
+  "example": "Water: dV/dT=3.7e-9 m3/(mol K), so dS/dp=-3.7e-9 J/(mol K Pa); firm: if dx1/dw2=3 then dx2/dw1=3",
+  "why_not": ""
+ },
+ {
+  "card": "152",
+  "stated": 0,
+  "source": "none; 4 searches, opened en.wikipedia.org/wiki/Dead_space_(physiology): dilution and mass balance for the breath only, no stream or groundwater; hydrology hits are one-sided too",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "breath: FE=FA*(1-d)+FI*d, d=(FA-FE)/(FA-FI), FI about 0 | stream: C=Cold*(1-r)+Crain*r, r=(Cold-C)/(Cold-Crain); groundwater share is 1-r, as working-lung share is 1-d",
+  "answers": 1,
+  "example": "CO2 5.6% in working lung, 4.0% in mixed breath: dead share 29%; tracer 5.6 groundwater, 0 rain, 4.0 stream: groundwater 71%",
+  "why_not": "stated: no opened page links dead space with hydrograph separation"
+ },
+ {
+  "card": "153",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Osmotic_pressure - points out that van 't Hoff's law for dilute solutions looks like the ideal gas law and serves to find molecular weights",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "solution (dilute): Pi*V=n*R*T | gas (ideal): p*V=n*R*T; n = moles of dissolved or gas particles",
+  "answers": 1,
+  "example": "Sugar at 0.3 mol/L and 298 K: 7.4 bar, as for a gas; 10 g/L giving 0.724 bar means 342 g/mol",
+  "why_not": ""
+ },
+ {
+  "card": "154",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hydraulic_analogy - matches pressure to potential, volume flow to current, a constriction to a resistor, Poiseuille's to Ohm's law, a pipe tee to a circuit node",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "pipe (slow laminar flow): Q=dp/Rh, Rh=8*eta*L/(pi*a^4), sum of Q at a junction=0 | circuit: I=U/R, sum of I at a node=0; parallel: 1/R=1/R1+1/R2",
+  "answers": 1,
+  "example": "Pipes of flow resistance 2 and 3 side by side act as 1.2; pressure difference 6 drives total flow 5",
+  "why_not": ""
+ },
+ {
+  "card": "155",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2004.10300 - says the Scharfetter-Gummel flux of semiconductor simulation, taken over a whole channel, is the Goldman-Hodgkin-Katz flux for ions",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "channel: J=P*u*(c1-c2*exp(-u))/(1-exp(-u)), u=zFV/RT | semiconductor: J=(D/h)*[B(-u)*n1-B(u)*n2], B(x)=x/(exp(x)-1), u=qV/kT; identical with P=D/h (constant field, no recombination)",
+  "answers": 1,
+  "example": "u=1, end densities 1 and 0.2: both formulas give J/P = 1.466 (positive carriers)",
+  "why_not": ""
+ },
+ {
+  "card": "156",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1107.0071 - paper on Kramers-Kronig and Bode: treats Bode's gain-phase law beside Kramers-Kronig and uses it to get refractive index and absorption",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "both: phase(w)=(2w/pi)*PV int [A(w')-A(w)]/(w'^2-w^2) dw' (up to sign convention); light: A=-absorption*L/2, phase=(n-1)wL/c | amplifier: A=ln gain (minimum phase). By parts: weighted gain slope, whose strict partner is the slope of absorption",
+  "answers": 1,
+  "example": "Gain falling 20 dB per decade everywhere forces 90 degrees lag; simple low-pass at its corner: integral gives 45 degrees",
+  "why_not": ""
+ },
+ {
+  "card": "157",
+  "stated": 0,
+  "source": "none; 4 searches, opened Wikipedia Cost-loss_model (weather, no medicine), Decision_curve_analysis (medicine, no weather) and arXiv 2512.14779 (medicine only named); PMC2804257 would not open",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "patient: treat if p*B>(1-p)*H, p>H/(H+B), B=net gain if ill, H=harm if healthy | weather: protect if p*L>C, p>C/L; same with C=H, L=H+B (loss avoided counted before the cost)",
+  "answers": 1,
+  "example": "Needless treatment harm 1, gross harm avoided 5 (net 4): treat above 1/5 = 20%; protection cost 1, loss 5: also 20%",
+  "why_not": "stated: each opened page gives the threshold for one side only"
+ },
+ {
+  "card": "158",
+  "stated": 0,
+  "source": "none; 4 searches, opened plus.maths.org/modelling-step-step (Alexander's sqrt(gL) limit, no vehicle) and a biomechanics lecture page (same, no car); hump pages speak of cars only",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "walker (stiff leg, body on a circle of radius L): m*v^2/L<=m*g, v<=sqrt(gL) | car on hump: m*v^2/R<=m*g, v<=sqrt(gR)",
+  "answers": 1,
+  "example": "Leg 0.9 m: at most 3.0 m/s on Earth, 1.2 m/s on the moon; hump of radius 40 m: 71 km/h",
+  "why_not": "stated: opened pages derive the walking limit without any car or bridge"
+ },
+ {
+  "card": "159",
+  "stated": 1,
+  "source": "https://arxiv.org/html/2511.12759v1 - paper on verbal fluency: likens recall to animals feeding in patches and applies the marginal value theorem to leaving a cluster of related words",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "animal: leave at t* with g'(t*)=g(t*)/(t*+T), T=travel time | memory: switch at t* with r'(t*)=r(t*)/(t*+T), r=items recalled in a cluster, T=time to find the next",
+  "answers": 1,
+  "example": "Cluster of 10 words recalled at rate 0.1/s each, 5 s to switch: change after 8.6 s, when recall is 0.42 words/s",
+  "why_not": ""
+ },
+ {
+  "card": "160",
+  "stated": 0,
+  "source": "none; 1 search, whose hits give a geometric distribution for one server and a Poisson distribution for unlimited places, i.e. two different laws",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "one till: p_n=(1-a)*a^n, ratio p_(n+1)/p_n=a for every n (a<1) | car park: p_n=exp(-a)*a^n/n!, ratio a/(n+1) shrinks with n; a=arrival rate times mean service or stay",
+  "answers": 0,
+  "example": "a=0.8: empty car park has chance exp(-0.8)=0.449, not 1-0.8=0.2; for a>1 the card's rule even gives a negative chance",
+  "why_not": "same: geometric against Poisson, factor not constant in the car park; answers: transferred number is wrong; stated: no source gives both one rule"
+ }
+]

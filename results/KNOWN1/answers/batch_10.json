@@ -1,0 +1,200 @@
+[
+ {
+  "card": "181",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Rayleigh_fractionation - says the equation was first derived for distilling mixed liquids and is now the model for isotopes in condensing atmospheric vapour",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Vapour: dR/R=(a-1)dX/X, R/R0=f^(a-1), rain has aR. Still: d ln(A/B)=(alpha-1) d ln B, (A/B)/(A0/B0)=(B/B0)^(alpha-1), distillate has alpha*(A/B). Ratio of components, not mass share, must be used (equal when dilute).",
+  "answers": 1,
+  "example": "Half the vapour left, a=1.01: R/R0=0.5^0.01=0.9931, i.e. -6.9 per mil. Still, relative volatility 2, half left: ratio falls to 0.5.",
+  "why_not": ""
+ },
+ {
+  "card": "182",
+  "stated": 1,
+  "source": "https://www.cl.cam.ac.uk/teaching/2000/ContMaths/JGD-notes/node12.html - Cambridge notes: the width-times-bandwidth bound for signals is the quantum place-momentum bound; Gaussian-enveloped waves reach it",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Pulse: s(t), spectrum S(f): sd_t*sd_f >= 1/(4 pi). Particle: psi(x), wave number k=p/hbar: sd_x*sd_k >= 1/2, so sd_x*sd_p >= hbar/2. Same Fourier-pair bound; equality only for a Gaussian without chirp.",
+  "answers": 1,
+  "example": "Gaussian pulse with 1 ms spread: least bandwidth spread 1/(4 pi*0.001)=79.6 Hz. Numeric check of product: 0.500; with chirp 1.118.",
+  "why_not": ""
+ },
+ {
+  "card": "183",
+  "stated": 0,
+  "source": "none found: four searches gave radiation hits alone or faint-flash vision alone; two candidate pages showed only a browser check and did not open",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Seeing: P=1-sum_{i<k} e^-m m^i/i!, m=c*flash strength. Killing (one target, k hits): P=1-sum_{i<k} e^-m m^i/i!, m=v*dose. Same in the idealised k-hit picture; many real cells follow other curves.",
+  "answers": 1,
+  "example": "Two hits needed: 50% killed at mean 1.678 hits; at double dose 1-e^-3.357*(1+3.357)=84.8% killed, as for flashes with k=2.",
+  "why_not": "stated: no opened page names both sides together"
+ },
+ {
+  "card": "184",
+  "stated": 1,
+  "source": "https://ar5iv.arxiv.org/html/0809.0158 - Ni and Tatikonda carry the additive tree distance and neighbour joining from evolutionary trees over to finding a network's routing tree from end measurements",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Species: d(i,j)=sum of branch lengths on the path. Network: Var(delay_i - delay_j)=sum of independent link variances on the path i-j. Both: four-point test d_AB+d_CD < d_AC+d_BD = d_AD+d_BC. Needs corrected change counts and independent links.",
+  "answers": 1,
+  "example": "Link variances A1 B2 C3 D1, inner 2: sums 7, 11, 11, so split AB|CD and inner link (11-7)/2=2.",
+  "why_not": ""
+ },
+ {
+  "card": "185",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry) - says the formula for the share of receptors or other large molecules occupied by a ligand is formally the Langmuir isotherm",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Surface: theta=p/(p+p_half), p_half=1/K. Receptor: occupancy=c/(c+K_d). Identical after p->c, p_half->K_d (single independent places, one gas without splitting, free drug concentration).",
+  "answers": 1,
+  "example": "Dose = 3*K_d: 3/(3+1)=75% filled; a surface at 3 times its half-filling pressure likewise 75%.",
+  "why_not": ""
+ },
+ {
+  "card": "186",
+  "stated": 0,
+  "source": "none found: opened paper on the Bradley-Terry model covers Thurstone but not load and strength; other pages found treat one side only",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Part: P(fail)=P(L>S)=Phi(-beta), beta=(mS-mL)/sqrt(sS^2+sL^2). Thurstone: P(1 over 2)=Phi((m1-m2)/sqrt(s1^2+s2^2)), reversed preference=Phi(-that). Same for independent normal quantities.",
+  "answers": 1,
+  "example": "Strength 500 (sd 30), load 400 (sd 40): distance 100/50=2, failure share 2.28%. A thing preferred 75% of the time lies 0.674 spreads ahead.",
+  "why_not": "stated: no opened page joins load-strength failure with paired comparison"
+ },
+ {
+  "card": "187",
+  "stated": 1,
+  "source": "https://ideas.repec.org/a/eee/phsmap/v269y1999i1p9-15.html - Marsili: the multinomial logit model of choice follows by the same derivation as the Gibbs-Boltzmann law, with a temperature-like parameter",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Molecules: P_i=e^{-E_i/kT}/sum e^{-E_j/kT}. Buyers (logit): P_i=e^{V_i/s}/sum e^{V_j/s}. Same with V=-E, s=kT; equal degeneracies and Gumbel-distributed independent tastes assumed.",
+  "answers": 1,
+  "example": "Worth differs by 1, taste spread 0.5: ratio of shares e^2=7.39, i.e. 88.1% to 11.9%, as for two states 2kT apart.",
+  "why_not": ""
+ },
+ {
+  "card": "188",
+  "stated": 0,
+  "source": "none found: opened Hardy-Weinberg pages compare with mechanics and thermal physics or with nothing, never with isotope exchange or K=4",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Genotypes: AA p^2, Aa 2pq, aa q^2, Aa^2=4*AA*aa. Hydrogen: H2 p^2, HD 2pq, D2 q^2, [HD]^2/([H2][D2])=4. Holds for hydrogen only in the random (high-temperature) limit; near room temperature K is about 3.3.",
+  "answers": 1,
+  "example": "30% D atoms, random pairing: D2 9%, HD 42%, H2 49%; check 0.42^2/(0.09*0.49)=4.",
+  "why_not": "stated: no opened page draws this link"
+ },
+ {
+  "card": "189",
+  "stated": 0,
+  "source": "none found: opened pages treat failing components or human mortality separately; two further candidates would not open",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Machine in series: S(t)=prod S_i(t), h(t)=sum h_i(t). Person: S(t)=exp(-integral of sum mu_c), mu=sum mu_c. Both: life = smallest of independent latent times.",
+  "answers": 1,
+  "example": "Constant rates 0.01, 0.02, 0.03 per year: mean life 1/0.06=16.7 years; third cause removed: 1/0.03=33.3, a gain of 16.7.",
+  "why_not": "stated: no opened page names both sides"
+ },
+ {
+  "card": "190",
+  "stated": 0,
+  "source": "none found: opened Butler-Volmer page has no flow under stress; two pages would not open; catalogues only show one Eyring book covering both subjects",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Electrode, symmetric (alpha=1/2): j=2*j0*sinh(z*F*eta/(2RT)). Eyring flow: rate=2*r0*sinh(sigma*V/(2kT)). Same with zF*eta <-> N_A*sigma*V. Not a sinh if alpha differs from 1/2 or transport limits the current.",
+  "answers": 1,
+  "example": "25 C: flow rate grows tenfold per 19.0 MPa at high stress: V=2kT*ln10/19.0 MPa=1.0 nm^3; electrode analogue 118 mV per decade.",
+  "why_not": "stated: no opened page puts the two laws together"
+ },
+ {
+  "card": "192",
+  "stated": 1,
+  "source": "https://perso.ens-lyon.fr/ghys/2020/05/12/percolation-theory-or-the-art-of-modeling-a-pandemic/ - Ghys: one random-link model covers fluid in a maze of blocked tubes and disease passing between orchard trees, with one critical chance",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Rock: each passage open with chance p, wet set=cluster joined to the source. Epidemic (one pass per contact, chance T): finally infected=cluster joined to first case. Threshold p_c=T_c; random graph: S=1-exp(-c*T*S).",
+  "answers": 1,
+  "example": "Random contact network, mean 4 contacts: threshold T=1/4; at T=0.5 the large outbreak reaches S=1-e^(-2S), 79.7%.",
+  "why_not": ""
+ },
+ {
+  "card": "193",
+  "stated": 1,
+  "source": "https://www.mdpi.com/2218-1989/2/3/567/htm - review sets metabolic minimal cut sets beside those of fault trees: both least failure sets, though metabolic ones must first be found from flux modes",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Plant: cut set C minimal with C meeting every minimal working path. Cell: C minimal with C meeting every elementary flux mode that uses the target reaction. Both: minimal hitting sets, and hitting twice gives the routes back. Flux routes come from stoichiometry, not simple graph paths.",
+  "answers": 1,
+  "example": "Routes {1,2} and {1,3,4}: least cut sets {1}, {2,3}, {2,4}, so 3 sets, 1 single point of failure; hitting again returns both routes.",
+  "why_not": ""
+ },
+ {
+  "card": "194",
+  "stated": 0,
+  "source": "none: one search only, since the relation fails; its results contrast haemoglobin's S-shaped curve with the simple hyperbola of one-site myoglobin",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Haemoglobin: Y=p^n/(p^n+p50^n), n about 2.7 (four cooperating sites, S-shaped). Surface: theta=p/(p+p_half), n=1. Different; the one-site partner would be myoglobin.",
+  "answers": 0,
+  "example": "At 3 times p50 with n=2.7: 3^2.7/(1+3^2.7)=95%, not the 75% the surface law gives.",
+  "why_not": "stated: no source for this link sought further or found; same: cooperative binding, not one-site; answers: predicts 75%, true value about 95%"
+ },
+ {
+  "card": "195",
+  "stated": 0,
+  "source": "none found: opened pages treat heart output or river gauging alone; a dye-tracing page lists both uses without a shared flow rule",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Heart: CO=dose/integral of c(t)dt (first pass, recirculation cut off). River: Q=salt mass/integral of (C(t)-background)dt. Same mass balance; needs steady flow, no loss, and full mixing across the section where one samples.",
+  "answers": 1,
+  "example": "5 mg dye, area 50 mg*s/L: 0.1 L/s=6 L/min. 2 kg salt, area 4000 mg*s/L: 500 L/s.",
+  "why_not": "stated: four opened pages, none carries the rule from one side to the other"
+ },
+ {
+  "card": "196",
+  "stated": 1,
+  "source": "https://www.cambridge.org/core/product/2DFC927AF32B7947872AA02D47BB9E82/core-reader - carries Murray's blood-vessel minimum (pumping plus cost per volume, cube law) to engineered laminar channel networks; oil pipelines not named",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Vessel: P/L=m*pi*r^2+8*mu*Q^2/(pi*r^4). Pipe: yearly cost/L=c*r^2+k*mu*Q^2/r^4. Both: r^6 ~ Q^2, so Q ~ r^3 and r0^3=r1^3+r2^3. Pipe side assumes yearly cost goes with cross-section and flow is laminar.",
+  "answers": 1,
+  "example": "Pipe splitting into two equal halves: branch radius/trunk radius=(1/2)^(1/3)=0.794; doubling the flow widens the best pipe by 26%.",
+  "why_not": ""
+ },
+ {
+  "card": "197",
+  "stated": 0,
+  "source": "none: one search only, since the relation fails; its results contrast linear drag for tiny swimmers with quadratic drag for large fast bodies",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bacterium (Re about 1e-4): F=c*mu*L*v, linear. Lorry (Re about 5e6): F=0.5*rho*Cd*A*v^2, quadratic. Different laws.",
+  "answers": 0,
+  "example": "Lorry, Cd 0.6, 10 m2: 562 N at 12.5 m/s, 2250 N at 25 m/s; doubling speed gives 4 times, not 2.",
+  "why_not": "stated: no source found, search results say the opposite; same: lorry drag goes with speed squared; answers: gives 2 where 4 is right"
+ },
+ {
+  "card": "198",
+  "stated": 1,
+  "source": "https://patents.google.com/patent/US6379303B1/en - background says Gorlin and Gorlin's valve-area formula is a hydraulic orifice formula from energy and mass conservation, with an orifice discharge coefficient",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Valve: Q=C*A*44.3*sqrt(dP in mmHg). Orifice: Q=Cd*A*sqrt(2*dp/rho). Same with C<->Cd, constant absorbs units and density; Q is the flow while the valve is open; plate small against the pipe.",
+  "answers": 1,
+  "example": "300 mL/s through the open valve at 50 mmHg: A=300/(44.3*sqrt 50)=0.96 cm2; half the area at equal flow needs 200 mmHg.",
+  "why_not": ""
+ },
+ {
+  "card": "200",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2002.00087 - lists several-wavelength optical and range measurement and grid-cell coding (citing Fiete, Burak, Brookings) as uses of one remainder-reconstruction rule sensitive to small errors",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Grid cells: phase_i = x mod L_i for spacings L_i. Ranging: phase_i = d mod lambda_i (half-wavelength if the wave goes out and back). Both: x fixed by its remainders up to the common period; for coprime whole-number periods that is their product.",
+  "answers": 1,
+  "example": "Periods 3, 4, 5: range 60; remainders 1, 1, 2 give 37. First remainder wrong by 1 gives 17, a miss of 20.",
+  "why_not": ""
+ }
+]

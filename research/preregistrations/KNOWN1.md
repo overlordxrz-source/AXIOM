@@ -100,3 +100,16 @@ It refused all four swapped sources and all four one-sided pages. **Of the 24 dr
 **Weak points of the audit.** "Same" came out 1 for all 32 claims, judged without calculation: it tests nothing there (in the batches the false links test it: 14 of 14 refused). The auditor read through the same summarising tool, and says itself that some of its questions named both sides.
 **Forecasts:** auditor counts, yes (.93); at least 22 upheld, yes (I gave .25: too gloomy again); at least 17, yes (.75).
 
+
+## Result of stage 2, all eleven batches (26 December 2026, 07:14; not reviewed yet)
+**Enough, by the rule fixed at 03:37.** All 169 builds are done: 165 checked, 4 taken out beforehand. **111 hold, 103 of them without the arguable cards.** Times 22/24 (audit): **94**, at least 75. ([count](../../results/KNOWN1/stage2_full.txt), [answers](../../results/KNOWN1/answers))
+**"Firm" by the letter, by a hair.** Times .74 the number is 76.2; 75 were needed. With the second merger's grouping (three pairs of rules joined, 100 instead of 103) it is 74.0. *Do not build on the word "firm".*
+**Controls:** in all eleven batches every planted false link was refused (22 of 22) and every planted true one held (22 of 22).
+**What failed:** 54 of 165; in 53 no opened page states the link (within four searches), in one the known result gives a bound and not a number. No unplanted link was called wrong.
+**How far to trust it** ([side numbers](../../results/KNOWN1/stage2_robust.txt), looked at after the result):
+- *The checkers differ.* Batches 1 to 7: 82 of 110 hold (75%). Batches 8 to 11: 29 of 55 (53%). The order was drawn by lot, so the links are no worse; a gap this large by chance has p = .008. If all had been as strict as the last four, 78 would hold without the arguable cards, times 22/24 is 71.5: **not enough.** With checkers drawn again and the audit's share uncertain: 74 to 110, at least 75 in 97%.
+- *The audit saw only batches 1 to 7,* one auditor, who read through the same summarising tool as the checkers.
+- *All links were named from memory by Claude agents,* 70 of the 103 by at least two of three. **So a Claude model that is to solve the problems probably knows most of these links already.** For a test of "does the far relative help" that is a handicap, for "does the system find the link itself" it may be a disqualification.
+**What it means.** About 75 to 110 different, sourced, exactly matching links between two fields can be had. That is the size of the [coarse look](../assessments/hrlr/COARSE_LOOK.md) (75 sets, shows only a large gain), far from the 630 sets for a lead of 7. It says **nothing** about whether problems on them are hard enough ([BARE1](BARE1.md): the one tried was not), and nothing for or against HRLR or VC.
+**Forecasts:** 75 hold (.45): yes. Fewer than half hold (.50): no, 67% hold. Most frequent reason for failing is that no source was opened that states it (.80): yes.
+*Departures of the checkers, by their own report:* most sent the first search together with the worked example, so "judge first, then search" was not strictly kept; the page tool stored four PDFs by itself, unopened; no safety filter refused anything in these four batches.

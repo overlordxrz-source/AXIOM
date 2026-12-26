@@ -1,0 +1,222 @@
+[
+ {
+  "card": "161",
+  "stated": 1,
+  "source": "https://arxiv.org/html/2603.09300 - introduction: least-variance portfolio choice is the beamforming problem with its ingredients read differently; both suffer from estimated covariance",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Capon: min w^H R w with w^H a = 1, w = R^-1 a/(a^H R^-1 a), power 1/(a^H R^-1 a). Portfolio (rest in cash): min w'S w with w'm = r, w = r S^-1 m/(m'S^-1 m), risk r^2/(m'S^-1 m). A second budget constraint, if added, goes beyond the card's rule.",
+  "answers": 1,
+  "example": "Two uncorrelated stocks, variances 1 and 4, equal excess return 1, required 1: weights 0.8 and 0.2, variance 0.8 from Capon's formula.",
+  "why_not": ""
+ },
+ {
+  "card": "162",
+  "stated": 0,
+  "source": "Nearest: phys.libretexts.org Tatum, Stellar Atmospheres 8.09 - gas molecules splitting in two follow practically Saha's equation; no word on acids or water",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Acid: [H+][A-]/[HA] = Ka, so a^2 c/(1-a) = Ka. Hydrogen: n_p n_e/n_H = S(T), so x^2 n/(1-x) = S(T). Ideal dilute limit, water's own ions neglected, pure hydrogen.",
+  "answers": 1,
+  "example": "S(T)/n = 1 gives ionised share 0.618; ten times thinner at the same temperature gives 0.916, by Ostwald's dilution formula.",
+  "why_not": "stated: 4 searches, 4 pages (one PDF unreadable); found only gas molecules against atoms, never an acid in water against Saha ionisation"
+ },
+ {
+  "card": "163",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/math/0003098 - introduction: finding the most probable two-colour picture means finding the lowest state of an Ising magnet whose random field comes from the data",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Picture: min sum_i l_i [x_i differs from y_i] + b sum_neighbours [x_i differs from x_j]. Magnet: H = -J sum s_i s_j - sum h_i s_i. With s = 2x-1, b = 2J, h_i = +-l_i/2 equal up to a constant; J >= 0, both equal a minimum cut.",
+  "answers": 1,
+  "example": "Three pixels in a row read 1,0,1, field weight 1, coupling 0.8: greatest flow 1, so optimum is 1,1,1 with cost 1.",
+  "why_not": ""
+ },
+ {
+  "card": "164",
+  "stated": 0,
+  "source": "Nearest: https://se.copernicus.org/articles/14/197/2023 - bending crustal plate sits on the mantle as on a Winkler foundation; rails are not mentioned",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Crust: D w'''' + (rho_m - rho_fill) g w = q(x). Rail: E I w'''' + k w = p(x). Both for a line load: w = w0 e^(-x/a)(cos x/a + sin x/a), a = (4 stiffness/k)^(1/4). Line-like volcano chain, thin elastic plate, no axial force.",
+  "answers": 1,
+  "example": "Bulge crest 250 km from a line load, k = 22269 N/m3: a = 79.6 km, D = 2.2e23 N m, plate thickness about 33 km.",
+  "why_not": "stated: 4 searches, 3 pages opened, one page answered 503 twice; none names rails and crust together"
+ },
+ {
+  "card": "165",
+  "stated": 1,
+  "source": "https://www.cambridge.org/core/journals/canadian-entomologist/article/abs/further-difficulties-in-the-analysis-of-functionalresponse-experiments-and-a-resolution/CC5DCD8AF424A555BFF50F5295C90698 - abstract: Holling's predator equation and the enzyme equation of Michaelis and Menten are one mathematical model",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Enzyme: v = Vmax S/(Km + S). Predator: f = a N/(1 + a h N) = (1/h) N/(1/(a h) + N). So Vmax = 1/h, Km = 1/(a h). Steady state, prey not depleted.",
+  "answers": 1,
+  "example": "Search rate 0.5, handling time 0.2: top intake 5, half of it (2.5) at prey density 1/(0.5 x 0.2) = 10.",
+  "why_not": ""
+ },
+ {
+  "card": "166",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bacterium (Reynolds number about 1e-4): F = 6 pi eta R v, proportional to v. Lorry (about 4e6): F = (1/2) rho Cd A v^2, proportional to v^2.",
+  "answers": 0,
+  "example": "Lorry, Cd 0.6, area 10 m2: 562 N at 12.5 m/s and 2250 N at 25 m/s, so four times, not twice.",
+  "why_not": "same: lorry side wrong, air drag goes with speed squared; answers: known result false; stated: one search shows the two as opposite regimes, no page opened"
+ },
+ {
+  "card": "167",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Friends: mean number of friends over all friend ends = <k^2>/<k> = mean + var/mean (Feld's edge average). Polymer: Mw = sum N M^2 / sum N M = Mn + var/Mn. Same size-weighted mean.",
+  "answers": 1,
+  "example": "Star of four people, degrees 3,1,1,1: mean 1.5, average over friends 2.0; difference 0.5 = variance 0.75 / 1.5.",
+  "why_not": "stated: 4 searches, 2 pages read, 1 unreadable; friendship and size-bias pages do not name polymers, polymer results do not name friends"
+ },
+ {
+  "card": "168",
+  "stated": 1,
+  "source": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.80.046124 - abstract: friction between surfaces whose bonds form and rupture leads to the very equations Huxley proposed for contracting muscle",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: dn/dt +- v dn/dx = f(x)(1 - N) or f(x)(1 - n) - g(x) n, force = density x stiffness x integral of x n dx; n = share of links with stretch x. Muscle links attach pre-stretched (active pull), rubber bonds unstretched; same equation, other f(x).",
+  "answers": 1,
+  "example": "Attachment rate 1 at zero stretch, detachment rate 1, stiffness 1, speed 2: mean force per link = kvf/(g(f+g)) = 1.",
+  "why_not": ""
+ },
+ {
+  "card": "169",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1702.06624 - durotaxis model: a cell crawling at fixed speed with small random turns becomes the worm-like chain, whose mean-square displacement is then used",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cell at constant speed: <r^2> = 2 v^2 T [t - T(1 - e^(-t/T))]. Chain: <R^2> = 2 P [L - P(1 - e^(-L/P))]. With L = v t, P = v T identical; so persistence time matches persistence length divided by speed.",
+  "answers": 1,
+  "example": "Persistence time 1, speed 1, time 2: <r^2> = 2.27, the chain value for P = 1, L = 2.",
+  "why_not": ""
+ },
+ {
+  "card": "170",
+  "stated": 0,
+  "source": "Nearest: https://ar5iv.labs.arxiv.org/html/1105.5061 - uses Maxwell's conductivity mixture formula and Maxwell-Wagner models on blood; never says a composite's dielectric constant follows that formula",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Blood: (s - sp)/(s + 2 sp) = H (sc - sp)/(sc + 2 sp). Composite (Maxwell Garnett): (e - em)/(e + 2 em) = f (ei - em)/(ei + 2 em). Idealised: cells as spheres; real discs need Fricke's shape factor.",
+  "answers": 1,
+  "example": "Insulating cells, blood/plasma conductivity ratio 0.449: H = (1 - 0.449)/(1 + 0.449/2) = 0.45.",
+  "why_not": "stated: 4 searches, 3 pages; the blood page and the composite page each stay on their own side"
+ },
+ {
+  "card": "171",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Kelvin_equation - Kelvin's droplet formula also covers small solid particles once vapour pressures are replaced by solubilities",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Droplet: ln(p_r/p_flat) = 2 g V/(r k T). Grain: ln(S_r/S_flat) = 2 g_sl V_s/(r k T). Spheres, ideal vapour, ideal dilute non-splitting solute, size-independent interface tension.",
+  "answers": 1,
+  "example": "Interface tension 0.05 N/m, 2e-4 m3/mol, radius 100 nm, 298 K: solubility ratio exp(0.081) = 1.084.",
+  "why_not": ""
+ },
+ {
+  "card": "172",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "One till: P_n = (1 - r) r^n, constant factor r. Car park that never fills: P_n = e^(-r) r^n/n!, factor r/n shrinks with n (r = arrival rate x mean stay).",
+  "answers": 0,
+  "example": "r = 2: car park empty with chance e^(-2) = 0.135; the card's 1 - r gives -1, impossible.",
+  "why_not": "same: geometric against Poisson, every car has its own server; answers: known result false for the car park; stated: one search shows two different laws, no page opened"
+ },
+ {
+  "card": "173",
+  "stated": 0,
+  "source": "Nearest: https://arxiv.org/html/2509.05823v3 - Tweedie's formula corrects the winner's curse; a footnote says it might better bear Eddington's name; star surveys and genes are not discussed",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Stars: E[true | m] = m + s^2 d/dm ln A(m), A = observed counts (Eddington 1940 form). Effects: E[mu | z] = z + s^2 d/dz ln f(z), f = density of the estimates. Normal error of known size s; slope is that of the observed, not the true, distribution.",
+  "answers": 1,
+  "example": "Observed effects normal with variance 1.25, noise 0.5: estimate 2 shrinks to 2 - 0.25 x 1.6 = 1.6 (simulation 1.597).",
+  "why_not": "stated: 4 searches, 4 pages; shared formula credited to Eddington and Dyson only by name, no page ties star surveys to overrated (gene) effects"
+ },
+ {
+  "card": "174",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Evaporation (Turc, Pike, Choudhury): E = (P^-n + E0^-n)^(-1/n). Two-input output (CES, input scales absorbed): Y = (A^r + B^r)^(1/r), r = -n < 0, ease of substitution 1/(1+n). Both have first-degree scaling.",
+  "answers": 1,
+  "example": "Rain 1000, sun demand 1000 mm, exponent 2.6: evaporation 766 mm; elasticities 0.5 + 0.5 = 1. Rain 500: 0.858 + 0.142 = 1.",
+  "why_not": "stated: 4 searches, 2 pages; the elasticity sum is known in hydrology, but no page names the economists' production function"
+ },
+ {
+  "card": "175",
+  "stated": 0,
+  "source": "Nearest: https://catalog.comses.net/publications/2181 - abstract: classical foraging theory was carried to task-processing machines; no contractor, no rule for accepting or refusing orders",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Predator: take type i iff e_i/h_i > R*, R* = max sum(l_i e_i)/(1 + sum(l_i h_i)). Contractor: accept i iff pay_i/work_i > g*, g* = max sum(l_i p_i)/(1 + sum(l_i w_i)). Assumes Poisson offers met only when idle, no search cost.",
+  "answers": 1,
+  "example": "Good order pays 10 for 2 days, one per idle day: rate 3.33. Poor order 3 for 1 day: refuse, however common; good ones half as frequent (2.5): accept.",
+  "why_not": "stated: 4 searches, 2 pages; foraging texts and the job-shop paper found do not name each other, nearest page too general"
+ },
+ {
+  "card": "176",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2103.08072 - review: in stars heavy species take the part of salt; same instability, fingering for density ratio between 1 and inverse diffusivity ratio",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ocean: fingers if 1 < a dT/(b dS) < kT/kS. Star: fingers if 1 < (grad - grad_ad)/((phi/delta) grad_mu) < kT/kmu. Same local small-scale equations; temperature step becomes excess over the adiabatic one, salt becomes mean molecular weight.",
+  "answers": 1,
+  "example": "Star with heat diffusivity 1e8 and element diffusivity 1e2 cm2/s: fingers for density ratios from 1 up to 1,000,000.",
+  "why_not": ""
+ },
+ {
+  "card": "177",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Disease: L = sqrt(r) G + sqrt(1-r) e, ill if L > t. Loan: A = sqrt(r) M + sqrt(1-r) e, default if A < c. Pair chance Phi2(c,c;r) in both after a sign flip. r = relatedness x heritability, or asset correlation; one factor per family, one per economy.",
+  "answers": 1,
+  "example": "Default rate 1 %, both-of-a-pair defaults 0.129 %: hidden correlation 0.50 by the twin-study formula.",
+  "why_not": "stated: 4 searches, 3 pages; genetics pages and credit pages never mention each other"
+ },
+ {
+  "card": "178",
+  "stated": 0,
+  "source": "Nearest: https://ar5iv.labs.arxiv.org/html/1504.03728 - fibre-bundle rule carried to power lines and roads whose load passes to survivors; no servers or computers",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Both: survivors at share x are the fraction 1 - F(x), F = distribution of capacity (strength); bearable load per member = max over x of x (1 - F(x)). Servers idealised: fixed total traffic, even balancing, failure exactly above capacity.",
+  "answers": 1,
+  "example": "Capacities spread evenly from 0 to 1: greatest traffic 0.25 per server; at 0.24, 60 % survive, at 0.26 none (simulated).",
+  "why_not": "stated: 4 searches, 3 pages opened, 2 refused by their servers; links found only for power lines and road traffic, not for server farms"
+ },
+ {
+  "card": "179",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry) - share of receptors bound by a ligand such as a drug has formally the form of Langmuir's isotherm (his paper on gas adsorption is cited)",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Catalyst: share = K p/(1 + K p) = p/(p + P50), P50 = 1/K. Receptor: share = c/(c + Kd). Single gas, equal independent places, one drug molecule per receptor, equilibrium.",
+  "answers": 1,
+  "example": "Dose = 3 x Kd: 3/(3 + 1) = 0.75 of the receptors filled.",
+  "why_not": ""
+ },
+ {
+  "card": "180",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Metal (Palmgren-Miner): sum n_i/N_i = 1 at breaking. Poisons (Loewe, toxic units): sum d_i/D_i = 1 at the set effect, death. Idealised: no order effect in the metal, poisons act as dilutions of one another.",
+  "answers": 1,
+  "example": "Poisons deadly alone at 10 and 40 mg: after 4 mg of the first, 24 mg of the second is just lethal (0.4 + 0.6 = 1).",
+  "why_not": "stated: 4 searches, 1 page; fatigue sources and mixture-toxicity sources stay apart, no page links them"
+ }
+]

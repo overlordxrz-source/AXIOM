@@ -1,0 +1,145 @@
+[
+ {
+  "card": "201",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ring: n random points, arc shares are uniform spacings (Dirichlet(1,...,1)), E[largest] = (1/n)(1+1/2+...+1/n). Broken stick: n-1 random cuts, n pieces, same distribution, same E[largest]. Keys or individuals proportional to the share (many keys).",
+  "answers": 1,
+  "example": "5 species: commonest expected to hold (1+1/2+1/3+1/4+1/5)/5 = 0.457 of the niche; simulation of ring and stick both gave 0.456.",
+  "why_not": "stated: four searches, two pages opened (hashing notes, niche models); each treats its own side only"
+ },
+ {
+  "card": "202",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Group_testing - treats broken bulbs tested in groups and pooled syphilis blood samples as one problem; a test only shows whether a defective is present",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Pool: result = OR of the infected marks in the pool. Series group: fails = OR of the fault marks. Two-stage cost per item in both: 1/k + 1 - (1-p)^k, about 1/k + kp, best k about 1/sqrt(p), cost about 2 sqrt(p).",
+  "answers": 1,
+  "example": "1% faulty parts: groups of 11, single retests in failed groups, 0.196 tests per part (rule of thumb: 10 and 0.2).",
+  "why_not": ""
+ },
+ {
+  "card": "203",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Membrane_analogy - says bar torsion and a film under pressure have equations of one form, film slope being proportional to the stress at that point",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Bar: phi_xx + phi_yy = -2 G theta, phi = 0 on the rim, shear stress = slope of phi, torque = 2 x volume. Film (small slopes): z_xx + z_yy = -p/T, z = 0 on the rim. Same with phi/(2G theta) = z T/p.",
+  "answers": 1,
+  "example": "Round bar, radius 1, G = twist = 1: film volume doubled gives stiffness 1.571 = pi/2, rim slope gives peak stress 1.",
+  "why_not": ""
+ },
+ {
+  "card": "204",
+  "stated": 0,
+  "source": "https://api.crossref.org/works/10.1108/00251740510626317 - record of Roach 2005: abstract says the paper specifies a link between Lord Kelvin and Harris, but not that the formulas agree",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Stock: h Q/2 + K D/Q, best Q = sqrt(2KD/h). Wire: c A + w rho I^2/A, best A = I sqrt(w rho/c). Both a x + b/x with a = h/2 or c, b = K D or (w rho) I^2; at the optimum both parts are equal.",
+  "answers": 1,
+  "example": "Demand 1000, 50 per order, storage 4 per piece: order 158, both parts 316; ordering twice as much costs only 25% more.",
+  "why_not": "stated: four searches; Roach 2005 (seems to compare the two) would not open beyond its abstract, a second paper was unreadable, two other pages are silent. A search excerpt only points to a comparison, it does not state the same form"
+ },
+ {
+  "card": "205",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Plate: q = eps sigma (T1^4 - T2^4), absolute temperatures. Resistor: I = G (V1 - V2). Linear only when T1 - T2 is small against T, not for white-hot against ice-cold.",
+  "answers": 0,
+  "example": "0 C against 700 C and 1400 C: 50.5 and 444 kW/m2 for a black plate, a factor 8.8, not 2.",
+  "why_not": "same: fourth-power law, not proportional to the difference; answers: the promised doubling is wrong (8.8 times); stated: one search, results only linearise for small differences, no page opened"
+ },
+ {
+  "card": "206",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1802.09799 - waves trapped at the equator (magnetic shallow water, Matsuno's as zero-field case) follow the quantum oscillator equation; Hermite shapes, order n",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Wave: -v'' + (beta/c)^2 y^2 v = (w^2/c^2 - k^2 - beta k/w) v, so the bracket = (2n+1) beta/c. Oscillator: -psi'' + (m W/hbar)^2 x^2 psi = (2mE/hbar^2) psi, E = hbar W (n+1/2). beta^2 plays the spring constant.",
+  "answers": 1,
+  "example": "c = 3 m/s, k = 0, n = 1: w = sqrt(3 beta c) = 1.43e-5 per second, period 5.1 days.",
+  "why_not": ""
+ },
+ {
+  "card": "207",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1506.07662 - says the planar bent rod's equilibrium equation is a pendulum's equation of motion, with length along the rod as time and tangent angle as swing angle",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Strip: B theta''(s) = -P sin theta, theta measured from the line of the end force. Pendulum: theta''(t) = -(g/L) sin theta. P/B = g/L; a pinned (moment-free) end is a turning point of the swing.",
+  "answers": 1,
+  "example": "Pinned strip, end angle 60 degrees: half swing at 60 degrees takes 3.3715 against 3.1416, so the force is 1.152 times the buckling force.",
+  "why_not": ""
+ },
+ {
+  "card": "208",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Pore: D c'' = k c, c = c0 at the mouth, c' = 0 at the end; used share = tanh(phi)/phi, phi = L sqrt(k/D). Fin: K A T'' = h P T (T = excess), T = T0 at the base, T' = 0 at the tip; efficiency = tanh(mL)/(mL), mL = L sqrt(hP/(KA)).",
+  "answers": 1,
+  "example": "Pore with phi = 2: tanh(2)/2 = 0.482 of the pore is used; numerical solution also 0.482.",
+  "why_not": "stated: four searches; the pages that opened (Thiele modulus, effectiveness factor, fins) each treat one side only; others would not open"
+ },
+ {
+  "card": "209",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry) - says the share of receptors bound by a ligand follows an equation formally equal to Langmuir's isotherm for adsorption",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Surface, one gas, one molecule per place: share = P/(P + P_half). Receptors, one drug, one site: share = D/(D + K_d). Same with P = D, P_half = K_d.",
+  "answers": 1,
+  "example": "Dose three times K_d: 3/(3+1) = 0.75 of the receptors filled.",
+  "why_not": ""
+ },
+ {
+  "card": "210",
+  "stated": 1,
+  "source": "https://www.econometricsociety.org/publications/econometrica/1960/04/01/extension-lechatelier-principle - abstract: thermodynamic Le Chatelier principle is a theorem on maximum problems; same theorem says rationed buyers react less to prices",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Firm: profit(p,K) maximal in K, q = d profit/dp; dq/dp free - dq/dp fixed = (profit_pK)^2/|profit_KK| >= 0. Gas: G(P,x) minimal in x, V = dG/dP; -dV/dP free + dV/dP blocked = (G_Px)^2/G_xx >= 0. Small changes; volume enters with a minus sign.",
+  "answers": 0,
+  "example": "Splitting gas A2 = 2A, half-way data k=4, P=1: blocked 1.707, free 1.884. The carried-over result only says free is at least 1.707.",
+  "why_not": "answers: the known result is an inequality (a direction, a lower bound), it does not give the number itself"
+ },
+ {
+  "card": "211",
+  "stated": 1,
+  "source": "https://ellerman.org/arbitrage-and-graphical-gridlock - presents rates multiplying to 1 around a round trip as the multiplicative form of Kirchhoff's voltage law, where voltages around a circle add to 0",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Rates (no costs): product of r_ij around a loop = 1, so sum of log r_ij = 0 and r_ij = p_i/p_j. Circuit: sum of v_ij around a loop = 0, v_ij = u_i - u_j. Same with v = log r, u = log p.",
+  "answers": 1,
+  "example": "A to B 0.5, B to C 3: A to C must be 1.5. A quote of 1.6 gives 6.7% profit per round trip.",
+  "why_not": ""
+ },
+ {
+  "card": "212",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Thermal_resistance - sets heat flow against current and temperature difference against voltage, and adds the resistances of layers in a row",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Wall: q = dT_i/(d_i/k_i) in each layer, same q, so q = dT/sum(d_i/k_i). Resistors: I = V_i/R_i, same I, so I = V/sum(R_i). R = d/k per unit of area.",
+  "answers": 1,
+  "example": "0.2 m brick (k 0.8) + 0.1 m insulation (k 0.04), 20 degrees: R = 2.75, loss 7.3 W per m2, 18.2 degrees across the insulation.",
+  "why_not": ""
+ },
+ {
+  "card": "213",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bacterium (Reynolds number about 1e-4): F = 6 pi mu a v, linear in v. Lorry (Reynolds number about 4e6): F = (1/2) rho Cd A v^2, square of v.",
+  "answers": 0,
+  "example": "Lorry, 10 m2, Cd 0.6: 562 N at 12.5 m/s, 2250 N at 25 m/s, four times, not twice.",
+  "why_not": "same: linear law holds only for slow, tiny bodies, the lorry's air resistance goes with the square; answers: the promised doubling is wrong (fourfold); stated: one search, results contrast the two regimes, no page opened"
+ }
+]
