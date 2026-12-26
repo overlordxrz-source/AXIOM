@@ -1,0 +1,200 @@
+[
+ {
+  "card": "042",
+  "stated": 1,
+  "source": "https://www.johndcook.com/blog/?p=5857 Post: all errors = product of two testers' finds over shared finds; readers' comments there identify it with the wildlife recapture (Petersen) estimator.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Fish: N = M*C/R (M tagged, C second catch, R tagged in second catch). Faults: N = n1*n2/m (n1 by first, n2 by second, m by both). Same; differing catchability/detectability biases both low.",
+  "answers": 1,
+  "example": "First inspector finds 20 faults, second 15, both 10: total 20*15/10 = 30, so 5 still unseen (25 found).",
+  "why_not": ""
+ },
+ {
+  "card": "043",
+  "stated": 0,
+  "source": "https://www.degruyterbrill.com/document/doi/10.1515/jiip-2015-0026/html (not opened) Search excerpt: one operator class on a ball covers gravimetric and MEG inversion, both non-unique. The opened Crossref record names no MEG.",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Gravity: g = -grad V, Laplace V = 0 above ground, V = G*Int rho/|r-r'|. MEG (quasi-static): B = -mu0 grad U, Laplace U = 0 outside head, U linear integral of current J. Both: readings = linear map of source with a null space; kernels differ (scalar mass, vector current).",
+  "answers": 1,
+  "example": "Equivalent layer: central loop of moment 1 A m2 looks like a current sheet on a 1 m sphere, peak 3m/(4 pi a^3) = 0.24 A/m.",
+  "why_not": "stated: the paper naming both did not open; the opened abstract speaks only of geoscience and medical imaging, not of brain currents"
+ },
+ {
+  "card": "045",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Differential_adhesion_hypothesis Treats tissues as liquids of mobile cells that rearrange to lower interfacial free energy, compares with oil and water, weaker-cohering tissue outside.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Tissues: minimise E = Sum gamma_ij*A_ij over tissue borders. Liquids: minimise E = Sum gamma_ij*A_ij over liquid borders. B wraps A completely when gamma_A > gamma_B + gamma_AB in both.",
+  "answers": 1,
+  "example": "Tensions A 20, B 10, border 5, areas 1 and 2: A inside 5+20=25, B inside 5+40=45; so A ends inside.",
+  "why_not": ""
+ },
+ {
+  "card": "046",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2107.12979 Predict-and-subtract began as a way to save video bandwidth; same redundancy-removal idea passed to neurons, first the retina model predicting a pixel from neighbours.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Retina: out = x0 - Sum h_i*x_i. Picture coder (DPCM): e = x0 - Sum a_i*x_i. Best weights in both solve (R + s2*I)a = r (R, r input correlations, s2 noise).",
+  "answers": 1,
+  "example": "Neighbour correlation 0.9, unit variance, one neighbour: best weight 0.9, sent variance 1-0.81 = 0.19; with noise variance 1 the weight falls to 0.45.",
+  "why_not": ""
+ },
+ {
+  "card": "047",
+  "stated": 1,
+  "source": "https://people.engr.tamu.edu/djimenez/taco/utsa-www/cs5513-fall07/lecture3.html Lecture notes: pipelining is the car makers' assembly line applied to instructions; slowest stage sets the pace, five balanced stages ideally give fivefold rate.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Line: rate = 1/max(t_i), passage = Sum t_i, gain = Sum t_i/max(t_i) <= n. Pipeline: rate = 1/max(t_i), passage = Sum t_i (balanced stages; with a common clock n*max t_i, as in a paced line), gain <= n.",
+  "answers": 1,
+  "example": "Stages of 2, 3 and 5 ns: one instruction per 5 ns instead of per 10 ns, gain 2, below the limit 3.",
+  "why_not": ""
+ },
+ {
+  "card": "048",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Thermal_resistance Table pairs temperature with voltage and heat flow with current; heat paths drawn as resistor circuits, and thermal resistances in series are summed.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Wall: dT_i = q*L_i/k_i, same q, so q = dT/Sum(L_i/k_i). Resistors: V_i = I*R_i, same I, so I = V/Sum R_i. Same after renaming (R = L/k per unit area).",
+  "answers": 1,
+  "example": "Layers with 0.2 and 1.8 m2K/W, 20 K across: flow 20/2.0 = 10 W/m2.",
+  "why_not": ""
+ },
+ {
+  "card": "049",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Maximum_cut Largest cut equals lowest Ising spin glass energy: sides are up and down spins, edge weight is the coupling with reversed sign.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Spins: E = -Sum J_ij s_i s_j, s = +-1. Cut: C = Sum w_ij(1 - s_i s_j)/2. With w = -J: E = W - 2C (W = Sum w_ij), so lowest E gives largest C.",
+  "answers": 1,
+  "example": "Triangle, all weights 1 (J = -1): lowest energy -1, so largest cut (3+1)/2 = 2.",
+  "why_not": ""
+ },
+ {
+  "card": "050",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1407.1896 Analogy table of plasma drift waves and Rossby waves pairs crossed-field drift with geostrophic flow, cyclotron frequency with Coriolis parameter, electric potential with fluid depth.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Air: dv/dt = P + f v x k, P = -grad p/rho; steady v = P x k/f, speed P/f, free circle radius v/f. Charge: dv/dt = qE/m + (qB/m) v x b; steady speed (qE/m)/(qB/m) = E/B, circle radius v/(qB/m).",
+  "answers": 1,
+  "example": "Pressure push 0.001 m/s2, turning rate f = 0.0001 per s: wind 10 m/s along the isobars; free circle at that speed 100 km radius.",
+  "why_not": ""
+ },
+ {
+  "card": "051",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Knapsack_problem Packing the most valuable items under a weight limit is presented as the form of choosing indivisible projects under a fixed budget.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cargo: max Sum v_i x_i, Sum w_i x_i <= W, x_i in {0,1}. Projects: max Sum r_i x_i, Sum c_i x_i <= B, x_i in {0,1}. Same (returns add, projects independent and indivisible).",
+  "answers": 1,
+  "example": "Costs 3, 4, 5, returns 4, 5, 7, budget 7: recursion gives projects one and two, return 9 (third alone 7).",
+  "why_not": ""
+ },
+ {
+  "card": "052",
+  "stated": 1,
+  "source": "https://www.ige.unicamp.br/wofe/documentation/wofeintr.htm Method first weighed symptoms for a disease; in the 1980s carried over to ore maps, with layers as evidence and known deposits as training.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Ore: logit P(D|signs) = logit P(D) + Sum W_i, W_i = ln[P(sign|ore)/P(sign|no ore)]. Disease: identical with ore -> disease, sign -> symptom. Both need signs independent given the state.",
+  "answers": 1,
+  "example": "Ore in 1% of cells, two signs with likelihood ratios 8 and 3: odds 0.0101*24 = 0.242, chance 19.5%.",
+  "why_not": ""
+ },
+ {
+  "card": "053",
+  "stated": 1,
+  "source": "https://www.the-scientist.com/taking-the-squeal-out-62945 Explains a laser oscillator as a PA system squealing near its microphone: output fed back to input self-oscillates; a loop filter picks one frequency.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Sound loop: g*exp(i w T) = 1, g = amplifier gain times path loss, T loop delay. Laser: R1R2*exp(2 gamma L)*exp(i w 2L/c) = 1. Both: gain = loss, w T + phase = 2 pi n, line spacing 1/T.",
+  "answers": 1,
+  "example": "Loop delay 10 ms, path loss 20 dB: howling starts at 20 dB amplification, possible pitches 100 Hz apart.",
+  "why_not": ""
+ },
+ {
+  "card": "054",
+  "stated": 1,
+  "source": "https://terpconnect.umd.edu/~cherniak/globopt.htm Brain layout treated as the component placement task of large circuit design, least connection cost; a benchmark chip is analysed the same way.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Brain: min over positions Sum A_ij*|x_i-x_j|^p with organs fixed. Chip: min Sum c_ij*|x_i-x_j|^p with pads fixed. For p = 2 both give x = (L+F)^-1 F f from the connection table (L Laplacian, F ties to fixed points f).",
+  "answers": 1,
+  "example": "One nerve centre tied to organs at 0 (1 fibre) and 10 (3 fibres), squared cost: best place 30/4 = 7.5.",
+  "why_not": ""
+ },
+ {
+  "card": "055",
+  "stated": 0,
+  "source": "none found",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Program: S = 1/((1-p) + p/s). Unbranched pathway, unsaturated (linear) enzymes: flux = X/Sum(1/e_i), so raising enzyme i r-fold gives J'/J = 1/((1-C) + C/r), C = (1/e_i)/Sum(1/e_j). Same, in that standard idealisation.",
+  "answers": 1,
+  "example": "Control coefficient 0.2: doubling the enzyme gives 1/(0.8+0.1) = 1.11 times the flow, unlimited increase at most 1.25 times.",
+  "why_not": "stated: four searches and four pages (Amdahl's law, metabolic control analysis, a control review, one blocked page) showed no page joining the two"
+ },
+ {
+  "card": "056",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Frank-Kamenetskii_theory For a spherical vessel the steady heating equation is rescaled into the Emden-Chandrasekhar equation, named there as that of an isothermal gas sphere in astrophysics.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Gas ball: Lap(t) = -(4 pi G rho_c/a^2)*exp(t), t = -potential/a^2, a sound speed. Solid (Frank-Kamenetskii limit): Lap(t) = -delta*exp(t), t scaled temperature rise. Same; density and reaction rate are both exp(t).",
+  "answers": 1,
+  "example": "Star solution psi(x): largest value of x^2*exp(-psi) is 3.32 (own integration, at x = 4.07), so a sphere explodes above delta = 3.32.",
+  "why_not": ""
+ },
+ {
+  "card": "057",
+  "stated": 0,
+  "source": "none found",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Wealth of the rich: P(>w) = (w0/w)^a, a power. Gas speeds (Maxwell): P(>v) = erfc(u) + (2/sqrt(pi))*u*exp(-u^2), u = v/v_p, falls like exp(-u^2), not a power.",
+  "answers": 0,
+  "example": "Gas: share above 2v over share above v is 0.080 at v = v_p but 0.000011 at v = 2v_p, so no fixed fraction.",
+  "why_not": "same: gas speeds have a Gaussian-type tail, not a power law; answers: the fixed-fraction result is false for the gas; stated: one search, excerpts set the power tail against the exponential gas-like part"
+ },
+ {
+  "card": "058",
+  "stated": 1,
+  "source": "https://arxiv.org/abs/1008.1125 Abstract: by analogy, the torque a member bears when it has yielded throughout is twice the volume of a stable sand heap on its cross-section.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Bar: |grad F| = k (yield shear stress), F = 0 on the edge, T = 2*Int F dA. Sand: |grad h| = tan(rest angle), h = 0 on the edge, V = Int h dA. So T = 2V*k/tan(rest angle).",
+  "answers": 1,
+  "example": "Round plate, radius 1, slope 1: cone volume pi/3 = 1.047, so torque 2.094*k, matching the known 2*pi*k*R^3/3.",
+  "why_not": ""
+ },
+ {
+  "card": "059",
+  "stated": 0,
+  "source": "none found",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bodies: F = G*M1*M2/r^2. Small magnets in line (dipoles): F = 3*mu0*m1*m2/(2*pi*r^4). Both are products of strengths, but the powers of distance are 2 and 4; only single poles would give 2.",
+  "answers": 0,
+  "example": "Doubling the distance leaves 1/2^4 = 1/16 of the pull between the magnets, not the 1/4 carried over from gravity.",
+  "why_not": "same: fourth power, not square, for small magnets; answers: transferred number is wrong (1/16, not 1/4); stated: one search, excerpts give the fourth power against gravity's square"
+ },
+ {
+  "card": "060",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/cond-mat/0502195 Calls its wetting model equivalent to the Poland-Scheraga picture of DNA melting: height is strand separation, loops have power-law weight, exponent 3/2.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "DNA: Z = sum over chains of paired stretches (weight w per contact) and loops of length n, weight s^n/n^c. Wall: same sum, contacts w, excursions s^n/n^c (c = 3/2 for a line interface). Threshold in both: w*Sum n^-c = 1 (s^n absorbed in the free part).",
+  "answers": 1,
+  "example": "Interface excursions with c = 3/2: threshold contact weight 1/zeta(1.5) = 1/2.612 = 0.383; 1 < c < 2, so unbinding is smooth.",
+  "why_not": ""
+ }
+]

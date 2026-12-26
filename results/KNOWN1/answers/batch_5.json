@@ -1,0 +1,222 @@
+[
+ {
+  "card": "081",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Boltzmann_distribution - section on economics: the Boltzmann law and the multinomial logit choice model share one form; McFadden tied it to random utility.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Choice: P_i = exp(V_i/m)/sum_j exp(V_j/m), expected best = m ln sum exp(V_j/m). Molecule: p_i = exp(-E_i/kT)/sum_j exp(-E_j/kT), F = -kT ln sum exp(-E_j/kT). With V=-E, m=kT identical; log-sum = -F (the sign flips, as for V=-E).",
+  "answers": 1,
+  "example": "Two routes with V=1 and 2, noise m=1: shares 0.269 and 0.731; average benefit = -F = ln(e+e^2) = 2.313 (up to Euler's constant).",
+  "why_not": ""
+ },
+ {
+  "card": "082",
+  "stated": 0,
+  "source": "none found; nearest: https://en.wikipedia.org/wiki/Stokes%27_law - one theory for small particles and organisms sinking in water and for droplets in air, but no centrifuge and no ash",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Centrifuge: v = d^2 (rho_p-rho_l) (w^2 r)/(18 mu_l). Ash: v = d^2 (rho_ash-rho_air) g/(18 mu_air). Same after w^2 r = g; holds in the creeping-flow limit for small spheres (fine ash only; coarse ash falls outside it).",
+  "answers": 1,
+  "example": "Grain 10 um, excess density 2500, air 1.8e-5 Pa s: 7.6 mm/s. Cell 10 um, excess 50, water, 100 g: 0.27 mm/s. Double size, four times faster.",
+  "why_not": "stated: no opened page joins centrifuge and ash or dust fall under one formula; two of three searches were refused by the search tool"
+ },
+ {
+  "card": "083",
+  "stated": 0,
+  "source": "none; search results only show the resistor picture for radiation with sigma T^4, not temperature, as the driving quantity",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Radiation: q = e sigma (T1^4 - T2^4), T absolute. Resistor: I = G (V1 - V2). Not the same: fourth powers instead of a plain difference; linear only for nearly equal temperatures, which is not this case.",
+  "answers": 0,
+  "example": "Cold plate 0 C, difference 700 then 1400 degrees, black plates: 50.5 and 444 kW/m^2, i.e. 8.8 times, not 2 times.",
+  "why_not": "same: radiation follows T^4, not the difference; answers: the resistor rule gives a wrong number (2 instead of 8.8); stated: sources use T^4 as potential, a different relation"
+ },
+ {
+  "card": "084",
+  "stated": 1,
+  "source": "https://infoscience.epfl.ch/record/142662 - abstract treats radio interferometry and magnetic resonance imaging together as pictures probed by incomplete noisy Fourier coverage, one recovery method for both",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "MR: s(k) = int m(x) exp(-2 pi i k x) dx, k = gamma G t. Radio: V(u) = int I(l) exp(-2 pi i u l) dl, u = B/lambda. Same (small field of view, no relaxation, flat sky); resolution about 1/(2 max coordinate) in both.",
+  "answers": 1,
+  "example": "Largest coordinate 4258 cycles/m in the scanner: 0.117 mm. Same formula, 1 km spacing at 21 cm, u=4762: 1/(2u) = 21.7 arcsec.",
+  "why_not": ""
+ },
+ {
+  "card": "085",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Campbell%27s_theorem_(probability) - one theorem, first made for shot noise in valves, also gives mean and variance of the current from many transmitter-driven synaptic inputs; muscle not named",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Muscle: mean = n a int h dt, variance = n a^2 int h^2 dt, so var/mean = a/2 for exponential pulses. Tube: I = n e, noise power = 2 e I B, so power/mean = e times 2B. Same law; the constant depends on pulse shape or bandwidth.",
+  "answers": 1,
+  "example": "Mean depolarisation 10 mV, variance 1.5e-9 V^2 (39 microvolt rms), exponential pulses: a = 2 var/mean = 0.3 microvolt per event.",
+  "why_not": ""
+ },
+ {
+  "card": "086",
+  "stated": 0,
+  "source": "none for this pair; nearest: https://ar5iv.labs.arxiv.org/html/cond-mat/9609074 - logarithm of a multiplied quantity above a barrier acts like a warm particle under constant force; air never named",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Air: drift m g/f down, diffusion kT/f, n(h) ~ exp(-m g h/kT). Wealth: x = ln w, drift -v, diffusion s^2/2, p(x) ~ exp(-2 v x/s^2), so P(>w) = (w/w0)^(-2v/s^2). Same equation (isothermal air; fixed floor).",
+  "answers": 1,
+  "example": "Mean log loss 2% a year, spread 20%: exponent 2*0.02/0.04 = 1, so one tenth of people hold more than ten times the floor.",
+  "why_not": "stated: pages give a general heat-bath law for log wealth, or air compared with money itself (exponential, not Pareto), never air with log wealth"
+ },
+ {
+  "card": "087",
+  "stated": 0,
+  "source": "none; opened https://ar5iv.labs.arxiv.org/html/1801.07113 (cell with all targets to be disabled) but it never mentions reliability of parallel systems",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Parallel parts: R(t) = 1-(1-exp(-L t))^n. Cell: S(D) = 1-(1-exp(-D/D0))^n. Same with L t = D/D0; n counts all parts (not only the spares beyond the first). Late: about n exp(-L t).",
+  "answers": 1,
+  "example": "Three parts, L t = 5: R = 0.02008, straight line gives 3 exp(-5) = 0.02021; extended back to zero it reads 3 = number of parts.",
+  "why_not": "stated: four searches and one opened page gave each side alone, no page joining them"
+ },
+ {
+  "card": "088",
+  "stated": 1,
+  "source": "https://archania.org/p/the-symbolic-world/mathematics/theorems/the-diversity-prediction-theorem - one identity for any set of numerical predictors, applied to crowds and expert panels and also to combined machine-learning models",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Crowd: (c-T)^2 = mean (s_i-T)^2 - mean (s_i-c)^2, c = mean s_i. Ensemble: (f-y)^2 = sum w_i (f_i-y)^2 - sum w_i (f_i-f)^2, f = sum w_i f_i. Same identity (equal weights for the crowd).",
+  "answers": 1,
+  "example": "Truth 10, guesses 8 and 14: mean 11, squared error 1 = average 10 minus spread 9; two predictors with these outputs give the same.",
+  "why_not": ""
+ },
+ {
+  "card": "089",
+  "stated": 0,
+  "source": "none found in four searches",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Secrets: flow x to y allowed iff L(x) subset of C(y); mixing: L = union. Red cells: donor g to patient r allowed iff Ag(g) subset of Ag(r), marks A, B, D; pooling: union. Same (red cells only, ABO and Rh D; plasma runs the other way; need-to-know labels without ranks).",
+  "answers": 1,
+  "example": "Pool of A negative and B positive red cells carries {A,B,D}: 1 of the 8 patient groups may get it (AB positive).",
+  "why_not": "stated: pages treat blood groups alone or flow lattices alone; none joins them"
+ },
+ {
+  "card": "090",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Strahler_number - stream order equals the least number of registers for an expression tree; random trees average near log base 4 of size",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Registers: r(leaf)=1, r = max(r1,r2) if different, r1+1 if equal. Stream: s(source)=1, s = max(s1,s2) if different, s1+1 if equal. Identical recursion (each variable must be loaded; no spilling).",
+  "answers": 1,
+  "example": "(a+b)*(c+d): sums need 2 and 2, product 3 registers; four sources joining in pairs give a river of order 3.",
+  "why_not": ""
+ },
+ {
+  "card": "091",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1306.4805 - seriation serves both: dating 59 graves from their artifact types and ordering equal-length DNA reads by shared pieces, the latter named consecutive-ones",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "0/1 table M (graves x types; fragments x markers): find row order p so that in every column the ones of M[p] are adjacent. Same table problem; exact for equal-length fragments without errors, and for types used in one unbroken period.",
+  "answers": 1,
+  "example": "Rows a=100, b=011, c=110, d=001: of 24 orders only a-c-b-d and its reverse fit, for graves or fragments alike.",
+  "why_not": ""
+ },
+ {
+  "card": "092",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Functional_response - the levelling-off intake curve with handling time is set beside the Michaelis-Menten rate equation as an equation of the same type",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Enzyme: v = Vmax S/(Km+S). Predator: f = a N/(1+a h N) = (1/h) N/(1/(a h)+N). Same with Vmax = 1/h, Km = 1/(a h).",
+  "answers": 1,
+  "example": "a = 0.5 per day, h = 0.1 day: most prey 10 a day, half of it (5) at N = 1/(0.5*0.1) = 20.",
+  "why_not": ""
+ },
+ {
+  "card": "093",
+  "stated": 0,
+  "source": "none; https://en.wikipedia.org/wiki/Dead_time treats the counter alone and four searches gave no page joining it with ALOHA",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "ALOHA: S = G exp(-G), G packets offered per slot. Counter: m T = (n T) exp(-n T), T dead time. Same with G = n T (random independent arrivals); in both, one attempt succeeds when no other falls in one interval.",
+  "answers": 1,
+  "example": "n T = 1 gives 0.368 counts per dead time, the maximum; n T = 2 gives only 0.271 (simulated 0.271).",
+  "why_not": "stated: sources describe each side alone; the link was not found on any opened page"
+ },
+ {
+  "card": "094",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2105.04162 - names magma, cement, paint as suspensions; its general law (viscosity set by solid share, diverging at a limit) is given for ideal rigid grains",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Magma: eta/eta_melt = (1-f/fm)^(-2.5 fm), f crystal share. Paste: eta/eta_liquid = (1-f/fm)^(-2.5 fm), f grain share. Both start as 1+2.5 f. Same in the idealised case of rigid round grains, no attraction, no yield stress.",
+  "answers": 1,
+  "example": "fm = 0.6: solid share 0.3 gives 2.83 times, 0.5 gives 14.7 times the viscosity of the liquid, for crystals or grains.",
+  "why_not": ""
+ },
+ {
+  "card": "095",
+  "stated": 0,
+  "source": "none; search results give an inverse fourth power for small magnets in line",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "Bodies: F = G m1 m2/r^2. Small magnets in line: F = 3 mu0 M1 M2/(2 pi r^4). Exponents 2 and 4 differ; an inverse square holds only between single poles, not whole small magnets.",
+  "answers": 0,
+  "example": "Doubling the distance: gravity leaves 1/4, two small magnets in line leave 1/16 (pole-pair calculation: ratio 16.0).",
+  "why_not": "same: magnets as a whole fall with the fourth power; answers: the carried-over quarter is wrong, it is a sixteenth; stated: found only the contrary"
+ },
+ {
+  "card": "096",
+  "stated": 0,
+  "source": "https://www.amnh.org/learn-teach/resources-for-learning/hall-of-ocean-life/cartesian-diver - seen only as a search excerpt: fish squeezing a gas sac and submarine buoyancy put under the bottle diver's principle; page refused (403)",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Fish: net lift = rho g V(z) - m g, V_gas = V0 P0/(P0+rho g z). Bottle diver: the same two lines. Submarine: same for free gas in open tanks; a stiff hull is only pumped, not squeezed. Lift slope with depth is negative in all.",
+  "answers": 1,
+  "example": "50 ml gas, balanced at 10 m (2 bar): 1 m deeper leaves 47.6 ml, 2.4 g too heavy, sinks on; same for bladder or diver.",
+  "why_not": "stated: the page that seems to say it would not open; four opened pages give no depth law for both sides"
+ },
+ {
+  "card": "097",
+  "stated": 1,
+  "source": "https://econpapers.repec.org/RePEc:inm:oropre:v:36:y:1988:i:3:p:493-513 - finding the lowest state of a spin glass is turned into the max-cut problem of a graph",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Cut(s) = sum w_ij (1-s_i s_j)/2. Spins: E(s) = -sum J_ij s_i s_j with J = -w gives E = W - 2 Cut, W = sum w_ij. Largest cut and lowest energy are the same choice of s.",
+  "answers": 1,
+  "example": "Four nodes, weights 3, -1, 2, 4, 1 (W = 9): lowest energy -9, so largest cut = (9+9)/2 = 9; checked over all 16 states.",
+  "why_not": ""
+ },
+ {
+  "card": "098",
+  "stated": 1,
+  "source": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/isostasy - compares the outer Earth layer on its soft bed with a boat: cargo on deck pushes it down, unloading or erosion lets it rise",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Mountain: rho_c H = rho_m d (d = depth sunk in mantle). Ship: M/A = rho_w d. Taking off a layer h of density rho: rise = h rho/rho_medium, top falls h(1-rho/rho_medium). Same (local balance, box shape); for cargo denser than water the top term changes sign.",
+  "answers": 1,
+  "example": "Erode 1000 m of crust (2.8) over mantle (3.3): the body rises 848 m, the top is only 152 m lower.",
+  "why_not": ""
+ },
+ {
+  "card": "099",
+  "stated": 0,
+  "source": "https://www.psy.gla.ac.uk/~martinl/Assets/MCMPS/Treutwein_1995.pdf - search excerpt only: guessing rate in threshold measurement usually handled with Abbott's formula; PDF not opened, publisher pages down",
+  "excerpt_only": 1,
+  "same": 1,
+  "formulas": "Insects: P = c + (1-c) p, so p = (P-c)/(1-c). Test: R = g + (1-g) k, so k = (R-g)/(1-g). Same with c = g; error of p is error of P over (1-c) when c is known.",
+  "answers": 1,
+  "example": "Observed deaths 60%, natural 20%: true effect 0.4/0.8 = 50%. Four-choice test, 70% right, chance 25%: known 0.45/0.75 = 60%.",
+  "why_not": "stated: only search excerpts say it; the text pages holding it would not open"
+ },
+ {
+  "card": "100",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Travelling_salesman_problem - one problem, two readings: cities as DNA fragments with a likeness measure as distance, or as holes to drill in circuit boards",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "Markers: min over orders p of sum_i breaks(p_i,p_i+1). Drill: min over orders p of sum_i dist(p_i,p_i+1). Same shortest-path problem; a round tour becomes an open path by adding one point at zero distance from all.",
+  "answers": 1,
+  "example": "Breaks AB 1, BC 2, CD 3, AC 3, BD 5, AD 6: best of 24 orders is A-B-C-D with 6 breaks; a drill with these distances does the same.",
+  "why_not": ""
+ }
+]

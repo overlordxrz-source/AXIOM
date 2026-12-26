@@ -1,0 +1,222 @@
+[
+ {
+  "card": "061",
+  "stated": 1,
+  "source": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Practical_Meteorology_(Stull)/21%3A_Natural_Climate_Processes/21.03%3A_New_Page : meteorology textbook; uses the electrical-engineering gain 1/(1-f) and feedback factor for climate feedbacks such as ice-albedo and water vapour.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "climate: dT = dT0 + f dT, so dT = dT0/(1-f); amplifier: out = A(in + b out), so out = A in/(1-Ab), with f = Ab",
+  "answers": 1,
+  "example": "1.2 K without feedbacks, f = 0.6: 3.0 K; f = 0.5 gives 2.4 K, f = 0.7 gives 4.0 K, a skewed error.",
+  "why_not": ""
+ },
+ {
+  "card": "062",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/2003.06793 : bet-hedging paper; names ungerminated seeds as the original case of hedging and models such hedging with Kelly's gambler, maximising expected log growth.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "seeds: G(g) = sum_i p_i log(g Y_i + (1-g) s); wealth: G(f) = sum_i p_i log(f R_i + (1-f)), i.e. s = 1 for cash",
+  "answers": 1,
+  "example": "Good year yields 4 seeds, bad year 0, each half the time, dormant seeds all survive: best germinating share 1/3.",
+  "why_not": ""
+ },
+ {
+  "card": "063",
+  "stated": 1,
+  "source": "https://dev.to/djunehor/what-traffic-lights-can-teach-us-about-computer-deadlocks-19ok : article treating cars stuck at a crossing and programs waiting for each other's devices as one circular wait, broken by a fixed request order.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "programs: P_i holds R_i and waits for R_(i+1), indices mod n; cars: queue i occupies crossing i and waits for crossing i+1, mod n; with every wait going low to high the cycle cannot close",
+  "answers": 1,
+  "example": "Four crossings numbered 1 to 4 round the block; only low-to-high requests allowed: exactly 1 of 4 moves (4 to 1) is barred, 0 closed rings remain.",
+  "why_not": ""
+ },
+ {
+  "card": "064",
+  "stated": 1,
+  "source": "https://geos200.github.io/Slides/Lecture5.html : course slides that take Beer's law for a homogeneous medium and put cumulative leaf area in place of distance to get light under a canopy.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "solution: dI = -eps c I dx, so I = I0 exp(-eps c x); canopy: dI = -k I dL, so I = I0 exp(-k L), with L the leaf area above per ground area",
+  "answers": 1,
+  "example": "Ground light is 13.5% of the light above, k = 0.5: L = -ln(0.135)/0.5 = 4 m2 of leaf per m2 of ground.",
+  "why_not": ""
+ },
+ {
+  "card": "065",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/1607.07563 : Etheridge, Freeman, Penington; allele share under selection against heterozygotes obeys the Allen-Cahn equation, first made for phase boundaries moved by surface tension.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "genes: p_t = (S/2) p_xx + s p(1-p)(2p-1), S = squared dispersal; order parameter: m_t = K m_xx - V'(m), V a double well; m = 2p-1; static tanh wall in both, width ~ root(spread/barrier)",
+  "answers": 1,
+  "example": "Dispersal 1 km per root generation, s = 0.08: zone width = root(8/0.08) = 10 km (inverse of the steepest slope).",
+  "why_not": ""
+ },
+ {
+  "card": "066",
+  "stated": 1,
+  "source": "https://blogs.egu.eu/divisions/gd/?p=5815 : geodynamics blog; surface deformation by fault slip was worked out from Volterra's elastic dislocations, which it explains by shifted atoms in crystals.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "crystal, screw line at depth D under a free surface: u = (b/pi) arctan(x/D); fault slipping below D: v = (V/pi) arctan(x/D); jump b = slip V",
+  "answers": 1,
+  "example": "V = 30 mm/yr, locked to 15 km, station 15 km from the fault: 30/pi x pi/4 = 7.5 mm/yr.",
+  "why_not": ""
+ },
+ {
+  "card": "067",
+  "stated": 1,
+  "source": "https://www.mdpi.com/1660-4601/23/6/711 : health-services article; the Erlang B equation, first made for sizing telephone exchanges, ties number of beds and occupancy to the share of patients turned away.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "ward: B = (a^c/c!)/sum_(k<=c) a^k/k!, a = admissions per day x mean stay, c beds; exchange: same B, a = calls per minute x mean duration, c lines",
+  "answers": 1,
+  "example": "2 beds, 1 admission a day, mean stay 2 days: a = 2, B = 2/(1+2+2) = 0.4, so 40% are turned away.",
+  "why_not": ""
+ },
+ {
+  "card": "068",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Thermal_resistance : encyclopedia; heat stream drawn as current, temperature as voltage, layers as resistors, and resistances in a row are summed.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "wall: q = dT_i/(d_i/k_i), same q in all layers, q = dT/sum(d_i/k_i); circuit: I = V_i/R_i, same I, I = V/sum R_i",
+  "answers": 1,
+  "example": "10 cm at k = 1 plus 10 cm at k = 0.04, 20 K difference: 20/(0.1 + 2.5) = 7.7 W/m2.",
+  "why_not": ""
+ },
+ {
+  "card": "069",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Debye_length : encyclopedia; derives one screening equation for any medium with mobile charges, naming plasmas and electrolytes, then gives the length for each.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "both: phi'' (radial) = phi/L^2, phi = q exp(-r/L)/(4 pi eps r), L = root(eps kT/sum n_j q_j^2); salt water: eps = 78.5 eps0, n = ion density; plasma: eps = eps0, n = particle density",
+  "answers": 1,
+  "example": "0.1 mol/l table salt, 25 C: L = 0.96 nm; same formula, plasma 1e18 per m3 at 10000 K: L = 4.9 micrometres.",
+  "why_not": ""
+ },
+ {
+  "card": "070",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "mixture: min sum w_i g(c_i), sum w_i c_i = c, sum w_i = 1; land: max sum w_i n(y_i), sum w_i y_i = P, sum w_i = 1, i.e. g = -n; both solved by the convex hull of g (tangent, or end point at yield 0 or top yield)",
+  "answers": 1,
+  "example": "Density 100 exp(-2y), top yield 1, needed mean yield 0.5: half fields, half reserve keeps 57; even farming keeps 37.",
+  "why_not": "stated: four searches gave pages on land sparing or on phase diagrams, none joining the two; the one page opened has a chord between end points but no thermodynamics"
+ },
+ {
+  "card": "071",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "bacterium, Reynolds number far below 1: F = 6 pi eta a v; lorry, Reynolds number in the millions: F = (1/2) rho Cd A v^2",
+  "answers": 0,
+  "example": "Lorry from 40 to 80 km/h: the card predicts air resistance x2, the standard law gives x4.",
+  "why_not": "stated: one search, no page says both are linear; same: lorry drag is quadratic in speed, not linear; answers: the carried-over number (x2) is wrong"
+ },
+ {
+  "card": "072",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Ronald_N._Bracewell : biography; the reconstruction algorithm he made for radio-astronomy scans was taken over by commercial X-ray tomography scanners.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "X-ray: -ln(I/I0) = line integral of mu(x,y) for each direction and offset; radio: strip reading = line integral of brightness b(x,y); both inverted by ramp-filtering each profile and back-projecting",
+  "answers": 1,
+  "example": "2x2 map with rows 3 and 7, columns 4 and 6, main diagonal 5: the only map is 1, 2 / 3, 4, for absorption or brightness.",
+  "why_not": ""
+ },
+ {
+  "card": "073",
+  "stated": 1,
+  "source": "https://ar5iv.labs.arxiv.org/html/0912.3066 : paper on information systems; a closed queueing network has the canonical Bose-Einstein distribution and condenses, jobs jamming at the slowest server.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "jobs: P(n1..nM) = (1/Z) prod rho_i^n_i, sum n_i = N; bosons: P = (1/Z) prod exp(-e_i/kT)^n_i, sum n_i = N; rho_i = visits/service rate = exp(-e_i/kT)",
+  "answers": 1,
+  "example": "Two servers, loads 1 and 0.5, 50 jobs: mean 0.5/(1-0.5) = 1 job at the fast one, 49 at the slow one.",
+  "why_not": ""
+ },
+ {
+  "card": "074",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "fishery: entry until p Y(E)/E = c, best p Y'(E) = c, fee per boat = p Y/E - p Y' at best E; road: entry until B(n) = c, best B + n B' = c, toll = -n B'(n); equal with B = pY/E",
+  "answers": 1,
+  "example": "Value per user 10 - n, own cost 2: free entry 8 users, best 4, fee or toll 10-4-2 = 4.",
+  "why_not": "stated: the four pages opened treat fishing alone or a road alone (one calls a free freeway common property, without fisheries); limit of searches reached"
+ },
+ {
+  "card": "075",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Catenary : encyclopedia; the arch analysis equals that of the hanging chain with pull turned into push and the figure flipped, going back to Hooke.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "chain: H y'' = w(x), H = horizontal pull; arch: H y'' = -w(x), H = horizontal push; the same curve mirrored, no bending if the arch axis follows it",
+  "answers": 1,
+  "example": "1 kN per m over 8 m span, height 2 m: H = 1x64/(8x2) = 4 kN pull in the chain, 4 kN push in the arch.",
+  "why_not": ""
+ },
+ {
+  "card": "076",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "drivers: n | L ~ Poisson(L), L ~ Gamma(mean m, shape k); cases: z | v ~ Poisson(v), v ~ Gamma(mean R, shape k); both negative binomial, P(0) = (1+m/k)^-k, variance m + m^2/k",
+  "answers": 1,
+  "example": "R = 1.5, k = 0.16: (1+1.5/0.16)^-0.16 = 0.69, so 69% infect nobody; same share of drivers accident-free at mean 1.5.",
+  "why_not": "stated: nearest page (encyclopedia, negative binomial) treats super-spreading but has accidents only in a cited paper's title; no other page opened joins them"
+ },
+ {
+  "card": "077",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "genes, no interference: 1-2r_AC = (1-2r_AB)(1-2r_BC); relays, independent errors: 1-2p = (1-2p1)(1-2p2); both r = r1(1-r2) + r2(1-r1), the chance of an odd number of flips",
+  "answers": 1,
+  "example": "Links with 0.1 and 0.2: 0.1x0.8 + 0.9x0.2 = 0.26, for recombination between outer genes or for errors after two relays.",
+  "why_not": "stated: four searches gave genetics pages (odd number of crossovers) without channels or relays; the two pages opened did not join them"
+ },
+ {
+  "card": "078",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "airway: u A = Q, u du = -dP/rho, c^2 = (A/rho) dP/dA, largest Q = c A at u = c; gas: rho u S = m, u du = -dP/rho, c^2 = dP/d rho, largest m = rho c S at u = c; A plays rho",
+  "answers": 1,
+  "example": "Airway 2 cm2 at the narrowest place, tube wave speed 10 m/s: largest flow 2e-4 x 10 m3/s = 2 litres/s, however hard one pushes.",
+  "why_not": "stated: the four pages opened give choking at tube wave speed or choking in gas nozzles, none compares the two"
+ },
+ {
+  "card": "079",
+  "stated": 0,
+  "source": "",
+  "excerpt_only": 0,
+  "same": 0,
+  "formulas": "rich: S(w) = (w0/w)^a, so S(2w)/S(w) = 2^-a everywhere; gas at rest: density ~ v^2 exp(-m v^2/2kT), so S(2v)/S(v) shrinks as v grows",
+  "answers": 0,
+  "example": "Molecules, v in units of root(kT/m): S(2v)/S(v) = 0.33 at v = 1, 0.004 at v = 2, no fixed fraction.",
+  "why_not": "stated: one search, no page gives gas speeds a power tail; same: speeds have a Gaussian, not a power tail; answers: the fixed fraction does not exist for the gas"
+ },
+ {
+  "card": "080",
+  "stated": 1,
+  "source": "https://en.wikipedia.org/wiki/Hydraulic_analogy : encyclopedia; pressure stands for potential, volume flow for current, a narrowed pipe for a resistor, Poiseuille's law beside Ohm's law.",
+  "excerpt_only": 0,
+  "same": 1,
+  "formulas": "pipe, slow flow: Q = dp/R, R = 8 eta l/(pi r^4), sum of Q at a junction = 0; circuit: I = V/R, sum of I at a node = 0",
+  "answers": 1,
+  "example": "Two parallel pipes with R = 2 and 3 under a pressure difference of 6: 1/R = 5/6, total flow 3 + 2 = 5.",
+  "why_not": ""
+ }
+]
