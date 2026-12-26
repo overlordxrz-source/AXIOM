@@ -39,7 +39,7 @@ If ROOM1 reads *room* or *room, but costly*, the sorting is reported and decides
 
 *Six problems, two tries each: this proves the instrument, not the answer.* Three things to watch: (1) in 7 of the 11 wrong tries told, the rule stood in front of the model and was used wrongly. (2) The slips are elementary: 318 + 96 + 90 + 78 + 18 comes out as 590 instead of 600. (3) **A right number can come from a wrong method:** the only right try alone (problem 25) got within .3% of the answer by a wrong formula. ROOM1 cannot see that; the one right try per problem and arm that is sorted here can, and it is reported.
 
-## Result on ROOM1 (27 December, 01:01): the rule helps the method, but method is still what fails most
+## Result on ROOM1 (27 December, 00:59): the rule helps the method, but method is still what fails most
 ([score](../../results/WHY1/room1/score.txt), [sorted 1](../../results/WHY1/room1/sorted_1.json), [2](../../results/WHY1/room1/sorted_2.json).) 154 tries. Both sorters put 8 of 8 planted tries in their place and agree on 47 of 51 common ones; every id returned once, `key.json` not opened. *A blemish:* the system's automatic adviser commented on both drafts once; it saw only the sorter's own chat, and sorter 1 changed two set-ups after it.
 |wrong tries sorted|method right, only sums wrong (E1)|method right, slip (E2)|method wrong (M)|cannot be told|
 |---|---|---|---|---|

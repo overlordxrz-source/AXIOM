@@ -15,3 +15,21 @@
 **Beside, no gate:** laws not widely stated alone (the figure to look at for the reading rival), the other steps, macOS sentence vectors, words and step 29 together.
 **What a yes would not say:** that the model uses this order, or that a link found so helps to solve anything.
 **Forecasts** (ledger): (1) .88; (2) .80; (3) .85; void .07; step 29 also ahead of shared words on the not widely stated laws alone, if at least 6: .70.
+
+## Result (27 December, 01:13): **yes**, all three (not yet reviewed)
+([score](../../results/INNER4/score.txt), [second merger](../../results/INNER4/score_second.txt): same verdict.) 48 laws, 210 situations; both mergers found all five planted entries; control .99.
+|order of the candidates (175 to 200)|links to try until the first true one, mean|
+|---|---|
+|blind|47.4|
+|sentence vectors built into macOS|21.8|
+|word vectors of the model (step 0)|14.3|
+|shared words|14.2|
+|**step 29, fixed beforehand**|**6.0** (half of the questions: 2 or fewer)|
+
+1. (1) yes: 2.1 times fewer than by shared words (1.7 to 2.6), 40 laws to 6, p .00005. 2. (2) yes: 1.8 times fewer than by word vectors (1.5 to 2.2). 3. (3) yes: .13 of the blind tries. Step 29 is again the best of the eight steps, as on the old laws.
+4. **The reading rival gets weaker:** on the 19 laws for which the collectors knew no text that states the link, step 29 needs 6 tries, shared words 16, blind 48; no worse than on the widely stated ones (6, 13, 47). That is the collectors' judgement from memory, not a search.
+
+**What it says.** A finished language model carries, half-way through, an order in which things from different fields that obey the same law lie close together, clearly closer than their words show. That is a piece of the space the owner means by HRLR, found in place and not built.
+**What it does not say.** (a) *The texts state the law* ("how the quantities depend on each other"), in the words of their own field. So this is likeness between two *stated* laws. An unfamiliar problem does not state its law. (b) Nothing here shows that the model *uses* this order, or that a link found so helps to solve anything. (c) A good modern sentence-likeness model was not a rival (it would be a download); the one built into macOS is weak.
+**By the rule:** step 29 becomes the finding part of the first full loop. **Before that** the gap (a) has to be tested: problem side without its law.
+Forecasts: .88, .80, .85 came true, void .07 did not; not widely stated .70 came true.

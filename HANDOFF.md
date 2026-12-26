@@ -9,7 +9,7 @@
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points between made surfaces, mainly for practised items; X16: does not carry to other items.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
-- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100. INNER3 (step 29, new laws): void, cause found; INNER4 repeats it.
+- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100. INNER4 (step 29 fixed, new laws): **yes**, 6 tries to the first true relative against 14 by shared words; the texts state their law, use not tested.
 - *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1 (small local model fails 21 of 24 problems even with the rule in hand).
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself; two only when *told* that pieces can be exchanged. STUDY1 is the nearest miss of the line below. CHAIN1's layer finds links by trying a complete list, not by seeing them. Seeing gets a job only where the list is too long to try: [long **and deep** shelves](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md), or tries that each cost an experiment.
 - **Never done: one run in which a system finds the link itself, throws out a false one and solves something with it.**
@@ -36,9 +36,9 @@
 
 |work|state|next step|
 |---|---|---|
-|**ROOM1** ([result](research/preregistrations/ROOM1.md))|**too hard**: 1 of 24 usable; small model dropped as solver in this form|24 owed tries on problem 11 running (`results/ROOM1/after.jsonl`, `room_after.py read`), then review with WHY1|
+|**ROOM1** ([result](research/preregistrations/ROOM1.md))|**too hard**: 1 of 24 usable; small model dropped as solver in this form|done; review with WHY1|
 |**WHY1** ([result](research/preregistrations/WHY1.md))|read: the rule helps the method, method still fails most; by the rule a calculator run is due|write, register, check and make it (CALC1), after SLIP1|
-|**INNER4** ([plan](research/preregistrations/INNER4.md))|registered; new laws being collected|plant 5, merge (`merge.js`), describe, states, score with `RUN=INNER4 ONLYNEW=1`; review together with INNER3|
+|**INNER4** ([result](research/preregistrations/INNER4.md))|**yes**: step 29 of the finished model finds the first true far relative after 6 tries, shared words 14, blind 47; new laws, control clean|review with INNER3; then the same with a problem side that does not state its law|
 |**SLIP1** ([plan](research/preregistrations/SLIP1.md), Ding)|pilot running|write 1,200 chains (about 100 min), states, read|
 |**BOXES, STUDY1, FORM1, CHAIN1** ([list](research/EXPERIMENTS.jsonl))|done, reviewed ([1](research/reviews/REVIEW_BOXES.md), [2](research/reviews/REVIEW_NIGHT1.md)), corrected|-|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN is set aside|reassess|
