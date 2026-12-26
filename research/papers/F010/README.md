@@ -44,3 +44,4 @@ Only Remark "Randomised reads", discussion item 1 and one status item of `adapti
 
 ## 26 December 2026: eight-page preprint by Astra, inspected here
 Not in this repository's own drafts: a new, shorter paper ("Optimal adaptive queries for weighted threshold insertion"). [Inspection](inspection_2026-12-26/README.md): two fresh agents, no mathematical error; suggested version beside it. New here: two rounds are also *necessary* from two queries on; with a randomised slot adapting saves at most 2/5 (approached, never reached); the two-price value with random queries has a short proof (it was reached a third time, blind).
+*20:25: Astra's six revisions are in; a third fresh agent read the whole manuscript: no mathematical error, no gap in a proof; its editorial repairs are in.*

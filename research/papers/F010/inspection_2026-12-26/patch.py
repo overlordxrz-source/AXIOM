@@ -209,4 +209,67 @@ E.~Novak,
 Proc. Amer. Math. Soc. 115 (1992), 59--68.
 
 \\end{thebibliography}""")
-open('F010_suggested.tex','w').write(s); print(len(C),'changes'); [print('-',c) for c in C]
+# --- third round: editorial repairs asked for by the referee of 26 December, 20:18 (REFEREE_2.md); they act on the text made above
+D=[]
+def ed(why,a,b,n=1):
+    global s; assert s.count(a)==n,(why,s.count(a)); s=s.replace(a,b); D.append(why)
+if 'noreferee' not in sys.argv:
+    ed('informed adversary: moved from 1.2 to the end of the proof of Theorem 5.1',""" If the adversary learned the entire deterministic query policy drawn
+by the reader before choosing \\((a,t)\\), while the slot draw remained
+private, the value would be \\(A^*(n,K)\\). Each disclosed policy faces
+the deterministic-query lower bound, and an optimal deterministic
+query policy with a randomized slot attains it.""","")
+    ed('informed adversary: new place',"""bounds are strictly below \\(D\\), uniformly in \\((a,t)\\).
+\\end{proof}""","""bounds are strictly below \\(D\\), uniformly in \\((a,t)\\).
+\\end{proof}
+
+The gain in Theorem~\\ref{thm:random} depends on keeping the query policy
+secret. Suppose the adversary learned the entire deterministic query policy
+drawn by the reader before choosing \\((a,t)\\), while the slot draw remained
+private. The value would then be \\(A^*(n,K)\\). Each disclosed policy faces
+the lower bound of Theorem~\\ref{thm:main} for deterministic queries, and an
+optimal deterministic query policy with a randomized slot attains it.""")
+    ed('two rounds: say for what',"""For either slot rule,
+exactly two rounds of deterministic queries are necessary and
+sufficient when \\(2\\le K<n\\).
+Here a round is a batch""","""For either slot rule and
+\\(2\\le K<n\\), one round of deterministic queries cannot attain the
+minimax regret, and two rounds can. Here a round is a batch""")
+    ed('checks: which restrictions, which range',"""we solved finite restrictions
+of the game for both slot rules by backward induction from the loss
+function, using exact rational arithmetic. The 30 restricted values
+matched Theorem~\\ref{thm:main}. These restrictions give lower bounds.
+Separately, using Lemma~\\ref{lem:run},""","""we restricted the lists and
+thresholds to finite sets that contain the witness inputs from the proof
+of Lemma~\\ref{lem:profile}, and solved the restricted games for both slot
+rules by backward induction from the loss function, using exact rational
+arithmetic. The 30 restricted values matched Theorem~\\ref{thm:main}.
+Restricting the adversary can only lower the value, so these runs confirm
+lower bounds only. Separately, for the same \\(n\\) and \\(K\\) and
+using Lemma~\\ref{lem:run},""")
+    ed('linear target: fixed queries too',"""The same gain occurs for a linear target when \\(K=n-1\\).
+With deterministic coordinate queries, the minimax absolute error
+for estimating \\(\\sum_i\\lambda_i a_i\\) then equals \\(A(n,n-1)\\).""","""When \\(K=n-1\\ge2\\), the same gain occurs for a linear target. With
+\\(n-1\\) deterministic coordinate queries, the minimax absolute error
+for estimating \\(\\sum_i\\lambda_i a_i\\) equals \\(A(n,n-1)\\) for adaptive
+queries and the best fixed-set regret for fixed queries.""")
+    ed('roadmap',"""compares full adaptation with adapting
+only the last two queries.""","""compares full adaptation with the best
+fixed set of queries and with adapting only the last two queries.""")
+    if 'noexact' not in sys.argv:
+        ed('roadmap: two prices',"""random choice of queries can
+improve even on \\(A^*\\).""","""random choice of queries can
+improve even on \\(A^*\\), and determines the value for two prices and
+one query.""")
+        ed('no division by p',"""Bounding \\(\\alpha\\) from below by the first number and \\(\\beta\\) from above
+by the third, and inserting both in the second, gives \\(z\\ge G_p(t)\\) with""","""Adding \\((1-t)/t\\) times the first number and \\(t/(1-t)\\) times the third
+to the second eliminates \\(\\alpha\\) and \\(\\beta\\), and gives
+\\(z\\ge G_p(t)\\) with""")
+        i=s.index("On these three lists no other slot does better"); j=s.index("number is zero.\nHence"); part=s[i:j]
+        part=part.replace("maximum \\(z\\) of","maximum \\(y\\) of").replace("Conversely, let \\(z\\) be","Conversely, let \\(y_0\\) be").replace("numbers at most\n\\(z\\). The second number is then at most \\(z\\)","numbers at most\n\\(y_0\\). The second number is then at most \\(y_0\\)")
+        k=part.index("Conversely"); part=part[:k].replace("\\(z\\ge","\\(y\\ge")+part[k:].replace("\\(z\\ge","\\(y_0\\ge"); assert '(z' not in part
+        s=s[:i]+part+s[j:]; D.append('letters: y for the maximum, z only for p_0/32')
+        ed('letters: Gamma(p) instead of M(p)',"M(p)","\\Gamma(p)",1); ed('letters: Gamma 2',"M(4/5)","\\Gamma(4/5)"); ed('letters: Gamma 3',"M(1)<","\\Gamma(1)<"); ed('letters: Gamma 4',"M(p_0)","\\Gamma(p_0)")
+        ed('letters: zeta in Theorem 5.1',"|a_K-z|\\le\\delta/D,\\qquad z=1-Db_T","|a_K-\\zeta|\\le\\delta/D,\\qquad \\zeta=1-Db_T"); ed('letters: zeta 2',"when \\(z=0\\)","when \\(\\zeta=0\\)"); ed('letters: zeta 3',"treats \\(a_K\\) as \\(z\\)","treats \\(a_K\\) as \\(\\zeta\\)")
+        ed('letters: zeta 4',"""\\min\\{a_i,z\\}\\ (i<K),\\qquad a'_K=z,""","""\\min\\{a_i,\\zeta\\}\\ (i<K),\\qquad a'_K=\\zeta,"""); ed('letters: zeta 5',"\\max\\{a_i,z\\}","\\max\\{a_i,\\zeta\\}"); ed('letters: zeta 6',"\\le |a_K-z|","\\le |a_K-\\zeta|")
+open('F010_suggested.tex','w').write(s); print(len(C),'changes'); [print('-',c) for c in C]; print(len(D),'editorial repairs after the referee'); [print('-',c) for c in D]

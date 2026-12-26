@@ -1,12 +1,16 @@
 # Inspection of the eight-page F010 preprint (26 December 2026)
-Checked: `F010.tex`, sha256 `4e7725cd…`, written by Astra; left untouched. The owner handles publication. Nothing here is a human review.
+Checked: `F010.tex`, sha256 `4e7725cd…`, written by Astra; **left untouched**. The owner handles publication. Nothing here is a human review.
 
 |file|what it is|
 |---|---|
-|[OWN.md](OWN.md)|my reading, written before the agents reported|
-|[FRESH_CHECK.md](FRESH_CHECK.md)|first fresh agent: **no mathematical error**; 13 remarks|
-|[F010_suggested.tex](F010_suggested.tex), [pdf](F010_suggested.pdf)|the preprint with [23 changes](CHANGES.txt), made by [patch.py](patch.py) (each change is one entry; `patch.py noexact` leaves out the two-price proof)|
-|[ATTACK_ON_CHANGES.md](ATTACK_ON_CHANGES.md)|second fresh agent on the first 20 changes: **mathematics right, one sentence of mine wrong**, a few wordings imprecise. All its repairs are in|
+|[F010_suggested.tex](F010_suggested.tex), [pdf](F010_suggested.pdf)|**the present suggested version**, ten pages (sha256 `f8baa5b5…`)|
+|[CHANGES.txt](CHANGES.txt), [patch.py](patch.py)|every change as one entry: 23 changes, six of them in Astra's revised form, then 19 small editorial repairs after the referee (most are one letter). `patch.py noexact` leaves out the two-price proof, `patch.py noreferee` the last round|
+|[OWN.md](OWN.md)|my reading of the original|
+|[FRESH_CHECK.md](FRESH_CHECK.md)|first fresh agent on the original: no mathematical error, 13 remarks|
+|[ATTACK_ON_CHANGES.md](ATTACK_ON_CHANGES.md)|second fresh agent on the first 20 changes: mathematics right, one sentence of mine wrong (out)|
+|[Astra's review](../../../../results/F010_preprint_check/astra_review/F010-review.md)|17 of 23 accepted, six revised, one gap in my proof closed. [Her program replayed](../../../../results/F010_preprint_check/astra_review/replay.txt), [my check of her repair](../../../../results/F010_preprint_check/astra_review/own_check.txt)|
+|[REFEREE_2.md](REFEREE_2.md)|third fresh agent on the **whole** manuscript with Astra's revisions: **no mathematical error, no gap in a proof**; can be passed on after small edits. All edits are in|
 
-**Written after the second agent and seen by nobody else:** the sentence that a linear target has the same value when one price stays unread (its content is the agent's own finding), the half-sentence in the discussion, and who proved the two-price value first.
-**Open before anybody submits it:** human review; novelty; the originals of Kiefer 1957 and Novak 1992 were not read by anyone here (both are cited after what Gaillard, Gerchinovitz and de Montbrun say about them); of the second paper by Krieg, Novak and Ullrich only the abstract was read; the sentence on computational checks describes our check and should be matched with Astra's own.
+**Two choices of mine that differ from Astra's text:** the paragraph on the adversary who learns the query policy now stands after Theorem 5.1, where random queries exist (the referee's point); "exactly two rounds are necessary and sufficient" became "one round cannot attain the minimax regret, and two rounds can".
+**Sources.** Krieg, Novak and Ullrich 2: Theorem 1.1 read (27n, rank at most 2n-1, affine, no symmetry needed). Novak 1992: the author's own copy read in the places we cite: the class with fixed end values, Kiefer's trapezoidal rule with error 1/(2n+2), Theorem 1 (nonadaptive, at least 1/(8n)), Theorems 2 and 3 (adaptive, order n^(-3/2) from both sides). **Kiefer 1957 itself: read by nobody here**; the text says "attributes to".
+**Open before anybody submits it:** human review; novelty; whether to cite E. Novak, *The adaption problem for nonsymmetric convex sets*, J. Approx. Theory 82 (1995), 123-134 (exists, seen only through search results; it treats the class our sorted lists belong to); the wording of the last round of repairs has been read by me only.
