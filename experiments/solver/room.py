@@ -22,12 +22,24 @@ def open_(R,n,arm):
     if arm=='alone': return na<TRIES and a<5
     if a>=5 or nt>=TRIES: return False
     return not(t>=a+3 or (t+TRIES-nt<a+3 and t>2))
+def power():
+    """battery in percent, watts of the charger (999 if there is no battery to read)"""
+    import subprocess as sp
+    try: b=re.search(r'(\d+)%',sp.run(['pmset','-g','batt'],capture_output=True,text=True).stdout); w=re.search(r'"Watts"=(\d+)',sp.run(['ioreg','-rn','AppleSmartBattery'],capture_output=True,text=True).stdout); return int(b[1]) if b else 999,int(w[1]) if w else 0
+    except Exception: return 999,999
+def rest(low=15,high=30,start=False):
+    """on a weak charger the battery falls while the model works: pause below low, go on at high. start: begin only at high"""
+    b,w=power()
+    if w<45 and b<(high if start else low):
+        print(time.strftime('%H:%M'),f'battery {b}%, charger {w} W: waiting for {high}%',flush=True)
+        while w<45 and b<high: time.sleep(60); b,w=power()
+        print(time.strftime('%H:%M'),f'going on at {b}%, {w} W',flush=True)
 def solve(xs,out,arms,need):
-    import gen; m,tok=gen.load(); f=open(out,'a')
+    rest(start=True); import gen; m,tok=gen.load(); f=open(out,'a')
     for x in xs:
         for arm in arms:
             while need(load(out),x['n'],arm):
-                k=len([1 for t in load(out) if t['n']==x['n'] and t['arm']==arm]); t0=time.time()
+                rest(); k=len([1 for t in load(out) if t['n']==x['n'] and t['arm']==arm]); t0=time.time()
                 for s,w,d in gen.ask(m,tok,gen.chat(text(x,arm),THINK),2,LIMIT,1000*x['n']+100*(arm=='told')+k): v=number(s) if d else None; f.write(json.dumps(dict(n=x['n'],arm=arm,k=k,words=w,ended=d,value=v,right=right(x,v),sec=round(time.time()-t0),text=s),ensure_ascii=False)+'\n'); k+=1
                 f.flush()
 def read(out,xs):
