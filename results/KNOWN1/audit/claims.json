@@ -1,0 +1,397 @@
+[
+ {
+  "claim": "A01",
+  "side_a": "Ordering graves by the types of goods in them (Petrie)",
+  "side_b": "Ordering DNA fragments by the markers they carry",
+  "pairs": [
+   "grave = fragment",
+   "type of vessel = marker",
+   "fashion period = stretch of chromosome",
+   "order in time = order along the chromosome"
+  ],
+  "rule": "Each feature occupies one unbroken run in the true order.",
+  "address": "https://ar5iv.labs.arxiv.org/html/1306.4805"
+ },
+ {
+  "claim": "A02",
+  "side_a": "Ordering markers along a chromosome",
+  "side_b": "Route of a drill over all holes of a circuit board",
+  "pairs": [
+   "marker = hole",
+   "breaks between markers = travel distance",
+   "best order = shortest route"
+  ],
+  "rule": "Visit all items once at least total step cost",
+  "address": "https://en.wikipedia.org/wiki/Travelling_salesman_problem"
+ },
+ {
+  "claim": "A03",
+  "side_a": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "side_b": "Two liquids that do not mix, such as oil and water",
+  "pairs": [
+   "tissue = liquid",
+   "cell adhesion = molecular attraction",
+   "tissue surface tension = liquid surface tension",
+   "inner tissue = liquid with higher surface tension"
+  ],
+  "rule": "Arrangement settles that minimises border areas weighted by border tension.",
+  "address": "https://en.wikipedia.org/wiki/Differential_adhesion_hypothesis"
+ },
+ {
+  "claim": "A04",
+  "side_a": "Drug molecules occupying receptors on a cell",
+  "side_b": "Gas molecules adsorbing on a solid surface",
+  "pairs": [
+   "drug concentration = gas pressure",
+   "share of receptors occupied = share of surface covered",
+   "dissociation constant = pressure of half coverage"
+  ],
+  "rule": "Independent identical sites fill reversibly; occupied share is supply over supply plus constant",
+  "address": "https://en.wikipedia.org/wiki/Hill_equation_(biochemistry)"
+ },
+ {
+  "claim": "A05",
+  "side_a": "Insurance premium from own and collective experience (credibility)",
+  "side_b": "Breeding value of a bull judged by its daughters",
+  "pairs": [
+   "claims record of a client = daughters' milk",
+   "number of years = number of daughters",
+   "collective premium = herd average",
+   "credibility factor = reliability weight"
+  ],
+  "rule": "Own deviation counts by true share of variance; the rest falls back to group mean.",
+  "address": "https://api.openalex.org/works/doi:10.1214/ss/1177011926"
+ },
+ {
+  "claim": "A06",
+  "side_a": "Hospital ward turning patients away when all beds are taken",
+  "side_b": "Telephone exchange with a limited number of lines",
+  "pairs": [
+   "bed = line",
+   "admission = call",
+   "length of stay = call duration"
+  ],
+  "rule": "Random arrivals, limited places, no waiting: those finding all full are lost",
+  "address": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2121128/fullTextXML"
+ },
+ {
+  "claim": "A07",
+  "side_a": "Scores of pupils in several mental tests",
+  "side_b": "Returns of several stocks driven by the market",
+  "pairs": [
+   "general ability = market return",
+   "loading of a test = beta of a stock",
+   "test-specific part = company-specific risk",
+   "correlation table of tests = correlation table of stocks"
+  ],
+  "rule": "each covariance of two items is the product of their two loadings",
+  "address": "https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law"
+ },
+ {
+  "claim": "A08",
+  "side_a": "X-ray picture slices of the body",
+  "side_b": "Radio map of the sun from strip scans",
+  "pairs": [
+   "tissue absorption = radio brightness",
+   "X-ray beam = strip of the antenna beam",
+   "rotation of the source = turning of the scan direction"
+  ],
+  "rule": "Recover a map from its sums along many lines",
+  "address": "https://en.wikipedia.org/wiki/Ronald_N._Bracewell"
+ },
+ {
+  "claim": "A09",
+  "side_a": "Radar operator deciding whether an echo is present",
+  "side_b": "Physician reading a scan for disease",
+  "pairs": [
+   "echo plus noise = diseased patients",
+   "false alarm = false positive",
+   "threshold setting = strictness of reading"
+  ],
+  "rule": "One threshold cuts two overlapping distributions; trade-off curve independent of the threshold",
+  "address": "https://en.wikipedia.org/wiki/Receiver_operating_characteristic"
+ },
+ {
+  "claim": "A10",
+  "side_a": "Telephone line with noise",
+  "side_b": "Light-sensing cell of a fly",
+  "pairs": [
+   "signal power = contrast response power",
+   "line noise = membrane noise",
+   "band of the line = frequency range of the cell",
+   "bits per second = bits per second"
+  ],
+  "rule": "rate = ∫ log₂(1 + signal/noise) over frequency",
+  "address": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2121128/fullTextXML"
+ },
+ {
+  "claim": "A11",
+  "side_a": "Profit as a function of price instead of output",
+  "side_b": "Gibbs energy as a function of pressure instead of volume",
+  "pairs": [
+   "price = pressure",
+   "output = volume (with sign)",
+   "cost function = energy",
+   "profit function = minus free energy"
+  ],
+  "rule": "One curve is described by its tangents: slope becomes the new variable.",
+  "address": "https://en.wikipedia.org/wiki/Legendre_transformation"
+ },
+ {
+  "claim": "A12",
+  "side_a": "Shared radio channel without coordination (slotted ALOHA)",
+  "side_b": "Radiation counter whose dead time restarts (paralysable)",
+  "pairs": [
+   "packets offered per slot = arrivals per dead time",
+   "successful packets = counted events",
+   "collision = lost count",
+   "slot = dead time"
+  ],
+  "rule": "Success equals attempts times exponential of minus attempts.",
+  "address": "https://en.wikipedia.org/wiki/ALOHAnet"
+ },
+ {
+  "claim": "A13",
+  "side_a": "X-rays reflected from a crystal",
+  "side_b": "Radar echo from the sea surface",
+  "pairs": [
+   "crystal plane spacing = ocean wavelength",
+   "X-ray wavelength = radar wavelength",
+   "reflection peak = resonant sea echo"
+  ],
+  "rule": "Echoes from equally spaced layers add up when path difference is whole waves",
+  "address": "https://ar5iv.labs.arxiv.org/html/2005.10528"
+ },
+ {
+  "claim": "A14",
+  "side_a": "Income inequality measured by Theil",
+  "side_b": "Unused capacity of a message source with unequal signs",
+  "pairs": [
+   "income share = sign probability",
+   "perfect equality = equally likely signs",
+   "inequality = redundancy"
+  ],
+  "rule": "Log of number minus sum of share times log one over share",
+  "address": "https://en.wikipedia.org/wiki/Theil_index"
+ },
+ {
+  "claim": "A15",
+  "side_a": "Cones of the retina sampling the image",
+  "side_b": "Digital sound recorder sampling a wave",
+  "pairs": [
+   "cone spacing = sampling interval",
+   "fine stripes seen as coarse ones = false low tones",
+   "blur by the eye lens = anti-alias filter"
+  ],
+  "rule": "Equally spaced samples fix only waves longer than two spacings",
+  "address": "https://en.wikipedia.org/wiki/Aliasing"
+ },
+ {
+  "claim": "A16",
+  "side_a": "Air flow induced by the trailing vortices of a wing",
+  "side_b": "Magnetic field around current-carrying wires",
+  "pairs": [
+   "vortex = wire",
+   "circulation = current",
+   "air velocity = magnetic field",
+   "downwash = field of a horseshoe-shaped wire"
+  ],
+  "rule": "Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "address": "https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law"
+ },
+ {
+  "claim": "A17",
+  "side_a": "Magma stiffened by crystals",
+  "side_b": "Cement paste or paint thickened by solid grains",
+  "pairs": [
+   "crystals = grains",
+   "melt = carrier liquid",
+   "eruptible limit = pumpable limit"
+  ],
+  "rule": "Flow resistance rises with share of rigid inclusions, diverging near close packing",
+  "address": "https://ar5iv.labs.arxiv.org/html/2105.04162"
+ },
+ {
+  "claim": "A18",
+  "side_a": "Thin coating that removes glare from a lens",
+  "side_b": "Quarter-wave section matching two electrical lines",
+  "pairs": [
+   "refractive index = line admittance",
+   "coating thickness = section length",
+   "glare = returned signal"
+  ],
+  "rule": "Reflected share is impedance difference over impedance sum",
+  "address": "https://en.wikipedia.org/wiki/Impedance_matching"
+ },
+ {
+  "claim": "A19",
+  "side_a": "Program of which only part can be speeded up",
+  "side_b": "Metabolic flow when one enzyme is increased",
+  "pairs": [
+   "part of the running time = control coefficient of the enzyme",
+   "speed-up of the part = fold increase of enzyme",
+   "overall speed-up = fold increase of flow"
+  ],
+  "rule": "gain = 1/((1−p) + p/s)",
+  "address": "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+ },
+ {
+  "claim": "A20",
+  "side_a": "Programs each waiting for a resource another holds",
+  "side_b": "Cars blocking each other around a city block",
+  "pairs": [
+   "program = car",
+   "locked resource = occupied crossing",
+   "circular wait = closed ring of queues"
+  ],
+  "rule": "Closed ring of units, each holding what the next one needs",
+  "address": "https://dev.to/djunehor/what-traffic-lights-can-teach-us-about-computer-deadlocks-19ok"
+ },
+ {
+  "claim": "A21",
+  "side_a": "Algae competing for one nutrient (Tilman)",
+  "side_b": "Modes competing in a uniformly broadened laser",
+  "pairs": [
+   "nutrient = excited atoms",
+   "species = mode",
+   "nutrient level at break-even = threshold inversion",
+   "dilution = cavity loss"
+  ],
+  "rule": "Of several consumers of one supply, the one breaking even lowest displaces all others.",
+  "address": "https://en.wikipedia.org/wiki/Legendre_transformation"
+ },
+ {
+  "claim": "A22",
+  "side_a": "Electron stuck in a disordered thin wire",
+  "side_b": "Water waves stopped by an irregular sea bed",
+  "pairs": [
+   "random impurities = random bed steps",
+   "electron energy = wave frequency",
+   "resistance growth = loss of transmitted wave"
+  ],
+  "rule": "Repeated random scattering along a line traps waves exponentially",
+  "address": "https://ar5iv.labs.arxiv.org/html/2406.04782"
+ },
+ {
+  "claim": "A23",
+  "side_a": "Bar twisted until fully plastic",
+  "side_b": "Sand heaped on a plate of the same shape",
+  "pairs": [
+   "stress function = sand height",
+   "yield stress = angle of rest",
+   "full plastic twisting moment = twice the volume"
+  ],
+  "rule": "Height field with slope of constant size everywhere",
+  "address": "https://arxiv.org/abs/1008.1125"
+ },
+ {
+  "claim": "A24",
+  "side_a": "Slow creep of hot rock in the Earth's mantle",
+  "side_b": "Rubber block under load",
+  "pairs": [
+   "velocity = displacement",
+   "viscosity = shear stiffness",
+   "strain rate = strain",
+   "pressure = pressure"
+  ],
+  "rule": "k∇²u = ∇p − load, ∇·u = 0",
+  "address": "https://ar5iv.labs.arxiv.org/html/1901.06303"
+ },
+ {
+  "claim": "A25",
+  "side_a": "Genetic difference between populations",
+  "side_b": "Residential segregation of a minority",
+  "pairs": [
+   "population = neighbourhood",
+   "gene variant frequency = minority share",
+   "loss of mixed genotypes = loss of mixed contact"
+  ],
+  "rule": "Variance of shares between groups over p(1-p)",
+  "address": "https://en.wikipedia.org/wiki/Fixation_index"
+ },
+ {
+  "claim": "A26",
+  "side_a": "Large ecosystem with random species interactions",
+  "side_b": "Large network of randomly connected nerve cells",
+  "pairs": [
+   "species = nerve cell",
+   "self-limitation = leak",
+   "interaction strength = synaptic gain"
+  ],
+  "rule": "Rest state is lost when coupling spread times root(number) exceeds self-damping",
+  "address": "https://ar5iv.labs.arxiv.org/html/1509.05737"
+ },
+ {
+  "claim": "A27",
+  "side_a": "Hybrid zone between two races with weak hybrids",
+  "side_b": "Domain wall in a magnet or ordered alloy",
+  "pairs": [
+   "gene frequency = magnetisation",
+   "weakness of hybrids = energy barrier",
+   "wandering of animals = stiffness",
+   "trapped zone = pinned wall"
+  ],
+  "rule": "Spreading plus two stable states gives a border of fixed width.",
+  "address": "https://en.wikipedia.org/wiki/Impedance_matching"
+ },
+ {
+  "claim": "A28",
+  "side_a": "Trade between regions with transport costs",
+  "side_b": "Current in a network with diodes and voltage sources",
+  "pairs": [
+   "price = voltage",
+   "shipment = current",
+   "transport cost = opposing battery"
+  ],
+  "rule": "Flow runs only where the potential difference covers a fixed cost",
+  "address": "https://www.econometricsociety.org/publications/econometrica/1951/01/01/equilibrium-among-spatially-separated-markets-solution-electric"
+ },
+ {
+  "claim": "A29",
+  "side_a": "Market concentration index",
+  "side_b": "Chance that two random animals are the same species",
+  "pairs": [
+   "firm = species",
+   "market share = share of individuals",
+   "equivalent number of firms = effective number of species"
+  ],
+  "rule": "Sum of squared shares; its inverse is an effective number",
+  "address": "https://en.wikipedia.org/wiki/Diversity_index"
+ },
+ {
+  "claim": "A30",
+  "side_a": "Ground creeping beside a locked earthquake fault",
+  "side_b": "Dislocation in a metal crystal",
+  "pairs": [
+   "fault slip = Burgers vector",
+   "lower edge of the locked part = dislocation line",
+   "ground displacement = lattice displacement"
+  ],
+  "rule": "Elastic field of a cut whose sides are shifted by a constant",
+  "address": "https://blogs.egu.eu/divisions/gd/?p=5815"
+ },
+ {
+  "claim": "A31",
+  "side_a": "Crop limited by the scarcest nutrient",
+  "side_b": "Production needing inputs in fixed proportions",
+  "pairs": [
+   "nutrient supply = input available",
+   "nutrient need per kilogram = input coefficient",
+   "limiting nutrient = bottleneck input"
+  ],
+  "rule": "Output is the smallest of the ratios supply over need",
+  "address": "https://en.wikipedia.org/wiki/Leontief_production_function"
+ },
+ {
+  "claim": "A32",
+  "side_a": "Mountains with deep light roots",
+  "side_b": "Loaded ships floating in water",
+  "pairs": [
+   "crust = ship",
+   "mantle = water",
+   "erosion = unloading"
+  ],
+  "rule": "Displaced heavier medium weighs as much as the body resting on it",
+  "address": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/isostasy"
+ }
+]
