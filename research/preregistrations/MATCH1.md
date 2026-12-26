@@ -26,3 +26,4 @@
 ## Run (26 December 2026)
 *08:24, before any text was compared:* the 103 rules form 102 groups; only 007 and 181 count as one law.
 *08:28, before any text was compared:* 32 of 32 writing calls answered, no tool used, all 412 texts there. The file with the questions was too large for the tool; it now builds the same 31 questions itself (checked: 31 of 31 equal, letter for letter).
+*08:30, before any result was seen:* a fresh agent, told to be strict, marks **149 of the 206 bare texts as holding a word that points to a field or a kind of real thing** (channel, vessel, image, chain). Only 9 of the 79 deciding links have two unmarked texts, too few for a verdict of their own. So "bare" means *Haiku's attempt* at bareness: fewer field words, not none. A "no difference" therefore says little about truly bare descriptions; it says that Haiku's one-sided sentences are no better address. The rule and what follows from it stay as they are.
