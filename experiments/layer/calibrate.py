@@ -7,4 +7,5 @@ if __name__=='__main__':
     with get_context('fork').Pool(8) as P: R=P.map(job,J,chunksize=1)
     json.dump(R,open(sys.argv[1],'w'),default=float,indent=0)
     for k in dict.fromkeys((r['world'],r['strength']) for r in R):
-        Q=[r for r in R if (r['world'],r['strength'])==k]; g=sorted(r['gain'] for r in Q); m=lambda f:sum(r[f] for r in Q)/len(Q); print(f'{k[0]:8s}{k[1]:>4s}: {len(Q):3d} worlds | untrained {m("un"):.3f} (first five {m("un5"):.3f}) | gain mean {m("gain"):+.3f}, lowest {g[0]:+.3f}, highest {g[-1]:+.3f}, highest but one {g[-2]:+.3f} | both sign tests at .05: {sum(max(r["pu"],r["pd"])<=.05 for r in Q)} | also within the own kind: {sum(max(r["pu"],r["pd"],r["kind"])<=.05 for r in Q)}',flush=True)
+        Q=[r for r in R if (r['world'],r['strength'])==k]; m=lambda f:sum(r[f] for r in Q)/len(Q); g=[r['gain'] for r in Q]
+        print(f'{k[0]:8s}{k[1]:>4s}: {len(Q):3d} worlds | untrained {m("un"):.3f} (first five {m("un5"):.3f}) | gain mean {m("gain"):+.3f} ({min(g):+.3f} to {max(g):+.3f}), with any part left out {m("least"):+.3f} | V1 (without lots) {sum(r["v1"] for r in Q)} | LAW {sum(r["law"] for r in Q)}, without the same-kind rivals {sum(r["v1"] and r["kind_without_rivals"]<=.05 for r in Q)}',flush=True)

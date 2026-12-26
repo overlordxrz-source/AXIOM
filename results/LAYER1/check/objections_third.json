@@ -1,0 +1,76 @@
+{
+ "objections": [
+  {
+   "severity": "must change before registering",
+   "place": "LAYER1.md, 'LAW yes if V1 is yes and ... within their own broad kind trained beats both untrained and only divided'; layer2.py test(), lawly=v1 and max(k[1] for k in K)<=.05",
+   "failure": "LAW says yes although the only thing that carries over is the broad kind. The control 'hkinds' (LAW 0 of 10) is too easy. In it the untrained state knows nothing inside a kind, so there is nothing a small side effect could sharpen. In the real states the law is probably partly visible to everybody already. Then the hidden kind lifts V1 over the margin, and a small side gain inside the kind passes the second stage. That stage has no margin and no rival that knows only the kind.",
+   "shown_by": "Own world 'kmix': the kind is hidden as in hkinds at .8, and the law is plain to all at .3, spread like the ordinary noise. Untrained first five was .52 to .69, the likely real range. Copy of layer2.py, test unchanged.\n- V1 yes in 16 of 16, LAW yes in 9 of 16 (without lots). The two LAW-yes seeds I reran with 19 lots (6 and 7) stayed V1 YES and LAW YES.\n- The same world without the kind ('kmix0'): V1 0 of 12, LAW 0 of 12. So every one of these yeses comes from the kind.\n- A map taught ONLY by pairs of one kind but different laws does as well: 1/place .524 against .526 in seed 2, .551 against .561 in seed 7.\n- Your rule 3 allows LAW in at most 1 of 10 such worlds.\nLIMIT: in a second world ('kclean'), where the law also spreads over the loud directions, V1 was yes in 7 of 8 but LAW in only 1 of 8. How often it happens depends on the world. Files: layer/mine.py, run1, run2, run6, run9, run10, lots.txt in /private/tmp/claude-501/s/723110316957/scratchpad/layer_check_c/",
+   "repair": "Add one cheap rival on the same states, once per sorting: the same fit, with partners = same KIND, other law, other field. LAW yes only if, inside the own kind, trained also beats both of these maps at .05 under both sortings. Tried: LAW falls from 9 of 16 to 1 of 16 in kmix and stays 4 of 4 in 'hidden .8' (p at most .002). I did not try it on hgroups or hidden .7. Add kmix to the registered controls with the limit of 1 in 10."
+  },
+  {
+   "severity": "should change",
+   "place": "LAYER1.md, 'by more than .035'; layer2.py, v1 = ... and gain>MARGIN",
+   "failure": "One or two parts can carry the margin. The sign test asks only whether the gain is above 0, and .035 is compared with the bare average. So 'beats untrained by more than .035' is not what is tested. Within a part all laws share one map, so a lucky choice of step or curve moves a whole part at once.",
+   "shown_by": "Computed with M.flip: nine parts at +.005 and one at +.35 give mean +.039 and p .001, so the gate passes. It also happened: world open .25 seed 12 in your own full_b.txt says V1 YES with gain +.051 and interval -.006 to +.109. Replayed by part, the summed gains are .12, -.07, .31, .45, -.18, .07, -.15, .47, 1.82, 1.45. Two parts give 3.27 of 4.29; without the best part the gain is +.030. In 'plain0' seed 1 one part gave 1.57 of a total of about 1.8. The sign test itself cannot be carried by one part.",
+   "repair": "Require also that the gain stays above .035 when the best part is left out, or that the lower end of the interval is above 0. Decide it now and recount calibration and fresh worlds by the rule already written. In hidden .8 (4 worlds) the gain without the best part was still +.118 to +.128. Print the gain of each part in the real run."
+  },
+  {
+   "severity": "should change",
+   "place": "LAYER1.md, table of arms and 'Reading'; the rival 'phrasing' is missing",
+   "failure": "Descriptions of one law are alike in their small words, across fields and entries and even inside one broad kind. A trained map could learn 'attend to phrasing', which would help with new laws and pass both stages. 'Words' does not test this: it is one untrained address, and no trained map is set against it. 'Names only' removes the writer but also most of the content.",
+   "shown_by": "Real texts, no inner state, nothing fitted, your questions and pools. 58 small words plus length, word length and signs: 1/place .274 against .168 by chance (p .002), inside the own kind .587 and .584 against .5 (p .004 and .007). With only 30 articles, prepositions and forms of 'be' plus the same signs: .216 (p .003), inside the kind .579 and .578 (p .001 and .002). Length alone finds nothing (.158). Small words also carry some meaning ('each', 'until'), so this shows a possible route, not that the map takes it. I ran no trained map on the texts. Files: style.py, style2.py.",
+   "repair": "Beside, on the same states: take the small-word and length figures out of every state component (regression fitted on the learning situations only) and run trained and untrained again. Fix the sentence now: 'If the gain over untrained disappears there, what was learned may be phrasing.' List my figures under 'Known beforehand'."
+  },
+  {
+   "severity": "should change",
+   "place": "LAYER1.md, Reading: 'V1 yes, LAW no: what carries over is shown only for the broad kind of law'",
+   "failure": "This is stronger than the test. LAW no means that nothing finer than the kind was shown. It does not show that the kind is what carries over. No figure in the program tests that.",
+   "shown_by": "Your own world open .25 seed 12 contains no kind and nothing to learn, and came out V1 YES, LAW no. The sentence would have declared the broad kind shown.",
+   "repair": "Write: 'something carries over; not shown to be finer than the broad kind, and not shown to be the kind.' If the same-kind maps are added, say 'kind' only when they too beat untrained."
+  },
+  {
+   "severity": "should change",
+   "place": "LAYER1.md, Reading: no line for the arms 'reworded', 'trained step 0' and 'names only'",
+   "failure": "The table says these arms answer 'are cross-field pairs needed', 'is the inside needed' and 'is it only the writer's wording'. No reading is fixed for the case that they do as well as trained. LAW yes would then still be told as 'examples of some laws teach ...', although pairs of rewordings, with no link between fields, had been enough.",
+   "shown_by": "Own world 'meaning' at .6 (24 directions carry law and thing, 72 equally loud ones only the wording): 'reworded' beat 'trained' in 4 of 4, .457/.467/.360/.419 against .364/.338/.325/.352. V1 was 'no' in all four, so this shows that rewordings can teach the lesson better, not a false yes. The missing lines are seen from the text.",
+   "repair": "Fix three sentences now. Reworded as good as trained: 'no link between fields was needed; it learned meaning against wording.' Trained step 0 as good: 'the inside was not needed.' No gain on names: 'the writer's wording is not excluded.' Say what 'as good' means, for example trained does not beat it at .05."
+  },
+  {
+   "severity": "should change",
+   "place": "LAYER1.md, Controls, '3 of 60' and '2 of 40', and the open mark @@FULL@@",
+   "failure": "The pooled counts hide where the false yeses sit, and no rule says what the full runs with lots must show before registering.",
+   "shown_by": "Recounted from calibration.json and fresh.json (both sign tests and margin): untrained first five above .85 gives 4 of 34, below .85 gives 1 of 66. At strength .3 it is 2 of 15 and 2 of 10. The full runs then gave a false V1 YES in 1 of only 2 open worlds (seed 12, untrained first five .80). I found no pass or stop rule for full_a and full_b in LAYER1.md or rule_second.txt.",
+   "repair": "Give the count by level. Add: 'if untrained is above .85 among the first five, a V1 yes is worth little.' Report open seed 12 as a false yes in the text. Write the rule for the full runs as made afterwards, and add open worlds with lots so that two do not decide."
+  },
+  {
+   "severity": "note",
+   "place": "LAYER1.md, margin .035, against layer2.py STEPS and world()",
+   "failure": "The margin was set in worlds with two informative steps. The real run chooses among six: 576 settings for trained and 192 for untrained, against 192 and 64 in the controls. More choice can mean more luck per part.",
+   "shown_by": "Count from the program. Own world 'six' (six kindred steps, law plain to all but uneven from law to law, untrained first five .62 to .64): V1 0 of 3, gains -.007, -.007, -.020. Three worlds exclude only a large problem.",
+   "repair": "Run about 15 such worlds with calibrate.py before registering, by the same rule for the margin."
+  },
+  {
+   "severity": "note",
+   "place": "LAYER1.md against layer2.py, wording",
+   "failure": "Four places say something slightly different from the program. None of them favours a yes.",
+   "shown_by": "Exact lines and one count.\n1. The own-kind figure is the average share of wrong ones lying behind, over ALL right partners (score()), not 1/place of the first; the text does not say so.\n2. Self-taught: 'mutual nearest ... nobody tells', but the program takes the THREE nearest when mutual, under a map whose step, size and curve were picked by true pairs.\n3. The inner choice counts partners from the same entry and with common word stems as right (aims()), so it is made on an easier question than the test.\n4. Lots learn from 1.43 to 1.80 times fewer pairs per part (outer learning sets, mean of 5 lots); the text says 1.5 to 1.9.\nThe first line of layer2.py still says 'second version'.",
+   "repair": "Correct the sentences. Print how many laws the own-kind figure rests on; for the questions as they stand I count 75 and 71 of the 84."
+  }
+ ],
+ "held": [
+  "Leaks: none found by reading every step of one(). Standardising, directions, spreads and all choices use only situations outside the part, without relatives, in every arm alike. Inside, the tested inner part and its relatives are left out of the spreads.",
+  "families.json: left_out equals the relatives named by either sorter in 10 of 10 parts (recomputed). No right pair crosses two parts. No name twin of any tested situation remains in learning, including the situations that ask nothing (0 in 10 parts).",
+  "Numbers of the text recounted: 788 situations, 137 laws, 653 questions, 2,201 right pairs, 84 laws that decide. The program's own printout gives 316 to 642 situations, 68 to 107 laws and pools of 48 to 87, as the text says.",
+  "Mathematics, checked by reading: the spread of partner differences is symmetric and a law weighs n-1. The mixture is brought to equal total spread before the share is applied. The curves are the same for all arms, and the untrained map is exactly the share 0.",
+  "Sign test: all 1,024 patterns, parts as units. One part alone cannot make it pass (p about .5). Laws with few questions count as one law each, and ties count half. Only the margin can be carried by one part.",
+  "The margin was set as the written rule demands: 4 of 60 pass at .030, 3 of 60 at .035. The 2 of 40 fresh worlds replay from fresh.json.",
+  "Fields as a hidden rival: lots keep the set of fields of every label exactly, so they control it. A table of which fields go together among the learning laws does not find partners (.151 against .168 by chance; own kind .495 and .482).",
+  "Author mark: right partners share an author less often than wrong ones (.157 against .342), so it works against a yes. 'Same author' alone finds partners worse than chance (.121).",
+  "Worlds with nothing to learn that gave no yes: law spread like all the rest (plain0) 0 of 4; law plain with loud pure-noise directions (kmix0) 0 of 12; six kindred steps with uneven laws 0 of 3. These runs were without lots, so the true rate can only be lower.",
+  "Honest yes is recognised: hidden .8, four new seeds, V1 and LAW yes in 4 of 4, also with the additional same-kind gate.",
+  "Replay: open .25 seed 12 gives the same figures in my copy as in your full_b.txt (.721, .669, +.051).",
+  "Step order: inner2.py writes the plain states in the order 0,8,15,22,29,36,42,43 and in the row order of plan.json, as run() assumes. I read the code only and opened no state.",
+  "Not done: no real inner state loaded, no 'layer2.py run', no trained map on the real texts, no project file changed. Lots were run only for two kmix seeds, 19 each. I used the setup's built-in adviser tool once for comments on my plan; counts and runs are mine."
+ ],
+ "verdict": "Do not register yet; one gate must change, and it is cheap. The core holds: I found no leak, the mathematics is right, the margin was set by its own rule, and V1 stayed silent in 19 of 19 of my worlds with nothing to learn (run without lots).\n\nThe second stage does not hold. When the law is already partly visible to everybody and only the broad kind is hidden, LAW said yes in 9 of 16 worlds; with the kind removed it was 0 of 12. A rival map taught by pairs of the same kind but different laws repairs this on the same states: 1 of 16 false yeses left, 4 of 4 true ones kept.\n\nFour further things should be settled before the single run:\n- The margin can be carried by one or two parts. This happened in your own full control, open seed 12.\n- Small words alone find partners in the real texts, even inside a kind, so a phrasing control is needed beside.\n- The reading 'V1 yes, LAW no' claims more than is shown, and three arms have no reading at all.\n- False yeses should be given by level, and the full runs need a written pass rule."
+}

@@ -1,4 +1,4 @@
-"""LAYER1, second version of the test, after two fresh agents attacked the first (layer1.py, kept as it was; objections in results/LAYER1/check).   research/preregistrations/LAYER1.md
+"""LAYER1, third version of the test (the first is layer1.py; the second, in commit 893531a, was stopped by its own controls), after attacks by three fresh agents (results/LAYER1/check).   research/preregistrations/LAYER1.md
 families SORTED.json           close pairs and kinds from the two sorters -> results/LAYER1/families.json
 run OUT [n]                    the test on the real states (i2_plain.npy, i2_names.npy), n lots
 world NAME SEED STRENGTH [n]   the same program on made-up states"""
@@ -34,6 +34,12 @@ def lot(G,j):
             k=np.where((G['tenth']==t)&(G['field']==f))[0]
             if len(k): u,b=np.unique(G['law'][k],return_inverse=True); sh[k]=u[g.permutation(len(u))][b]
     return sh
+SMALL='a an the of in on at to for from by with as is are was were be been it its that this these those which when where while than then so but and or if each every one two more less most some any all only not no into over under between through until because after before per'.split()
+def phrasing(T):
+    """58 small words, length, length of words, signs, digits: how a text is worded, hardly what it says (after the third checker)"""
+    import re; F=[]
+    for t in T: w=re.findall(r"[a-z']+",t.lower()); c=collections.Counter(w); m=max(len(w),1); F.append([c[f]/m for f in SMALL]+[np.log(m),np.mean([len(x) for x in w]),t.count(',')/m,t.count('.')/m,t.count(';')/m,sum(ch.isdigit() for ch in t)/m])
+    F=np.array(F); return (F-F.mean(0))/(F.std(0)+1e-9)
 def lean(Z,A): return Z.T@(A.sum(1)[:,None]*Z-A@Z)/A.sum()
 def spread(Z,law,field,same=False):
     """spread of the differences between partners: same law and OTHER field (same=True: same field, that is rewordings). A law of n situations weighs n-1"""
@@ -57,10 +63,13 @@ def one(a):
         for i,(c,a,b) in enumerate(card):
             for z,(x,y) in enumerate(((a,b),(b,a))): p=other[x]&~same[x]; w[i,z]=1+(M[x][p]>M[x,y]).sum()+.5*(M[x][p]==M[x,y]).sum()
         R['card']=w; return R
-    def states(S):
+    def states(S,out=None):
         """size of each component and the strongest directions: from all situations outside the part, without laws, the same for every arm"""
         B={}
-        for s in range(S.shape[1]): A=S[al,s].astype(np.float64); m,sd=A.mean(0),A.std(0)+1e-6; A=(A-m)/sd; w,V=np.linalg.eigh(A@A.T); k=np.argsort(-w)[:max(DIMS)]; P=A.T@V[:,k]/np.sqrt(w[k]); T=(S[te,s]-m)/sd; B[s]=(A@P,T@P,A,T)
+        for s in range(S.shape[1]):
+            X=S[:,s].astype(np.float64)
+            if out is not None: E=np.hstack([out,np.ones((len(out),1))]); X=X-E@np.linalg.lstsq(E[al],X[al],rcond=None)[0]      # fitted on the learning situations only
+            A=X[al]; m,sd=A.mean(0),A.std(0)+1e-6; A=(A-m)/sd; w,V=np.linalg.eigh(A@A.T); k=np.argsort(-w)[:max(DIMS)]; P=A.T@V[:,k]/np.sqrt(w[k]); T=(X[te]-m)/sd; B[s]=(A@P,T@P,A,T)
         return B
     val=[np.where(ta==k)[0] for k in inner]; use_in={k:(ta!=k)&~np.isin(la,list(D[k])) for k in inner}; use_in[None]=np.ones(len(al),bool)
     def aims(v):
@@ -95,11 +104,14 @@ def one(a):
     def arm(n,cov,B,steps): Y,ch[n]=fit(cov,B,steps); out[n]=score(cos(Y,Y))
     def plain(n,B,steps): s=max(steps,key=lambda s:sum(quality(B[s][2][v],i)[0] for i,v in enumerate(val))); ch[n]=(0,s,0,0); out[n]=score(cos(B[s][3],B[s][3]))
     arm('trained',partners(la),B,inn); arm('untrained',free,B,inn); plain('only divided',B,inn)
+    for i,K in enumerate(G['kinds']):      # rivals for LAW: taught only by pairs of one broad kind, other law, other field
+        kl=K[la]; A=((kl[:,None]==kl[None])&(la[:,None]!=la[None])&(fa[:,None]!=fa[None])).astype(float); arm(f'same kind {i+1}',lambda Z,k,A=A:lean(Z[use_in[k]],A[np.ix_(use_in[k],use_in[k])]),B,inn)
     if nsh<0: return te[q],out,ch,None,(0,)
     arm('trained step 0',partners(la),B,[0]); arm('untrained step 0',free,B,[0]); arm('reworded',partners(la,True),B,inn); out['words']=score(G['W'][np.ix_(te,te)]) if G.get('W') is not None else out['untrained step 0']
     # 'self-taught': nobody tells which belong together; partners are guessed: the three nearest of other fields under the untrained map, taken when the nearness is mutual
     _,s,d,_,c=ch['untrained']; Z=B[s][0][:,:d]; V,x=curves(Z.T@Z/len(Z),[c]); y=Z@V*x[0]; M=np.where(fa[:,None]!=fa[None],cos(y,y),-9); near=M>=np.sort(M,1)[:,-3][:,None]; guess=(near&near.T).astype(float); ch['guess']=float(guess[la[:,None]==la[None]].sum()/guess.sum()); arm('self-taught',lambda Z,k:lean(Z[use_in[k]],guess[np.ix_(use_in[k],use_in[k])]),B,inn)
     if G.get('NM') is not None: B2=states(G['NM']); arm('names, trained',partners(la),B2,inn); arm('names, untrained',free,B2,inn)
+    if G.get('PH') is not None: B3=states(G['S'],G['PH']); arm('trained, phrasing out',partners(la),B3,inn); arm('untrained, phrasing out',free,B3,inn)
     # control 'law shown': half of the situations of each tested law may be learned from, the questions come from the other half
     g=np.random.default_rng([7,fo]); half=np.zeros(len(te),bool)
     for l in np.unique(law[te]): k=np.where(law[te]==l)[0]; half[g.permutation(k)[:len(k)//2]]=1
@@ -136,22 +148,32 @@ def test(G,nsh,say=print,workers=4):
         return flip(y,fam[u]),'%+.3f (95%% %+.3f to %+.3f), laws %d to %d'%(y.mean(),y.mean()-t*se,y.mean()+t*se,(y>1e-9).sum(),(y<-1e-9).sum()),flip(y,also[u])
     pu,pd=two('trained','untrained'),two('trained','only divided'); K=[]
     for i in range(len(G['kinds'])):
-        k={a:per(table(lambda z:z[1][a][f'kind{i}'])) for a in('trained','untrained','only divided','words') if a in arms}; uk=k['trained'][0]; K.append((k,max(flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided'))))
-    gain=(val['trained']-val['untrained']).mean()
-    if nsh<0: return dict(tr=t.mean(),un=val['untrained'].mean(),un5=per(five['untrained'])[1].mean(),gain=gain,pu=pu[0],pd=pd[0],kind=max(k[1] for k in K))
-    v1=max(ps,pu[0],pd[0])<=.05 and gain>MARGIN; lawly=v1 and max(k[1] for k in K)<=.05
+        k={a:per(table(lambda z:z[1][a][f'kind{i}'])) for a in('trained','untrained','only divided','same kind 1','same kind 2','words') if a in arms}; uk=k['trained'][0]; K.append((k,{b:flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided','same kind 1','same kind 2')}))
+    y=val['trained']-val['untrained']; gain=y.mean(); least=min(y[fam[u]!=x].mean() for x in np.unique(fam[u])); pk=max(max(p.values()) for _,p in K); old=max(max(p['untrained'],p['only divided']) for _,p in K)
+    if nsh<0: return dict(tr=t.mean(),un=val['untrained'].mean(),un5=per(five['untrained'])[1].mean(),gain=gain,least=least,pu=pu[0],pd=pd[0],kind=pk,kind_without_rivals=old,v1=bool(max(pu[0],pd[0])<=.05 and least>MARGIN),law=bool(max(pu[0],pd[0],pk)<=.05 and least>MARGIN))
+    v1=max(ps,pu[0],pd[0])<=.05 and min(gain,least)>MARGIN; lawly=v1 and pk<=.05
     say(f'V1 against partners by lot p {ps:.3f}; against untrained {pu[1]}, p {pu[0]:.4f}; against only divided {pd[1]}, p {pd[0]:.4f} -> {"YES" if v1 else "not shown"}'); say(f'   sign tests by {UNIT}; by the other unit: against untrained p {pu[2]:.4f}, against only divided p {pd[2]:.4f}')
-    for i,(k,p) in enumerate(K): say(f'   within the own kind, sorter {i+1} (.5 = by chance):',', '.join(f'{a} {v[1].mean():.3f}' for a,v in k.items()),f'| trained against the better proof of both: p {p:.4f}')
+    say(f'   gain when any one part is left out: at least {least:+.3f} (must exceed {MARGIN}); gain by part:',' '.join('%+.3f'%y[fam[u]==x].mean() for x in np.unique(fam[u])))
+    for i,(k,p) in enumerate(K): say(f'   within the own kind, sorter {i+1} (share of wrong ones behind a right one, .5 = by chance, {len(k["trained"][0])} laws):',', '.join(f'{a} {v[1].mean():.3f}' for a,v in k.items()),'| p of trained against',', '.join(f'{b} {v:.4f}' for b,v in p.items()))
+    say('   kind only, all questions: '+', '.join(f'{b} against untrained {two(b,"untrained")[1]}, p {two(b,"untrained")[0]:.4f}' for b in('same kind 1','same kind 2')))
     k={a:per(table(lambda z:z[1][a]['relatives'])) for a in('trained','untrained','only divided','words')}; uk=k['trained'][0]; pr=max(flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided')); say(f'   beside, against close relatives only (.5 = by chance, {len(uk)} laws):',', '.join(f'{a} {v[1].mean():.3f}' for a,v in k.items()),f'| p {pr:.4f}')
     say('   may be called LAW, not only the broad kind:','YES' if lawly else 'no')
     h={a:table(lambda z:np.where(np.isnan(z[3][a]),np.nan,1/z[3][a])) for a in('law shown','law not shown')}; uh,x=per(h['law shown']); _,y=per(h['law not shown']); say('control (insensitive), the tested law shown in training: %.3f against %.3f when not shown, %d laws, p %.4f'%(x.mean(),y.mean(),len(uh),flip(x-y,fam[uh])))
-    say('beside'); [say(f'   {a} against {b}: {two(a,b)[1]}, p {two(a,b)[0]:.4f}') for a,b in(('trained','words'),('untrained','words'),('only divided','words'),('trained','trained step 0'),('untrained','untrained step 0'),('trained step 0','untrained step 0'),('reworded','untrained'),('trained','reworded'),('self-taught','untrained'),('trained','self-taught'))+((('names, trained','names, untrained'),) if 'names, trained' in arms else ())]
+    say('beside'); [say(f'   {a} against {b}: {two(a,b)[1]}, p {two(a,b)[0]:.4f}') for a,b in(('trained','words'),('untrained','words'),('only divided','words'),('trained','trained step 0'),('untrained','untrained step 0'),('trained step 0','untrained step 0'),('reworded','untrained'),('trained','reworded'),('self-taught','untrained'),('trained','self-taught'))+((('names, trained','names, untrained'),) if 'names, trained' in arms else ())+((('trained, phrasing out','untrained, phrasing out'),('untrained','untrained, phrasing out')) if 'trained, phrasing out' in arms else ())]
     C={a:np.vstack([z[1][a]['card'] for z in Z]) for a in('trained','untrained','only divided','words')}; say('   the %d looked-up links (both sides written by one author), share of sides with the partner among the first five:'%len(C['words']),', '.join(f'{a} {(v<=TOP).mean():.3f}' for a,v in C.items()),'| 1/place:',', '.join(f'{a} {(1/v).mean():.3f}' for a,v in C.items()))
     say('   chosen by "trained" (step, size, share of partners, curve):',collections.Counter(tuple(z[2]['trained'][1:]) for z in Z).most_common(4),'| guessed partners that are right: %.2f'%np.mean([z[2]['guess'] for z in Z]),'| "untrained":',collections.Counter(tuple(z[2]['untrained'][1:]) for z in Z).most_common(3),'| "only divided", step:',collections.Counter(z[2]['only divided'][1] for z in Z).most_common(3)); return v1,lawly
 def world(name,seed,a,G):
     """made-up states: loud fields and noise, a quiet shared part. WHO shares a place there:  nothing | copies: wordings of one law in one field | entry: what one author wrote down together | cousins: two close relatives share one place, nothing general to learn | kinds: only the broad kind | open: law plain to all, nothing to learn | law"""
     g=np.random.default_rng(int(seed)); law,field,X=G['law'],G['field'],G['X']; n=len(law); D=600; a=float(a); loud=g.normal(size=(60,D)); quiet=g.normal(size=(24,D)); S=np.zeros((n,3,D),np.float32)
     def place(p,q=24): return g.normal(size=(p.max()+1,q))[p]
+    if name in('kmix','kmix0'):      # after the third checker: the broad kind hidden as in hkinds (.8) and the law itself plain to all; kmix0: without the kind
+        K=np.unique(G['kinds'][0],return_inverse=True)[1][law]; M=g.normal(size=(D,D))/np.sqrt(D)*np.exp(-np.arange(D)/150)[:,None]; Q=g.normal(size=(96,D))/np.sqrt(D); P=place(law,D)
+        for s in range(3): v=.64*(s>0)*(name=='kmix'); S[:,s]=(.5*place(field,D)+g.normal(size=(n,D))+a*(s>0)*P)@M+1.5*np.hstack([np.sqrt(v)*place(K)+np.sqrt(1-v)*g.normal(size=(n,24)),g.normal(size=(n,72))])@Q
+        return S
+    if name=='six':      # after the third checker: six kindred steps as in the real states, law plain to all but unevenly, nothing to learn
+        base=lambda:g.normal(size=(D,D))/np.sqrt(D)*np.exp(-np.arange(D)/150)[:,None]; S=np.zeros((n,7,D),np.float32); P=place(law,D)*np.exp(.5*g.normal(size=law.max()+1))[law][:,None]; N0=.5*place(field,D)+g.normal(size=(n,D)); M,R=base(),base()
+        for s in range(7): S[:,s]=(.8*N0+.6*(.5*place(field,D)+g.normal(size=(n,D)))+a*(0,.6,.8,.95,1,.9,.7)[s]*P)@(.8*M+.6*base())
+        return S
     if name in('hidden','hkinds','hgroups'):      # what is shared sits in 24 directions exactly as loud as 72 others in which only the single situation counts: only pairs can tell which. shared: the law | only the broad kind (sorter 1) | only groups of about five laws, finer than the kinds
         r=np.random.default_rng([3,int(seed)]); K=G['kinds'][0]; who=dict(hidden=law,hkinds=np.unique(K,return_inverse=True)[1][law],hgroups=np.unique(K*10+r.integers(0,3,len(K)),return_inverse=True)[1][law])[name]
         v=a*a; M=g.normal(size=(D,D))/np.sqrt(D)*np.exp(-np.arange(D)/150)[:,None]; Q=g.normal(size=(96,D))/np.sqrt(D)
@@ -193,7 +215,7 @@ def families(p):
 def run(out,n=99):
     from match1 import stems; from sklearn.feature_extraction.text import TfidfVectorizer
     from collections import Counter
-    G=frame(); K=(0,8,15,22,29,36,42,43); at=[K.index(s) for s in STEPS]; g=lambda k:np.load(os.path.join(out,f'i2_{k}.npy'))[:,at]; G['S']=g('plain'); G['NM']=g('names'); assert len(G['S'])==len(G['NM'])==len(G['X']) and np.isfinite(G['S']).all() and np.isfinite(G['NM']).all(); V=TfidfVectorizer(analyzer=stems,sublinear_tf=True).fit_transform(json.load(open(O+'texts.json'))); G['W']=(V@V.T).toarray(); test(G,int(n))
+    G=frame(); K=(0,8,15,22,29,36,42,43); at=[K.index(s) for s in STEPS]; g=lambda k:np.load(os.path.join(out,f'i2_{k}.npy'))[:,at]; G['S']=g('plain'); G['NM']=g('names'); assert len(G['S'])==len(G['NM'])==len(G['X']) and np.isfinite(G['S']).all() and np.isfinite(G['NM']).all(); T=json.load(open(O+'texts.json')); G['PH']=phrasing(T); V=TfidfVectorizer(analyzer=stems,sublinear_tf=True).fit_transform(T); G['W']=(V@V.T).toarray(); test(G,int(n))
 if __name__=='__main__':
     if sys.argv[1]=='world': G=prepare(frame()); G['S']=world(sys.argv[2],sys.argv[3],sys.argv[4],G); test(G,int((sys.argv[5:] or [19])[0]))
     else: {'families':families,'run':run}[sys.argv[1]](*sys.argv[2:])
