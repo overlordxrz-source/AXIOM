@@ -7,7 +7,11 @@ os.environ.setdefault('VECLIB_MAXIMUM_THREADS','1'); os.environ.setdefault('OPEN
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, layer1 as L
 from layer1 import O,J,cos,roots,twins
-STEPS=(0,8,15,22,29,36,43); DIMS=(64,256); LAM=(.03,.1,.4,.8); PARTS=10; TOP=5; UNIT='parts'      # what changes sign together in the tests: whole parts (their laws share one map and one pool) or single laws
+STEPS=(0,8,15,22,29,36,43); DIMS=(64,256); LAM=(.03,.1,.4,.8); POW=(.5,1,2,3); MIX=(.3,.6,1); PARTS=10; TOP=5; MARGIN=0.; UNIT='parts'      # what changes sign together in the tests: whole parts (their laws share one map and one pool) or single laws
+CURVES=[(l,p) for l in LAM for p in POW]
+def curves(S,which=CURVES):
+    """directions of a spread matrix and, for every curve, how strongly each is weighed: share l of the mean spread is added, then spread to the power -p/2"""
+    w,V=np.linalg.eigh(S); m=np.trace(S)/len(S); return V,[(np.maximum((1-l)*w+l*m,1e-9)/m)**(-p/2) for l,p in which]
 def frame(fam=None):
     """situations with law, field, family, tenth, kind, entries of the collectors; which pairs are right"""
     X,C,laws,lost,N=L.material(); P=json.load(open(O+'plan.json')); assert P['situations']==[{k:x[k] for k in P['situations'][0]} for x in X]; n=len(X); law=np.array([x['law'] for x in X]); F=sorted({x['field'] for x in X}); field=np.array([F.index(x['field']) for x in X])
@@ -30,9 +34,10 @@ def lot(G,j):
             k=np.where((G['tenth']==t)&(G['field']==f))[0]
             if len(k): u,b=np.unique(G['law'][k],return_inverse=True); sh[k]=u[g.permutation(len(u))][b]
     return sh
+def lean(Z,A): return Z.T@(A.sum(1)[:,None]*Z-A@Z)/A.sum()
 def spread(Z,law,field,same=False):
     """spread of the differences between partners: same law and OTHER field (same=True: same field, that is rewordings). A law of n situations weighs n-1"""
-    A=((law[:,None]==law[None])&((field[:,None]==field[None]) if same else (field[:,None]!=field[None]))).astype(float); np.fill_diagonal(A,0); u,n=np.unique(law,return_inverse=True); k=np.bincount(n); p=np.bincount(n,A.sum(1)); A*=(np.where(p>0,(k-1)/np.maximum(p,1),0))[n][:,None]; return Z.T@(A.sum(1)[:,None]*Z-A@Z)/A.sum()
+    A=((law[:,None]==law[None])&((field[:,None]==field[None]) if same else (field[:,None]!=field[None]))).astype(float); np.fill_diagonal(A,0); u,n=np.unique(law,return_inverse=True); k=np.bincount(n); p=np.bincount(n,A.sum(1)); return lean(Z,A*(np.where(p>0,(k-1)/np.maximum(p,1),0))[n][:,None])
 def one(a):
     """one tested part. Every situation of a law that EITHER sorter calls a close relative of a law of this part is left out of everything (spread, directions, choices), and in every arm alike: seen by one arm only, relatives would give a false yes. The same inside, where step, size and shrinkage are chosen part by part"""
     fo,nsh,G=a; law,field,ten,N,right,sib,D=(G[k] for k in('law','field','tenth','N','right','sib','out')); te=np.where(ten==fo)[0]; ends=[i for i in te if right[i].any()]; al=np.array([i for i in np.where((ten!=fo)&~np.isin(law,list(D[fo])))[0] if not twins(N,i,ends)]); la,fa,ta=law[al],field[al],ten[al]; inner=[k for k in range(PARTS) if k!=fo]
@@ -58,35 +63,49 @@ def one(a):
         for s in range(S.shape[1]): A=S[al,s].astype(np.float64); m,sd=A.mean(0),A.std(0)+1e-6; A=(A-m)/sd; w,V=np.linalg.eigh(A@A.T); k=np.argsort(-w)[:max(DIMS)]; P=A.T@V[:,k]/np.sqrt(w[k]); T=(S[te,s]-m)/sd; B[s]=(A@P,T@P,A,T)
         return B
     val=[np.where(ta==k)[0] for k in inner]; use_in={k:(ta!=k)&~np.isin(la,list(D[k])) for k in inner}; use_in[None]=np.ones(len(al),bool)
-    def quality(Z,v):
-        s=cos(Z,Z); o=fa[v][:,None]!=fa[v][None]; m=(la[v][:,None]==la[v][None])&o; h=m.any(1)
-        if not h.any(): return []
-        b=np.where(m,s,-9).max(1); rk=((s>b[:,None])&o&~m).sum(1)+1; u,n=np.unique(la[v][h],return_inverse=True); return list(np.bincount(n,(1/rk)[h])/np.bincount(n))
-    def fit(cov,B,steps):
-        """cov(Z, inner part or None) -> spread matrix. Chosen for every arm by the TRUE laws of the inner parts"""
+    def aims(v):
+        o=fa[v][:,None]!=fa[v][None]; m=(la[v][:,None]==la[v][None])&o; h=m.any(1); return o&~m,m,h,np.unique(la[v][h],return_inverse=True)[1]
+    aim=[aims(v) for v in val]
+    def quality(Z,k):
+        """for one inner part: 1/place of the first right partner, summed over its laws, and how many laws"""
+        wrong,m,h,n=aim[k]
+        if not h.any(): return 0.,0
+        s=cos(Z,Z); b=np.where(m,s,-9).max(1); rk=((s>b[:,None])&wrong).sum(1)+1; return float((np.bincount(n,(1/rk)[h])/np.bincount(n)).sum()),n.max()+1
+    def fit(cov,B,steps,mix=MIX):
+        """cov(Z, inner part or None) -> spread of partners; None: no laws. Every map starts from the spread of ALL situations; with laws it moves from there towards the spread of partners by a share m. Step, size, share and curve are chosen for every arm by the TRUE laws of the inner parts, so 'untrained' is tuned too"""
+        def mixed(Z,k,ms):
+            z=Z[use_in[k]]; t=z.T@z/len(z); w=None if cov is None else cov(Z,k); return [t] if w is None else [(1-m)*t+m*w*np.trace(t)/np.trace(w) for m in ms]
         best=(-1,)
         for s in steps:
-            Z=B[s][0]
             for d in DIMS:
-                C=[roots(cov(Z[:,:d],k),LAM) for k in inner]
-                for i,lam in enumerate(LAM):
-                    x=float(np.mean(sum((quality(Z[v,:d]@c[i],v) for c,v in zip(C,val)),[])))
-                    if x>best[0]: best=(x,s,d,lam)
-        _,s,d,lam=best; Z,Y=B[s][:2]; return Y[:,:d]@roots(cov(Z[:,:d],None),[lam])[0],best
+                Z=B[s][0][:,:d]; q=np.zeros((1 if cov is None else len(mix),len(CURVES))); n=0
+                for i,k in enumerate(inner):
+                    for a,S in enumerate(mixed(Z,k,mix)):
+                        V,c=curves(S); A=Z[val[i]]@V
+                        for b,x in enumerate(c): y,u=quality(A*x,i); q[a,b]+=y
+                    n+=u
+                a,b=np.unravel_index(int(np.argmax(q)),q.shape)
+                if q[a,b]/n>best[0]: best=(q[a,b]/n,s,d,0 if cov is None else mix[a],CURVES[b])
+        _,s,d,m,c=best; V,x=curves(mixed(B[s][0][:,:d],None,[m])[0],[c]); return B[s][1][:,:d]@V*x[0],best
     def partners(lab,same=False):
         def cov(Z,k): m=use_in[k]; return spread(Z[m],lab[m],fa[m],same)
         return cov
-    def free(Z,k): Z=Z[use_in[k]]; return Z.T@Z/len(Z)
+    free=None
     B=states(G['S']); inn=list(range(1,G['S'].shape[1])); out={}; ch={}
     def arm(n,cov,B,steps): Y,ch[n]=fit(cov,B,steps); out[n]=score(cos(Y,Y))
-    def plain(n,B,steps): s=max(steps,key=lambda s:np.mean(sum((quality(B[s][2][v],v) for v in val),[]))); ch[n]=(0,s,0,0); out[n]=score(cos(B[s][3],B[s][3]))
-    arm('trained',partners(la),B,inn); arm('untrained',free,B,inn); plain('only divided',B,inn); arm('trained step 0',partners(la),B,[0]); arm('untrained step 0',free,B,[0]); arm('reworded',partners(la,True),B,inn); out['words']=score(G['W'][np.ix_(te,te)]) if G.get('W') is not None else out['untrained step 0']
+    def plain(n,B,steps): s=max(steps,key=lambda s:sum(quality(B[s][2][v],i)[0] for i,v in enumerate(val))); ch[n]=(0,s,0,0); out[n]=score(cos(B[s][3],B[s][3]))
+    arm('trained',partners(la),B,inn); arm('untrained',free,B,inn); plain('only divided',B,inn)
+    if nsh<0: return te[q],out,ch,None,(0,)
+    arm('trained step 0',partners(la),B,[0]); arm('untrained step 0',free,B,[0]); arm('reworded',partners(la,True),B,inn); out['words']=score(G['W'][np.ix_(te,te)]) if G.get('W') is not None else out['untrained step 0']
+    # 'self-taught': nobody tells which belong together; partners are guessed: the three nearest of other fields under the untrained map, taken when the nearness is mutual
+    _,s,d,_,c=ch['untrained']; Z=B[s][0][:,:d]; V,x=curves(Z.T@Z/len(Z),[c]); y=Z@V*x[0]; M=np.where(fa[:,None]!=fa[None],cos(y,y),-9); near=M>=np.sort(M,1)[:,-3][:,None]; guess=(near&near.T).astype(float); ch['guess']=float(guess[la[:,None]==la[None]].sum()/guess.sum()); arm('self-taught',lambda Z,k:lean(Z[use_in[k]],guess[np.ix_(use_in[k],use_in[k])]),B,inn)
     if G.get('NM') is not None: B2=states(G['NM']); arm('names, trained',partners(la),B2,inn); arm('names, untrained',free,B2,inn)
     # control 'law shown': half of the situations of each tested law may be learned from, the questions come from the other half
     g=np.random.default_rng([7,fo]); half=np.zeros(len(te),bool)
     for l in np.unique(law[te]): k=np.where(law[te]==l)[0]; half[g.permutation(k)[:len(k)//2]]=1
-    _,s,d,lam=ch['trained']; Z,Y=B[s][:2]; ZZ=np.vstack([Z[:,:d],Y[half,:d]]); ll=np.r_[la,law[te][half]]; ff=np.r_[fa,field[te][half]]; rt=ok&~half[None]&~half[:,None]; pl=pool&~half[None]; use=rt[q].any(1); H={}
-    for n,S in(('law shown',spread(ZZ,ll,ff)),('law not shown',spread(Z[:,:d],la,fa))): y=Y[:,:d]@roots(S,[lam])[0]; H[n]=np.where(use,rank(cos(y,y),pl,rt),np.nan)
+    _,s,d,m,c=ch['trained']; Z,Y=B[s][:2]; ZZ=np.vstack([Z[:,:d],Y[half,:d]]); ll=np.r_[la,law[te][half]]; ff=np.r_[fa,field[te][half]]; rt=ok&~half[None]&~half[:,None]; pl=pool&~half[None]; use=rt[q].any(1); H={}
+    T=Z[:,:d].T@Z[:,:d]/len(Z)
+    for n,S in(('law shown',spread(ZZ,ll,ff)),('law not shown',spread(Z[:,:d],la,fa))): V,x=curves((1-m)*T+m*S*np.trace(T)/np.trace(S),[c]); y=Y[:,:d]@V*x[0]; H[n]=np.where(use,rank(cos(y,y),pl,rt),np.nan)
     out['cards']=[c[0] for c in card]
     for j in range(nsh): arm(f'lot {j}',partners(lot(G,j)[al]),B,inn)
     return te[q],out,ch,H,(len(al),len(set(la.tolist())),len(te),len(q),int(pool[q].sum(1).min()),int(pool[q].sum(1).max()))
@@ -117,20 +136,27 @@ def test(G,nsh,say=print,workers=4):
         return flip(y,fam[u]),'%+.3f (95%% %+.3f to %+.3f), laws %d to %d'%(y.mean(),y.mean()-t*se,y.mean()+t*se,(y>1e-9).sum(),(y<-1e-9).sum()),flip(y,also[u])
     pu,pd=two('trained','untrained'),two('trained','only divided'); K=[]
     for i in range(len(G['kinds'])):
-        k={a:per(table(lambda z:z[1][a][f'kind{i}'])) for a in('trained','untrained','only divided','words')}; uk=k['trained'][0]; K.append((k,max(flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided'))))
-    v1=max(ps,pu[0],pd[0])<=.05; lawly=v1 and max(k[1] for k in K)<=.05
+        k={a:per(table(lambda z:z[1][a][f'kind{i}'])) for a in('trained','untrained','only divided','words') if a in arms}; uk=k['trained'][0]; K.append((k,max(flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided'))))
+    gain=(val['trained']-val['untrained']).mean()
+    if nsh<0: return dict(tr=t.mean(),un=val['untrained'].mean(),un5=per(five['untrained'])[1].mean(),gain=gain,pu=pu[0],pd=pd[0],kind=max(k[1] for k in K))
+    v1=max(ps,pu[0],pd[0])<=.05 and gain>MARGIN; lawly=v1 and max(k[1] for k in K)<=.05
     say(f'V1 against partners by lot p {ps:.3f}; against untrained {pu[1]}, p {pu[0]:.4f}; against only divided {pd[1]}, p {pd[0]:.4f} -> {"YES" if v1 else "not shown"}'); say(f'   sign tests by {UNIT}; by the other unit: against untrained p {pu[2]:.4f}, against only divided p {pd[2]:.4f}')
     for i,(k,p) in enumerate(K): say(f'   within the own kind, sorter {i+1} (.5 = by chance):',', '.join(f'{a} {v[1].mean():.3f}' for a,v in k.items()),f'| trained against the better proof of both: p {p:.4f}')
     k={a:per(table(lambda z:z[1][a]['relatives'])) for a in('trained','untrained','only divided','words')}; uk=k['trained'][0]; pr=max(flip(k['trained'][1]-k[b][1],fam[uk]) for b in('untrained','only divided')); say(f'   beside, against close relatives only (.5 = by chance, {len(uk)} laws):',', '.join(f'{a} {v[1].mean():.3f}' for a,v in k.items()),f'| p {pr:.4f}')
     say('   may be called LAW, not only the broad kind:','YES' if lawly else 'no')
     h={a:table(lambda z:np.where(np.isnan(z[3][a]),np.nan,1/z[3][a])) for a in('law shown','law not shown')}; uh,x=per(h['law shown']); _,y=per(h['law not shown']); say('control (insensitive), the tested law shown in training: %.3f against %.3f when not shown, %d laws, p %.4f'%(x.mean(),y.mean(),len(uh),flip(x-y,fam[uh])))
-    say('beside'); [say(f'   {a} against {b}: {two(a,b)[1]}, p {two(a,b)[0]:.4f}') for a,b in(('trained','words'),('untrained','words'),('only divided','words'),('trained','trained step 0'),('untrained','untrained step 0'),('trained step 0','untrained step 0'),('reworded','untrained'),('trained','reworded'))+((('names, trained','names, untrained'),) if 'names, trained' in arms else ())]
+    say('beside'); [say(f'   {a} against {b}: {two(a,b)[1]}, p {two(a,b)[0]:.4f}') for a,b in(('trained','words'),('untrained','words'),('only divided','words'),('trained','trained step 0'),('untrained','untrained step 0'),('trained step 0','untrained step 0'),('reworded','untrained'),('trained','reworded'),('self-taught','untrained'),('trained','self-taught'))+((('names, trained','names, untrained'),) if 'names, trained' in arms else ())]
     C={a:np.vstack([z[1][a]['card'] for z in Z]) for a in('trained','untrained','only divided','words')}; say('   the %d looked-up links (both sides written by one author), share of sides with the partner among the first five:'%len(C['words']),', '.join(f'{a} {(v<=TOP).mean():.3f}' for a,v in C.items()),'| 1/place:',', '.join(f'{a} {(1/v).mean():.3f}' for a,v in C.items()))
-    say('   chosen by "trained" (quality, step, size, shrinkage):',collections.Counter(tuple(z[2]['trained'][1:]) for z in Z).most_common(4),'| "only divided", step:',collections.Counter(z[2]['only divided'][1] for z in Z).most_common(3)); return v1,lawly
+    say('   chosen by "trained" (step, size, share of partners, curve):',collections.Counter(tuple(z[2]['trained'][1:]) for z in Z).most_common(4),'| guessed partners that are right: %.2f'%np.mean([z[2]['guess'] for z in Z]),'| "untrained":',collections.Counter(tuple(z[2]['untrained'][1:]) for z in Z).most_common(3),'| "only divided", step:',collections.Counter(z[2]['only divided'][1] for z in Z).most_common(3)); return v1,lawly
 def world(name,seed,a,G):
     """made-up states: loud fields and noise, a quiet shared part. WHO shares a place there:  nothing | copies: wordings of one law in one field | entry: what one author wrote down together | cousins: two close relatives share one place, nothing general to learn | kinds: only the broad kind | open: law plain to all, nothing to learn | law"""
     g=np.random.default_rng(int(seed)); law,field,X=G['law'],G['field'],G['X']; n=len(law); D=600; a=float(a); loud=g.normal(size=(60,D)); quiet=g.normal(size=(24,D)); S=np.zeros((n,3,D),np.float32)
     def place(p,q=24): return g.normal(size=(p.max()+1,q))[p]
+    if name in('hidden','hkinds','hgroups'):      # what is shared sits in 24 directions exactly as loud as 72 others in which only the single situation counts: only pairs can tell which. shared: the law | only the broad kind (sorter 1) | only groups of about five laws, finer than the kinds
+        r=np.random.default_rng([3,int(seed)]); K=G['kinds'][0]; who=dict(hidden=law,hkinds=np.unique(K,return_inverse=True)[1][law],hgroups=np.unique(K*10+r.integers(0,3,len(K)),return_inverse=True)[1][law])[name]
+        v=a*a; M=g.normal(size=(D,D))/np.sqrt(D)*np.exp(-np.arange(D)/150)[:,None]; Q=g.normal(size=(96,D))/np.sqrt(D)
+        for s in range(3): u=v*(s>0); S[:,s]=(.5*place(field,D)+g.normal(size=(n,D)))@M+1.5*np.hstack([np.sqrt(u)*place(who)+np.sqrt(1-u)*g.normal(size=(n,24)),g.normal(size=(n,72))])@Q
+        return S
     if name=='cousins':      # after the second checker: noise, fields and places all spread in the same way, so that nothing general can be learned; two close relatives (each law at most one, pairs named by both sorters) share one place
         u=sorted(set.intersection(*G['by'])); random.Random(int(seed)).shuffle(u); pl=np.arange(law.max()+1); free=set(pl.tolist())
         for x,y in u:
