@@ -12,7 +12,7 @@ def lines(a,keep=3):
         m=re.match(r'\s*\|?\s*(\d+)\s*(?:\.?\s*\||[.:)])\s*(.*)$',l)
         if m:
             x=[y.strip() for y in re.sub(r'^\[[^\]]*\]\s*\|\s*' if keep==3 else r'^\[[^\]]*\]\s*\|?\s*','',m[2].strip().strip('|').strip()).split('|')]   # names keep a field written before them
-            if any(x): D[int(m[1])]=x[:keep]
+            if any(x): D[int(m[1])]=(D.get(int(m[1]),[])+x if keep==3 else x)[:keep]      # some calls write one line per name (found by the reviewer; until then the last line replaced the others)
     return D
 NAME="For each one name up to three situations from OTHER fields that have exactly the same mathematical form, the closest first. Name the field and the kind of thing meant, in at most fifteen words each. The field in square brackets is the one to avoid. Do not solve anything, do not use any tool, answer from memory. If you know none, write \"none\". Reply only with one line per number, in this form:\nNUMBER | first | second | third\n\n"
 ASK={'situation':"Below are %d situations from different fields. They have nothing to do with each other. "+NAME,'text':"Below are %d short descriptions of situations. They have nothing to do with each other. "+NAME,
