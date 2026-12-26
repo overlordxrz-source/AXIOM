@@ -1,0 +1,23 @@
+# STRIP1: does the bare build, written by the solver itself, lead to partners it does not think of?
+*26 December 2026, 07:53. Frozen by the commit that adds this file; nothing has been asked yet. Permission: [owner](../directives/2026-12-26_EVERYTHING_YES.md).*
+
+**Which part of HRLR this is.** In the owner's meaning HRLR is a second space in which things from different fields lie together because they are built alike, and the system finds such links itself. This tests the smallest version of *finding*, with natural links and an answer key, without training: the solver strips a situation to its build, and only the build serves as the address. **Not tested:** rejecting false links, solving a problem through a link, a learned space, getting better with experience. A pass is one step of the picture. A miss speaks against this step in this form, not against HRLR.
+**Why now.** [RECALL1](RECALL1.md): from the situation alone Haiku names 40% of the partners, with *our* rule added 62%. The gain is not explained by words that give the other side away: among the 70 links whose rule holds no such word it is 29 against 46 ([count](../../results/RECALL1/leak.txt)). But those rules were written by agents who knew both sides. Here the solver writes the build itself and knows only one.
+**Prior art.** Here: never built (`OWN_RECORD.md`, "whole chain"). Outside: a [2026 system for biomedicine](../assessments/hrlr/LITERATURE.md) strips problems and finds fields, with neither known targets nor a control that asks again. No learning over time is involved; this does not touch the line stopped by a safety filter. If a filter stops this, it is recorded and this ends.
+
+**Arms.** 103 links, both sides, 206 questions, three names each, Claude Haiku, no tools, lists of 12 or 13, the two sides of a link never in one list ([program](../../experiments/known/strip1.py)):
+|arm|what the naming call sees|
+|---|---|
+|D1, D2|the situation, asked twice in separate calls|
+|**build**|only a description of at most 30 words that another call wrote *without any word of a field* ("for a catalogue"; the writer is not told what for)|
+|reworded|only a description of at most 30 words that another call wrote *in the words of its field*|
+|our rule|only the rule from our card (for reading a miss, decides nothing)|
+All naming calls are told the field to avoid.
+**Number.** Partners named beyond D1, per link (0 to 2 sides). *Build* against *D2* (is it more than asking again?) and against *reworded* (more than two steps and other words?): exact one-sided sign test over the links that differ.
+**Verdict.** **Pass:** both p at most .05. **Stop:** build finds no more beyond D1 than D2 does. **Undecided:** all else.
+**Reading a miss:** if *our rule* alone beats D2 (p at most .05), bare builds can be an address and Haiku strips badly; if not, bare builds are not shown to be one for this solver.
+**Grading.** Four fresh agents. An item is one question with all names of all arms in random order; they never see the arm or the stripped text ([sheet](../../results/STRIP1/GRADE.md)). 40 items carry a wrong target, 24 items are judged by all four, and there all must agree for a yes.
+**Controls, else nothing is read:** at most 4 of 40 wrong targets named; "named at all?" answered alike by all four in at least 80% of the 24.
+**Beside:** a fresh agent marks every stripped text that holds a word special to some field; the comparison is printed without them, too. If the writer thinks of the partner while stripping, that is no cheating, but then the build *alone* is not the address.
+**Can it tell?** 2,000 made-up runs each, chances among the partners D1 misses: all arms 15%: passes .8%. Build 22, others 15: 19%. Build 30: 72%. Build 38: 97%. Reworded as good as build (28, D2 12): 4%.
+**Forecast:** pass .28, stop .20, undecided .52. Build beats D2 (p at most .05): .50. Our rule alone beats D2: .65. Controls hold: .88.

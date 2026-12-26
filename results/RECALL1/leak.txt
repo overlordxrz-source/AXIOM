@@ -1,0 +1,31 @@
+both 38 | rule holds a word of the other side only: 11
+only rule 26 | rule holds a word of the other side only: 7
+neither 36 | rule holds a word of the other side only: 14
+only situation 3 | rule holds a word of the other side only: 1
+010 ['neigh'] | Double helix or protein helix melting -> Magnetic chain with neighbour coupling | RULE: Two-state units in a row, favouring equal neighbours
+016 [] | Magnet treated with neighbour-exact mean fields -> Decoding a sparse check code by passing messages | RULE: Local beliefs exchanged along links until they agree
+017 [] | Rubber block under load -> Slow creep of hot rock in the Earth's mantle | RULE: k∇²u = ∇p − load, ∇·u = 0
+022 [] | Magnetic moments aligned by a field -> DNA-like flexible chain pulled at its ends | RULE: Independent rods align with an outer pull against thermal agitation
+030 [] | Magnetic field around current-carrying wires -> Air flow induced by the trailing vortices of a wing | RULE: Effect circles around lines; each piece of line adds an inverse-square contribution.
+035 ['check', 'proba'] | Order of tests to find the cause of a complaint -> Order of checks to find the faulty part of a machine | RULE: Check possibilities in falling order of probability divided by cost
+039 [] | Fresh water pressed from sea water through a membrane -> Fluid leaving blood capillaries | RULE: Flow proportional to pressure difference minus effective osmotic difference
+046 ['neigh'] | Retina sending contrast against the surroundings -> Picture compression by prediction from neighbouring points | RULE: Send only input minus weighted average of neighbours
+047 ['stage'] | Assembly line -> Processor working on several instructions in stages | RULE: Output rate set by the slowest stage, passage time by the sum
+052 [] | Searching a map for hidden ore -> Diagnosing a disease from symptoms | RULE: log-odds after = log-odds before + sum of the weights of independent signs
+053 [] | Laser starting to shine -> Microphone howling in front of its loudspeaker | RULE: self-oscillation starts when round-trip gain is one and phases agree
+056 [] | Static star-forming gas ball at uniform temperature -> Reacting solid heating itself up | RULE: Laplacian of a field equals minus a constant times its exponential
+063 ['close', 'ring'] | Programs each waiting for a resource another holds -> Cars blocking each other around a city block | RULE: Closed ring of units, each holding what the next one needs
+066 [] | Ground creeping beside a locked earthquake fault -> Dislocation in a metal crystal | RULE: Elastic field of a cut whose sides are shifted by a constant
+081 ['noise'] | Molecule in energy levels at a temperature -> Traveller choosing among routes or modes with random tastes | RULE: Long-run shares proportional to exp(value over noise level)
+084 [] | Magnetic resonance picture of the body -> Radio image from an array of telescopes | RULE: Each measurement is one Fourier component of the unknown map
+094 [] | Magma stiffened by crystals -> Cement paste or paint thickened by solid grains | RULE: Flow resistance rises with share of rigid inclusions, diverging near close packing
+098 [] | Loaded ships floating in water -> Mountains with deep light roots | RULE: Displaced heavier medium weighs as much as the body resting on it
+112 [] | Drug molecules occupying receptors on a cell -> Gas molecules adsorbing on a solid surface | RULE: Independent identical sites fill reversibly; occupied share is supply over supply plus constant
+134 [] | People choosing under pressure to conform -> Magnet with every spin feeling the average | RULE: Mean equals hyperbolic tangent of own bias plus influence times mean
+136 [] | Correcting the starting state of a weather forecast -> Training a layered artificial neural network | RULE: Gradient of a final cost found by one backward sweep
+141 [] | Light in a layer of paint -> Sunlight in a cloud | RULE: Two opposite beams exchange by back-scattering and lose by absorption
+147 [] | Solid breaking under steady load after a delay -> Bond between two cells pulled apart | RULE: Rate grows exponentially with applied force over thermal energy
+150 [] | Acid and base in water -> Doped semiconductor | RULE: Product of the two opposite carriers is constant; charges balance
+153 [] | Dissolved sugar pulling water into a plant cell -> Gas pressing on the walls of a vessel | RULE: Pressure times volume equals amount times RT
+192 ['clust', 'open', 'rando'] | Epidemic on a network of contacts -> Fluid finding a way through a porous rock with random open passages | RULE: links open at random with probability p; reached set is the connected cluster
+links whose rule holds no such word 70 : situation 29 with rule 46

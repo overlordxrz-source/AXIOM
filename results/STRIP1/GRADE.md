@@ -1,0 +1,5 @@
+# Task for a grader
+`items.json` holds items. Each has: *shown* (a situation), *target* (another situation from a different field) and *names*: a numbered list of situations that somebody named as having the same mathematical form as *shown*. The list is in random order. Judge for every name only whether it **names the target**, not whether the likeness is true. Targets were picked in different ways; some have nothing to do with the names. No particular number is hoped for.
+- **same:** it names the same kind of thing in the same field as the target. Other words are fine; a wider term counts only if every reader would take it to include the target.
+- Not the same: only the field fits, only the mathematics fits, or neither.
+Write `grades.json` beside `items.json`: a list with one object per item, `{"item": number, "same": [numbers of the names that name the target]}`; an empty list if none does. Read and judge every item yourself; do not let a program choose by matching words. Use a program only to write and check the file (every item once, only numbers that exist). Open no other file, search nothing, ask no adviser, start no other agent.
