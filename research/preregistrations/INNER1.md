@@ -18,3 +18,22 @@
 
 ## Run (26 December 2026)
 *09:05, nothing scored yet:* the run was stopped by the owner at about 08:46, after the states of the bare texts, plain texts and names were written in full (size checked). The program now keeps finished files and computes only what is missing; nothing else was changed.
+
+## Result (09:17; not reviewed yet): both not shown
+Controls hold: a bare text finds its own plain text in 160 of 206 cases (150 needed); a wrong partner drawn by lot 5.7 of 206; loss per token 5.24 as written, 9.32 shuffled. ([score](../../results/INNER1/score.txt), [loading](../../results/INNER1/states.txt))
+|79 links, 158 sides, partner among the first five (chance about 5)|bare|plain|name|
+|---|---|---|---|
+|shared words|**58**|50|3 (so by construction)|
+|**inside the model**, step 42 of 44|**45**|64|21|
+|its word vectors only (step 0)|53|45|22|
+|macOS sentence vectors / context vectors|44 / 39|37 / 41|18 / 21|
+|inside, words in mixed order|27|27|–|
+
+1. *Inside beats words, bare:* links 10 to 17, p = .94: **not shown**.
+2. *As written beats mixed order, bare:* 23 to 13, p = .066: **not shown**.
+
+**By the reading fixed beforehand:** the raw averaged states of this model do not sort these known links better than shared words do. *This says nothing against a trained layer.*
+**Beside, decides nothing:** on *plain* texts the states find 64 against 50 for words (21 to 13, p = .11), and order matters clearly there (29 to 7, p = .0002). With names only the model's inside and the ready-made vectors find 18 to 22, about four times chance. No ready-made space reaches half of the sides.
+**The high loss was looked into** (after the score; `experiments/inner/check_pass.py`): after "The capital of France is" the model gives "Paris" a loss of .1, "Rome" .1; leaving out the norm between rounds, one round or three rounds, or the other turning order all make it worse (8.4, 9.0, 15.3, 5.6 against 4.8). The pass is right; the model is a chat model, and terse text is unusual for it.
+**Limits:** one small, altered, rounded model; averages over tokens; one step chosen on 48 sides; a few very large components may drown the rest in a plain cosine (values up to 2,030), which no rule here corrected.
+**Forecasts:** more sides than words (.60) no; (1) (.42) no; (2) (.40) no; names at least 24 (.60) no, 21; not void (.85) yes. *Four of five too hopeful about what the raw states hold.*
