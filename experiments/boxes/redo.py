@@ -6,6 +6,7 @@ r = random.SystemRandom()
 for i in ids:
     n = "".join(r.sample(string.ascii_uppercase, 6)); d = os.path.join(out, n); os.makedirs(d); new[n] = dict(T[i], id=n, asked=[], repeats=i)
     p = os.path.join(d, "poke.py"); s = A[i]; old = s.split("`python3 ")[1].split(" ")[0]
+    if os.environ.get("NOSHELF"): assert "\n\nOn a shelf lie" in s; s = s.split("\n\nOn a shelf lie")[0]
     open(os.path.join(d, "task.txt"), "w").write(s.replace(old, p).replace(i, n) + (("\n\n" + os.environ["HINT"]) if os.environ.get("HINT") else ""))
     open(p, "w").write(f'import json,socket,sys\ns=socket.create_connection(("127.0.0.1",{port}))\ns.sendall((json.dumps({{"cmd":"poke","id":sys.argv[1],"x":sys.argv[2:]}})+"\\n").encode())\nprint(s.makefile().read())\n')
 lock = threading.Lock()

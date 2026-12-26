@@ -50,7 +50,7 @@ Small numbers: +4 of 10 can happen by luck several times in a hundred. All of it
 ## Outside help found in 14 tries (26 December 2026, 22:46; written before the repeats)
 All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json), [scored](../../results/BOXES/solver1.txt)). **Fault of mine:** the agents had an "advisor" at hand, a stronger model, and 14 of the 50 asked it once. One lawless try mistyped the path and made no test. "The same solver" does not hold for these 15. **Rule, for all 15 whatever they answered:** each is repeated once on the same machine with the same text, fresh tests, and calls for help forbidden; the repeat takes its place in the main table. Both tables are shown. Of STUDY1 five tries had begun, four with such a call: all are void, the study starts anew with the same ban.
 
-## Clean table (23:02) and one further control, fixed before it is run
+## Clean table (23:01) and one further control, fixed before it is run
 |arm|right|wrong|UNKNOWN|the layer v0 on the very same machines and shelves|
 |---|---|---|---|---|
 |bare|0 of 5|0|5|-|
@@ -64,3 +64,10 @@ All 50 counted tries are in ([answers](../../results/BOXES/solver1_answers.json)
 
 ([scored](../../results/BOXES/solver1_clean.txt); first table with the 15 spoiled tries: without 2, with 8, bare 1, two notes 1.) By the rules above: room yes; link used by the model itself yes (+7 of 10; all seven machines that differ speak for *with*); combining by the model itself not shown; v0 meets its limits.
 **The most obvious objection:** the layer was *built* to combine a way of looking with a way of moving; the plain model was never told that such a thing is possible. So: **hint control**, the same 8 machines and shelves, fresh tests, and one more sentence in the task: "One thing is known about such apparatuses in general: an apparatus may take its way of numbering from one workshop and its way of moving from another." *At least 4 of 8 right:* the model can combine once it knows the form; then v0 adds only the form and the bookkeeping. *At most 1:* carrying it out is beyond it as well. Between: undecided. My odds for at least 4: .55.
+
+## Hint control: 7 of 8 (23:10). My reading was wrong
+**With the one added sentence the plain model opened 7 of the 8 two-note machines (0 of 8 without it), all seven with both halves named rightly, one UNKNOWN, no wrong number** ([tries](../../results/BOXES/hint.txt)). So "combining is what the model cannot do" (my message to the owner at 23:01) is **withdrawn**. What was missing was neither the pieces nor the skill of joining them, but knowing *that machines are built that way*: the form. The layer v0 therefore adds, against a model that knows the form, only cheapness, refusal and bookkeeping, not an ability.
+
+**Two last controls, fixed at 23:12 before they are run** (same model, fresh tests, help forbidden):
+- **Form without notes:** the same 8 machines, no shelf at all, and the sentence "One thing is known about such apparatuses in general: an apparatus may take its way of numbering from one trade and its way of moving from another." At least 5 of 8 right: the notes are hardly needed, the model knows the pieces already and the form alone opens the machines. At most 2: form *and* pieces are needed. Between: both count. My odds for at least 5: .25, for at most 2: .45.
+- **Does the form make it gullible?** The 5 broken twins and 3 lawless machines with their shelves and the hint sentence. Wrong numbers on at most 1 of 8: it stays careful. My odds: .80.
