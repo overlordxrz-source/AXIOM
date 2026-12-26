@@ -1,4 +1,4 @@
-# Where AXIOM goes after ROOM1: a draft in branches, second version (26 December 2026, 20:32)
+# Where AXIOM goes after ROOM1: a draft in branches, second version (26 December 2026, 20:29)
 **Status: a draft, not in force.** The owner's order is: finish ROOM1 and WHY1 as registered, *then* reassess ([message](../directives/2026-12-26_REFOCUS_FOUR_PRIORITIES.md)). This page prepares a path for each outcome. It registers and starts nothing and changes no locked rule. It replaces neither the [five HRLR tests](hrlr/ASSESSMENT.md) nor `HANDOFF.md`. The first version (commit 1dc202f) was [attacked by a fresh agent](../reviews/REVIEW_REFOCUS_DRAFT.md); this one takes the attack in and has not been attacked again.
 
 **The central question, in the owner's message:** "whether an intelligence can discover a more efficient solution to an unfamiliar problem by recognizing and exploiting an underlying structure shared with something it already understands."
