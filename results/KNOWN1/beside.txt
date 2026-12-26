@@ -1,0 +1,24 @@
+== FIRST (decides)
+merger: same rule recognised 5 of 5 (at least 4), look-alikes joined 0 of 4 (at most 1) -> counts
+entries 891 by collector {'1': 269, '2': 344, '3': 278} | labels in all 287
+entries that fall out (an entry can have several reasons): same field 37 | a side is mathematics/statistics 1 | not for its own sake 6 | not exact 31 | reserved 12
+entries that count 809; builds, wide 258; builds, strict 169; builds only with change over time 89
+builds named by 1 / 2 / 3 collectors: [89, 50, 119] | largest builds [('exponential_change', 19), ('saturation', 15), ('held_at_zero', 15), ('stores_in_row', 13), ('diffusion', 13), ('exponential_weights', 12)]
+VERDICT of stage 1: STAGE 2 | wide count reaches 75: True
+  narrower count, strict: builds with a link whose source the collector was sure of 140
+  narrower count, wide: builds with a link whose source the collector was sure of 215
+== SECOND (check)
+merger: same rule recognised 5 of 5 (at least 4), look-alikes joined 0 of 4 (at most 1) -> counts
+entries 891 by collector {'2': 344, '3': 278, '1': 269} | labels in all 284
+entries that fall out (an entry can have several reasons): same field 36 | a side is mathematics/statistics 2 | not for its own sake 7 | not exact 23 | reserved 11
+entries that count 816; builds, wide 263; builds, strict 165; builds only with change over time 98
+builds named by 1 / 2 / 3 collectors: [88, 54, 121] | largest builds [('exponential', 19), ('saturation', 15), ('reflected_walk', 14), ('advection_diffusion', 12), ('diffusion', 12), ('ising_energy', 12)]
+VERDICT of stage 1: STAGE 2 | wide count reaches 75: True
+  narrower count, strict: builds with a link whose source the collector was sure of 134
+  narrower count, wide: builds with a link whose source the collector was sure of 217
+== pairs joined by both 1829 | only by the first 174 | only by the second 191 | shared part of all joined pairs 0.83
+  mark own same in 878 of 891
+  mark exact same in 869 of 891
+  mark needs_time same in 834 of 891
+  mark reserved same in 888 of 891
+== smallest reading (both must let an entry count, either may join), strict: 149 builds from 444 entries

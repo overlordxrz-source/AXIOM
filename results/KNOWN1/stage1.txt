@@ -1,0 +1,6 @@
+merger: same rule recognised 5 of 5 (at least 4), look-alikes joined 0 of 4 (at most 1) -> counts
+entries 891 by collector {'1': 269, '2': 344, '3': 278} | labels in all 287
+entries that fall out (an entry can have several reasons): same field 37 | a side is mathematics/statistics 1 | not for its own sake 6 | not exact 31 | reserved 12
+entries that count 809; builds, wide 258; builds, strict 169; builds only with change over time 89
+builds named by 1 / 2 / 3 collectors: [89, 50, 119] | largest builds [('exponential_change', 19), ('saturation', 15), ('held_at_zero', 15), ('stores_in_row', 13), ('diffusion', 13), ('exponential_weights', 12)]
+VERDICT of stage 1: STAGE 2 | wide count reaches 75: True

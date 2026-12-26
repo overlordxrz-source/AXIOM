@@ -1,0 +1,4736 @@
+[
+ {
+  "n": 1,
+  "side_a": "Business cycle of wages and jobs (Goodwin)",
+  "field_a": "economics and finance",
+  "side_b": "Predators and prey (Lotka-Volterra)",
+  "field_b": "ecology",
+  "pairs": [
+   "employment rate = prey",
+   "wage share = predators",
+   "job growth paid from profits = prey births",
+   "wage pressure from full employment = predators fed by prey"
+  ],
+  "rule": "One grows alone and feeds the other, which starves alone; couplings proportional to product.",
+  "known_result": "Predator-prey averages over a cycle equal the balance point: average wage share does not depend on the starting state.",
+  "stated_by": "Richard Goodwin (1967)",
+  "sure": 0.97
+ },
+ {
+  "n": 2,
+  "side_a": "Open-access fishing fleet and fish stock (boats enter while fishing pays)",
+  "field_a": "economics and finance",
+  "side_b": "Predators and self-limited prey",
+  "field_b": "ecology",
+  "pairs": [
+   "boats = predators",
+   "fish stock = prey",
+   "catch per boat = prey eaten per predator",
+   "running cost per boat = predator death rate"
+  ],
+  "rule": "One grows alone and feeds the other, which starves alone; couplings proportional to product.",
+  "known_result": "Prey at balance depends only on the predator: fish stock at balance follows from cost, price and catchability.",
+  "stated_by": "Vernon L. Smith (1968-69); usual in fishery economics (Clark)",
+  "sure": 0.93
+ },
+ {
+  "n": 3,
+  "side_a": "Capital per worker in a growing economy (Solow)",
+  "field_a": "economics and finance",
+  "side_b": "Body mass of a growing animal (von Bertalanffy, West)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "capital per worker = body mass",
+   "savings out of output = energy intake",
+   "wear and dilution = upkeep of tissue",
+   "capital exponent = metabolic exponent"
+  ],
+  "rule": "Gain proportional to a power below one of size, loss proportional to size.",
+  "known_result": "Closed growth curve of animals gives the full time path of capital and its approach speed.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.94
+ },
+ {
+  "n": 4,
+  "side_a": "Internal rate of return of an investment",
+  "field_a": "economics and finance",
+  "side_b": "Growth rate of an age-structured population (Euler-Lotka)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "rate of return = population growth rate",
+   "yearly payments = expected births at each age",
+   "outlay = the one newborn",
+   "remaining value of loan = reproductive value"
+  ],
+  "rule": "Growth rate at which the discounted sum of all later yields equals one initial unit.",
+  "known_result": "All returns after the outlay are positive, so there is exactly one rate; reproductive value equals outstanding loan value.",
+  "stated_by": "R. A. Fisher (1930) described life as a loan repaid by offspring",
+  "sure": 0.95
+ },
+ {
+  "n": 5,
+  "side_a": "Spending multiplier of Keynes and Kahn",
+  "field_a": "economics and finance",
+  "side_b": "Warming with climate feedbacks",
+  "field_b": "earth and climate",
+  "pairs": [
+   "extra public spending = forcing",
+   "share of income spent again = feedback factor",
+   "final rise of income = final warming",
+   "first-round income = warming without feedback"
+  ],
+  "rule": "Each round returns a fixed fraction; total equals first effect over one minus fraction.",
+  "known_result": "Skewed uncertainty near feedback factor one explains why small errors in spending share give huge multiplier errors.",
+  "stated_by": "link recalled, author not sure; the gain formula is standard on both sides",
+  "sure": 0.93
+ },
+ {
+  "n": 6,
+  "side_a": "Deposits created by repeated bank lending",
+  "field_a": "economics and finance",
+  "side_b": "Neutrons in a subcritical reactor with a source",
+  "field_b": "physics",
+  "pairs": [
+   "new cash = source neutrons",
+   "share lent and redeposited = multiplication factor k",
+   "total deposits = total neutrons",
+   "lending round = neutron generation"
+  ],
+  "rule": "Each round returns a fixed fraction; total equals first effect over one minus fraction.",
+  "known_result": "Plotting inverse multiplication to approach criticality tells how near lending is to running without limit.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 7,
+  "side_a": "Production with fixed proportions (Leontief)",
+  "field_a": "economics and finance",
+  "side_b": "Plant growth under the law of the minimum (Liebig)",
+  "field_b": "ecology",
+  "pairs": [
+   "inputs = nutrients",
+   "input needed per unit of output = nutrient needed per unit of growth",
+   "bottleneck input = limiting nutrient",
+   "idle input = surplus nutrient"
+  ],
+  "rule": "Output equals the smallest of the supplies, each divided by its fixed requirement.",
+  "known_result": "Extra value of a non-limiting input is zero: fertilising with a non-limiting nutrient yields nothing.",
+  "stated_by": "agricultural economics (von Liebig production function, e.g. Quirino Paris)",
+  "sure": 0.95
+ },
+ {
+  "n": 8,
+  "side_a": "Best order size for stock (economic order quantity)",
+  "field_a": "economics and finance",
+  "side_b": "Best flow speed in a chromatography column (van Deemter)",
+  "field_b": "chemistry",
+  "pairs": [
+   "order size = flow speed",
+   "holding cost = slow exchange term",
+   "ordering cost = spreading along the column",
+   "purchase cost = eddy term",
+   "yearly cost = plate height"
+  ],
+  "rule": "Total equals constant plus one part proportional to choice and one part inversely proportional.",
+  "known_result": "Square-root formula: best flow speed is root of B over C, where both variable parts are equal.",
+  "stated_by": "no statement of this link recalled; each side standard (both formulas are textbook)",
+  "sure": 0.95
+ },
+ {
+  "n": 9,
+  "side_a": "Interval between safety copies of a long computation (Young)",
+  "field_a": "computing",
+  "side_b": "Drag of an aircraft in level flight",
+  "field_b": "engineering",
+  "pairs": [
+   "interval between copies = dynamic pressure",
+   "work lost after a crash = friction drag",
+   "time spent copying = lift-induced drag",
+   "best interval = least-drag speed"
+  ],
+  "rule": "Total equals constant plus one part proportional to choice and one part inversely proportional.",
+  "known_result": "Least total where both parts are equal: at least-drag speed induced drag equals friction drag.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 10,
+  "side_a": "Exchange rates without arbitrage",
+  "field_a": "economics and finance",
+  "side_b": "Voltages in an electric circuit (Kirchhoff loop law)",
+  "field_b": "physics",
+  "pairs": [
+   "log exchange rate = voltage between two nodes",
+   "currency = node",
+   "round trip of exchanges = closed loop",
+   "value of a currency = electric potential"
+  ],
+  "rule": "Values around every closed loop combine to nothing, so each point has a level.",
+  "known_result": "Checking only the independent loops suffices: a few triangles prove the whole currency table free of arbitrage.",
+  "stated_by": "David Ellerman (1984)",
+  "sure": 0.96
+ },
+ {
+  "n": 11,
+  "side_a": "Friendly and hostile ties in a group (Heider balance)",
+  "field_a": "social science",
+  "side_b": "Magnet with couplings of both signs (frustration)",
+  "field_b": "physics",
+  "pairs": [
+   "people = spins",
+   "friendly or hostile tie = positive or negative coupling",
+   "camp = spin direction",
+   "tense triangle = frustrated loop"
+  ],
+  "rule": "Values around every closed loop combine to nothing, so each point has a level.",
+  "known_result": "If every loop product is positive, two camps without inner conflict exist; otherwise some tie stays unsatisfied.",
+  "stated_by": "Cartwright and Harary (1956) for groups; Toulouse (1977) for magnets; link common in sociophysics",
+  "sure": 0.94
+ },
+ {
+  "n": 12,
+  "side_a": "Exchange rates without arbitrage",
+  "field_a": "economics and finance",
+  "side_b": "Equilibrium constants around a cycle of reactions (Wegscheider)",
+  "field_b": "chemistry",
+  "pairs": [
+   "exchange rate = equilibrium constant",
+   "currency = chemical state",
+   "round trip = reaction cycle",
+   "profit from a round trip = perpetual driving from nothing"
+  ],
+  "rule": "Values around every closed loop combine to nothing, so each point has a level.",
+  "known_result": "Missing constant follows from the others: a cross rate follows from two known rates.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 13,
+  "side_a": "Trade of one good between regions with freight costs",
+  "field_a": "economics and finance",
+  "side_b": "Electric circuit with diodes and batteries",
+  "field_b": "engineering",
+  "pairs": [
+   "price = voltage",
+   "shipment = current",
+   "freight cost = opposing battery voltage",
+   "no trade when the gap is too small = blocking diode"
+  ],
+  "rule": "Flow runs only where level difference reaches the barrier; inflows and outflows balance everywhere.",
+  "known_result": "Measured currents of the circuit give equilibrium prices and shipments for many regions.",
+  "stated_by": "Stephen Enke (1951); Samuelson (1952)",
+  "sure": 0.94
+ },
+ {
+  "n": 14,
+  "side_a": "Short interest rate pulled to its mean (Vasicek)",
+  "field_a": "economics and finance",
+  "side_b": "Velocity of a small particle in a moving liquid (Langevin)",
+  "field_b": "physics",
+  "pairs": [
+   "interest rate = velocity",
+   "long-run mean = velocity of the liquid",
+   "speed of return = friction over mass",
+   "market shocks = molecular kicks"
+  ],
+  "rule": "Linear pull toward a mean plus steady random kicks.",
+  "known_result": "Long-run variance is kick strength over twice the pull: gives the long-run spread of interest rates.",
+  "stated_by": "Vasicek (1977) names the Ornstein-Uhlenbeck process; Uhlenbeck and Ornstein (1930)",
+  "sure": 0.98
+ },
+ {
+  "n": 15,
+  "side_a": "Interest rate that cannot become negative (Cox-Ingersoll-Ross)",
+  "field_a": "economics and finance",
+  "side_b": "Large population with random births and deaths and steady immigration",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "interest rate = population size",
+   "long-run mean = level fed by immigration",
+   "pull = excess of deaths",
+   "volatility growing with root of rate = random births and deaths"
+  ],
+  "rule": "Linear pull toward a mean with random kicks of variance proportional to the level.",
+  "known_result": "Feller condition: enough inflow against random losses keeps the level from touching zero (large-number limit).",
+  "stated_by": "William Feller (1951), used by Cox, Ingersoll and Ross (1985); holds in the diffusion limit",
+  "sure": 0.88
+ },
+ {
+  "n": 16,
+  "side_a": "Default when firm value falls to its debt limit (Black-Cox)",
+  "field_a": "economics and finance",
+  "side_b": "Endangered species falling to a critical number",
+  "field_b": "ecology",
+  "pairs": [
+   "log firm value = log population",
+   "debt limit = critical number",
+   "growth of assets = mean population growth",
+   "volatility = environmental variation"
+  ],
+  "rule": "A drifting random walk ends when it first reaches a fixed limit.",
+  "known_result": "First-hitting formula gives probability and time distribution of default or quasi-extinction.",
+  "stated_by": "no statement of this link recalled; each side standard (Black and Cox 1976; Lande and Orzack 1988; Dennis 1991)",
+  "sure": 0.95
+ },
+ {
+  "n": 17,
+  "side_a": "Default when firm value falls to its debt limit (Black-Cox)",
+  "field_a": "economics and finance",
+  "side_b": "Neuron firing when summed noisy input reaches threshold",
+  "field_b": "brain and mind",
+  "pairs": [
+   "distance to debt limit = distance to firing threshold",
+   "drift of value = mean input",
+   "volatility = input noise",
+   "time of default = interval between spikes"
+  ],
+  "rule": "A drifting random walk ends when it first reaches a fixed limit.",
+  "known_result": "Inverse Gaussian law of spike intervals gives the distribution of times to default.",
+  "stated_by": "no statement of this link recalled; each side standard (Gerstein and Mandelbrot (1964) for neurons)",
+  "sure": 0.93
+ },
+ {
+  "n": 18,
+  "side_a": "Accepting or rejecting a factory lot by item-by-item inspection (Wald)",
+  "field_a": "engineering",
+  "side_b": "Quick perceptual decision by accumulating evidence",
+  "field_b": "brain and mind",
+  "pairs": [
+   "inspected item = moment of sensory evidence",
+   "running score = decision variable",
+   "accept and reject limits = two choice bounds",
+   "number inspected = reaction time"
+  ],
+  "rule": "A drifting random walk ends when it first reaches a fixed limit.",
+  "known_result": "Wald: no other procedure with equal error rates needs fewer samples on average, so bounded accumulation is fastest.",
+  "stated_by": "Stone (1960), Ratcliff (1978), Gold and Shadlen (2002)",
+  "sure": 0.95
+ },
+ {
+  "n": 19,
+  "side_a": "Ruin of an insurer (Cramer-Lundberg)",
+  "field_a": "economics and finance",
+  "side_b": "Waiting time in a single-server queue",
+  "field_b": "computing",
+  "pairs": [
+   "claims = service times",
+   "premium income = server speed",
+   "starting reserve = waiting time level",
+   "ruin probability = chance of waiting longer"
+  ],
+  "rule": "Level rises by random jumps, falls steadily, and is held at zero.",
+  "known_result": "Pollaczek-Khinchine formula for waiting gives the exact probability of ruin for every starting reserve.",
+  "stated_by": "N. U. Prabhu; Soren Asmussen; actuarial textbooks",
+  "sure": 0.95
+ },
+ {
+  "n": 20,
+  "side_a": "Buffer of an internet router",
+  "field_a": "computing",
+  "side_b": "Water reservoir behind a dam",
+  "field_b": "earth and climate",
+  "pairs": [
+   "packets waiting = stored water",
+   "arriving traffic = river inflow",
+   "line speed = steady release",
+   "overflow of buffer = spill"
+  ],
+  "rule": "Level rises by random jumps, falls steadily, and is held at zero.",
+  "known_result": "Hurst: long-lasting wet spells need far larger storage; so does bursty long-memory traffic.",
+  "stated_by": "Moran dam theory; Norros (1994); Leland and others (1994) used the Hurst exponent",
+  "sure": 0.95
+ },
+ {
+  "n": 21,
+  "side_a": "Least risky mix of uncorrelated assets",
+  "field_a": "economics and finance",
+  "side_b": "Combining sight and touch into one estimate",
+  "field_b": "brain and mind",
+  "pairs": [
+   "asset share = weight of a sense",
+   "variance of return = variance of the sense",
+   "whole budget = weights adding to one",
+   "portfolio variance = variance of combined estimate"
+  ],
+  "rule": "Fixed total split to minimise a sum of squares: shares inversely proportional to coefficients.",
+  "known_result": "Combined variance is below that of the best single source: predicts sharper judgements with two senses.",
+  "stated_by": "no statement of this link recalled; each side standard (Ernst and Banks (2002) for the senses)",
+  "sure": 0.95
+ },
+ {
+  "n": 22,
+  "side_a": "Splitting output among plants with rising marginal costs",
+  "field_a": "economics and finance",
+  "side_b": "Current splitting among parallel resistors",
+  "field_b": "physics",
+  "pairs": [
+   "output of a plant = current in a branch",
+   "slope of marginal cost = resistance",
+   "common marginal cost = common voltage",
+   "total cost = half the heat produced"
+  ],
+  "rule": "Fixed total split to minimise a sum of squares: shares inversely proportional to coefficients.",
+  "known_result": "Parallel-resistor formula gives the slope of the combined marginal cost curve of all plants.",
+  "stated_by": "no statement of this link recalled; each side standard (Thomson (Kelvin) principle for currents)",
+  "sure": 0.93
+ },
+ {
+  "n": 23,
+  "side_a": "Share of wealth put into a risky asset for greatest long-run growth",
+  "field_a": "economics and finance",
+  "side_b": "Share of seeds that germinate each year in an uncertain climate",
+  "field_b": "ecology",
+  "pairs": [
+   "risky share = germinating fraction",
+   "cash = dormant seeds",
+   "return in good and bad years = seed yield in good and bad years",
+   "long-run wealth growth = long-run population growth"
+  ],
+  "rule": "Long-run growth is the mean logarithm of a yearly factor; a safe share limits disasters.",
+  "known_result": "Growth-optimal share rule tells what fraction of seeds should stay dormant given chances of bad years.",
+  "stated_by": "Dan Cohen (1966); Bergstrom and Lachmann; Rivoire and Leibler (2011)",
+  "sure": 0.97
+ },
+ {
+  "n": 24,
+  "side_a": "Stock price with drift and volatility (geometric Brownian motion)",
+  "field_a": "economics and finance",
+  "side_b": "Population in a randomly varying environment",
+  "field_b": "ecology",
+  "pairs": [
+   "price = population size",
+   "mean return = mean growth rate",
+   "volatility = year-to-year variation",
+   "typical long-run return = long-run growth rate"
+  ],
+  "rule": "Long-run growth is the mean logarithm of a yearly factor; a safe share limits disasters.",
+  "known_result": "Volatility drag: typical growth is mean minus half variance, so variable environments can doom a growing population.",
+  "stated_by": "Lewontin and Cohen (1969); standard in both fields",
+  "sure": 0.95
+ },
+ {
+  "n": 25,
+  "side_a": "Expectation of inflation revised by its last error (Cagan)",
+  "field_a": "economics and finance",
+  "side_b": "Strength of a learned association (Rescorla-Wagner, one cue)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "expected inflation = association strength",
+   "actual inflation = strength supported by the outcome",
+   "revision coefficient = learning rate",
+   "forecast error = surprise"
+  ],
+  "rule": "Level moves by a fixed fraction of its distance to the current input.",
+  "known_result": "Weights of past inputs fall geometrically: old inflation is forgotten at the rate learning adapts.",
+  "stated_by": "noted now and then in learning and expectation literature; link recalled, author not sure",
+  "sure": 0.95
+ },
+ {
+  "n": 26,
+  "side_a": "Capital stock with constant investment and wear",
+  "field_a": "economics and finance",
+  "side_b": "Drug level in blood during a steady infusion",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "investment = infusion rate",
+   "depreciation rate = elimination rate",
+   "capital = amount of drug",
+   "long-run capital = plateau level"
+  ],
+  "rule": "Level moves by a fixed fraction of its distance to the current input.",
+  "known_result": "Plateau is practically reached after four to five half-lives, whatever the infusion rate.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 27,
+  "side_a": "Arteries smoothing the pumping of the heart (Windkessel)",
+  "field_a": "biology and medicine",
+  "side_b": "Capacitor smoothing a rectified current",
+  "field_b": "engineering",
+  "pairs": [
+   "elastic arteries = capacitor",
+   "small-vessel resistance = load resistor",
+   "blood pressure = voltage",
+   "blood ejected = charging current"
+  ],
+  "rule": "Level moves by a fixed fraction of its distance to the current input.",
+  "known_result": "Decay time equals resistance times capacitance: pressure decline in diastole yields arterial elasticity.",
+  "stated_by": "Otto Frank (1899); standard in physiology",
+  "sure": 0.98
+ },
+ {
+  "n": 28,
+  "side_a": "Batch filter that clogs and must be cleaned",
+  "field_a": "engineering",
+  "side_b": "Animal leaving a patch that runs empty (marginal value theorem)",
+  "field_b": "ecology",
+  "pairs": [
+   "filtrate collected = food gained",
+   "cleaning time = travel time",
+   "slowing of filtration = depletion of the patch",
+   "best run length = best stay"
+  ],
+  "rule": "Stop when momentary yield has fallen to the average yield including changeover time.",
+  "known_result": "Tangent construction: longer cleaning (travel) means longer runs; for square-root yield run time equals cleaning time.",
+  "stated_by": "no statement of this link recalled; each side standard (Charnov (1976) for animals)",
+  "sure": 0.93
+ },
+ {
+  "n": 29,
+  "side_a": "Recalling members of a category from memory",
+  "field_a": "brain and mind",
+  "side_b": "Animal foraging in patches",
+  "field_b": "ecology",
+  "pairs": [
+   "group of related memories = patch",
+   "items recalled = food gained",
+   "switching to another group = travel",
+   "recall slowing down = depletion"
+  ],
+  "rule": "Stop when momentary yield has fallen to the average yield including changeover time.",
+  "known_result": "Marginal value theorem predicts switching when recall rate falls to the person's long-run average.",
+  "stated_by": "Hills, Jones and Todd (2012)",
+  "sure": 0.8
+ },
+ {
+  "n": 30,
+  "side_a": "Spread of a new product (Bass)",
+  "field_a": "economics and finance",
+  "side_b": "Growth of metal particles that catalyse their own formation (Finke-Watzky)",
+  "field_b": "chemistry",
+  "pairs": [
+   "adopters = product metal",
+   "not yet adopters = starting compound",
+   "advertising effect = slow spontaneous start",
+   "word of mouth = autocatalysis"
+  ],
+  "rule": "Conversion proportional to what is left times (constant plus proportion already converted).",
+  "known_result": "Closed S-curve and time of greatest speed: ln(q/p)/(p+q) gives time of greatest sales.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 31,
+  "side_a": "Risk of a fund with many equally correlated shares",
+  "field_a": "economics and finance",
+  "side_b": "Averaging many neurons with common noise",
+  "field_b": "brain and mind",
+  "pairs": [
+   "shares = neurons",
+   "correlation of returns = noise correlation",
+   "market risk left over = noise left over",
+   "fund risk = variance of the average"
+  ],
+  "rule": "Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "known_result": "Beyond about one hundred units more averaging hardly helps, as with adding shares to a fund.",
+  "stated_by": "no statement of this link recalled; each side standard (Zohary, Shadlen and Newsome (1994) for neurons)",
+  "sure": 0.96
+ },
+ {
+  "n": 32,
+  "side_a": "Risk of a fund with many equally correlated shares",
+  "field_a": "economics and finance",
+  "side_b": "Steadiness of total catch from many fish stocks (portfolio effect)",
+  "field_b": "ecology",
+  "pairs": [
+   "shares = local stocks",
+   "return variance = yearly variance of a stock",
+   "correlation = common response to climate",
+   "fund = whole fishery"
+  ],
+  "rule": "Average of many equally correlated fluctuating terms keeps variance equal to the common part.",
+  "known_result": "Diversification formula tells how much steadier total catch is, and that growing synchrony destroys the gain.",
+  "stated_by": "Doak and others (1998), Tilman; Schindler and others (2010)",
+  "sure": 0.93
+ },
+ {
+  "n": 33,
+  "side_a": "Hedging a stock of goods with futures",
+  "field_a": "economics and finance",
+  "side_b": "Removing the mother's heartbeat from a foetal recording",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "goods price change = belly recording",
+   "futures price change = chest recording",
+   "hedge ratio = filter weight",
+   "remaining risk = cleaned signal"
+  ],
+  "rule": "Subtract a correlated reference scaled by covariance over variance.",
+  "known_result": "Remaining variance is one minus squared correlation: tells the best cleaning any reference can give.",
+  "stated_by": "no statement of this link recalled; each side standard (Ederington (1979) and Widrow (1975) separately)",
+  "sure": 0.92
+ },
+ {
+  "n": 34,
+  "side_a": "Price of a bond under a randomly moving interest rate",
+  "field_a": "economics and finance",
+  "side_b": "Survival of a molecule whose reaction rate fluctuates (Zwanzig)",
+  "field_b": "chemistry",
+  "pairs": [
+   "interest rate = momentary reaction rate",
+   "bond price = surviving fraction",
+   "time to maturity = elapsed time",
+   "rate process = motion of the bottleneck"
+  ],
+  "rule": "Mean of the exponential of minus a wandering rate summed over time.",
+  "known_result": "Closed bond price formulas for square-root rates give non-exponential survival with a fluctuating bottleneck.",
+  "stated_by": "no statement of this link recalled; each side standard (both rest on the Feynman-Kac formula)",
+  "sure": 0.9
+ },
+ {
+  "n": 35,
+  "side_a": "Bond price, duration and convexity",
+  "field_a": "economics and finance",
+  "side_b": "Energy levels in heat: partition function, mean energy, heat capacity",
+  "field_b": "physics",
+  "pairs": [
+   "yield = inverse temperature",
+   "payment date = energy",
+   "payment size = number of states",
+   "duration = mean energy",
+   "spread of payment dates = energy fluctuation"
+  ],
+  "rule": "Sum of exponentials: log-slope is the mean, and the mean falls at rate variance.",
+  "known_result": "Heat capacity equals energy variance: duration falls with yield by the variance of payment dates.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 36,
+  "side_a": "Falling exit rate during long unemployment",
+  "field_a": "economics and finance",
+  "side_b": "Slow, uneven rebinding of oxygen or CO to frozen myoglobin",
+  "field_b": "chemistry",
+  "pairs": [
+   "unemployed persons = molecules",
+   "personal exit rate = barrier-dependent rate",
+   "falling average exit rate = non-exponential decay",
+   "mix of persons = mix of shapes"
+  ],
+  "rule": "Sum of exponentials: log-slope is the mean, and the mean falls at rate variance.",
+  "known_result": "Mixed fixed rates alone produce slowing: falling exit rate does not prove that anyone changes.",
+  "stated_by": "no statement of this link recalled; each side standard (Lancaster (1979); Austin and others (1975))",
+  "sure": 0.92
+ },
+ {
+  "n": 37,
+  "side_a": "Concentration of an industry (Herfindahl index)",
+  "field_a": "economics and finance",
+  "side_b": "Expected homozygosity at a gene",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "market shares = allele frequencies",
+   "index = chance two gene copies match",
+   "equal-firm equivalent = effective number of alleles",
+   "merger = pooling two alleles"
+  ],
+  "rule": "Sum of squared shares is the chance two draws match; its inverse counts equals.",
+  "known_result": "Homozygosity falls with effective number: gives the number of equal firms matching a concentration.",
+  "stated_by": "link of Herfindahl and Simpson indexes is commonly noted (Hill numbers)",
+  "sure": 0.95
+ },
+ {
+  "n": 38,
+  "side_a": "Effective number of parties in a parliament (Laakso-Taagepera)",
+  "field_a": "social science",
+  "side_b": "Number of atoms over which an electron state spreads (participation ratio)",
+  "field_b": "physics",
+  "pairs": [
+   "seat shares = probabilities on atoms",
+   "party = atom",
+   "effective number of parties = participation ratio",
+   "one-party rule = localised state"
+  ],
+  "rule": "Sum of squared shares is the chance two draws match; its inverse counts equals.",
+  "known_result": "Same bounds: value lies between one and the number of units, reached only for equal shares.",
+  "stated_by": "link recalled, author not sure",
+  "sure": 0.88
+ },
+ {
+  "n": 39,
+  "side_a": "Jobseekers applying at random to vacancies (urn-ball matching)",
+  "field_a": "economics and finance",
+  "side_b": "Phages infecting bacteria (multiplicity of infection)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "applications = phages",
+   "vacancies = bacteria",
+   "unfilled vacancies = uninfected cells",
+   "applications per vacancy = phages per cell"
+  ],
+  "rule": "Units thrown at random on places: untouched share is exponential of minus mean hits.",
+  "known_result": "Poisson formula of phage work gives number of hires: vacancies times one minus exp(-applications per vacancy).",
+  "stated_by": "no statement of this link recalled; each side standard (Butters 1977; Ellis and Delbruck 1939)",
+  "sure": 0.96
+ },
+ {
+  "n": 40,
+  "side_a": "Hash table filled at random",
+  "field_a": "computing",
+  "side_b": "Hosts escaping randomly searching parasitoid wasps (Nicholson-Bailey)",
+  "field_b": "ecology",
+  "pairs": [
+   "stored keys = wasp attacks",
+   "table slots = hosts",
+   "empty slots = hosts never found",
+   "load factor = mean attacks per host"
+  ],
+  "rule": "Units thrown at random on places: untouched share is exponential of minus mean hits.",
+  "known_result": "Empty-slot share exp(-load) gives fraction of hosts escaping in each generation.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.94
+ },
+ {
+  "n": 41,
+  "side_a": "Choice among products (multinomial logit)",
+  "field_a": "economics and finance",
+  "side_b": "Molecules distributed over energy levels (Boltzmann)",
+  "field_b": "physics",
+  "pairs": [
+   "utility of a product = minus energy",
+   "randomness of taste = temperature",
+   "choice share = occupation",
+   "expected best utility = minus free energy"
+  ],
+  "rule": "Shares proportional to exponential of value over a noise scale.",
+  "known_result": "Ratio of two shares ignores all other options, and log-sum gives consumer benefit as free energy.",
+  "stated_by": "often stated: Anderson, de Palma and Thisse; Brock and Durlauf; Wilson",
+  "sure": 0.97
+ },
+ {
+  "n": 42,
+  "side_a": "Genotypes in a small population under mutation, selection and drift",
+  "field_a": "biology and medicine",
+  "side_b": "Molecules distributed over energy levels (Boltzmann)",
+  "field_b": "physics",
+  "pairs": [
+   "log fitness = minus energy",
+   "population size = inverse temperature",
+   "fixed genotype = state",
+   "genetic load from drift = thermal energy"
+  ],
+  "rule": "Shares proportional to exponential of value over a noise scale.",
+  "known_result": "Free energy that never increases tells what populations optimise: fitness plus drift entropy.",
+  "stated_by": "Sella and Hirsh (2005)",
+  "sure": 0.95
+ },
+ {
+  "n": 43,
+  "side_a": "Money held by people exchanging at random with fixed total",
+  "field_a": "economics and finance",
+  "side_b": "Energy of molecules exchanging in collisions",
+  "field_b": "physics",
+  "pairs": [
+   "money = energy",
+   "person = molecule",
+   "trade = collision",
+   "average money = temperature"
+  ],
+  "rule": "Shares proportional to exponential of value over a noise scale.",
+  "known_result": "Exponential law follows from conservation alone: most people hold less than average without any unfairness.",
+  "stated_by": "Dragulescu and Yakovenko (2000)",
+  "sure": 0.75
+ },
+ {
+  "n": 44,
+  "side_a": "Large fortunes: steady growth ended at random times",
+  "field_a": "economics and finance",
+  "side_b": "Energies of cosmic rays (Fermi acceleration)",
+  "field_b": "physics",
+  "pairs": [
+   "fortune = particle energy",
+   "growth rate = energy gain per crossing",
+   "chance of ending = chance of escape",
+   "Pareto exponent = spectrum exponent"
+  ],
+  "rule": "Exponential growth stopped at a constant random rate gives a power-law tail.",
+  "known_result": "Exponent equals stopping rate over growth rate: explains shares of top fortunes as it explains spectra.",
+  "stated_by": "Wold and Whittle (1957); Fermi (1949); Reed and Hughes (2002), Newman (2005) state it generally",
+  "sure": 0.94
+ },
+ {
+  "n": 45,
+  "side_a": "Sizes of firms growing by random percentages (Gibrat)",
+  "field_a": "economics and finance",
+  "side_b": "Sizes of grains after repeated crushing (Kolmogorov)",
+  "field_b": "engineering",
+  "pairs": [
+   "firm size = grain size",
+   "yearly growth factor = breakage factor",
+   "years = crushing steps",
+   "spread among firms = spread of grain sizes"
+  ],
+  "rule": "Size is a product of many independent random factors, so its logarithm is normal.",
+  "known_result": "Variance of log size grows linearly with steps: spread of firm sizes keeps widening without a brake.",
+  "stated_by": "each side known (Gibrat 1931; Kolmogorov 1941); pairing in Aitchison and Brown, I believe",
+  "sure": 0.9
+ },
+ {
+  "n": 46,
+  "side_a": "Prices of crops planted at last year's price (cobweb)",
+  "field_a": "economics and finance",
+  "side_b": "Alternating long and short heartbeats at fast pacing",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "price this year = duration of this beat",
+   "supply reply to last price = recovery left by last beat",
+   "slopes of supply and demand = slope of restitution curve",
+   "price swings = alternans"
+  ],
+  "rule": "Next value is a falling function of the present one; steep slope brings alternation.",
+  "known_result": "Alternation starts when the slope exceeds one, both for prices and for heartbeats.",
+  "stated_by": "no statement of this link recalled; each side standard (Nolasco and Dahl (1968) drew the same diagram for the heart)",
+  "sure": 0.92
+ },
+ {
+  "n": 47,
+  "side_a": "Business cycle of multiplier and accelerator with random shocks (Samuelson, Frisch)",
+  "field_a": "economics and finance",
+  "side_b": "Damped pendulum pelted at random (Yule)",
+  "field_b": "physics",
+  "pairs": [
+   "national income = displacement",
+   "accelerator = inertia",
+   "leak of spending = friction",
+   "economic shocks = random hits"
+  ],
+  "rule": "Second-order linear return to rest with damping, kept alive by outside pushes.",
+  "known_result": "Random hits keep a damped swing going with irregular length and height: cycles need no own engine.",
+  "stated_by": "Frisch (1933, rocking horse); Yule (1927); Slutsky",
+  "sure": 0.9
+ },
+ {
+  "n": 48,
+  "side_a": "Mass on a spring with friction",
+  "field_a": "physics",
+  "side_b": "Electric circuit of coil, capacitor and resistor",
+  "field_b": "engineering",
+  "pairs": [
+   "mass = inductance",
+   "spring softness = capacitance",
+   "friction = resistance",
+   "displacement = charge",
+   "force = voltage"
+  ],
+  "rule": "Second-order linear return to rest with damping, kept alive by outside pushes.",
+  "known_result": "Resonance width equals damping over inertia: circuit theory tells how to damp vibration in machines.",
+  "stated_by": "Maxwell, Kelvin; textbook electromechanical analogy",
+  "sure": 0.99
+ },
+ {
+  "n": 49,
+  "side_a": "Savings account with constant withdrawals",
+  "field_a": "economics and finance",
+  "side_b": "Freely growing population with constant harvest",
+  "field_b": "ecology",
+  "pairs": [
+   "balance = population",
+   "interest rate = growth rate",
+   "yearly withdrawal = yearly catch",
+   "perpetual income = largest sustainable catch"
+  ],
+  "rule": "Growth proportional to the stock minus a constant take.",
+  "known_result": "Take above rate times stock empties the account in a computable finite time, as for the population.",
+  "stated_by": "Colin Clark (bioeconomics) treats stocks as capital; link recalled, author not sure",
+  "sure": 0.92
+ },
+ {
+  "n": 50,
+  "side_a": "Output of a team where any mistake spoils the product (O-ring, Kremer)",
+  "field_a": "economics and finance",
+  "side_b": "Overall yield of a many-step synthesis",
+  "field_b": "chemistry",
+  "pairs": [
+   "worker quality = yield of a step",
+   "number of tasks = number of steps",
+   "value of finished product = overall yield",
+   "long production chain = linear synthesis"
+  ],
+  "rule": "Final result is the product of the success fractions of all steps.",
+  "known_result": "Improvement of one step raises result proportionally to all others: long chains demand near-perfect steps.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 51,
+  "side_a": "Snapshot of the unemployed shows long spells",
+  "field_a": "economics and finance",
+  "side_b": "Screening finds slowly growing tumours",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "spell of unemployment = symptom-free phase of a tumour",
+   "survey day = screening day",
+   "long-spell surplus = slow-tumour surplus",
+   "true mean spell = true mean phase"
+  ],
+  "rule": "Drawing in proportion to size raises the mean by variance over mean.",
+  "known_result": "Correction for length bias: screened patients seem to live longer even if treatment does nothing.",
+  "stated_by": "Salant (1977); Zelen and Feinleib (1969); link recalled, author not sure",
+  "sure": 0.94
+ },
+ {
+  "n": 52,
+  "side_a": "Your friends have more friends than you (Feld)",
+  "field_a": "social science",
+  "side_b": "Weight average exceeds number average of polymer mass",
+  "field_b": "chemistry",
+  "pairs": [
+   "person = chain",
+   "number of friends = chain mass",
+   "mean over friends = weight average",
+   "mean over persons = number average"
+  ],
+  "rule": "Drawing in proportion to size raises the mean by variance over mean.",
+  "known_result": "Ratio of the two averages (dispersity) is always at least one and measures spread.",
+  "stated_by": "no statement of this link recalled; each side standard (Feld 1991)",
+  "sure": 0.94
+ },
+ {
+  "n": 53,
+  "side_a": "Jobseeker with a reservation wage",
+  "field_a": "economics and finance",
+  "side_b": "Female choosing among males met one after another",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "wage offer = male quality",
+   "search cost = cost of another visit",
+   "reservation wage = acceptance threshold",
+   "accepted job = chosen mate"
+  ],
+  "rule": "Accept first offer above the level where expected gain of another look equals its cost.",
+  "known_result": "Higher search cost lowers the threshold; more varied offers raise it: predicts choosiness.",
+  "stated_by": "Leslie Real (1990) took it from economic search theory",
+  "sure": 0.95
+ },
+ {
+  "n": 54,
+  "side_a": "Insurance premium from own and collective experience (credibility)",
+  "field_a": "economics and finance",
+  "side_b": "Breeding value of a bull judged by its daughters",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "claims record of a client = daughters' milk",
+   "number of years = number of daughters",
+   "collective premium = herd average",
+   "credibility factor = reliability weight"
+  ],
+  "rule": "Own deviation counts by true share of variance; the rest falls back to group mean.",
+  "known_result": "Weight n/(n+k), k being noise over true variance, answers how many daughters are enough.",
+  "stated_by": "G. K. Robinson (1991) lists both under best linear unbiased prediction",
+  "sure": 0.96
+ },
+ {
+  "n": 55,
+  "side_a": "Response to selective breeding (breeder's equation)",
+  "field_a": "biology and medicine",
+  "side_b": "True score behind a test result (reliability)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "heritability = test reliability",
+   "selected parents' surplus = observed surplus",
+   "offspring surplus = expected surplus on retest",
+   "environment effects = measuring error"
+  ],
+  "rule": "Own deviation counts by true share of variance; the rest falls back to group mean.",
+  "known_result": "Expected true surplus is reliability times observed surplus: gives regression of top scorers on retest.",
+  "stated_by": "Kelley (1920s) and Lush separately; formal likeness known, link recalled, author not sure",
+  "sure": 0.9
+ },
+ {
+  "n": 56,
+  "side_a": "Stocking perishable goods for unknown demand (newsvendor)",
+  "field_a": "economics and finance",
+  "side_b": "Treating a patient whose diagnosis is uncertain",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "stocking one more unit = treating",
+   "chance the unit sells = chance of disease",
+   "loss on an unsold unit = harm of needless treatment",
+   "profit on a sold unit = benefit of treatment"
+  ],
+  "rule": "Act when probability exceeds needless-action cost over the sum of both error costs.",
+  "known_result": "Critical ratio gives the probability of disease above which treating without further tests is right.",
+  "stated_by": "no statement of this link recalled; each side standard (Pauker and Kassirer (1975) for treatment)",
+  "sure": 0.9
+ },
+ {
+  "n": 57,
+  "side_a": "Protecting an orchard against forecast frost (cost-loss model)",
+  "field_a": "earth and climate",
+  "side_b": "Bodily alarm such as fever, vomiting or flight (smoke-detector principle)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "cost of protection = cost of alarm",
+   "frost loss = harm if threat is real",
+   "forecast probability = strength of the cue",
+   "needless protection = false alarm"
+  ],
+  "rule": "Act when probability exceeds needless-action cost over the sum of both error costs.",
+  "known_result": "Cheap protection and large loss make many false alarms optimal: explains seemingly excessive defences.",
+  "stated_by": "no statement of this link recalled; each side standard (Murphy (weather); Nesse (2005))",
+  "sure": 0.9
+ },
+ {
+  "n": 58,
+  "side_a": "Prices moving until many goods' demand meets supply",
+  "field_a": "economics and finance",
+  "side_b": "Senders sharing links of the internet (congestion control)",
+  "field_b": "computing",
+  "pairs": [
+   "good = link",
+   "price = congestion signal",
+   "buyer = data flow",
+   "supply = link capacity",
+   "total benefit = summed utility of flows"
+  ],
+  "rule": "Users react to summed signals; each signal rises while use exceeds its limit.",
+  "known_result": "Competitive equilibrium maximises total benefit: simple local rate rules share the network optimally.",
+  "stated_by": "Frank Kelly and others (1998); Low and Lapsley (1999)",
+  "sure": 0.93
+ },
+ {
+  "n": 59,
+  "side_a": "Tax burden shared by buyers and sellers",
+  "field_a": "economics and finance",
+  "side_b": "Voltage divided between two resistors in series",
+  "field_b": "physics",
+  "pairs": [
+   "tax per unit = total voltage",
+   "slopes of demand and supply = resistances",
+   "drop in quantity traded = current",
+   "buyers' share of tax = voltage on one resistor"
+  ],
+  "rule": "Same flow passes both parts; total drop divides in proportion to drop per unit flow.",
+  "known_result": "Divider formula: steeper (less elastic) side bears more tax, whoever formally pays.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 60,
+  "side_a": "Seller choosing output on a straight demand line",
+  "field_a": "economics and finance",
+  "side_b": "Battery giving greatest power to a load",
+  "field_b": "engineering",
+  "pairs": [
+   "price = load voltage",
+   "quantity = current",
+   "highest price anyone pays = open-circuit voltage",
+   "slope of demand = inner resistance",
+   "revenue = power"
+  ],
+  "rule": "Yield is amount times a level that falls linearly with amount; peak halfway.",
+  "known_result": "Matched load: best price is half the top price when unit cost is zero.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 61,
+  "side_a": "Traffic flow against density of cars (Greenshields)",
+  "field_a": "engineering",
+  "side_b": "Yearly fish yield against stock (Schaefer)",
+  "field_b": "ecology",
+  "pairs": [
+   "cars per kilometre = fish stock",
+   "jam density = carrying capacity",
+   "flow = sustainable yield",
+   "free speed = growth rate"
+  ],
+  "rule": "Yield is amount times a level that falls linearly with amount; peak halfway.",
+  "known_result": "Greatest flow at half jam density, as greatest lasting catch at half carrying capacity.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 62,
+  "side_a": "Output shared among inputs paid their marginal products",
+  "field_a": "economics and finance",
+  "side_b": "Internal energy of a homogeneous body",
+  "field_b": "physics",
+  "pairs": [
+   "inputs = entropy, volume, particle numbers",
+   "input prices = temperature, minus pressure, chemical potential",
+   "output = energy",
+   "factor price frontier = Gibbs-Duhem relation"
+  ],
+  "rule": "Doubling all amounts doubles the total, so amounts times marginal values exhaust it.",
+  "known_result": "Gibbs-Duhem relation: input prices cannot all move freely; gives the wage-interest trade-off.",
+  "stated_by": "Wicksteed and Flux (1894); Samuelson stressed Gibbs; link recalled, author not sure",
+  "sure": 0.93
+ },
+ {
+  "n": 63,
+  "side_a": "Output elasticities under constant returns",
+  "field_a": "economics and finance",
+  "side_b": "Control of a metabolic flux shared among enzymes (Kacser-Burns)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "inputs = enzyme amounts",
+   "output = flux",
+   "output elasticity = control coefficient",
+   "constant returns = flux doubling with all enzymes"
+  ],
+  "rule": "Doubling all amounts doubles the total, so amounts times marginal values exhaust it.",
+  "known_result": "Shares add to one: control is spread, so usually no single enzyme is the bottleneck.",
+  "stated_by": "no statement of this link recalled; each side standard (Euler theorem noted in metabolic control analysis)",
+  "sure": 0.94
+ },
+ {
+  "n": 64,
+  "side_a": "Demand of a firm for two inputs (Hotelling conditions)",
+  "field_a": "economics and finance",
+  "side_b": "Bending of a loaded beam (Maxwell-Betti)",
+  "field_b": "engineering",
+  "pairs": [
+   "price of input j = load at point j",
+   "use of input i = sag at point i",
+   "profit = elastic energy",
+   "cross-price effect = cross-influence"
+  ],
+  "rule": "Responses derive from one energy-like total, so cross-effects are equal both ways.",
+  "known_result": "Measuring one cross-effect gives the other: price of labour on fuel use equals the reverse.",
+  "stated_by": "Hotelling (1932), Samuelson (1947) for economics; Maxwell and Betti for beams",
+  "sure": 0.92
+ },
+ {
+  "n": 65,
+  "side_a": "Demand in the short and long run",
+  "field_a": "economics and finance",
+  "side_b": "Compressing a gas quickly or slowly",
+  "field_b": "physics",
+  "pairs": [
+   "capital held fixed = no heat exchange",
+   "long-run adjustment = constant temperature",
+   "price change = pressure change",
+   "elasticity of demand = compressibility"
+  ],
+  "rule": "Response at an optimum is at least as large when fewer other things are fixed.",
+  "known_result": "Isothermal compressibility is never below adiabatic: long-run demand reacts at least as strongly as short-run.",
+  "stated_by": "Paul Samuelson (1947), Le Chatelier principle",
+  "sure": 0.95
+ },
+ {
+  "n": 66,
+  "side_a": "Factory choosing activities under limited resources",
+  "field_a": "economics and finance",
+  "side_b": "Cell choosing metabolic fluxes for fastest growth (flux balance)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "activity level = reaction flux",
+   "resource limits = uptake limits",
+   "profit = growth",
+   "shadow price of a resource = growth value of a metabolite"
+  ],
+  "rule": "Greatest linear gain under linear balances and limits; each limit has a hidden value.",
+  "known_result": "Shadow prices tell which nutrient limits growth; number of active routes never exceeds number of binding limits.",
+  "stated_by": "Varma and Palsson (1994), Edwards and Palsson",
+  "sure": 0.9
+ },
+ {
+  "n": 67,
+  "side_a": "Shipping goods from mines to users at least cost (Monge-Kantorovich)",
+  "field_a": "economics and finance",
+  "side_b": "Tracing galaxies back to an even early universe",
+  "field_b": "physics",
+  "pairs": [
+   "mines = early positions",
+   "users = present galaxies",
+   "shipping cost = squared distance moved",
+   "shipping plan = history of motion"
+  ],
+  "rule": "Pair sources with targets so that the summed moving cost is least.",
+  "known_result": "Assignment algorithms from economics reconstruct unique past positions from today's map of galaxies.",
+  "stated_by": "Frisch, Matarrese, Mohayaee and Sobolevski (2002)",
+  "sure": 0.88
+ },
+ {
+  "n": 68,
+  "side_a": "Buy and sell orders meeting in an order book",
+  "field_a": "economics and finance",
+  "side_b": "Two diffusing chemicals reacting where they meet",
+  "field_b": "chemistry",
+  "pairs": [
+   "buy orders = substance A",
+   "sell orders = substance B",
+   "trade = reaction",
+   "price = place of the reaction front"
+  ],
+  "rule": "Two wandering kinds enter from opposite sides and vanish in pairs on meeting.",
+  "known_result": "Linear thinning near the front explains thin liquidity near the price and price impact growing slower than volume.",
+  "stated_by": "Bak, Paczuski and Shubik (1997); Donier and Bouchaud and others (2015)",
+  "sure": 0.85
+ },
+ {
+  "n": 69,
+  "side_a": "Loans ended by default or by early repayment",
+  "field_a": "economics and finance",
+  "side_b": "Radioactive nucleus with two ways to decay",
+  "field_b": "physics",
+  "pairs": [
+   "loan = nucleus",
+   "default rate and repayment rate = partial decay rates",
+   "share ending in default = branching ratio",
+   "half-life of a pool = half-life"
+  ],
+  "rule": "Independent exits: rates add, and each takes a share equal to its rate fraction.",
+  "known_result": "Both exits show the same total half-life: default share, not timing, reveals the default rate.",
+  "stated_by": "no statement of this link recalled; each side standard (competing risks since Daniel Bernoulli)",
+  "sure": 0.94
+ },
+ {
+  "n": 70,
+  "side_a": "Exporters that enter and leave a market at different exchange rates",
+  "field_a": "economics and finance",
+  "side_b": "Magnetic material made of switching domains (Preisach)",
+  "field_b": "physics",
+  "pairs": [
+   "firm = domain",
+   "entry and exit rates = up and down switching fields",
+   "exchange rate = outer field",
+   "export volume = magnetisation"
+  ],
+  "rule": "Many switches with separate on and off limits follow one common input.",
+  "known_result": "Memory keeps only unerased extremes of input: exports depend on past peaks, not on the average rate.",
+  "stated_by": "Amable, Cross and others in the 1990s; Mayergoyz for the mathematics",
+  "sure": 0.93
+ },
+ {
+  "n": 71,
+  "side_a": "Water content of soil on wetting and drying",
+  "field_a": "earth and climate",
+  "side_b": "Magnetic material made of switching domains (Preisach)",
+  "field_b": "physics",
+  "pairs": [
+   "pore = domain",
+   "filling and emptying suction = up and down switching fields",
+   "suction = outer field",
+   "water content = magnetisation"
+  ],
+  "rule": "Many switches with separate on and off limits follow one common input.",
+  "known_result": "From two main curves all inner loops follow: predicts water content after any wet-dry history.",
+  "stated_by": "Everett (1950s) independent domains; Poulovassilis (1962); Mualem (1974)",
+  "sure": 0.94
+ },
+ {
+  "n": 72,
+  "side_a": "Opinions or habits under social pressure (Brock-Durlauf)",
+  "field_a": "social science",
+  "side_b": "Magnet in which every atom feels the average (Curie-Weiss)",
+  "field_b": "physics",
+  "pairs": [
+   "person's yes or no = spin up or down",
+   "wish to conform = coupling",
+   "private advantage = outer field",
+   "spread of private tastes = temperature"
+  ],
+  "rule": "Average of two-valued units equals S-shaped function of outside push plus multiple of average.",
+  "known_result": "Critical coupling: above it two self-sustaining majorities exist and small pushes can flip society.",
+  "stated_by": "Brock and Durlauf (2001); earlier Weidlich, Galam",
+  "sure": 0.97
+ },
+ {
+  "n": 73,
+  "side_a": "Joining a riot once enough others have joined (Granovetter)",
+  "field_a": "social science",
+  "side_b": "Disordered magnet flipping in avalanches (zero-temperature random field)",
+  "field_b": "physics",
+  "pairs": [
+   "person = domain",
+   "personal threshold = local field",
+   "number of rioters = magnetisation",
+   "sudden riot = avalanche"
+  ],
+  "rule": "Share active equals share of units whose own limit lies below the share active.",
+  "known_result": "Narrow spread of thresholds gives jumps and hysteresis, wide spread smooth change.",
+  "stated_by": "Granovetter (1978); Sethna and others (1993); Michard and Bouchaud (2005)",
+  "sure": 0.94
+ },
+ {
+  "n": 74,
+  "side_a": "Investors or voters copying each other, with rare own changes (Kirman)",
+  "field_a": "social science",
+  "side_b": "Two gene variants under drift and mutation (Moran, Wright)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "person = gene copy",
+   "copying = replacement by offspring",
+   "own change of mind = mutation",
+   "share of an opinion = allele frequency"
+  ],
+  "rule": "Units copy random others and seldom switch by themselves.",
+  "known_result": "Stationary beta law: if own changes are rarer than a limit, one opinion dominates most of the time.",
+  "stated_by": "Alan Kirman (1993), same process as in population genetics",
+  "sure": 0.95
+ },
+ {
+  "n": 75,
+  "side_a": "Fashions of first names or pottery patterns copied at random",
+  "field_a": "social science",
+  "side_b": "Neutral gene variants in a population (Ewens, Kimura)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "name = allele",
+   "new parents = new generation",
+   "invented name = mutation",
+   "popularity ranking = allele frequency spectrum"
+  ],
+  "rule": "Units copy random others and seldom switch by themselves.",
+  "known_result": "Number and frequencies of variants follow from population size times innovation rate: test for real preference.",
+  "stated_by": "Neiman (1995); Bentley, Hahn and Shennan (2004)",
+  "sure": 0.96
+ },
+ {
+  "n": 76,
+  "side_a": "Tree species in a rainforest (Hubbell neutral theory)",
+  "field_a": "ecology",
+  "side_b": "Opinion spreading by imitation until all agree (voter model)",
+  "field_b": "social science",
+  "pairs": [
+   "tree = person",
+   "species = opinion",
+   "seedling filling a gap = adopting another's opinion",
+   "extinction of all but one = consensus"
+  ],
+  "rule": "Units copy random others and seldom switch by themselves.",
+  "known_result": "Chance that an opinion finally wins equals its starting share.",
+  "stated_by": "voter model literature; Hubbell (2001); pairing commonly noted",
+  "sure": 0.92
+ },
+ {
+  "n": 77,
+  "side_a": "Majority vote of a jury (Condorcet)",
+  "field_a": "social science",
+  "side_b": "Majority vote of redundant circuits (triple modular redundancy)",
+  "field_b": "engineering",
+  "pairs": [
+   "juror = circuit copy",
+   "chance a juror is right = reliability of a copy",
+   "verdict = output of the voter",
+   "independent judgement = independent failure"
+  ],
+  "rule": "Majority of independent units, each right with the same probability.",
+  "known_result": "Above one half more voters help, below one half they harm: worn-out copies make redundancy harmful.",
+  "stated_by": "Condorcet; von Neumann (1956); link recalled, author not sure",
+  "sure": 0.95
+ },
+ {
+  "n": 78,
+  "side_a": "Extinction of family names (Galton-Watson)",
+  "field_a": "social science",
+  "side_b": "Neutron chain reaction dying out or running away",
+  "field_b": "physics",
+  "pairs": [
+   "man bearing the name = neutron",
+   "sons = released neutrons",
+   "generation = neutron generation",
+   "surviving name = chain reaction"
+  ],
+  "rule": "Each unit independently leaves a random number of like units.",
+  "known_result": "Extinction chance is the smallest fixed point of the offspring function; certain if mean is at most one.",
+  "stated_by": "Hawkins and Ulam (1944); T. E. Harris (1963)",
+  "sure": 0.97
+ },
+ {
+  "n": 79,
+  "side_a": "Customers served in one unbroken busy spell of a server",
+  "field_a": "computing",
+  "side_b": "People infected in an outbreak that dies out",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "customer = case",
+   "arrivals during one service = persons infected by one case",
+   "load of the server = reproduction number",
+   "busy spell = outbreak"
+  ],
+  "rule": "Each unit independently leaves a random number of like units.",
+  "known_result": "Total size of the family (Borel law): mean outbreak is 1/(1-R), with heavy spread near one.",
+  "stated_by": "D. G. Kendall (1951); Borel, Tanner",
+  "sure": 0.94
+ },
+ {
+  "n": 80,
+  "side_a": "Citations of papers, where cited papers get cited more (Price, Simon)",
+  "field_a": "social science",
+  "side_b": "Number of species per genus (Yule)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "paper = genus",
+   "citation = species",
+   "new paper = new genus",
+   "being cited again = splitting of a species"
+  ],
+  "rule": "New items join groups in proportion to group size; new groups start at steady rate.",
+  "known_result": "Yule law: tail exponent follows from the share of new groups alone.",
+  "stated_by": "Herbert Simon (1955); Derek Price (1976)",
+  "sure": 0.96
+ },
+ {
+  "n": 81,
+  "side_a": "Burglaries that trigger further burglaries nearby",
+  "field_a": "social science",
+  "side_b": "Earthquakes and their aftershocks (Omori, ETAS)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "burglary = earthquake",
+   "repeat burglary = aftershock",
+   "standing risk of an area = background seismicity",
+   "triggered share = branching ratio"
+  ],
+  "rule": "Events come at base rate plus decaying contributions of every earlier event.",
+  "known_result": "Aftershock declustering tells which crimes were triggered and where the next are likely.",
+  "stated_by": "Mohler, Short, Brantingham and others (2011)",
+  "sure": 0.95
+ },
+ {
+  "n": 82,
+  "side_a": "Views of an internet video after a peak",
+  "field_a": "computing",
+  "side_b": "Earthquakes and their aftershocks (Omori, ETAS)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "view = earthquake",
+   "recommended view = aftershock",
+   "outside attention = background or main shock",
+   "virality = branching ratio"
+  ],
+  "rule": "Events come at base rate plus decaying contributions of every earlier event.",
+  "known_result": "Relaxation exponents differ for outside shocks and near-critical growth: decline shows how a video became popular.",
+  "stated_by": "Crane and Sornette (2008)",
+  "sure": 0.92
+ },
+ {
+  "n": 83,
+  "side_a": "Spread of early farming across Europe",
+  "field_a": "social science",
+  "side_b": "Advance of a favourable gene (Fisher)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "farmers = gene carriers",
+   "population growth = selective advantage",
+   "moving of young families = dispersal",
+   "limit of land = gene fixation"
+  ],
+  "rule": "Local limited growth plus random spreading gives a front of constant speed.",
+  "known_result": "Speed is twice the root of growth times spread: about one kilometre a year from village data.",
+  "stated_by": "Ammerman and Cavalli-Sforza (1971, 1973)",
+  "sure": 0.96
+ },
+ {
+  "n": 84,
+  "side_a": "Reaction front of an autocatalytic chemical",
+  "field_a": "chemistry",
+  "side_b": "Range expansion of muskrats after release (Skellam)",
+  "field_b": "ecology",
+  "pairs": [
+   "catalysing product = animals",
+   "reaction rate = birth surplus",
+   "diffusion = wandering",
+   "unused reactant = empty habitat"
+  ],
+  "rule": "Local limited growth plus random spreading gives a front of constant speed.",
+  "known_result": "Front speed is twice the root of growth times spread: root of occupied area grows linearly.",
+  "stated_by": "Luther (1906); Skellam (1951); pairing commonly in textbooks (Murray)",
+  "sure": 0.95
+ },
+ {
+  "n": 85,
+  "side_a": "Persons moving between work and unemployment",
+  "field_a": "social science",
+  "side_b": "Ion channel opening and closing",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "unemployed = open",
+   "loss of job = opening",
+   "finding a job = closing",
+   "unemployment rate = open probability"
+  ],
+  "rule": "Occupied share is x over one plus x, x being offers times holding time.",
+  "known_result": "Share is in-rate over summed rates, and the sum sets recovery speed: high turnover means fast recovery.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 86,
+  "side_a": "Two armies firing blindly into areas (Lanchester linear law)",
+  "field_a": "social science",
+  "side_b": "Two substances consuming each other in solution",
+  "field_b": "chemistry",
+  "pairs": [
+   "soldiers = molecules",
+   "losses = consumed molecules",
+   "effectiveness = rate constant times stoichiometry",
+   "survivors = excess reagent"
+  ],
+  "rule": "Both amounts fall at rates proportional to their product.",
+  "known_result": "Weighted difference stays constant; integrated second-order rate law gives the whole course of losses.",
+  "stated_by": "link recalled, author not sure",
+  "sure": 0.92
+ },
+ {
+  "n": 87,
+  "side_a": "Travellers stopping at intervening opportunities (Schneider)",
+  "field_a": "social science",
+  "side_b": "Photons absorbed on the way through matter (Beer-Lambert)",
+  "field_b": "physics",
+  "pairs": [
+   "traveller = photon",
+   "opportunities passed = atoms passed",
+   "chance to accept one = absorption cross-section",
+   "share going farther = transmitted light"
+  ],
+  "rule": "Every equal step changes the amount by the same fraction.",
+  "known_result": "Exponential law in opportunities passed, not in distance: predicts how many trips reach beyond a city.",
+  "stated_by": "Stouffer (1940), Schneider (1959); likeness to absorption mentioned, link recalled, author not sure",
+  "sure": 0.92
+ },
+ {
+  "n": 88,
+  "side_a": "Compound interest",
+  "field_a": "economics and finance",
+  "side_b": "Copying of DNA in the polymerase chain reaction",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "capital = copies",
+   "interest rate = copying efficiency",
+   "year = cycle",
+   "time to reach a sum = threshold cycle"
+  ],
+  "rule": "Every equal step changes the amount by the same fraction.",
+  "known_result": "Rounds needed are linear in log of starting amount: starting copies are read from the threshold cycle.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 89,
+  "side_a": "Combining voters' rankings into one public ranking",
+  "field_a": "social science",
+  "side_b": "Choosing a design by several quality criteria that only rank",
+  "field_b": "engineering",
+  "pairs": [
+   "voter = criterion",
+   "candidate = design",
+   "election rule = evaluation method",
+   "dictator = single decisive criterion"
+  ],
+  "rule": "Many orderings are combined into one, using only pairwise order and unanimity.",
+  "known_result": "Arrow's theorem: no such method for three or more options avoids one criterion deciding alone.",
+  "stated_by": "Arrow and Raynaud (1986)",
+  "sure": 0.92
+ },
+ {
+  "n": 90,
+  "side_a": "People missed by a census (dual-system estimate)",
+  "field_a": "social science",
+  "side_b": "Number of fish in a lake (Lincoln-Petersen)",
+  "field_b": "ecology",
+  "pairs": [
+   "census list = first catch",
+   "second survey = second catch",
+   "person on both lists = marked fish",
+   "missed persons = uncaught fish"
+  ],
+  "rule": "Total equals product of two independent samples divided by their overlap.",
+  "known_result": "Formula and its errors: people avoiding both counts bias the total downward, as trap-shy animals do.",
+  "stated_by": "Sekar and Deming (1949); Petersen, Lincoln",
+  "sure": 0.98
+ },
+ {
+  "n": 91,
+  "side_a": "Faults left in a program after two independent testers",
+  "field_a": "computing",
+  "side_b": "Number of fish in a lake (Lincoln-Petersen)",
+  "field_b": "ecology",
+  "pairs": [
+   "faults of tester one = first catch",
+   "faults of tester two = second catch",
+   "faults found by both = marked fish",
+   "unknown faults = uncaught fish"
+  ],
+  "rule": "Total equals product of two independent samples divided by their overlap.",
+  "known_result": "Estimate of all faults, thus of those still hidden, from the overlap of two reports.",
+  "stated_by": "Harlan Mills (seeding, about 1972); capture-recapture in software inspection",
+  "sure": 0.97
+ },
+ {
+  "n": 92,
+  "side_a": "Ordering graves by the types of goods in them (Petrie)",
+  "field_a": "social science",
+  "side_b": "Ordering DNA fragments by the markers they carry",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "grave = fragment",
+   "type of vessel = marker",
+   "fashion period = stretch of chromosome",
+   "order in time = order along the chromosome"
+  ],
+  "rule": "Each feature occupies one unbroken run in the true order.",
+  "known_result": "Consecutive-ones algorithm orders all items in linear time or shows that no order fits.",
+  "stated_by": "D. G. Kendall (1969); Benzer; Booth and Lueker (1976); Atkins, Boman and Hendrickson (1998)",
+  "sure": 0.95
+ },
+ {
+  "n": 93,
+  "side_a": "Age structure of a steady human population",
+  "field_a": "social science",
+  "side_b": "Size distribution of crystals in a stirred crystalliser",
+  "field_b": "engineering",
+  "pairs": [
+   "age = crystal size",
+   "births = new nuclei",
+   "ageing = growth at constant speed",
+   "death rate = washout rate"
+  ],
+  "rule": "Entry at the bottom, uniform advance along a scale, constant loss on the way.",
+  "known_result": "Log-linear slope gives loss over advance speed: growth rate and nucleation follow from one sieve analysis.",
+  "stated_by": "Randolph and Larson (population balance); McKendrick, von Foerster",
+  "sure": 0.95
+ },
+ {
+  "n": 94,
+  "side_a": "Productivity growth of an industry with growing and shrinking firms",
+  "field_a": "economics and finance",
+  "side_b": "Change of a mean trait under selection (Price)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "firm = parent",
+   "market share = share of offspring",
+   "productivity = trait value",
+   "improvement inside firms = transmission change"
+  ],
+  "rule": "Change of mean equals covariance of value with relative increase plus mean inner change.",
+  "known_result": "Covariance term measures how much progress is mere reallocation to better units.",
+  "stated_by": "Metcalfe; Andersen (2004); decompositions of productivity in economics",
+  "sure": 0.95
+ },
+ {
+  "n": 95,
+  "side_a": "Shared radio channel without coordination (slotted ALOHA)",
+  "field_a": "computing",
+  "side_b": "Radiation counter whose dead time restarts (paralysable)",
+  "field_b": "physics",
+  "pairs": [
+   "packets offered per slot = arrivals per dead time",
+   "successful packets = counted events",
+   "collision = lost count",
+   "slot = dead time"
+  ],
+  "rule": "Success equals attempts times exponential of minus attempts.",
+  "known_result": "Greatest output one over e at one attempt per interval; beyond it more input gives less.",
+  "stated_by": "no statement of this link recalled; each side standard (Abramson (1970) for ALOHA)",
+  "sure": 0.97
+ },
+ {
+  "n": 96,
+  "side_a": "Shared radio channel without coordination (slotted ALOHA)",
+  "field_a": "computing",
+  "side_b": "Young fish surviving from many spawners (Ricker)",
+  "field_b": "ecology",
+  "pairs": [
+   "attempted packets = spawners",
+   "successful packets = recruits",
+   "collisions = losses caused by crowding",
+   "best load = best spawning stock"
+  ],
+  "rule": "Success equals attempts times exponential of minus attempts.",
+  "known_result": "Overload lowers output: the same steep falling branch causes instability of the backlog and of stocks.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 97,
+  "side_a": "Number of unjoined pieces in random DNA sequencing (Lander-Waterman)",
+  "field_a": "biology and medicine",
+  "side_b": "Radiation counter whose dead time restarts (paralysable)",
+  "field_b": "physics",
+  "pairs": [
+   "read = arriving particle",
+   "read length = dead time",
+   "group of overlapping reads = one count",
+   "coverage = arrivals per dead time"
+  ],
+  "rule": "Success equals attempts times exponential of minus attempts.",
+  "known_result": "Number of islands peaks at coverage one: more reads first add gaps, later close them.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 98,
+  "side_a": "Requests inside a computer system (Little)",
+  "field_a": "computing",
+  "side_b": "Water vapour in the air and its residence time",
+  "field_b": "earth and climate",
+  "pairs": [
+   "requests in system = water in the air",
+   "request rate = rainfall",
+   "response time = residence time",
+   "steady load = steady climate"
+  ],
+  "rule": "Stock equals throughput times mean time spent inside.",
+  "known_result": "Any two give the third: water in air over rainfall gives about nine days of stay.",
+  "stated_by": "link recalled, author not sure; residence time is standard in hydrology",
+  "sure": 0.97
+ },
+ {
+  "n": 99,
+  "side_a": "Money stock and yearly spending (velocity of money)",
+  "field_a": "economics and finance",
+  "side_b": "Blood in an organ, flow and transit time (central volume principle)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "money stock = blood volume",
+   "spending per year = blood flow",
+   "mean holding time = mean transit time",
+   "velocity = turnover of blood"
+  ],
+  "rule": "Stock equals throughput times mean time spent inside.",
+  "known_result": "Volume over flow gives mean transit time: money stock over spending gives mean holding time.",
+  "stated_by": "no statement of this link recalled; each side standard (Stewart (1890s), Meier and Zierler (1954) for blood)",
+  "sure": 0.92
+ },
+ {
+  "n": 100,
+  "side_a": "Calls in progress on a large telephone system",
+  "field_a": "computing",
+  "side_b": "Copies of a messenger RNA in a cell",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "call = RNA molecule",
+   "start of a call = transcription",
+   "length of a call = lifetime",
+   "calls in progress = copy number"
+  ],
+  "rule": "Random independent arrivals, each staying an independent random time.",
+  "known_result": "Number is Poisson whatever the lifetime distribution: extra variance proves bursts in transcription.",
+  "stated_by": "queueing view of gene expression (e.g. Elgart, Jia, Kulkarni 2010)",
+  "sure": 0.95
+ },
+ {
+  "n": 101,
+  "side_a": "Learning algorithm that reweights experts by success (multiplicative weights)",
+  "field_a": "computing",
+  "side_b": "Gene variants under selection without mating",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "expert = genotype",
+   "weight = frequency",
+   "payoff factor = fitness",
+   "normalising = constant population size"
+  ],
+  "rule": "Shares are multiplied by their success factors and rescaled to one.",
+  "known_result": "Regret bound: average fitness over time nearly reaches that of the best variant, with cost log number.",
+  "stated_by": "Chastain, Livnat, Papadimitriou and Vazirani (2014)",
+  "sure": 0.92
+ },
+ {
+  "n": 102,
+  "side_a": "Wealth shares of investors with fixed rules",
+  "field_a": "economics and finance",
+  "side_b": "Gene variants under selection without mating",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "investor = genotype",
+   "wealth share = frequency",
+   "return = fitness",
+   "market as a whole = population"
+  ],
+  "rule": "Shares are multiplied by their success factors and rescaled to one.",
+  "known_result": "Highest mean log factor takes over: rules with greatest growth, not greatest comfort, own the market.",
+  "stated_by": "Blume and Easley (1992)",
+  "sure": 0.93
+ },
+ {
+  "n": 103,
+  "side_a": "Jams moving through road traffic",
+  "field_a": "engineering",
+  "side_b": "Flood wave in a long river",
+  "field_b": "earth and climate",
+  "pairs": [
+   "cars per kilometre = water level",
+   "traffic flow = discharge",
+   "flow-density curve = rating curve",
+   "tail of a jam = steep flood front"
+  ],
+  "rule": "Conserved amount whose flow depends only on local density.",
+  "known_result": "Waves run at slope of flow against density: jams move backward although all cars go forward.",
+  "stated_by": "Lighthill and Whitham (1955); Richards (1956)",
+  "sure": 0.99
+ },
+ {
+  "n": 104,
+  "side_a": "Thickness waves running down a glacier (Nye)",
+  "field_a": "earth and climate",
+  "side_b": "Settling of a dense slurry (Kynch)",
+  "field_b": "engineering",
+  "pairs": [
+   "ice thickness = particle concentration",
+   "ice flow = settling flux",
+   "surge front = boundary between clear and dense zones",
+   "snowfall change = feed change"
+  ],
+  "rule": "Conserved amount whose flow depends only on local density.",
+  "known_result": "Waves run faster than the material: a glacier tongue answers snowfall long before the ice arrives.",
+  "stated_by": "Nye (1960) after Lighthill and Whitham; Kynch (1952) separately; both in textbooks on kinematic waves",
+  "sure": 0.92
+ },
+ {
+  "n": 105,
+  "side_a": "Ribosomes moving along a messenger RNA",
+  "field_a": "biology and medicine",
+  "side_b": "Cars or packets on a one-lane track without overtaking",
+  "field_b": "engineering",
+  "pairs": [
+   "ribosome = car",
+   "codon = cell of track",
+   "start rate = entry ramp",
+   "slow codon = bottleneck"
+  ],
+  "rule": "Units hop forward one way at random, only into free places.",
+  "known_result": "Phase diagram: entry, exit or inner capacity limits the flow, so faster starting stops helping.",
+  "stated_by": "MacDonald, Gibbs and Pipkin (1968); Schadschneider and others",
+  "sure": 0.88
+ },
+ {
+  "n": 106,
+  "side_a": "Radio stations that keep silent while a neighbour sends (CSMA)",
+  "field_a": "computing",
+  "side_b": "Gas adsorbed on a surface where neighbouring sites exclude each other",
+  "field_b": "chemistry",
+  "pairs": [
+   "sending station = adsorbed atom",
+   "interference = overlap",
+   "sending rate = gas pressure",
+   "pattern of senders = arrangement of atoms"
+  ],
+  "rule": "Occupied sites may not be neighbours; arrangement weight is a factor per occupied site.",
+  "known_result": "Above critical pressure atoms freeze into one sublattice: dense networks starve half of their stations.",
+  "stated_by": "Boorstyn, Kershenbaum and others (1987); Kelly (loss networks); Durvy and Thiran",
+  "sure": 0.93
+ },
+ {
+  "n": 107,
+  "side_a": "Speed-up of a program when one part runs faster (Amdahl)",
+  "field_a": "computing",
+  "side_b": "Rise of a metabolic flux when one enzyme is increased",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "share of time in the part = control share of the enzyme",
+   "speed-up of the part = fold increase of enzyme",
+   "total speed-up = fold rise of flux",
+   "serial rest = all other enzymes"
+  ],
+  "rule": "Improving one share of a sum gains at most one over the remaining share.",
+  "known_result": "Limit one over (1-share): overproducing an enzyme with ten percent control gains at most eleven percent.",
+  "stated_by": "Small and Kacser (1993) formula; link recalled, author not sure",
+  "sure": 0.94
+ },
+ {
+  "n": 108,
+  "side_a": "Work done by a computer against number of processors (Gunther)",
+  "field_a": "computing",
+  "side_b": "Enzyme slowed by too much of its substrate (Haldane, Andrews)",
+  "field_b": "chemistry",
+  "pairs": [
+   "processors = substrate concentration",
+   "throughput = reaction rate",
+   "waiting for shared parts = saturation",
+   "keeping copies consistent = second, blocking molecule"
+  ],
+  "rule": "Output is x over a quadratic in x: rises, peaks and falls.",
+  "known_result": "Peak at root of constant over quadratic coefficient: gives the best number of processors from few measurements.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 109,
+  "side_a": "Sending window of an internet connection (rise steadily, halve on loss)",
+  "field_a": "computing",
+  "side_b": "Size of a cell that grows steadily and halves at division",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "window = cell size",
+   "lost packet = division",
+   "loss chance per packet = division rate per size",
+   "mean window = mean cell size"
+  ],
+  "rule": "Steady growth interrupted by halving at a rate proportional to size.",
+  "known_result": "Mean size varies as one over root of the event rate: throughput falls as one over root loss.",
+  "stated_by": "mathematical papers on growth-fragmentation name both; link recalled, author not sure",
+  "sure": 0.75
+ },
+ {
+  "n": 110,
+  "side_a": "Token bucket limiting bursts in a network",
+  "field_a": "computing",
+  "side_b": "Endurance above critical power in athletes",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "tokens in bucket = anaerobic reserve",
+   "token refill rate = critical power",
+   "sending rate = power demanded",
+   "length of burst = time to exhaustion"
+  ],
+  "rule": "Time possible equals a fixed stock divided by use minus steady supply.",
+  "known_result": "Total amount is a straight line in time: slope gives steady supply, intercept the reserve.",
+  "stated_by": "no statement of this link recalled; each side standard (Monod and Scherrer (1965) for critical power)",
+  "sure": 0.9
+ },
+ {
+  "n": 111,
+  "side_a": "Internet falling apart when routers fail at random",
+  "field_a": "computing",
+  "side_b": "Liquid turning into gel when branched molecules join (Flory-Stockmayer)",
+  "field_b": "chemistry",
+  "pairs": [
+   "router = monomer",
+   "working link = formed bond",
+   "number of links = functionality",
+   "connected network = gel"
+  ],
+  "rule": "Randomly present links join units; a spanning cluster appears suddenly at a critical share.",
+  "known_result": "Weight-average functionality sets the gel point: networks with hubs survive nearly any random loss.",
+  "stated_by": "Cohen, Erez, ben-Avraham and Havlin (2000); Flory (1941); pairing in percolation literature",
+  "sure": 0.96
+ },
+ {
+  "n": 112,
+  "side_a": "Habitat patches left connected after random clearing",
+  "field_a": "ecology",
+  "side_b": "Metal grains conducting through an insulating mix",
+  "field_b": "engineering",
+  "pairs": [
+   "habitat cell = metal grain",
+   "cleared share = insulator share",
+   "animals crossing = current",
+   "fragmentation = loss of conduction"
+  ],
+  "rule": "Randomly present links join units; a spanning cluster appears suddenly at a critical share.",
+  "known_result": "Sharp threshold: connectivity collapses at a definite cover, on square grids about 59 percent.",
+  "stated_by": "Gardner, Milne, Turner and O'Neill (1987)",
+  "sure": 0.9
+ },
+ {
+  "n": 113,
+  "side_a": "Memory recalled from a part (Hopfield network)",
+  "field_a": "brain and mind",
+  "side_b": "Magnet with many mixed couplings (spin glass)",
+  "field_b": "physics",
+  "pairs": [
+   "neuron firing or silent = spin up or down",
+   "synapse strength = coupling",
+   "stored memory = energy valley",
+   "recall = relaxation"
+  ],
+  "rule": "Two-valued units settle to lower a sum of pair energies.",
+  "known_result": "Storage limit about 0.14 patterns per neuron, beyond which recall collapses, came from spin-glass theory.",
+  "stated_by": "Hopfield (1982); Amit, Gutfreund and Sompolinsky (1985)",
+  "sure": 0.97
+ },
+ {
+  "n": 114,
+  "side_a": "Dividing a circuit between two chips with fewest wires",
+  "field_a": "computing",
+  "side_b": "Magnet forced to have equal numbers of up and down spins",
+  "field_b": "physics",
+  "pairs": [
+   "component = spin",
+   "chip = spin direction",
+   "wire = coupling",
+   "wires between chips = energy of domain wall"
+  ],
+  "rule": "Two-valued units settle to lower a sum of pair energies.",
+  "known_result": "Ground-state energy of the disordered magnet gives the least number of cut wires for large circuits.",
+  "stated_by": "Kirkpatrick, Gelatt and Vecchi (1983); Fu and Anderson (1986)",
+  "sure": 0.94
+ },
+ {
+  "n": 115,
+  "side_a": "Copper and zinc ordering in brass",
+  "field_a": "chemistry",
+  "side_b": "Magnet (Ising)",
+  "field_b": "physics",
+  "pairs": [
+   "copper or zinc on a site = spin up or down",
+   "preference for unlike neighbours = coupling",
+   "ordering temperature = Curie temperature",
+   "composition = magnetisation"
+  ],
+  "rule": "Two-valued units settle to lower a sum of pair energies.",
+  "known_result": "Critical exponents of the magnet describe how order in the alloy fades near its transition.",
+  "stated_by": "Bragg and Williams (1934); Bethe; Lee and Yang (1952)",
+  "sure": 0.98
+ },
+ {
+  "n": 116,
+  "side_a": "Giving radio channels to stations so that neighbours differ",
+  "field_a": "computing",
+  "side_b": "Antiferromagnet with several spin states (Potts)",
+  "field_b": "physics",
+  "pairs": [
+   "station = atom",
+   "channel = spin state",
+   "interference = energy of equal neighbours",
+   "possible plan = zero-energy state"
+  ],
+  "rule": "Neighbouring units must take different states out of a few.",
+  "known_result": "Cavity method predicts link density at which no conflict-free plan exists and where search gets hard.",
+  "stated_by": "Zdeborova and Krzakala (2007), Mulet and others (2002)",
+  "sure": 0.93
+ },
+ {
+  "n": 117,
+  "side_a": "Greatest flow through a transport or data network",
+  "field_a": "computing",
+  "side_b": "Lowest-energy state of a magnet with random fields",
+  "field_b": "physics",
+  "pairs": [
+   "capacity of a line = coupling or field strength",
+   "cheapest cut = domain wall",
+   "source and sink sides = up and down spins",
+   "greatest flow = least energy"
+  ],
+  "rule": "Cheapest separating cut equals the greatest amount that can be passed.",
+  "known_result": "Max-flow algorithms give exact ground states of large disordered magnets.",
+  "stated_by": "Picard and Ratliff (1975); Ogielski (1986)",
+  "sure": 0.95
+ },
+ {
+  "n": 118,
+  "side_a": "Finding quickest routes in a road or data network (Dijkstra)",
+  "field_a": "computing",
+  "side_b": "First arrival of earthquake waves through uneven rock",
+  "field_b": "earth and climate",
+  "pairs": [
+   "travel cost of a link = slowness times length",
+   "shortest route = seismic ray",
+   "arrival time = distance label",
+   "junction = grid point"
+  ],
+  "rule": "Arrival cost at a point is the least of neighbours' costs plus the step.",
+  "known_result": "Shortest-path algorithm computes all first arrivals at once, also in shadow zones where ray tracing fails.",
+  "stated_by": "Moser (1991)",
+  "sure": 0.95
+ },
+ {
+  "n": 119,
+  "side_a": "Freight route crossing from sea to land",
+  "field_a": "economics and finance",
+  "side_b": "Refraction of light at a surface (Snell, Fermat)",
+  "field_b": "physics",
+  "pairs": [
+   "freight rate = refractive index",
+   "coast = surface",
+   "port = point of crossing",
+   "cheapest route = light ray"
+  ],
+  "rule": "Arrival cost at a point is the least of neighbours' costs plus the step.",
+  "known_result": "Law of refraction gives the port: sines of the angles are inversely proportional to freight rates.",
+  "stated_by": "von Stackelberg (1938), Palander, Loesch",
+  "sure": 0.92
+ },
+ {
+  "n": 120,
+  "side_a": "Aligning two protein or DNA sequences by score",
+  "field_a": "biology and medicine",
+  "side_b": "Elastic line in a disordered material (directed polymer)",
+  "field_b": "physics",
+  "pairs": [
+   "alignment path = shape of the line",
+   "matching letters = favourable sites",
+   "gaps = bends",
+   "best score = minus lowest energy"
+  ],
+  "rule": "Arrival cost at a point is the least of neighbours' costs plus the step.",
+  "known_result": "Transition from logarithmic to linear score growth tells which gap costs detect weak kinship best.",
+  "stated_by": "Hwa and Laessig (1996)",
+  "sure": 0.92
+ },
+ {
+  "n": 121,
+  "side_a": "Training a neural network (backpropagation)",
+  "field_a": "computing",
+  "side_b": "Fitting a weather forecast to past observations (adjoint method)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "layer = time step",
+   "network weights = starting state or parameters",
+   "output error = misfit to observations",
+   "error signal = adjoint variable"
+  ],
+  "rule": "Sensitivity of an end result to all earlier states by one backward pass.",
+  "known_result": "One backward run costs about as much as one forward run, however many unknowns there are.",
+  "stated_by": "commonly stated; Le Dimet and Talagrand (1986) for weather",
+  "sure": 0.97
+ },
+ {
+  "n": 122,
+  "side_a": "Software errors not yet found by random testing",
+  "field_a": "computing",
+  "side_b": "Butterfly species not yet caught",
+  "field_b": "ecology",
+  "pairs": [
+   "test input = caught animal",
+   "program path = species",
+   "paths seen once = species caught once",
+   "testing time = catching effort"
+  ],
+  "rule": "Chance that the next draw is new equals share of kinds seen exactly once.",
+  "known_result": "Good-Turing estimate tells when further testing is no longer worth its cost.",
+  "stated_by": "Marcel Boehme (2018); Good (1953), Fisher (1943)",
+  "sure": 0.96
+ },
+ {
+  "n": 123,
+  "side_a": "False alarm of a Bloom filter",
+  "field_a": "computing",
+  "side_b": "Death of a cell with several targets under radiation (multi-target law)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "probed bit = target",
+   "bits set so far = dose",
+   "all probed bits set = all targets hit",
+   "number of hash functions = number of targets"
+  ],
+  "rule": "All of n places must be hit; each is hit with one minus exponential chance.",
+  "known_result": "Shouldered curve: at small filling the false alarm rate is tiny, growing as a power n.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 124,
+  "side_a": "System with several equal parts working side by side",
+  "field_a": "engineering",
+  "side_b": "Death of a cell with several targets under radiation (multi-target law)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "part = target",
+   "running time = dose",
+   "failure of all parts = death of the cell",
+   "number of spare parts = number of targets"
+  ],
+  "rule": "All of n places must be hit; each is hit with one minus exponential chance.",
+  "known_result": "Late decline has single-part slope: extrapolating it back gives the number of targets.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 125,
+  "side_a": "Secret documents that may flow only to cleared persons (Denning lattice)",
+  "field_a": "computing",
+  "side_b": "Blood that may be given only to matching patients",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "secrecy labels of a document = antigens of donor blood",
+   "labels a person is cleared for = antigens of the patient",
+   "public document = group O negative",
+   "full clearance = group AB positive"
+  ],
+  "rule": "Passing is allowed exactly when the giver's marks are a subset of the receiver's.",
+  "known_result": "Mixing gives the union of labels: pooled red cells may go only to patients having all antigens.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 126,
+  "side_a": "Programs sharing locks and buffers (Petri net)",
+  "field_a": "computing",
+  "side_b": "Network of chemical reactions",
+  "field_b": "chemistry",
+  "pairs": [
+   "token = molecule",
+   "step of a program = reaction",
+   "lock = catalyst",
+   "deadlock = reactions stopped for want of a species"
+  ],
+  "rule": "Events each take fixed counts of items and return fixed counts.",
+  "known_result": "Siphon condition for deadlock tells which sets of species can run out for ever.",
+  "stated_by": "Carl Adam Petri; Angeli, De Leenheer and Sontag (2007)",
+  "sure": 0.93
+ },
+ {
+  "n": 127,
+  "side_a": "Computers agreeing on the majority by random meetings (approximate majority)",
+  "field_a": "computing",
+  "side_b": "Cell-cycle switch deciding to enter division",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "opinion yes = active kinase",
+   "opinion no = inactive kinase",
+   "undecided = half-modified kinase",
+   "meeting = enzymatic encounter"
+  ],
+  "rule": "Opposites meeting become neutral; neutrals adopt the side they meet next.",
+  "known_result": "Algorithm is fast and robust: logarithmic time and correct majority, explaining how sharply the cell decides.",
+  "stated_by": "Cardelli and Csikasz-Nagy (2012); Angluin, Aspnes and Eisenstat (2008)",
+  "sure": 0.88
+ },
+ {
+  "n": 128,
+  "side_a": "Programs blocking each other by held locks (deadlock)",
+  "field_a": "computing",
+  "side_b": "Streets blocked around a block of houses (gridlock)",
+  "field_b": "engineering",
+  "pairs": [
+   "program = queue of cars",
+   "lock = crossing",
+   "waiting for a lock = waiting for free space",
+   "deadlock detection = finding a closed ring of queues"
+  ],
+  "rule": "Each holds what the next needs, in a closed ring of waiting.",
+  "known_result": "Keeping one resource free or fixing an order prevents it: never enter a crossing you cannot leave.",
+  "stated_by": "usual textbook example (Coffman conditions)",
+  "sure": 0.9
+ },
+ {
+  "n": 129,
+  "side_a": "Banks each waiting for incoming payments before paying",
+  "field_a": "economics and finance",
+  "side_b": "Programs blocking each other by held locks (deadlock)",
+  "field_b": "computing",
+  "pairs": [
+   "bank = program",
+   "money expected = lock held by another",
+   "payment queue = waiting list",
+   "netting by the central bank = breaking the ring"
+  ],
+  "rule": "Each holds what the next needs, in a closed ring of waiting.",
+  "known_result": "Searching for closed rings and settling them together frees all, without fresh money.",
+  "stated_by": "link recalled, author not sure; gridlock resolution in payment systems",
+  "sure": 0.85
+ },
+ {
+  "n": 130,
+  "side_a": "Waiting line at one server",
+  "field_a": "computing",
+  "side_b": "Length of a growing and shrinking protein filament",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "customer = subunit",
+   "arrival = attachment",
+   "service = detachment",
+   "queue length = filament length"
+  ],
+  "rule": "Up and down steps at constant rates with a floor at zero.",
+  "known_result": "Geometric lengths with mean r/(1-r); growth without limit once attachment exceeds detachment.",
+  "stated_by": "link recalled, author not sure",
+  "sure": 0.92
+ },
+ {
+  "n": 131,
+  "side_a": "Waiting line with several kinds of customers",
+  "field_a": "computing",
+  "side_b": "Different proteins waiting for one breakdown enzyme",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "kind of customer = kind of protein",
+   "server = protease",
+   "service time = breakdown time",
+   "overload = saturated enzyme"
+  ],
+  "rule": "Up and down steps at constant rates with a floor at zero.",
+  "known_result": "Near full load the kinds fluctuate together strongly: explains coupling between otherwise unrelated proteins.",
+  "stated_by": "Mather, Cookson, Hasty, Tsimring and Williams (2010)",
+  "sure": 0.92
+ },
+ {
+  "n": 132,
+  "side_a": "Growth of the web by copying links of existing pages",
+  "field_a": "computing",
+  "side_b": "Growth of protein networks by gene duplication",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "page = protein",
+   "link = binding partner",
+   "copied page = duplicated gene",
+   "dropped links = lost interactions"
+  ],
+  "rule": "New unit copies partners of a random old one, keeping each with fixed probability.",
+  "known_result": "Heavy-tailed number of partners with exponent set by the keeping probability alone.",
+  "stated_by": "Kleinberg and others (1999); Vazquez, Sole and others (2002-03); Chung and others (2003)",
+  "sure": 0.88
+ },
+ {
+  "n": 133,
+  "side_a": "Websites of different attractiveness gaining links",
+  "field_a": "computing",
+  "side_b": "Gas of bosons condensing into its lowest level",
+  "field_b": "physics",
+  "pairs": [
+   "website = energy level",
+   "attractiveness = Boltzmann factor of the energy",
+   "link = particle",
+   "winner taking a fixed share = condensate"
+  ],
+  "rule": "New units join levels in proportion to quality times present occupation.",
+  "known_result": "Condensation condition tells when one best site takes a finite share of all links.",
+  "stated_by": "Bianconi and Barabasi (2001)",
+  "sure": 0.93
+ },
+ {
+  "n": 134,
+  "side_a": "Telephone line without waiting room (Erlang)",
+  "field_a": "computing",
+  "side_b": "Gas molecules covering a surface (Langmuir)",
+  "field_b": "chemistry",
+  "pairs": [
+   "line = adsorption site",
+   "call attempts = gas pressure",
+   "length of calls = sticking time",
+   "busy share = covered share"
+  ],
+  "rule": "Occupied share is x over one plus x, x being offers times holding time.",
+  "known_result": "Plotting inverse carried against inverse offered load gives capacity and holding time.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 135,
+  "side_a": "Radiation counter with fixed dead time",
+  "field_a": "physics",
+  "side_b": "Predator needing time to handle each prey (Holling)",
+  "field_b": "ecology",
+  "pairs": [
+   "particle = prey",
+   "dead time = handling time",
+   "true rate = encounter rate",
+   "counted rate = prey eaten"
+  ],
+  "rule": "Occupied share is x over one plus x, x being offers times holding time.",
+  "known_result": "Two-source method gives dead time: eating rates at two densities give handling time.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 136,
+  "side_a": "Contrast enhancement of images (histogram equalisation)",
+  "field_a": "computing",
+  "side_b": "Response curve of a nerve cell in the fly eye",
+  "field_b": "brain and mind",
+  "pairs": [
+   "pixel brightness = light contrast in nature",
+   "output grey level = cell voltage",
+   "cumulative histogram = response curve",
+   "full use of grey levels = full use of voltage range"
+  ],
+  "rule": "Input is mapped through its own cumulative distribution, so all outputs are equally frequent.",
+  "known_result": "Best curve is the cumulative distribution of natural contrasts, as measured in the cell.",
+  "stated_by": "Simon Laughlin (1981)",
+  "sure": 0.95
+ },
+ {
+  "n": 137,
+  "side_a": "Video or image compression sending only prediction errors",
+  "field_a": "computing",
+  "side_b": "Retina subtracting the average of the surroundings",
+  "field_b": "brain and mind",
+  "pairs": [
+   "pixel = light at a point",
+   "prediction from neighbours = surround",
+   "transmitted error = nerve signal",
+   "noisy picture = dim light"
+  ],
+  "rule": "Send the value minus a weighted average of its neighbours.",
+  "known_result": "Best predictor widens as noise grows: explains broader, weaker surrounds in dim light.",
+  "stated_by": "Srinivasan, Laughlin and Dubs (1982)",
+  "sure": 0.93
+ },
+ {
+  "n": 138,
+  "side_a": "Sharpening photographs (unsharp mask)",
+  "field_a": "engineering",
+  "side_b": "Edge enhancement in the horseshoe crab eye (lateral inhibition)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "blurred copy = inhibition from neighbours",
+   "strength of mask = inhibition coefficient",
+   "halo at edges = Mach bands",
+   "image = light pattern"
+  ],
+  "rule": "Send the value minus a weighted average of its neighbours.",
+  "known_result": "Overshoot at edges follows from the blur width: predicts place and size of Mach bands.",
+  "stated_by": "Mach; Hartline and Ratliff (1957); commonly noted",
+  "sure": 0.93
+ },
+ {
+  "n": 139,
+  "side_a": "Learning by temporal differences",
+  "field_a": "computing",
+  "side_b": "Firing of dopamine cells in reward learning",
+  "field_b": "brain and mind",
+  "pairs": [
+   "prediction error = dopamine burst or pause",
+   "state value = expected reward",
+   "discount factor = devaluation of delay",
+   "learning rate = synaptic change"
+  ],
+  "rule": "Value now equals payoff plus discounted value next; learning follows the mismatch.",
+  "known_result": "Error moves from reward to earliest cue and turns negative when reward is omitted, as recorded.",
+  "stated_by": "Schultz, Dayan and Montague (1997); Sutton and Barto",
+  "sure": 0.96
+ },
+ {
+  "n": 140,
+  "side_a": "Share price as discounted expected dividends",
+  "field_a": "economics and finance",
+  "side_b": "Firing of dopamine cells in reward learning",
+  "field_b": "brain and mind",
+  "pairs": [
+   "dividend = reward",
+   "price = value",
+   "surprise in return = dopamine signal",
+   "announcement day = predictive cue"
+  ],
+  "rule": "Value now equals payoff plus discounted value next; learning follows the mismatch.",
+  "known_result": "Correct prices react at the announcement, not at the payment, like dopamine at the cue.",
+  "stated_by": "link recalled, author not sure; noted in neuroeconomics",
+  "sure": 0.88
+ },
+ {
+  "n": 141,
+  "side_a": "Adaptive filter with several inputs (Widrow-Hoff)",
+  "field_a": "engineering",
+  "side_b": "Learning from several cues at once (Rescorla-Wagner)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "input signals = cues",
+   "filter weights = association strengths",
+   "desired signal = outcome",
+   "common error = common surprise"
+  ],
+  "rule": "All active inputs change by one shared error, target minus summed prediction.",
+  "known_result": "Convergence to least squares explains blocking: a redundant cue gains no strength.",
+  "stated_by": "Sutton and Barto (1981)",
+  "sure": 0.97
+ },
+ {
+  "n": 142,
+  "side_a": "Searching an unsorted list one by one",
+  "field_a": "computing",
+  "side_b": "Looking for a hard-to-see object in a display (serial visual search)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "list entry = displayed object",
+   "comparison time = time per object",
+   "entry missing = target absent",
+   "list length = number of objects"
+  ],
+  "rule": "Items checked singly; stop when found, else check all.",
+  "known_result": "Twofold slope: search times rise twice as steeply when the target is absent.",
+  "stated_by": "Sternberg; Treisman and Gelade (1980)",
+  "sure": 0.88
+ },
+ {
+  "n": 143,
+  "side_a": "Radar deciding between echo and noise",
+  "field_a": "engineering",
+  "side_b": "Person deciding whether a faint tone was there (signal detection)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "echo = tone",
+   "detection limit = readiness to say yes",
+   "false alarm = false yes",
+   "signal-to-noise ratio = sensitivity"
+  ],
+  "rule": "Two overlapping noise distributions and a cut-off between them.",
+  "known_result": "Operating curve separates sensitivity from readiness: more hits by leniency are not better hearing.",
+  "stated_by": "Peterson, Birdsall and Fox; Tanner and Swets (1954)",
+  "sure": 0.97
+ },
+ {
+  "n": 144,
+  "side_a": "Cost of aircraft falling with number built (Wright)",
+  "field_a": "engineering",
+  "side_b": "Time for a task falling with practice (power law of practice)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "aircraft built = repetitions",
+   "unit cost = time per task",
+   "learning rate of a factory = exponent of practice",
+   "new model = new task"
+  ],
+  "rule": "Each doubling of experience cuts effort by the same fraction.",
+  "known_result": "Straight line on log paper: early trials predict effort after a thousand repetitions.",
+  "stated_by": "Newell and Rosenbloom (1981) mention industrial learning",
+  "sure": 0.92
+ },
+ {
+  "n": 145,
+  "side_a": "Technologies winning by being already widespread (Arthur)",
+  "field_a": "economics and finance",
+  "side_b": "Ants choosing between two equal bridges",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "buyer = ant",
+   "users so far = pheromone laid",
+   "strength of network benefit = exponent of choice",
+   "lock-in = all ants on one bridge"
+  ],
+  "rule": "Choice probability grows with past choices, faster than proportionally, so one option takes over.",
+  "known_result": "Exponent above one makes lock-in certain while early chance decides the winner.",
+  "stated_by": "Deneubourg and others (1990); Arthur, Ermoliev and Kaniovski; pairing often noted",
+  "sure": 0.9
+ },
+ {
+  "n": 146,
+  "side_a": "Orders swinging more strongly up a supply chain (bullwhip)",
+  "field_a": "economics and finance",
+  "side_b": "Speed waves growing along a line of cars",
+  "field_b": "engineering",
+  "pairs": [
+   "dealer = driver",
+   "order = speed change",
+   "delivery delay = reaction time",
+   "safety stock = distance kept"
+  ],
+  "rule": "Each member answers the next with delay; gain above one amplifies along the chain.",
+  "known_result": "String stability: damped if response gain is at most one at every frequency; suggests smoothing orders.",
+  "stated_by": "Daganzo (2003); Disney and Towill; control literature",
+  "sure": 0.85
+ },
+ {
+  "n": 147,
+  "side_a": "Sending rate steered by delayed congestion signals",
+  "field_a": "computing",
+  "side_b": "Population limited by its density some time ago (Hutchinson)",
+  "field_b": "ecology",
+  "pairs": [
+   "sending rate = population",
+   "round-trip time = maturation time",
+   "strength of reaction = growth rate",
+   "link capacity = carrying capacity"
+  ],
+  "rule": "Deviation is corrected in proportion to its value one delay earlier.",
+  "known_result": "Near balance stable exactly if gain times delay is below pi/2: limits how sharply senders may react.",
+  "stated_by": "no statement of this link recalled; each side standard (Johari and Tan (2001) for networks; May for populations)",
+  "sure": 0.92
+ },
+ {
+  "n": 148,
+  "side_a": "Spread of a share price around today's value (Bachelier)",
+  "field_a": "economics and finance",
+  "side_b": "Heat spreading in a long rod",
+  "field_b": "physics",
+  "pairs": [
+   "probability of a price = temperature",
+   "half the variance rate = heat diffusivity",
+   "known price today = heat put in at one point",
+   "contract value at expiry = starting temperature"
+  ],
+  "rule": "Rate of change equals a constant times the curvature of the profile.",
+  "known_result": "Width grows as root of time; the heat kernel integrated over the payoff gives the option value.",
+  "stated_by": "Louis Bachelier (1900)",
+  "sure": 0.98
+ },
+ {
+  "n": 149,
+  "side_a": "Water level falling around a pumped well (Theis)",
+  "field_a": "earth and climate",
+  "side_b": "Heat drawn out by a line-shaped sink",
+  "field_b": "physics",
+  "pairs": [
+   "water level = temperature",
+   "transmissivity = conductivity",
+   "storage coefficient = heat capacity",
+   "pumping = heat withdrawal"
+  ],
+  "rule": "Rate of change equals a constant times the curvature of the profile.",
+  "known_result": "Line-source solution (exponential integral) yields drawdown at every distance and time.",
+  "stated_by": "C. V. Theis (1935), with the mathematician Lubin",
+  "sure": 0.99
+ },
+ {
+  "n": 150,
+  "side_a": "Yearly temperature wave going down into the soil",
+  "field_a": "earth and climate",
+  "side_b": "Alternating current crowding into the skin of a wire",
+  "field_b": "engineering",
+  "pairs": [
+   "temperature = magnetic field",
+   "heat diffusivity = resistivity over permeability",
+   "year = period of current",
+   "penetration depth = skin depth"
+  ],
+  "rule": "Rate of change equals a constant times the curvature of the profile.",
+  "known_result": "Depth is root of twice diffusivity over angular frequency: gives safe depth for water pipes.",
+  "stated_by": "textbooks (e.g. Feynman-style analogies); link recalled, author not sure",
+  "sure": 0.96
+ },
+ {
+  "n": 151,
+  "side_a": "Voltage along a nerve fibre below threshold",
+  "field_a": "brain and mind",
+  "side_b": "Signal in a leaky undersea cable (Kelvin)",
+  "field_b": "engineering",
+  "pairs": [
+   "inner fluid = copper core",
+   "membrane = insulation",
+   "membrane leak = leak of insulation",
+   "membrane capacitance = cable capacitance"
+  ],
+  "rule": "Spreading along a line with loss proportional to the level.",
+  "known_result": "Length constant, root of insulation over core resistance, tells how far a signal gets.",
+  "stated_by": "Kelvin (1855); Hermann; Hodgkin and Rushton (1946)",
+  "sure": 0.98
+ },
+ {
+  "n": 152,
+  "side_a": "Reaction inside a porous catalyst grain (Thiele)",
+  "field_a": "chemistry",
+  "side_b": "Heat flowing out along a cooling fin",
+  "field_b": "engineering",
+  "pairs": [
+   "concentration = temperature above air",
+   "reaction rate constant = heat loss to air",
+   "pore diffusion = conduction in metal",
+   "effectiveness factor = fin efficiency"
+  ],
+  "rule": "Spreading along a line with loss proportional to the level.",
+  "known_result": "Efficiency tanh(m)/m: beyond a certain size inner parts contribute nothing.",
+  "stated_by": "chemical engineering textbooks; Thiele (1939)",
+  "sure": 0.97
+ },
+ {
+  "n": 153,
+  "side_a": "Slow neutrons in a moderator",
+  "field_a": "physics",
+  "side_b": "Near-infrared light in living tissue",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "neutron flux = light level",
+   "absorption = absorption by blood",
+   "scattering = scattering by cells",
+   "boundary with vacuum = skin surface"
+  ],
+  "rule": "Spreading along a line with loss proportional to the level.",
+  "known_result": "Diffusion length and extrapolated boundary from reactor theory give depth reached by light.",
+  "stated_by": "diffuse optics literature (Patterson, Chance, Wilson 1989) builds on it",
+  "sure": 0.93
+ },
+ {
+  "n": 154,
+  "side_a": "Water seeping under a dam",
+  "field_a": "earth and climate",
+  "side_b": "Electric current in a conducting sheet",
+  "field_b": "physics",
+  "pairs": [
+   "water head = voltage",
+   "permeability = conductivity",
+   "seepage = current",
+   "tight dam base = insulating edge"
+  ],
+  "rule": "Potential without sources: flow follows its gradient and is conserved.",
+  "known_result": "Voltages measured on conducting paper give pressure under the dam and total seepage.",
+  "stated_by": "Pavlovsky; used as laboratory method in civil engineering",
+  "sure": 0.98
+ },
+ {
+  "n": 155,
+  "side_a": "Growth of a snow crystal from vapour",
+  "field_a": "earth and climate",
+  "side_b": "Charge stored on a conductor of the same shape",
+  "field_b": "physics",
+  "pairs": [
+   "vapour density = electric potential",
+   "vapour uptake = charge",
+   "crystal shape = conductor shape",
+   "growth rate factor = capacitance"
+  ],
+  "rule": "Potential without sources: flow follows its gradient and is conserved.",
+  "known_result": "Known capacitances of plates and needles give growth rates of such crystals.",
+  "stated_by": "Maxwell; Jeffreys (1918); standard in cloud physics",
+  "sure": 0.97
+ },
+ {
+  "n": 156,
+  "side_a": "Twisted steel bar of any cross-section (torsion)",
+  "field_a": "engineering",
+  "side_b": "Soap film blown up slightly over a hole of that shape",
+  "field_b": "physics",
+  "pairs": [
+   "stress function = film height",
+   "twist = air pressure",
+   "shear stress = slope of film",
+   "torsional stiffness = volume under film"
+  ],
+  "rule": "Potential with uniform source, fixed at the edge.",
+  "known_result": "Volume and steepest slope of the film give stiffness and greatest stress of the bar.",
+  "stated_by": "Ludwig Prandtl (1903); Griffith and Taylor (1917)",
+  "sure": 0.98
+ },
+ {
+  "n": 157,
+  "side_a": "Water fingers pushing into oil in a narrow gap or rock",
+  "field_a": "engineering",
+  "side_b": "Branched metal deposits growing in a solution",
+  "field_b": "chemistry",
+  "pairs": [
+   "pressure = concentration",
+   "oil-water front = metal surface",
+   "viscosity contrast = supply by diffusion",
+   "fingers = branches"
+  ],
+  "rule": "Boundary advances at a speed proportional to the gradient of a source-free potential.",
+  "known_result": "Tips screen valleys: mass grows with size to about the power 1.7 in flat cells.",
+  "stated_by": "Paterson (1984); Witten and Sander (1981); Matsushita",
+  "sure": 0.9
+ },
+ {
+  "n": 158,
+  "side_a": "Chance that a gene variant takes over (Kimura)",
+  "field_a": "biology and medicine",
+  "side_b": "Temperature with depth where ground water rises or sinks",
+  "field_b": "earth and climate",
+  "pairs": [
+   "starting frequency = relative depth",
+   "chance of takeover = relative temperature",
+   "selection times population size = flow times thickness over diffusivity",
+   "no selection = straight profile"
+  ],
+  "rule": "Steady balance of drift and spreading between two fixed ends.",
+  "known_result": "Curve (1-exp(-ax))/(1-exp(-a)): bending gives water velocity just as takeover chances give selection.",
+  "stated_by": "no statement of this link recalled; each side standard (Kimura 1962; Bredehoeft and Papadopulos 1965)",
+  "sure": 0.93
+ },
+ {
+  "n": 159,
+  "side_a": "Ions crossing a cell membrane (Goldman)",
+  "field_a": "biology and medicine",
+  "side_b": "Electrons crossing a barrier layer in a rectifier (Mott)",
+  "field_b": "engineering",
+  "pairs": [
+   "ion = electron",
+   "membrane = barrier layer",
+   "membrane voltage = applied voltage",
+   "ion mobility = electron mobility"
+  ],
+  "rule": "Steady balance of drift and spreading between two fixed ends.",
+  "known_result": "Constant-field solution predicts rectification: unequal concentrations conduct better one way.",
+  "stated_by": "David Goldman (1943), following Mott (1939)",
+  "sure": 0.9
+ },
+ {
+  "n": 160,
+  "side_a": "Pulse travelling along arteries",
+  "field_a": "biology and medicine",
+  "side_b": "Electric signal on a transmission line",
+  "field_b": "engineering",
+  "pairs": [
+   "blood pressure = voltage",
+   "blood flow = current",
+   "inertia of blood = inductance",
+   "elasticity of the wall = capacitance",
+   "branching point = junction of lines"
+  ],
+  "rule": "Two coupled quantities pass as waves; mismatch of their ratio causes reflection.",
+  "known_result": "Reflection coefficient from impedance mismatch tells how much of the pulse returns from branchings.",
+  "stated_by": "Womersley, McDonald, Taylor (1950s)",
+  "sure": 0.97
+ },
+ {
+  "n": 161,
+  "side_a": "Antireflection coating on a lens",
+  "field_a": "physics",
+  "side_b": "Matching layer on a medical ultrasound probe",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "refractive index = acoustic impedance",
+   "coating = matching layer",
+   "glass = body tissue or crystal",
+   "light wave = sound wave"
+  ],
+  "rule": "Two coupled quantities pass as waves; mismatch of their ratio causes reflection.",
+  "known_result": "Quarter-wave layer with geometric-mean impedance removes reflection at the design frequency.",
+  "stated_by": "standard on both sides",
+  "sure": 0.95
+ },
+ {
+  "n": 162,
+  "side_a": "Colour of long dye molecules (free-electron model)",
+  "field_a": "chemistry",
+  "side_b": "Buckling of a slender column (Euler)",
+  "field_b": "engineering",
+  "pairs": [
+   "electron wave = bent shape",
+   "energy levels = buckling loads",
+   "molecule length = column length",
+   "mode number = number of half waves"
+  ],
+  "rule": "Curvature proportional to minus displacement with fixed ends allows only certain values.",
+  "known_result": "Allowed values grow as mode number squared over length squared: longer chains absorb redder light.",
+  "stated_by": "Hans Kuhn for dyes; pairing in physics teaching, link recalled, author not sure",
+  "sure": 0.88
+ },
+ {
+  "n": 163,
+  "side_a": "Smallest patch that can keep a plankton bloom",
+  "field_a": "ecology",
+  "side_b": "Critical size of a reactor",
+  "field_b": "engineering",
+  "pairs": [
+   "cell division = neutron multiplication",
+   "mixing at sea = neutron diffusion",
+   "loss at the edge = leakage",
+   "smallest patch = critical thickness"
+  ],
+  "rule": "Curvature proportional to minus displacement with fixed ends allows only certain values.",
+  "known_result": "Critical width pi times root of spread over growth decides bloom or decay.",
+  "stated_by": "Skellam (1951); Kierstead and Slobodkin (1953)",
+  "sure": 0.96
+ },
+ {
+  "n": 164,
+  "side_a": "Huge tides in a long bay (Fundy)",
+  "field_a": "earth and climate",
+  "side_b": "Organ pipe closed at one end",
+  "field_b": "physics",
+  "pairs": [
+   "bay = pipe",
+   "tide of the ocean = blowing",
+   "head of the bay = closed end",
+   "water level = air pressure"
+  ],
+  "rule": "Curvature proportional to minus displacement with fixed ends allows only certain values.",
+  "known_result": "Resonance when length is a quarter wave: tells how a barrage shortening the bay changes tides.",
+  "stated_by": "standard in tidal theory",
+  "sure": 0.94
+ },
+ {
+  "n": 165,
+  "side_a": "Cooling of a hot turbine blade by an air stream",
+  "field_a": "engineering",
+  "side_b": "Evaporation of a solid or liquid into an air stream",
+  "field_b": "chemistry",
+  "pairs": [
+   "temperature = vapour concentration",
+   "heat diffusivity = vapour diffusivity",
+   "heat loss = evaporation",
+   "Nusselt number = Sherwood number"
+  ],
+  "rule": "A passive quantity is carried by flow and spreads by diffusion.",
+  "known_result": "Weight loss of a naphthalene model gives heat transfer coefficients of the blade.",
+  "stated_by": "Chilton and Colburn (1934); naphthalene sublimation technique",
+  "sure": 0.97
+ },
+ {
+  "n": 166,
+  "side_a": "Pollutant that sticks to grains moving with ground water",
+  "field_a": "earth and climate",
+  "side_b": "Substance passing a chromatography column",
+  "field_b": "chemistry",
+  "pairs": [
+   "aquifer = column",
+   "sorbing soil = packing",
+   "retardation factor = one plus retention factor",
+   "plume widening = band broadening"
+  ],
+  "rule": "A passive quantity is carried by flow and spreads by diffusion.",
+  "known_result": "Speed is flow speed over retardation factor: column tests predict arrival at a well.",
+  "stated_by": "hydrogeology textbooks; DeVault (1943) for columns",
+  "sure": 0.97
+ },
+ {
+  "n": 167,
+  "side_a": "Sea ice growing thicker in winter (Stefan)",
+  "field_a": "earth and climate",
+  "side_b": "Oxide layer growing on silicon (Deal-Grove)",
+  "field_b": "engineering",
+  "pairs": [
+   "ice thickness = oxide thickness",
+   "heat through ice = oxygen through oxide",
+   "heat transfer to the air = surface reaction",
+   "cold = oxygen pressure"
+  ],
+  "rule": "Growth rate is inverse to amount already grown plus a constant.",
+  "known_result": "Law x*x + A x = B t: linear at first, then root of time.",
+  "stated_by": "no statement of this link recalled; each side standard (both belong to moving-boundary problems)",
+  "sure": 0.94
+ },
+ {
+  "n": 168,
+  "side_a": "Filter cake building up at constant pressure (Ruth)",
+  "field_a": "engineering",
+  "side_b": "Sea ice growing thicker in winter (Stefan)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "filtrate volume = ice thickness",
+   "cake resistance = heat resistance of ice",
+   "cloth resistance = resistance of snow or air",
+   "pressure = temperature difference"
+  ],
+  "rule": "Growth rate is inverse to amount already grown plus a constant.",
+  "known_result": "Plot of time over thickness against thickness is a straight line separating both resistances.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 169,
+  "side_a": "Epidemic with lasting immunity (Kermack-McKendrick)",
+  "field_a": "biology and medicine",
+  "side_b": "Giant pulse of a Q-switched laser",
+  "field_b": "physics",
+  "pairs": [
+   "susceptible persons = excited atoms",
+   "infected persons = photons",
+   "infection = stimulated emission",
+   "recovery = loss of light from the cavity"
+  ],
+  "rule": "A resource is converted by contact into converters, which are lost at constant rate.",
+  "known_result": "Final size equation gives the share of excited atoms left unused after the pulse.",
+  "stated_by": "no statement of this link recalled; each side standard (Wagner and Lengyel (1963) for lasers)",
+  "sure": 0.93
+ },
+ {
+  "n": 170,
+  "side_a": "Waves of measles with new births each year",
+  "field_a": "biology and medicine",
+  "side_b": "Laser light swinging to its steady value (relaxation oscillation)",
+  "field_b": "physics",
+  "pairs": [
+   "births = pumping",
+   "susceptible persons = excited atoms",
+   "infected persons = photons",
+   "length of illness = photon lifetime"
+  ],
+  "rule": "Steadily renewed resource is converted by contact into converters, which are lost at constant rate.",
+  "known_result": "Period is two pi times root of slow time times fast time: explains two-year measles waves.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 171,
+  "side_a": "Two competing species (Lotka-Volterra)",
+  "field_a": "ecology",
+  "side_b": "Two modes of light in one laser (Lamb)",
+  "field_b": "physics",
+  "pairs": [
+   "species = mode",
+   "number of animals = intensity",
+   "self-limitation = self-saturation",
+   "competition = cross-saturation"
+  ],
+  "rule": "Each grows logistically but is also slowed in proportion to the rival.",
+  "known_result": "Coexistence only if cross-effects are weaker than self-effects; otherwise the start decides the winner.",
+  "stated_by": "Lamb (1964); Haken",
+  "sure": 0.96
+ },
+ {
+  "n": 172,
+  "side_a": "Algae competing for one nutrient (Tilman)",
+  "field_a": "ecology",
+  "side_b": "Modes competing in a uniformly broadened laser",
+  "field_b": "physics",
+  "pairs": [
+   "nutrient = excited atoms",
+   "species = mode",
+   "nutrient level at break-even = threshold inversion",
+   "dilution = cavity loss"
+  ],
+  "rule": "Of several consumers of one supply, the one breaking even lowest displaces all others.",
+  "known_result": "Winner clamps the resource at its own break-even level: gain does not rise with pumping.",
+  "stated_by": "Haken noted laser modes as selection; link recalled, author not sure",
+  "sure": 0.92
+ },
+ {
+  "n": 173,
+  "side_a": "Vaccinating part of the population",
+  "field_a": "biology and medicine",
+  "side_b": "Destroying part of the habitat of a species (Levins)",
+  "field_b": "ecology",
+  "pairs": [
+   "infected share = occupied patches",
+   "vaccinated share = destroyed patches",
+   "infection = colonisation",
+   "recovery = local extinction"
+  ],
+  "rule": "Gain proportional to occupied times free share, loss proportional to occupied share.",
+  "known_result": "Persistence ends when free share falls below loss over gain: species vanish before all habitat is gone.",
+  "stated_by": "Lawton, Nee, Letcher and Harvey (1994); May",
+  "sure": 0.96
+ },
+ {
+  "n": 174,
+  "side_a": "New technology replacing an old one (Fisher-Pry)",
+  "field_a": "economics and finance",
+  "side_b": "Better gene variant replacing the old one",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "market share of the new = allele frequency",
+   "cost advantage = selection coefficient",
+   "year = generation",
+   "takeover time = sweep time"
+  ],
+  "rule": "Gain proportional to occupied times free share, loss proportional to occupied share.",
+  "known_result": "Log of new over old share is a straight line: early shares predict the takeover year.",
+  "stated_by": "Fisher and Pry (1971), noting likeness to biology",
+  "sure": 0.95
+ },
+ {
+  "n": 175,
+  "side_a": "Computer worm probing random addresses",
+  "field_a": "computing",
+  "side_b": "Yeast growing in a limited medium",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "infected computers = yeast cells",
+   "vulnerable computers = carrying capacity",
+   "scan rate = growth rate",
+   "patched computers = removed medium"
+  ],
+  "rule": "Gain proportional to occupied times free share, loss proportional to occupied share.",
+  "known_result": "Closed S-curve gives time from first case to half saturation: log of population over growth rate.",
+  "stated_by": "Staniford, Paxson and Weaver (2002) for worms",
+  "sure": 0.93
+ },
+ {
+  "n": 176,
+  "side_a": "Drug taken by mouth: level in blood",
+  "field_a": "biology and medicine",
+  "side_b": "Radioactive substance formed from a decaying parent",
+  "field_b": "physics",
+  "pairs": [
+   "drug in the gut = parent nuclei",
+   "absorption rate = parent decay rate",
+   "elimination rate = daughter decay rate",
+   "blood level = daughter amount"
+  ],
+  "rule": "One stock empties exponentially into a second, which also empties exponentially.",
+  "known_result": "Bateman formula gives peak time ln(a/b)/(a-b) and shows which rate rules the late decline.",
+  "stated_by": "Bateman (1910); pharmacology speaks of the Bateman function",
+  "sure": 0.99
+ },
+ {
+  "n": 177,
+  "side_a": "Oxygen shortage in a river below a sewage outlet (Streeter-Phelps)",
+  "field_a": "earth and climate",
+  "side_b": "Radioactive substance formed from a decaying parent",
+  "field_b": "physics",
+  "pairs": [
+   "sewage = parent nuclei",
+   "oxygen deficit = daughter amount",
+   "breakdown rate = parent decay rate",
+   "uptake of air = daughter decay rate"
+  ],
+  "rule": "One stock empties exponentially into a second, which also empties exponentially.",
+  "known_result": "Peak time formula gives the place of worst oxygen shortage downstream.",
+  "stated_by": "no statement of this link recalled; each side standard (Streeter and Phelps (1925))",
+  "sure": 0.94
+ },
+ {
+  "n": 178,
+  "side_a": "Cancer arising after several mutations (Armitage-Doll)",
+  "field_a": "biology and medicine",
+  "side_b": "Machine with spare parts switched in one after another",
+  "field_b": "engineering",
+  "pairs": [
+   "mutation = failure of a part",
+   "cell with all mutations = machine without spares",
+   "age = running time",
+   "number of steps = number of parts"
+  ],
+  "rule": "End is reached after a fixed number of successive random steps.",
+  "known_result": "Risk rises as time to the power steps minus one: slope on log paper counts the steps.",
+  "stated_by": "no statement of this link recalled; each side standard (Armitage and Doll (1954))",
+  "sure": 0.92
+ },
+ {
+  "n": 179,
+  "side_a": "Rainfall passing a catchment (Nash cascade)",
+  "field_a": "earth and climate",
+  "side_b": "Flow through a row of stirred reactors",
+  "field_b": "chemistry",
+  "pairs": [
+   "storage in the catchment = reactor",
+   "residence time of a store = residence time of a tank",
+   "flood curve = residence time distribution",
+   "number of stores = number of tanks"
+  ],
+  "rule": "End is reached after a fixed number of successive random steps.",
+  "known_result": "Mean and variance of the outflow curve give number and size of stores.",
+  "stated_by": "Nash (1957); Levenspiel tanks-in-series; pairing noted, link recalled, author not sure",
+  "sure": 0.96
+ },
+ {
+  "n": 180,
+  "side_a": "Seeing a very faint flash (Hecht, Shlaer, Pirenne)",
+  "field_a": "brain and mind",
+  "side_b": "Darkening of a photographic grain by several light quanta",
+  "field_b": "chemistry",
+  "pairs": [
+   "absorbed quanta in the retina = absorbed quanta in the grain",
+   "seeing = grain becomes developable",
+   "flash strength = exposure",
+   "needed number = needed number"
+  ],
+  "rule": "End is reached after a fixed number of successive random steps.",
+  "known_result": "Steepness of the curve against log intensity reveals the needed number of quanta.",
+  "stated_by": "no statement of this link recalled; each side standard (Poisson threshold in both)",
+  "sure": 0.9
+ },
+ {
+  "n": 181,
+  "side_a": "Voltage steps at a nerve-muscle junction (quantal release)",
+  "field_a": "brain and mind",
+  "side_b": "Shot noise of an electric current (Schottky)",
+  "field_b": "physics",
+  "pairs": [
+   "vesicle = electron",
+   "response to one vesicle = charge of the electron",
+   "release rate = arrival rate",
+   "fluctuation = noise power"
+  ],
+  "rule": "Sum of independent random arrivals of packets: variance over mean gives packet size.",
+  "known_result": "Variance over mean yields size of one packet without ever seeing a single one.",
+  "stated_by": "Katz and Miledi (1970s), Campbell theorem",
+  "sure": 0.95
+ },
+ {
+  "n": 182,
+  "side_a": "Total claims of an insurer in a year",
+  "field_a": "economics and finance",
+  "side_b": "Total rain of a month",
+  "field_b": "earth and climate",
+  "pairs": [
+   "claim = shower",
+   "number of claims = number of showers",
+   "claim size = rain per shower",
+   "claim-free year = dry month"
+  ],
+  "rule": "Sum of independent random arrivals of packets: variance over mean gives packet size.",
+  "known_result": "Variance is rate times mean squared size; same formulas give chance of dry months and extreme totals.",
+  "stated_by": "link recalled, author not sure; compound Poisson standard in both",
+  "sure": 0.94
+ },
+ {
+  "n": 183,
+  "side_a": "River discharge after rain (unit hydrograph)",
+  "field_a": "earth and climate",
+  "side_b": "Blood-oxygen signal after nerve activity in a brain scan",
+  "field_b": "brain and mind",
+  "pairs": [
+   "rain = nerve activity",
+   "unit hydrograph = haemodynamic response",
+   "discharge = scan signal",
+   "two storms = two stimuli"
+  ],
+  "rule": "Response is the sum of equal, shifted, scaled answers to each earlier input.",
+  "known_result": "Deconvolution recovers answer to one unit input from a long mixed record.",
+  "stated_by": "no statement of this link recalled; each side standard (Sherman (1932); Boynton and others (1996))",
+  "sure": 0.94
+ },
+ {
+  "n": 184,
+  "side_a": "Output of the heart by injected dye (Stewart-Hamilton)",
+  "field_a": "biology and medicine",
+  "side_b": "River discharge by salt tracer",
+  "field_b": "earth and climate",
+  "pairs": [
+   "dye = salt",
+   "heart = river reach",
+   "blood flow = discharge",
+   "concentration curve in artery = concentration curve downstream"
+  ],
+  "rule": "Throughput equals added amount over the time integral of its level downstream.",
+  "known_result": "Formula needs neither volume nor shape of the path: works alike in torrents and in the chest.",
+  "stated_by": "commonly noted; tracer hydrology and physiology",
+  "sure": 0.98
+ },
+ {
+  "n": 185,
+  "side_a": "Gills of a fish",
+  "field_a": "biology and medicine",
+  "side_b": "Counterflow heat exchanger",
+  "field_b": "engineering",
+  "pairs": [
+   "oxygen in blood and water = temperature of two fluids",
+   "gill surface = exchanger wall",
+   "blood flow = coolant flow",
+   "oxygen uptake = heat passed"
+  ],
+  "rule": "Two streams in opposite directions exchange in proportion to their local difference.",
+  "known_result": "Effectiveness N/(1+N) for equal flows can near one; parallel flow never exceeds one half.",
+  "stated_by": "standard in comparative physiology",
+  "sure": 0.97
+ },
+ {
+  "n": 186,
+  "side_a": "Kidney loop concentrating urine",
+  "field_a": "biology and medicine",
+  "side_b": "Column separating isotopes by counterflow",
+  "field_b": "chemistry",
+  "pairs": [
+   "salt pumping across the wall = single separation effect",
+   "loop of Henle = column",
+   "opposed limbs = opposed streams",
+   "urine concentration = enrichment"
+  ],
+  "rule": "Small sideways effect is multiplied along two neighbouring paths of opposite direction.",
+  "known_result": "Final enrichment grows with length and falls with withdrawal: explains long loops in desert animals.",
+  "stated_by": "Kuhn and Ryffel (1942); Hargitay and Kuhn (1951)",
+  "sure": 0.92
+ },
+ {
+  "n": 187,
+  "side_a": "Width of blood vessels (Murray)",
+  "field_a": "biology and medicine",
+  "side_b": "Cheapest width of an oil pipeline with smooth flow",
+  "field_b": "engineering",
+  "pairs": [
+   "upkeep of blood = cost of pipe",
+   "heart work = pumping cost",
+   "flow = oil flow",
+   "branching vessels = branching pipes"
+  ],
+  "rule": "Upkeep grows with radius squared, driving loss with flow squared over radius fourth.",
+  "known_result": "Best radius cubed is proportional to flow, so cubes of branch radii add up.",
+  "stated_by": "Cecil Murray (1926); engineers since for microchannels",
+  "sure": 0.9
+ },
+ {
+  "n": 188,
+  "side_a": "Trace elements left in cooling magma",
+  "field_a": "earth and climate",
+  "side_b": "Prey kinds eaten at unequal preference without replacement",
+  "field_b": "ecology",
+  "pairs": [
+   "element = prey kind",
+   "crystallising = being eaten",
+   "partition coefficient = preference",
+   "melt left = prey left"
+  ],
+  "rule": "Relative rates of change of two stocks keep a fixed ratio: a power law.",
+  "known_result": "Ratio of logs of surviving shares gives preference, however much has been eaten.",
+  "stated_by": "no statement of this link recalled; each side standard (Rayleigh (1902); Manly, Chesson for prey)",
+  "sure": 0.9
+ },
+ {
+  "n": 189,
+  "side_a": "Metal fatigue under mixed loads (Miner)",
+  "field_a": "engineering",
+  "side_b": "Joint effect of similar drugs or poisons (Loewe additivity)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "load level = drug",
+   "cycles endured alone = dose effective alone",
+   "cycles used = dose given",
+   "breakage = full effect"
+  ],
+  "rule": "Each part uses a fraction of its own limit; the end comes at one.",
+  "known_result": "Baseline for interaction: sums below one reveal parts that strengthen each other.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.92
+ },
+ {
+  "n": 190,
+  "side_a": "Generator in a power grid (swing equation)",
+  "field_a": "engineering",
+  "side_b": "Superconducting contact (Josephson junction)",
+  "field_b": "physics",
+  "pairs": [
+   "rotor angle = phase difference",
+   "inertia = capacitance",
+   "damping = conductance",
+   "mechanical power = bias current",
+   "greatest line power = critical current"
+  ],
+  "rule": "Inertia, friction and a pull back like the sine of the deviation, under constant push.",
+  "known_result": "Hysteresis: below the critical push both rest and running states exist, so disturbed generators may stay lost.",
+  "stated_by": "link recalled, author not sure; both compared with the driven pendulum",
+  "sure": 0.96
+ },
+ {
+  "n": 191,
+  "side_a": "Shape of a strongly bent thin rod (Euler elastica)",
+  "field_a": "engineering",
+  "side_b": "Swinging of a pendulum (Kirchhoff analogy)",
+  "field_b": "physics",
+  "pairs": [
+   "direction angle of the rod = swing angle",
+   "position along the rod = time",
+   "end force over stiffness = gravity over length",
+   "loop in the rod = full turn"
+  ],
+  "rule": "Inertia, friction and a pull back like the sine of the deviation, under constant push.",
+  "known_result": "Elliptic-function solution of the pendulum gives all bent shapes of the rod.",
+  "stated_by": "Gustav Kirchhoff (1859)",
+  "sure": 0.97
+ },
+ {
+  "n": 192,
+  "side_a": "Firefly adjusting its flashing to a lamp",
+  "field_a": "biology and medicine",
+  "side_b": "Superconducting contact without inertia (overdamped Josephson junction)",
+  "field_b": "physics",
+  "pairs": [
+   "phase lag = phase difference",
+   "frequency mismatch = bias current",
+   "strength of adjustment = critical current",
+   "drifting flashes = voltage"
+  ],
+  "rule": "Deviation changes at a constant rate minus a multiple of its own sine.",
+  "known_result": "Beat frequency is root of mismatch squared minus strength squared; locking when mismatch is smaller.",
+  "stated_by": "Strogatz textbook; Ermentrout and Rinzel (1984)",
+  "sure": 0.94
+ },
+ {
+  "n": 193,
+  "side_a": "Array of superconducting contacts falling into step",
+  "field_a": "physics",
+  "side_b": "Pacemaker cells or fireflies falling into step (Kuramoto)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "contact = cell",
+   "scatter of critical currents = scatter of own rhythms",
+   "shared load circuit = mutual influence",
+   "coherent radiation = common beat"
+  ],
+  "rule": "Many oscillators with scattered own speeds, each pulled toward the average phase.",
+  "known_result": "Critical coupling is two over pi times density of own speeds at the centre.",
+  "stated_by": "Wiesenfeld, Colet and Strogatz (1996)",
+  "sure": 0.88
+ },
+ {
+  "n": 194,
+  "side_a": "Ions around a charged particle in salt water (Debye-Hueckel)",
+  "field_a": "chemistry",
+  "side_b": "Electrons and ions around a charge in a plasma",
+  "field_b": "physics",
+  "pairs": [
+   "salt ions = plasma particles",
+   "salt concentration = plasma density",
+   "dielectric constant of water = vacuum constant",
+   "screening length = Debye length"
+  ],
+  "rule": "Mobile units gather by exponential weight and weaken the very field they answer to.",
+  "known_result": "Potential falls as exp(-r/L)/r with L inverse to root of density.",
+  "stated_by": "Debye and Hueckel (1923); taken over by plasma physics (Langmuir)",
+  "sure": 0.98
+ },
+ {
+  "n": 195,
+  "side_a": "Self-heating material before it catches fire (Frank-Kamenetskii)",
+  "field_a": "chemistry",
+  "side_b": "Gas ball of even temperature held by its own gravity",
+  "field_b": "physics",
+  "pairs": [
+   "temperature rise = logarithm of density",
+   "heat production = gravitational source",
+   "vessel size and heat release = wall density times radius squared",
+   "ignition = no equilibrium"
+  ],
+  "rule": "Source grows exponentially with the potential that it creates.",
+  "known_result": "No steady state above 3.32 for spheres: limits both safe size and possible gas balls.",
+  "stated_by": "Emden equation used by both; Chandrasekhar; pairing noted by mathematicians",
+  "sure": 0.9
+ },
+ {
+  "n": 196,
+  "side_a": "Chemical reactor or haystack heating itself (Semenov)",
+  "field_a": "chemistry",
+  "side_b": "Transistor heating itself by its own leakage current",
+  "field_b": "engineering",
+  "pairs": [
+   "reaction heat = electrical loss",
+   "growth of reaction with heat = growth of leakage with heat",
+   "cooling surface = heat sink",
+   "explosion = burn-out"
+  ],
+  "rule": "Exponentially rising gain against linear loss.",
+  "known_result": "Critical point where curves touch: allowed temperature rise is one e-folding interval of the heating.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 197,
+  "side_a": "Doped semiconductor",
+  "field_a": "physics",
+  "side_b": "Salt solution next to a membrane-bound charge (Donnan)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "electrons and holes = positive and negative ions",
+   "doping = fixed charge",
+   "intrinsic density = outside salt concentration",
+   "minority carriers = excluded ions"
+  ],
+  "rule": "Product of two opposite kinds is fixed; their difference equals an immobile surplus.",
+  "known_result": "Quadratic formula: small fixed charge suffices to expel nearly all like-charged carriers.",
+  "stated_by": "noted for ion exchangers and semiconductors; link recalled, author not sure",
+  "sure": 0.94
+ },
+ {
+  "n": 198,
+  "side_a": "Doped semiconductor",
+  "field_a": "physics",
+  "side_b": "Acid or base in water",
+  "field_b": "chemistry",
+  "pairs": [
+   "electrons and holes = hydroxide and hydrogen ions",
+   "intrinsic density squared = ion product of water",
+   "doping = added strong base or acid",
+   "pn junction = acid beside base"
+  ],
+  "rule": "Product of two opposite kinds is fixed; their difference equals an immobile surplus.",
+  "known_result": "Law of mass action: adding one kind lowers the other in inverse proportion.",
+  "stated_by": "C. S. Fuller and others at Bell Laboratories (1950s)",
+  "sure": 0.96
+ },
+ {
+  "n": 199,
+  "side_a": "Atoms losing electrons in stars (Saha)",
+  "field_a": "physics",
+  "side_b": "Weak acid splitting in water (Ostwald dilution law)",
+  "field_b": "chemistry",
+  "pairs": [
+   "neutral atom = whole acid",
+   "electron and ion = hydrogen ion and rest",
+   "gas density = concentration",
+   "ionised share = dissociated share"
+  ],
+  "rule": "Share squared over one minus share equals constant divided by amount per space.",
+  "known_result": "Dilution favours splitting: thin outer layers of giant stars are more ionised at equal temperature.",
+  "stated_by": "Saha (1920) used chemical equilibrium theory",
+  "sure": 0.97
+ },
+ {
+  "n": 200,
+  "side_a": "Free radicals in a light-driven reaction",
+  "field_a": "chemistry",
+  "side_b": "Free electrons in the upper atmosphere (Chapman)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "light absorbed = sunlight",
+   "radical = electron or ion",
+   "pairing of radicals = recombination",
+   "reaction speed = electron density"
+  ],
+  "rule": "Constant creation against loss proportional to the amount squared.",
+  "known_result": "Steady amount goes with root of creation rate: doubled sunlight gives 1.4 times the electrons.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.95
+ },
+ {
+  "n": 201,
+  "side_a": "Harmful recessive gene kept by new mutations (Haldane)",
+  "field_a": "biology and medicine",
+  "side_b": "Free radicals in a light-driven reaction",
+  "field_b": "chemistry",
+  "pairs": [
+   "gene frequency = radical concentration",
+   "mutation rate = creation of radicals",
+   "death of double carriers = pairing of radicals",
+   "selection = rate constant"
+  ],
+  "rule": "Constant creation against loss proportional to the amount squared.",
+  "known_result": "Frequency is root of mutation over selection: carriers are far commoner than the sick.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 202,
+  "side_a": "Stored bits fading from a magnetic disk",
+  "field_a": "computing",
+  "side_b": "Speed of a chemical reaction (Arrhenius)",
+  "field_b": "chemistry",
+  "pairs": [
+   "grain magnetisation = molecule before reaction",
+   "anisotropy times volume = activation energy",
+   "loss of a bit = reaction",
+   "attempt frequency = frequency factor"
+  ],
+  "rule": "Rate of crossing is a constant times exponential of minus barrier over temperature.",
+  "known_result": "Short tests in heat predict ten-year keeping, and grain volume below a limit loses data.",
+  "stated_by": "Neel (1949), Brown; Charap and others (1997) for disks",
+  "sure": 0.96
+ },
+ {
+  "n": 203,
+  "side_a": "Current at an electrode against voltage (Butler-Volmer)",
+  "field_a": "chemistry",
+  "side_b": "Slow flow of polymers or metals under stress (Eyring)",
+  "field_b": "engineering",
+  "pairs": [
+   "overvoltage = stress",
+   "charge passed = jump volume",
+   "exchange current = spontaneous jumps",
+   "current = flow rate"
+  ],
+  "rule": "Push lowers the barrier forward and raises it backward: net rate a hyperbolic sine.",
+  "known_result": "Linear for small push, exponential for large: Tafel plots give the jump volume.",
+  "stated_by": "Eyring (1930s) treated both; symmetric case only",
+  "sure": 0.92
+ },
+ {
+  "n": 204,
+  "side_a": "Human deaths by age (Gompertz)",
+  "field_a": "social science",
+  "side_b": "Breaking of a molecular bond pulled ever harder (Bell-Evans)",
+  "field_b": "chemistry",
+  "pairs": [
+   "age = pulling force or time",
+   "yearly growth of risk = loading rate over force scale",
+   "risk at start = breaking rate without load",
+   "usual age at death = most frequent breaking force"
+  ],
+  "rule": "Risk of ending grows exponentially with time.",
+  "known_result": "Most frequent end is the log of growth over starting risk, over growth: rises with log of loading rate.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.9
+ },
+ {
+  "n": 205,
+  "side_a": "Bit passed on through many error-prone stations",
+  "field_a": "computing",
+  "side_b": "Two genes on a chromosome with random crossovers (Haldane map)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "station with error = crossover",
+   "number of stations = distance on the map",
+   "wrong bit at the end = recombinant offspring",
+   "half-half limit = free assortment"
+  ],
+  "rule": "Only the parity of the number of random flips is seen.",
+  "known_result": "Mismatch is half of one minus exp(-2d): observed values are converted into true additive distance.",
+  "stated_by": "no statement of this link recalled; each side standard (Haldane (1919))",
+  "sure": 0.95
+ },
+ {
+  "n": 206,
+  "side_a": "Genotypes under random mating (Hardy-Weinberg)",
+  "field_a": "biology and medicine",
+  "side_b": "Hydrogen and deuterium mixed to H2, HD and D2",
+  "field_b": "chemistry",
+  "pairs": [
+   "allele = isotope",
+   "heterozygote = HD",
+   "mating at random = scrambling of atoms",
+   "lack of heterozygotes = incomplete exchange"
+  ],
+  "rule": "Units pair at random: mixed pairs squared equal four times product of pure pairs.",
+  "known_result": "Ratio four marks full mixing: deviations measure preference (isotope effects or inbreeding).",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 207,
+  "side_a": "Crack in a loaded plate (Griffith)",
+  "field_a": "engineering",
+  "side_b": "Island of a new layer on a crystal face",
+  "field_b": "chemistry",
+  "pairs": [
+   "crack length = island radius",
+   "released elastic energy = gain of condensation",
+   "surface energy = edge energy",
+   "breaking load = supersaturation"
+  ],
+  "rule": "Gain grows with size squared, cost with size: below a critical size it shrinks.",
+  "known_result": "Critical size is cost coefficient over twice the gain coefficient; smaller flaws are harmless.",
+  "stated_by": "link recalled, author not sure; nucleation language is common in fracture",
+  "sure": 0.92
+ },
+ {
+  "n": 208,
+  "side_a": "Creeping ground before a volcanic eruption or landslide (Voight)",
+  "field_a": "earth and climate",
+  "side_b": "World population from antiquity to 1960 (von Foerster)",
+  "field_b": "social science",
+  "pairs": [
+   "creep speed = population",
+   "day = year",
+   "eruption = doomsday year",
+   "inverse speed = inverse population"
+  ],
+  "rule": "Growth rate rises faster than in proportion to size, ending at a finite time.",
+  "known_result": "Straight fall of inverse speed forecasts the date of the event.",
+  "stated_by": "Voight (1988); finite-time singularities (Sornette)",
+  "sure": 0.88
+ },
+ {
+  "n": 209,
+  "side_a": "Atomic nucleus about to split (Bohr-Wheeler)",
+  "field_a": "physics",
+  "side_b": "Charged droplet bursting in a spray (Rayleigh limit)",
+  "field_b": "chemistry",
+  "pairs": [
+   "nuclear surface tension = surface tension of liquid",
+   "protons = ions",
+   "fission = droplet bursting",
+   "fissility = charge squared over limit"
+  ],
+  "rule": "Cohesion growing with surface competes with long-range self-repulsion growing with content squared.",
+  "known_result": "Instability when electric energy is twice surface energy: fixes largest stable charge.",
+  "stated_by": "Rayleigh (1882); Meitner and Frisch, Bohr and Wheeler (1939)",
+  "sure": 0.95
+ },
+ {
+  "n": 210,
+  "side_a": "Bending of the earth's crust under a volcano or ice",
+  "field_a": "earth and climate",
+  "side_b": "Railway rail on ballast (Winkler)",
+  "field_b": "engineering",
+  "pairs": [
+   "crust = rail",
+   "mantle pushing back = ballast",
+   "volcano = wheel",
+   "bulge around the island = lifting of the rail ahead"
+  ],
+  "rule": "Stiff strip on a bed pushing back in proportion to sinking.",
+  "known_result": "Distance to the bulge gives stiffness: elastic thickness of crust is read from sea-floor shape.",
+  "stated_by": "Vening Meinesz, Gunn; beam on elastic foundation (Hetenyi)",
+  "sure": 0.97
+ },
+ {
+  "n": 211,
+  "side_a": "Planetary waves in the atmosphere (Rossby, Charney)",
+  "field_a": "earth and climate",
+  "side_b": "Drift waves in a fusion plasma (Hasegawa-Mima)",
+  "field_b": "physics",
+  "pairs": [
+   "stream function = electric potential",
+   "change of Coriolis force with latitude = density gradient",
+   "deformation radius = ion gyroradius",
+   "jet streams = zonal flows"
+  ],
+  "rule": "A field is carried by the flow it generates itself, across a steady background slope.",
+  "known_result": "Jets that form and block mixing in atmospheres explain transport barriers in plasmas.",
+  "stated_by": "Hasegawa and Mima (1978); Diamond and others",
+  "sure": 0.96
+ },
+ {
+  "n": 212,
+  "side_a": "Drifting buoys circling in the sea (inertial oscillation)",
+  "field_a": "earth and climate",
+  "side_b": "Charged particle circling in a magnetic field",
+  "field_b": "physics",
+  "pairs": [
+   "water parcel = charged particle",
+   "Coriolis parameter = cyclotron frequency",
+   "pressure gradient = electric field",
+   "geostrophic current = E-cross-B drift"
+  ],
+  "rule": "Force always at right angles to velocity and proportional to it.",
+  "known_result": "Under a steady push motion drifts sideways to it, at push over turning rate.",
+  "stated_by": "Larmor theorem; textbooks of plasma physics and oceanography",
+  "sure": 0.97
+ },
+ {
+  "n": 213,
+  "side_a": "Air flow induced by the trailing vortices of a wing",
+  "field_a": "engineering",
+  "side_b": "Magnetic field around current-carrying wires",
+  "field_b": "physics",
+  "pairs": [
+   "vortex = wire",
+   "circulation = current",
+   "air velocity = magnetic field",
+   "downwash = field of a horseshoe-shaped wire"
+  ],
+  "rule": "Effect circles around lines; each piece of line adds an inverse-square contribution.",
+  "known_result": "Field formulas of wires give downwash and induced drag of wings.",
+  "stated_by": "Helmholtz (1858); Prandtl lifting-line theory",
+  "sure": 0.98
+ },
+ {
+  "n": 214,
+  "side_a": "Water waves and hydraulic jumps in a shallow channel",
+  "field_a": "earth and climate",
+  "side_b": "High-speed gas flow with shock waves (exact for heat ratio two)",
+  "field_b": "engineering",
+  "pairs": [
+   "water depth = gas density",
+   "wave speed = speed of sound",
+   "Froude number = Mach number",
+   "hydraulic jump = shock wave"
+  ],
+  "rule": "Mass and momentum balance where pressure grows as density squared.",
+  "known_result": "Shock patterns can be watched in a water table; exact for heat ratio two, approximate for air.",
+  "stated_by": "Riabouchinsky (1932); hydraulic analogy",
+  "sure": 0.88
+ },
+ {
+  "n": 215,
+  "side_a": "Bang of a supersonic aircraft",
+  "field_a": "engineering",
+  "side_b": "Blue light of fast particles in water (Cherenkov)",
+  "field_b": "physics",
+  "pairs": [
+   "aircraft = charged particle",
+   "speed of sound = speed of light in water",
+   "bang cone = light cone",
+   "Mach number = particle speed over light speed"
+  ],
+  "rule": "Source faster than its own waves drags a cone with sine speed ratio.",
+  "known_result": "Angle of the cone reveals speed: used to identify particles.",
+  "stated_by": "commonly stated; Cherenkov, Tamm and Frank",
+  "sure": 0.97
+ },
+ {
+  "n": 216,
+  "side_a": "Radio antenna made of many equal elements in a row",
+  "field_a": "engineering",
+  "side_b": "X-ray reflections from a crystal",
+  "field_b": "chemistry",
+  "pairs": [
+   "antenna element = atom plane",
+   "element spacing = lattice spacing",
+   "main beam = reflection",
+   "unwanted extra beams = higher orders"
+  ],
+  "rule": "Equal sources in even spacing add with steadily growing phase.",
+  "known_result": "Width of beam falls as one over number of units: peak width gives crystal size.",
+  "stated_by": "link recalled, author not sure; standard interference theory",
+  "sure": 0.9
+ },
+ {
+  "n": 217,
+  "side_a": "Folding of rock layers over millions of years",
+  "field_a": "earth and climate",
+  "side_b": "Buckling of an elastic plate in a softer medium",
+  "field_b": "engineering",
+  "pairs": [
+   "viscosity = shear modulus",
+   "speed of deformation = displacement",
+   "stiff rock layer = plate",
+   "fold wavelength = buckling wavelength"
+  ],
+  "rule": "Same force balance without inertia, volume kept; rate replaces amount of deformation.",
+  "known_result": "Elastic solutions become flow solutions by exchange of symbols (Trouton: three times shear value).",
+  "stated_by": "Rayleigh, Stokes; Maurice Biot (1950s-60s)",
+  "sure": 0.9
+ },
+ {
+  "n": 218,
+  "side_a": "Sunlight wandering through clouds",
+  "field_a": "earth and climate",
+  "side_b": "Neutrons in a reactor shield",
+  "field_b": "engineering",
+  "pairs": [
+   "photon = neutron",
+   "droplet = nucleus",
+   "share scattered = scattering ratio",
+   "cloud albedo = reflection of the shield"
+  ],
+  "rule": "Particles fly straight, are absorbed or thrown in new directions at random.",
+  "known_result": "Milne problem: light leaves as if density vanished 0.71 free paths outside the surface.",
+  "stated_by": "Chandrasekhar, Davison; common knowledge of both fields",
+  "sure": 0.95
+ },
+ {
+  "n": 219,
+  "side_a": "Electrical conductivity of blood",
+  "field_a": "biology and medicine",
+  "side_b": "Dielectric constant of a composite material",
+  "field_b": "engineering",
+  "pairs": [
+   "plasma = matrix",
+   "red cells = filler grains",
+   "share of cells = filler share",
+   "blood conductivity = composite constant"
+  ],
+  "rule": "Spheres in a medium: relative contrast equals volume share times contrast of one sphere.",
+  "known_result": "Formula gives share of cells (haematocrit) from one conductivity measurement.",
+  "stated_by": "Maxwell (1873); Hugo Fricke (1924)",
+  "sure": 0.95
+ },
+ {
+  "n": 220,
+  "side_a": "Osmotic pressure of a dilute solution",
+  "field_a": "chemistry",
+  "side_b": "Pressure of a thin gas",
+  "field_b": "physics",
+  "pairs": [
+   "dissolved molecule = gas molecule",
+   "volume of solution = volume of gas",
+   "semipermeable membrane = wall",
+   "non-ideal solution = real gas"
+  ],
+  "rule": "Push per area is particle count per space times thermal energy, whatever the kind.",
+  "known_result": "Pressure counts particles: gives molar mass of proteins and splitting of salts.",
+  "stated_by": "J. H. van 't Hoff (1887)",
+  "sure": 0.98
+ },
+ {
+  "n": 221,
+  "side_a": "Coiled and helical stretches in a protein chain (Zimm-Bragg)",
+  "field_a": "biology and medicine",
+  "side_b": "Row of atomic magnets (Ising chain)",
+  "field_b": "physics",
+  "pairs": [
+   "helical unit = spin up",
+   "start of a helix = domain wall",
+   "helix preference = field",
+   "chain length = number of spins"
+  ],
+  "rule": "Units in a row with two states and a cost for each change of state.",
+  "known_result": "No sharp transition in one row: melting width follows from cost of a boundary.",
+  "stated_by": "Zimm and Bragg (1959); Lifson and Roig",
+  "sure": 0.98
+ },
+ {
+  "n": 222,
+  "side_a": "Nucleosomes lined up along DNA beside a barrier",
+  "field_a": "biology and medicine",
+  "side_b": "Beads or gas molecules in a channel one particle wide (Tonks)",
+  "field_b": "physics",
+  "pairs": [
+   "nucleosome = rod",
+   "DNA = line",
+   "barrier protein = wall",
+   "regular pattern = density waves near the wall"
+  ],
+  "rule": "Impenetrable rods move on a line in thermal equilibrium.",
+  "known_result": "Exact density near a wall: order fades over a few rods without any attraction.",
+  "stated_by": "Kornberg and Stryer (1988); Tonks (1936)",
+  "sure": 0.95
+ },
+ {
+  "n": 223,
+  "side_a": "Cars parking at random along an unmarked street",
+  "field_a": "engineering",
+  "side_b": "Proteins sticking for good on a surface or neighbours reacting along a polymer",
+  "field_b": "chemistry",
+  "pairs": [
+   "car = molecule",
+   "street = chain",
+   "leaving never = irreversible binding",
+   "gaps too small = isolated unreacted groups"
+  ],
+  "rule": "Objects are placed at random, never move and never overlap.",
+  "known_result": "Jamming cover about 75 percent for long objects, 86 percent for pairs on a chain.",
+  "stated_by": "Renyi (1958); Flory (1939); Evans (1993)",
+  "sure": 0.95
+ },
+ {
+  "n": 224,
+  "side_a": "Copying of DNA from many starting points",
+  "field_a": "biology and medicine",
+  "side_b": "Metal solidifying from many nuclei (Kolmogorov-Avrami)",
+  "field_b": "engineering",
+  "pairs": [
+   "copied stretch = crystal",
+   "origin = nucleus",
+   "fork speed = growth speed",
+   "meeting forks = touching crystals"
+  ],
+  "rule": "Random starts grow at constant speed and merge; untouched share is exponential of expected coverage.",
+  "known_result": "Theory turns snapshots of copied stretches into starting rates and fork speed.",
+  "stated_by": "Herrick, Jun, Bechhoefer and Bensimon (2002)",
+  "sure": 0.98
+ },
+ {
+  "n": 225,
+  "side_a": "Animals meeting while roaming",
+  "field_a": "ecology",
+  "side_b": "Molecules colliding in a gas",
+  "field_b": "physics",
+  "pairs": [
+   "animal = molecule",
+   "range of perception = collision distance",
+   "walking speed = molecular speed",
+   "animals per area = density"
+  ],
+  "rule": "Encounters equal density times width of reach times relative speed.",
+  "known_result": "Encounter counts give density without recognising individuals, as in camera traps.",
+  "stated_by": "Maxwell; Hutchinson and Waddington (2007); Rowcliffe and others (2008)",
+  "sure": 0.96
+ },
+ {
+  "n": 226,
+  "side_a": "X-ray computer tomography of the body",
+  "field_a": "biology and medicine",
+  "side_b": "Travel times of earthquake waves through the mantle",
+  "field_b": "earth and climate",
+  "pairs": [
+   "tissue absorption = slowness of rock",
+   "ray through the body = path of the wave",
+   "weakening = delay",
+   "image = map of slow and fast rock"
+  ],
+  "rule": "Each measurement is the sum of a local property along one ray.",
+  "known_result": "Missing directions blur the image along the rays: explains smearing under regions without quakes.",
+  "stated_by": "Dziewonski, Aki; Cormack and Hounsfield; named after medical tomography",
+  "sure": 0.96
+ },
+ {
+  "n": 227,
+  "side_a": "Magnetic resonance imaging",
+  "field_a": "biology and medicine",
+  "side_b": "Radio telescope made of many dishes",
+  "field_b": "physics",
+  "pairs": [
+   "gradient times duration = distance between two dishes",
+   "signal = correlation of two dishes",
+   "tissue image = map of the sky",
+   "sparse sampling = missing distances"
+  ],
+  "rule": "Each measurement gives one spatial frequency of the picture.",
+  "known_result": "Artefacts and reconstruction from incomplete sampling are the same: methods are exchanged.",
+  "stated_by": "known in both fields (compressed sensing papers)",
+  "sure": 0.94
+ },
+ {
+  "n": 228,
+  "side_a": "Chemical waves in a dish (Belousov-Zhabotinsky)",
+  "field_a": "chemistry",
+  "side_b": "Excitation waves in heart muscle",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "reacting front = excitation front",
+   "diffusion of acid = spread of current",
+   "recovery of the mixture = refractory time",
+   "rotating spiral = arrhythmia"
+  ],
+  "rule": "Edge speed equals flat-edge speed minus a spreading constant times curvature.",
+  "known_result": "Critical radius diffusion over speed: smaller stimulated spots die out; explains spiral cores.",
+  "stated_by": "Winfree; Keener and Tyson (1986)",
+  "sure": 0.88
+ },
+ {
+  "n": 229,
+  "side_a": "Mussels gathering into patterned beds",
+  "field_a": "ecology",
+  "side_b": "Alloy separating into two phases (Cahn-Hilliard)",
+  "field_b": "engineering",
+  "pairs": [
+   "mussel density = concentration",
+   "density-dependent crawling = chemical potential",
+   "bare mud = poor phase",
+   "clumps = rich phase"
+  ],
+  "rule": "Conserved amount flows up its own gradient between two densities and pays for sharp borders.",
+  "known_result": "Pattern coarsens with time to the power one third, unlike birth-death patterns of fixed size.",
+  "stated_by": "Quan-Xing Liu and others (2013)",
+  "sure": 0.93
+ },
+ {
+  "n": 230,
+  "side_a": "Hybrid zone between two races with weak hybrids",
+  "field_a": "biology and medicine",
+  "side_b": "Domain wall in a magnet or ordered alloy",
+  "field_b": "physics",
+  "pairs": [
+   "gene frequency = magnetisation",
+   "weakness of hybrids = energy barrier",
+   "wandering of animals = stiffness",
+   "trapped zone = pinned wall"
+  ],
+  "rule": "Spreading plus two stable states gives a border of fixed width.",
+  "known_result": "Width is root of spread over selection; borders straighten and stick where density is low.",
+  "stated_by": "Bazykin (1969), Barton (1979); Allen and Cahn (1979); link recalled, author not sure",
+  "sure": 0.93
+ },
+ {
+  "n": 231,
+  "side_a": "Memory cell made of two cross-coupled inverters",
+  "field_a": "computing",
+  "side_b": "Genetic toggle switch of two mutually repressing genes",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "node voltage = protein level",
+   "inverter curve = repression curve",
+   "stored bit = active gene",
+   "write pulse = inducer"
+  ],
+  "rule": "Each of two units decays and is suppressed by the other along an S-curve.",
+  "known_result": "Two stable states only if loop gain exceeds one at the middle crossing: needs cooperative repression.",
+  "stated_by": "Gardner, Cantor and Collins (2000)",
+  "sure": 0.9
+ },
+ {
+  "n": 232,
+  "side_a": "Force of a muscle against shortening speed (Huxley)",
+  "field_a": "biology and medicine",
+  "side_b": "Rubber sliding on a hard surface (molecular bonds)",
+  "field_b": "engineering",
+  "pairs": [
+   "cross-bridge = molecular bond",
+   "attachment and detachment = bonding and breaking",
+   "shortening speed = sliding speed",
+   "muscle force = friction"
+  ],
+  "rule": "Links form, are stretched by steady motion and let go at stretch-dependent rates.",
+  "known_result": "Stationary bond distribution yields force against speed on both sides.",
+  "stated_by": "Schallamach (1963); Srinivasan and Walcott (2009)",
+  "sure": 0.85
+ },
+ {
+  "n": 233,
+  "side_a": "Bone adapting to load (Wolff, Huiskes)",
+  "field_a": "biology and medicine",
+  "side_b": "Computer-designed lightest structure (topology optimisation)",
+  "field_b": "engineering",
+  "pairs": [
+   "bone density = material density",
+   "strain energy per mass = design signal",
+   "set value = Lagrange multiplier",
+   "struts in bone = struts in design"
+  ],
+  "rule": "Add substance where stored work per mass exceeds a target, remove it where lower.",
+  "known_result": "Process settles at stiffest form for given mass: explains strut directions along main stresses.",
+  "stated_by": "Huiskes and others (1987); Bendsoe; commonly noted",
+  "sure": 0.86
+ },
+ {
+  "n": 234,
+  "side_a": "Vibrations of atoms in a crystal row",
+  "field_a": "physics",
+  "side_b": "Electrical low-pass filter of coils and capacitors",
+  "field_b": "engineering",
+  "pairs": [
+   "atom mass = coil",
+   "bond = capacitor",
+   "displacement = charge",
+   "highest lattice frequency = cut-off frequency"
+  ],
+  "rule": "Equal cells in a row pass waves only below a highest frequency.",
+  "known_result": "Two kinds of masses give a forbidden band: row with alternating coils is a band filter.",
+  "stated_by": "Leon Brillouin (1946); Kelvin, Campbell",
+  "sure": 0.98
+ },
+ {
+  "n": 235,
+  "side_a": "Magnetic flux quantum moving in a long Josephson contact",
+  "field_a": "physics",
+  "side_b": "Dislocation moving in a crystal (Frenkel-Kontorova)",
+  "field_b": "engineering",
+  "pairs": [
+   "phase difference = displacement of atoms",
+   "flux quantum = dislocation",
+   "bias current = shear stress",
+   "Swihart velocity = speed of sound"
+  ],
+  "rule": "Wave equation with a pull back like the sine of the deviation.",
+  "known_result": "Moving kinks shorten and gain energy near limiting speed: neither flux nor dislocation passes it.",
+  "stated_by": "Frenkel and Kontorova (1938); Scott; soliton textbooks",
+  "sure": 0.93
+ },
+ {
+  "n": 236,
+  "side_a": "Internal waves of great length in the sea",
+  "field_a": "earth and climate",
+  "side_b": "Ion-sound pulses in a plasma",
+  "field_b": "physics",
+  "pairs": [
+   "height of the wave = ion density surplus",
+   "layer depth = Debye length",
+   "long wave speed = ion sound speed",
+   "lone wave = lone pulse"
+  ],
+  "rule": "Weak steepening is balanced by weak dispersion.",
+  "known_result": "Taller pulses run faster, are narrower, and pass through each other unchanged.",
+  "stated_by": "Washimi and Taniuti (1966); Zabusky and Kruskal (1965)",
+  "sure": 0.96
+ },
+ {
+  "n": 237,
+  "side_a": "Rogue waves on the ocean",
+  "field_a": "earth and climate",
+  "side_b": "Light pulses in glass fibres",
+  "field_b": "engineering",
+  "pairs": [
+   "wave envelope = light envelope",
+   "steepness effect = intensity-dependent refraction",
+   "group dispersion = fibre dispersion",
+   "rogue wave = extreme light spike"
+  ],
+  "rule": "Slow outline of a wave train spreads, with phase shift growing with squared height.",
+  "known_result": "Even wave trains break up by themselves; fibre experiments show the Peregrine wave at three times the background.",
+  "stated_by": "Benjamin and Feir, Zakharov, Hasegawa; Solli (2007), Kibler (2010)",
+  "sure": 0.96
+ },
+ {
+  "n": 238,
+  "side_a": "Liquid between two cylinders turning at unequal speed",
+  "field_a": "engineering",
+  "side_b": "Air or water layer heated from below",
+  "field_b": "earth and climate",
+  "pairs": [
+   "gradient of angular momentum = temperature gradient",
+   "Taylor number = Rayleigh number",
+   "ring vortices = convection rolls",
+   "viscosity = viscosity and conduction"
+  ],
+  "rule": "Layer top-heavy in a driving quantity overturns when drive beats two diffusions.",
+  "known_result": "Critical number 1708 holds for both (narrow gap, nearly equal rotation).",
+  "stated_by": "Jeffreys (1928); G. I. Taylor (1923)",
+  "sure": 0.94
+ },
+ {
+  "n": 239,
+  "side_a": "Soap foam coarsening between glass plates (von Neumann)",
+  "field_a": "physics",
+  "side_b": "Metal grains growing during annealing (Mullins)",
+  "field_b": "engineering",
+  "pairs": [
+   "bubble = grain",
+   "gas passing the film = atoms crossing the boundary",
+   "film tension = boundary energy",
+   "number of neighbours = number of neighbours"
+  ],
+  "rule": "Area of a cell changes in proportion to number of neighbours minus six.",
+  "known_result": "Cells with fewer than six neighbours vanish: mean area grows linearly with time.",
+  "stated_by": "von Neumann (1952), at a metals meeting; Mullins (1956); C. S. Smith",
+  "sure": 0.97
+ },
+ {
+  "n": 240,
+  "side_a": "Small bones and eardrum of the middle ear",
+  "field_a": "biology and medicine",
+  "side_b": "Electric transformer between two circuits",
+  "field_b": "engineering",
+  "pairs": [
+   "force on eardrum = primary voltage",
+   "movement = current",
+   "area and lever ratio = turns ratio",
+   "inner-ear fluid = load"
+  ],
+  "rule": "Push rises as flow falls by the same ratio, their product kept.",
+  "known_result": "Load seen from outside changes with ratio squared: ratio needed to match air to fluid.",
+  "stated_by": "Helmholtz; Zwislocki; standard in hearing science",
+  "sure": 0.96
+ },
+ {
+  "n": 241,
+  "side_a": "Red blood cells sticking into stacks",
+  "field_a": "biology and medicine",
+  "side_b": "Smoke or cloud particles clumping together (Smoluchowski)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "cell = particle",
+   "stack = clump",
+   "meeting rate = collision kernel",
+   "sedimentation = fallout"
+  ],
+  "rule": "Clusters merge pairwise at rates proportional to both numbers.",
+  "known_result": "Number of clusters falls as one over one plus time over half-time.",
+  "stated_by": "Smoluchowski (1916); Samsel and Perelson (1982)",
+  "sure": 0.92
+ },
+ {
+  "n": 242,
+  "side_a": "Ice ages answering weak orbital changes (Benzi)",
+  "field_a": "earth and climate",
+  "side_b": "Electronic trigger with weak signal and added noise",
+  "field_b": "engineering",
+  "pairs": [
+   "warm and cold climate = two output states",
+   "orbital change = weak signal",
+   "weather = noise",
+   "jumps between climates = switching"
+  ],
+  "rule": "Weak periodic push and noise move a unit between two stable states.",
+  "known_result": "Best noise is where mean waiting time is half a period; more or less noise hides the signal.",
+  "stated_by": "Benzi and others (1981-82); Fauve and Heslot (1983)",
+  "sure": 0.9
+ },
+ {
+  "n": 243,
+  "side_a": "Cruise control that keeps correcting speed (integral control)",
+  "field_a": "engineering",
+  "side_b": "Bacterium adapting exactly to a constant scent (chemotaxis)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "speed error = deviation of receptor activity",
+   "accumulated error = methylation level",
+   "hill = scent level",
+   "set speed = resting activity"
+  ],
+  "rule": "Corrective action grows with accumulated error, so constant disturbances leave no lasting error.",
+  "known_result": "Exact return to rest under any constant disturbance requires such an accumulator somewhere in the cell.",
+  "stated_by": "Yi, Huang, Simon and Doyle (2000); Barkai and Leibler (1997)",
+  "sure": 0.97
+ },
+ {
+  "n": 244,
+  "side_a": "Residential segregation of two groups (variance ratio index)",
+  "field_a": "social science",
+  "side_b": "Genetic division of a species into subpopulations (Wright)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "district = subpopulation",
+   "share of a group = allele frequency",
+   "segregation index = fixation index",
+   "mixed neighbours missing = heterozygotes missing"
+  ],
+  "rule": "Variance of a share among parts divided by its greatest possible value.",
+  "known_result": "Index equals the relative shortfall of mixed pairs compared with complete mixing.",
+  "stated_by": "link recalled, author not sure; each index standard (Wright; Bell 1954, Duncan)",
+  "sure": 0.92
+ },
+ {
+  "n": 245,
+  "side_a": "Income inequality among persons (Theil index)",
+  "field_a": "economics and finance",
+  "side_b": "Diversity of species in a community (Shannon)",
+  "field_b": "ecology",
+  "pairs": [
+   "income share = share of a species",
+   "person = species",
+   "inequality = shortfall of diversity from its maximum",
+   "inequality between and within countries = diversity between and within sites"
+  ],
+  "rule": "Minus summed share times logarithm of share, exactly divisible into between-group and within-group parts.",
+  "known_result": "Splits exactly into a between-group and a within-group part.",
+  "stated_by": "no statement of this link recalled; each side standard (Henri Theil (1967) from information theory)",
+  "sure": 0.92
+ },
+ {
+  "n": 246,
+  "side_a": "Entropy of mixing of ideal gases or alloys",
+  "field_a": "chemistry",
+  "side_b": "Diversity of species in a community (Shannon)",
+  "field_b": "ecology",
+  "pairs": [
+   "mole fraction = share of a species",
+   "mixing entropy = diversity",
+   "pure substance = monoculture",
+   "equal mixture = perfect evenness"
+  ],
+  "rule": "Minus summed share times logarithm of share, exactly divisible into between-group and within-group parts.",
+  "known_result": "Greatest at equal shares; adding a trace of a new kind raises it disproportionately.",
+  "stated_by": "commonly noted (Margalef 1950s)",
+  "sure": 0.93
+ },
+ {
+  "n": 247,
+  "side_a": "Failure of a part whose strength and load both vary",
+  "field_a": "engineering",
+  "side_b": "Preferring one of two things on repeated comparison (Thurstone)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "strength = appeal of thing one",
+   "load = appeal of thing two",
+   "failure = reversed preference",
+   "safety index = distance on the scale"
+  ],
+  "rule": "Chance that one fluctuating quantity exceeds another: mean gap over combined spread.",
+  "known_result": "Observed frequencies turn into distances by the inverse normal curve; safety index is such a distance.",
+  "stated_by": "no statement of this link recalled; each side standard (Thurstone (1927); stress-strength reliability)",
+  "sure": 0.93
+ },
+ {
+  "n": 248,
+  "side_a": "Registers needed to compute an expression (Ershov number)",
+  "field_a": "computing",
+  "side_b": "Order of a stream in a river network (Horton-Strahler)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "variable = source stream",
+   "operation = confluence",
+   "registers for a part = stream order",
+   "whole expression = river mouth"
+  ],
+  "rule": "Joining takes the larger value, plus one if both are equal.",
+  "known_result": "Average for random trees grows as log to base four of the number of leaves.",
+  "stated_by": "Flajolet, Raoult and Vuillemin (1979); Viennot",
+  "sure": 0.96
+ },
+ {
+  "n": 249,
+  "side_a": "Which programs can be built from given packages (forward chaining)",
+  "field_a": "computing",
+  "side_b": "Which substances a cell can make from given nutrients (network scope)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "package = substance",
+   "build rule = reaction",
+   "dependencies = substrates",
+   "installed base = nutrients",
+   "target program = needed metabolite"
+  ],
+  "rule": "An item becomes available once all ingredients of one of its recipes are available.",
+  "known_result": "Linear-time algorithm finds everything reachable and the missing ingredient for any target.",
+  "stated_by": "Handorf, Ebenhoeh and Heinrich (2005); AND-OR graphs in computing",
+  "sure": 0.93
+ },
+ {
+  "n": 250,
+  "side_a": "Failures that bring down a plant (fault tree)",
+  "field_a": "engineering",
+  "side_b": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "component = enzyme",
+   "working path = flux route",
+   "minimal cut set = smallest deadly deletion",
+   "single point of failure = essential gene"
+  ],
+  "rule": "Smallest sets that hit every working route.",
+  "known_result": "Duality: cut sets follow from routes and the other way round; same algorithms rank weak points.",
+  "stated_by": "Klamt and Gilles (2004)",
+  "sure": 0.94
+ },
+ {
+  "n": 251,
+  "side_a": "Sound sampled at even steps (Nyquist limit)",
+  "field_a": "computing",
+  "side_b": "Vibration of atoms in a crystal (Brillouin zone)",
+  "field_b": "physics",
+  "pairs": [
+   "sample = atom",
+   "sampling interval = atom spacing",
+   "half the sampling rate = zone boundary",
+   "alias = equivalent wave vector"
+  ],
+  "rule": "Values at even steps cannot tell waves differing by whole multiples of the step frequency.",
+  "known_result": "All physical waves lie within half the step frequency: folding rule gives the equivalent wave.",
+  "stated_by": "Brillouin (1946) and later signal theory; commonly noted",
+  "sure": 0.96
+ },
+ {
+  "n": 252,
+  "side_a": "Length and bandwidth of a radio or sound pulse",
+  "field_a": "engineering",
+  "side_b": "Place and momentum of a quantum particle (Heisenberg)",
+  "field_b": "physics",
+  "pairs": [
+   "pulse length = spread in place",
+   "bandwidth = spread in momentum",
+   "carrier wave = matter wave",
+   "chirp = spreading wave packet"
+  ],
+  "rule": "Spread of a profile times spread of its wave content has a least value.",
+  "known_result": "Bell-shaped (Gaussian) profile reaches the limit: best pulse for sharp timing and narrow band.",
+  "stated_by": "Dennis Gabor (1946)",
+  "sure": 0.98
+ },
+ {
+  "n": 253,
+  "side_a": "Firm reinvesting all profit first, paying dividends at the end",
+  "field_a": "economics and finance",
+  "side_b": "Annual plant growing leaves first, then only seeds",
+  "field_b": "ecology",
+  "pairs": [
+   "capital = leaf mass",
+   "dividends = seeds",
+   "end of horizon = end of season",
+   "reinvestment = growth"
+  ],
+  "rule": "Linear growth and payout compete until a fixed end: all growth, then all payout.",
+  "known_result": "Switch comes one over growth rate before the end: predicts flowering time.",
+  "stated_by": "Dan Cohen (1971); optimal control textbooks",
+  "sure": 0.93
+ },
+ {
+  "n": 254,
+  "side_a": "Benefit felt from more money (Daniel Bernoulli)",
+  "field_a": "economics and finance",
+  "side_b": "Strength of a sensation (Weber-Fechner)",
+  "field_b": "brain and mind",
+  "pairs": [
+   "wealth = stimulus",
+   "benefit = sensation",
+   "just noticeable gain = just noticeable difference",
+   "subsistence level = absolute threshold"
+  ],
+  "rule": "Equal ratios give equal steps, so response is logarithmic.",
+  "known_result": "Halfway point is the geometric mean: certain sum worth an even chance of two sums.",
+  "stated_by": "Fechner (1860) cited Bernoulli (1738)",
+  "sure": 0.95
+ },
+ {
+  "n": 255,
+  "side_a": "Testing sensitivity of explosives by up-and-down drop heights",
+  "field_a": "engineering",
+  "side_b": "Finding the hearing threshold by up-and-down loudness",
+  "field_b": "brain and mind",
+  "pairs": [
+   "drop height = loudness",
+   "explosion = heard",
+   "no explosion = not heard",
+   "median height = threshold"
+  ],
+  "rule": "After a yes one step down, after a no one step up.",
+  "known_result": "Trials gather around the half-yes level; two yeses per step down shift it to 71 percent.",
+  "stated_by": "Dixon and Mood (1948); Levitt (1971)",
+  "sure": 0.96
+ },
+ {
+  "n": 256,
+  "side_a": "Position coded by grid cells of several spacings",
+  "field_a": "brain and mind",
+  "side_b": "Distance measured with several radio or light wavelengths",
+  "field_b": "engineering",
+  "pairs": [
+   "grid spacing = wavelength",
+   "phase of a cell group = measured phase",
+   "place = distance",
+   "error of whole period = ambiguity"
+  ],
+  "rule": "Only remainders after several periods are known; together they fix the value.",
+  "known_result": "Unambiguous range grows like the product of periods, but small phase errors can cause huge misplacements.",
+  "stated_by": "Fiete, Burak and Brookings (2008) (residue number system)",
+  "sure": 0.87
+ },
+ {
+  "n": 257,
+  "side_a": "Owl locating a sound by delay between its ears (Jeffress)",
+  "field_a": "brain and mind",
+  "side_b": "Locating a leak in a buried pipe with two microphones",
+  "field_b": "engineering",
+  "pairs": [
+   "ear = microphone",
+   "internal delay line = time shift",
+   "coincidence cell = product and sum",
+   "most active cell = correlation peak"
+  ],
+  "rule": "The shift that maximises the product of two recordings equals their delay.",
+  "known_result": "Pure tones give several equal peaks, broadband noise just one: explains the owl's errors with tones.",
+  "stated_by": "no statement of this link recalled; each side standard (Jeffress (1948); engineering side standard)",
+  "sure": 0.92
+ },
+ {
+  "n": 258,
+  "side_a": "Order of two building blocks in a copolymer (Mayo-Lewis)",
+  "field_a": "chemistry",
+  "side_b": "Sequence of wet and dry days (Gabriel-Neumann)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "block A = wet day",
+   "block B = dry day",
+   "chance of adding A after A = chance of rain after rain",
+   "block length = length of a wet spell"
+  ],
+  "rule": "Next element depends only on the present one.",
+  "known_result": "Run lengths are geometric with mean one over chance of change: gives expected dry spells.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 259,
+  "side_a": "Too bright stars in a survey with measuring errors (Eddington bias)",
+  "field_a": "physics",
+  "side_b": "Overrated effects of genes found by genome-wide search (winner's curse)",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "measured brightness = estimated effect",
+   "detection limit = significance limit",
+   "many faint stars = many tiny effects",
+   "corrected brightness = shrunken effect"
+  ],
+  "rule": "Expected true value is observed value plus noise variance times slope of log frequency.",
+  "known_result": "Formula corrects effects from observed values alone, without knowing the true distribution.",
+  "stated_by": "Eddington (1913, 1940); Robbins, Efron (2011, Tweedie formula)",
+  "sure": 0.93
+ },
+ {
+  "n": 260,
+  "side_a": "Keys shared among servers at random points of a ring (consistent hashing)",
+  "field_a": "computing",
+  "side_b": "Resources shared among species (MacArthur broken stick)",
+  "field_b": "ecology",
+  "pairs": [
+   "server = species",
+   "stretch of the ring = share of the niche",
+   "keys stored = abundance",
+   "most loaded server = commonest species"
+  ],
+  "rule": "A whole is cut at random points; each unit gets one piece.",
+  "known_result": "Largest share is about log n over n: load is uneven without many points per server.",
+  "stated_by": "no statement of this link recalled; each side standard (MacArthur (1957); Karger and others (1997))",
+  "sure": 0.93
+ },
+ {
+  "n": 261,
+  "side_a": "Expected volatility between two dates, from option prices",
+  "field_a": "economics and finance",
+  "side_b": "Seismic velocity of one rock layer, from reflections (Dix)",
+  "field_b": "earth and climate",
+  "pairs": [
+   "expiry date = travel time",
+   "quoted volatility = root-mean-square velocity",
+   "volatility between two dates = velocity of the layer",
+   "impossible quotes = impossible layers"
+  ],
+  "rule": "Squared average times span is the running sum of squared local values.",
+  "known_result": "Dix formula: difference of squared average times span, over the span, gives the layer's value.",
+  "stated_by": "no statement of this link recalled; each side standard (C. H. Dix (1955))",
+  "sure": 0.95
+ },
+ {
+  "n": 262,
+  "side_a": "Pooled blood tests for a rare infection (Dorfman)",
+  "field_a": "biology and medicine",
+  "side_b": "Leak testing of many sealed devices in one chamber",
+  "field_b": "engineering",
+  "pairs": [
+   "blood sample = device",
+   "mixture = common chamber",
+   "positive pool = leak found",
+   "retest of each = single leak test"
+  ],
+  "rule": "Test a group together; only if it fails test each member.",
+  "known_result": "Best group size is about one over root of the fault rate.",
+  "stated_by": "Dorfman (1943); Sobel and Groll (1959)",
+  "sure": 0.9
+ },
+ {
+  "n": 263,
+  "side_a": "Best-matching stretch in two gene sequences (score statistics)",
+  "field_a": "biology and medicine",
+  "side_b": "Longest waiting time in a single-server queue",
+  "field_b": "computing",
+  "pairs": [
+   "running score = waiting time",
+   "match = long service",
+   "mismatch = gap between arrivals",
+   "best local score = longest wait"
+  ],
+  "rule": "Level rises by random jumps, falls steadily, and is held at zero.",
+  "known_result": "Exponential tail of extreme waits gives the chance that a match arises by luck.",
+  "stated_by": "Iglehart (1972); Karlin and Altschul (1990)",
+  "sure": 0.88
+ },
+ {
+  "n": 264,
+  "side_a": "Faults of a program found one after another (Jelinski-Moranda)",
+  "field_a": "computing",
+  "side_b": "Fish removed from a pond by repeated catches (Leslie, DeLury)",
+  "field_b": "ecology",
+  "pairs": [
+   "remaining faults = remaining fish",
+   "failure rate = catch per effort",
+   "repaired faults = cumulative catch",
+   "first number of faults = first stock"
+  ],
+  "rule": "Yield per effort is proportional to what is left, falling linearly with total removed.",
+  "known_result": "Extending the straight line to zero yield gives the original number.",
+  "stated_by": "link recalled, author not sure; removal sampling noted in software reliability",
+  "sure": 0.95
+ },
+ {
+  "n": 265,
+  "side_a": "Gas field emptied by production (pressure decline)",
+  "field_a": "engineering",
+  "side_b": "Fish removed from a pond by repeated catches (Leslie, DeLury)",
+  "field_b": "ecology",
+  "pairs": [
+   "pressure = catch per effort",
+   "gas produced = cumulative catch",
+   "gas in place = first stock",
+   "inflow of water = immigration"
+  ],
+  "rule": "Yield per effort is proportional to what is left, falling linearly with total removed.",
+  "known_result": "Straight line extended to zero gives original content; upward bend reveals inflow from outside.",
+  "stated_by": "no statement of this link recalled; each side standard",
+  "sure": 0.93
+ },
+ {
+  "n": 266,
+  "side_a": "Shares of two phases in an alloy (lever rule)",
+  "field_a": "engineering",
+  "side_b": "Share of old ground water in a river flood, from isotopes",
+  "field_b": "earth and climate",
+  "pairs": [
+   "overall composition = isotope value of the river",
+   "compositions of two phases = values of rain and ground water",
+   "share of a phase = share of a source",
+   "third phase = third source"
+  ],
+  "rule": "A mixture lies between two ends; shares are inversely proportional to its distances.",
+  "known_result": "Share is distance to the other end over the whole distance; a third source needs a second tracer.",
+  "stated_by": "no statement of this link recalled; each side standard (both textbook mass balances)",
+  "sure": 0.93
+ },
+ {
+  "n": 267,
+  "side_a": "Profit as a function of price instead of output",
+  "field_a": "economics and finance",
+  "side_b": "Gibbs energy as a function of pressure instead of volume",
+  "field_b": "physics",
+  "pairs": [
+   "price = pressure",
+   "output = volume (with sign)",
+   "cost function = energy",
+   "profit function = minus free energy"
+  ],
+  "rule": "One curve is described by its tangents: slope becomes the new variable.",
+  "known_result": "Derivative by price is the output, as derivative by pressure is the volume (Hotelling lemma).",
+  "stated_by": "Samuelson; duality theory in economics",
+  "sure": 0.92
+ },
+ {
+  "n": 268,
+  "side_a": "Best saving path of a nation without discounting (Ramsey)",
+  "field_a": "economics and finance",
+  "side_b": "Motion of a body under conservative forces",
+  "field_b": "physics",
+  "pairs": [
+   "capital = position",
+   "saving = velocity",
+   "utility shortfall minus value of saving = energy",
+   "optimal plan = path of least action"
+  ],
+  "rule": "Path makes a sum over time stationary; one combination stays constant along it.",
+  "known_result": "Energy conservation yields the saving rule at once: saving times marginal utility equals shortfall from bliss.",
+  "stated_by": "Ramsey (1928); Samuelson (1970); Weitzman (1976)",
+  "sure": 0.9
+ },
+ {
+  "n": 269,
+  "side_a": "Surface waves stopped by a counter-current in a channel",
+  "field_a": "engineering",
+  "side_b": "Light at the horizon of a white or black hole",
+  "field_b": "physics",
+  "pairs": [
+   "current = infalling space",
+   "wave speed = speed of light",
+   "line where both are equal = horizon",
+   "blocked waves = trapped light"
+  ],
+  "rule": "Waves in a moving medium cannot pass where it moves as fast as they do.",
+  "known_result": "Pairing of waves at the horizon with exponential ratio (Hawking) was measured in water.",
+  "stated_by": "Unruh (1981); Schuetzhold and Unruh (2002); Rousseaux; Weinfurtner and others (2011)",
+  "sure": 0.92
+ },
+ {
+  "n": 270,
+  "side_a": "Wealth growing by luck and shared by exchange (Bouchaud-Mezard)",
+  "field_a": "economics and finance",
+  "side_b": "Elastic line in a disordered material (directed polymer)",
+  "field_b": "physics",
+  "pairs": [
+   "person = site",
+   "wealth = summed weight of all lines ending there",
+   "luck = random energy",
+   "exchange = stiffness of the line"
+  ],
+  "rule": "Each unit is multiplied by its own random factor and mixed with the others.",
+  "known_result": "Frozen phase: with little exchange few sites hold nearly everything.",
+  "stated_by": "Bouchaud and Mezard (2000)",
+  "sure": 0.92
+ },
+ {
+  "n": 271,
+  "side_a": "Server farm where failed machines pass their load to the rest",
+  "field_a": "computing",
+  "side_b": "Rope of parallel fibres under a load (fibre bundle)",
+  "field_b": "engineering",
+  "pairs": [
+   "server = fibre",
+   "capacity of a server = strength of a fibre",
+   "total traffic = load on the rope",
+   "wave of overloads = wave of breaks"
+  ],
+  "rule": "Total load is shared equally by survivors; each fails when its share exceeds its capacity.",
+  "known_result": "Greatest bearable load is the maximum of share times fraction stronger than it; collapse beyond is sudden.",
+  "stated_by": "Daniels (1945) for fibres; Yagan (2015), Pahwa and others (2014) for grids",
+  "sure": 0.93
+ },
+ {
+  "n": 272,
+  "side_a": "Magnetic flux held in a hard superconductor (Bean)",
+  "field_a": "physics",
+  "side_b": "Dry sand heap at its steepest slope",
+  "field_b": "earth and climate",
+  "pairs": [
+   "flux density = height of the sand",
+   "critical current = steepest slope",
+   "flux jump = avalanche",
+   "magnetised state after field removal = heap after digging the edge"
+  ],
+  "rule": "Slope can nowhere exceed a critical value; where it would, content moves until it fits.",
+  "known_result": "Profiles have constant slope and remember history: heap drawings give magnetisation curves.",
+  "stated_by": "P. G. de Gennes (1966); Bean (1962)",
+  "sure": 0.95
+ },
+ {
+  "n": 273,
+  "side_a": "Steel bar twisted until it yields everywhere",
+  "field_a": "engineering",
+  "side_b": "Dry sand heap at its steepest slope",
+  "field_b": "earth and climate",
+  "pairs": [
+   "stress function = height of the sand",
+   "yield stress = steepest slope",
+   "cross-section = base plate",
+   "ridge line = line of stress jump"
+  ],
+  "rule": "Slope can nowhere exceed a critical value; where it would, content moves until it fits.",
+  "known_result": "Twice the volume of the heap on that base gives the greatest twisting moment.",
+  "stated_by": "Arpad Nadai (1923)",
+  "sure": 0.96
+ },
+ {
+  "n": 274,
+  "side_a": "Mixed embryonic cells sorting into layers (Steinberg)",
+  "field_a": "biology and medicine",
+  "side_b": "Two liquids that do not mix, such as oil and water",
+  "field_b": "chemistry",
+  "pairs": [
+   "tissue = liquid",
+   "cell adhesion = molecular attraction",
+   "tissue surface tension = liquid surface tension",
+   "inner tissue = liquid with higher surface tension"
+  ],
+  "rule": "Arrangement settles that minimises border areas weighted by border tension.",
+  "known_result": "Measured surface tensions predict which kind ends inside, and that order is transitive.",
+  "stated_by": "Malcolm Steinberg (1963); Foty and others (1996)",
+  "sure": 0.93
+ },
+ {
+  "n": 275,
+  "side_a": "Finding the hidden tree of routers from losses at the receivers",
+  "field_a": "computing",
+  "side_b": "Finding the family tree of species from their differences",
+  "field_b": "biology and medicine",
+  "pairs": [
+   "receiver = living species",
+   "router = common ancestor",
+   "loss on a link = changes on a branch",
+   "joint losses = shared changes"
+  ],
+  "rule": "Distances between end points add up along the branches of a hidden tree.",
+  "known_result": "Neighbour-joining recovers tree and branch values from pairwise distances alone.",
+  "stated_by": "network tomography literature (Duffield and others; Ni and others 2010)",
+  "sure": 0.93
+ },
+ {
+  "n": 276,
+  "side_a": "Flow of a stretchy polymer solution between turning cylinders",
+  "field_a": "chemistry",
+  "side_b": "Gas disc threaded by magnetic field around a star",
+  "field_b": "physics",
+  "pairs": [
+   "polymer stress = magnetic tension",
+   "polymer chains = field lines",
+   "slow relaxation = good conductivity",
+   "elastic instability = magnetorotational instability"
+  ],
+  "rule": "Lines carried and stretched by the flow pull back on it along their direction.",
+  "known_result": "Stability conditions of discs can be tested with polymer fluids in the laboratory.",
+  "stated_by": "Ogilvie and Proctor (2003); Ogilvie and Potter (2008); Boldyrev and others (2009)",
+  "sure": 0.92
+ },
+ {
+  "n": 277,
+  "side_a": "Waves running only eastward along the equator (Kelvin, Yanai)",
+  "field_a": "earth and climate",
+  "side_b": "Electrons running one way along the edge of a topological insulator",
+  "field_b": "physics",
+  "pairs": [
+   "change of sign of the Coriolis effect = edge between two materials",
+   "wave band = electron band",
+   "eastward waves = edge states",
+   "storms and islands = impurities"
+  ],
+  "rule": "Number of one-way border waves equals the jump of a whole-number index across the border.",
+  "known_result": "Two such waves must exist and survive disturbances, because the index jumps by two.",
+  "stated_by": "Delplace, Marston and Venaille (2017)",
+  "sure": 0.9
+ },
+ {
+  "n": 278,
+  "side_a": "Bacteria or insects running straight and turning back at random",
+  "field_a": "biology and medicine",
+  "side_b": "Signal on a line with resistance (telegraph equation)",
+  "field_b": "engineering",
+  "pairs": [
+   "running speed = signal speed",
+   "turning rate = resistance over inductance",
+   "density of animals = voltage",
+   "net stream of animals = current"
+  ],
+  "rule": "Two coupled quantities pass as waves; mismatch of their ratio causes reflection.",
+  "known_result": "Spreads as a wave at first and as diffusion later; crossover time is one over turning rate.",
+  "stated_by": "Goldstein (1951); Mark Kac (1956/1974)",
+  "sure": 0.93
+ }
+]

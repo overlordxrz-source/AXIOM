@@ -1,0 +1,246 @@
+[
+ {
+  "card": "001",
+  "side_a": "Electron stuck in a disordered thin wire",
+  "side_b": "Water waves stopped by an irregular sea bed",
+  "pairs": [
+   "random impurities = random bed steps",
+   "electron energy = wave frequency",
+   "resistance growth = loss of transmitted wave"
+  ],
+  "rule": "Repeated random scattering along a line traps waves exponentially",
+  "known_result": "Transmission falls exponentially with length even without any absorption."
+ },
+ {
+  "card": "002",
+  "side_a": "Oxygen passing into blood in fish gills",
+  "side_b": "Heat passing between two opposite streams in an exchanger",
+  "pairs": [
+   "oxygen pressure = temperature",
+   "water and blood = hot and cold stream",
+   "gill diffusing capacity = heat transfer area times coefficient"
+  ],
+  "rule": "Exchange between two counter-running lines in proportion to local difference",
+  "known_result": "Transfer-unit formula gives the efficiency and why opposite flow beats parallel flow."
+ },
+ {
+  "card": "003",
+  "side_a": "Salt or an element dissolved in the ocean",
+  "side_b": "Goods held in a warehouse",
+  "pairs": [
+   "amount in ocean = stock",
+   "river input = deliveries per time",
+   "residence time = mean storage time"
+  ],
+  "rule": "Mean number present equals entry rate times mean stay",
+  "known_result": "Stock over throughput gives mean stay without following any single item."
+ },
+ {
+  "card": "004",
+  "side_a": "Thin coating that removes glare from a lens",
+  "side_b": "Quarter-wave section matching two electrical lines",
+  "pairs": [
+   "refractive index = line admittance",
+   "coating thickness = section length",
+   "glare = returned signal"
+  ],
+  "rule": "Reflected share is impedance difference over impedance sum",
+  "known_result": "A quarter-wave layer of geometric-mean impedance cancels the reflection."
+ },
+ {
+  "card": "005",
+  "side_a": "Eastward-only waves along the equator",
+  "side_b": "One-way currents along the edge of a topological insulator",
+  "pairs": [
+   "Coriolis effect = magnetic field",
+   "equator = edge between two materials",
+   "sign change of rotation = change of band number"
+  ],
+  "rule": "Difference of bulk integers equals number of one-way boundary waves",
+  "known_result": "Such waves cannot be scattered back or removed by smooth disturbances."
+ },
+ {
+  "card": "006",
+  "side_a": "Bulging artery wall",
+  "side_b": "Boiler or pipe wall under pressure",
+  "pairs": [
+   "blood pressure = steam pressure",
+   "artery radius = boiler radius",
+   "wall thickness = plate thickness"
+  ],
+  "rule": "Hoop stress equals inner push times radius over thickness",
+  "known_result": "Stress rises as the bulge grows, so danger increases with diameter."
+ },
+ {
+  "card": "007",
+  "side_a": "Cost of aircraft falling with number built (Wright)",
+  "side_b": "Time for a task falling with practice (power law of practice)",
+  "pairs": [
+   "aircraft built = repetitions",
+   "unit cost = time per task",
+   "learning rate of a factory = exponent of practice",
+   "new model = new task"
+  ],
+  "rule": "Each doubling of experience cuts effort by the same fraction.",
+  "known_result": "Straight line on log paper: early trials predict effort after a thousand repetitions."
+ },
+ {
+  "card": "008",
+  "side_a": "steady heat conduction through a wall of several layers",
+  "side_b": "current through resistors in a row",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "thickness over conductivity = resistance"
+  ],
+  "rule": "the same stream passes every layer; each takes a drop proportional to it",
+  "known_result": "resistances in a row add up, which gives the heat loss through the wall"
+ },
+ {
+  "card": "009",
+  "side_a": "Crop limited by the scarcest nutrient",
+  "side_b": "Production needing inputs in fixed proportions",
+  "pairs": [
+   "nutrient supply = input available",
+   "nutrient need per kilogram = input coefficient",
+   "limiting nutrient = bottleneck input"
+  ],
+  "rule": "Output is the smallest of the ratios supply over need",
+  "known_result": "Only the scarcest item has a marginal value; the others are worth zero."
+ },
+ {
+  "card": "010",
+  "side_a": "Double helix or protein helix melting",
+  "side_b": "Magnetic chain with neighbour coupling",
+  "pairs": [
+   "helical or open unit = spin up or down",
+   "cooperativity = coupling",
+   "melting bias = magnetic field"
+  ],
+  "rule": "Two-state units in a row, favouring equal neighbours",
+  "known_result": "Exact chain solution gives the melting curve and mean length of helical stretches."
+ },
+ {
+  "card": "011",
+  "side_a": "grip of a sliding brake block",
+  "side_b": "drag in a thin film of oil between two plates",
+  "pairs": [
+   "pressing force = film pressure",
+   "sliding speed = sliding speed",
+   "brake force = drag"
+  ],
+  "rule": "resisting force proportional to the pressing force and independent of the speed",
+  "known_result": "drag of the oil film stays the same when the speed doubles"
+ },
+ {
+  "card": "012",
+  "side_a": "Genetic difference between populations",
+  "side_b": "Residential segregation of a minority",
+  "pairs": [
+   "population = neighbourhood",
+   "gene variant frequency = minority share",
+   "loss of mixed genotypes = loss of mixed contact"
+  ],
+  "rule": "Variance of shares between groups over p(1-p)",
+  "known_result": "Equals the shortfall of mixed random pairs within groups, whatever the group sizes."
+ },
+ {
+  "card": "013",
+  "side_a": "Profit as a function of price instead of output",
+  "side_b": "Gibbs energy as a function of pressure instead of volume",
+  "pairs": [
+   "price = pressure",
+   "output = volume (with sign)",
+   "cost function = energy",
+   "profit function = minus free energy"
+  ],
+  "rule": "One curve is described by its tangents: slope becomes the new variable.",
+  "known_result": "Derivative by price is the output, as derivative by pressure is the volume (Hotelling lemma)."
+ },
+ {
+  "card": "014",
+  "side_a": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "side_b": "lowest energy of spins with couplings of both signs",
+  "pairs": [
+   "part = direction of a spin",
+   "weight = minus the coupling",
+   "cut weight = energy, reversed"
+  ],
+  "rule": "two-valued units; best sum of pairwise wishes to be alike or different",
+  "known_result": "lowest energy of the spins gives the largest cut"
+ },
+ {
+  "card": "015",
+  "side_a": "Work done by a computer against number of processors (Gunther)",
+  "side_b": "Enzyme slowed by too much of its substrate (Haldane, Andrews)",
+  "pairs": [
+   "processors = substrate concentration",
+   "throughput = reaction rate",
+   "waiting for shared parts = saturation",
+   "keeping copies consistent = second, blocking molecule"
+  ],
+  "rule": "Output is x over a quadratic in x: rises, peaks and falls.",
+  "known_result": "Peak at root of constant over quadratic coefficient: gives the best number of processors from few measurements."
+ },
+ {
+  "card": "016",
+  "side_a": "Decoding a sparse check code by passing messages",
+  "side_b": "Magnet treated with neighbour-exact mean fields",
+  "pairs": [
+   "message = local field from one neighbour",
+   "bit = spin",
+   "parity check = multi-spin coupling"
+  ],
+  "rule": "Local beliefs exchanged along links until they agree",
+  "known_result": "Fixed points are stationary points of the Bethe free energy; exact without loops."
+ },
+ {
+  "card": "017",
+  "side_a": "Slow creep of hot rock in the Earth's mantle",
+  "side_b": "Rubber block under load",
+  "pairs": [
+   "velocity = displacement",
+   "viscosity = shear stiffness",
+   "strain rate = strain",
+   "pressure = pressure"
+  ],
+  "rule": "k\u2207\u00b2u = \u2207p \u2212 load, \u2207\u00b7u = 0",
+  "known_result": "Any solution for incompressible rubber gives the slow flow with the same boundary values."
+ },
+ {
+  "card": "018",
+  "side_a": "Water vapour leaving a leaf in wind",
+  "side_b": "Heat leaving a hot plate in air stream",
+  "pairs": [
+   "vapour difference = temperature difference",
+   "vapour diffusivity = thermal diffusivity",
+   "Sherwood number = Nusselt number"
+  ],
+  "rule": "Passive quantity carried by the same flow follows the same law",
+  "known_result": "Measured transfer of one gives the other after one power correction."
+ },
+ {
+  "card": "019",
+  "side_a": "net heat radiated between two hot plates",
+  "side_b": "current through an ordinary resistor",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "emissivity = conductance"
+  ],
+  "rule": "stream proportional to a difference",
+  "known_result": "doubling the temperature difference doubles the heat radiated"
+ },
+ {
+  "card": "020",
+  "side_a": "Cutting ordered lengths from standard steel bars",
+  "side_b": "Placing programs of given size on servers",
+  "pairs": [
+   "bar = server",
+   "ordered length = program demand",
+   "waste = idle capacity"
+  ],
+  "rule": "Items of given sizes into the fewest containers of equal size",
+  "known_result": "Largest-first filling needs at most 11/9 of the optimum plus a constant."
+ }
+]

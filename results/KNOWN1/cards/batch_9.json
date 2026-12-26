@@ -1,0 +1,251 @@
+[
+ {
+  "card": "161",
+  "side_a": "Radio antenna array suppressing interference",
+  "side_b": "Portfolio of least risk with a required return",
+  "pairs": [
+   "weight of an antenna = share of a stock",
+   "received noise covariance = return covariance",
+   "wanted direction = expected returns",
+   "output noise power = portfolio risk"
+  ],
+  "rule": "minimise the variance of a weighted sum with one weighted sum held fixed",
+  "known_result": "Capon's solution and its loading remedy for poor estimates give stable portfolios."
+ },
+ {
+  "card": "162",
+  "side_a": "Weak acid splitting in water",
+  "side_b": "Hydrogen gas ionised in a star",
+  "pairs": [
+   "acid molecule = neutral atom",
+   "split share = ionised share",
+   "acidity constant = Saha function of temperature"
+  ],
+  "rule": "Product of two partners over the unsplit remainder is constant",
+  "known_result": "Dilution increases the split share, so thin outer layers ionise at lower temperature."
+ },
+ {
+  "card": "163",
+  "side_a": "Cleaning a noisy black-and-white picture",
+  "side_b": "Lowest-energy state of a magnet with random local fields",
+  "pairs": [
+   "pixel = spin",
+   "noisy grey value = local field",
+   "smoothness reward = coupling"
+  ],
+  "rule": "Cheapest cut separating two poles equals the greatest flow between them",
+  "known_result": "Exact optimum found in polynomial time by flow algorithms."
+ },
+ {
+  "card": "164",
+  "side_a": "Earth's crust bending under a volcano",
+  "side_b": "Railway rail bending under a wheel",
+  "pairs": [
+   "crust stiffness = rail stiffness",
+   "buoyancy of the mantle = spring of the ballast",
+   "moat and bulge = dip and lift beside the wheel"
+  ],
+  "rule": "Fourth derivative of deflection plus a restoring term proportional to deflection equals load",
+  "known_result": "Distance to the bulge gives the stiffness and thickness of the plate."
+ },
+ {
+  "card": "165",
+  "side_a": "rate of an enzyme at a given amount of substrate",
+  "side_b": "prey eaten by a predator at a given density of prey",
+  "pairs": [
+   "substrate = prey",
+   "enzyme busy with a molecule = predator busy with a catch",
+   "top rate = most prey that can be handled"
+  ],
+  "rule": "output rises in proportion at first and levels off because each server is busy with one item",
+  "known_result": "half of the top intake is reached at the density that plays the part of the Michaelis constant"
+ },
+ {
+  "card": "166",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance"
+ },
+ {
+  "card": "167",
+  "side_a": "Your friends have on average more friends than you",
+  "side_b": "Weight-average molar mass of a polymer above its number average",
+  "pairs": [
+   "person = chain",
+   "number of friends = chain mass",
+   "average over friends = average by weight"
+  ],
+  "rule": "Averaging over parts, not wholes, gives second moment over first",
+  "known_result": "Difference of the two averages equals variance over mean."
+ },
+ {
+  "card": "168",
+  "side_a": "Muscle pulling by short-lived molecular bridges",
+  "side_b": "Rubber sliding with bonds forming and breaking",
+  "pairs": [
+   "bridge = surface bond",
+   "shortening speed = sliding speed",
+   "attachment rate = bonding rate"
+  ],
+  "rule": "Links attach, are stretched by the motion, and detach at given rates",
+  "known_result": "Balance equation for link stretch gives force against speed."
+ },
+ {
+  "card": "169",
+  "side_a": "Crawling cell that keeps its direction for a while",
+  "side_b": "Semi-stiff polymer chain in solution",
+  "pairs": [
+   "path of the cell = contour of the chain",
+   "persistence time = persistence length",
+   "net distance = end-to-end distance"
+  ],
+  "rule": "Direction forgets itself exponentially along the path",
+  "known_result": "Same formula for mean square distance, from straight to random."
+ },
+ {
+  "card": "170",
+  "side_a": "Electrical conductivity of blood",
+  "side_b": "Dielectric constant of a composite material",
+  "pairs": [
+   "plasma = matrix",
+   "red cells = filler grains",
+   "share of cells = filler share",
+   "blood conductivity = composite constant"
+  ],
+  "rule": "Spheres in a medium: relative contrast equals volume share times contrast of one sphere.",
+  "known_result": "Formula gives share of cells (haematocrit) from one conductivity measurement."
+ },
+ {
+  "card": "171",
+  "side_a": "Tiny cloud droplets",
+  "side_b": "Very fine drug grains",
+  "pairs": [
+   "vapour pressure over the droplet = solubility of the grain",
+   "surface tension = interface tension",
+   "liquid volume per molecule = solid volume per molecule",
+   "oversaturated air = oversaturated solution"
+  ],
+  "rule": "ln(ratio) = 2 g V/(r k T): small bodies escape more easily",
+  "known_result": "Kelvin's formula gives how much finer grinding raises solubility."
+ },
+ {
+  "card": "172",
+  "side_a": "customers in a shop with one till, random arrivals and random service",
+  "side_b": "cars in a car park that never fills, random arrivals and random stays",
+  "pairs": [
+   "customer = car",
+   "service = stay",
+   "arrival rate = arrival rate"
+  ],
+  "rule": "chance of n present falls by the same factor for each further one",
+  "known_result": "chance of an empty car park is one minus arrival rate times mean stay"
+ },
+ {
+  "card": "173",
+  "side_a": "Too bright stars in a survey with measuring errors (Eddington bias)",
+  "side_b": "Overrated effects of genes found by genome-wide search (winner's curse)",
+  "pairs": [
+   "measured brightness = estimated effect",
+   "detection limit = significance limit",
+   "many faint stars = many tiny effects",
+   "corrected brightness = shrunken effect"
+  ],
+  "rule": "Expected true value is observed value plus noise variance times slope of log frequency.",
+  "known_result": "Formula corrects effects from observed values alone, without knowing the true distribution."
+ },
+ {
+  "card": "174",
+  "side_a": "Yearly evaporation limited by rain and by sun",
+  "side_b": "Output made from two partly replaceable inputs",
+  "pairs": [
+   "rain = first input",
+   "evaporating power of the sun = second input",
+   "evaporation = output",
+   "landscape exponent = ease of substitution"
+  ],
+  "rule": "y = (a\u207f + b\u207f)^(1/n) with n negative",
+  "known_result": "Elasticities add to one: percent effects of rain and sun on evaporation sum to one."
+ },
+ {
+  "card": "175",
+  "side_a": "Predator choosing which prey to take",
+  "side_b": "Single contractor choosing which orders to accept",
+  "pairs": [
+   "energy of a prey = pay for an order",
+   "handling time = working time",
+   "encounter rate = rate of offers",
+   "ignored prey = refused order"
+  ],
+  "rule": "accept a type exactly when gain per busy time exceeds the best overall average rate",
+  "known_result": "Zero-one rule: accepting poor orders depends on how often good ones come, not poor ones."
+ },
+ {
+  "card": "176",
+  "side_a": "Salt fingers in the warm salty ocean",
+  "side_b": "Heavy ashes sinking in fingers inside a star",
+  "pairs": [
+   "salt = heavier elements",
+   "heat = heat",
+   "slow spreading of salt = slow spreading of elements",
+   "warm salty water above = accreted or burnt matter above"
+  ],
+  "rule": "two properties set density and spread at different speeds",
+  "known_result": "Stability limit: mixing starts although density is stable, if density ratio is below the ratio of diffusivities."
+ },
+ {
+  "card": "177",
+  "side_a": "Inherited liability to a yes-or-no disease",
+  "side_b": "Loan defaults linked through the general economy",
+  "pairs": [
+   "liability = asset value",
+   "shared genes = common economic factor",
+   "disease threshold = debt level"
+  ],
+  "rule": "A hidden normal score with a shared part crosses a limit",
+  "known_result": "Joint-crossing probability turns observed clustering into the hidden correlation."
+ },
+ {
+  "card": "178",
+  "side_a": "Server farm where failed machines pass their load to the rest",
+  "side_b": "Rope of parallel fibres under a load (fibre bundle)",
+  "pairs": [
+   "server = fibre",
+   "capacity of a server = strength of a fibre",
+   "total traffic = load on the rope",
+   "wave of overloads = wave of breaks"
+  ],
+  "rule": "Total load is shared equally by survivors; each fails when its share exceeds its capacity.",
+  "known_result": "Greatest bearable load is the maximum of share times fraction stronger than it; collapse beyond is sudden."
+ },
+ {
+  "card": "179",
+  "side_a": "share of the places on a catalyst taken by a gas at a given pressure",
+  "side_b": "share of receptors filled by a drug at a given dose",
+  "pairs": [
+   "pressure = concentration",
+   "place = receptor",
+   "half-filling pressure = half-filling dose"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "share of receptors filled at a dose three times the constant is 75 per cent"
+ },
+ {
+  "card": "180",
+  "side_a": "Metal part loaded at several stress levels",
+  "side_b": "Animal exposed to several poisons that act alike",
+  "pairs": [
+   "number of cycles at a level = dose of one poison",
+   "cycles to break at that level = deadly dose of that poison alone",
+   "used-up share of life = toxic units",
+   "breaking = death"
+  ],
+  "rule": "failure when \u03a3 (amount/amount lethal alone) = 1",
+  "known_result": "Line of equal effect: any mixture on the straight line between single lethal doses is just lethal."
+ }
+]

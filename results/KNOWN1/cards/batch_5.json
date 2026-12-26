@@ -1,0 +1,248 @@
+[
+ {
+  "card": "081",
+  "side_a": "Traveller choosing among routes or modes with random tastes",
+  "side_b": "Molecule in energy levels at a temperature",
+  "pairs": [
+   "utility = minus energy",
+   "taste noise = temperature",
+   "log-sum of utilities = free energy"
+  ],
+  "rule": "Long-run shares proportional to exp(value over noise level)",
+  "known_result": "Free energy gives the average benefit from a set of options."
+ },
+ {
+  "card": "082",
+  "side_a": "Cells or viruses sinking in a centrifuge",
+  "side_b": "Volcanic ash sinking through air",
+  "pairs": [
+   "centrifugal pull = gravity",
+   "cell size = grain size",
+   "liquid = air"
+  ],
+  "rule": "Final speed goes with size squared times density difference over viscosity",
+  "known_result": "Sinking time sorts particles by size, giving size distributions from arrival times."
+ },
+ {
+  "card": "083",
+  "side_a": "net heat radiated between two hot plates",
+  "side_b": "current through an ordinary resistor",
+  "pairs": [
+   "temperature difference = voltage",
+   "heat stream = current",
+   "emissivity = conductance"
+  ],
+  "rule": "stream proportional to a difference",
+  "known_result": "doubling the temperature difference doubles the heat radiated"
+ },
+ {
+  "card": "084",
+  "side_a": "Magnetic resonance picture of the body",
+  "side_b": "Radio image from an array of telescopes",
+  "pairs": [
+   "gradient setting = telescope spacing",
+   "signal value = visibility",
+   "missing settings = missing baselines"
+  ],
+  "rule": "Each measurement is one Fourier component of the unknown map",
+  "known_result": "Coverage of components fixes resolution and artefacts; same regridding and sparse recovery."
+ },
+ {
+  "card": "085",
+  "side_a": "Tiny voltage noise of transmitter acting on a muscle fibre",
+  "side_b": "Shot noise of electron current in a vacuum tube",
+  "pairs": [
+   "effect of one molecule packet or channel = charge of one electron",
+   "mean depolarisation = mean current",
+   "noise variance = noise power"
+  ],
+  "rule": "Many independent small pulses: variance over mean gives the pulse size",
+  "known_result": "Campbell's theorem yields the elementary event size without resolving single events."
+ },
+ {
+  "card": "086",
+  "side_a": "Air above the ground held by gravity",
+  "side_b": "Wealth above a minimum income floor",
+  "pairs": [
+   "height = logarithm of wealth",
+   "ground = support level",
+   "weight = mean relative loss",
+   "temperature = spread of random returns"
+  ],
+  "rule": "steady downward drift plus noise above a floor gives an exponential profile",
+  "known_result": "Exponential in the logarithm is a power law: Pareto's exponent is drift over spread."
+ },
+ {
+  "card": "087",
+  "side_a": "System with several equal parts working side by side",
+  "side_b": "Death of a cell with several targets under radiation (multi-target law)",
+  "pairs": [
+   "part = target",
+   "running time = dose",
+   "failure of all parts = death of the cell",
+   "number of spare parts = number of targets"
+  ],
+  "rule": "All of n places must be hit; each is hit with one minus exponential chance.",
+  "known_result": "Late decline has single-part slope: extrapolating it back gives the number of targets."
+ },
+ {
+  "card": "088",
+  "side_a": "Guess of a crowd compared with its members",
+  "side_b": "Combined output of several learned predictors",
+  "pairs": [
+   "person = predictor",
+   "crowd average = ensemble output",
+   "diversity of guesses = ambiguity"
+  ],
+  "rule": "Squared error of the average equals mean squared error minus spread",
+  "known_result": "Crowd always beats its average member, by exactly the spread."
+ },
+ {
+  "card": "089",
+  "side_a": "Secret documents that may flow only to cleared persons (Denning lattice)",
+  "side_b": "Blood that may be given only to matching patients",
+  "pairs": [
+   "secrecy labels of a document = antigens of donor blood",
+   "labels a person is cleared for = antigens of the patient",
+   "public document = group O negative",
+   "full clearance = group AB positive"
+  ],
+  "rule": "Passing is allowed exactly when the giver's marks are a subset of the receiver's.",
+  "known_result": "Mixing gives the union of labels: pooled red cells may go only to patients having all antigens."
+ },
+ {
+  "card": "090",
+  "side_a": "Registers needed to compute an expression (Ershov number)",
+  "side_b": "Order of a stream in a river network (Horton-Strahler)",
+  "pairs": [
+   "variable = source stream",
+   "operation = confluence",
+   "registers for a part = stream order",
+   "whole expression = river mouth"
+  ],
+  "rule": "Joining takes the larger value, plus one if both are equal.",
+  "known_result": "Average for random trees grows as log to base four of the number of leaves."
+ },
+ {
+  "card": "091",
+  "side_a": "Ordering graves by the types of goods in them (Petrie)",
+  "side_b": "Ordering DNA fragments by the markers they carry",
+  "pairs": [
+   "grave = fragment",
+   "type of vessel = marker",
+   "fashion period = stretch of chromosome",
+   "order in time = order along the chromosome"
+  ],
+  "rule": "Each feature occupies one unbroken run in the true order.",
+  "known_result": "Consecutive-ones algorithm orders all items in linear time or shows that no order fits."
+ },
+ {
+  "card": "092",
+  "side_a": "rate of an enzyme at a given amount of substrate",
+  "side_b": "prey eaten by a predator at a given density of prey",
+  "pairs": [
+   "substrate = prey",
+   "enzyme busy with a molecule = predator busy with a catch",
+   "top rate = most prey that can be handled"
+  ],
+  "rule": "output rises in proportion at first and levels off because each server is busy with one item",
+  "known_result": "half of the top intake is reached at the density that plays the part of the Michaelis constant"
+ },
+ {
+  "card": "093",
+  "side_a": "Shared radio channel without coordination (slotted ALOHA)",
+  "side_b": "Radiation counter whose dead time restarts (paralysable)",
+  "pairs": [
+   "packets offered per slot = arrivals per dead time",
+   "successful packets = counted events",
+   "collision = lost count",
+   "slot = dead time"
+  ],
+  "rule": "Success equals attempts times exponential of minus attempts.",
+  "known_result": "Greatest output one over e at one attempt per interval; beyond it more input gives less."
+ },
+ {
+  "card": "094",
+  "side_a": "Magma stiffened by crystals",
+  "side_b": "Cement paste or paint thickened by solid grains",
+  "pairs": [
+   "crystals = grains",
+   "melt = carrier liquid",
+   "eruptible limit = pumpable limit"
+  ],
+  "rule": "Flow resistance rises with share of rigid inclusions, diverging near close packing",
+  "known_result": "Relative viscosity depends on solid share over its maximum, starting with slope 2.5."
+ },
+ {
+  "card": "095",
+  "side_a": "force between two heavenly bodies at a given distance",
+  "side_b": "force between two small bar magnets lying in line at a given distance",
+  "pairs": [
+   "mass = strength of a magnet",
+   "distance = distance",
+   "pull = pull"
+  ],
+  "rule": "force proportional to both strengths and falling with the square of the distance",
+  "known_result": "doubling the distance leaves a quarter of the pull between the magnets"
+ },
+ {
+  "card": "096",
+  "side_a": "Fish with a gas-filled swim bladder",
+  "side_b": "Submarine or bottle diver containing gas",
+  "pairs": [
+   "bladder = air space",
+   "fish depth = diver depth",
+   "gas secretion = pumping ballast"
+  ],
+  "rule": "Buoyancy falls with depth because enclosed gas is compressed",
+  "known_result": "Balance depth is unstable: a small sinking grows unless corrected."
+ },
+ {
+  "card": "097",
+  "side_a": "dividing the nodes of a weighted network into two parts with the most weight between them",
+  "side_b": "lowest energy of spins with couplings of both signs",
+  "pairs": [
+   "part = direction of a spin",
+   "weight = minus the coupling",
+   "cut weight = energy, reversed"
+  ],
+  "rule": "two-valued units; best sum of pairwise wishes to be alike or different",
+  "known_result": "lowest energy of the spins gives the largest cut"
+ },
+ {
+  "card": "098",
+  "side_a": "Mountains with deep light roots",
+  "side_b": "Loaded ships floating in water",
+  "pairs": [
+   "crust = ship",
+   "mantle = water",
+   "erosion = unloading"
+  ],
+  "rule": "Displaced heavier medium weighs as much as the body resting on it",
+  "known_result": "Removing load lifts the body: top lowers by only a fraction of what is removed."
+ },
+ {
+  "card": "099",
+  "side_a": "Insect deaths under poison corrected for natural deaths",
+  "side_b": "Test answers corrected for lucky guessing",
+  "pairs": [
+   "natural deaths = lucky guesses",
+   "true poison effect = true knowledge",
+   "observed deaths = observed right answers"
+  ],
+  "rule": "Observed share is background plus true share of the remainder",
+  "known_result": "Abbott's formula recovers the true effect and its error in both cases."
+ },
+ {
+  "card": "100",
+  "side_a": "Ordering markers along a chromosome",
+  "side_b": "Route of a drill over all holes of a circuit board",
+  "pairs": [
+   "marker = hole",
+   "breaks between markers = travel distance",
+   "best order = shortest route"
+  ],
+  "rule": "Visit all items once at least total step cost",
+  "known_result": "Exact tour solvers give certified best orders for thousands of items."
+ }
+]

@@ -49,3 +49,19 @@ Builds in an order drawn by lot (seed 20261226); for each one entry. A fresh che
 |6|75 builds hold|.45|
 |7|fewer than half of the checked builds hold|.50|
 |8|the most frequent reason for failing is that no opened source states the link|.80|
+
+## Result of stage 1 (26 December, 02:36)
+**169 builds in the strict count; the line was 75. Stage 2 follows.** ([score](../../results/KNOWN1/stage1.txt), [side counts](../../results/KNOWN1/beside.txt), lists, merges and rules beside them)
+
+||first merger (decides)|second merger (check)|
+|---|---|---|
+|controls: same rule recognised / look-alikes joined|5 of 5 / 0 of 4|5 of 5 / 0 of 4|
+|entries that count, of 891|809|816|
+|builds, **strict** (no change over time)|**169**|165|
+|builds, wide|258|263|
+|strict, with a link whose source the collector was sure of|140|134|
+
+Smallest reading (an entry counts only if both let it count, two entries are one build if either joins them): 149. The two agree on 83% of all joined pairs.
+**What this shows:** three agents of one model can *name* 169 different rules that, by the word of two more agents of that model, hold alike in two different fields without change over time. **What it does not show:** that any of it is true or stated anywhere; nothing has been looked up. Two mergers of one model share their mistakes.
+**Caveats.** (1) *The mergers were not fully blind.* The start-up text of this setup shows every agent the last commit titles; the second merger also saw my forecasts after its memory was compacted, and made its last nine joins (293 to 284 rules) after that. Whether the first one saw them it does not say. The distance to 75 is large, so the verdict does not hang on it, but "blind" is the wrong word. (2) Both kept a rule apart when a term is missing and the behaviour changes, and both say that a stricter reader would find fewer rules. (3) 89 builds were named by one collector only: the pool is not used up. (4) About a third of the wide count needs change over time (89 of 258), so the open question what "time" means costs a third of the material, not all of it.
+**Forecasts:** 1 yes (.80), 2 yes (.60), **3 yes, and I had given it .20**, 4 yes (.40), 5 yes (.60, 34.5%, barely). I had taken LINKS1's poor yield for a sign of how many there are. That was the mistake: a draw by lot from papers says how *often* links are written down, not how many exist.

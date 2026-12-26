@@ -1,0 +1,254 @@
+[
+ {
+  "card": "181",
+  "side_a": "Water vapour losing heavy molecules as it rains out",
+  "side_b": "Liquid boiled away in a still",
+  "pairs": [
+   "remaining vapour = remaining liquid",
+   "rain = distillate",
+   "isotope ratio = share of one component",
+   "fractionation factor = relative volatility"
+  ],
+  "rule": "R/R\u2080 = f^(a \u2212 1), removed part always a times the remaining ratio",
+  "known_result": "Rayleigh's law gives snow composition from share of vapour left, hence past temperatures."
+ },
+ {
+  "card": "182",
+  "side_a": "Length and bandwidth of a radio or sound pulse",
+  "side_b": "Place and momentum of a quantum particle (Heisenberg)",
+  "pairs": [
+   "pulse length = spread in place",
+   "bandwidth = spread in momentum",
+   "carrier wave = matter wave",
+   "chirp = spreading wave packet"
+  ],
+  "rule": "Spread of a profile times spread of its wave content has a least value.",
+  "known_result": "Bell-shaped (Gaussian) profile reaches the limit: best pulse for sharp timing and narrow band."
+ },
+ {
+  "card": "183",
+  "side_a": "Eye cells and brain reporting a very faint flash",
+  "side_b": "Cells killed by radiation",
+  "pairs": [
+   "absorbed photon = hit in a sensitive spot",
+   "photons needed for seeing = hits needed to kill",
+   "flash strength = dose",
+   "share of flashes seen = share of cells killed"
+  ],
+  "rule": "response when a Poisson number of hits reaches at least k",
+  "known_result": "Steepness of the curve against log dose gives the number of hits needed."
+ },
+ {
+  "card": "184",
+  "side_a": "Family tree of species from differences between them",
+  "side_b": "Hidden branching of a computer network from end-to-end delays",
+  "pairs": [
+   "species = end computer",
+   "number of changes on a branch = delay variance on a link",
+   "common ancestor = shared router"
+  ],
+  "rule": "Distances add along a tree; four ends suffice to fix each split",
+  "known_result": "Neighbour joining rebuilds the tree from end-to-end values alone."
+ },
+ {
+  "card": "185",
+  "side_a": "share of the places on a catalyst taken by a gas at a given pressure",
+  "side_b": "share of receptors filled by a drug at a given dose",
+  "pairs": [
+   "pressure = concentration",
+   "place = receptor",
+   "half-filling pressure = half-filling dose"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "share of receptors filled at a dose three times the constant is 75 per cent"
+ },
+ {
+  "card": "186",
+  "side_a": "Failure of a part whose strength and load both vary",
+  "side_b": "Preferring one of two things on repeated comparison (Thurstone)",
+  "pairs": [
+   "strength = appeal of thing one",
+   "load = appeal of thing two",
+   "failure = reversed preference",
+   "safety index = distance on the scale"
+  ],
+  "rule": "Chance that one fluctuating quantity exceeds another: mean gap over combined spread.",
+  "known_result": "Observed frequencies turn into distances by the inverse normal curve; safety index is such a distance."
+ },
+ {
+  "card": "187",
+  "side_a": "shares of molecules in states of different energy",
+  "side_b": "shares of buyers who choose goods of different worth",
+  "pairs": [
+   "minus the energy = worth of a good",
+   "temperature = spread of tastes",
+   "share in a state = market share"
+  ],
+  "rule": "share of an option proportional to the exponential of its score divided by a noise level",
+  "known_result": "ratio of two market shares follows from the difference in worth, as for two states"
+ },
+ {
+  "card": "188",
+  "side_a": "Genotypes in a randomly mating population",
+  "side_b": "Molecules of light and heavy hydrogen after free exchange of atoms",
+  "pairs": [
+   "gene variant = isotope",
+   "mixed genotype = mixed molecule",
+   "random mating = random recombination",
+   "allele frequency = isotope share"
+  ],
+  "rule": "random pairs: p\u00b2, 2pq, q\u00b2, so mixed\u00b2 = 4 \u00d7 product of the pure ones",
+  "known_result": "Hardy\u2013Weinberg: one round of exchange suffices, and K = 4 is the mark of pure chance."
+ },
+ {
+  "card": "189",
+  "side_a": "Machine that fails when any one of its parts fails",
+  "side_b": "Person exposed to several causes of death",
+  "pairs": [
+   "part = cause of death",
+   "failure rate of a part = cause-specific death rate",
+   "machine life = lifetime",
+   "removing a weak part = curing one disease"
+  ],
+  "rule": "independent exits: total hazard is the sum of the separate hazards",
+  "known_result": "Series-system formula gives the life expectancy gained by removing one cause."
+ },
+ {
+  "card": "190",
+  "side_a": "Current at an electrode against voltage (Butler-Volmer)",
+  "side_b": "Slow flow of polymers or metals under stress (Eyring)",
+  "pairs": [
+   "overvoltage = stress",
+   "charge passed = jump volume",
+   "exchange current = spontaneous jumps",
+   "current = flow rate"
+  ],
+  "rule": "Push lowers the barrier forward and raises it backward: net rate a hyperbolic sine.",
+  "known_result": "Linear for small push, exponential for large: Tafel plots give the jump volume."
+ },
+ {
+  "card": "191",
+  "side_a": "Smallest patch of water in which plankton can persist",
+  "side_b": "Smallest slab of uranium that sustains a chain reaction",
+  "pairs": [
+   "cell division = neutron multiplication",
+   "mixing out of the patch = neutron leakage",
+   "patch width = slab width"
+  ],
+  "rule": "Growth inside against diffusive loss at the edges",
+  "known_result": "Critical width is pi times root of diffusivity over net growth rate."
+ },
+ {
+  "card": "192",
+  "side_a": "Fluid finding a way through a porous rock with random open passages",
+  "side_b": "Epidemic on a network of contacts",
+  "pairs": [
+   "open passage = contact that transmits",
+   "wetted cluster = everyone finally infected",
+   "share of open passages = transmission probability",
+   "percolation threshold = epidemic threshold"
+  ],
+  "rule": "links open at random with probability p; reached set is the connected cluster",
+  "known_result": "Percolation threshold and cluster size give outbreak threshold and final number of infected people."
+ },
+ {
+  "card": "193",
+  "side_a": "Failures that bring down a plant (fault tree)",
+  "side_b": "Gene deletions that stop a metabolic function (minimal cut sets)",
+  "pairs": [
+   "component = enzyme",
+   "working path = flux route",
+   "minimal cut set = smallest deadly deletion",
+   "single point of failure = essential gene"
+  ],
+  "rule": "Smallest sets that hit every working route.",
+  "known_result": "Duality: cut sets follow from routes and the other way round; same algorithms rank weak points."
+ },
+ {
+  "card": "194",
+  "side_a": "share of haemoglobin loaded with oxygen",
+  "side_b": "share of a smooth catalyst covered by a gas that sits on single places",
+  "pairs": [
+   "oxygen pressure = gas pressure",
+   "haemoglobin molecule = place",
+   "half-loading pressure = half-covering pressure"
+  ],
+  "rule": "share filled = amount / (amount + constant)",
+  "known_result": "loading of haemoglobin at three times the half-loading pressure is 75 per cent"
+ },
+ {
+  "card": "195",
+  "side_a": "Blood flow of the heart from an injected dye",
+  "side_b": "River discharge from injected salt",
+  "pairs": [
+   "dye dose = salt mass",
+   "artery sampling = downstream sampling",
+   "heart output = river flow"
+  ],
+  "rule": "Flow equals injected amount over time integral of concentration",
+  "known_result": "Works for any mixing pattern if all marker passes the sampling point."
+ },
+ {
+  "card": "196",
+  "side_a": "Width of blood vessels",
+  "side_b": "Width of oil pipelines with slow, smooth flow",
+  "pairs": [
+   "blood volume upkeep = yearly cost of the pipe",
+   "heart work = pumping cost",
+   "vessel radius = pipe radius",
+   "branching vessels = branching pipes"
+  ],
+  "rule": "minimise a r\u00b2 + b Q\u00b2/r\u2074: flow goes as radius cubed",
+  "known_result": "Cube law: cube of the trunk radius equals the sum of cubes of the branches."
+ },
+ {
+  "card": "197",
+  "side_a": "resistance met by a bacterium swimming in water",
+  "side_b": "resistance met by a lorry on a motorway",
+  "pairs": [
+   "bacterium = lorry",
+   "water = air",
+   "swimming speed = driving speed"
+  ],
+  "rule": "resisting force proportional to the speed",
+  "known_result": "doubling the speed of the lorry doubles the air resistance"
+ },
+ {
+  "card": "198",
+  "side_a": "Narrowed heart valve",
+  "side_b": "Sluice or orifice plate in a pipe",
+  "pairs": [
+   "valve area = orifice area",
+   "pressure gradient = pressure drop",
+   "blood flow = water flow"
+  ],
+  "rule": "Flow equals opening area times root of pressure drop",
+  "known_result": "Area is found from flow and pressure alone; halving area quadruples the drop."
+ },
+ {
+  "card": "199",
+  "side_a": "Heavy atomic nucleus splitting",
+  "side_b": "Charged raindrop bursting in a thundercloud",
+  "pairs": [
+   "proton charge = electric charge of the drop",
+   "nuclear surface energy = surface tension energy",
+   "fission = bursting into jets or drops",
+   "largest stable nucleus = largest charge a drop can hold"
+  ],
+  "rule": "sphere becomes unstable when charge energy reaches twice surface energy",
+  "known_result": "Same limit, charge energy over twice surface energy equal to one, marks instability of both."
+ },
+ {
+  "card": "200",
+  "side_a": "Position coded by grid cells of several spacings",
+  "side_b": "Distance measured with several radio or light wavelengths",
+  "pairs": [
+   "grid spacing = wavelength",
+   "phase of a cell group = measured phase",
+   "place = distance",
+   "error of whole period = ambiguity"
+  ],
+  "rule": "Only remainders after several periods are known; together they fix the value.",
+  "known_result": "Unambiguous range grows like the product of periods, but small phase errors can cause huge misplacements."
+ }
+]
