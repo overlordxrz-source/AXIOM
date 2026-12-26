@@ -5,15 +5,18 @@ H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "..", "..", 
 import inner2 as I
 KEEP, STEP = I.KEEP, 29
 def situations():
-    """merged.json: {"laws": [{"id","rule","stated": true/false,"near": [numbers of known rules],"situations": [{"field","name"}]}]}"""
-    M = json.load(open(R + "INNER3/merged.json"))["laws"]; return [dict(law=k, field=s["field"], name=s["name"]) for k, l in enumerate(M) for s in l["situations"]], M
+    """merged.json: {"laws": [{"id","rule","stated": true/false,"near": [numbers of known rules],"situations": [{"id","field","name"}]}]}; union.json: every situation kept by either merger; texts and states stand in its order"""
+    M = json.load(open(R + "INNER3/" + os.environ.get("MERGED", "merged.json")))["laws"]; U = [x["id"] for x in json.load(open(R + "INNER3/union.json"))]; return [dict(law=k, field=s["field"], name=s["name"], at=U.index(s["id"])) for k, l in enumerate(M) for s in l["situations"]], M
 def batches(out):
-    X, _ = situations(); r = random.Random(20261227); n = -(-len(X) // 13)
+    X = json.load(open(R + "INNER3/union.json")); r = random.Random(20261227); n = -(-len(X) // 13); together = {}
+    for f in ("merged.json", "merged_second.json"):       # situations joined by either merger must not meet in one call
+        for l in json.load(open(R + "INNER3/" + f))["laws"]:
+            for s in l["situations"]: together.setdefault(s["id"], set()).update(q["id"] for q in l["situations"])
     head = json.loads(open(R + "LAYER1/write.js").read().split("const P = ", 1)[1].split("\nconst out", 1)[0])[0]["prompt"].split("\n\n1. ")[0]
     while True:      # deal the situations so that no call holds two of one law
-        b = [[] for _ in range(n)]; o = list(range(len(X))); r.shuffle(o); o.sort(key=lambda i: -sum(x["law"] == X[i]["law"] for x in X)); ok = True
+        b = [[] for _ in range(n)]; o = list(range(len(X))); r.shuffle(o); o.sort(key=lambda i: -len(together[X[i]["id"]])); ok = True
         for i in o:
-            c = [q for q in b if len(q) < 13 and all(X[j]["law"] != X[i]["law"] for j in q)]
+            c = [q for q in b if len(q) < 13 and not any(X[j]["id"] in together[X[i]["id"]] for j in q)]
             if not c: ok = False; break
             m = min(map(len, c)); r.choice([q for q in c if len(q) == m]).append(i)
         if ok: break
@@ -28,7 +31,7 @@ def states(out):
 def score(new, oldf, fake=None):
     import numpy as np; from match1 import stems; from layer1 import flip; from sklearn.feature_extraction.text import TfidfVectorizer
     S, law0, f0, _, _ = I.material(); L1 = json.load(open(R + "LAYER1/plan.json")); O = [L1["situations"][i] for i in S]; T0 = [json.load(open(R + "LAYER1/texts.json"))[i] for i in S]; P0 = np.load(oldf + "/i2_plain.npy", mmap_mode="r")[S].astype(float)
-    if fake is None: X, M = situations(); T1 = json.load(open(R + "INNER3/texts.json")); P1 = np.load(new + "/i3_plain.npy").astype(float); assert len(T1) == len(X) == len(P1)
+    if fake is None: X, M = situations(); at = [x["at"] for x in X]; T1 = json.load(open(R + "INNER3/texts.json")); P1 = np.load(new + "/i3_plain.npy").astype(float); assert len(T1) == len(P1); T1 = [T1[i] for i in at]; P1 = P1[at]
     else:            # made-up laws: each a made-up direction of strength LEAD at step 29 only, texts drawn from old ones
         r = np.random.default_rng(int(fake[0])); fs = sorted({x["field"] for x in O}); X = [dict(law=k, field=fs[j], name=f"q{k}x{j}zz" + "abcdefghijklm"[j] * 4) for k in range(30) for j in r.choice(len(fs), 5, replace=False)]; M = [dict(near=[], stated=bool(k % 2)) for k in range(30)]; pick = r.integers(0, len(S), len(X)); P1 = P0[pick] + r.normal(size=(len(X),) + P0.shape[1:]) * P0.std(0); T1 = [T0[(i * 7) % len(S)] for i in pick]; z = r.normal(size=(30, P0.shape[2])); P1[:, KEEP.index(STEP)] += float(fake[1]) * z[[x["law"] for x in X]] * P0.std(0)[KEEP.index(STEP)]
     n, m = len(X), len(S); law = np.array([x["law"] for x in X]); fld = np.array([x["field"] for x in X] + [x["field"] for x in O]); N = [set(stems(x["name"])) for x in X]
@@ -41,7 +44,7 @@ def score(new, oldf, fake=None):
     per = lambda x, l=None: np.array([x[law[q] == v].mean() for v in (laws if l is None else l)])
     V = TfidfVectorizer(analyzer=stems, sublinear_tf=True).fit_transform(T1 + T0); W = (V[:n] @ V.T).toarray(); C = {k: sim(i) for i, k in enumerate(KEEP)}; rk = lambda A: np.argsort(np.argsort(A, 1), 1).astype(float)
     H = {"shared words": place(W), **{f"step {k}": place(C[k]) for k in KEEP}, "words and step 29, places added": place(rk(W) + rk(C[STEP]))}
-    if fake is None and os.path.exists(new + "/mac.json"): v = np.array(json.load(open(new + "/mac.json"))); a, b = v[n:].mean(0), v[n:].std(0) + 1e-6; Z = (v - a) / b; Z /= np.linalg.norm(Z, axis=1, keepdims=True); H["macOS sentence vectors"] = place(Z[:n] @ Z.T)
+    if fake is None and os.path.exists(new + "/mac.json"): v = np.array(json.load(open(new + "/mac.json"))); v = np.concatenate([v[at], v[-m:]]); a, b = v[n:].mean(0), v[n:].std(0) + 1e-6; Z = (v - a) / b; Z /= np.linalg.norm(Z, axis=1, keepdims=True); H["macOS sentence vectors"] = place(Z[:n] @ Z.T)
     dealt = []
     for _ in range(200):
         l = law.copy()

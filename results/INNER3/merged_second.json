@@ -1,0 +1,1672 @@
+{
+ "laws": [
+  {
+   "id": "R1",
+   "rule": "A chain in which every member independently leaves a random number of successors surely dies out if the mean number is at most one; above one the chance of dying out is the smallest root of q = G(q).",
+   "stated": true,
+   "near": [
+    50,
+    99,
+    136,
+    32
+   ],
+   "situations": [
+    {
+     "id": "R1.1",
+     "field": "physics",
+     "name": "Neutron chains in a fissile assembly"
+    },
+    {
+     "id": "R1.2",
+     "field": "biology and medicine",
+     "name": "Outbreak extinction after one imported infection"
+    },
+    {
+     "id": "R1.3",
+     "field": "social science",
+     "name": "Survival of family surnames across generations"
+    },
+    {
+     "id": "R1.4",
+     "field": "computing",
+     "name": "Forwarded message cascades on online networks"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "rule": "The resting point lies where supply equals removal, G(x*) = L(x*), and it is stable exactly when removal rises faster with x than supply does, L'(x*) > G'(x*).",
+   "stated": true,
+   "near": [
+    32,
+    45,
+    54
+   ],
+   "situations": [
+    {
+     "id": "R2.1",
+     "field": "chemistry",
+     "name": "Ignition states of a stirred reactor"
+    },
+    {
+     "id": "R2.2",
+     "field": "engineering",
+     "name": "Pump working point in a pipeline"
+    },
+    {
+     "id": "R2.3",
+     "field": "earth and climate",
+     "name": "Ice-covered versus warm planet temperatures"
+    },
+    {
+     "id": "R2.4",
+     "field": "economics and finance",
+     "name": "Market price where supply equals demand"
+    },
+    {
+     "id": "R2.5",
+     "field": "ecology",
+     "name": "Grazed pasture with alternative vegetation states"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "rule": "Pressure at a depth equals the pressure at the top plus the weight of the fluid column above: p = p0 + rho g h.",
+   "stated": true,
+   "near": [
+    49,
+    106,
+    76,
+    57
+   ],
+   "situations": [
+    {
+     "id": "R3.1",
+     "field": "earth and climate",
+     "name": "Water pressure in the deep ocean"
+    },
+    {
+     "id": "R3.2",
+     "field": "biology and medicine",
+     "name": "Higher blood pressure in standing feet"
+    },
+    {
+     "id": "R3.3",
+     "field": "engineering",
+     "name": "Load on a dam wall"
+    },
+    {
+     "id": "R3.4",
+     "field": "physics",
+     "name": "Mercury barometer measuring the atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "rule": "The cross-ratio (n11 n22)/(n12 n21) of a two-way table does not change when any row or column is multiplied by a factor.",
+   "stated": true,
+   "near": [
+    82,
+    126,
+    47,
+    21
+   ],
+   "situations": [
+    {
+     "id": "R4.1",
+     "field": "biology and medicine",
+     "name": "Case-control studies of disease"
+    },
+    {
+     "id": "R4.2",
+     "field": "social science",
+     "name": "Intergenerational occupational mobility tables"
+    },
+    {
+     "id": "R4.3",
+     "field": "economics and finance",
+     "name": "Choice-based samples of travel modes"
+    },
+    {
+     "id": "R4.4",
+     "field": "computing",
+     "name": "Classifier evaluation after class rebalancing"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "rule": "To tell N cases apart with m positions or questions of b possible values each, b^m must be at least N.",
+   "stated": true,
+   "near": [
+    30,
+    48,
+    113,
+    23
+   ],
+   "situations": [
+    {
+     "id": "R5.1",
+     "field": "computing",
+     "name": "Comparison sorting lower bound"
+    },
+    {
+     "id": "R5.2",
+     "field": "ecology",
+     "name": "Dichotomous identification keys"
+    },
+    {
+     "id": "R5.3",
+     "field": "biology and medicine",
+     "name": "Multiplexed imaging rounds labelling many genes"
+    },
+    {
+     "id": "R5.4",
+     "field": "engineering",
+     "name": "Address wires for memory chips"
+    },
+    {
+     "id": "R5.5",
+     "field": "chemistry",
+     "name": "Tag mixtures encoding combinatorial libraries"
+    },
+    {
+     "id": "R64.1",
+     "field": "biology and medicine",
+     "name": "Why genetic codons need three bases"
+    },
+    {
+     "id": "R64.3",
+     "field": "brain and mind",
+     "name": "Odours distinguishable by on-off receptor patterns"
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "rule": "The expected number of kinds in a random subsample is the sum over kinds of each kind's chance of appearing at least once: E = sum_i [1 - C(N-N_i, m)/C(N, m)].",
+   "stated": true,
+   "near": [
+    128,
+    100,
+    129,
+    57
+   ],
+   "situations": [
+    {
+     "id": "R6.1",
+     "field": "ecology",
+     "name": "Species richness at smaller sample size"
+    },
+    {
+     "id": "R6.3",
+     "field": "biology and medicine",
+     "name": "Immune receptor repertoire downsampling"
+    },
+    {
+     "id": "R6.4",
+     "field": "computing",
+     "name": "Disk blocks touched when fetching rows"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "rule": "When a fixed total is spread over options (by free choosers, or by the best split), all used options end at one common level of return u_i(x_i) = U, and unused ones offer no more than U; for free choosers u is the payoff itself, for the best split it is the marginal gain f_i'.",
+   "stated": true,
+   "near": [
+    37,
+    19,
+    18,
+    38,
+    47,
+    48,
+    75,
+    80
+   ],
+   "situations": [
+    {
+     "id": "R7.1",
+     "field": "engineering",
+     "name": "Drivers choosing among congested routes"
+    },
+    {
+     "id": "R7.2",
+     "field": "ecology",
+     "name": "Ducks spreading between two feeding spots"
+    },
+    {
+     "id": "R7.3",
+     "field": "economics and finance",
+     "name": "Workers migrating between cities"
+    },
+    {
+     "id": "R7.4",
+     "field": "social science",
+     "name": "Shoppers picking supermarket checkout lines"
+    },
+    {
+     "id": "R20.3",
+     "field": "economics and finance",
+     "name": "Capital moving until sector yields equalise"
+    },
+    {
+     "id": "R20.4",
+     "field": "computing",
+     "name": "Selfish packet routing"
+    },
+    {
+     "id": "R33.1",
+     "field": "engineering",
+     "name": "Dispatching power stations at least fuel cost"
+    },
+    {
+     "id": "R33.2",
+     "field": "economics and finance",
+     "name": "Household splitting budget over goods"
+    },
+    {
+     "id": "R33.3",
+     "field": "computing",
+     "name": "Partitioning cache memory between applications"
+    },
+    {
+     "id": "R33.4",
+     "field": "biology and medicine",
+     "name": "Leaf nitrogen shared across plant canopy"
+    },
+    {
+     "id": "R54.3",
+     "field": "physics",
+     "name": "Energy sharing between bodies in thermal contact"
+    },
+    {
+     "id": "R54.4",
+     "field": "computing",
+     "name": "Power allocation across noisy communication subchannels"
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "rule": "Keep only the options that no other option equals or beats on every count while being strictly better on one (the undominated set).",
+   "stated": true,
+   "near": [
+    19,
+    26,
+    40,
+    60,
+    117
+   ],
+   "situations": [
+    {
+     "id": "R8.1",
+     "field": "engineering",
+     "name": "Wing designs trading drag against mass"
+    },
+    {
+     "id": "R8.2",
+     "field": "economics and finance",
+     "name": "Efficient investment portfolios"
+    },
+    {
+     "id": "R8.3",
+     "field": "computing",
+     "name": "Skyline queries in databases"
+    },
+    {
+     "id": "R8.4",
+     "field": "biology and medicine",
+     "name": "Radiotherapy plans sparing organs"
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "rule": "The number of independent loops in a network equals links minus nodes plus separate pieces: L = E - V + C.",
+   "stated": true,
+   "near": [
+    18,
+    126,
+    124
+   ],
+   "situations": [
+    {
+     "id": "R9.1",
+     "field": "engineering",
+     "name": "Number of mesh equations in circuits"
+    },
+    {
+     "id": "R9.2",
+     "field": "chemistry",
+     "name": "Ring count of a polycyclic molecule"
+    },
+    {
+     "id": "R9.3",
+     "field": "computing",
+     "name": "Cyclomatic complexity of a program"
+    },
+    {
+     "id": "R9.4",
+     "field": "earth and climate",
+     "name": "Channel loops in braided river networks"
+    },
+    {
+     "id": "R14.4",
+     "field": "biology and medicine",
+     "name": "Redundant loops among leaf veins"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "rule": "The share that must move to turn one distribution into another equals half the summed absolute gaps between their shares: D = (1/2) sum |p_i - q_i|.",
+   "stated": true,
+   "near": [
+    30,
+    94,
+    100
+   ],
+   "situations": [
+    {
+     "id": "R10.1",
+     "field": "social science",
+     "name": "Residential segregation dissimilarity index"
+    },
+    {
+     "id": "R10.2",
+     "field": "economics and finance",
+     "name": "Income needing transfer for full equality"
+    },
+    {
+     "id": "R10.3",
+     "field": "computing",
+     "name": "Data moved when balancing server shards"
+    },
+    {
+     "id": "R10.4",
+     "field": "ecology",
+     "name": "Niche overlap between two species"
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "rule": "A whole works when at least k of its n independent equal parts work: P = sum_{i=k}^{n} C(n,i) p^i (1-p)^(n-i).",
+   "stated": true,
+   "near": [
+    113,
+    129,
+    2,
+    60
+   ],
+   "situations": [
+    {
+     "id": "R11.1",
+     "field": "engineering",
+     "name": "Triplicated flight control computers voting"
+    },
+    {
+     "id": "R11.2",
+     "field": "social science",
+     "name": "Jury majority reaching correct verdict"
+    },
+    {
+     "id": "R11.3",
+     "field": "biology and medicine",
+     "name": "Repeated diagnostic tests with positivity cutoff"
+    },
+    {
+     "id": "R11.4",
+     "field": "brain and mind",
+     "name": "Neuron firing only with enough coincident inputs"
+    },
+    {
+     "id": "R42.3",
+     "field": "computing",
+     "name": "Repetition code decoding noisy bits"
+    },
+    {
+     "id": "R42.4",
+     "field": "biology and medicine",
+     "name": "Protein pore opening once enough subunits switch"
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "rule": "The sum of products of two paired lists is greatest when both are ranked alike and least when they are ranked oppositely.",
+   "stated": true,
+   "near": [
+    59,
+    15,
+    22,
+    107
+   ],
+   "situations": [
+    {
+     "id": "R12.1",
+     "field": "physics",
+     "name": "Largest work extractable from quantum level populations"
+    },
+    {
+     "id": "R12.2",
+     "field": "economics and finance",
+     "name": "Sorting skilled workers into productive firms"
+    },
+    {
+     "id": "R12.3",
+     "field": "engineering",
+     "name": "Warehouse slotting: popular goods nearest door"
+    },
+    {
+     "id": "R12.4",
+     "field": "earth and climate",
+     "name": "Ocean's lowest-energy layering, heavy water below"
+    },
+    {
+     "id": "R12.5",
+     "field": "computing",
+     "name": "Placing hottest data in fastest memory tiers"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "rule": "Among n random picks the expected number of coinciding pairs is the number of pairs times the match chance, n(n-1)/2 x q; with M equally likely kinds the chance of no coincidence is the product of (1 - i/M) for i < n.",
+   "stated": true,
+   "near": [
+    100,
+    57,
+    41,
+    129,
+    121
+   ],
+   "situations": [
+    {
+     "id": "R13.1",
+     "field": "computing",
+     "name": "Collisions of hash values for files"
+    },
+    {
+     "id": "R13.2",
+     "field": "biology and medicine",
+     "name": "Coincidental matches in forensic DNA databases"
+    },
+    {
+     "id": "R13.3",
+     "field": "chemistry",
+     "name": "Random molecular tags labelling each molecule uniquely"
+    },
+    {
+     "id": "R13.4",
+     "field": "engineering",
+     "name": "Vehicle radios choosing random temporary addresses"
+    },
+    {
+     "id": "R24.4",
+     "field": "physics",
+     "name": "Overlapping hits on pixel detectors"
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "rule": "The total of a random number N of independent random amounts a has a spread from both sources: var S = E[N] var(a) + var(N) E[a]^2.",
+   "stated": true,
+   "near": [
+    36,
+    68,
+    85,
+    111,
+    135
+   ],
+   "situations": [
+    {
+     "id": "R15.1",
+     "field": "physics",
+     "name": "Output noise of a photomultiplier tube"
+    },
+    {
+     "id": "R15.2",
+     "field": "economics and finance",
+     "name": "Insurer's total yearly claim payments"
+    },
+    {
+     "id": "R15.3",
+     "field": "earth and climate",
+     "name": "Seasonal rainfall total from separate storms"
+    },
+    {
+     "id": "R15.4",
+     "field": "biology and medicine",
+     "name": "Protein numbers from random translation bursts"
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "rule": "The best attainable value changes with a setting, to first order, as if the best choice stayed frozen: dV/da = partial df/da at x*(a).",
+   "stated": true,
+   "near": [
+    34,
+    40,
+    102,
+    132
+   ],
+   "situations": [
+    {
+     "id": "R16.1",
+     "field": "chemistry",
+     "name": "Forces on nuclei in molecules"
+    },
+    {
+     "id": "R16.2",
+     "field": "economics and finance",
+     "name": "Input demand from a firm's cost function"
+    },
+    {
+     "id": "R16.3",
+     "field": "engineering",
+     "name": "Deflection of a loaded structure by energy"
+    },
+    {
+     "id": "R16.4",
+     "field": "ecology",
+     "name": "Sensitivity of optimal foraging gain to prey abundance"
+    }
+   ]
+  },
+  {
+   "id": "R17",
+   "rule": "The expected (logarithmic) score is best exactly when the stated chance equals the true one: argmax_q [p ln q + (1-p) ln(1-q)] = p.",
+   "stated": true,
+   "near": [
+    30,
+    31,
+    82,
+    47
+   ],
+   "situations": [
+    {
+     "id": "R17.1",
+     "field": "earth and climate",
+     "name": "Verifying rain probability forecasts"
+    },
+    {
+     "id": "R17.2",
+     "field": "computing",
+     "name": "Cross-entropy training of classifiers"
+    },
+    {
+     "id": "R17.3",
+     "field": "economics and finance",
+     "name": "Paying experts to report honest odds"
+    },
+    {
+     "id": "R17.4",
+     "field": "biology and medicine",
+     "name": "Grading doctors' prognosis estimates"
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "rule": "The gap between two group averages splits exactly into change within the subgroups plus change in the mix of subgroups: X' - X = sum s_i (x'_i - x_i) + sum (s'_i - s_i) x'_i.",
+   "stated": true,
+   "near": [
+    30,
+    36,
+    77,
+    94,
+    123,
+    135
+   ],
+   "situations": [
+    {
+     "id": "R18.1",
+     "field": "social science",
+     "name": "Comparing crude death rates of two countries"
+    },
+    {
+     "id": "R18.2",
+     "field": "economics and finance",
+     "name": "Why industry productivity differs across regions"
+    },
+    {
+     "id": "R18.3",
+     "field": "ecology",
+     "name": "Leaf trait shift along a mountain slope"
+    },
+    {
+     "id": "R18.4",
+     "field": "biology and medicine",
+     "name": "Hospital mortality differences and patient case mix"
+    },
+    {
+     "id": "R18.5",
+     "field": "earth and climate",
+     "name": "Rainfall change split by circulation regimes"
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "rule": "The best route between two places is the one whose worst single step is least bad: B(a,b) = min over paths of max over steps of h.",
+   "stated": true,
+   "near": [
+    4,
+    97,
+    86,
+    89,
+    50
+   ],
+   "situations": [
+    {
+     "id": "R19.1",
+     "field": "chemistry",
+     "name": "Rate-controlling saddle between reactant and product"
+    },
+    {
+     "id": "R19.2",
+     "field": "earth and climate",
+     "name": "Spill level at which a lake overflows"
+    },
+    {
+     "id": "R19.3",
+     "field": "computing",
+     "name": "Widest bandwidth route through a network"
+    },
+    {
+     "id": "R19.4",
+     "field": "biology and medicine",
+     "name": "Shallowest fitness valley between two genotypes"
+    },
+    {
+     "id": "R22.4",
+     "field": "engineering",
+     "name": "Tall truck routing under bridges"
+    },
+    {
+     "id": "R22.5",
+     "field": "social science",
+     "name": "Schulze beatpath election method"
+    }
+   ]
+  },
+  {
+   "id": "R21",
+   "rule": "Two parts of one whole must overlap by at least the amount by which together they exceed it: overlap >= max(0, A + B - N) (and at most the smaller part).",
+   "stated": false,
+   "near": [
+    129,
+    117
+   ],
+   "situations": [
+    {
+     "id": "R21.1",
+     "field": "computing",
+     "name": "Read and write quorums in replicated databases"
+    },
+    {
+     "id": "R21.2",
+     "field": "chemistry",
+     "name": "Electrons forced to pair within a subshell"
+    },
+    {
+     "id": "R21.4",
+     "field": "biology and medicine",
+     "name": "Patients who must have both of two conditions"
+    },
+    {
+     "id": "R48.2",
+     "field": "social science",
+     "name": "Bounding group turnout from aggregate election returns"
+    },
+    {
+     "id": "R48.4",
+     "field": "engineering",
+     "name": "Joint failure limits for two safeguards"
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "rule": "A connected network can be walked using every link exactly once only if zero or two nodes have an odd number of links (directed form: ins equal outs except at the two ends).",
+   "stated": true,
+   "near": [
+    107,
+    79,
+    4
+   ],
+   "situations": [
+    {
+     "id": "R23.1",
+     "field": "biology and medicine",
+     "name": "Reassembling genomes from short overlapping reads"
+    },
+    {
+     "id": "R23.2",
+     "field": "engineering",
+     "name": "Unbroken diffusion strip in logic gate layout"
+    },
+    {
+     "id": "R23.3",
+     "field": "social science",
+     "name": "Postal carrier walking each street once"
+    },
+    {
+     "id": "R23.4",
+     "field": "chemistry",
+     "name": "Routing one DNA scaffold through wireframe nanostructures"
+    },
+    {
+     "id": "R49.4",
+     "field": "computing",
+     "name": "Testing all transitions of state machines"
+    }
+   ]
+  },
+  {
+   "id": "R26",
+   "rule": "A scarce total is shared by giving everyone their demand up to one common cap: x_i = min(d_i, m), with m set so that the shares add up to the total.",
+   "stated": true,
+   "near": [
+    37,
+    116,
+    13
+   ],
+   "situations": [
+    {
+     "id": "R26.1",
+     "field": "computing",
+     "name": "Max-min fair bandwidth on one link"
+    },
+    {
+     "id": "R26.2",
+     "field": "economics and finance",
+     "name": "Constrained equal awards in bankruptcy"
+    },
+    {
+     "id": "R26.3",
+     "field": "social science",
+     "name": "Capped household rations during shortages"
+    },
+    {
+     "id": "R26.4",
+     "field": "engineering",
+     "name": "Equalising irrigation deliveries among farms"
+    }
+   ]
+  },
+  {
+   "id": "R27",
+   "rule": "Choose k centres so that the weighted sum of distances from every item to its nearest centre is least.",
+   "stated": true,
+   "near": [
+    33,
+    55,
+    26
+   ],
+   "situations": [
+    {
+     "id": "R27.1",
+     "field": "engineering",
+     "name": "Siting warehouses to serve shops"
+    },
+    {
+     "id": "R27.2",
+     "field": "computing",
+     "name": "Vector quantisation codebooks"
+    },
+    {
+     "id": "R27.3",
+     "field": "chemistry",
+     "name": "Picking representative molecular conformers"
+    },
+    {
+     "id": "R27.4",
+     "field": "social science",
+     "name": "Placing polling stations near voters"
+    }
+   ]
+  },
+  {
+   "id": "R28",
+   "rule": "The most useful work from a change at fixed temperature (or the least work to force its reverse) equals the energy drop minus temperature times the entropy drop: W_max = -(dH - T dS).",
+   "stated": true,
+   "near": [
+    78,
+    40,
+    47,
+    18
+   ],
+   "situations": [
+    {
+     "id": "R28.1",
+     "field": "chemistry",
+     "name": "Ideal voltage of a hydrogen fuel cell"
+    },
+    {
+     "id": "R28.2",
+     "field": "biology and medicine",
+     "name": "Largest force of a fuel-burning molecular motor"
+    },
+    {
+     "id": "R28.4",
+     "field": "earth and climate",
+     "name": "Power available where river meets sea"
+    },
+    {
+     "id": "R28.5",
+     "field": "computing",
+     "name": "Least heat cost of erasing one bit"
+    }
+   ]
+  },
+  {
+   "id": "R29",
+   "rule": "The average of an upward-curving response is at least the response at the average: E[f(x)] >= f(E[x]) for convex f.",
+   "stated": true,
+   "near": [
+    19,
+    40,
+    123,
+    16,
+    36,
+    135
+   ],
+   "situations": [
+    {
+     "id": "R29.1",
+     "field": "engineering",
+     "name": "Wind turbine energy under gusty wind"
+    },
+    {
+     "id": "R29.2",
+     "field": "ecology",
+     "name": "Cold-blooded metabolism under fluctuating temperatures"
+    },
+    {
+     "id": "R29.3",
+     "field": "economics and finance",
+     "name": "Option value rising with price volatility"
+    },
+    {
+     "id": "R29.4",
+     "field": "earth and climate",
+     "name": "Heat radiated by an unevenly warm planet"
+    }
+   ]
+  },
+  {
+   "id": "R30",
+   "rule": "The cheapest set of links that connects everything is a tree with no closed loop, found by adding the cheapest links first unless their ends are already connected.",
+   "stated": true,
+   "near": [
+    65,
+    107,
+    4,
+    50,
+    55
+   ],
+   "situations": [
+    {
+     "id": "R30.1",
+     "field": "engineering",
+     "name": "Cheapest cable layout joining all buildings"
+    },
+    {
+     "id": "R30.2",
+     "field": "computing",
+     "name": "Single-linkage clustering"
+    },
+    {
+     "id": "R30.3",
+     "field": "biology and medicine",
+     "name": "Haplotype networks of genetic variants"
+    },
+    {
+     "id": "R30.4",
+     "field": "economics and finance",
+     "name": "Correlation backbone among stock prices"
+    },
+    {
+     "id": "R36.4",
+     "field": "physics",
+     "name": "Finding filaments in galaxy surveys"
+    }
+   ]
+  },
+  {
+   "id": "R31",
+   "rule": "If any two valid words differ in at least d places, every error in up to t places can be corrected exactly when d >= 2t + 1, that is t = floor((d-1)/2).",
+   "stated": true,
+   "near": [
+    10,
+    73,
+    23
+   ],
+   "situations": [
+    {
+     "id": "R31.1",
+     "field": "biology and medicine",
+     "name": "Sample barcodes tolerating sequencing misreads"
+    },
+    {
+     "id": "R31.2",
+     "field": "computing",
+     "name": "Error-correcting server memory chips"
+    },
+    {
+     "id": "R31.3",
+     "field": "engineering",
+     "name": "Deep space probe telemetry coding"
+    },
+    {
+     "id": "R31.4",
+     "field": "physics",
+     "name": "Surface code protecting quantum bits"
+    }
+   ]
+  },
+  {
+   "id": "R32",
+   "rule": "The effective conductance or stiffness of a mixture lies between the share-weighted harmonic mean and the share-weighted arithmetic mean of its parts.",
+   "stated": true,
+   "near": [
+    25,
+    18,
+    120
+   ],
+   "situations": [
+    {
+     "id": "R32.1",
+     "field": "engineering",
+     "name": "Stiffness of fibre reinforced composites"
+    },
+    {
+     "id": "R32.2",
+     "field": "earth and climate",
+     "name": "Upscaled permeability of heterogeneous aquifers"
+    },
+    {
+     "id": "R32.3",
+     "field": "physics",
+     "name": "Dielectric constant of two-material blends"
+    },
+    {
+     "id": "R32.4",
+     "field": "biology and medicine",
+     "name": "Elastic modulus of mineralised bone tissue"
+    }
+   ]
+  },
+  {
+   "id": "R34",
+   "rule": "Among rivals living on one shared supply the one that breaks even at the lowest supply level wins, and the supply settles at that level: winner = argmin R*_i.",
+   "stated": true,
+   "near": [
+    116,
+    83,
+    38,
+    7
+   ],
+   "situations": [
+    {
+     "id": "R34.1",
+     "field": "ecology",
+     "name": "Plankton species competing for one nutrient"
+    },
+    {
+     "id": "R34.2",
+     "field": "physics",
+     "name": "Mode competition inside lasers"
+    },
+    {
+     "id": "R34.3",
+     "field": "chemistry",
+     "name": "Least soluble crystal form surviving in suspension"
+    },
+    {
+     "id": "R34.4",
+     "field": "economics and finance",
+     "name": "Cheapest producers outlasting rivals under free entry"
+    }
+   ]
+  },
+  {
+   "id": "R37",
+   "rule": "The boundary line between two states has a slope equal to the ratio of the jumps of the two conjugate quantities across it (general Clapeyron: dY/dX = -dS/dM, dP/dT = dS/dV).",
+   "stated": true,
+   "near": [
+    19,
+    40,
+    47,
+    86,
+    34
+   ],
+   "situations": [
+    {
+     "id": "R37.1",
+     "field": "earth and climate",
+     "name": "Melting point under thick glacier ice"
+    },
+    {
+     "id": "R37.2",
+     "field": "physics",
+     "name": "Critical magnetic field of a superconductor"
+    },
+    {
+     "id": "R37.3",
+     "field": "engineering",
+     "name": "Shape memory wire transformation stress"
+    },
+    {
+     "id": "R37.4",
+     "field": "biology and medicine",
+     "name": "Protein unfolding under pressure and heat"
+    }
+   ]
+  },
+  {
+   "id": "R38",
+   "rule": "Among options whose cost is a straight line in a setting the lowest line wins, and the choice switches where two lines cross: V(t) = min_i (a_i + b_i t), t* = (a_j - a_i)/(b_i - b_j).",
+   "stated": false,
+   "near": [
+    40,
+    19,
+    125,
+    22
+   ],
+   "situations": [
+    {
+     "id": "R38.1",
+     "field": "chemistry",
+     "name": "Which crystal form is stable as heated"
+    },
+    {
+     "id": "R38.2",
+     "field": "engineering",
+     "name": "Choosing generator types by yearly running hours"
+    },
+    {
+     "id": "R38.3",
+     "field": "economics and finance",
+     "name": "Choosing production technique by output volume"
+    },
+    {
+     "id": "R38.4",
+     "field": "physics",
+     "name": "Ground state spin switching in magnetic field"
+    }
+   ]
+  },
+  {
+   "id": "R40",
+   "rule": "Generically, the number of kinds present together (or active in a best mix) is at most the number of independent binding constraints.",
+   "stated": true,
+   "near": [
+    37,
+    19,
+    15,
+    116
+   ],
+   "situations": [
+    {
+     "id": "R40.1",
+     "field": "chemistry",
+     "name": "Gibbs limit on phases at equilibrium"
+    },
+    {
+     "id": "R40.2",
+     "field": "ecology",
+     "name": "Species persisting on few resources"
+    },
+    {
+     "id": "R40.3",
+     "field": "economics and finance",
+     "name": "Activities operated given scarce inputs"
+    },
+    {
+     "id": "R40.4",
+     "field": "biology and medicine",
+     "name": "Metabolic pathways used under enzyme budgets"
+    },
+    {
+     "id": "R40.5",
+     "field": "physics",
+     "name": "Lasing modes fed by separate gain pools"
+    },
+    {
+     "id": "R46.3",
+     "field": "biology and medicine",
+     "name": "Cheapest diet meeting nutrient requirements"
+    }
+   ]
+  },
+  {
+   "id": "R41",
+   "rule": "The mean of a product equals the product of the means plus the covariance, <ab> = <a><b> + cov(a,b); equally, a weighted mean exceeds the plain mean by cov(w,x)/mean(w).",
+   "stated": true,
+   "near": [
+    135,
+    36,
+    109,
+    94
+   ],
+   "situations": [
+    {
+     "id": "R41.1",
+     "field": "earth and climate",
+     "name": "Poleward heat carried by atmospheric eddies"
+    },
+    {
+     "id": "R41.2",
+     "field": "biology and medicine",
+     "name": "Trait shift in survivors under natural selection"
+    },
+    {
+     "id": "R41.3",
+     "field": "economics and finance",
+     "name": "Aggregate productivity and reallocation across firms"
+    },
+    {
+     "id": "R41.4",
+     "field": "engineering",
+     "name": "Extra momentum flux in turbulent pipe flow"
+    },
+    {
+     "id": "R63.4",
+     "field": "earth and climate",
+     "name": "Flow-weighted river pollutant concentration"
+    }
+   ]
+  },
+  {
+   "id": "R43",
+   "rule": "The best linear detector of a known shape in noise correlates the input with that shape, each frequency weighted down by its noise power: H = S*/N, SNR^2 = integral |S|^2/N df.",
+   "stated": true,
+   "near": [
+    48,
+    60,
+    109,
+    35
+   ],
+   "situations": [
+    {
+     "id": "R43.1",
+     "field": "physics",
+     "name": "Searching for merging black hole waves"
+    },
+    {
+     "id": "R43.2",
+     "field": "engineering",
+     "name": "Radar pulse compression of faint echoes"
+    },
+    {
+     "id": "R43.3",
+     "field": "earth and climate",
+     "name": "Finding tiny repeating earthquakes by template"
+    },
+    {
+     "id": "R43.4",
+     "field": "brain and mind",
+     "name": "Detecting nerve spikes in electrode recordings"
+    }
+   ]
+  },
+  {
+   "id": "R44",
+   "rule": "Processing a signal further can never add information about its source: X -> Y -> Z implies I(X;Z) <= I(X;Y).",
+   "stated": true,
+   "near": [
+    26,
+    48,
+    10,
+    30,
+    129
+   ],
+   "situations": [
+    {
+     "id": "R44.1",
+     "field": "brain and mind",
+     "name": "Visual detail surviving from retina to cortex"
+    },
+    {
+     "id": "R44.2",
+     "field": "biology and medicine",
+     "name": "Cell signalling cascade reading hormone dose"
+    },
+    {
+     "id": "R44.3",
+     "field": "engineering",
+     "name": "Chain of radio relay stations"
+    },
+    {
+     "id": "R44.4",
+     "field": "computing",
+     "name": "Features in successive layers of neural network"
+    }
+   ]
+  },
+  {
+   "id": "R45",
+   "rule": "Match two sides so that no unmatched pair exists in which both prefer each other to what they have.",
+   "stated": true,
+   "near": [],
+   "situations": [
+    {
+     "id": "R45.1",
+     "field": "biology and medicine",
+     "name": "New doctors placed into hospitals"
+    },
+    {
+     "id": "R45.2",
+     "field": "social science",
+     "name": "Pupils admitted to public schools"
+    },
+    {
+     "id": "R45.3",
+     "field": "computing",
+     "name": "Web users mapped onto content servers"
+    },
+    {
+     "id": "R45.4",
+     "field": "engineering",
+     "name": "Handsets choosing radio base stations"
+    },
+    {
+     "id": "R62.3",
+     "field": "engineering",
+     "name": "Scheduling crossbar switch inputs to outputs"
+    }
+   ]
+  },
+  {
+   "id": "R47",
+   "rule": "Connections counted from one side equal the same connections counted from the other: sum_i k_i = sum_j l_j; with nodes on one side and links (two ends each) on the other, the summed node counts are twice the number of links.",
+   "stated": true,
+   "near": [
+    135,
+    18
+   ],
+   "situations": [
+    {
+     "id": "R47.1",
+     "field": "chemistry",
+     "name": "Bonds counted using atomic valences"
+    },
+    {
+     "id": "R47.2",
+     "field": "social science",
+     "name": "Friendship ties implied by friend tallies"
+    },
+    {
+     "id": "R47.3",
+     "field": "computing",
+     "name": "Cables needed given occupied switch ports"
+    },
+    {
+     "id": "R47.4",
+     "field": "biology and medicine",
+     "name": "Protein interaction network totals"
+    },
+    {
+     "id": "R50.1",
+     "field": "social science",
+     "name": "Reported opposite-sex partner counts of men and women"
+    },
+    {
+     "id": "R50.2",
+     "field": "ecology",
+     "name": "Pollinators visiting flowering plants web"
+    },
+    {
+     "id": "R50.3",
+     "field": "chemistry",
+     "name": "Hydrogen bonds given and received in liquid water"
+    },
+    {
+     "id": "R50.4",
+     "field": "economics and finance",
+     "name": "World total of bilateral exports and imports"
+    }
+   ]
+  },
+  {
+   "id": "R51",
+   "rule": "When shares are given in the numerator quantity, the overall ratio is the weighted reciprocal average of the single ratios: x_bar = 1/sum(w_i/x_i).",
+   "stated": true,
+   "near": [
+    103,
+    120,
+    135,
+    18
+   ],
+   "situations": [
+    {
+     "id": "R51.1",
+     "field": "chemistry",
+     "name": "Molar mass computed from weight fractions"
+    },
+    {
+     "id": "R51.2",
+     "field": "economics and finance",
+     "name": "Unit price when spending identical sums"
+    },
+    {
+     "id": "R51.3",
+     "field": "engineering",
+     "name": "Fleet fuel economy over equal distances"
+    },
+    {
+     "id": "R51.4",
+     "field": "computing",
+     "name": "Mean throughput across same-sized downloads"
+    }
+   ]
+  },
+  {
+   "id": "R53",
+   "rule": "Serve claimants in rank order, each in full before the next gets anything: x_i = min(d_i, max(0, S - sum of the claims ranked before i)).",
+   "stated": false,
+   "near": [
+    15,
+    37,
+    38,
+    116
+   ],
+   "situations": [
+    {
+     "id": "R53.1",
+     "field": "economics and finance",
+     "name": "Debt tranches repaid by seniority"
+    },
+    {
+     "id": "R53.2",
+     "field": "computing",
+     "name": "Strict priority link scheduling"
+    },
+    {
+     "id": "R53.3",
+     "field": "earth and climate",
+     "name": "Prior-appropriation water rights on streams"
+    },
+    {
+     "id": "R53.4",
+     "field": "engineering",
+     "name": "Electric feeders supplied when generation falls short"
+    }
+   ]
+  },
+  {
+   "id": "R56",
+   "rule": "A table with given row and column totals is filled by multiplying a starting table by one factor per row and one per column: T_ij = a_i K_ij b_j.",
+   "stated": true,
+   "near": [
+    47,
+    126,
+    21,
+    127
+   ],
+   "situations": [
+    {
+     "id": "R56.1",
+     "field": "social science",
+     "name": "Raking survey weights to census margins"
+    },
+    {
+     "id": "R56.2",
+     "field": "economics and finance",
+     "name": "Gravity model for bilateral trade"
+    },
+    {
+     "id": "R56.3",
+     "field": "engineering",
+     "name": "Trip distribution across city zones"
+    },
+    {
+     "id": "R56.4",
+     "field": "computing",
+     "name": "Entropy-regularised optimal transport"
+    }
+   ]
+  },
+  {
+   "id": "R57",
+   "rule": "With random arrivals, c places and no waiting, the share of arrivals lost because all places are busy is B = (a^c/c!)/sum_{k=0}^{c} a^k/k!, where a is arrivals times stay.",
+   "stated": true,
+   "near": [
+    83,
+    58,
+    127,
+    114,
+    76
+   ],
+   "situations": [
+    {
+     "id": "R57.1",
+     "field": "engineering",
+     "name": "Blocked calls on telephone trunks"
+    },
+    {
+     "id": "R57.2",
+     "field": "biology and medicine",
+     "name": "Refused admissions at intensive care beds"
+    },
+    {
+     "id": "R57.3",
+     "field": "computing",
+     "name": "Dropped requests from full connection pool"
+    },
+    {
+     "id": "R57.4",
+     "field": "social science",
+     "name": "Motorists turned away by car parks"
+    },
+    {
+     "id": "R57.5",
+     "field": "economics and finance",
+     "name": "Lost sales with replenished spare stock"
+    }
+   ]
+  },
+  {
+   "id": "R59",
+   "rule": "Match supplies to demands (one to one when every amount is one) so that the summed pair cost is least; at the optimum there are prices with u_i + v_j <= c_ij, tight on every used pair.",
+   "stated": true,
+   "near": [
+    4,
+    15,
+    37,
+    55,
+    97,
+    107
+   ],
+   "situations": [
+    {
+     "id": "R59.1",
+     "field": "biology and medicine",
+     "name": "Linking moving cells between microscope frames"
+    },
+    {
+     "id": "R59.3",
+     "field": "economics and finance",
+     "name": "Staffing vacancies so total output peaks"
+    },
+    {
+     "id": "R59.4",
+     "field": "computing",
+     "name": "Scoring detected objects against labelled boxes"
+    },
+    {
+     "id": "R68.1",
+     "field": "engineering",
+     "name": "Earthmoving from cuttings to embankments"
+    },
+    {
+     "id": "R68.2",
+     "field": "economics and finance",
+     "name": "Housing market matching buyers with sellers"
+    },
+    {
+     "id": "R68.3",
+     "field": "biology and medicine",
+     "name": "Tracing cell fates between two tissue samples"
+    },
+    {
+     "id": "R68.4",
+     "field": "physics",
+     "name": "Reconstructing early universe positions of galaxies"
+    },
+    {
+     "id": "R68.5",
+     "field": "computing",
+     "name": "Transferring colour palette between photographs"
+    }
+   ]
+  },
+  {
+   "id": "R60",
+   "rule": "The share passed on at an abrupt mismatch depends only on the two impedances (or masses): T = 4 z1 z2/(z1+z2)^2, and the rest ((z1-z2)/(z1+z2))^2 is returned.",
+   "stated": true,
+   "near": [
+    112,
+    71,
+    88,
+    43
+   ],
+   "situations": [
+    {
+     "id": "R60.1",
+     "field": "biology and medicine",
+     "name": "Ultrasound echoes at tissue boundaries"
+    },
+    {
+     "id": "R60.2",
+     "field": "earth and climate",
+     "name": "Seismic reflection from rock layer interfaces"
+    },
+    {
+     "id": "R60.3",
+     "field": "engineering",
+     "name": "Signal bounce where two cables join"
+    },
+    {
+     "id": "R60.4",
+     "field": "physics",
+     "name": "Neutron slowing by head-on nuclear collisions"
+    }
+   ]
+  },
+  {
+   "id": "R61",
+   "rule": "An edge cost growing as r^(d-1) against an interior gain growing as r^d gives a critical size r* = (d-1)a/(d b) below which the region shrinks and above which it grows.",
+   "stated": true,
+   "near": [
+    42,
+    74,
+    86,
+    88,
+    19
+   ],
+   "situations": [
+    {
+     "id": "R61.1",
+     "field": "chemistry",
+     "name": "Crystal nuclei forming in supersaturated solution"
+    },
+    {
+     "id": "R61.2",
+     "field": "engineering",
+     "name": "Griffith crack length in stressed glass"
+    },
+    {
+     "id": "R61.3",
+     "field": "biology and medicine",
+     "name": "Pore opening in a stretched cell membrane"
+    },
+    {
+     "id": "R61.4",
+     "field": "physics",
+     "name": "Bubble nucleation in decaying false vacuum"
+    }
+   ]
+  },
+  {
+   "id": "R66",
+   "rule": "In thermal equilibrium the spontaneous variance of a quantity equals temperature times its response to a small conjugate push: var(x) = T dx/dF.",
+   "stated": true,
+   "near": [
+    12,
+    16,
+    47,
+    36
+   ],
+   "situations": [
+    {
+     "id": "R66.1",
+     "field": "physics",
+     "name": "Trembling bead held in optical tweezers"
+    },
+    {
+     "id": "R66.2",
+     "field": "engineering",
+     "name": "Thermal noise charge on a capacitor"
+    },
+    {
+     "id": "R66.3",
+     "field": "chemistry",
+     "name": "Molecule number fluctuations and liquid compressibility"
+    },
+    {
+     "id": "R66.4",
+     "field": "biology and medicine",
+     "name": "Flickering of red blood cell membranes"
+    }
+   ]
+  },
+  {
+   "id": "R67",
+   "rule": "Seeing a (free) signal before choosing never lowers the best expected payoff: E_s[max_a E(u|s)] >= max_a E(u).",
+   "stated": true,
+   "near": [
+    31,
+    64,
+    26,
+    59,
+    82
+   ],
+   "situations": [
+    {
+     "id": "R67.1",
+     "field": "biology and medicine",
+     "name": "Diagnostic testing before treatment choice"
+    },
+    {
+     "id": "R67.2",
+     "field": "earth and climate",
+     "name": "Seismic surveys guiding where wells go"
+    },
+    {
+     "id": "R67.3",
+     "field": "economics and finance",
+     "name": "Market research preceding product launches"
+    },
+    {
+     "id": "R67.4",
+     "field": "engineering",
+     "name": "Inspecting pipelines to decide repairs"
+    },
+    {
+     "id": "R67.5",
+     "field": "ecology",
+     "name": "Monitoring wildlife ahead of conservation action"
+    }
+   ]
+  }
+ ]
+}
