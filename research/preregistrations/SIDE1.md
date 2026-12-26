@@ -9,4 +9,4 @@
 **Forecast:** supported .80; firm, if supported, .85.
 
 ## Result (07:08, not reviewed yet)
-**Verdict: not shown, firm** (R = -.21, p = .82; half right +.09, p = .35). The guess is dropped. 118 of 240 runs hit the limit of 3,000 updates. [Reading](../../results/DING2/ROUTE.md), last section.
+**Verdict: not shown, firm** (R = -.21, p = .82; half right +.09, p = .35). ~~The guess is dropped.~~ 118 of 240 runs hit the limit of 3,000 updates. *Corrected 07:17: the limit bends both marks, so this is "not supported", not "refuted" ([numbers](../../results/DING2/side1/capped.txt)).* [Reading](../../results/DING2/ROUTE.md), last section.

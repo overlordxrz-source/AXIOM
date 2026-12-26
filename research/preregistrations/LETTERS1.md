@@ -15,4 +15,4 @@ The same reading at half right stands beside it; if it differs, the verdict is c
 **Forecast:** join .30 · letters .15 · both .25 · undecided or not read .30. The two marks agree: .60.
 
 ## Result (07:08, not reviewed yet)
-**Verdict: join, firm** (D 8 of 8 pairs at both marks), but the four forms without the product are far from zero one by one, so "the product is the whole cause" is not shown. [Reading](../../results/DING2/ROUTE.md), last section.
+**Verdict: join, firm** (D 8 of 8 pairs at both marks), but the four forms without the product are far from zero one by one, so "the product is the whole cause" is not shown. *Added 07:17: in the form that keeps the order and only puts d between (xdy) most of the advantage stays, 1.13 against 1.35; the verdict leans on the reversed forms ([numbers](../../results/DING2/side1/capped.txt)).* [Reading](../../results/DING2/ROUTE.md), last section.
