@@ -18,3 +18,9 @@ Told as: stalls along a street, cells along a thread, ships at a quay, atoms on 
 ## Weaknesses seen now
 A relative with the same build is close to the same story in other words; it hands over a number, not a way of solving. The next stage would have to hand over a *method*. All builds are of one kind (rows with rounds), so the shelf is deep and not broad.
 **Order tonight:** LOOP1's rule says stop. So: morning report first, then this is discussed, registered, and only then tried.
+
+## Added 27 December, 05:58, before registering
+- **"Nobody can have read it" is false for part of the world.** The draft's own example, .4323, is (1 − e⁻²)/2, the textbook share for random filling of a row when no neighbour may be taken. Builds whose result is a known textbook number, or in which rounds 2 and 3 move nothing, are left out; the count above is therefore too high.
+- **Tools:** a solver that can run a program simulates this world in a second. Tools are forbidden in every arm and that is checked in the transcripts. The world stands for cases where each try costs an experiment.
+- **Never two stories of the same or a near build in one call.**
+- **Order of the killers:** (1) Haiku alone on about 12 builds; (2) true relative against a relative with one round changed: refusing it is the real test; (3) shared words between the stories, no model needed: if words bring the true relative as early as the inner step does, the finder has no job here, and the loop is not run. A number as limit for each step goes into the registration.

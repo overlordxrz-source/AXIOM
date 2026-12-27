@@ -1,10 +1,11 @@
 # Morning report, 27 December 2026
 *The question put by the owner: what do we understand about intelligence, structure and optimality that we did not understand last night?*
 
+*Reviewed by a fresh agent: INNER4, INNER5, ROOM1, WHY1, BOXES, FORM1, CHAIN1. **Not yet reviewed, my own reading:** SLIP1, LOOP1, CALC1.*
 ## In three sentences
-1. **Finding a far relative and profiting from it are two different abilities, and they do not meet in science that is written down.** The first is already there, in part, inside a small finished model. The second has nothing to do there: a model strong enough to use a link already knows the answer, and one that does not know it is too weak to use the link.
+1. **Finding a far relative and profiting from it are two different abilities, and with the two solvers we tried I could not bring them together on known science.** The first is already there, in part, inside a small finished model. For the second, Claude Haiku had no need of a link (it knew the answers), and the small model mostly failed even with the rule in hand (one problem of 24 went well: 6 of 8 with the rule, 0 of 8 without). Whether a solver in between exists is open.
 2. **A link is worth the tries it saves times the price of a try.** Where everything can be tried cheaply, trying beats seeing. Seeing structure earns its keep only in long lists or where each try costs an experiment.
-3. **When the small model writes a wrong digit, it is not ignorant but undecided.** The right digit is its second choice in 88 of 100 slips, and its doubt shows in the output; nothing more is hidden inside.
+3. **When the small model writes a wrong digit in a sum, the right one is mostly its second choice (88 of 100 slips).** It leans clearly to the wrong digit, but less firmly than it leans to right ones, and that doubt can be seen in the output. My reader found nothing beyond that inside.
 
 ## 1. HRLR: finding
 - A finished 3B language model, untouched by us, holds an order inside in which an unsolved problem lies near a situation from another field that was collected for the same law. The nearest true relative comes after 6.6 tries of about 190; word meanings 13.6, shared words 18.6, blind 47 ([INNER5](../preregistrations/INNER5.md)). A true one is among the first five in 71 of 100.
@@ -17,11 +18,11 @@
 - LOOP1, first full loop on natural laws: **no room, loop not run.** Claude Haiku alone solves 155 of 160 on 14 words of working each. For science that has been written down it needs no link: it already knows every law in the field of the question. "Unfamiliar" has to mean unfamiliar *to the solver*. The 3B model fails with the rule in hand, Haiku does not need it: both ends, nothing between.
 ## 3. Understanding and carrying out are two different gaps
 - ROOM1: too hard, 1 of 24 usable; told 17 of 160, alone 3 of 192. On the usable one the content of the rule counts: 6, 0 and 0 of 8 (rule, nothing, true but useless rule).
-- WHY1: told, the method is right in 27 of 63 wrong tries that can be told apart, alone in 6 of 60. So the rule reaches the plan and often gets lost on the way to the number.
+- WHY1: told, the method is right in 27 of 63 wrong tries that can be told apart, alone in 6 of 60. So the rule helps the method, which still fails most of the time.
 - CALC1 (same problems with a calculator): first trial failed, because the model made a call in only 2 of 11 tries. One repair was allowed and made; the second trial is running. If it fails too, this model is given up as solver.
 ## 4. Before the Ding
 - SLIP1, 414 slips in long sums: **no.** A reader of the inside finds the right digit in 86.5%, a reader of the output in 89.1%, the visible digits alone give 52.9% ([result](../preregistrations/SLIP1.md)). The output is so good that a "yes" would have needed 99%: there was little left to hide.
-- Looked at afterwards, not a test: right and written digit stay level through the inner steps up to the 40th of 44; the last ones decide. No sign of "right path reached, then lost". And 3.5% of the right digits are written in doubt, while 74% of the slips are: the doubt says *where to look again*.
+- Looked at afterwards, not a test: whether the right digit was ahead inside and then lost, this material cannot tell. But 3.5% of the right digits are written in doubt, while 74% of the slips are: the doubt says *where to look again*.
 ## 5. VC
 - What a link is worth can now be counted: tries saved times the price of a try. That is a price, not a proof of VC's second half. Nothing new tonight on "structure decides which way is best".
 ## 6. Withdrawn or corrected tonight
@@ -29,6 +30,6 @@
 ## 7. The memory problem
 - State lives in files: one start page, one line per experiment, a program that refuses a commit when the page is cut off or a test names nothing already tried.
 ## 8. Next, and what needs the owner
-- **Next:** the first full loop in a made-up world (SHELF1, [draft](../ideas/2026-12-27_SHELF1_draft.md)): the results come only from simulation, so no solver can have read them and no writer can hint at them. That also closes the largest hole in the finder result. It is a draft; nothing has been tried.
+- **Next:** the first full loop in a made-up world (SHELF1, [draft](../ideas/2026-12-27_SHELF1_draft.md)): the results come from simulation, so hardly any can have been read anywhere, and no writer can hint at them. (Checking the draft this morning: its own example, .4323, is a textbook number, (1 − e⁻²)/2. Such builds have to go first.) That also closes the largest hole in the finder result. It is a draft; nothing has been tried.
 - **Then** a fresh review of SLIP1, LOOP1 and CALC1 in one go. Until then these three count as my own reading.
 - **Owner:** (a) yes or no to downloading one good open sentence-likeness model as a fairer rival for the finder; without it "better than word meanings" is only shown against the weak one built into macOS. (b) The answers to the 50 OEIS cards, whenever convenient. (c) Docker holds about 8 GB of this Mac's 16; closing it when unused makes the night runs faster.

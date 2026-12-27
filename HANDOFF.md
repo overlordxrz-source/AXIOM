@@ -26,7 +26,7 @@
 **Before the Ding** (is the right answer on its way before it shows?)
 - *During training:* CROSS1, ORIGIN1 (well tuned, the sudden jump nearly vanishes), METHOD1 (practice chooses the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): when two questions get the same wrong answer, the hidden state still tells a little better than the output which true answer is larger (76.7 against 72.9; 50 is chance).
-- *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, the inside knows no more than the output, whose second choice is the right digit in 88%.
+- *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing found inside beyond the output, whose second choice is the right digit in 88%.
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
@@ -39,10 +39,9 @@
 |---|---|---|
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**, 1 of 24 usable; the rule helps the method, which still fails most|[CALC1](research/preregistrations/CALC1.md) (calculator): first trial failed, repaired; second running (`results/CALC1/trial2.txt`); a second failure ends it|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47); step 8 nearly as good|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
-|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 155 of 160; it knows every law already. The loop was not run|the loop needs a made-up world whose laws nobody can have read|
-|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing hidden inside; the output's second choice is right in 88% of the slips|fresh review together with LOOP1 and CALC1|
-|**BOXES, STUDY1, FORM1, CHAIN1** ([list](research/EXPERIMENTS.jsonl))|done, reviewed ([1](research/reviews/REVIEW_BOXES.md), [2](research/reviews/REVIEW_NIGHT1.md)), corrected|-|
-|**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN is set aside|reassess|
+|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 155 of 160. The loop was not run|made-up world: [SHELF1 draft](research/ideas/2026-12-27_SHELF1_draft.md), read its last section, then register|
+|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: the reader found nothing inside beyond the output, whose second choice is right in 88% of the slips; not reviewed|fresh review together with LOOP1 and CALC1|
+|**Morning report**|[written](research/assessments/2026-12-27_MORNING_REPORT.md)|fill in CALC1|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding (40 networks, designed), package v4 for Astra (only after the 50 cards).
