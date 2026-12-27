@@ -37,17 +37,17 @@ def calls(step, effort, st):
 }
 const P = """ + json.dumps([dict(id=p["id"], prompt=p["prompt"]) for p in P if p["arm"] in arms], ensure_ascii=False) + """
 const out = []; let next = 0
-await parallel(Array.from({ length: 3 }, () => async () => { while (next < P.length) { const p = P[next++]; let t = null; try { t = await agent(p.prompt, { label: p.id, phase: 'Ask', model: 'haiku', effort: '""" + effort + """' }) } catch (e) { t = null } out.push({ id: p.id, text: t }) } }))
+await parallel(Array.from({ length: 4 }, () => async () => { while (next < P.length) { const p = P[next++]; let t = null; try { t = await agent(p.prompt, { label: p.id, phase: 'Ask', model: 'haiku', effort: '""" + effort + """' }) } catch (e) { t = null } out.push({ id: p.id, text: t }) } }))
 return out
 """)
 def take(step, taskout, wf):
     """answers and written tokens (hidden thinking included) of every call; calls are matched by their whole prompt"""
     z = json.load(open(taskout)); z = z["result"] if isinstance(z, dict) else z; P = {p["id"]: p for p in json.load(open(R2 + f"calls_{step}.json"))["calls"]}; f = R2 + f"raw_{step}.json"; old = {x["id"]: x for x in json.load(open(f))} if os.path.exists(f) else {}; cost = {}
     for t in glob.glob(wf + "/agent-*.jsonl"):
-        L = [json.loads(l) for l in open(t)]; u = json.dumps([d.get("message", {}).get("content") for d in L if d.get("type") == "user"][:3], ensure_ascii=False); m = {}; tools = []
+        L = [json.loads(l) for l in open(t)]; flat = lambda t: " ".join(t.split()); u = flat(" ".join(c if isinstance(c, str) else " ".join(x.get("text", "") for x in c if isinstance(x, dict)) for c in (d["message"].get("content") or "" for d in L if d.get("type") == "user"))); m = {}; tools = []
         for d in L:
             if d.get("type") == "assistant": g = d["message"]; m[g["id"]] = max(m.get(g["id"], 0), g["usage"]["output_tokens"]); tools += [c["name"] for c in g["content"] if c["type"] == "tool_use"]
-        who = [i for i, p in P.items() if json.dumps(p["prompt"], ensure_ascii=False)[1:-1] in u]; assert len(who) == 1, (t, who); cost[who[0]] = (sum(m.values()), [q for q in tools if q not in ("SubagentHandback", "StructuredOutput")])
+        who = [i for i, p in P.items() if flat(p["prompt"]) in u]; assert len(who) == 1, (t, who); cost[who[0]] = (sum(m.values()), [q for q in tools if q not in ("SubagentHandback", "StructuredOutput")])
     for x in z: old[x["id"]] = dict(x, tokens=cost[x["id"]][0], tools=cost[x["id"]][1])
     json.dump(list(old.values()), open(f, "w"), ensure_ascii=False, indent=0); print(len(old), "of", len(P), "calls taken; empty", sum(not x["text"] for x in old.values()), "; other tools used:", {x["id"]: x["tools"] for x in old.values() if x["tools"]})
 CI = lambda d: (d.mean(), d.mean() - 1.96*d.std(ddof=1)/len(d)**.5, d.mean() + 1.96*d.std(ddof=1)/len(d)**.5)

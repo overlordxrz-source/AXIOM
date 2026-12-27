@@ -1,0 +1,13 @@
+cut     1 right 2 of 4 | true 2.8 | given [3.8, 3.3, 2.79, 2.79]
+fund    0 right 1 of 4 | true 138.8 | given [127.0, 130.0, 130.0, 139.0]
+land    2 right 0 of 4 | true 5023 | given [5383.0, 5382.0, 5397.0, 5383.0]
+merge   3 right 3 of 4 | true 209.3 | given [171.0, 209.8, 209.75, 209.75]
+news    2 right 2 of 4 | true 960.8 | given [800.0, 2360.0, 965.0, 966.0]
+offers  1 right 4 of 4 | true 19.56 | given [19.55, 19.55, 19.55, 19.55]
+order   3 right 4 of 4 | true 4.697 | given [4.67, 4.67, 4.67, 4.67]
+queue   2 right 4 of 4 | true 11.59 | given [11.6, 11.5, 11.59, 11.59]
+row     3 right 2 of 4 | true 429.5 | given [430.0, 346.0, 432.0, 392.0]
+stock   1 right 2 of 4 | true 1.63 | given [1.5, 2.0, 1.625, 1.625]
+tank    2 right 2 of 4 | true 15.04 | given [15.1, 20.6, 16.71, 15.06]
+walk    1 right 1 of 4 | true 450.9 | given [420.0, 414.0, 449.5, 360.0]
+written tokens a question 3678 | right in all 27 of 48 | at most 1 of 4 right: 3 of 12 -> PRICE, medium effort
