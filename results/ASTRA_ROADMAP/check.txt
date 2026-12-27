@@ -1,0 +1,29 @@
+C, D. the two puzzles; costs as averages: fixed list, order with stopping, order that skips what already follows, free choice
+   I, five questions    ['01100', '01110', '10000', '10001'] yes [2, 2, 2, 1, 1] ones [1, 2, 2, 3] different even splits 1 costs [3.0, 2.25, 2.0, 2.0] kept by ['majority'] in conditions [1, 2, 2, 3, 4]
+   II, five questions   ['01000', '01100', '10001', '10110'] yes [2, 2, 2, 1, 1] ones [1, 2, 2, 3] different even splits 2 costs [2.0, 2.0, 2.0, 2.0] kept by [] in conditions [1, 2, 2, 3, 4]
+   I, six questions     ['011001', '011100', '100000', '100010'] yes [2, 2, 2, 1, 1, 1] ones [1, 2, 3, 3] different even splits 1 costs [3.0, 2.25, 2.0, 2.0] kept by [] in conditions [1, 2, 2, 2, 3, 5]
+   II, six questions    ['010000', '011000', '100011', '101100'] yes [2, 2, 2, 1, 1, 1] ones [1, 2, 3, 3] different even splits 2 costs [2.0, 2.0, 2.0, 2.0] kept by [] in conditions [1, 2, 2, 2, 3, 5]
+C. the table for four settings, every set of four different strings
+   questions 3 | even splits 0 | costs (3.0, 2.25, 2.25, 2.25) | 8 sets
+   questions 3 | even splits 1 | costs (3.0, 2.25, 2.0, 2.0) | 24 sets
+   questions 3 | even splits 2 or 3 | costs (2.0, 2.0, 2.0, 2.0) | 38 sets
+   questions 4 | even splits 0 | costs (3.0, 2.25, 2.25, 2.25) | 176 sets
+   questions 4 | even splits 1 | costs (3.0, 2.25, 2.0, 2.0) | 672 sets
+   questions 4 | even splits 2 or 3 | costs (2.0, 2.0, 2.0, 2.0) | 972 sets
+   questions 5 | even splits 0 | costs (3.0, 2.25, 2.25, 2.25) | 2560 sets
+   questions 5 | even splits 1 | costs (3.0, 2.25, 2.0, 2.0) | 12480 sets
+   questions 5 | even splits 2 or 3 | costs (2.0, 2.0, 2.0, 2.0) | 20920 sets
+B. two problems, mismatch at most 1: largest possible error on readings that are all zero, by linear programs
+   r = 2, 4 of 12 readings: smallest worst error unbounded (495 of 495 choices) 0 s
+   r = 2, 5 of 12 readings: smallest worst error unbounded (792 of 792 choices) 1 s
+   r = 2, 6 of 12 readings: smallest worst error 1.0 (2 of 924 choices) 1 s
+   r = 2, 7 of 12 readings: smallest worst error 1.0 (36 of 792 choices) 2 s
+   r = 2, 8 of 12 readings: smallest worst error 1.0 (122 of 495 choices) 2 s
+   r = 2, 9 of 12 readings: smallest worst error 1.0 (140 of 220 choices) 2 s
+   r = 2, 10 of 12 readings: smallest worst error 0 (16 of 66 choices) 2 s
+   r = 2, 11 of 12 readings: smallest worst error 0 (8 of 12 choices) 2 s
+   r = 2, 12 of 12 readings: smallest worst error 0 (1 of 1 choices) 2 s
+   r = 3, 7 of 16 readings: smallest worst error unbounded (11440 of 11440 choices) 5 s
+   r = 3, 8 of 16 readings: smallest worst error 1.0 (2 of 12870 choices) 10 s
+   r = 3, 13 of 16 readings: smallest worst error 1.0 (352 of 560 choices) 10 s
+   r = 3, 14 of 16 readings: smallest worst error 0 (36 of 120 choices) 11 s

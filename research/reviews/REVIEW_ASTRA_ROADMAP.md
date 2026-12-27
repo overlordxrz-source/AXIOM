@@ -1,0 +1,22 @@
+# Astra's roadmap of 27 December, checked and compared with the owner's directives (27 December 2026, 16:12 to 16:20, by the primary session)
+Subject: [AXIOM-roadmap.md](../external/astra_2026-12-27/AXIOM-roadmap.md) (copy, unchanged), passed on by the owner ([message](../directives/2026-12-27_ASTRA_ROADMAP_VC2_VC3.md)). Own program: [check_roadmap.py](../../experiments/astra_27dec/check_roadmap.py), [log](../../results/ASTRA_ROADMAP/check.txt). The two manuscripts and the submission text were **not** opened: F010 is frozen and the owner handles publication.
+
+## The mathematics
+|what|how checked|outcome|
+|---|---|---|
+|Two puzzles, five and six questions: same rule, counts, yes numbers, four operations; costs 3, 2.25, 2 against 2, 2, 2|built again from the conditions in the text|**same** (with five questions puzzle I is kept by *majority*, II by nothing; that is why the sixth is needed)|
+|Table for four settings by the number of different even splits|all 37,850 sets of four strings with 3, 4, 5 questions|**same**, no exception|
+|Mismatch .01: eight readings at tolerance .01, fourteen at .009|worst error by linear programs, r = 2 all sizes from 4, r = 3 the deciding sizes; zero readings only|**same**|
+|Appendix A|read|right; nearly by definition, as she says|
+
+**What has to be added.**
+1. **Half of the difference hangs on a rule of the game.** Her "fixed order" must ask a question even when its answer already follows. Allow it to skip such a question and puzzle I costs 2 as well: order and free choice are then equal in *every* set of four settings. The difference between a list and the rest (3 against 2) stays. So "adaptive beats fixed order" here means: *seeing that an answer already follows* is worth a quarter of a question. That is thinking, not asking.
+2. **The open generalisation is partly there.** For any number of equally likely settings: a fixed list is as good as any way exactly if the number is 2^D with D the length of the shortest list, that is, if D questions all cut across one another ([LOOK2](../preregistrations/LOOK2.md), correction 4, reviewed today; easy). Her table is the case of four. Order against free choice stays open for more settings.
+3. **What it costs to see the crossing, in the worst case.** Conditions of fixed kinds, some answers already known, at least one setting promised. "Does the answer to q already follow?" and "do p and q show all four pairs of answers?" are quick if the kinds are all kept by *smaller*, by *larger*, by *majority* or by *sum of three* (fix the values, look for a solution). Otherwise the first is coNP-complete and the second NP-complete: such kinds can express every condition (Schaefer 1978, from memory, not looked up); write each clause C of a hard puzzle as "C or not q", then q can be yes exactly if the puzzle has a solution; for the second add a free p. Her rule is kept by none of the four, so it is on the hard side. **So the build of the *rule* decides what seeing costs, and the crossing in the *puzzle* decides what asking costs.** Not reviewed.
+4. **Her first task is done for the shared-recovery family:** [PARTNER_UNSURE](../foundations/H1/PARTNER_UNSURE.md). With an unsure partner the joint plan loses its whole lead over finishing one problem first (11 = 11 at r = 3); with half partners possible one reading of 14 is saved. By her own stopping rule this family is not to be trained on unless the hint comes from *outside* the readings, for less than r readings.
+5. Two statements in the roadmap rest on versions of our notes that the review of 16:01 has changed since: that the count of settings gained from finer grouping (wrong), and that SHELF4 showed a preference for *style* (it is what separates told texts from manuals: manner, subject, length).
+
+## Against the owner's directives
+- **Fits:** both halves of VC kept apart; HRLR as a workspace for structures and relations; misleading and missing partners; costs of finding charged; F010 frozen; the paused wipe test stays paused.
+- **Differs:** the owner's shares of 26 December are HRLR 50, VC 25, structural learning 15, Ding 10. The roadmap puts the next month on VC 2 and VC 3. **Only the owner changes that;** until then the shares stand. VC has had less than its quarter so far, so starting with VC now breaks nothing.
+- **Danger:** "sources of three fields" is weeks of collecting. The owner asked for no more preparing for preparing; count first whether the best method changes often enough.

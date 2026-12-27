@@ -1,0 +1,8 @@
+r = 3: partner certain                                              8 readings, 2 plans, one of them: y1x3 A1x1 z2x3 B2x1
+r = 3: partner certain, one finished by itself                     10 readings, 96 plans, one of them: y1x3 A1x1 z1x3 y2x3
+r = 3: partner or none                                             11 readings, 24 plans, one of them: y1x3 A1x1 z1x3 y2x3 A2x1
+r = 3: partner or none, one finished by itself                     11 readings, 24 plans, one of them: y1x3 A1x1 z1x3 y2x3 A2x1
+r = 3: partner, half partner or none                               13 readings, 108 plans, one of them: y1x3 A1x1 z1x3 y2x3 z2x3
+r = 3: partner, half partner or none, one finished by itself       13 readings, 108 plans, one of them: y1x3 A1x1 z1x3 y2x3 z2x3
+r = 3: no partner known                                            14 readings, 36 plans, one of them: y1x3 A1x1 z1x3 y2x3 A2x1 z2x3
+{'partner certain': 8, 'partner certain, one finished by itself': 10, 'partner or none': 11, 'partner or none, one finished by itself': 11, 'partner, half partner or none': 13, 'partner, half partner or none, one finished by itself': 13, 'no partner known': 14} formulas: certain 8 | finish one first, partner certain 10 | alone 14 | 4 s
