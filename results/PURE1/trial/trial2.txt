@@ -1,0 +1,9 @@
+link 0 right BBDDCCAAC 9611  relay:  cvobtibuse | Used x=a+14b and y=a+6b mod 19. Read x-maps from B and D and y-maps from A and C using b=0 entries, found shortest paths 11->5 (BBDD) and 1->16 (CCAAC), then simulated the 9 presses on the actual tables to reach a=10, b=1.
+link 1 right CCCDBBBDB 7072  relay:  cvobtibuse | Rewrote the state as x=a+5b and y=a+17b mod 19, per the note. Each button acts on one coordinate through a map on Z19, so I took representatives (x,0) and (y,0) from each row's first entry. Button C moves x 0→14→11→17 (3 presses).
+nothing 0 none  10329  relay:  cvobtibuse | Read the puzzle with one cat. Start (3,6) maps to A=(7,3), B=(14,1), C=(13,8), D=(9,5). The target (10,1) has only four one-step predecessors: A(10,1), B(5,5), C(7,8), D(18,6). I expanded two forward layers from the start and foun
+nothing 1 none  18381  relay:  cvobtibuse | Read the puzzle with one cat, then searched by hand without tools. Found every one-press and two-press state from (9,2), and the states that reach (8,17) in one or two presses (via A(3,5), B(16,4), C(9,8)). No meeting point within
+sort 0 right BBDCCAADC 39724  relay:  cvobtibuse | Found invariants: B and D preserve a+6b mod 19, A and C preserve a+14b mod 19. Chased the start (3,6) to a Q=7 line node (6,15), slid along it with C,C,A to (13,5), then A,D,C reaches (10,1). Each step checked against the tables.
+sort 1 none  96180  relay:  cvobtibuse | Found invariants: A and C keep 9a+b mod 19, B and D keep 4a+b mod 19. Ran a hand bidirectional search from (9,2) and from (8,17). No meeting point for sequences of up to 8 presses. Longer sequences were not checked, so I hand in n
+== link: right 2 of 2, wrong 0, none 0; written tokens median 8342, all 16683
+== nothing: right 0 of 2, wrong 0, none 2; written tokens median 14355, all 28710
+== sort: right 1 of 2, wrong 0, none 1; written tokens median 67952, all 135904

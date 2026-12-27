@@ -1,0 +1,6 @@
+link 0 right DBCAAA 9672  relay:  cvobtibuse | Used x=a+8b and y=a+2b mod 11. Start (2,5) gives x=9,y=1; target (10,10) gives x=2,y=8. Buttons D then B move x 9→7→2. Buttons C,A,A,A move y 1→9→6→5→8. Each press was looked up directly in the tables from (2,5) to (10,10).
+link 1 right ADDDCC 5362  relay:  cvobtibuse | Used the stated x=a+9b, y=a+2b split. Read the x-maps of A and B and the y-maps of C and D from the b=0 column. Start (4,3) is x=9, y=10 and target (6,5) is x=7, y=5. A sends x 9 to 7 in one press. A breadth-first search on the y-
+nothing 0 right CAAADB 15415  relay:  cvobtibuse | Read the puzzle once, then worked by hand from the tables. Searched for predecessors of (10,10), which are (6,5) via A, (1,9) via B, (3,4) via C and (5,7) via D, then ran forward search from (2,5) until one was reached. Path: C to
+nothing 1 right DDDACC 21107  relay:  cvobtibuse | Worked backwards from a=6,b=5 (reached by C or D from (1,8), or by A or B from (7,10)) and forwards from a=4,b=3. Found the chain (4,3) -D-> (5,9) -D-> (8,5) -D-> (1,7) -A-> (0,2) -C-> (1,8) -C-> (6,5). Each step was checked again
+== link: right 2 of 2, wrong 0, none 0; written tokens median 7517, all 15034
+== nothing: right 2 of 2, wrong 0, none 0; written tokens median 18261, all 36522
