@@ -59,9 +59,21 @@ def frame(L):
 def probe(*files):
     for f in files: print(os.path.basename(f), "project text:", frame([json.loads(l) for l in open(f)]) or "none")
 usable = lambda x: bool(x["text"]) and not x["tools"] and not x["frame"]
+def texts(wf):
+    """answers out of the transcripts (what was handed back, else the last text), so that the runner need not print them"""
+    P = json.load(open(R + "calls.json")); flat = lambda t: " ".join(t.split()); o = []
+    for t in glob.glob(wf + "/agent-*.jsonl"):
+        L = [json.loads(l) for l in open(t)]; u = flat(" ".join(c if isinstance(c, str) else " ".join(x.get("text", "") for x in c if isinstance(x, dict)) for c in (d["message"].get("content") or "" for d in L if d.get("type") == "user"))); C = [c for d in L if d.get("type") == "assistant" for c in d["message"]["content"]]; h = [c["input"].get("message") for c in C if c["type"] == "tool_use" and c["name"] == "SubagentHandback"]; z = [c["text"] for c in C if c["type"] == "text"]
+        o.append(dict(id=next(p["id"] for p in P if flat(p["prompt"]) in u), text=(h or z or [None])[-1]))
+    return o
+def quiet(name, *draws):
+    """one script for several draws; it reports only which calls came back"""
+    s = open(R + "ask_0.js").read(); a, b = s.index("const P = "), s.index("\nconst out = "); P = [dict(id=p["id"], prompt=p["prompt"]) for d in draws for p in json.load(open(R + "calls.json")) if p["draw"] == int(d)]; t = s[:a].replace("questions-0", "questions-" + name) + "const P = " + json.dumps(P, ensure_ascii=False) + s[b:].replace("return out", "return out.map(o => [o.id, (o.text || '').length])"); assert len(t.encode()) < 524288; open(R + f"ask_{name}.js", "w").write(t); print(name, len(P), "calls", len(t.encode())//1024, "KB")
 def take(taskout, wf):
     """answers, written and read tokens of every call, matched by the whole prompt; project words in a transcript make the call void"""
-    z = json.load(open(taskout)); z = z["result"] if isinstance(z, dict) else z; P = {p["id"]: p for p in json.load(open(R + "calls.json"))}; f = R + "raw.json"; old = {x["id"]: x for x in json.load(open(f))} if os.path.exists(f) else {}; c = {}; flat = lambda t: " ".join(t.split())
+    if taskout == "-": z = texts(wf)
+    else: z = json.load(open(taskout)); z = z["result"] if isinstance(z, dict) else z
+    P = {p["id"]: p for p in json.load(open(R + "calls.json"))}; f = R + "raw.json"; old = {x["id"]: x for x in json.load(open(f))} if os.path.exists(f) else {}; c = {}; flat = lambda t: " ".join(t.split())
     for t in glob.glob(wf + "/agent-*.jsonl"):
         s = open(t).read(); L = [json.loads(l) for l in s.splitlines()]; u = flat(" ".join(c if isinstance(c, str) else " ".join(x.get("text", "") for x in c if isinstance(x, dict)) for c in (d["message"].get("content") or "" for d in L if d.get("type") == "user"))); m = {}; inn = []; tools = []
         for d in L:
@@ -130,4 +142,4 @@ def power(n=300):
     for w, b in ((.2, .15), (.25, .3)):
         for name, (p, r) in CASES.items():
             v = [verdict(P, rows(X, N, P, raw), cost, lambda s: None, "high") for raw, cost in (solver(X, P, g, dict(zip(ARMS, p)), dict(zip(ARMS, r)), w, b) for _ in range(n))]; print(f"noise per call {w}, per arm and draw {b} | {name:36s} saves {np.mean(['SAVES' in x for x in v]):.2f}, more often right {np.mean(['OFTEN' in x for x in v]):.2f}, no {np.mean(['NO:' in x for x in v]):.2f}, not settled {np.mean(['SETTLED' in x for x in v]):.2f}")
-if __name__ == "__main__": c = sys.argv[1]; dict(judges=judges, calls=calls, again=again, probe=probe, state=state, take=take, read=read, fake=fake, power=power)[c](*sys.argv[2:])
+if __name__ == "__main__": c = sys.argv[1]; dict(judges=judges, calls=calls, again=again, probe=probe, state=state, quiet=quiet, take=take, read=read, fake=fake, power=power)[c](*sys.argv[2:])
