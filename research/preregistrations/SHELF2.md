@@ -33,3 +33,16 @@ The 192 stories and 48 builds, texts of questions and notes, answer form, "right
 
 ## Step 2, 07:03: **price decides, at medium effort**
 ([Read](../../results/SHELF2/read_low.txt), [answers](../../results/SHELF2/raw_low.json).) At low effort Haiku alone is still right in 27 of 48 tries; only 3 of 12 questions have at most 1 of 4 right (9 needed). "Low effort" is no fixed budget: the four calls wrote 18,000, 29,000, 60,000 and 70,000 tokens. The two that wrote much were right more often. (Repaired before the reading: the program that matches a transcript to its call; texts are now compared without line breaks. Four calls run side by side instead of three.)
+
+## Step 3, main arms, 07:33: **met, all five limits. Not yet reviewed**
+([Read](../../results/SHELF2/read_main.txt), [answers and token counts](../../results/SHELF2/raw_loop.json).) 48 questions, 2 draws, 96 tries an arm, 8 calls an arm, no other tool used, nothing unreadable.
+|arm|written tokens a question|work against alone|right|whole chain|a card taken|
+|---|---|---|---|---|---|
+|**five** (first five by the inner step)|1,664|**.25** [.18, .34]|**.95**|.81|.92|
+|**without** (same, true relatives removed)|6,552|1.00 [.73, 1.36]|.77|–|.14|
+|**alone**|6,102|1|.79|–|–|
+
+*Saves* yes. *Good* yes: +.16 [+.06, +.25] more often right than alone. *By the link* yes: a quarter of the work of useless notes, .18 more often right. *Unmisled* yes: -.02 [-.10, +.06]. *Cheap* yes by the figure fixed (1.00), **but shakily**: .69 in the first draw, 1.46 in the second; its range passes 1.25. What useless notes cost is therefore not settled. The other reading, which decides nothing here: met as well (on the 19 builds alone does not always solve: .95 against .47).
+**Where a true relative lay among the five (78 of 96), the solver named a true one every time and was right every time**, with false ones of the same kind beside it. Where none lay there (18), it was right in .72 and named a false one in 3.
+**In plain words:** for the first time here one run holds the whole chain: a far relative found by a machine's inner order, false ones thrown out, and the question solved with it, for a quarter of the work and more often right.
+**What it is not.** (1) A true relative is the *same* process in another trade; a number and a conversion pass over, no method. (2) The chain was put together by us and the solver was *told* to compare rule by rule; neither machine did this of its own accord. (3) The inner step was not needed (step 1); the arm *by words* will show whether anything is lost without it. (4) Relatives of one build share their fixed numbers (1200 tries, one in four), because they are the same process. (5) One solver, one world, Claude-written stories.
