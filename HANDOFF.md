@@ -9,7 +9,7 @@
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points between made surfaces, mainly for practised items; X16: does not carry to other items.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
-- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
+- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative in 71 of 100. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
 - *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1 (small local model fails even with the rule), LOOP1, SHELF1 (Haiku alone solves them).
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself, two only when *told* that pieces can be exchanged. CHAIN1's layer finds links by trying a complete list, not by seeing them. Seeing gets a job only where the list is too long to try ([count](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md)) or each try is dear.
 - *Whole chain, made-up world:* SHELF2: relative found, near ones mostly refused, a quarter of the work (same process retold). WAY1: the *way* of a near relative saves nothing.
@@ -17,22 +17,22 @@
 - **Never done: a note not written from the answer fills in a missing rule.**
 
 **VC** (every question has N best ways; shared structure decides which)
-- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved fully, parked.
-- *Structure decides:* F018 (a simplified problem keeps the best cost in 74% of small cases), F026 (no shared simple scale), F028 (no), SAME_MAP (same laws and goal: same cheapest bills, under conditions), CARRY1 (one look more moves the best start). By others: [a theorem for finite puzzles](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). By Astra: [two open problems pay for each other](research/reviews/REVIEW_ASTRA_BATCH.md).
+- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
+- *Structure decides:* F018 (simplified problems keep the best cost in 74%), F026 (no shared simple scale), F028 (no), SAME_MAP (same laws and goal: same cheapest bills, under conditions), CARRY1 (one look more moves the best start). By others: [a theorem for finite puzzles](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md): build decides if they are easy; LOOK2: **not** which way is cheapest. By Astra: [two open problems pay for each other](research/reviews/REVIEW_ASTRA_BATCH.md).
 - **Never done: problems from different fields in which the outward look and the hidden build point to different best methods.**
 
 **Learning to discover** (wipe test: does the finder stay better after its finds are erased?)
-- H2-E1 inconclusive, H2-E2 failed; X8 stored pieces made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: something was gained, but a simpler rival did as well or better. Seven fields counted for the wipe test, none passed.
+- H2-E1 inconclusive, H2-E2 failed; X8 stored pieces made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: a gain, but a simpler rival did as well or better. Seven fields counted for the wipe test, none passed.
 - **Never done: the wipe test.** A new design was stopped by a safety filter; not to be asked again in other words.
 
 **Before the Ding** (is the right answer on its way before it shows?)
-- *During training:* CROSS1, ORIGIN1 (well tuned, the sudden jump nearly vanishes), METHOD1 (practice chooses the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
+- *During training:* CROSS1, ORIGIN1 (well tuned, the jump nearly vanishes), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): the hidden state tells a little more about the true answer than a wrong output does (76.7 against 72.9; chance 50).
-- *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing found inside beyond the output, whose second choice is the right digit in 88%.
+- *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 14:43 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
+## NOW (27 December 2026, 14:44 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work:** state lives in files; a program refuses a commit when this page is cut off or a registration names nothing tried.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).

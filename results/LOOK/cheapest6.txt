@@ -1,0 +1,23 @@
+/Users/overlord/Projects/AXIOM/experiments/look/cheapest.py:30: RuntimeWarning: invalid value encountered in divide
+  print("things", n, "networks", k, "rules", len(rules), "cases with 3 or more settings", int(use.sum()), "| sorts: list", (L[use] == 1).mean().round(3), "order", (L[use] == 2).mean().round(3), "free choice", (L[use] == 3).mean().round(3), "| free choice saves on average", (1 - (A/S)[use & (L == 3)]).mean().round(3))
+things 6 networks 300 rules 246 cases with 3 or more settings 57405 | sorts: list 0.236 order 0.309 free choice 0.456 | free choice saves on average 0.061
+   build ()                                                         rules  54 cases  13812 list 0.20 order 0.32 free 0.48
+   build ('larger',)                                                rules  17 cases   5095 list 0.08 order 0.32 free 0.60
+   build ('larger', 'majority')                                     rules  31 cases   7983 list 0.14 order 0.35 free 0.51
+   build ('larger', 'majority', 'smaller')                          rules  36 cases   8702 list 0.13 order 0.38 free 0.49
+   build ('larger', 'majority', 'smaller', 'sum of three')          rules  28 cases   4246 list 1.00 order 0.00 free 0.00
+   build ('majority',)                                              rules  18 cases   2756 list 0.25 order 0.40 free 0.35
+   build ('majority', 'smaller')                                    rules  31 cases   7983 list 0.14 order 0.35 free 0.51
+   build ('majority', 'sum of three')                               rules  12 cases   1275 list 1.00 order 0.00 free 0.00
+   build ('smaller',)                                               rules  17 cases   5095 list 0.08 order 0.32 free 0.60
+   build ('sum of three',)                                          rules   2 cases    458 list 1.00 order 0.00 free 0.00
+   foretold by nothing              right 0.453 (1 groups)
+   foretold by build                right 0.560 (10 groups)
+   foretold by look                 right 0.622 (58 groups)
+   foretold by settings             right 0.755 (50 groups)
+   foretold by look_and_settings    right 0.828 (943 groups)
+   foretold by build_and_settings   right 0.784 (259 groups)
+   foretold by build_and_look       right 0.686 (74 groups)
+   foretold by all_three            right 0.854 (1151 groups)
+   foretold by rule_itself          right 0.682 (246 groups)
+nice -n 15 python3 -B cheapest.py 6 300 2  2.97s user 0.04s system 98% cpu 3.056 total

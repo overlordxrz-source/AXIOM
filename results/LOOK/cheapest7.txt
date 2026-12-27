@@ -1,0 +1,22 @@
+  print("things", n, "networks", k, "rules", len(rules), "cases with 3 or more settings", int(use.sum()), "| sorts: list", (L[use] == 1).mean().round(3), "order", (L[use] == 2).mean().round(3), "free choice", (L[use] == 3).mean().round(3), "| free choice saves on average", (1 - (A/S)[use & (L == 3)]).mean().round(3))
+things 7 networks 60 rules 246 cases with 3 or more settings 11992 | sorts: list 0.218 order 0.257 free choice 0.525 | free choice saves on average 0.058
+   build ()                                                         rules  54 cases   2862 list 0.17 order 0.27 free 0.56
+   build ('larger',)                                                rules  17 cases   1020 list 0.06 order 0.24 free 0.70
+   build ('larger', 'majority')                                     rules  31 cases   1656 list 0.11 order 0.29 free 0.60
+   build ('larger', 'majority', 'smaller')                          rules  36 cases   1848 list 0.10 order 0.35 free 0.56
+   build ('larger', 'majority', 'smaller', 'sum of three')          rules  28 cases    929 list 1.00 order 0.00 free 0.00
+   build ('majority',)                                              rules  18 cases    630 list 0.23 order 0.35 free 0.42
+   build ('majority', 'smaller')                                    rules  31 cases   1656 list 0.11 order 0.29 free 0.60
+   build ('majority', 'sum of three')                               rules  12 cases    277 list 1.00 order 0.00 free 0.00
+   build ('smaller',)                                               rules  17 cases   1020 list 0.06 order 0.24 free 0.70
+   build ('sum of three',)                                          rules   2 cases     94 list 1.00 order 0.00 free 0.00
+   foretold by nothing              right 0.494 (1 groups)
+   foretold by build                right 0.616 (10 groups)
+   foretold by look                 right 0.665 (58 groups)
+   foretold by settings             right 0.727 (91 groups)
+   foretold by look_and_settings    right 0.821 (1243 groups)
+   foretold by build_and_settings   right 0.740 (415 groups)
+   foretold by build_and_look       right 0.726 (74 groups)
+   foretold by all_three            right 0.849 (1515 groups)
+   foretold by rule_itself          right 0.727 (246 groups)
+nice -n 15 python3 -B cheapest.py 7 60 3  1.66s user 0.04s system 96% cpu 1.768 total

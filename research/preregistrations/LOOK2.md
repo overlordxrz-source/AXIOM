@@ -15,3 +15,18 @@ Nearest tried: [F003](../foundations/H1/F003.md), different now: there the puzzl
 **What each changes:** the third is a counterexample to a strong reading of VC's second half (*the structure that decides whether a problem is easy also decides its cheapest method*), in this world. It leaves open that another short description decides. The first would make this the exact test world for HRLR.
 **Forecast:** first .02, second .15, third .73, mixed .10.
 **Limits:** one puzzle world, not real fields; cost counts questions only, not the work of choosing them; the network is ignored by all of the groupings.
+
+## Result (27 December 2026, 14:45; [n = 6](../../results/LOOK/cheapest6.txt), [n = 7](../../results/LOOK/cheapest7.txt); **not reviewed**)
+**Label: BUILD DOES NOT DECIDE THE FINE CHOICE**, at both sizes.
+|sort of the cheapest way foretold by|n = 6 (57,405 cases)|n = 7 (11,992 cases)|
+|---|---|---|
+|always the most frequent|.45|.49|
+|build|.56|.62|
+|look|.62|.67|
+|number of settings left|**.76**|**.73**|
+|look and number of settings|.83|.82|
+|the same and build|.85|.85|
+
+A second program with plain recursion gives the same costs in 254 of 254 cases ([log](../../results/LOOK/cheapest_check.txt)).
+**What is learned.** In this world the hidden property that separates easy from hard families says little about the cheapest way for the single puzzle. A plain count, how many settings are still open, says more. The one exception is exact: rules made of sums always do with a fixed list (666 of 666 cases, and proved in a line). So hidden structure *can* decide the best way completely, and in most rules here it does not.
+**What it does not show.** That no short description decides: with everything together 15 of 100 cases are still foretold wrongly, and the network was used by no grouping. The stake is small too: free choice saves about 6% against the best fixed order where it is needed. Not real fields.
