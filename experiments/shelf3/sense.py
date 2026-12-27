@@ -1,0 +1,5 @@
+"""would the word search of SHELF3 have found a passage that does hold the rule?  The 19 far notes of HOLE1 are planted among the 71,896 passages; at which place do the two other queries bring them?  (after the reading; decides nothing)"""
+import json, os, numpy as np, shelf3 as x; from match1 import stems; from sklearn.feature_extraction.text import TfidfVectorizer
+P = [p["text"] for p in json.load(open(x.S + "passages.json"))]; S0, N, W = x.need(); Q = json.load(open(os.path.join(x.H, "queries.json"))); T = P + [N[w] for w in W]; V = TfidfVectorizer(analyzer=stems, sublinear_tf=True).fit(T); X = V.transform(T); n = len(P)
+for name, q in (("rule as told in the story", [S0[k]["rules"][v] for k, v in W]), ("wording in the language of manuals", [Q[" / ".join(w)] for w in W])):
+    M = (V.transform(q) @ X.T).toarray(); r = [int((M[i] > M[i][n + i]).sum()) + 1 for i in range(len(W))]; print(name, "| place of the planted note", r, "| among the first 5:", sum(a <= 5 for a in r), "first 100:", sum(a <= 100 for a in r), "of 19")

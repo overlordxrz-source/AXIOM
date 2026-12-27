@@ -1,0 +1,1622 @@
+{
+"1": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"5": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"9": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"13": [
+36,
+"WHOLE",
+"oldest used up first, then next oldest, in age order"
+],
+"17": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"21": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"25": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"29": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"33": [
+38,
+"WHOLE",
+"undo back to last turn, or to start if none"
+],
+"37": [
+8,
+"WHOLE",
+"if none beats earlier ones, forced to take last"
+],
+"41": [
+6,
+"WHOLE",
+"half of current holding taken every time"
+],
+"45": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"49": [
+0,
+"NONE",
+"only clamps a setting to limits"
+],
+"53": [
+26,
+"PART",
+"doubles after each attempt, but no reset after success"
+],
+"57": [
+35,
+"WHOLE",
+"quits only on meeting non-participant; otherwise both continue"
+],
+"61": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"65": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"69": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"73": [
+30,
+"WHOLE",
+"meeting burned stops one; meeting live front stops both"
+],
+"77": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"81": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"85": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"89": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"93": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"97": [
+0,
+"NONE",
+"only a maximum list length"
+],
+"101": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"105": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"109": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"113": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"117": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"121": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"125": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"129": [
+3,
+"WHOLE",
+"all or nothing, order cancelled, stock kept"
+],
+"133": [
+37,
+"WHOLE",
+"one from the least, partner uniform among all others"
+],
+"137": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"141": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"145": [
+0,
+"NONE",
+"tie rounding, unrelated"
+],
+"149": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"153": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"157": [
+0,
+"NONE",
+"dropped packets, only shared words"
+],
+"161": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"165": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"169": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"173": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"177": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"181": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"185": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"189": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"193": [
+0,
+"NONE",
+"full buffer drop too vague to fix a rule"
+],
+"197": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"201": [
+0,
+"NONE",
+"barrier start, not the mooring rule"
+],
+"205": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"209": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"213": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"217": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"221": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"225": [
+0,
+"NONE",
+"tie rounding, unrelated"
+],
+"229": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"233": [
+11,
+"WHOLE",
+"nudged to nearer side, discarded if no room or two"
+],
+"237": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"241": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"245": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"249": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"253": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"257": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"261": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"265": [
+0,
+"NONE",
+"history walk to tag, not undoing moves"
+],
+"269": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"273": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"277": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"281": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"285": [
+0,
+"NONE",
+"regex backtracking, only vague likeness"
+],
+"289": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"293": [
+18,
+"WHOLE",
+"mixed stock, same share from every age group"
+],
+"297": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"301": [
+0,
+"NONE",
+"prompt count limit, unrelated"
+],
+"305": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"309": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"313": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"317": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"321": [
+0,
+"NONE",
+"no rule mechanism"
+],
+"3": [
+0,
+"NONE",
+"log delay fields, no rule"
+],
+"7": [
+0,
+"NONE",
+"error messages only"
+],
+"11": [
+0,
+"NONE",
+"filename display width truncation, only vague likeness"
+],
+"15": [
+33,
+"WHOLE",
+"simultaneous waves, rescan, repeat until nothing is ready"
+],
+"19": [
+0,
+"NONE",
+"memory freeing function"
+],
+"23": [
+0,
+"NONE",
+"retry count, no fixed delay or time accounting"
+],
+"27": [
+0,
+"NONE",
+"Perl version information"
+],
+"31": [
+0,
+"NONE",
+"commit path filtering"
+],
+"35": [
+0,
+"NONE",
+"cross compile terminology"
+],
+"39": [
+0,
+"NONE",
+"rounding mode letters"
+],
+"43": [
+0,
+"NONE",
+"thread cancellation safety warning"
+],
+"47": [
+0,
+"NONE",
+"directory rename settings"
+],
+"51": [
+0,
+"NONE",
+"menu of buffer topics"
+],
+"55": [
+0,
+"NONE",
+"turn-taking chat convention"
+],
+"59": [
+17,
+"WHOLE",
+"waits outside, enters in arrival order, waiting time counted"
+],
+"63": [
+26,
+"PART",
+"doubles per attempt, but capped and no reset stated"
+],
+"67": [
+0,
+"NONE",
+"single versus double rounding"
+],
+"71": [
+0,
+"NONE",
+"resource limits list"
+],
+"75": [
+0,
+"NONE",
+"parameter time suffixes"
+],
+"79": [
+0,
+"NONE",
+"terminal cursor edge behavior"
+],
+"83": [
+0,
+"NONE",
+"gettext option notes"
+],
+"87": [
+0,
+"NONE",
+"support statement"
+],
+"91": [
+0,
+"NONE",
+"table data layout"
+],
+"95": [
+0,
+"NONE",
+"partial matching options"
+],
+"99": [
+0,
+"NONE",
+"advice on rounding"
+],
+"103": [
+0,
+"NONE",
+"pattern memory and anchoring"
+],
+"107": [
+0,
+"NONE",
+"conflict labels"
+],
+"111": [
+0,
+"NONE",
+"contiguous digit matching"
+],
+"115": [
+0,
+"NONE",
+"configuration override precedence"
+],
+"119": [
+0,
+"NONE",
+"reflog walking order"
+],
+"123": [
+14,
+"WHOLE",
+"reapply same operation to result until within limit"
+],
+"127": [
+0,
+"NONE",
+"space character definitions"
+],
+"131": [
+26,
+"WHOLE",
+"doubles after each failure, resets to start after success"
+],
+"135": [
+0,
+"NONE",
+"interlaced row callback"
+],
+"139": [
+0,
+"NONE",
+"illegal digit diagnostics"
+],
+"143": [
+0,
+"NONE",
+"fixed-size secure heap"
+],
+"147": [
+0,
+"NONE",
+"gradient parameters"
+],
+"151": [
+0,
+"NONE",
+"git object structure"
+],
+"155": [
+0,
+"NONE",
+"disk image release notes"
+],
+"159": [
+0,
+"NONE",
+"CPU set object iteration"
+],
+"163": [
+0,
+"NONE",
+"pack format consumption"
+],
+"167": [
+22,
+"WHOLE",
+"fills to capacity, only the surplus is lost"
+],
+"171": [
+0,
+"NONE",
+"certificate expiry options"
+],
+"175": [
+4,
+"PART",
+"turns away when full; no return or counting clause"
+],
+"179": [
+17,
+"PART",
+"waits until possible; order and time counting missing"
+],
+"183": [
+0,
+"NONE",
+"legacy object types"
+],
+"187": [
+0,
+"NONE",
+"completion fallback order"
+],
+"191": [
+0,
+"NONE",
+"compiler optimization flags"
+],
+"195": [
+0,
+"NONE",
+"certificate store option"
+],
+"199": [
+0,
+"NONE",
+"multiple filesystem READMEs"
+],
+"203": [
+0,
+"NONE",
+"timing options"
+],
+"207": [
+0,
+"NONE",
+"delay-cleared notification"
+],
+"211": [
+0,
+"NONE",
+"bitrate and burst options"
+],
+"215": [
+0,
+"NONE",
+"rounding and factorial functions"
+],
+"219": [
+0,
+"NONE",
+"checkpoint utility"
+],
+"223": [
+7,
+"WHOLE",
+"only the last step undone, back to prior position"
+],
+"227": [
+0,
+"NONE",
+"buffer sink description"
+],
+"231": [
+0,
+"NONE",
+"input read rate"
+],
+"235": [
+0,
+"NONE",
+"disk cache purge"
+],
+"239": [
+0,
+"NONE",
+"template loop constructs"
+],
+"243": [
+0,
+"NONE",
+"pixel clipping modes"
+],
+"247": [
+0,
+"NONE",
+"initial view parameters"
+],
+"251": [
+0,
+"NONE",
+"time unit suffixes"
+],
+"255": [
+0,
+"NONE",
+"status conditions and repeat limit"
+],
+"259": [
+0,
+"NONE",
+"Java gettext API"
+],
+"263": [
+0,
+"NONE",
+"password safety advice"
+],
+"267": [
+5,
+"WHOLE",
+"gives what fits, owes rest first, marked once"
+],
+"271": [
+0,
+"NONE",
+"index tree entry format"
+],
+"275": [
+0,
+"NONE",
+"sudo logging flag"
+],
+"279": [
+0,
+"NONE",
+"regex substring optimization data"
+],
+"283": [
+0,
+"NONE",
+"codec flags, changed frames dropped"
+],
+"287": [
+0,
+"NONE",
+"certificate validity days"
+],
+"291": [
+0,
+"NONE",
+"concatenation desync note"
+],
+"295": [
+0,
+"NONE",
+"bug fix notes"
+],
+"299": [
+0,
+"NONE",
+"pattern matching semantics"
+],
+"303": [
+0,
+"NONE",
+"buffered data on duped handles"
+],
+"307": [
+9,
+"WHOLE",
+"overflow loses everything held plus the new addition"
+],
+"311": [
+0,
+"NONE",
+"local port range"
+],
+"315": [
+0,
+"NONE",
+"trial decryption keys"
+],
+"319": [
+17,
+"PART",
+"blocks when full, not dropped; order and timing missing"
+],
+"323": [
+0,
+"NONE",
+"dropped packet count only"
+],
+"0": [
+32,
+"WHOLE",
+"Over-limit largest set aside untrimmed; next largest taken."
+],
+"4": [
+0,
+"NONE",
+"Phase signalling protocol."
+],
+"8": [
+0,
+"NONE",
+"Version checks and linking."
+],
+"12": [
+0,
+"NONE",
+"Quote mark splitting."
+],
+"16": [
+0,
+"NONE",
+"Stream duration options only."
+],
+"20": [
+0,
+"NONE",
+"C type definitions."
+],
+"24": [
+0,
+"NONE",
+"Database checkpoint options."
+],
+"28": [
+0,
+"NONE",
+"Completion match grouping by name."
+],
+"32": [
+0,
+"NONE",
+"Counting defined hash values."
+],
+"36": [
+0,
+"NONE",
+"Load benchmarking options."
+],
+"40": [
+0,
+"NONE",
+"File group mount option."
+],
+"44": [
+0,
+"NONE",
+"Fax end-of-line padding."
+],
+"48": [
+0,
+"NONE",
+"Time formats."
+],
+"52": [
+0,
+"NONE",
+"Archive update modes."
+],
+"56": [
+0,
+"NONE",
+"Function signature keywords."
+],
+"60": [
+0,
+"NONE",
+"Pixel clipping is only a vague likeness."
+],
+"64": [
+0,
+"NONE",
+"Hexadecimal escape syntax."
+],
+"68": [
+0,
+"NONE",
+"Video filter options."
+],
+"72": [
+0,
+"NONE",
+"Deinterlacing modes."
+],
+"76": [
+0,
+"NONE",
+"Frame batch selection."
+],
+"80": [
+0,
+"NONE",
+"Licence terms."
+],
+"84": [
+0,
+"NONE",
+"Cellular automaton notation, none of these rules."
+],
+"88": [
+0,
+"NONE",
+"Downloader player options."
+],
+"92": [
+0,
+"NONE",
+"Subtitle row padding."
+],
+"96": [
+0,
+"NONE",
+"Licence conveying terms."
+],
+"100": [
+12,
+"WHOLE",
+"No standout: best since the warm-up is taken."
+],
+"104": [
+3,
+"WHOLE",
+"Overshoot cancels whole turn; remaining score stays unchanged."
+],
+"108": [
+0,
+"NONE",
+"Video metadata fields."
+],
+"112": [
+0,
+"NONE",
+"Time-trial option."
+],
+"116": [
+0,
+"NONE",
+"Git merge options."
+],
+"120": [
+0,
+"NONE",
+"Box drawing options."
+],
+"124": [
+0,
+"NONE",
+"Plan reuse conditions."
+],
+"128": [
+0,
+"NONE",
+"Unreliable datagrams; no matching deciding condition."
+],
+"132": [
+0,
+"NONE",
+"Refusal protects local changes; vague likeness only."
+],
+"136": [
+0,
+"NONE",
+"Directory stack listing."
+],
+"140": [
+0,
+"NONE",
+"Forced checkpoint command."
+],
+"144": [
+0,
+"NONE",
+"Deprecated functions."
+],
+"148": [
+0,
+"NONE",
+"Speculative access memory regions."
+],
+"152": [
+25,
+"PART",
+"Retries later, but doubling delay, not fixed 100 minutes."
+],
+"156": [
+0,
+"NONE",
+"Blame output options."
+],
+"160": [
+0,
+"NONE",
+"String padding."
+],
+"164": [
+2,
+"WHOLE",
+"Creditors get what exists; remainder wiped out permanently."
+],
+"168": [
+0,
+"NONE",
+"Certificate timestamp setters."
+],
+"172": [
+19,
+"PART",
+"Uniform random pair, but no groups joining."
+],
+"176": [
+23,
+"WHOLE",
+"Nobody stands out: nothing awarded, no money."
+],
+"180": [
+0,
+"NONE",
+"Git tree reading."
+],
+"184": [
+0,
+"NONE",
+"Regex quantifiers."
+],
+"188": [
+0,
+"NONE",
+"Card listing options."
+],
+"192": [
+0,
+"NONE",
+"Partial matching modes."
+],
+"196": [
+13,
+"WHOLE",
+"Both stay in place; overlapping stretch counts once."
+],
+"200": [
+0,
+"NONE",
+"Print size options."
+],
+"204": [
+0,
+"NONE",
+"Digit count estimation."
+],
+"208": [
+0,
+"NONE",
+"Merge conflict index entries."
+],
+"212": [
+0,
+"NONE",
+"Diff options."
+],
+"216": [
+0,
+"NONE",
+"Interpreter phase probes."
+],
+"220": [
+0,
+"NONE",
+"SNMP walk option."
+],
+"224": [
+25,
+"PART",
+"Retries later with doubling delay, not fixed interval."
+],
+"228": [
+0,
+"NONE",
+"Certificate request options."
+],
+"232": [
+0,
+"NONE",
+"Player version option."
+],
+"236": [
+0,
+"NONE",
+"Shell options."
+],
+"240": [
+0,
+"NONE",
+"Repository storage advice."
+],
+"244": [
+0,
+"NONE",
+"Table column spanning."
+],
+"248": [
+0,
+"NONE",
+"Compiler store data races."
+],
+"252": [
+25,
+"PART",
+"Retries repeatedly, but delay doubles up to a cap."
+],
+"256": [
+0,
+"NONE",
+"Thin line rendering."
+],
+"260": [
+4,
+"WHOLE",
+"Arrivals while occupied are lost; only handled ones counted."
+],
+"264": [
+0,
+"NONE",
+"Boot security option."
+],
+"268": [
+0,
+"NONE",
+"Log rotation conditions."
+],
+"272": [
+0,
+"NONE",
+"JIT compile modes."
+],
+"276": [
+0,
+"NONE",
+"Reply timeout."
+],
+"280": [
+0,
+"NONE",
+"Sweep duration options."
+],
+"284": [
+0,
+"NONE",
+"Group file plugin."
+],
+"288": [
+0,
+"NONE",
+"Audit logging flag."
+],
+"292": [
+0,
+"NONE",
+"Bug fix notes."
+],
+"296": [
+0,
+"NONE",
+"Lint and benchmark options."
+],
+"300": [
+0,
+"NONE",
+"Plist editing commands."
+],
+"304": [
+29,
+"WHOLE",
+"Newest cohort used first, then next newest, backwards."
+],
+"308": [
+0,
+"NONE",
+"Checkpoint daemon."
+],
+"312": [
+0,
+"NONE",
+"Terminal capability descriptions."
+],
+"316": [
+0,
+"NONE",
+"Sort order of paths."
+],
+"320": [
+0,
+"NONE",
+"Corner rounding parameter."
+],
+"2": [
+0,
+"NONE",
+"media filter options"
+],
+"6": [
+0,
+"NONE",
+"build tool description"
+],
+"10": [
+0,
+"NONE",
+"memory limb storage"
+],
+"14": [
+0,
+"NONE",
+"rounding an argument, no rule match"
+],
+"18": [
+0,
+"NONE",
+"missing files ignored in recovery"
+],
+"22": [
+20,
+"WHOLE",
+"newcomer rejected entirely, earlier holder stays untouched"
+],
+"26": [
+0,
+"NONE",
+"attribute retrieval function"
+],
+"30": [
+0,
+"NONE",
+"retry wait setting, no matching clause"
+],
+"34": [
+0,
+"NONE",
+"development mode checks"
+],
+"38": [
+0,
+"NONE",
+"surplus display strings ignored, different setting"
+],
+"42": [
+0,
+"NONE",
+"protocol limitations"
+],
+"46": [
+0,
+"NONE",
+"leap second file format"
+],
+"50": [
+10,
+"WHOLE",
+"double after success, back to initial size after loss"
+],
+"54": [
+0,
+"NONE",
+"identity mounts"
+],
+"58": [
+0,
+"NONE",
+"credential session handling"
+],
+"62": [
+0,
+"NONE",
+"IPC display options"
+],
+"66": [
+0,
+"NONE",
+"alignment compiler option"
+],
+"70": [
+31,
+"WHOLE",
+"excess over ceiling brought down exactly to ceiling"
+],
+"74": [
+0,
+"NONE",
+"download piece length"
+],
+"78": [
+0,
+"NONE",
+"return value conventions"
+],
+"82": [
+0,
+"NONE",
+"command options"
+],
+"86": [
+0,
+"NONE",
+"sudo file locations"
+],
+"90": [
+0,
+"NONE",
+"debugger variable"
+],
+"94": [
+0,
+"NONE",
+"file age qualifiers"
+],
+"98": [
+0,
+"NONE",
+"partial matching options"
+],
+"102": [
+0,
+"NONE",
+"conflicting redirection error, no real correspondence"
+],
+"106": [
+0,
+"NONE",
+"template loop directives"
+],
+"110": [
+0,
+"NONE",
+"regex branch marking"
+],
+"114": [
+0,
+"NONE",
+"transform output symmetry"
+],
+"118": [
+0,
+"NONE",
+"file transfer functions"
+],
+"122": [
+34,
+"WHOLE",
+"any slip sends climber back to the starting point"
+],
+"126": [
+0,
+"NONE",
+"completion tags ordering"
+],
+"130": [
+0,
+"NONE",
+"date field defaults"
+],
+"134": [
+0,
+"NONE",
+"option visibility levels"
+],
+"138": [
+0,
+"NONE",
+"packet filter keywords"
+],
+"142": [
+0,
+"NONE",
+"regex program structure"
+],
+"146": [
+0,
+"NONE",
+"certificate validity days"
+],
+"150": [
+1,
+"WHOLE",
+"single sequential sweep, just-changed items count immediately"
+],
+"154": [
+0,
+"NONE",
+"group plugin flag"
+],
+"158": [
+0,
+"NONE",
+"waveform options"
+],
+"162": [
+15,
+"WHOLE",
+"with replace, new entry stays, conflicting entries removed"
+],
+"166": [
+21,
+"WHOLE",
+"draw two individuals, merge circles, redraw if same"
+],
+"170": [
+0,
+"NONE",
+"wisdom rigor reuse"
+],
+"174": [
+34,
+"PART",
+"failure resets position, destination not stated"
+],
+"178": [
+0,
+"NONE",
+"terminal capabilities"
+],
+"182": [
+0,
+"NONE",
+"compiler options"
+],
+"186": [
+0,
+"NONE",
+"half-limb arithmetic"
+],
+"190": [
+0,
+"NONE",
+"node count reporting"
+],
+"194": [
+0,
+"NONE",
+"buffer flushing"
+],
+"198": [
+0,
+"NONE",
+"network number negotiation"
+],
+"202": [
+0,
+"NONE",
+"glossary entries"
+],
+"206": [
+0,
+"NONE",
+"audio source examples"
+],
+"210": [
+0,
+"NONE",
+"forced download removal"
+],
+"214": [
+0,
+"NONE",
+"keyboard map masks"
+],
+"218": [
+0,
+"NONE",
+"grid options"
+],
+"222": [
+0,
+"NONE",
+"prime number explanation"
+],
+"226": [
+25,
+"WHOLE",
+"full, return after fixed interval, delay counted from first"
+],
+"230": [
+0,
+"NONE",
+"integer limit symbols"
+],
+"234": [
+0,
+"NONE",
+"life rule, no matching update clause"
+],
+"238": [
+15,
+"WHOLE",
+"newcomer stays, everything it overlaps is removed"
+],
+"242": [
+0,
+"NONE",
+"muxer buffering"
+],
+"246": [
+0,
+"NONE",
+"card serial number"
+],
+"250": [
+0,
+"NONE",
+"overlapping kinds get split, no rule splits"
+],
+"254": [
+0,
+"NONE",
+"word statistics report"
+],
+"258": [
+0,
+"NONE",
+"security credit policy"
+],
+"262": [
+0,
+"NONE",
+"tag following"
+],
+"266": [
+0,
+"NONE",
+"burst fusion of noise samples"
+],
+"270": [
+0,
+"NONE",
+"process substitution drawbacks"
+],
+"274": [
+0,
+"NONE",
+"color attribute reset"
+],
+"278": [
+0,
+"NONE",
+"key matching implementation choice"
+],
+"282": [
+0,
+"NONE",
+"filter descriptions"
+],
+"286": [
+0,
+"NONE",
+"double size options"
+],
+"290": [
+0,
+"NONE",
+"license reinstatement"
+],
+"294": [
+16,
+"WHOLE",
+"same initial amount every time regardless of outcomes"
+],
+"298": [
+0,
+"NONE",
+"format flags"
+],
+"302": [
+27,
+"WHOLE",
+"newcomer retires on contact, the other is unaffected"
+],
+"306": [
+0,
+"NONE",
+"torrent piece files"
+],
+"310": [
+0,
+"NONE",
+"accepting connections"
+],
+"314": [
+0,
+"NONE",
+"extractor options"
+],
+"318": [
+0,
+"NONE",
+"share point tool"
+],
+"322": [
+24,
+"WHOLE",
+"all eligible served simultaneously once, no further round"
+]
+}
