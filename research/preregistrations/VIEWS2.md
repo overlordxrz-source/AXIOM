@@ -18,7 +18,20 @@ Rival's looks divided by the whole bill (finding + looks + 3 for every place tur
 |70% of places|.46|.63|1.07 [.95, 1.15]|1.47|1.91 [1.59, 2.18]|.77|7.3|
 
 Controls: the backward look was the exact inverse of the forward look in every check; at 53 and 101 symbols the rival by lot agrees with the reviewer's (3,282 against 3,557 without exceptions); every search ended.
-**By the rule:** with one sum a part, finding and using the view pays at 967 symbols in all five kinds. **Break-even size: between 101 and 241 symbols** (a question with 1 to 14 million places) in all five, at 70% not yet clear of chance at 241. If every single product is charged, the lead at 967 symbols is a bare 7% in two kinds and a loss in three.
-**What it means:** the view saves *looks* early (from 53 symbols on in every kind) and *thinking* late. Whether a useful view is worth finding therefore depends on the price of a look against the price of a thought: where looks are dear (an experiment, a long calculation) it pays in small questions already, where looks are as cheap as sums only in large ones.
+**By the rule:** with one sum a part, finding and using the view pays at 967 symbols in all five kinds. **Break-even size: between 101 and 241 symbols** (a question with 1 to 14 million places) in all five *against both ends by lot; not against a walk, see the review below*, at 70% not yet clear of chance at 241. If every single product is charged, the lead at 967 symbols is a bare 7% in two kinds and a loss in three.
+**What it means:** the view saves *looks* early (from ~~53~~ 101 symbols on in every kind, against the walk) and *thinking* late. Whether a useful view is worth finding therefore depends on the price of a look against the price of a thought: where looks are dear (an experiment, a long calculation) it pays in small questions already, where looks are as cheap as sums only in large ones.
 **Limits:** made-up worlds, 3 parts, 4 operations a part; the sort of view told; the rival's own bookkeeping free; the finder's bill taken from 101 symbols (53 for the operations kind), not run inside the large worlds; exponents not refitted; a cleverer rival may exist, as the last one did.
 Forecasts: #553 yes, #554 no, #555 yes.
+
+## Review (20:54): established with caveats; the break-even size is not a property of the view
+[The same reviewer](../reviews/REVIEW_VIEWS1.md) (last part; no longer a fresh eye, the rival was the reviewer's) replayed cells byte for byte and agreed with an own program at 241 symbols, then found a **still better rival**: a *walk* from both ends, one operation by lot at the newest place and on from there. It needs about half the looks where there are no exceptions. My bill against it (three sums a place):
+|exceptions|101|241|479|967|
+|---|---|---|---|---|
+|none|.43|.64|.84|.93 [.78, 1.11]|
+|1 of 12 operations|.47|.59|.78|1.15 [.95, 1.41]|
+|30% / 50% / 70% of places|.67 / .76 / .60|1.10 / 1.13 / 1.03|not run|not run|
+
+- **So "between 101 and 241 symbols in all five kinds" does not stand.** The walk is close to the floor for ways that use no structure (about 1.5 s^1.5 looks), so from that side no further surprise is expected.
+- The view can be made better too (first the operations of parts that are still wrong, which the vote tells for free): with both sides improved break-even is again at about 100 to 240 symbols. Found afterwards, not registered, no confirmation.
+- The column "9 a place" is an upper bound; a clean step needs only three products.
+- **The sentence that stands:** the exponents (about 1 against 1.5) say that finding and using the view pays in the end; *where* depends on how well both sides are built, in our tries somewhere between 100 and more than 1,000 symbols.

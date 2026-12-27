@@ -157,3 +157,52 @@ Own program of the same vote (`find.py`, `find.txt`, 40 worlds a cell). It agree
 
 **What I did not do:** worlds with other mixing than plain sums; the finder inside large worlds with 5 or more parts and a full bill; a proof of the second half of the law; the question of novelty (no network).
 **Files:** `results/VIEWS1_review/`: `viewsX.c`, `bill2.py`, `bill2.txt` (author's worlds, new rival, sums); `viewsR.c`, `rivals.txt`, `rivals101.txt`, `rivals_lock.txt`, `fair.txt`; `bigR.c`, `law.txt`, `law2.txt`, `law3.txt`, `law4.txt`, `law_e0.txt`, `goal.txt`; `basinR.c`, `basinR.txt`; `find.py`, `find.txt`. My runs were each under 5 minutes and 1 GB; `law.txt` was stopped by me after 6 of 21 cells to order the rest differently (continued in `law3.txt`).
+
+# VIEWS2 and the corrected note (addition by the same reviewer, 27 December 2026, 20:48 to 20:56)
+I am no longer a fresh eye here: VIEWS2 uses the rival I proposed. Files: `results/VIEWS1_review/be2.c`, `y_*.txt`, `be_read.py`, `be_price.py`, `be_ci.py`, `be_own241.txt`, `q6.sh` (outputs `be_read.txt`, `be_ci.txt`, `be_price.txt`). At 479 symbols I stopped 50% of places after about 20 worlds and did not run 70%; not cited.
+
+## V1. The program: PASS
+- Recompiled `breakeven.c`, seed 11: ten cells (five kinds, 53 and 101 symbols, 200 worlds) and "no exceptions, 479" byte-identical. Inverse check 0 wrong of 4,000 a cell. All 4,500 author lines say "ok 5". `read_breakeven.py` gives `read.txt` exactly.
+- Read line by line: the backward look returns all places that lead there and only those; "by lot" draws evenly from the open places of the best class; a look is one operation at one place, on both sides; every new place on either side is scored once. Not scored: the goal itself (3 sums, nothing).
+- **My own program at 241 symbols, 30%** (`bigR`, other hash, other seed, 200 worlds; geometric means): both ends by lot 7,049 (author 6,465 [5,872, 7,118]), oldest first 9,294 (9,244), one-ended view oldest first 1,626 (1,511), view from both ends, oldest first 1,471 (by lot 1,321). Agrees.
+
+## V2. The bill and the rival: PARTIAL. A cheaper rival moves the break-even size
+**Still a rival's weakness:** by lot, all 12 operations are tried at each place drawn; without exceptions half of those looks lead to known places. **A walk from both ends** (one operation by lot at the newest place, then on from there; step back when all are tried; no knowledge of any view) avoids that. In the author's own worlds:
+
+|exceptions|symbols|both ends by lot|**walk**|lead said (+3)|**lead against the walk [95%]**|
+|---|---|---|---|---|---|
+|none|101 / 241 / 479 / 967|3,282 / 12,300 / 30,337 / 87,820|**1,557 / 6,062 / 15,349 / 46,518**|.91 / 1.31 / 1.66 / 1.76|**.43 / .64 [.56, .75] / .84 [.71, .98] / .93 [.78, 1.11]**|
+|1 of 12 operations|101 / 241 / 479 / 967|3,324 / 10,784 / 26,624 / 78,365|**1,711 / 5,301 / 16,175 / 50,639**|.91 / 1.21 / 1.28 / 1.78|**.47 / .59 [.52, .68] / .78 [.67, .91] / 1.15 [.95, 1.41]**|
+|30% of places|101 / 241|1,933 / 6,465|1,563 / 5,902|.82 / 1.20|.67 / 1.10 [.97, 1.24]|
+|50% of places|101 / 241|1,600 / 6,023|1,563 / 5,582|.78 / 1.22|.76 / 1.13 [1.00, 1.26]|
+|70% of places|101 / 241|1,626 / 6,330|1,554 / 5,966|.63 / 1.07|.60 / 1.03 [.92, 1.15]|
+
+- **So "between 101 and 241 symbols in all five kinds" does not stand.** Against the walk the break-even of the registered bill is 967 for one odd operation, **beyond 967 without exceptions**, still 241 for exceptions at 30 to 70% of places, there at the edge of chance.
+- The walk is near the floor for searches that use no structure: two sets of places drawn blindly out of s^3 meet after about 1.5 s^1.5 looks (geometric mean: 1,521 at 101, 5,607 at 241, 15,711 at 479, 45,064 at 967). Without exceptions no blind rival can be much better, so this time I do not expect the next surprise from that side. A rival that uses exchangeable groups is not blind; not tried here.
+- **The view is not at its best either.** The vote also tells which operation moves which part. Trying the operations of parts still wrong first costs nothing extra. Same worlds, better of one-ended and from both ends: without exceptions 356, 1,017, 2,393 looks instead of 911, 2,458, 4,834 (101, 241, 479). *Best rival against this better view* (from both ends, +3), five kinds in the order of the table: 101 symbols .68, .77, 1.00, 1.03, .75; 241 symbols 1.02, 1.14, 1.78, 1.67, 1.32; 479 symbols, first two 1.37, 1.45. With both sides improved the break-even is about 100 to 240 symbols again. That is a coincidence of two corrections, found by me afterwards, not a confirmation; it needs its own registration.
+- **Charged unfairly to the view:** 9 a place. Once the direction of an operation is known, a clean step is turned into the view by one rescaling and a check (3 products, the finder's own unit); all nine are needed only for exceptions. So the "9" column is an upper bound.
+- **Not charged:** the finder's failures (none in 30 worlds at 101 symbols, 1 of 40 at 53 with 70%), its sorting; comparing with the goal; the sort of view. The first three are small. Fair to both: the backward look at price 1.
+
+## V3. The rule: PASS as registered; the sentence on prices: PASS, better with numbers
+- Main way, bill, rival and the break-even size are applied as written before the run; five of five are above 1 at 967. With the walk as rival one of five falls below (.93); three kinds I did not run at 967 with the walk, but at 241 it hardly differs from the rival by lot there. So "at least 4 of 5" most likely still holds and the claim need not be withdrawn, but its size does.
+- "Depends on the price of a look against the price of a thought" follows from the bill itself. From the geometric means, a look must cost at least this many sums for the author's bill to pay against the best of the rivals: 53 symbols 2.6 to 12.7 (by kind), 101 symbols 1.4 to 4.2, 241 symbols .8 to 2.2.
+- "The view saves looks early (from 53 symbols on in every kind)": against the walk .96, .92, 1.40, 1.15, .96 at 53. **From 101 symbols on** in every kind (1.4 to 2.3).
+
+## V4. The corrected USEFUL_VIEWS: nearly; these sentences still say too much
+|where|as written|wording I would accept|
+|---|---|---|
+|section 1|"From what size on it does pay: 241 symbols, not 101"|"Against both ends by lot from 241 symbols on; against a walk from both ends from 241 only with exceptions at 30 to 70% of places, from 967 with one odd operation, not up to 967 without exceptions."|
+|section 2|"**Exceptions also help the rival:** they are short cuts, so the goal comes nearer and searching from both ends falls from 2,086 to 359 looks at 50%"|**Strike.** The fall belongs to the oldest-first queue. By lot it is 601 to 327 (31 symbols), for the walk 607 to 574 (53), 1,557 to 1,563 (101), 6,062 to 5,582 (241): next to nothing. Exceptions spare a poor rival its repeated places. "A view can stop paying while it still works" stays true, because the view gets dearer.|
+|section 2|"where the rival needs fewer than about 350 looks nothing pays, because finding alone costs about 200"|"with all sums charged nothing paid where the best rival needed fewer than about 5,000 looks"|
+|section 2, theorem|"5.17 ± about .25"|give the output for the ± or use the reviewer's 4.41 ± .27|
+|section 2|"counted by the reviewer with 8 parts, holds"|"held in the three 8-part cells counted (4 and 2 operations a part)"|
+|section 3|"it lies between 101 and 241 symbols in all five kinds tried (... in looks alone at 53 or below)"|as for section 1; "in looks alone at 101 or below"|
+|section 4|"(Proof: ... when the other has used as many looks.)"|"... has cost as much", now that turns go by cost|
+|section 4|"**Both fail with locks**"|"both are weaker with locks" (with the better rival .79/.70 and -.63/-.62, `bill2.txt`); .92, .98 and the others are measured against the weak rival: say so|
+|section 5, VC|"here yes, and by a number, k against g/2"|"between these two ways, yes, in built worlds. Which way is cheapest of all is not known: the best known rival changed twice today, and the view from both ends won on both sides of g/2."|
+|section 5, VC|"better still near that point"|"near and beyond it" (k = 3 > 2.5: 19,347 against 259,765)|
+|VIEWS2|"Break-even size: between 101 and 241 symbols ... in all five"|add: "against both ends by lot; not against a walk"|
+The rest of the corrections were taken in as proposed. The struck headline, the theorem's new condition, the list of failures of the law and the struck "locks tear them apart" are right.
+
+## Verdict on VIEWS2: ESTABLISHED WITH CAVEATS
+The counts are right and the rule was kept. Established: against both ends by lot, with one sum a part, a found view pays from 241 symbols on in these worlds, and in large enough worlds a view saves looks by a growing factor. **Not established: the break-even size as a property of the view.** It moves by a factor of 4 and more in symbols with the rival's queue and again with the view's. The honest sentence is: "the exponents (about 1 against 1.5) say that it pays in the end; where depends on the engineering of both sides, in our tries somewhere between 100 and more than 1,000 symbols."
