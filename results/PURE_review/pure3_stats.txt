@@ -1,0 +1,18 @@
+found far_exact far 5:0 two-sided 0.0625 one-sided 0.0312
+found loose5 far 5:0 two-sided 0.0625 one-sided 0.0312
+found loose6 far 6:0 two-sided 0.0312 one-sided 0.0156
+found own far_exact 3:0 two-sided 0.2500 one-sided 0.1250
+found own loose5 3:0 two-sided 0.2500 one-sided 0.1250
+found own loose6 2:0 two-sided 0.5000 one-sided 0.2500
+found far_exact loose5 2:2 two-sided 1.0000 one-sided 0.6875
+right far_exact far 4:0 two-sided 0.1250 one-sided 0.0625
+right loose far 4:0 two-sided 0.1250 one-sided 0.0625
+right own far_exact 4:1 two-sided 0.3750 one-sided 0.1875
+right own loose 4:1 two-sided 0.3750 one-sided 0.1875
+right far_exact loose 2:2 two-sided 1.0000 one-sided 0.6875
+NDBRAM A True a+cb with c = 16
+NDBRAM B True a+cb with c = 7
+NDBRAM C True a+cb with c = 7
+NDBRAM D True a+cb with c = 16
+world 4 button B leaves the start as it is
+entries in which a number stays 513 of 11552

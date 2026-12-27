@@ -96,3 +96,44 @@ PURE3 is this square with the same thresholds; I endorse it. It lacks the three 
 - **PURE1: established with caveats.** Established: with complete tables Haiku fails without the link (0 of 8) and succeeds when told it (8 of 8); this far note did not help. Caveats: one build of worlds, one solver under a "be fast" prompt; "every look-up right" is wrong; the conclusion about far notes is overtaken; the trials were not clean.
 - **PURE2: established with caveats for finding from the own-words sentence (8 of 8, against 0 and 2 with the far note). Not established: that the far note fails *at being carried over*, and the three steps with their prices.** By its registered rule the outcome is "B", but B as worded ("does not carry it over") is one of at least three readings left open.
 - Limits of this review: the thinking of the solvers is not kept, so all statements on what they tried rest on their short accounts; I read those alone, knowing the arms.
+
+## PURE3 (added 27 December 2026, 20:30, same reviewer, no longer blind to the project: I had recommended this test)
+Programs: `results/PURE_review/pure3.py`, `pure3_stats.py`. Read as in commit 79d8d3a1.
+
+**1. Scores: PASS.** 16 of 16 agree with my scorer: exact-foreign 4 right, loose-own 4 right; medians 15,556 and 11,794 confirmed. Same 8 worlds as PURE1. In all 16 the text read equals the repository's, one `cat`, no other tool, no stray message, the be-quick prompt in all. First try 20:19:19, registered 20:19:12.
+
+**2. Where a true mixture was found: PASS, with NDBRAM counted.**
+- Exact-foreign: worlds 0, 1, 2, 5, 6 (both mixtures each) = **5**.
+- Loose-own: worlds 0, 4, 5, 7 (both), world 2 (one, for button A only) = 5, and **world 3 (NDBRAM) = 6**. Its four directions A (2,7), B (1,8), C (9,15), D (3,1) are all right, and each fixes the kept mixture (A and D: a-3b; B and C: a+7b). The account even says "each button preserves its own linear functional". It does not say that the buttons pair up, and it did not get further. I count it as found. Both mixtures in full: 5 against 5.
+- All mixtures named are true.
+
+**3. Rule and p values: rule PASS, p values PARTIAL.** With 5 or with 6 for loose-own the outcome is "undecided", since exact-foreign has 5. The p values are arithmetically right but **one-sided**, and no side was registered. My figures for PURE1 and PURE2 are two-sided, so ".031" here and ".031" there are not the same strength. Two-sided:
+
+|comparison|found|right|
+|---|---|---|
+|exact-foreign / far|5:0, p = 0.0625|4:0, p = 0.125|
+|loose-own / far|5:0, p = 0.0625 (with NDBRAM 6:0, p = 0.031)|4:0, p = 0.125|
+|own words / exact-foreign|3:0, p = 0.25|4:1, p = 0.375|
+|own words / loose-own|3:0, p = 0.25 (2:0, p = 0.5)|4:1, p = 0.375|
+
+**4. "Changing only one thing": FAIL for loose-own, PARTIAL for exact-foreign.**
+- **Loose-own now asserts the link for this very apparatus:** "there *is* one fixed mixture of the two numbers … that some buttons leave quite untouched". Its parent says so of pendulums only, and the own-words sentence says only "can happen". The solver is told that the link exists here. That is a third difference, and it alone might account for the gain. Not declared.
+- Also changed there: the sentence on two unlike pendulums on a slack string is gone, "swells and fades" became "jumps about". "Motions" and "records" stayed, so the words are not wholly the puzzle's own. "Whichever button you press, both numbers soon change" is not true of every entry (in 513 of 11,552 a number stays); in world 4 button B leaves the start itself as it is.
+- Exact-foreign: nouns and heading as declared; "whether it does *here*" lost its "here". More important, "so many times", "modulo 19" and "a ring of 19 marks" are the puzzle's own arithmetic. It is the own-words sentence with nouns exchanged, not a note such as another field would write.
+- Exact form and invitation to check still move together, as the file says.
+
+**5. Sentences that say more than was shown**
+|sentence|wording I would accept|
+|---|---|
+|"each cure alone lifts the note from 0 to about 5 of 8, both together to 8"|"5, 5 (or 6) and 8 were seen; that both together do better than one is not shown (3:0, p = 0.25), and *loose, own* also asserts that the link exists here"|
+|"A note in another field's words can carry the link, if it says it exactly"|"The own-words sentence still worked in 5 of 8 worlds with its nouns exchanged for another field's, its arithmetic kept". "If" claims that exactness is needed; the 0 it rests on is one note.|
+|"paired, one-sided p = .031 … p = .0625"|add the two-sided values, 0.0625 and 0.125, and that the side was not registered|
+|"Neither foreign words alone nor looseness alone is *the* cause"|"Neither alone stopped the note in all worlds; by the rule the question is undecided"|
+|"without naming the mixtures; read that way it is 6"|fair; I read it that way|
+
+**What this changes in my own review above**
+- "No mixture was found in under 17,000 tokens" holds for PURE1 and PURE2 only. Here five were found with 7,683 to 15,861 tokens. PURE1 quotes the figure; it should be limited there.
+- I said that pendulums, being linear, invite the test "is the button affine?". Two loose-own tries (worlds 1 and 6) made the same test with no pendulum in view. So the word "mixture" or habit is enough; the pendulums' part is weaker than I wrote.
+- Giving up early is now the sharper rival: the five tries that found nothing are exactly the five that stopped under 4,000 tokens (1,811 to 3,887); all eleven that wrote more than 7,000 found at least one mixture. Cause or consequence stays open.
+
+**Verdict on PURE3: the numbers and "undecided" are established as stated. The reading of the four corners is not established:** the corners differ in more than two things, and the steps from 5 to 8 are within chance. **Cheapest repair:** the loose-own text with "it can happen that some buttons leave …" in place of "there is", the same two corners again beside the two old ones in one run, on 8 new worlds, with a solver not told to be quick.

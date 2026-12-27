@@ -38,6 +38,6 @@ Pieces alone: **72 of 72** look-ups right, 8 of 8 sequences. No try used a secon
 Forecasts: #543 and #544 yes; #545, #546, #547 no (I had expected the mixture to be named with the far note, 60%).
 
 **[Reviewed](../reviews/REVIEW_PURE.md) by a fresh agent (20:24): established with caveats.** All 40 scores, tokens and look-ups agree with the reviewer's own programs. Further caveats:
-- **How the solvers were run, not said above:** as the read-only agent type "Explore", whose instructions ask for an answer as quickly as possible. No true mixture was named in any try with fewer than 17,000 written tokens, and most far-note tries stopped far below that. Whether giving up early is the cause of not finding the link or its result is open.
+- **How the solvers were run, not said above:** as the read-only agent type "Explore", whose instructions ask for an answer as quickly as possible. No true mixture was named in any try of PURE1 and PURE2 with fewer than 17,000 written tokens (in PURE3 it was, from 7,683 on), and most far-note tries stopped far below that. Whether giving up early is the cause of not finding the link or its result is open.
 - **The ten trial tries were not clean:** the harness had put an unrelated message in front of all of them, and eight also had a text about AXIOM in view. They are not evidence.
 - "Not named" does not mean "not found": the solvers' thinking is not kept.

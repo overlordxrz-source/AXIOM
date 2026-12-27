@@ -1,0 +1,34 @@
+ids 16 16 16 same worlds as PURE1 True
+transcripts 16 text same True tools {('Bash', 'StructuredOutput')} one cat True models {('claude-haiku-5-5',)} thinking kept 0 relay 0 fast prompt 16 first 2026-12-27T18:19:19.092Z last 2026-12-27T18:27:55.578Z
+## far_exact w 0 PEKVCY kept {'A': [18], 'B': [15], 'C': [18], 'D': [15]} right True agree True tokens 24791 True 'DBDDACAAA' 
+   A and C preserve u=a-b mod 19, and B and D preserve v=a-4b mod 19. Each button's change to the other coordinate depends only on that coordinate. Found the minimal u-path (4 presses, D B D D) and v-path (5 presses, A C A A A), then checked all 9 table lookups from (13,2) to (8,1).
+## far_exact w 1 KVZFQB kept {'A': [8], 'B': [13], 'C': [8], 'D': [13]} right True agree True tokens 46138 True 'CAAADDBBD' 
+   Found that A and C keep u=12a+b mod 19 and B and D keep v=a+13b mod 19, so each pair acts on one coordinate alone. Worked out the permutations of v (A, C) and u (B, D) from the tables. Shortest v path 12 to 17 is 4 presses (C,A,A,A); shortest u path 10 to 15 is 5 (D,D,B,B,D). Verified all 9 steps directly in the tables.
+## far_exact w 2 ZKPBLH kept {'A': [10], 'B': [10], 'C': [12], 'D': [12]} right False agree True tokens 15252 True '' 
+   Found mod-19 invariants from the tables: 8a+b is preserved by C and D, 2a+b by A and B (checked on sample rows). Could not trace a 12-press path from (11,15) to (13,14) by hand, so no sequence is given.
+## far_exact w 3 KMYSUW kept {'A': [16], 'B': [7], 'C': [7], 'D': [16]} right False agree True tokens 3887 True '' 
+   Read the table file once with cat, then worked by hand without tools. No single press takes (4,10) to (9,7): A gives (2,3), B (12,17), C (8,4), D (16,14). Tried affine-mod-19 fits on the tables; they fail, so the hinted invariant mixtures did not show up. No sequence of up to 12 presses was found.
+## far_exact w 4 APDCZI kept {'A': [13], 'B': [18], 'C': [18], 'D': [13]} right False agree True tokens 1811 True '\n' 
+   Read the table file once. Checked the start state: button A at a=6, b=5 gives (2,17). Found no mod-19 linear invariant that would split the problem, and no short route to (5,2) by hand. Handing in an empty sequence.
+## far_exact w 5 DPTYFB kept {'A': [10], 'B': [5], 'C': [10], 'D': [5]} right True agree True tokens 15861 True 'CADBDDDDB' 
+   Found invariants: A and C preserve 2a+b mod 19, B and D preserve a+5b mod 19, so the two mixtures evolve separately. Found the shortest path on each mixture by BFS, then checked the nine presses directly against the tables, from (1,6) to (4,0) to (0,8) to (14,9).
+## far_exact w 6 HEKLXG kept {'A': [5], 'B': [9], 'C': [9], 'D': [5]} right True agree True tokens 23917 True 'CACDCDBAD' 
+   Found invariant forms: A and D preserve u=4a+b, B and C preserve v=a+9b, so the two coordinates act independently. Solved u 10->17 with C,C,C,B and v 6->13 with A,D,D,A,D, then interleaved the presses and checked each step against the tables.
+## far_exact w 7 CBMOTG kept {'A': [16], 'B': [12], 'C': [12], 'D': [16]} right False agree True tokens 2638 True '\n' 
+   Read the puzzle with one cat. Start is a=14,b=12; target is a=12,b=11. One-press results from start: A to (2,8), B to (9,14), C to (7,11), D to (1,14). No direct hit. Did not find the mod-19 invariant mixtures the note hints at, and did not complete a search to depth 12 by hand, so no sequence is verified.
+## own_loose w 0 TAEDQN kept {'A': [18], 'B': [15], 'C': [18], 'D': [15]} right True agree True tokens 28084 True 'DBDDACAAA' 
+   A and C preserve a-b; B and D preserve a-4b. In those two coordinates each button moves only one of them, and I read the one-coordinate maps off the tables. A 4-press path moves the first mixture from 11 to 7, and a 5-press path moves the second from 5 to 4. I then checked all 9 presses against the tables directly.
+## own_loose w 1 DXUMJF kept {'A': [8], 'B': [13], 'C': [8], 'D': [13]} right False agree True tokens 2646 True '""' 
+   Read the puzzle once and checked the first press from (14,13): A gives (0,10), B gives (11,3), C gives (11,11), D gives (1,14). I could not confirm the mixture structure from the note, since simple affine forms mod 19 failed the first-row test. I found no 12-press path to (15,6) by hand, so I hand in an empty sequence.
+## own_loose w 2 IZSXLB kept {'A': [10], 'B': [10], 'C': [12], 'D': [12]} right False agree True tokens 7683 True '' 
+   Found that button A preserves 2a+b mod 19 (checked on about ten entries). On that level set A's a-map is not affine (0->14, 1->12, 2->10, 3->5), so the simple-motion coordinates were not pinned down. No sequence to a=13, b=14 was found; I did not search the other buttons or verify any path.
+## own_loose w 3 NDBRAM kept {'A': [16], 'B': [7], 'C': [7], 'D': [16]} right False agree True tokens 11106 True '' 
+   Read the puzzle with the one allowed cat. Found that each button's displacement is parallel to a fixed direction (A: (2,7), B: (1,8), C: (9,15), D: (3,1) mod 19), so each button preserves its own linear functional. Could not derive the position-dependent step amount, so I did not find a verified sequence.
+## own_loose w 4 MSRNWV kept {'A': [13], 'B': [18], 'C': [18], 'D': [13]} right True agree True tokens 22518 True 'DDDDCBBCB' 
+   Found two invariant mixtures: b-a is kept by B and C, and a-6b (= 3a+b up to scale) is kept by A and D. Each button then moves only the other coordinate, via a fixed permutation. Solved the x-moves (D) and y-moves (C,B) separately, then checked the full press chain against the tables step by step.
+## own_loose w 5 WSPVYX kept {'A': [10], 'B': [5], 'C': [10], 'D': [5]} right True agree True tokens 12483 True 'CADBDDDDB' 
+   Found u=2a+b and v=4a+b mod 19. A and C fix u and act on v alone; B and D fix v and act on u alone. Read each 1-D map from row a=0. BFS gave CA on v (10 to 8) and a 7-press path on u (8 to 18). Replayed all 9 presses on the tables from (1,6) and reached (14,9).
+## own_loose w 6 MXLOPZ kept {'A': [5], 'B': [9], 'C': [9], 'D': [5]} right False agree True tokens 2770 True '""' 
+   Read the puzzle with one cat. Checked the tables by hand: button A is not affine in b (its a=0 row differences are not constant), so the simple linear-mixture decomposition could not be confirmed. Found no path from (10,8) to (4,1) in at most 12 presses and could not search the state space in my head.
+## own_loose w 7 JLOFSK kept {'A': [16], 'B': [12], 'C': [12], 'D': [16]} right True agree True tokens 17655 True 'DDDACCCCB' 
+   Found invariant forms: A and D fix u=6a+b, B and C fix v=a+12b, so the moves act separately on u and v. Shortest v-path 6→11 is DDDA (4 presses); shortest u-path 1→7 is CCCCB (5). Verified the full 9-press run step by step in the tables, from (14,12) to (12,11).
