@@ -37,7 +37,7 @@ def write(out, digits, n, first=0):
             f.write(json.dumps(dict(seed=seed, digits=digits, a=a, ops=ops, text=text.strip("\n"), tokens=k, end=end)) + "\n"); f.flush()
 def states(src, npz):
     import numpy as np; sys.path[:0] = [os.path.join(H, "..", "solver"), os.path.join(H, "..", "inner")]; import gen, nb, mlx.core as mx
-    m, tok, c = nb.load(); D = [tok.encode(str(d), add_special_tokens=False).ids for d in range(10)]; assert all(len(d) == 1 for d in D); D = [d[0] for d in D]
+    m, tok, c = nb.load(); D = [tok.encode(str(d), add_special_tokens=False) for d in range(10)]; assert all(e.tokens == ['\u2581', str(d)] for d, e in enumerate(D)); D = [e.ids[1] for e in D]
     X, Z, seen, y, w, g, isslip, off = [], [], [], [], [], [], [], 0
     for l in open(src):
         t = json.loads(l); a, ops = t["a"], t["ops"]; st, k, p, true = slip(a, ops, t["text"])
@@ -50,10 +50,10 @@ def states(src, npz):
                 rows.append((bad and i == p, base + i, q, i, int(true[i]) if bad else int(res[i]), int(res[i])))
         rows = [x for x in rows if x[0]] + r.sample([x for x in rows if not x[0]], min(6, sum(not x[0] for x in rows)))
         if not rows: continue
-        pre = gen.chat(prompt(a, ops), False); P = tok.encode(pre, add_special_tokens=False).ids; E = tok.encode(t["text"], add_special_tokens=False); ids = P + E.ids
-        S, h = nb.states(m, ids, 2, False); z = m.lm_head(h)[0].astype(mx.float32)
+        pre = gen.chat(prompt(a, ops), False); P = tok.encode(pre, add_special_tokens=False).ids; E = tok.encode(pre + t["text"], add_special_tokens=False); ids = E.ids; assert ids[:len(P)] == P      # in one piece: encoding the text alone puts a word sign before its first digit that the model never wrote
+        S, h = nb.states(m, ids, 2, True); z = m.lm_head(h)[0].astype(mx.float32)
         for bad, at, q, i, truth, wrote in rows:
-            pos = next(n for n, (s, e) in enumerate(E.offsets) if s <= at < e); assert E.ids[pos] == D[wrote], (E.tokens[pos], wrote); n = len(P) + pos - 1
+            pos = next(n for n, (s, e) in enumerate(E.offsets) if n >= len(P) and s <= len(pre) + at < e); assert ids[pos] == D[wrote], (E.tokens[pos], wrote); n = pos - 1
             zz = np.array(z[n][mx.array(D)]); off += int(zz.argmax() != wrote)
             X.append(np.stack([np.array(S[s][0, n].astype(mx.float32)) for s in STEPS]).astype(np.float16)); Z.append(zz)
             L = len(q[4]); A, B = q[1].rjust(L + 1, "0")[-L - 1:], q[3].rjust(L + 1, "0")[-L - 1:]; A, B = A + "0", B + "0"
