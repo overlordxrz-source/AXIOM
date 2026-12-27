@@ -1,5 +1,5 @@
 """SHELF2: does a link save work at the same quality?  Rules: research/preregistrations/SHELF2.md.  Stories, notes, parser: shelf1.py (unchanged)
-python3 shelf2.py calls low|loop EFFORT STATES | take STEP TASKOUTPUT WFDIR | read low|loop | fake"""
+python3 shelf2.py calls low|loop EFFORT STATES | scripts loop | take STEP TASKOUTPUT WFDIR | read low|loop | fake"""
 import json, os, random, sys, glob; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import shelf1 as A; import numpy as np
 R2 = os.path.join(H, "..", "..", "results", "SHELF2") + "/"; b = lambda X, i: (X[i]["kind"], X[i]["build"])
 def groups(X, Q, lists, r, tries=200000):
@@ -29,17 +29,23 @@ def plan(step, X, M):
     return P
 def calls(step, effort, st):
     X, M = A.sims(st) if step == "loop" else (A.shelf(), None); P = plan(step, X, M); json.dump(dict(effort=effort, calls=P), open(R2 + f"calls_{step}.json", "w"), ensure_ascii=False); print(len(P), "calls, effort", effort, {a: round(np.mean([len(p["prompt"].split())/len(p["qs"]) for p in P if p["arm"] == a])) for a in dict.fromkeys(p["arm"] for p in P)}, "words to read per question")
-    for part, arms in ((("a", ("five", "without", "alone")), ("b", ("words", "everything"))) if step == "loop" else (("", ("alone",)),)):
-        open(R2 + f"ask_{step}{part}.js", "w").write("""export const meta = {
+    scripts(step)
+def scripts(step):
+    """workflow scripts from the written calls; one script may hold 512 KB at most, so the loop is split by draw (the calls stay as they are)"""
+    J = json.load(open(R2 + f"calls_{step}.json")); P, effort = J["calls"], J["effort"]; main = ("five", "without", "alone")
+    parts = {"": P} if step == "low" else {**{f"a{d}": [p for p in P if p["arm"] in main and p["draw"] == d] for d in (0, 1)}, "w": [p for p in P if p["arm"] == "words"], **{f"e{d}{h}": [p for p in P if p["arm"] == "everything" and p["draw"] == d and p["group"]//2 == h] for d in (0, 1) for h in (0, 1)}}
+    for part, Q in parts.items():
+        t = """export const meta = {
   name: 'shelf2-ask-""" + step + part + """',
   description: 'A small model answers short lists of questions without tools',
   phases: [{ title: 'Ask' }],
 }
-const P = """ + json.dumps([dict(id=p["id"], prompt=p["prompt"]) for p in P if p["arm"] in arms], ensure_ascii=False) + """
+const P = """ + json.dumps([dict(id=p["id"], prompt=p["prompt"]) for p in Q], ensure_ascii=False) + """
 const out = []; let next = 0
 await parallel(Array.from({ length: 4 }, () => async () => { while (next < P.length) { const p = P[next++]; let t = null; try { t = await agent(p.prompt, { label: p.id, phase: 'Ask', model: 'haiku', effort: '""" + effort + """' }) } catch (e) { t = null } out.push({ id: p.id, text: t }) } }))
 return out
-""")
+"""
+        assert len(t.encode()) < 524288, (part, len(t.encode())); open(R2 + f"ask_{step}{part}.js", "w").write(t); print(f"ask_{step}{part}.js", len(Q), "calls", len(t.encode())//1024, "KB")
 def take(step, taskout, wf):
     """answers and written tokens (hidden thinking included) of every call; calls are matched by their whole prompt"""
     z = json.load(open(taskout)); z = z["result"] if isinstance(z, dict) else z; P = {p["id"]: p for p in json.load(open(R2 + f"calls_{step}.json"))["calls"]}; f = R2 + f"raw_{step}.json"; old = {x["id"]: x for x in json.load(open(f))} if os.path.exists(f) else {}; cost = {}
@@ -90,6 +96,7 @@ def fake():
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "calls": calls(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)
+    elif c == "scripts": scripts(sys.argv[2])
     elif c == "take": take(*sys.argv[2:5])
     elif c == "read": read(sys.argv[2])
     elif c == "fake": fake()
