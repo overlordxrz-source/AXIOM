@@ -42,7 +42,7 @@ Exponents: 1.02 (foretold 1), **1.63** (2), .89 (1), 1.69 (2), 2.11 (2), **2.34*
 
 ## What came out in the counted worlds (19:56; [bills](../../results/VIEWS1/bill.txt), [31](../../results/VIEWS1/read_31.txt), [53](../../results/VIEWS1/read_53.txt), [101](../../results/VIEWS1/read_101.txt) symbols)
 **Failed by the letter, all kept:**
-- *Theory 1, share solved in one go* (#528): one cell of 32 off by more than .05, the one exactly at the border (h = 2, 50%): .065 where 0 was foretold.
+- *Theory 1, share solved in one go* (#528): one cell of ~~32~~ 64 *(corrected after review)* off by more than .05, the one exactly at the border (h = 2, 50%): .065 where 0 was foretold.
 - *Theory 2* (vote): with 53 symbols and 6 of 12 operations always moving two parts, the hidden view beats both rivals and the vote misses it in **6 of 40** worlds, more than 10%. So "every view that is still useful can be found in few looks" does **not** stand. The dearer vote over pairs finds it in 39 of 40 at 5,800 sums. In every other kind in which the view beats both rivals the vote missed none or 4%.
 - *Forecast d* (#531): at 50% exceptions and 31 symbols the full bill (465) is above both ends (359).
 - *Forecast f* (#533): the cost of shallow practice questions does not foretell the cost of deep ones over all kinds (.29 and .35): locks make shallow questions cheap for every view.
@@ -66,8 +66,18 @@ Exponents: 1.02 (foretold 1), **1.63** (2), .89 (1), 1.69 (2), 2.11 (2), **2.34*
 |every operation moves two parts|.11|.22|not run|
 |lock open half the time / a fifth / a tenth|2.7 / 1.1 / .75|3.1 / 2.8 / 1.1|not run|
 
-(best rival's looks / looks and sums of vote + search; above 1 the view pays although it had to be found; geometric means)
+(~~best rival's looks / looks and sums of vote + search; above 1 the view pays although it had to be found~~ **withdrawn after review, see the end:** looks of the better of *my two* rivals / looks of the search + looks and sums of the vote; the sums that turn each place into the view are missing, and a simple third rival is up to ten times cheaper; geometric means)
 
 **Which number, had beforehand, foretells the saving?** (hidden view only, 17 kinds, saving against the best rival; *looked at afterwards*) Share of the view's symbols a step leaves alone: .92 and .91 without locks, .65 with them. Cost on shallow practice questions: -.98 and -.94 without, -.70 and -.73 with. Visible progress on the way, which is known only *after* solving: .85 and .80 with locks. By the rule fixed above the connection is **not general**: with locks open a tenth of the time progress is as visible (.73) as with 80% exceptions, and the view then hardly saves (1.1) or loses (.6).
 
 **Added 20:00, not registered:** half of the step law can be proved (a view fails for good below its stair), see [USEFUL_VIEWS](../foundations/H1/USEFUL_VIEWS.md), section 2; check `basin.py`.
+
+## Large worlds, all cells in (20:36; [numbers](../../results/VIEWS1/big.txt))
+Exponents of the one-ended view by medians, 60 worlds a size: 1.14 (foretold 1), 2.09 (2), 3.22 (3), 1.53 (2), 1.02 (1), 1.81 (2). Every one is nearest to the foretold whole number, the fourth only just (range over redraws 1.21 to 2.01); #540, #541, #542 yes. The goal here is the end of a 2,000-step walk, not a place by lot; the reviewer compared both and found no difference in the exponents.
+
+## Review (20:36): what falls and what stands
+[A fresh agent](../reviews/REVIEW_VIEWS1.md) replayed everything byte for byte and overturned the headline.
+- **~~"Whole bill, finding included: 497 against 2,335."~~ Withdrawn.** (1) My rival was weak: searching from both ends gets up to ten times cheaper if the next open place is taken *by lot* instead of oldest first (618 instead of 2,335 in the counterexample's worlds). (2) My bill left out the sums that turn each new place into the view, although the registration promised looks *and* sums. With both put right (three sums a place) the view pays in **none** of the 42 counted rows. From what size on it does pay: [VIEWS2](VIEWS2.md).
+- **Stands:** the vote finds a view with exceptions where the old finder failed in every world; finding does not grow with the number of symbols (it grows with the number of operations); the step law for the *one-ended* search, in 4 of 6 new cells too (it fails close under a stair and for perfect views with one operation a part).
+- **Narrowed:** "beats both ends exactly if k < g/2" holds for the one-ended search only. The same view used from both ends also wins past that point.
+- **Struck:** "locks tear visible progress and the saving apart". Locks break the two signs to be had *beforehand*, not visible progress (.85 with, .88 without).
