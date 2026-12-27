@@ -51,7 +51,7 @@ def others():
     """heavy programs on this Mac that are not mine (more than 70% of a core), as scratch/heavy.sh counts them"""
     q = [l.split(None, 1) for l in subprocess.run(["ps", "-Ao", "pcpu,command"], capture_output=True, text=True).stdout.split("\n")[1:] if l.strip()]; return sum(float(a.replace(",", ".")) > 70 and not re.search("hole/bench.py|loop.py|WindowServer|Roblox|Claude|Virtualization|kernel_task|mds|Google|Safari|backupd|photoanalysisd|claude$", b) for a, b in q)
 def light(name, sample=None):
-    """the same as run, with less computing: first a rough value (2%), the exact one only where the rough one could fit, the asked setting only for rules that fit (controls: always both).
+    """the same as run, with less computing: a program is stopped as soon as it is clear that its value lies outside the tolerance, the asked setting is run only for rules that fit (controls: always both).
     One program at a time and at most 60% of one core while two heavy programs of others run, otherwise 7 at once.  Every value is kept at once, so the run can be stopped and taken up again."""
     D = json.load(open(R + name + ".json")); P = {p["id"]: p for p in json.load(open(R + "calls.json"))}; C = json.load(open(R + "cases.json")); f = S + name + "_light.jsonl"; Z = {}
     if os.path.exists(f):
@@ -60,13 +60,10 @@ def light(name, sample=None):
         if "|" in k: a, i, _ = k.split("|"); c = C[P[a]["cases"][int(i)]]; return [h.true(c["kind"], c["version"], "observed")]
         return [h.true(D[k]["kind"], v, "observed") for v in V[D[k]["kind"]]] if k.startswith("list") else None
     def work(k):
-        x = D[k]; c = B.C[x["kind"]]; g = goals(k); t = time.time(); rough = one(x["code"], c[0], f"{name}/{k}/0", target=.02, seconds=4) if g else None
-        far = lambda z, w: not isinstance(z, list) or not z[1] and z[1] != 0 or all(abs(z[0]/o - 1) > w + 6*z[1] for o in g)
-        if g and isinstance(rough, list) and rough[1] is not None and far(rough, TOL): z = [rough, "not needed"]
-        else:
-            z = [one(x["code"], c[0], f"{name}/{k}/0"), None]; z[1] = one(x["code"], c[1], f"{name}/{k}/1") if not g or isinstance(z[0], list) and any(abs(z[0][0]/o - 1) <= TOL for o in g) else "not needed"
+        x = D[k]; c = B.C[x["kind"]]; g = goals(k); t = time.time(); z = [one(x["code"], c[0], f"{name}/{k}/0", **(dict(goal=g[0]) if g and len(g) == 1 else {})), None]
+        z[1] = one(x["code"], c[1], f"{name}/{k}/1", target=.005) if not g or isinstance(z[0], list) and any(abs(z[0][0]/o - 1) <= TOL for o in g) else "not needed"
         return k, z, time.time() - t
-    todo = [k for k, x in D.items() if x["status"] == "PROGRAM" and k not in Z]; todo = todo if sample is None else random.Random(1).sample(todo, int(sample)); print(len(todo), "programs to run,", len(Z), "kept from before", flush=True)
+    todo = [k for k, x in D.items() if x["status"] == "PROGRAM" and k not in Z]; todo.sort(key=lambda k: (D[k]["kind"] != "merge", D[k]["kind"], k)); todo = todo if sample is None else random.Random(1).sample(todo, int(sample)); print(len(todo), "programs to run,", len(Z), "kept from before", flush=True)
     from concurrent.futures import wait, FIRST_COMPLETED; live = set(); t0 = time.time(); busy, seen = others(), time.time(); out = open(f, "a"); rest = 0; note = {}
     with ThreadPoolExecutor(7) as e:
         while todo or live:

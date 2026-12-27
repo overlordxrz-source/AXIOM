@@ -129,7 +129,7 @@ T = {
 C = {"row": (.6, .35), "queue": (30, 60), "cut": (3, 1), "merge": (1400, 900), "news": (.4, .8), "stock": (2, 5), "order": (175, 50), "land": (350, 2000), "walk": (1/12, 1/5), "fund": (240, 400), "tank": (75, 48), "offers": (10, 3)}      # first and later condition
 import json, sys, re
 BAD = re.compile(r"\bimport\b|\bopen\b|\bexec\b|\beval\b|__|\bgetattr\b|\bglobals\b|\binput\b|\bos\b|\bsys\b")
-def one(code, c, seconds, seed, target=.0025):
+def one(code, c, seconds, seed, target=.0025, goal=None, tol=.015):
     """mean of run() and its relative error, within a limit of computing time (own seconds, not the clock on the wall, so that other programs on the Mac do not make it less exact); runs in a process of its own"""
     import random, heapq, math, bisect, itertools, collections, time, builtins, statistics; from collections import deque, Counter, defaultdict
     if BAD.search(code): raise ValueError("forbidden word")
@@ -139,9 +139,9 @@ def one(code, c, seconds, seed, target=.0025):
         q.append(float(env["run"](random.Random(f"{seed}/{len(q)}"), c))); n = len(q); m = sum(q)/n
         if n >= 6:
             e = (sum((a - m)**2 for a in q)/(n - 1)/n)**.5; rel = e/abs(m) if m else 0.0
-            if rel < target or clock() - t > seconds: return m, rel, n
+            if rel < target or clock() - t > seconds or goal and abs(m/goal - 1) > tol + 5*rel + .002: return m, rel, n      # with a goal: stop as soon as it is clear that the value lies outside the tolerance
         elif clock() - t > seconds: return m, None, n
 if __name__ == "__main__":                      # one program: {"code", "c", "seconds", "seed"} on standard input
     import resource; a = json.load(sys.stdin); resource.setrlimit(resource.RLIMIT_CPU, (int(a["seconds"]*2 + 20),)*2)
-    try: print(json.dumps(one(a["code"], a["c"], a["seconds"], a["seed"], a.get("target", .0025))))
+    try: print(json.dumps(one(a["code"], a["c"], a["seconds"], a["seed"], a.get("target", .0025), a.get("goal"))))
     except BaseException as e: print(json.dumps(dict(error=f"{type(e).__name__}: {e}"[:200])))
