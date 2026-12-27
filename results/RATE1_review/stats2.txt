@@ -1,0 +1,33 @@
+same order of pairs, program against mine (rank correlation): {'step 29': 1.0, 'words': 0.835, 'step 0': 1.0}
+program confirmed {'step 29': 0.941, 'words': 0.825, 'step 0': 0.931} | by rules (t): less words +0.077 [-0.023, +0.177] ahead in 9 of 11 | less step 0 +0.024 [-0.018, +0.067] ahead in 7 of 11
+program far {'step 29': 0.894, 'words': 0.745, 'step 0': 0.922} | by rules (t): less words +0.061 [-0.135, +0.256] ahead in 3 of 4 | less step 0 -0.032 [-0.074, +0.009] ahead in 0 of 4
+program near {'step 29': 0.994, 'words': 0.915, 'step 0': 0.942} | by rules (t): less words +0.086 [-0.072, +0.245] ahead in 6 of 7 | less step 0 +0.057 [+0.007, +0.106] ahead in 7 of 7
+   program note range, lower end over 40 seeds -0.0020 to 0.0025, above 0 in 32 of 40
+   program step 0 less words +0.106 [-0.023, +0.268]
+mine confirmed {'step 29': 0.941, 'step 0': 0.931, 'words': 0.838} | by rules (t): less words +0.101 [-0.030, +0.233] ahead in 9 of 11 | less step 0 +0.024 [-0.018, +0.067] ahead in 7 of 11
+mine far {'step 29': 0.894, 'step 0': 0.922, 'words': 0.785} | by rules (t): less words +0.090 [-0.146, +0.326] ahead in 3 of 4 | less step 0 -0.032 [-0.074, +0.009] ahead in 0 of 4
+mine near {'step 29': 0.994, 'step 0': 0.942, 'words': 0.898} | by rules (t): less words +0.108 [-0.104, +0.320] ahead in 6 of 7 | less step 0 +0.057 [+0.007, +0.107] ahead in 7 of 7
+   mine note range, lower end over 40 seeds -0.0153 to -0.0103, above 0 in 0 of 40
+   mine step 0 less words +0.093 [-0.025, +0.263]
+
+confirmed pair by pair, program measures: share of other pairs behind
+(9, 37) burgundy pinot clonal selection / cider apple grafting near {'step 29': 1.0, 'words': 0.973, 'step 0': 0.991}
+(22, 253) kelp harvesting / aboriginal bush tucker foraging near {'step 29': 0.995, 'words': 0.957, 'step 0': 0.955}
+(28, 149) cave speleology / broadway lighting design far {'step 29': 0.906, 'words': 0.875, 'step 0': 0.974}
+(39, 253) peat cutting / aboriginal bush tucker foraging near {'step 29': 0.999, 'words': 0.98, 'step 0': 0.991}
+(41, 69) dairy cow milking / spice trading near {'step 29': 0.981, 'words': 0.511, 'step 0': 0.885}
+(61, 82) orthodontics / moroccan leather tanning far {'step 29': 0.981, 'words': 0.797, 'step 0': 0.894}
+(61, 88) orthodontics / lager brewing far {'step 29': 0.788, 'words': 0.226, 'step 0': 0.962}
+(61, 132) orthodontics / bagel boiling far {'step 29': 0.75, 'words': 0.552, 'step 0': 0.774}
+(70, 162) fermented fish preservation / vegetable pickling near {'step 29': 0.997, 'words': 0.997, 'step 0': 0.977}
+(78, 86) flamenco dancing / nigerian afrobeat drumming near {'step 29': 0.999, 'words': 0.988, 'step 0': 0.963}
+(82, 88) moroccan leather tanning / lager brewing far {'step 29': 0.862, 'words': 0.898, 'step 0': 0.974}
+(82, 132) moroccan leather tanning / bagel boiling far {'step 29': 0.918, 'words': 0.642, 'step 0': 0.862}
+(83, 168) surgical suturing / chinese acupuncture needling near {'step 29': 0.99, 'words': 0.997, 'step 0': 0.939}
+(88, 132) lager brewing / bagel boiling far {'step 29': 0.993, 'words': 0.863, 'step 0': 0.973}
+(124, 221) tyre retreading / jet engine overhaul near {'step 29': 0.991, 'words': 0.919, 'step 0': 0.831}
+(143, 176) immigration visa law / marine biology far {'step 29': 0.934, 'words': 0.862, 'step 0': 0.94}
+(166, 222) cheese affinage / silicon valley chip fabrication far {'step 29': 0.914, 'words': 0.991, 'step 0': 0.943}
+
+without the general rule "test, else wait and test again": 11 pairs, 1 in 2607 {'step 29': 0.973, 'words': 0.914, 'step 0': 0.945}
+   less words 0.06 [-0.02366679  0.25082857]

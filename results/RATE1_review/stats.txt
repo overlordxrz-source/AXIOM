@@ -1,0 +1,66 @@
+vectors (260, 2, 3072) finite True
+confirmed 17 rules 11 | far 9 rules 4 | near 8
+
+## note background off
+ confirmed n=17: {'step 29': np.float64(0.941), 'step 0': np.float64(0.931), 'words': np.float64(0.838)}
+   step 29 less words: +0.103 | notes [-0.014, +0.289] | rules [+0.019, +0.194] | rules, one vote each [+0.010, +0.226] | by rules mean +0.101, better in 9 of 11
+   step 29 less step 0: +0.010 | notes [-0.049, +0.073] | rules [-0.015, +0.055] | rules, one vote each [-0.010, +0.062] | by rules mean +0.024, better in 7 of 11
+ far n=9: {'step 29': np.float64(0.894), 'step 0': np.float64(0.922), 'words': np.float64(0.785)}
+   step 29 less words: +0.108 | notes [-0.079, +0.292] | rules [-0.019, +0.186] | rules, one vote each [-0.028, +0.216] | by rules mean +0.090, better in 3 of 4
+   step 29 less step 0: -0.028 | notes [-0.112, +0.049] | rules [-0.053, -0.018] | rules, one vote each [-0.058, -0.012] | by rules mean -0.032, better in 0 of 4
+ near n=8: {'step 29': np.float64(0.994), 'step 0': np.float64(0.942), 'words': np.float64(0.898)}
+   step 29 less words: +0.096 | notes [-0.002, +0.424] | rules [+0.008, +0.278] | rules, one vote each [+0.007, +0.283] | by rules mean +0.108, better in 6 of 7
+   step 29 less step 0: +0.052 | notes [+0.014, +0.125] | rules [+0.024, +0.094] | rules, one vote each [+0.024, +0.098] | by rules mean +0.057, better in 7 of 7
+ SAME by opus n=27: {'step 29': np.float64(0.91), 'step 0': np.float64(0.909), 'words': np.float64(0.775)}
+   step 29 less words: +0.135 | notes [-0.007, +0.342] | rules [+0.029, +0.246] | rules, one vote each [+0.010, +0.210] | by rules mean +0.101, better in 11 of 14
+   step 29 less step 0: +0.001 | notes [-0.048, +0.050] | rules [-0.021, +0.030] | rules, one vote each [-0.030, +0.045] | by rules mean +0.007, better in 7 of 14
+
+## plain cosine
+ confirmed n=17: {'step 29': np.float64(0.82), 'step 0': np.float64(0.825), 'words': np.float64(0.838)}
+   step 29 less words: -0.018 | notes [-0.342, +0.322] | rules [-0.250, +0.167] | rules, one vote each [-0.275, +0.210] | by rules mean -0.047, better in 5 of 11
+   step 29 less step 0: -0.005 | notes [-0.211, +0.189] | rules [-0.137, +0.114] | rules, one vote each [-0.151, +0.150] | by rules mean -0.000, better in 7 of 11
+ far n=9: {'step 29': np.float64(0.893), 'step 0': np.float64(0.801), 'words': np.float64(0.833)}
+   step 29 less words: +0.060 | notes [-0.131, +0.240] | rules [-0.107, +0.106] | rules, one vote each [-0.115, +0.118] | by rules mean +0.009, better in 2 of 4
+   step 29 less step 0: +0.092 | notes [-0.091, +0.379] | rules [-0.008, +0.387] | rules, one vote each [-0.041, +0.387] | by rules mean +0.173, better in 3 of 4
+ near n=8: {'step 29': np.float64(0.738), 'step 0': np.float64(0.853), 'words': np.float64(0.843)}
+   step 29 less words: -0.105 | notes [-0.606, +0.611] | rules [-0.405, +0.295] | rules, one vote each [-0.424, +0.319] | by rules mean -0.079, better in 3 of 7
+   step 29 less step 0: -0.115 | notes [-0.393, +0.106] | rules [-0.263, +0.030] | rules, one vote each [-0.266, +0.049] | by rules mean -0.099, better in 4 of 7
+ SAME by opus n=27: {'step 29': np.float64(0.738), 'step 0': np.float64(0.781), 'words': np.float64(0.785)}
+   step 29 less words: -0.047 | notes [-0.343, +0.317] | rules [-0.237, +0.170] | rules, one vote each [-0.278, +0.144] | by rules mean -0.078, better in 5 of 14
+   step 29 less step 0: -0.043 | notes [-0.247, +0.173] | rules [-0.173, +0.099] | rules, one vote each [-0.210, +0.093] | by rules mean -0.053, better in 7 of 14
+
+lower end of the note range over 40 seeds: -0.0153 to -0.0103, above 0 in 0
+
+first partner, place among the other blind notes
+   confirmed step 29: median 2 mean 5.5 of 25 notes
+   confirmed step 0: median 8 mean 11.3 of 25 notes
+   confirmed words: median 6 mean 30.3 of 25 notes
+     log place, words less step 29, by rules: +1.09 [+0.18, +2.00] = factor 3.0; step 29 ahead in 8 of 11 rules, sign test p=0.23
+     log place, step 0 less step 29, by rules: +1.00 [+0.24, +1.73] = factor 2.7; step 29 ahead in 9 of 11 rules, sign test p=0.07
+   far step 29: median 12 mean 11.3 of 10 notes
+   far step 0: median 9 mean 9.6 of 10 notes
+   far words: median 30 mean 36.1 of 10 notes
+     log place, words less step 29, by rules: +0.63 [-1.04, +1.68] = factor 1.9; step 29 ahead in 3 of 4 rules, sign test p=0.62
+     log place, step 0 less step 29, by rules: -0.31 [-1.11, +0.36] = factor 0.7; step 29 ahead in 2 of 4 rules, sign test p=1.00
+
+notes: writer and wording
+  writer {'opus/sonnet': '4 of 14400 (1 in 3600)', 'opus/opus': '11 of 7140 (1 in 649)', 'sonnet/sonnet': '2 of 7140 (1 in 3570)'} | rules {'sonnet/sonnet': 2, 'opus/opus': 5, 'opus/sonnet': 4}
+  wording {'mechanism/mechanism': '3 of 7140 (1 in 2380)', 'free/mechanism': '7 of 14400 (1 in 2057)', 'free/free': '7 of 7140 (1 in 1020)'} | rules {'mechanism/mechanism': 3, 'several': 2, 'free/free': 3, 'free/mechanism': 3}
+  same call {'two calls': '10 of 21600 (1 in 2160)', 'same call': '7 of 7080 (1 in 1011)'} | rules {'same call': 3, 'several': 2, 'two calls': 6}
+
+readers among blind pairs
+{'sonnet': 12, 'opus': 27} both 11 | of the confirmed: {'sonnet': 12, 'opus': 16} both 11 | of SAME by opus {'sonnet': 12, 'opus': 26}
+  opus judge on what the opus reader brought: SAME 26 of 27 | sonnet judge on pairs of the opus reader alone: SAME 6 of 16
+  blind x planted pairs listed: {'sonnet': [(101, 127), (101, 247)], 'opus': [(101, 127), (101, 247)]}
+  two-reader estimate of confirmed pairs (if they missed independently): 17.4
+  among the 60: readers {'sonnet': [], 'opus': [(80, 88), (156, 206)]} confirmed [] my SAME [[94, 136, 'two claims to the same thing: the one that began first wins, whatever its form or force'], [156, 206, 'a protected name is refused because of how the thing was made, although the substance itself is genuine'], [80, 88, 'test at a set stage; sign absent/present -> another round and the same test after a fixed interval; otherwise go on to the next stage']]
+
+rate: range by drawing the 240 notes again (pairs of a note with its own copy left out)
+  confirmed on 28,680 pairs: 95% range 5 to 37; 1 in 772 to 1 in 5715; share of draws with 24 or more 0.19, 5 or fewer 0.04
+
+shelf for an even chance (coverage carried on from group sizes, Chao and Jost)
+   confirmed: groups [4, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2], alone 215; by lot 1169; with lumps about 1905
+   far: groups [4, 2, 2, 2], alone 230; by lot 2209; with lumps about 6201
+   SAME by opus: groups [5, 4, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], alone 206; by lot 736; with lumps about 1450
+
+planted pairs, share behind: {'step 29': np.float64(0.929), 'step 0': np.float64(0.859), 'words': np.float64(0.969)} | words of a planted note 90 blind 68
