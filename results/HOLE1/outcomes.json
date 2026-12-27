@@ -1,0 +1,2287 @@
+[
+{
+"case": 7,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 0,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 7,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 0,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 7,
+"arm": "near",
+"out": "wrong"
+},
+{
+"case": 0,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 7,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 0,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 15,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 7,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 0,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 34,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 7,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 0,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 7,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 0,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 15,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 34,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 2,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 2,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 2,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 2,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 2,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 2,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 14,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 2,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 23,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 8,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 35,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 35,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 35,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 35,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 35,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 35,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 8,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 5,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 27,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 35,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 16,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 18,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 16,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 18,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 25,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 16,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 18,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 16,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 18,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 16,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 18,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 16,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 18,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 16,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 18,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 25,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 4,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 19,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 22,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 19,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 22,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 19,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 22,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 19,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 22,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 19,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 22,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 19,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 22,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 19,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 22,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "near",
+"out": "wrong"
+},
+{
+"case": 26,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 13,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 26,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 26,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 26,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 26,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 26,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 33,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 26,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 13,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 6,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 6,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "untrue",
+"out": "wrong"
+},
+{
+"case": 6,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 6,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 10,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 6,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 6,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 10,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 6,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 30,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 30,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 30,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 30,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 30,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 30,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 9,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 30,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 28,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 11,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 28,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 11,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "untrue",
+"out": "wrong"
+},
+{
+"case": 28,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 11,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 24,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 28,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 11,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 28,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 11,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "inner",
+"out": "wrong"
+},
+{
+"case": 28,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 11,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 28,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 11,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 24,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 17,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 21,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 17,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 17,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 17,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 17,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 17,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 17,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 21,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 20,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 3,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 3,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 3,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 3,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "untrue",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 3,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 1,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 3,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 20,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 3,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 1,
+"arm": "near",
+"out": "nothing fits"
+},
+{
+"case": 31,
+"arm": "untrue",
+"out": "wrong"
+},
+{
+"case": 12,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 12,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 12,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "near",
+"out": "wrong"
+},
+{
+"case": 12,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 12,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 12,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 31,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 12,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 29,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 32,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 29,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "untrue",
+"out": "solved"
+},
+{
+"case": 29,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 29,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 29,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "near",
+"out": "solved"
+},
+{
+"case": 29,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 29,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 32,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 44,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 47,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 76,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 44,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 47,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 76,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 44,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 47,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 76,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 44,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 47,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 76,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 44,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 47,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 76,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 67,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 52,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 37,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 48,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 67,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 52,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 37,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 48,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 67,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 52,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 37,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 48,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 67,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 52,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 37,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 48,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 67,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 52,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 37,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 48,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 56,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 41,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 63,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 73,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 56,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 41,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 63,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 73,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 56,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 41,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 63,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 73,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 56,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 41,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 63,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 73,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 56,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 41,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 63,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 73,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 72,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 54,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 36,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 62,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 72,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 54,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 36,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 62,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 72,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 54,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 36,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 62,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 72,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 54,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 36,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 62,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 72,
+"arm": "inner",
+"out": "wrong"
+},
+{
+"case": 54,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 36,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 62,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 71,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 61,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 69,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 71,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 61,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 69,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 71,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 61,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 69,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 71,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 61,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 69,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 71,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 61,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 69,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 45,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 66,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 68,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 55,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 45,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 66,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 68,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 55,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 45,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 66,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 68,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 55,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 45,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 66,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 68,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 55,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 45,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 66,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 68,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 55,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 58,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 74,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 58,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 74,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 58,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 74,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 58,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 74,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 58,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 74,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 50,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 53,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 39,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 50,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 53,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 39,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 50,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 53,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 39,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 50,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 53,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 39,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 50,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 53,
+"arm": "inner",
+"out": "wrong"
+},
+{
+"case": 39,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 70,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 46,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 51,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 70,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 46,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 51,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 70,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 46,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 51,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 70,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 46,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 51,
+"arm": "inner",
+"out": "wrong"
+},
+{
+"case": 70,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 46,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 51,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 43,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 75,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 38,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 43,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 75,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 38,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 43,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 75,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 38,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 43,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 75,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 38,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 43,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 75,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 38,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 40,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 64,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 60,
+"arm": "inner",
+"out": "nothing fits"
+},
+{
+"case": 40,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 64,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 60,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 40,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 64,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 60,
+"arm": "again",
+"out": "nothing fits"
+},
+{
+"case": 40,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 64,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 60,
+"arm": "words",
+"out": "nothing fits"
+},
+{
+"case": 40,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 64,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 60,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 59,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 65,
+"arm": "inner",
+"out": "wrong"
+},
+{
+"case": 57,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 59,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 65,
+"arm": "words",
+"out": "wrong"
+},
+{
+"case": 57,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 59,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 65,
+"arm": "own",
+"out": "wrong"
+},
+{
+"case": 57,
+"arm": "own",
+"out": "solved"
+},
+{
+"case": 59,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 65,
+"arm": "lot",
+"out": "wrong"
+},
+{
+"case": 57,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 59,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 65,
+"arm": "again",
+"out": "wrong"
+},
+{
+"case": 57,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 42,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 49,
+"arm": "own",
+"out": "nothing fits"
+},
+{
+"case": 42,
+"arm": "lot",
+"out": "solved"
+},
+{
+"case": 49,
+"arm": "lot",
+"out": "nothing fits"
+},
+{
+"case": 42,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 49,
+"arm": "words",
+"out": "solved"
+},
+{
+"case": 42,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 49,
+"arm": "inner",
+"out": "solved"
+},
+{
+"case": 42,
+"arm": "again",
+"out": "solved"
+},
+{
+"case": 49,
+"arm": "again",
+"out": "nothing fits"
+}
+]
