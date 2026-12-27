@@ -1,0 +1,30 @@
+r 2: strangers only, differs from min(2r+2+eL, 3r+2+er) in 0 of 32
+   finder: best use of its word differs from max(0, p h r - (1-p) f (L-2r)) in 0 of 165 (15 more where trusting everybody is best)
+   largest share of false pairs at which trusting is still best (scan):
+   L | strangers only, r/(L-r) | either half, equally often | only one known half | strangers and both halves, a third each
+   20 | 0.1111 (0.1111) | 0.1000 | 0.0500 | 0.1500
+   50 | 0.0417 (0.0417) | 0.0400 | 0.0200 | 0.0600
+   200 | 0.0101 (0.0101) | 0.0100 | 0.0050 | 0.0150
+   case (0.97 0.01 0.01 0.01) L 50 best 7.5000 readings 6r 6W 6W 6W 
+   case (0.90 0.05 0.05 0.00) L 50 best 9.1000 readings 9r 10r 10r 10r 
+   case (0.90 0.00 0.00 0.10) L 50 best 8.2000 readings 8r 8W 10r 10r 
+   case (0.97 0.00 0.00 0.03) L 50 best 7.5000 readings 6r 6W 6W 6W 
+   case (0.90 0.10 0.00 0.00) L 50 best 7.0000 readings 7r 7r 7W 7W 
+   case (0.80 0.10 0.00 0.10) L 50 best 8.4000 readings 8r 10r 8W 10r 
+   case (0.80 0.00 0.00 0.20) L 20 best 8.4000 readings 8r 8W 10r 10r 
+results/SKIP1_review/c_exact 2  0.14s user 0.00s system 24% cpu 0.582 total
+r 3: strangers only, differs from min(2r+2+eL, 3r+2+er) in 0 of 32
+   finder: best use of its word differs from max(0, p h r - (1-p) f (L-2r)) in 0 of 165 (15 more where trusting everybody is best)
+   largest share of false pairs at which trusting is still best (scan):
+   L | strangers only, r/(L-r) | either half, equally often | only one known half | strangers and both halves, a third each
+   20 | 0.1765 (0.1765) | 0.2000 | 0.1000 | 0.2632
+   50 | 0.0638 (0.0638) | 0.0800 | 0.0400 | 0.0957
+   200 | 0.0152 (0.0152) | 0.0200 | 0.0100 | 0.0228
+   case (0.97 0.01 0.01 0.01) L 50 best 9.5000 readings 8r 8W 8W 8W 
+   case (0.90 0.05 0.05 0.00) L 50 best 12.5000 readings 10r 10W 10r 10W 
+   case (0.90 0.00 0.00 0.10) L 50 best 11.3000 readings 11r 11W 14r 14r 
+   case (0.97 0.00 0.00 0.03) L 50 best 9.5000 readings 8r 8W 8W 8W 
+   case (0.90 0.10 0.00 0.00) L 50 best 10.0000 readings 10r 10r 10W 10W 
+   case (0.80 0.10 0.00 0.10) L 50 best 11.6000 readings 11r 14r 11W 14r 
+   case (0.80 0.00 0.00 0.20) L 20 best 11.6000 readings 11r 11W 14r 14r 
+results/SKIP1_review/c_exact 3  2.97s user 0.01s system 99% cpu 2.982 total

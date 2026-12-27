@@ -1,0 +1,36 @@
+
+A near notes, each text by itself
+   shared words true before half 0.611 [0.440, 0.782] | true before foreign 0.753 [0.649, 0.857] | half before foreign 0.674 [0.580, 0.767] | true before foreign ones that share more words 0.206 [0.124, 0.288]; among the first six: true 0.50, half 0.89
+   step 0       true before half 0.597 [0.492, 0.703] | true before foreign 0.822 [0.741, 0.904] | half before foreign 0.729 [0.643, 0.816] | true before foreign ones that share more words 0.673 [0.531, 0.816]; among the first six: true 0.50, half 0.76
+   step 8       true before half 0.583 [0.446, 0.721] | true before foreign 0.852 [0.771, 0.932] | half before foreign 0.809 [0.738, 0.881] | true before foreign ones that share more words 0.774 [0.648, 0.901]; among the first six: true 0.58, half 0.97
+   step 15      true before half 0.604 [0.463, 0.745] | true before foreign 0.871 [0.785, 0.957] | half before foreign 0.783 [0.690, 0.876] | true before foreign ones that share more words 0.852 [0.731, 0.972]; among the first six: true 0.66, half 1.03
+   step 29      true before half 0.681 [0.564, 0.798] | true before foreign 0.925 [0.873, 0.977] | half before foreign 0.864 [0.797, 0.931] | true before foreign ones that share more words 0.864 [0.781, 0.948]; among the first six: true 0.79, half 1.32
+      less shared words: 0.069 [-0.115, 0.254] | by kinds [1.0, 0.5, 0.67, 0.58, 0.83, 0.67, 0.5, 1.0, 0.5, 0.75, 0.67, 0.5]
+   -> LABEL: TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS
+
+A near notes, alternatives on the table (what sisters share is taken out)
+   shared words true before half 0.681 [0.487, 0.875]
+   step 0       true before half 0.660 [0.506, 0.814]
+   step 8       true before half 0.438 [0.247, 0.628]
+   step 15      true before half 0.479 [0.272, 0.686]
+   step 29      true before half 0.688 [0.512, 0.863]
+      less shared words: 0.007 [-0.239, 0.253] | by kinds [0.5, 0.83, 0.83, 0.33, 0.83, 0.5, 0.83, 1.0, 0.17, 0.92, 1.0, 0.5]
+   -> LABEL: TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS
+
+B told stories, each text by itself
+   shared words true before half 0.618 [0.521, 0.715] | true before foreign 0.734 [0.624, 0.844] | half before foreign 0.640 [0.506, 0.774] | true before foreign ones that share more words 0.324 [0.217, 0.431]; among the first six: true 0.45, half 0.66
+   step 0       true before half 0.549 [0.483, 0.614] | true before foreign 0.773 [0.676, 0.869] | half before foreign 0.680 [0.572, 0.787] | true before foreign ones that share more words 0.646 [0.502, 0.791]; among the first six: true 0.47, half 0.76
+   step 8       true before half 0.521 [0.465, 0.577] | true before foreign 0.837 [0.752, 0.921] | half before foreign 0.809 [0.712, 0.906] | true before foreign ones that share more words 0.803 [0.679, 0.927]; among the first six: true 0.55, half 1.03
+   step 15      true before half 0.597 [0.513, 0.681] | true before foreign 0.842 [0.752, 0.932] | half before foreign 0.795 [0.686, 0.904] | true before foreign ones that share more words 0.831 [0.728, 0.933]; among the first six: true 0.66, half 1.13
+   step 29      true before half 0.653 [0.557, 0.748] | true before foreign 0.915 [0.841, 0.989] | half before foreign 0.879 [0.803, 0.955] | true before foreign ones that share more words 0.866 [0.752, 0.979]; among the first six: true 0.82, half 1.47
+      less shared words: 0.035 [-0.092, 0.161] | by kinds [1.0, 0.5, 0.67, 0.5, 0.67, 0.5, 0.67, 0.67, 0.67, 0.5, 0.83, 0.67]
+   -> LABEL: TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS
+
+B told stories, alternatives on the table (what sisters share is taken out)
+   shared words true before half 0.694 [0.576, 0.812]
+   step 0       true before half 0.799 [0.660, 0.937]
+   step 8       true before half 0.549 [0.346, 0.751]
+   step 15      true before half 0.681 [0.497, 0.864]
+   step 29      true before half 0.854 [0.739, 0.970]
+      less shared words: 0.160 [-0.016, 0.335] | by kinds [1.0, 0.83, 0.83, 0.83, 0.83, 1.0, 0.5, 1.0, 0.5, 0.92, 1.0, 1.0]
+   -> LABEL: TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS

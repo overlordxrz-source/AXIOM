@@ -1,0 +1,60 @@
+puzzles 7894 of kinds that forbid something 7794 | kinds 79 78 Counter({'comparing': 41, 'none': 18, 'sums+others': 17, 'sums only': 2}) | distinct operation sets 10
+missing puzzles [((0, 12, 3), 5), ((20, 12, 2), 7), ((48, 12, 2), 7), ((21, 12, 0.5), 7)]
+open questions 177859 searches begun (not settled by follow or probe) 174780 capped 104 in kinds Counter({'none': 94, 'sums only': 10})
+
+PRICE 1: single ways {'ask': 1.006, 'follow': 4.761, 'probe': 10.525, 'search': 136.134, 'eq': 3.581, 'eq+follow': 7.657, 'budget': 5.21} best ask
+   choosers {'blind': 1.006, 'look': 1.004, 'build4': 1.005, 'buildset': 1.005, 'buildset+look': 1.004, 'ruleitself': 1.001}  blind/.. {'blind': 1.0, 'look': 1.002, 'build4': 1.001, 'buildset': 1.001, 'buildset+look': 1.002, 'ruleitself': 1.005}
+   dearest kind for blind 1.07 kinds above 1.10: 0 | for build4 1.07 0
+   ways picked by blind Counter({'ask': 1170}) | by build4 Counter({'ask': 1047, 'eq': 123})
+   n=12: blind 1.008 blind/look 1.002 blind/build4 1.002 blind/buildset 1.001 blind/ruleitself 1.006 | blind against the floor (one look per skip) 1.000, all-knowing against the floor 0.993
+   n=48: blind 1.006 blind/look 1.002 blind/build4 1.001 blind/buildset 1.001 blind/ruleitself 1.005 | blind against the floor (one look per skip) 1.000, all-knowing against the floor 0.995
+   n=192: blind 1.005 blind/look 1.002 blind/build4 1.001 blind/buildset 1.001 blind/ruleitself 1.004 | blind against the floor (one look per skip) 1.000, all-knowing against the floor 0.996
+   whole bill added up instead of averaged:  {'blind': 1.004, 'look': 1.003, 'build4': 1.003, 'buildset': 1.003, 'buildset+look': 1.002, 'ruleitself': 1.0}
+   by sort: {'sums only': {'blind': 1.0, 'look': 1.0, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'sums+others': {'blind': 1.02, 'look': 1.01, 'build4': 1.02, 'buildset': 1.02, 'ruleitself': 1.0}, 'comparing': {'blind': 1.0, 'look': 1.0, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'none': {'blind': 1.0, 'look': 1.0, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}}
+
+PRICE 10: single ways {'ask': 1.659, 'follow': 1.11, 'probe': 1.824, 'search': 16.457, 'eq': 1.439, 'eq+follow': 1.661, 'budget': 1.598} best follow
+   choosers {'blind': 1.108, 'look': 1.057, 'build4': 1.081, 'buildset': 1.096, 'buildset+look': 1.064, 'ruleitself': 1.006}  blind/.. {'blind': 1.0, 'look': 1.048, 'build4': 1.024, 'buildset': 1.011, 'buildset+look': 1.041, 'ruleitself': 1.101}
+   dearest kind for blind 1.42 kinds above 1.10: 29 | for build4 1.41 24
+   ways picked by blind Counter({'follow': 1088, 'eq': 82}) | by build4 Counter({'follow': 874, 'eq': 278, 'ask': 18})
+   n=12: blind 1.135 blind/look 1.057 blind/build4 1.050 blind/buildset 1.032 blind/ruleitself 1.120 | blind against the floor (one look per skip) 2.382, all-knowing against the floor 2.089
+   n=48: blind 1.100 blind/look 1.042 blind/build4 1.010 blind/buildset 1.003 blind/ruleitself 1.096 | blind against the floor (one look per skip) 2.587, all-knowing against the floor 2.413
+   n=192: blind 1.089 blind/look 1.047 blind/build4 1.014 blind/buildset 0.997 blind/ruleitself 1.088 | blind against the floor (one look per skip) 2.696, all-knowing against the floor 2.548
+   whole bill added up instead of averaged:  {'blind': 1.112, 'look': 1.044, 'build4': 1.084, 'buildset': 1.092, 'buildset+look': 1.057, 'ruleitself': 1.002}
+   by sort: {'sums only': {'blind': 1.1, 'look': 1.11, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'sums+others': {'blind': 1.13, 'look': 1.09, 'build4': 1.09, 'buildset': 1.1, 'ruleitself': 1.0}, 'comparing': {'blind': 1.13, 'look': 1.05, 'build4': 1.1, 'buildset': 1.12, 'ruleitself': 1.01}, 'none': {'blind': 1.04, 'look': 1.03, 'build4': 1.04, 'buildset': 1.04, 'ruleitself': 1.01}}
+
+PRICE 100: single ways {'ask': 5.131, 'follow': 1.041, 'probe': 1.206, 'search': 4.577, 'eq': 2.329, 'eq+follow': 1.34, 'budget': 1.472} best follow
+   choosers {'blind': 1.041, 'look': 1.034, 'build4': 1.031, 'buildset': 1.026, 'buildset+look': 1.068, 'ruleitself': 1.014}  blind/.. {'blind': 1.0, 'look': 1.006, 'build4': 1.01, 'buildset': 1.015, 'buildset+look': 0.974, 'ruleitself': 1.026}
+   dearest kind for blind 1.28 kinds above 1.10: 8 | for build4 1.2 4
+   ways picked by blind Counter({'follow': 1092, 'eq+follow': 76, 'probe': 2}) | by build4 Counter({'follow': 1050, 'eq': 48, 'probe': 47, 'eq+follow': 25})
+   n=12: blind 1.100 blind/look 1.016 blind/build4 1.025 blind/buildset 1.040 blind/ruleitself 1.065 | blind against the floor (one look per skip) 1.686, all-knowing against the floor 1.445
+   n=48: blind 1.019 blind/look 1.003 blind/build4 1.005 blind/buildset 1.004 blind/ruleitself 1.010 | blind against the floor (one look per skip) 1.606, all-knowing against the floor 1.574
+   n=192: blind 1.004 blind/look 1.000 blind/build4 1.000 blind/buildset 0.999 blind/ruleitself 1.003 | blind against the floor (one look per skip) 1.704, all-knowing against the floor 1.699
+   whole bill added up instead of averaged:  {'blind': 1.009, 'look': 1.009, 'build4': 1.008, 'buildset': 1.008, 'buildset+look': 1.012, 'ruleitself': 1.004}
+   by sort: {'sums only': {'blind': 1.28, 'look': 1.14, 'build4': 1.02, 'buildset': 1.02, 'ruleitself': 1.01}, 'sums+others': {'blind': 1.02, 'look': 1.02, 'build4': 1.02, 'buildset': 1.02, 'ruleitself': 1.0}, 'comparing': {'blind': 1.02, 'look': 1.02, 'build4': 1.02, 'buildset': 1.01, 'ruleitself': 1.01}, 'none': {'blind': 1.07, 'look': 1.07, 'build4': 1.06, 'buildset': 1.06, 'ruleitself': 1.04}}
+
+PRICE 1000: single ways {'ask': 13.637, 'follow': 1.171, 'probe': 1.082, 'search': 1.529, 'eq': 3.473, 'eq+follow': 1.222, 'budget': 1.183} best probe
+   choosers {'blind': 1.044, 'look': 1.037, 'build4': 1.03, 'buildset': 1.024, 'buildset+look': 1.024, 'ruleitself': 1.013}  blind/.. {'blind': 1.0, 'look': 1.007, 'build4': 1.014, 'buildset': 1.02, 'buildset+look': 1.02, 'ruleitself': 1.031}
+   dearest kind for blind 1.4 kinds above 1.10: 6 | for build4 1.12 7
+   ways picked by blind Counter({'probe': 391, 'search': 312, 'follow': 312, 'eq+follow': 155}) | by build4 Counter({'probe': 528, 'follow': 471, 'search': 116, 'eq': 55})
+   n=12: blind 1.034 blind/look 1.006 blind/build4 1.016 blind/buildset 1.017 blind/ruleitself 1.024 | blind against the floor (one look per skip) 1.233, all-knowing against the floor 1.197
+   n=48: blind 1.077 blind/look 1.010 blind/build4 1.019 blind/buildset 1.034 blind/ruleitself 1.057 | blind against the floor (one look per skip) 1.292, all-knowing against the floor 1.167
+   n=192: blind 1.021 blind/look 1.004 blind/build4 1.007 blind/buildset 1.008 blind/ruleitself 1.012 | blind against the floor (one look per skip) 1.376, all-knowing against the floor 1.321
+   whole bill added up instead of averaged:  {'blind': 1.012, 'look': 1.012, 'build4': 1.01, 'buildset': 1.009, 'buildset+look': 1.008, 'ruleitself': 1.005}
+   by sort: {'sums only': {'blind': 1.36, 'look': 1.13, 'build4': 1.03, 'buildset': 1.03, 'ruleitself': 1.03}, 'sums+others': {'blind': 1.02, 'look': 1.01, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'comparing': {'blind': 1.03, 'look': 1.03, 'build4': 1.02, 'buildset': 1.01, 'ruleitself': 1.01}, 'none': {'blind': 1.08, 'look': 1.08, 'build4': 1.07, 'buildset': 1.07, 'ruleitself': 1.04}}
+
+PRICE 10000: single ways {'ask': 47.804, 'follow': 1.646, 'probe': 1.203, 'search': 1.062, 'eq': 4.687, 'eq+follow': 1.415, 'budget': 1.043} best budget
+   choosers {'blind': 1.03, 'look': 1.015, 'build4': 1.015, 'buildset': 1.014, 'buildset+look': 1.013, 'ruleitself': 1.005}  blind/.. {'blind': 1.0, 'look': 1.015, 'build4': 1.015, 'buildset': 1.016, 'buildset+look': 1.016, 'ruleitself': 1.025}
+   dearest kind for blind 1.33 kinds above 1.10: 6 | for build4 1.26 4
+   ways picked by blind Counter({'search': 625, 'probe': 305, 'eq+follow': 163, 'budget': 77}) | by build4 Counter({'probe': 715, 'follow': 226, 'search': 172, 'eq': 57})
+   n=12: blind 1.004 blind/look 1.000 blind/build4 1.002 blind/buildset 1.002 blind/ruleitself 1.003 | blind against the floor (one look per skip) 1.170, all-knowing against the floor 1.165
+   n=48: blind 1.012 blind/look 1.002 blind/build4 1.007 blind/buildset 1.007 blind/ruleitself 1.008 | blind against the floor (one look per skip) 1.068, all-knowing against the floor 1.055
+   n=192: blind 1.074 blind/look 1.043 blind/build4 1.036 blind/buildset 1.037 blind/ruleitself 1.063 | blind against the floor (one look per skip) 1.363, all-knowing against the floor 1.130
+   whole bill added up instead of averaged:  {'blind': 1.01, 'look': 1.01, 'build4': 1.006, 'buildset': 1.006, 'buildset+look': 1.006, 'ruleitself': 1.003}
+   by sort: {'sums only': {'blind': 1.32, 'look': 1.07, 'build4': 1.01, 'buildset': 1.01, 'ruleitself': 1.01}, 'sums+others': {'blind': 1.01, 'look': 1.0, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'comparing': {'blind': 1.01, 'look': 1.01, 'build4': 1.0, 'buildset': 1.0, 'ruleitself': 1.0}, 'none': {'blind': 1.07, 'look': 1.03, 'build4': 1.05, 'buildset': 1.05, 'ruleitself': 1.02}}
+
+kinds up to swapping yes and no everywhere: 44
+1 blind/build4 1.001 [1.000,1.003] | blind/build4 1.001 [0.999,1.004] | blind/look 1.002 [1.000,1.006] | blind/look 1.002 [1.000,1.008] | look/build4 1.000 [0.995,1.003] | look/build4 1.000 [0.993,1.004] | blind/buildset 1.001 [1.000,1.003] | blind/buildset 1.001 [0.999,1.003]
+10 blind/build4 1.024 [1.001,1.047] | blind/build4 1.024 [0.990,1.054] | blind/look 1.048 [1.022,1.080] | blind/look 1.048 [1.013,1.093] | look/build4 0.977 [0.958,0.996] | look/build4 0.977 [0.952,1.002] | blind/buildset 1.011 [0.974,1.042] | blind/buildset 1.011 [0.960,1.053]
+100 blind/build4 1.010 [1.001,1.024] | blind/build4 1.010 [1.000,1.031] | blind/look 1.006 [0.998,1.017] | blind/look 1.006 [0.997,1.020] | look/build4 1.004 [0.995,1.013] | look/build4 1.004 [0.992,1.016] | blind/buildset 1.015 [1.003,1.032] | blind/buildset 1.015 [1.001,1.038]
+1000 blind/build4 1.014 [1.000,1.034] | blind/build4 1.014 [0.998,1.042] | blind/look 1.007 [0.996,1.020] | blind/look 1.007 [0.993,1.027] | look/build4 1.007 [0.997,1.019] | look/build4 1.007 [0.994,1.022] | blind/buildset 1.020 [1.007,1.038] | blind/buildset 1.020 [1.004,1.049]
+10000 blind/build4 1.015 [1.005,1.031] | blind/build4 1.015 [1.004,1.040] | blind/look 1.015 [1.003,1.032] | blind/look 1.015 [1.001,1.038] | look/build4 1.000 [0.989,1.007] | look/build4 1.000 [0.985,1.010] | blind/buildset 1.016 [1.006,1.031] | blind/buildset 1.016 [1.005,1.039]

@@ -1,0 +1,14 @@
+puzzles with 12 things, all rebuilt: {'questions': 37848, 'skips': 23172, 'probed': 15813} | disagreements with the logs {'follows': 0, 'by following': 0, 'by probing': 0, 'by sums': 0}
+prices (1, 10, 100, 1000, 10000)
+blind, all ways           [1.006, 1.108, 1.041, 1.044, 1.03]
+build, all ways           [1.005, 1.081, 1.031, 1.03, 1.015]
+blind, no equations        [1.006, 1.11, 1.041, 1.046, 1.039]
+blind, only ask/follow/probe [1.006, 1.11, 1.041, 1.07, 1.203]
+build, only ask/follow/probe [1.006, 1.096, 1.036, 1.069, 1.202]
+the two kinds kept by sums only: [['000', '011', '101', '110'], ['001', '010', '100', '111']]
+without those two: blind [1.006, 1.109, 1.036, 1.035, 1.017] build [1.005, 1.083, 1.031, 1.03, 1.015]
+budget at price 1: worst 14.00, kind sums+others, n 192, d 3; question 3, following 6912, equations 0, open 192, truly open 192, seen by sums 0, budget 8064, all-knowing 576; puzzles above 3: 6241
+budget at price 10: worst 3.46, kind sums only, n 12, d 1; question 30, following 108, equations 75, open 4, truly open 1, seen by sums 3, budget 363, all-knowing 105; puzzles above 3: 29
+budget at price 100: worst 2.87, kind sums only, n 48, d 2; question 300, following 759, equations 2475, open 8, truly open 1, seen by sums 7, budget 7959, all-knowing 2775; puzzles above 3: 0
+budget at price 1000: worst 3.15, kind none, n 48, d 3; question 3000, following 1047, equations 5128, open 2, truly open 0, seen by sums 1, budget 6418, all-knowing 2040; puzzles above 3: 1
+budget at price 10000: worst 7.36, kind none, n 192, d 3; question 30000, following 4065, equations 87266, open 2, truly open 0, seen by sums 1, budget 69435, all-knowing 9435; puzzles above 3: 8

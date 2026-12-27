@@ -1,0 +1,16 @@
+D = what a trusted stranger costs more than having no link at all
+{'p': 0.1, 'h': 1, 'f': 0.1, 's': 10, 'k': 1, "k'": 10, 'D': 10.5, 't': 0}
+   sieve: note -0.000, counted -0.005 | judge on top of checking all: note -0.845, counted 0.044, with the saved failed checks p h k - (1-p) f (D - k') - t = 0.055
+{'p': 0.5, 'h': 0.8, 'f': 0.2, 's': 8, 'k': 3, "k'": 0, 'D': 14, 't': 0}
+   sieve: note 2.000, counted 1.995 | judge on top of checking all: note -0.200, counted -0.189, with the saved failed checks p h k - (1-p) f (D - k') - t = -0.200
+{'p': 0.3, 'h': 0.9, 'f': 0.1, 's': 10, 'k': 2, "k'": 4, 'D': 30, 't': 0.1}
+   sieve: note 1.780, counted 1.783 | judge on top of checking all: note -1.660, counted -1.385, with the saved failed checks p h k - (1-p) f (D - k') - t = -1.380
+point (a), family of the note, r = 3, finder right in .8 of the cases on both sides: p h r - (1-p) f (L-2r)
+   p 0.5 L 15: +0.30 
+   p 0.5 L 20: -0.20 
+   p 0.8 L 20: +1.36 
+   p 0.8 L 50: +0.16 
+   p 0.1 L 20: -2.28 
+ceiling: one way, one-off work E = 10 prices, then every one of 1,000 questions is settled. Knowing solver pays 10.
+   unfinished work kept: 20 -> ratio 2.0 | unfinished work thrown away after each question: 2000 -> ratio 200.0 (claimed ceiling 2)
+   independent ways, side by side, 200,000 lots: largest (bill ratio)/(m+1) = 1.0

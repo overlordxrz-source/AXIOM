@@ -1,0 +1,15 @@
+things 3 sets 255 {'majority': 165, 'sums': 51, 'smaller': 121, 'larger': 121}
+disagreements: majority 0 | sums 0 | smaller 0 | larger 0
+halves alone: 'a yes follows from yeses alone' against smaller 0 | 'a no needs at most one no' against smaller 96
+kept by none 54 of them with one of the four patterns 0
+sets with one setting 8 all four kept and all four patterns True
+python3 -B results/SKIP1_review/b_reasons.py 3  0.04s user 0.01s system 96% cpu 0.046 total
+things 4 sets 65535 {'majority': 4169, 'sums': 307, 'smaller': 4959, 'larger': 4959}
+disagreements: majority 0 | sums 0 | smaller 0 | larger 0
+halves alone: 'a yes follows from yeses alone' against smaller 0 | 'a no needs at most one no' against smaller 11972
+kept by none 54980 of them with one of the four patterns 0
+sets with one setting 16 all four kept and all four patterns True
+python3 -B results/SKIP1_review/b_reasons.py 4  0.07s user 0.01s system 97% cpu 0.079 total
+rules 254 | kept by one of the three 198 skips tested 64518 missed 0 | the others 56 (kept by sums only 2 ) with a verified miss 56 | 2 s
+rules kept by smaller, FOLLOWING ALONE (nothing assumed): skips with answer yes 16734 unseen 0 | with answer no 27654 unseen 2965
+python3 -B results/SKIP1_review/b_cheap.py  1.75s user 0.01s system 99% cpu 1.761 total

@@ -17,3 +17,21 @@ Beside, no label: true and half against foreign; true against *misleading* ones 
 **Power** ([log](../../results/THREE1/power.txt)): true links one spread above half ones: found in 98 of 100; half a spread: in 38.
 **Forecast:** A by itself: TELLS (either form) .40, KIND ONLY .50. A with alternatives: TELLS (either form) .50, beyond words .30. True before misleading ones .75 or more in A: .65.
 **Limits:** old texts, written from the rules by language models; one model; no solving here.
+
+## Result (27 December 2026, 16:52; run and read once as registered, [score](../../results/THREE1/score.txt)): four times **TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS.** Not reviewed.
+114 texts, 15,972 tokens. Share of cases in which the true note stands before the other (blind .5):
+|question|signal|true before half|less shared words|true before foreign|half before foreign|true before misleading|
+|---|---|---|---|---|---|---|
+|A near notes, by itself|step 29|.681 [.564, .798]|+.069 [-.115, +.254]|.925|.864|**.864 [.781, .948]**|
+|B told stories, by itself|step 29|.653 [.557, .748]|+.035 [-.092, +.161]|.915|.879|.866 [.752, .979]|
+|A, alternatives on the table|step 29|.688 [.512, .863]|+.007 [-.239, +.253]||||
+|B, alternatives on the table|step 29|**.854 [.739, .970]**|+.160 [-.016, +.335]||||
+
+1. **Misleading links are mostly thrown out:** foreign notes that share *more* words with the question than the true note still stand behind it in 86 of 100. The kind of place is seen well (.92).
+2. **Half links are told apart only weakly** (.65 to .69) when each text stands alone, and shared words do about as well (.61, .62). Among the first six of 38: .79 true and 1.32 half notes.
+3. **With the alternatives on the table it gets clear** (.85 in B), but plain word vectors (step 0) give .80 there and shared words .69: *what helps is comparing the alternatives, not the depth of the model.*
+**Decision, as registered:** words do this last job; the hidden space is not needed for it. It is needed for the kind.
+**Forecasts:** A tells .40 yes; A with alternatives beyond words .30 no; misleading .65 yes.
+**What it says about HRLR:** three sorts of link need three different things. *Misleading* ones: the hidden space, one look per text. *Half* ones: a list of alternatives compared with one another, cheap words suffice. *Whether the rule is true at all*: trying it. No single likeness score does all three.
+**Next, not registered:** use it. A solver's own proposed rules are ordered by the shelf before the dear step (writing and running a program for each); counted is the whole bill until the true rule is found. A ceiling first: with six proposals ordering saves at most the five needless tries.
+**Limits:** as registered; intervals over 12 kinds; four labels read, none corrected for that.

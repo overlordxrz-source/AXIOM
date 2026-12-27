@@ -1,0 +1,18 @@
+price      2: blind 1.024 look 1.021 build 1.022 exact rule 1.002 | blind/look 1.003 blind/build 1.002 blind/exact rule 1.022 | blind/build at 12, 48, 192 things [1.005, 1.003, 0.997] | largest corner 1.022 (12, 1)
+price      3: blind 1.053 look 1.029 build 1.047 exact rule 1.002 | blind/look 1.023 blind/build 1.006 blind/exact rule 1.051 | blind/build at 12, 48, 192 things [0.985, 1.014, 1.018] | largest corner 1.125 (192, 1)
+price      5: blind 1.114 look 1.056 build 1.059 exact rule 1.004 | blind/look 1.055 blind/build 1.052 blind/exact rule 1.110 | blind/build at 12, 48, 192 things [1.018, 1.06, 1.078] | largest corner 1.197 (192, 1.5)
+price      7: blind 1.129 look 1.065 build 1.079 exact rule 1.005 | blind/look 1.059 blind/build 1.046 blind/exact rule 1.123 | blind/build at 12, 48, 192 things [1.033, 1.063, 1.043] | largest corner 1.119 (48, 2)
+price     15: blind 1.057 look 1.048 build 1.055 exact rule 1.006 | blind/look 1.009 blind/build 1.002 blind/exact rule 1.051 | blind/build at 12, 48, 192 things [1.008, 1.0, 0.999] | largest corner 1.015 (12, 1)
+price     20: blind 1.040 look 1.035 build 1.038 exact rule 1.006 | blind/look 1.005 blind/build 1.002 blind/exact rule 1.034 | blind/build at 12, 48, 192 things [1.007, 1.0, 0.999] | largest corner 1.017 (12, 1)
+price     30: blind 1.029 look 1.027 build 1.026 exact rule 1.008 | blind/look 1.002 blind/build 1.003 blind/exact rule 1.021 | blind/build at 12, 48, 192 things [1.008, 1.001, 1.0] | largest corner 1.018 (12, 1)
+price     50: blind 1.028 look 1.028 build 1.023 exact rule 1.011 | blind/look 1.000 blind/build 1.005 blind/exact rule 1.017 | blind/build at 12, 48, 192 things [1.013, 1.002, 1.0] | largest corner 1.029 (12, 1)
+price    300: blind 1.052 look 1.040 build 1.031 exact rule 1.015 | blind/look 1.012 blind/build 1.020 blind/exact rule 1.037 | blind/build at 12, 48, 192 things [1.046, 1.011, 1.003] | largest corner 1.093 (12, 1.5)
+price   3000: blind 1.038 look 1.024 build 1.019 exact rule 1.009 | blind/look 1.014 blind/build 1.018 blind/exact rule 1.029 | blind/build at 12, 48, 192 things [1.006, 1.022, 1.028] | largest corner 1.103 (192, 1.5)
+price  30000: blind 1.014 look 1.007 build 1.016 exact rule 1.004 | blind/look 1.007 blind/build 0.998 blind/exact rule 1.010 | blind/build at 12, 48, 192 things [1.001, 1.002, 0.992] | largest corner 1.013 (192, 2)
+price  60000: blind 1.008 look 1.005 build 1.012 exact rule 1.003 | blind/look 1.003 blind/build 0.996 blind/exact rule 1.005 | blind/build at 12, 48, 192 things [1.0, 1.001, 0.986] | largest corner 1.007 (192, 2)
+fixed habit of score_more (ask at 1; follow at 10, 100; probe above), mean and dearest kind, kinds above 1.10:
+   1 ask 1.006 1.07 0
+   10 follow 1.11 1.48 26
+   100 follow 1.041 1.29 9
+   1000 probe 1.082 2.02 13
+   10000 probe 1.203 8.14 10
