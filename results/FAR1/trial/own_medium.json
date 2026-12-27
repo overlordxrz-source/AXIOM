@@ -1,0 +1,30 @@
+[
+{
+"id": "HMYNGC",
+"world": 2,
+"writer": 0,
+"arm": "own",
+"right": true,
+"given": true,
+"named": true,
+"both": true,
+"tokens": 47888,
+"void": false,
+"relay": false,
+"text": "Buttons A and B keep u = 2a+b (mod 19) unchanged, and buttons C and D keep w = a+12b (mod 19) unchanged; checked on many table entries, and both held. Each button also changes the other mixture, so the two mixtures give two coupled moves. The found sequence was verified entry by entry: (11,15) -C-> (2,11) -C-> (3,3) -C-> (8,1) -C-> (16,13) -D-> (5,6) -D-> (1,0) -B-> (10,1) -B-> (16,8) -A-> (17,6) -B-> (13,14). || Found two invariant mixtures from the tables: A and B preserve 2a+b mod 19, C and D preserve a+12b mod 19. Then searched backward from (13,14) and forward from (11,15) through the w-fiber, and checked each of the 10 presses against the table lines."
+},
+{
+"id": "YVFKED",
+"world": 6,
+"writer": 0,
+"arm": "own",
+"right": true,
+"given": true,
+"named": true,
+"both": true,
+"tokens": 57609,
+"void": false,
+"relay": false,
+"text": "Buttons A and D keep a+5b mod 19 unchanged, and buttons B and C keep b-2a mod 19 unchanged (D's invariant x=4a+b is 4(a+5b) mod 19, so it is the same mixture). Within each pair, the changed number depends only on its own value: A and D act on v=b-2a, B and C act on u=a+5b. Checked on several rows of each table, not on every entry. The full nine-press path was verified by reading each table entry directly: (10,8) -C-> (6,0) -C-> (5,17) -C-> (4,15) -B-> (8,4) -A-> (6,12) -D-> (9,0) -D-> (7,8) -A-> (15,14) -A-> (4,1). || Found the mixtures a+5b and b-2a by solving small linear constraints on table entries, then saw that the other two buttons keep the same mixtures. Checked that each button's effect depends only on the mixture it changes, giving two 1-D problems. Shortest route in each: v from 7 to 12 takes 5 presses (A/D), u from 12 to 9 takes 4 presses (C,C,C then B). Combined into 9 presses and verified step by step against the tables."
+}
+]

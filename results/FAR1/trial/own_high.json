@@ -1,0 +1,30 @@
+[
+{
+"id": "HMYNGC",
+"world": 2,
+"writer": 0,
+"arm": "own",
+"right": true,
+"given": true,
+"named": true,
+"both": true,
+"tokens": 72139,
+"void": false,
+"relay": false,
+"text": "Buttons A and B leave a+10b (mod 19) unchanged, and C and D leave a+12b (mod 19) unchanged. Checked on several entries each, and the invariance held. Each press was then verified against the tables from a=11, b=15 to a=13, b=14: B (11,15)->(1,16), B (1,16)->(7,4), A (7,4)->(8,2), B (8,2)->(4,10), D (4,10)->(15,17), C (15,17)->(1,15), C (1,15)->(9,8), D (9,8)->(17,1), D (17,1)->(13,14). || Read the table file with one cat, then worked by hand. Found the two invariant mixtures by testing entries, which split the problem into a 4-press search on one mixture and a 5-press search on the other. Combined them and checked every press against the table entries, reaching (13,14) in 9 presses."
+},
+{
+"id": "YVFKED",
+"world": 6,
+"writer": 0,
+"arm": "own",
+"right": true,
+"given": true,
+"named": true,
+"both": true,
+"tokens": 16778,
+"void": false,
+"relay": false,
+"text": "Buttons A and D leave 4a+b (mod 19) unchanged. Buttons B and C leave b-2a (mod 19) unchanged; this is the same mixture as a+9b, since -2(a+9b) = b-2a mod 19. These two mixtures are independent mod 19 (determinant 6). Checked on the a=0 row of all four tables, the a=1 row of A, B and D, and several other entries, and the invariant held on every one. Each button then acts on the mixture it does not preserve as a fixed permutation of that mixture alone: B and C act on u=4a+b, and A and D act on v=b-2a. Start (10,8) gives u=10, v=7; target (4,1) gives u=17, v=12. Tables: C takes u 10->5->18->12, and B takes 12->17. A and D take v 7->0->1->13->3->12. The sequence CCCBADDAA was then simulated entry by entry on the tables and reaches (4,1). Not every one of the 361 entries per table was checked for the invariant or the permutation property. || Read the table file with one cat, then worked in my head. Found the invariants by solving small linear congruences mod 19 from the (0,0), (0,1) and (1,0) entries. Built each button's permutation from the a=0 row, spot-checked it on other rows, and ran a BFS on each coordinate separately (minimum 4 presses for u, 5 for v). Simulated the 9-press sequence step by step and confirmed it ends at a=4, b=1."
+}
+]

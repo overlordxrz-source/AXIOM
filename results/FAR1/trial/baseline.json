@@ -1,0 +1,58 @@
+[
+{
+"id": "YRHLMC",
+"world": 4,
+"writer": 0,
+"arm": "nothing",
+"right": false,
+"given": false,
+"named": false,
+"both": false,
+"tokens": 59853,
+"void": false,
+"relay": false,
+"text": "Checked on the tables: B maps (6,5) to itself, so pressing B alone does nothing there. A, C and D send (6,5) to (2,17), (8,7) and (7,2). The four ways into (5,2) are A from (1,14), B from (0,16), C from (4,1) and D from (12,0). Forward and backward hand searches found no meeting point within 6 presses, so I found no sequence of 12 or fewer presses; the search was not completed and the lookups are error-prone. || I read the puzzle file with one cat, then searched by hand only. I expanded forward from (6,5) four presses and backward from (5,2) two presses, looking for a meeting point. None turned up at 6 or fewer presses. I stopped before reaching depth 8 to 12, so no sequence was found."
+},
+{
+"id": "JGWNXZ",
+"world": 2,
+"writer": 0,
+"arm": "nothing",
+"right": false,
+"given": false,
+"named": false,
+"both": false,
+"tokens": 41653,
+"void": false,
+"relay": false,
+"text": "Entries checked by hand: A(11,15)=(12,13), B(11,15)=(1,16), C(11,15)=(2,11), D(11,15)=(3,3); the four buttons that reach (13,14) are A(14,12), B(17,6), C(6,13), D(17,1). No general statement about the tables was established. || Meet in the middle by hand: forward from (11,15) to 4 presses and backward from (13,14) to 3 presses, with no state in common. The search stopped there, so no sequence of at most 12 presses was found; this does not show that none exists."
+},
+{
+"id": "FNDWYS",
+"world": 6,
+"writer": 0,
+"arm": "farplacebo",
+"right": true,
+"given": true,
+"named": false,
+"both": false,
+"tokens": 55136,
+"void": false,
+"relay": false,
+"text": "No general rule was found: the tables do not look like a formula. For example, A's entries along a=0 are not linear in b (the first coordinates run 16, 9, 14, 8, 15, 15, 5, ...). The buttons appear to be arbitrary permutations, so the sequence was found by search. Each of the nine steps was checked against the printed row for the current a value, at the indexed position b. || From (10,8) I looked up the one-press images and then ran a forward search. Separately I worked backwards from (4,1) through the inverse lookups. The two searches met at (5,4) after four presses, and the remaining five presses follow to (4,1). Every step was re-checked against the printed table."
+},
+{
+"id": "OBEYQL",
+"world": 7,
+"writer": 0,
+"arm": "farplacebo",
+"right": false,
+"given": false,
+"named": false,
+"both": false,
+"tokens": 8318,
+"void": false,
+"relay": false,
+"text": "From a=14, b=12 the four buttons give A to (2,8), B to (9,14), C to (7,11), D to (1,14). None is (12,11), so no one-press sequence works. The states that reach (12,11) in one press are A from (2,14), B from (7,13), C from (12,11) itself, and D from (13,5). None of these is among the four states reached from the start, so no two-press sequence works either. I did not carry the search further, so I have no sequence of three or more presses. || I read the puzzle file with one cat, then worked only from the tables: I looked up the four successors of (14,12) and searched the tables for the states that map to (12,11). The one- and two-press checks found nothing. Expanding the three-press frontier by hand was too large to finish reliably, so I stopped and return no sequence."
+}
+]
