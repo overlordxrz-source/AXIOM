@@ -1,0 +1,37 @@
+coder controls inside the run: exact 106 of 107, vague refused 54 of 54
+--- 77 cases in 12 kinds, draws [0, 1, 2, 3, 4, 5]
+again   solved 0.43, wrong 0.12, nothing fits 0.45 | solved by draw [0.45, 0.45, 0.36, 0.54, 0.36, 0.43]
+own     solved 0.51, wrong 0.09, nothing fits 0.40 | solved by draw [0.55, 0.64, 0.5, 0.54, 0.43, 0.43]
+inner   solved 0.57, wrong 0.06, nothing fits 0.36 | solved by draw [0.82, 0.73, 0.36, 0.62, 0.57, 0.43]
+lot     solved 0.49, wrong 0.09, nothing fits 0.42 | solved by draw [0.36, 0.45, 0.43, 0.69, 0.57, 0.43]
+words   solved 0.53, wrong 0.09, nothing fits 0.38 | solved by draw [0.45, 0.45, 0.57, 0.54, 0.57, 0.57]
+--- 36 cases in 12 kinds, draws [0, 1, 2]
+again   solved 0.42, wrong 0.17, nothing fits 0.42 | solved by draw [0.45, 0.45, 0.36]
+own     solved 0.56, wrong 0.08, nothing fits 0.36 | solved by draw [0.55, 0.64, 0.5]
+inner   solved 0.61, wrong 0.03, nothing fits 0.36 | solved by draw [0.82, 0.73, 0.36]
+lot     solved 0.42, wrong 0.14, nothing fits 0.44 | solved by draw [0.36, 0.45, 0.43]
+words   solved 0.50, wrong 0.11, nothing fits 0.39 | solved by draw [0.45, 0.45, 0.57]
+near    solved 0.69, wrong 0.08, nothing fits 0.22 | solved by draw [0.82, 0.82, 0.5]
+untrue  solved 0.53, wrong 0.08, nothing fits 0.39 | solved by draw [0.55, 0.64, 0.43]
+inner less again, solved: +0.14 [-0.04, +0.32]
+inner less lot, solved: +0.08 [-0.07, +0.23]
+inner less words, solved: +0.04 [-0.12, +0.20]
+own less again, solved: +0.08 [-0.05, +0.21]
+lot less again, solved: +0.06 [-0.06, +0.19]
+-> question 2, the whole loop: NOT SETTLED
+own far note among the six (41 cases, 10 kinds): solved again 0.27, own 0.39, inner 0.54, lot 0.34, words 0.39; inner less again +0.27 [+0.04, +0.50], inner less lot +0.20 [+0.01, +0.38]
+   -> question 1, a far relative in view: YES
+own far note not among them (36 cases, 5 kinds): solved again 0.61, own 0.64, inner 0.61, lot 0.67, words 0.69; inner less again +0.00 [-0.37, +0.37], inner less lot -0.06 [-0.40, +0.29]
+
+near without the true one less again, solved: +0.11 [-0.06, +0.28] -> no crowding out shown
+near less again, solved: +0.28 [+0.07, +0.49]; near without the true one less again, wrong: -0.08 [-0.26, +0.09] -> HARMLESS
+again   a case: rules 5.4, programs tried 4.5; written (naming and coding) 4821, read by the namer 692, price 4959; for each solved case 11572
+own     a case: rules 5.6, programs tried 4.7; written (naming and coding) 4803, read by the namer 717, price 4947; for each solved case 9767
+inner   a case: rules 5.2, programs tried 4.5; written (naming and coding) 4381, read by the namer 1512, price 4684; for each solved case 8197
+lot     a case: rules 5.3, programs tried 4.4; written (naming and coding) 4298, read by the namer 1503, price 4599; for each solved case 9318
+words   a case: rules 5.4, programs tried 4.4; written (naming and coding) 4229, read by the namer 1494, price 4527; for each solved case 8503
+near    a case: rules 5.5, programs tried 4.6; written (naming and coding) 3834, read by the namer 1769, price 4188; for each solved case 6031
+untrue  a case: rules 5.6, programs tried 4.9; written (naming and coding) 3989, read by the namer 1772, price 4343; for each solved case 8230
+inner  its own far note among the six in 0.53: solved with it 0.54, without 0.61
+lot    its own far note among the six in 0.19: solved with it 0.40, without 0.52
+words  its own far note among the six in 0.27: solved with it 0.48, without 0.55

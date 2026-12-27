@@ -1,0 +1,9 @@
+true rule                                            observed 744.8 (-0.71% +- 0.48), asked 963.4 (-0.63% +- 0.26) -> solves
+lot, case 17/30: nearer side of the nearer log only  observed 750.5 (+0.06% +- 0.54), asked 969.4 (-0.01% +- 0.26) -> solves
+lot, case 17: other side if the first has no room    observed 804.0 (+7.19% +- 0.33), asked 981.4 (+1.22% +- 0.39) -> does not solve
+lot, case 30: outer end of the logs overlapped       observed 788.9 (+5.17% +- 0.44), asked 974.6 (+0.53% +- 0.48) -> does not solve
+lot, case 30: end of the whole run of wood           observed 802.4 (+6.97% +- 0.44), asked 979.1 (+0.99% +- 0.49) -> does not solve
+words, case 72: before any turn start: observed -0.48%, asked -0.06% -> solves
+words, case 72: before any turn stays: observed -5.86%, asked -13.11% -> does not solve
+words, case 72: before any turn one back: observed -2.87%, asked -7.06% -> does not solve
+own, case 54: one who never was a teller also stops him: observed -0.50%, asked +1.25% -> solves

@@ -1,0 +1,38 @@
+cases with the own far note in view (inner), by kind and version: again, own, inner, lot, words
+  cut    cut again                        n=4 [0, 0, 0, 0, 0] wrong [3, 2, 3, 3, 3]
+  cut    next longest                     n=5 [5, 5, 5, 5, 5] wrong [0, 0, 0, 0, 0]
+  fund   half of what is there            n=2 [1, 2, 2, 1, 2] wrong [1, 0, 0, 0, 0]
+  land   rolls off                        n=6 [0, 0, 1, 0, 0] wrong [0, 2, 0, 0, 1]
+  news   only a silent one stops him      n=5 [1, 0, 4, 1, 1] wrong [0, 0, 0, 0, 0]
+  offers best of the later ones           n=2 [1, 2, 2, 2, 2] wrong [1, 0, 0, 0, 0]
+  order  all or nothing                   n=4 [1, 3, 3, 2, 3] wrong [0, 0, 0, 0, 0]
+  queue  comes back                       n=6 [0, 0, 0, 0, 0] wrong [0, 0, 0, 0, 0]
+  row    one after another                n=1 [1, 1, 1, 1, 0] wrong [0, 0, 0, 0, 0]
+  stock  the same share of every lot      n=1 [1, 1, 1, 0, 1] wrong [0, 0, 0, 1, 0]
+  walk   to the last turn                 n=5 [0, 2, 3, 2, 2] wrong [3, 2, 1, 1, 2]
+one kind left out, inner less again | inner less lot:
+   without row     +0.28 [+0.03, +0.52] | +0.20 [+0.01, +0.39]
+   without queue   +0.31 [+0.05, +0.57] | +0.23 [+0.02, +0.44]
+   without cut     +0.34 [+0.11, +0.58] | +0.25 [+0.05, +0.45]
+   without news    +0.22 [-0.01, +0.45] | +0.14 [+0.00, +0.27]
+   without stock   +0.28 [+0.03, +0.52] | +0.17 [-0.01, +0.36]
+   without order   +0.24 [-0.01, +0.49] | +0.19 [-0.02, +0.39]
+   without land    +0.29 [+0.01, +0.56] | +0.20 [-0.02, +0.42]
+   without walk    +0.22 [-0.01, +0.45] | +0.19 [-0.02, +0.41]
+   without fund    +0.26 [+0.01, +0.50] | +0.18 [-0.01, +0.37]
+   without offers  +0.26 [+0.01, +0.50] | +0.21 [+0.01, +0.40]
+tolerance 1%, in view: inner less again +0.27 [+0.04, +0.50], inner less lot +0.20 [+0.01, +0.38]
+same case, three far shelves, own note in view or not: +0.16 +- 0.19; shelf itself (inner, lot against words, own note held fixed): -0.00 +- 0.16, -0.03 +- 0.10
+signs of whole kinds turned at random, share at least as large: less again 0.016 less lot 0.016
+[news | only a silent one stops him] When a teller contacts a person who already knows, the teller stops for good only if that person is not telling; if the contacted person is also a teller, both keep telling.
+[walk | to the last turn] After each step, the beetle is put back on the mark it occupied just before its most recent change of direction, or on the start mark if it has never changed direction.
+[order | all or nothing] On a day when demand exceeds the stock, the shop sells nothing that day: the whole of that day's demand counts as unmet, the stock is left unchanged, and no part of it is carried forward (fill-or-kill).
+[walk | to the last turn] When the beetle is put back, it is placed on the mark where it stood when it last turned round, or on its start if it has never turned round.
+[fund | half of what is there] From the second round on, the farmer puts at risk half of what he currently has, rounded down to a whole pound and at least 1 pound, or all he has if that is less.
+[land | rolls off] A dropped log that overlaps existing logs is moved to the nearest position, in either direction from its drawn position, where it overlaps nothing, provided that position is within 3 metres of the drawn position; otherwise it is discarded.
+[walk | to the last turn] When the beetle is put back, it goes to the mark where its current run of same-direction steps began (its last turn-round point, or 0 if it has never turned round), and keeps its direction.
+[news | only a silent one stops him] When a teller contacts someone who already knew the news and is not telling, the teller stops telling for good; if the contacted person is still telling, the teller keeps telling.
+[order | all or nothing] When demand exceeds the stock, the dyer sells nothing that day, the whole of that day's demand is lost, and the stock is left unchanged.
+[news | only a silent one stops him] When a teller contacts someone who already knows the news, the teller stops telling only if that person is not a teller; if that person is also a teller, both keep telling.
+[offers | best of the later ones] If no further offer beats every earlier offer, the piano is sold for the largest of the further offers received, but only if it exceeds 0 pounds, and otherwise the piano is not sold.
+exact control not met: [('exact walk to the last turn code_6', 'PROGRAM', '')]

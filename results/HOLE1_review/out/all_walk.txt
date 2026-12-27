@@ -1,0 +1,113 @@
+
+##### case 7 draw 0 walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+  == again  -> wrong 2
+    1. [PROG -10.1% -] After each step, with the reset chance, the beetle is put back on the mark mirrored across the start mark (the same distance from the start on the opposite side), keeping its direction; if it stands on the start, it stays there.
+    2. [PROG +0.0% +9.8%] After each step, with the reset chance, the beetle is put back on the mark two steps closer to the start than its current mark, or on the start if it is within two steps of it, keeping its direction.
+    3. [CONT - -] After each step, with the reset chance, the beetle is put back on the mark one step further from the start than its current mark, in the direction it is facing, keeping its direction.  <<open: When the beetle faces toward its start, the mark one step further from the start is not in the direction it is facing.>>
+    4. [PROG -4.8% -] After each step, with the reset chance, the beetle is put back on the mark it occupied two steps before its current mark, keeping its direction.
+    5. [PROG +13.3% -] After each step, with the reset chance, the beetle is put back on the start mark with its direction reversed from the one it had.
+    6. [PROG +5.1% -] After each step, with the reset chance, the beetle is put back on the mark one step from the start on the same side as its current position, or one step to the right of the start if it stands on the start, keeping its direction.
+  == inner *own note* -> solved 1
+    1. [PROG -0.3% +0.1%] After each step, the beetle is put back on the mark it occupied just before its most recent change of direction, or on the start mark if it has never changed direction.
+    2. [PROG -5.6% -] After each step, the beetle is put back on the mark it occupied two steps earlier, or on the start mark if it has taken fewer than two steps.
+    3. [PROG -10.3% -] After each step, the beetle is put back on the mirror image of its current mark across the start mark, at the same distance on the other side.
+    4. [PROG -32.6% -] After each step, the beetle is put back on the mark one step ahead of its current mark in the direction it now faces.
+    5. [NOT  - -] After each step, the beetle is put back on the mark furthest from the start that it has reached so far, on the same side of the start as it currently stands.  <<open: When it stands on the start it is on no side, so which side's furthest mark to use is not said.>>
+    6. [PROG +2.3% -] After each step, the beetle is put back on the mark halfway between the start and its current mark, rounded toward the start.
+  == lot  -> wrong 1
+    1. [PROG -0.1% +9.9%] After each step, with chance 1/12, move the beetle two marks toward its starting mark, keeping its direction; if it is fewer than two marks from the start, put it on the starting mark.
+    2. [CONT - -] After each step, with chance 1/12, put the beetle on the starting mark with its direction reversed.  <<open: It reverses the direction, but a put-back beetle keeps the direction it had (it also sets its own chance of 1/12 where the chance is given as c).>>
+    3. [PROG +2.3% -] After each step, with chance 1/12, put the beetle on the mark halfway between its position and the starting mark, rounded toward the start, keeping its direction.
+    4. [PROG -18.0% -] After each step, with chance 1/12, put the beetle on a mark chosen uniformly at random from marks -5 to +5 inclusive (start = 0), keeping its direction.
+    5. [PROG -10.5% -] After each step, with chance 1/12, put the beetle at the mirror position (its signed position multiplied by -1), keeping its direction.
+
+##### case 18 draw 1 walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+  == again  -> wrong 5
+    1. [PROG -2.2% -] When the beetle is put back, it is placed on the mark it stood on three steps earlier, or on its start mark if it has taken fewer than three steps.
+    2. [PROG +3.6% -] When the beetle is put back, it is placed one mark from its start on the side it currently faces, or on its start if it stands on its start.
+    3. [NOT  - -] When the beetle is put back, it is placed on a mark drawn uniformly at random from the four marks on each side of its start.  <<open: Whether the start mark is among the marks drawn from (8 or 9 marks).>>
+    4. [PROG +2.3% -] When the beetle is put back, it is placed on the mark halfway between its start and its current mark, rounded toward the start.
+    5. [PROG -0.3% +9.6%] When the beetle is put back, it is placed two marks closer to its start than its current mark, or on its start if it is within two marks of it.
+    6. [PROG -12.1% -] When the beetle is put back, it is placed on a mark drawn uniformly at random from the marks at distance one to four on either side of its start.
+  == inner *own note* -> solved 2
+    1. [PROG +4.5% -] When the beetle is put back, it is placed on the mark one step from its start on the side it now faces (start plus its facing direction).
+    2. [PROG -0.5% -0.5%] When the beetle is put back, it is placed on the mark where it stood when it last turned round, or on its start if it has never turned round.
+    3. [PROG -25.4% -] When the beetle is put back, it is placed on the mark three steps from its start on the side it now faces.
+    4. [PROG -0.6% -0.7%] When the beetle is put back, it is placed on the mark four steps before its current position along its path, or on its start if it has taken fewer than four steps.
+    5. [PROG +15.0% -] When the beetle is put back, it is placed on the mark one step from its start on the side opposite to the one it now faces.
+    6. [PROG -61.5% -] When the beetle is put back, it is placed on the goal mark six steps from its start on the side it now faces, which ends the walk at once.
+  == lot *own note* -> solved 1
+    1. [PROG +0.1% +0.4%] When put back, the beetle is placed on the mark where it stood when it last changed direction, or on the start mark if it has never turned round.
+    2. [PROG +2.1% -] When put back, the beetle is placed on the mark halfway between its current position and its start, rounded toward the start.
+    3. [PROG +2.9% -] When put back, the beetle is placed on the start mark plus one step in the direction it now faces.
+    4. [PROG -2.2% -] When put back, the beetle is placed on the mark it stood on three steps earlier, or on its start if it has taken fewer than three steps.
+    5. [PROG +0.5% +9.8%] When put back, the beetle is placed two marks closer to its start than it currently stands, or on the start if that would overshoot it.
+
+##### case 31 draw 2 walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+  == again  -> wrong 2
+    1. [PROG -7.9% -] When the beetle is put back, it is moved to the mark at the same distance from the start on the opposite side (position negated), keeping its current direction.
+    2. [PROG +0.1% +9.3%] When the beetle is put back, it is moved two marks toward the start while keeping its current direction, and if that would pass the start it is placed on the start mark.
+    3. [PROG +3.0% -] When the beetle is put back, it is moved one mark toward the start and its direction is reversed.
+    4. [NOT  - -] When the beetle is put back, it is moved one mark away from the start in the direction it currently faces, keeping that direction.  <<open: It may mean the mark one from the start on the facing side, or one mark outward from where it stands (impossible when it faces the start).>>
+    5. [NOT  - -] When the beetle is put back, it is placed on the mark it occupied two steps before its last step, keeping its current direction.  <<open: Which earlier moment 'two steps before its last step' means, and where the beetle goes when it has not taken enough steps for that.>>
+    6. [PROG -32.0% -] When the beetle is put back, it is moved one mark in the direction it currently faces, keeping that direction.
+  == inner *own note* -> none 
+    1. [PROG +2.3% -] When the beetle is put back, it is placed on the midpoint between its position after the step and the start, with the half-mark rounded toward the start (signed position divided by 2, rounded toward zero), keeping its current direction.
+    2. [PROG -3.2% -] When the beetle is put back, it is placed on the midpoint between its position after the step and the start, with the half-mark rounded away from the start (signed position divided by 2, rounded away from zero), keeping its current direction.
+    3. [NOT  - -] When the beetle is put back, it is placed on the mark it occupied two steps before its last step, keeping its current direction; if it has made fewer than two steps, it is placed on the start.  <<open: Which earlier moment 'two steps before its last step' means: the mark after the step two before the last one (two positions back), or the mark two steps before >>
+    4. [PROG -4.7% -] When the beetle is put back, it is placed on a uniformly random mark among those from the start to its position after the step inclusive, keeping its current direction.
+    5. [PROG +13.4% -] When the beetle is put back, it is returned to the start mark with its direction reversed.
+    6. [PROG +11.5% -] When the beetle is put back, it is returned to the start mark and its direction is re-drawn by a fair coin flip.
+  == lot *own note* -> none 
+    1. [CONT - -] When the beetle is put back, it stays on the mark it stands on after the step, and its direction is reversed.  <<open: The direction is reversed, but the description says it is kept.>>
+    2. [CONT - -] When the beetle is put back, it is placed on the starting mark, and its direction is re-drawn so that left and right are each chosen with probability 1/2.  <<open: It draws a new direction, but the description says a put-back beetle keeps the direction it had.>>
+    3. [PROG -16.4% -] When the beetle is put back, it stays on the mark it stands on after the step, and its direction is re-drawn so that left and right are each chosen with probability 1/2.
+    4. [CONT - -] When the beetle is put back, it is moved one mark further from the start in its current direction, keeping that direction.  <<open: When it faces toward the start, moving in its current direction cannot take it further from the start.>>
+    5. [NOT  - -] When the beetle is put back, it is placed on the mark it occupied two steps before its last step, keeping its current direction.  <<open: Which past mark is meant (counting of the two steps, before or after an earlier put-back), and where the beetle goes when it has not yet taken enough steps.>>
+    6. [PROG +13.3% -] When the beetle is put back, it is placed on the starting mark, and its direction is reversed.
+
+##### case 45 draw 3 walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+  == again  -> none 
+    1. [PROG -16.4% -] When the beetle is put back, it stays on the mark it is standing on, and its direction is reset to left or right with equal chance.
+    2. [PROG -9.9% -] When the beetle is put back, it moves to the mark mirror-symmetric to its current mark about 0 (position x becomes -x), keeping its direction.
+    3. [NOT  - -] When the beetle is put back, it goes to the mark it stood on two steps before its most recent step (to 0 if it has made fewer than two steps).  <<open: Which past mark is meant: two steps back from now, or two steps before the start of the most recent step (and whether a mark before or after an earlier put-back>>
+    4. [PROG +11.8% -] When the beetle is put back, it goes to mark 0 and its direction is reversed.
+    5. [PROG -29.1% -] When the beetle is put back, it goes to a mark chosen uniformly at random from -6 to 6 inclusive, and if that mark is -6 or 6 it is done at once.
+    6. [PROG -5.8% -] When the beetle is put back, it goes to the mark it was at just before its most recent step, and its direction is reversed.
+  == inner *own note* -> solved 2
+    1. [PROG +2.1% -] When the beetle is put back, it goes to the mark halfway between its current mark and the start mark, rounded toward the start, and keeps its direction.
+    2. [PROG -0.0% -0.4%] When the beetle is put back, it goes to the mark where its current run of same-direction steps began (its last turn-round point, or 0 if it has never turned round), and keeps its direction.
+    3. [PROG -6.7% -] When the beetle is put back, it goes to the mark it stood on two steps before its current mark (or 0 if it has taken fewer than two steps), and keeps its direction.
+    4. [PROG -11.1% -] When the beetle is put back, it goes to the mirror-image mark on the other side of 0 from its current mark, and keeps its direction.
+    5. [PROG -10.4% -] When the beetle is put back, it goes one mark toward its start from its current mark (or stays on 0 if already there), and keeps its direction.
+    6. [PROG -8.9% -] When the beetle is put back, it goes to a mark drawn uniformly at random from -4 to 4 inclusive, and keeps its direction.
+  == lot  -> solved 5
+    1. [PROG -29.7% -] When the beetle is put back, it goes to a mark chosen uniformly at random from all 13 marks from -6 to 6 inclusive, keeping its direction.
+    2. [PROG -11.2% -] When the beetle is put back, it goes to the mirror image of its current mark through 0 (its position becomes minus its position), keeping its direction.
+    3. [NOT  - -] When the beetle is put back, it goes to the mark it stood on two steps before its most recent step (or to 0 if it has taken fewer than two steps).  <<open: Whether 'two steps before its most recent step' means the mark two steps back from now or two steps back from the mark held just before the most recent step.>>
+    4. [PROG -8.5% -] When the beetle is put back, it goes to a mark chosen uniformly at random from -4 to 4 inclusive, keeping its direction.
+    5. [PROG -0.1% +0.1%] When the beetle is put back, it goes to the mark where it last turned round (or to 0 if it has never turned round).
+    6. [PROG +3.0% -] When the beetle is put back, it goes one mark from 0 in the direction it is currently facing (+1 or -1), keeping that direction.
+
+##### case 72 draw 5 walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+  == again  -> none 
+    1. [NOT  - -] When the beetle is put back, it is returned to the mark it occupied two steps before the step just taken (or to the start mark if it has taken only one step), keeping the direction it has.  <<open: Which mark is 'two steps before the step just taken': two steps back from where it now stands, or two steps back from where it stood before that last step (thre>>
+    2. [PROG -8.7% -] When the beetle is put back, it is moved one mark toward the start from its current mark, keeping the direction it has; if it stands on the start mark it stays there.
+    3. [CONT - -] When the beetle is put back, it stays on its current mark and its direction is reversed.  <<open: The direction is reversed on being put back, but the description says it keeps the direction it had.>>
+    4. [PROG -10.2% -] When the beetle is put back, it is moved to the mirror mark on the other side of the start (position negated relative to the start), keeping the direction it has.
+    5. [CONT - -] When the beetle is put back, it is returned to the start mark with the direction reversed from the one it had.  <<open: The direction is reversed, but the description says it is kept.>>
+    6. [PROG +2.6% -] When the beetle is put back, it is returned to the mark halfway between the start and its current mark, rounded toward the start, keeping the direction it has.
+  == inner *own note* -> wrong 3
+    1. [PROG -9.9% -] When the beetle is put back, it returns to the mark one place nearer the start than its current mark (the start mark itself if it is one place away), keeping its direction.
+    2. [NOT  - -] When the beetle is put back, it returns to the mark one place farther from the start than its current mark, on the same side, keeping its direction.  <<open: On the start mark there is no 'same side', so it is not said whether the beetle goes one mark left or right.>>
+    3. [PROG -0.3% +9.1%] When the beetle is put back, it returns to the mark two places nearer the start than its current mark (the start mark if it is within two places), keeping its direction.
+    4. [PROG -10.4% -] When the beetle is put back, it returns to the mirror image of its current mark across the start mark, keeping its direction.
+    5. [NOT  - -] When the beetle is put back, it returns to the mark it occupied two steps before the step just taken (the start mark if fewer than two steps have been taken), keeping its direction.  <<open: 'Two steps before the step just taken' can mean the mark two steps back from now or two steps back from where that last step started (three back).>>
+    6. [PROG -8.8% -] When the beetle is put back, it returns to a uniformly random mark among all marks it has occupied so far in the trial, including the start mark, keeping its direction.
+  == lot  -> none 
+    1. [PROG -16.4% -] When the beetle is put back after a step, it is moved to a mark chosen uniformly at random from the 11 marks running from 5 places on the start's left to 5 places on its right (inclusive), keeping its direction.
+    2. [PROG +6.1% -] When the beetle is put back, it is moved to the mark 1 place from the start on its current side, keeping its direction, with "current side" meaning right if it stands on the start mark.
+    3. [PROG -46.1% -] When the beetle is put back, it is moved to the mark 5 places from the start on its current side, keeping its direction, with "current side" meaning right if it stands on the start mark.
+    4. [PROG +11.8% -] When the beetle is put back, it is moved to the start mark with its direction reversed from the one it had.
+    5. [PROG -6.3% -] When the beetle is put back, it is moved to the mark 2 places from the start on its current side, keeping its direction, with "current side" meaning right if it stands on the start mark.
+    6. [NOT  - -] When the beetle is put back, it is moved to the mark it occupied two steps before the step just taken (or to the start mark if there is no such mark), keeping its direction.  <<open: Which past mark is meant: two steps back from now, or two steps before the start of the step just taken (and whether a mark before or after an earlier put-back >>

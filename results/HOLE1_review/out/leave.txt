@@ -1,0 +1,17 @@
+without walk and news (note nearly in the rule's words) 31 {'again': 10, 'own': 14, 'inner': 15, 'lot': 11, 'words': 13} gain +0.161 [-0.036, +0.359] over lot +0.129 [-0.026, +0.284]
+without walk, news, fund 29 {'again': 9, 'own': 12, 'inner': 13, 'lot': 10, 'words': 11} gain +0.138 [-0.064, +0.340] over lot +0.103 [-0.043, +0.250]
+without news and order 32 {'again': 9, 'own': 13, 'inner': 15, 'lot': 11, 'words': 12} gain +0.188 [-0.053, +0.428] over lot +0.125 [-0.021, +0.271]
+any two kinds left out (45 pairs): lower end over again stays above 0 in 19, label YES stays in 11
+  without cut label YES +0.344 [+0.108, +0.579] +0.250 [+0.051, +0.449]
+  without fund label not YES +0.256 [+0.012, +0.501] +0.179 [-0.010, +0.369]
+  without land label not YES +0.286 [+0.008, +0.563] +0.200 [-0.020, +0.420]
+  without news label not YES +0.222 [-0.007, +0.452] +0.139 [+0.004, +0.274]
+  without offers label YES +0.256 [+0.012, +0.501] +0.205 [+0.008, +0.403]
+  without order label not YES +0.243 [-0.005, +0.492] +0.189 [-0.016, +0.395]
+  without queue label YES +0.314 [+0.054, +0.575] +0.229 [+0.019, +0.438]
+  without row label YES +0.275 [+0.032, +0.518] +0.200 [+0.007, +0.393]
+  without stock label not YES +0.275 [+0.032, +0.518] +0.175 [-0.006, +0.356]
+  without walk label not YES +0.222 [-0.007, +0.452] +0.194 [-0.019, +0.407]
+label YES stays when one kind is left out: 4 of 10
+one solved inner case taken as unsolved: lower end over lot still above 0 in 3 of 8
+   the same over again: 11 of 11

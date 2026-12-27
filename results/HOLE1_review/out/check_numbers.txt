@@ -1,0 +1,14 @@
+row     largest difference from theirs 0.15%; my gaps observed 8.6%, asked 12.3% ok | once, together 0.7112 -> 0.5984; one after another 0.6503 -> 0.7486; round after round 0.7798 -> 0.8539
+queue   largest difference from theirs 0.23%; my gaps observed 12.6%, asked 22.7% ok | goes for good 1.874 -> 2.653; waits outside 2.44 -> 3.434; comes back 2.792 -> 4.782
+cut     largest difference from theirs 0.13%; my gaps observed 10.2%, asked 16.2% ok | cut again 0.4331 -> 0.4945; trimmed 0.4953 -> 0.59; next longest 0.3887 -> 0.27
+merge   largest difference from theirs 0.17%; my gaps observed 8.1%, asked 38.9% ok | any two groups 0.49 -> 0.2024; two persons meet 0.5484 -> 0.3315; smallest first 0.4503 -> 0.09047
+news    largest difference from theirs 0.41%; my gaps observed 10.1%, asked 22.1% ok | the teller stops 0.4466 -> 0.2618; both stop 0.4968 -> 0.336; only a silent one stops him 0.3629 -> 0.09908
+stock   largest difference from theirs 1.39%; my gaps observed 16.8%, asked 34.8% ok | oldest first 0.1046 -> 0.03647; freshest first 0.1667 -> 0.1037; the same share of every lot 0.1387 -> 0.06766
+order   largest difference from theirs 0.78%; my gaps observed 31.0%, asked 13.2% ok | part is given 0.02539 -> 0.2937; all or nothing 0.06942 -> 0.3887; rest is owed 0.03678 -> 0.4477
+land    largest difference from theirs 0.19%; my gaps observed 6.8%, asked 15.2% ok | lies on top 233.1 -> 397.1; thrown away 177.9 -> 273.8; takes the place 165.3 -> 199.5; rolls off 250.1 -> 323
+walk    largest difference from theirs 0.33%; my gaps observed 11.0%, asked 25.7% ok | to the start 23.05 -> 42.62; one step back 18.1 -> 21.92; to the last turn 20.52 -> 29.49
+fund    largest difference from theirs 0.17%; my gaps observed 12.9%, asked 25.7% ok | half of what is there 0.41 -> 0.331; always the same 0.1898 -> 0.07714; double after a loss 0.2989 -> 0.133; double after a gain 0.3571 -> 0.2458
+tank    largest difference from theirs 0.74%; my gaps observed 19.0%, asked 17.1% ok | runs over 0.06046 -> 0.2217; turned away 0.1434 -> 0.2674; drained empty 0.177 -> 0.3578
+offers  largest difference from theirs 0.27%; my gaps observed 10.3%, asked 14.7% ok | the last 0.7599 -> 0.6251; best of the later ones 0.8474 -> 0.7325; nothing 0.6526 -> 0.4107
+kinds that pass: 12; kinds that differ by more than 1.5%: 0
+nice -n 15 python3 -B check_numbers.py  35.91s user 0.34s system 99% cpu 36.340 total

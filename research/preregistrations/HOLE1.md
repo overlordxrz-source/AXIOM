@@ -36,7 +36,7 @@ Labels, for a set of cases. *Gain* = *far, inner step* less *again*. **YES:** ga
 **Limits known now:** the far notes were written from the very rules (made to fit; a natural shelf would hold few that fit); one solver; *queue, comes back* needs a figure (100 minutes) that no far note gives, so its 6 cases will hardly be solved in any far arm; the solver may know those fields anyway; six of the twelve kinds got their holes from an agent who knew the purpose; one observation.
 **Void:** a call with another tool, project text or no answer is asked once more, kept, and counted as lost if it fails again.
 
-## Result (27 December 2026, 14:13; read once as registered, [log](../../results/HOLE1/read.txt); **not reviewed yet**)
+## Result (27 December 2026, 14:13; read once as registered, [log](../../results/HOLE1/read.txt); [reviewed](../reviews/REVIEW_HOLE1.md) 14:27: **established with caveats**, corrections below)
 Controls hidden in the coding: exact sentences 106 of 107, vague ones refused 54 of 54. All 156 calls usable (two asked once more because of a stray tool call).
 |set|alone again|own links|**far, inner step**|far, by lot|far, by words|
 |---|---|---|---|---|---|
@@ -53,8 +53,19 @@ Controls hidden in the coding: exact sentences 106 of 107, vague ones refused 54
 **Read with care** (looked at afterwards, [log](../../results/HOLE1/look1.txt), nothing of it decides):
 - **Both lower ends lie just above 0.** The gain comes from few rules: news (4 of 5 against 1), walk (3 of 5 against 0), order (3 of 4 against 1), and one case each in fund, land and offers. Leaving out news, order or walk moves the lower end over *again* to -.01. Turning the signs of whole kinds at random gives as much in 1.6 of 100 cases.
 - Compared within the same case over the three far shelves, an own note in view brings +.16 +- .19: same direction, not shown.
-- Four rules are never helped or never need help: *cut again* and *comes back* (0 of 10 in every arm; the second needs a figure no note gives), *next longest* (all solved by everybody).
+- ~~Four~~ Three rules are never helped or never need help: *cut again* and *comes back* (0 of 10 in every arm; the second needs a figure no note gives), *next longest* (all solved by everybody).
 - One solving rule says "fill-or-kill", the words of the note about exchange orders: there the idea was visibly carried over.
-- The one exact control that failed is *walk, to the last turn*, a kind that carries the gain.
+- ~~The one exact control that failed is *walk, to the last turn*, a kind that carries the gain.~~ (That was noise: run longer, the program is .39% off, not 1.77%.)
 - The own note was written *from* the rule. So this shows that this solver can take the idea out of a far note and put it to work, **not** that a natural shelf holds such notes.
-**Changed after registering, before any value was seen:** the reader of answers accepts two more forms of headings; programs are timed by their own computing time and stopped once they clearly do not fit (checked on 130 programs: one at the very edge settled otherwise).
+**Changed after registering, ~~before any value was seen~~ before anything was read by arm (see correction 6):** the reader of answers accepts two more forms of headings; programs are timed by their own computing time and stopped once they clearly do not fit (checked on 130 programs: one at the very edge settled otherwise).
+
+### Taken in from the review (27 December, 14:28)
+A fresh agent replayed every step and recomputed the table with its own programs (457 of 457 cells alike; gains +.268 [+.038, +.499] over *again*, +.195 [+.013, +.378] over *lot*) and read every solving rule. The registered label stays YES. What has to be said with it:
+1. **The part of the YES that rests on *lot* is fragile.** The label survives in 4 of 10 cases when one kind is left out. A rule of *lot* that the coder refused (land, case 30) is, in one of three readings, the true rule; counted as solved, the gain over *lot* is +.171 [-.017, +.359] and the label is gone. The gain over *again* does not have this weakness (11 cases only *inner* solves, none only *again*).
+2. ~~Far notes that share only the idea of the rule~~ **is wrong as said.** They come from another field, but tell the *whole* rule, side cases included; for news and walk (6 of the 11 extra cases) nearly in its words. Without those two kinds: +.161 [-.036, +.359] over *again*.
+3. ~~Where none is in view there is no gain~~ (also in the title of commit 2cb5ff83): **no gain was measured, and anything from -37 to +37 points is possible.** The two sets do not differ measurably (+.27 [-.07, +.61]).
+4. **Not shown to be better than the solver's own links or notes found by shared words**, in the same 41 cases: +.146 [-.070, +.363] and +.146 [-.028, +.321].
+5. "A rule the solver cannot work out" means here: *not accepted in one list of six*. In fund, case 73, the first list had the rule and the coder refused it. Harm was tested for *near* notes only; for far notes there is a hint of it (*takes the place*: 2 of 5 with *inner*, 5 of 5 in every other arm). The price leaves out the finder and the writing of notes and shows no saving. "1.6 of 100" is one-sided; two-sided 3.1.
+6. **My own correction:** the early stopping of programs was put in at 13:57, after 180 programs had run and after a look at the progress had printed the values of three of them (two of *own links*, one of *near*). No outcome by arm had been computed. The review found the stopping blind to the arm, and its own runner settles all 108 programs that decided the 41 cases in the same way.
+
+**What this answers.** HRLR's last step, *use*, works for this solver when somebody hands it the rule told in another field. Not answered: whether a note that shares only the *idea* is enough, whether such notes exist unless written from the answers, and whether the whole loop gains anything.

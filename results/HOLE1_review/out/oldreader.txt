@@ -1,0 +1,24 @@
+rules lost by the registered reader, by arm {'untrue': 0, 'own': 14, 'near': 0, 'words': 0, 'lot': 0, 'again': 0, 'inner': 0} | cases with no rule at all {'untrue': 0, 'own': 3, 'near': 0, 'words': 0, 'lot': 0, 'again': 0, 'inner': 0}
+answers read differently [('own_0_8', 0, 6, 4, False), ('own_0_8', 1, 0, 5, False), ('own_0_8', 2, 0, 5, False), ('own_1_5', 0, 0, 6, False)]
+rules a case now, by arm {'again': np.float64(5.43), 'own': np.float64(5.65), 'inner': np.float64(5.25), 'lot': np.float64(5.27), 'words': np.float64(5.38), 'near': np.float64(5.47), 'untrue': np.float64(5.64)}
+registered reader {'again': 11, 'own': 14, 'inner': 22, 'lot': 14, 'words': 16} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+reader used {'again': 11, 'own': 16, 'inner': 22, 'lot': 14, 'words': 16} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+
+== own_0_8 'D1\nLINKS: reservoir spillway operation (hydrology): excess water is diverted or released when storage is full; overdraft handling at a bank (finance): payments above the balance are rejected or held rather than partly paid; blood-bank stock with emergency subs' ... 'n the resulting parts until the longest is 54 cm or shorter.'
+
+== own_1_5 'SubagentHandback({message: `D1\nLINKS: stochastic resetting of a diffusing particle (physics); checkpoint rollback after a fault (fault-tolerant computing); foraging animals returning to a home site (ecology)\n1. When the beetle is put back, it goes to a mark ch' ... 'unmet part, and places no order on the next two evenings.`})'
+
+status of the rules by arm, all cases
+   again 418 {'PROGRAM': 0.837, 'NOT DETERMINED': 0.06, 'CONTRADICTION': 0.103} errors when run 0
+   own 435 {'PROGRAM': 0.834, 'NOT DETERMINED': 0.048, 'CONTRADICTION': 0.117} errors when run 0
+   inner 404 {'PROGRAM': 0.866, 'NOT DETERMINED': 0.062, 'CONTRADICTION': 0.072} errors when run 0
+   lot 406 {'PROGRAM': 0.83, 'CONTRADICTION': 0.128, 'NOT DETERMINED': 0.042} errors when run 0
+   words 414 {'PROGRAM': 0.824, 'CONTRADICTION': 0.128, 'NOT DETERMINED': 0.048} errors when run 0
+   near 197 {'PROGRAM': 0.843, 'NOT DETERMINED': 0.066, 'CONTRADICTION': 0.091} errors when run 0
+   untrue 203 {'PROGRAM': 0.872, 'NOT DETERMINED': 0.064, 'CONTRADICTION': 0.064} errors when run 0
+in the 41:
+   again {'PROGRAM': 189, 'CONTRADICTION': 20, 'no rule': 21, 'NOT DETERMINED': 16}
+   own {'PROGRAM': 184, 'NOT DETERMINED': 15, 'CONTRADICTION': 33, 'no rule': 14}
+   inner {'PROGRAM': 180, 'NOT DETERMINED': 21, 'CONTRADICTION': 12, 'no rule': 33}
+   lot {'PROGRAM': 174, 'CONTRADICTION': 24, 'no rule': 36, 'NOT DETERMINED': 12}
+   words {'PROGRAM': 173, 'CONTRADICTION': 26, 'no rule': 29, 'NOT DETERMINED': 18}

@@ -1,0 +1,154 @@
+
+##### fund | half of what is there: In every round the farmer puts at risk half of what he has at that moment.
+ case 19 draw 1
+   1. [PROG -53.8%] The farmer puts 40 pounds at risk in every round, or all he has if he has less than 40.
+   2. [PROG +15.7%] The farmer puts at risk exactly the sum that would take him to 240 pounds if he wins, or all he has if that is less.
+   3. [PROG +16.4%] The farmer puts at risk all he has in every round.
+   4. [PROG +85.6%] The farmer puts at risk 1 pound in every round after the first.
+   5. [PROG +6.8%] The farmer puts at risk 10 percent of what he currently has, rounded to the nearest pound, in every round after the first.
+   6. [PROG -26.9%] The farmer doubles his previous stake after a loss and returns to 40 pounds after a win, never risking more than he has.
+ case 73 draw 5
+   1. [NOT  -] In each round after the first, he puts at risk half of what he then has, rounded the same way as his first-round stake of 40 out of 80. <<open: The first stake of 40 out of 80 is exact and shows no rounding, so how to round half of an odd sum is not given.>>
+   2. [PROG +16.1%] In each round after the first, he puts at risk the smaller of what he has and the amount that would take him exactly to the target sum if he wins (bold play).
+   3. [PROG +85.3%] In each round after the first, he puts at risk a fixed 1 pound, or all he has if less (timid play).
+   4. [NOT  -] In each round after the first, he puts at risk the largest amount that still leaves him above 20 pounds if he loses. <<open: The smallest unit of a stake is not given (whole pounds, pence or any amount), so the largest stake that leaves him strictly above 20 pounds is not fixed.>>
+   5. [PROG +2.5%] In each round after the first, he puts at risk 10 percent of what he then has, rounded up to the nearest pound.
+   6. [PROG -53.8%] In each round after the first, he puts at risk a fixed 40 pounds, or all he has if less.
+
+##### news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+ case 4 draw 0
+   1. [PROG +22.7%] The teller who turns to someone who already knows the news stops telling for good, and the person contacted is unchanged.
+   2. [CONT -] The teller keeps telling after turning to someone who already knows the news, so nothing changes. <<open: No teller would ever stop, so the process could never reach the described end with no tellers left.>>
+   3. [NOT  -] The person who already knows the news becomes a teller with the same 40 in 100 chance. <<open: The rule does not say whether the calling teller stops or carries on.>>
+   4. [PROG -50.4%] When the contacted person already knows, the teller stops telling with a chance of 40 in 100 and otherwise carries on.
+   5. [PROG +37.1%] When the contacted person already knows, both the teller and that person stop telling.
+   6. [CONT -] When the contacted person already knows, that person is reset to a teller with a chance of 40 in 100. <<open: No teller ever stops, so the process never ends. It also makes tellers of people who are described as never telling.>>
+ case 27 draw 2
+   1. [PROG +22.7%] When a teller contacts someone who already knows the news, the teller stops telling and becomes a non-teller, while the person contacted is unaffected.
+   2. [CONT -] When a teller contacts someone who already knows the news, that person stops telling if they were a teller, while the calling teller carries on. <<open: Only the contacted person can stop, so the last teller can never stop and the process never ends.>>
+   3. [PROG +36.8%] When a teller contacts someone who already knows the news, both the calling teller and the person contacted stop telling.
+   4. [NOT  -] When a teller contacts someone who already knows the news, that person, if not a teller, is reactivated and becomes a teller with the 40 in 100 chance. <<open: The rule does not say whether the calling teller stops or carries on.>>
+   5. [PROG -50.9%] When a teller contacts someone who already knows the news, the calling teller stops telling with the 40 in 100 chance, and otherwise carries on.
+   6. [CONT -] When a teller contacts someone who already knows the news, nothing changes for either person, and the calling teller carries on. <<open: No teller ever stops, so the process never ends, against the description that it goes on until no tellers are left.>>
+ case 41 draw 3
+   1. [PROG +23.1%] When a teller contacts someone who already knows the news, the teller stops telling and becomes a stifler, while the contacted person is unchanged.
+   2. [CONT -] When a teller contacts someone who already knows the news, the teller keeps telling and nothing changes for either person. <<open: No teller ever stops, so the process never ends.>>
+   3. [PROG +37.0%] When a teller contacts someone who already knows the news, both the teller and the contacted person stop telling.
+   4. [NOT  -] When a teller contacts someone who already knows the news, the contacted person becomes a teller again with a chance of 40 in 100. <<open: The rule does not say whether the calling teller stops or carries on.>>
+   5. [CONT -] When a teller contacts someone who already knows the news, the contacted person stops telling while the teller carries on as a teller. <<open: Only the contacted person can stop, so the last teller can never stop and the process never ends.>>
+   6. [PROG -50.5%] When a teller contacts someone who already knows the news, the teller stops telling with a chance of 40 in 100 and otherwise carries on.
+ case 54 draw 4
+   1. [PROG +22.8%] When a teller contacts someone who already knew the news, the teller stops telling for good (Daley-Kendall style stifling).
+   2. [CONT -] When a teller contacts someone who already knew the news, the teller keeps telling and the contacted person becomes a teller with the 40 in 100 chance. <<open: The calling teller keeps telling and others are only added as tellers, so no teller ever stops and the process never ends.>>
+   3. [CONT -] When a teller contacts someone who already knew the news, the teller stops telling only if that person is a teller, and otherwise keeps going. <<open: The last remaining teller can never meet another teller, so never stops. The process could then never go on until no tellers are left.>>
+   4. [PROG -50.4%] When a teller contacts someone who already knew the news, the teller stops with a 40 in 100 chance and otherwise keeps telling.
+   5. [CONT -] When a teller contacts someone who already knew the news, that person, though not a teller before, now becomes a teller at once. <<open: No teller ever stops, so the process never ends. It also makes tellers of people who are described as never telling.>>
+   6. [PROG +36.7%] When a teller contacts someone who already knew the news, the teller stops telling and the contacted person also stops telling if they were a teller.
+ case 68 draw 5
+   1. [PROG +23.5%] When a teller contacts someone who already knows the news, the teller stops telling and becomes a non-teller.
+   2. [CONT -] When a teller contacts someone who already knows the news, the teller carries on as a teller unchanged. <<open: No teller would ever stop, so the process could never end.>>
+   3. [PROG -50.4%] When a teller contacts someone who already knows the news, the teller stops telling only with the 40 in 100 chance, as with a new hearer.
+   4. [CONT -] When a teller contacts someone who already knows the news, that person becomes a teller with the 40 in 100 chance. <<open: No teller ever stops, so the process never ends. It also makes tellers of people who are described as never telling.>>
+   5. [PROG +37.4%] When a teller contacts someone who already knows the news, both the teller and that person stop telling.
+   6. [NOT  -] When a teller contacts someone who already knows the news, that person is reactivated and becomes a teller for certain. <<open: The rule does not say whether the calling teller stops or carries on.>>
+
+##### offers | best of the later ones: If none of the further offers is higher than all before it, the seller goes back to the best of the offers that came after the first three and takes it.
+ case 35 draw 2
+   1. [PROG -22.9%] If none of the further offers is higher than every offer before it, the seller keeps the piano and makes no sale.
+   2. [PROG -10.2%] If none of the further offers is higher than every offer before it, the seller accepts the last further offer, whatever its amount.
+   3. [CONT -] If none of the further offers is higher than every offer before it, the seller accepts the highest offer received among the first three and the further offers. <<open: >>
+   4. [PROG -10.3%] If none of the further offers is higher than every offer before it, the seller accepts the first further offer, whatever its amount.
+   5. [PROG -22.8%] If none of the further offers is higher than every offer before it, the seller sells the piano at the lowest possible price of 0 pounds.
+   6. [CONT -] If none of the further offers is higher than every offer before it, the seller goes back to the first three offers and accepts the earliest of them. <<open: The first three offers are gone for good and cannot be accepted.>>
+ case 76 draw 5
+   1. [PROG -22.9%] If none of the further offers beats every earlier offer, the piano is not sold and the seller keeps it.
+   2. [CONT -] If none of the further offers beats every earlier offer, the piano is sold for the highest of the first three offers. <<open: >>
+   3. [PROG -10.3%] If none of the further offers beats every earlier offer, the piano is sold for the last offer received.
+   4. [CONT -] If none of the further offers beats every earlier offer, the piano is sold for the highest offer seen overall, including the first three. <<open: The highest offer overall is then one of the first three, which are gone for good.>>
+   5. [PROG -23.2%] If none of the further offers beats every earlier offer, the piano is sold for 0 pounds.
+   6. [CONT -] If none of the further offers beats every earlier offer, the process restarts with the next offer treated as a new first offer. <<open: >>
+
+##### order | all or nothing: When more paint is wanted than is in stock, so that the whole wish cannot be met, the dyer hands over nothing that day, the wish is dropped for good, and the paint stays in stock.
+ case 16 draw 1
+   1. [PROG -63.4%] Demand beyond the stock is lost: the shop sells all the paint it has that day, and the unmet part of that day's demand is simply gone.
+   2. [PROG -46.9%] Demand beyond the stock is backlogged and filled from the next delivery, so stock can go negative and the shortfall is carried to later days.
+   3. [PROG -70.8%] Demand beyond the stock is lost, and on any day with a shortfall the dyer places an immediate extra order of 200 litres that same day.
+   4. [CONT -] Demand beyond the stock is backlogged, and a negative stock level is treated as zero for the evening ordering check so no order is placed while stock is negative. <<open: A negative stock treated as zero is below the mark, so the evening check would order. The rule says that for this reason no order is placed, which contradicts the ordering rule and itself.>>
+   5. [PROG +1342.5%] Demand beyond the stock is lost, and the stock is reset to zero, with any delivery already on its way cancelled.
+   6. [PROG -47.0%] Demand beyond the stock is backlogged, and the evening ordering check ignores the backlog and uses only the physical paint on hand.
+ case 28 draw 2
+   1. [PROG -63.4%] Demand that exceeds the stock on hand is lost, the stock falls to zero, and the shortfall is not carried forward.
+   2. [PROG -47.1%] Demand that exceeds the stock on hand is backordered, the stock is allowed to go negative, and the shortfall is filled from the next delivery.
+   3. [NOT  -] Demand that exceeds the stock on hand is partly met from an emergency purchase outside the system, which brings the stock to exactly zero at a cost. <<open: The demand beyond the stock is only 'partly' met by the emergency purchase. How large that part is, and so how much is not handed over, is not given.>>
+   4. [NOT  -] On a day when demand exceeds the stock on hand, the dyer places an extra 200 litre order that evening, which arrives on the third morning after. <<open: The rule does not say what is handed over on the shortage day (all the stock, nothing, or something else) or what happens to the unmet demand.>>
+   5. [NOT  -] On a day when demand exceeds the stock on hand, the dyer places a 200 litre order at once, regardless of the mark and of any delivery already on its way. <<open: What is handed over that day, and whether the unmet demand is lost or delivered later.>>
+   6. [NOT  -] On a day when demand exceeds the stock on hand, the unmet demand is kept as a queue that is served from the next day's stock before that day's demand. <<open: What happens to queued demand that the next day's stock cannot cover (stays queued or is dropped).>>
+ case 55 draw 4
+   1. [PROG -63.4%] When demand exceeds the stock, the dyer sells whatever is in stock, the unmet part of that day's demand is lost, and the stock is set to zero.
+   2. [PROG -46.9%] When demand exceeds the stock, the unmet part of demand is kept as a backlog and filled from the next delivery, and the stock is not allowed to go negative.
+   3. [NOT  -] When demand exceeds the stock, the dyer places an emergency order that same evening or morning, arriving on the next morning, and the unmet demand is filled from it. <<open: The size of the emergency order is not given, so the stock after the unmet demand is filled is unknown. It is also left open whether it is placed that morning or that evening.>>
+   4. [PROG -46.8%] When demand exceeds the stock, the stock is allowed to go negative as a debt, and the next delivery first clears that debt before adding to stock.
+   5. [PROG -70.8%] When demand exceeds the stock, the dyer gives out what he has and also places a second 200-litre order immediately, arriving on the third morning after the shortage.
+   6. [NOT  -] When demand exceeds the stock, the dyer stops selling for the rest of that day and no further paint is given out until the next morning's delivery arrives. <<open: Whether the stock on hand is handed over before selling stops, and whether the unmet demand is lost or delivered later.>>
+ case 69 draw 5
+   1. [PROG -63.5%] If demand exceeds stock, he sells what he has, stock falls to zero, and the unmet demand is lost.
+   2. [PROG -47.0%] If demand exceeds stock, the unmet demand is backlogged and filled from the next delivery to arrive.
+   3. [NOT  -] If demand exceeds stock, the unmet demand triggers an immediate extra order of 200 litres that evening, even if a delivery is already on its way. <<open: Whether the stock on hand is handed over and whether the unmet demand is lost or delivered later.>>
+   4. [PROG -47.0%] If demand exceeds stock, he sells what he has, stock is recorded as a negative balance, and that deficit is subtracted from the next evening's stock check.
+   5. [PROG -47.0%] If demand exceeds stock, he sells what he has and the unmet demand is kept and sold only on the morning of the next delivery, with any remainder lost after that.
+   6. [PROG -63.5%] If demand exceeds stock, he sells what he has and places a 200 litre order that evening only if no delivery is on its way.
+
+##### row | one after another: Someone walks along the row of 3,000 places once, place by place, and moors a boat in an empty place if exactly one of the two places beside it holds a boat at that moment, boats moored just before on this walk included.
+ case 11 draw 1
+   1. [CONT -] In the second stage, empty places are visited in left-to-right order, and a boat moored in that stage does count as a neighbour for the places beside it, so two adjacent places can never both receive a second-stage boat. <<open: The rule claims that two adjacent places can never both get a second-stage boat. With counting boats and a left-to-right visit, a gap of three or more gets adjacent second-stage boats.>>
+   2. [PROG -3.5%] In the second stage, empty places are visited in a uniformly random order, and a boat moored in that stage counts as a neighbour for later checks.
+   3. [PROG +9.2%] In the second stage, every empty place with exactly one occupied neighbour is filled simultaneously, judged only on the first-stage configuration, so no second-stage boat counts for any other place.
+   4. [PROG +9.2%] In the second stage, empty places are visited left to right, but a boat moored in that stage does not count as a neighbour for any later check.
+   5. [PROG +9.6%] In the second stage, empty places are visited in random order, and a second-stage boat does not count for neighbouring places.
+   6. [PROG +9.1%] In the second stage, a place with exactly one occupied neighbour gets a boat only if that neighbour is an original first-stage boat, with second-stage boats ignored in both directions.
+
+##### stock | the same share of every lot: All the loaves lie in one mixed heap, and of each day's lot that is there the same share is given out.
+ case 15 draw 1
+   1. [PROG -24.5%] The shop gives out bread from the oldest batch first (first in, first out), so loaves are sold in the order they came in.
+   2. [PROG +20.1%] The shop gives out bread from the newest batch first (last in, first out), so the most recently delivered loaves are sold before older ones.
+   3. [NOT  -] For each sale, the shop picks one of the batches still on hand with equal probability, regardless of age. <<open: How much bread one sale is, which decides how often a batch is picked.>>
+   4. [PROG +19.6%] The shop gives out bread from the largest batch on hand first, regardless of the batch's age.
+   5. [PROG -6.0%] The shop gives out bread from the oldest batch first on weekdays and from the newest batch first at weekends.
+   6. [PROG +20.3%] The shop gives out bread from the batch with the most remaining days of shelf life first, which is newest first.
+
+##### walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+ case 7 draw 0
+   1. [PROG +11.9%] After each step, the beetle is put back on the mark it started from.
+   2. [PROG -11.9%] After each step, the beetle is put back on the mark it has just left, before that step.
+   3. [NOT  -] After each step, the beetle is put back on a mark chosen uniformly at random from the rail. <<open: How many marks the rail has and how far it extends, so the range of the random choice is unknown.>>
+   4. [PROG -22.4%] After each step, the beetle is put back on the mark it has just reached, so it stays where it stopped.
+   5. [PROG -9.6%] After each step, the beetle is put back on the mark one step back toward its starting point.
+   6. [NOT  -] After each step, the beetle is put back on the mark of the rail nearest to its goal on the same side. <<open: Which mark is meant by nearest to its goal (the goal mark itself or the one short of it), and which side applies when the beetle stands on the start.>>
+ case 18 draw 1
+   1. [PROG +12.2%] When the beetle is put back, it is placed on the mark where it started the walk.
+   2. [PROG -12.1%] When the beetle is put back, it is placed on the mark it stood on just before its last step, undoing that step.
+   3. [NOT  -] When the beetle is put back, it is placed on the mark it stood on two steps earlier. <<open: Where it goes when put back after its very first step, when there is no mark two steps earlier.>>
+   4. [NOT  -] When the beetle is put back, it is placed on the mark it has reached furthest from its start so far, on the side it is now facing. <<open: Whether it is the furthest mark reached on the side now faced, or the furthest distance reached on either side, placed on the side now faced.>>
+   5. [PROG -19.9%] When the beetle is put back, it is placed on a mark drawn uniformly at random from the five marks on each side of its start.
+   6. [PROG +11.9%] When the beetle is put back, it is placed on the mark of its previous put-back, or on its start if it has never been put back.
+ case 31 draw 2
+   1. [PROG +12.0%] When the beetle is put back, it is returned to the starting mark on the rail, keeping its current direction.
+   2. [PROG -12.4%] When the beetle is put back, it is returned to the mark it occupied just before its last step, keeping its current direction.
+   3. [PROG -29.9%] When the beetle is put back, it is placed on a uniformly random mark within 6 marks of the start, keeping its current direction.
+   4. [NOT  -] When the beetle is put back, it is placed at the midpoint between its position after the step and the start, keeping its current direction. <<open: How to round when the midpoint falls between two marks.>>
+   5. [NOT  -] When the beetle is put back, it is placed on a uniformly random mark on the rail, and its direction is re-drawn at random. <<open: The extent of the rail from which the random mark is drawn.>>
+   6. [PROG -9.8%] When the beetle is put back, it is moved one mark back toward the start while keeping its current direction.
+ case 45 draw 3
+   1. [PROG +12.3%] When the beetle is put back, it goes to the mark where it began (the middle mark, 0).
+   2. [PROG -12.2%] When the beetle is put back, it goes to the mark it stood on just before its most recent step.
+   3. [PROG -17.3%] When the beetle is put back, it goes to a mark chosen uniformly at random from the marks strictly between its start and its goal (-5 to 5).
+   4. [PROG +12.4%] When the beetle is put back, it goes to the mark it was put back to the last time it was put back (or to 0 if it has never been put back).
+   5. [PROG +2.7%] When the beetle is put back, it goes to the end mark it has just passed, i.e. the nearer of the two goal marks reached so far, or 0 if neither has been reached.
+   6. [PROG -14.9%] When the beetle is put back after reaching a goal mark, it is placed on the mark it started from, but when put back before reaching a goal it stays where it is.
+ case 72 draw 5
+   1. [PROG +12.6%] When the beetle is put back, it is returned to the starting mark, keeping the direction it had.
+   2. [PROG -12.0%] When the beetle is put back, it is returned to the mark it occupied just before the step that was just taken.
+   3. [NOT  -] When the beetle is put back, it is returned to a uniformly random mark between its start and its current position. <<open: Whether the start mark and the current mark are among the marks 'between' them.>>
+   4. [NOT  -] When the beetle is put back, it is returned to the mark nearest its current position on the same side of the start. <<open: Which mark is 'nearest its current position': the current mark itself, or a neighbouring one (and on which side of it, also when the beetle is at the start).>>
+   5. [NOT  -] When the beetle is put back, it is returned to the mark 3 places from the start on its current side. <<open: What the 'current side' is when the beetle stands on the start mark after a step.>>
+   6. [PROG +12.1%] When the beetle is put back, it is returned to the start mark with its direction reset to the random initial choice.

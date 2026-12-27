@@ -1,0 +1,25 @@
+rules 2477 reader differences 2 [('own_1_5', 0, 'number of rules', 0, 6), ('own_1_5', 3, 'When demand exceeds stock, the dyer hands out what he has, loses the unmet part,', 'When demand exceeds stock, the dyer hands out what he has, loses the unmet part,')] | rules with continuation lines 0 | rules beyond six 0
+own note in view (inner) 41 not 36 | lot 15 words 21
+all 77 kinds 12 {'again': (33, np.float64(0.429)), 'own': (39, np.float64(0.506)), 'inner': (44, np.float64(0.571)), 'lot': (38, np.float64(0.494)), 'words': (41, np.float64(0.532))} wrong {'again': 9, 'own': 7, 'inner': 5, 'lot': 7, 'words': 7}
+in 41 kinds 10 {'again': (11, np.float64(0.268)), 'own': (16, np.float64(0.39)), 'inner': (22, np.float64(0.537)), 'lot': (14, np.float64(0.341)), 'words': (16, np.float64(0.39))} wrong {'again': 8, 'own': 6, 'inner': 4, 'lot': 5, 'words': 6}
+out 36 kinds 5 {'again': (22, np.float64(0.611)), 'own': (23, np.float64(0.639)), 'inner': (22, np.float64(0.611)), 'lot': (24, np.float64(0.667)), 'words': (25, np.float64(0.694))} wrong {'again': 1, 'own': 1, 'inner': 1, 'lot': 2, 'words': 1}
+  all: inner less again +0.143 [-0.038, +0.324]
+  all: inner less lot +0.078 [-0.071, +0.227]
+  all: inner less words +0.039 [-0.122, +0.200]
+  all: inner less own +0.065 [-0.081, +0.211]
+  all: lot less again +0.065 [-0.056, +0.186]
+  all: own less again +0.078 [-0.051, +0.207]
+  in: inner less again +0.268 [+0.038, +0.499]
+  in: inner less lot +0.195 [+0.013, +0.378]
+  in: inner less words +0.146 [-0.028, +0.321]
+  in: inner less own +0.146 [-0.070, +0.363]
+  in: lot less again +0.073 [-0.070, +0.216]
+  in: own less again +0.122 [-0.064, +0.308]
+  out: inner less again +0.000 [-0.366, +0.366]
+  out: inner less lot -0.056 [-0.401, +0.290]
+  out: inner less words -0.083 [-0.426, +0.259]
+  out: inner less own -0.028 [-0.279, +0.223]
+  out: lot less again +0.056 [-0.223, +0.334]
+  out: own less again +0.028 [-0.195, +0.250]
+sub 36 {'again': np.float64(0.417), 'own': np.float64(0.556), 'inner': np.float64(0.611), 'lot': np.float64(0.417), 'words': np.float64(0.5), 'near': np.float64(0.694), 'untrue': np.float64(0.528)}
+cells equal to outcomes.json 457 of 457

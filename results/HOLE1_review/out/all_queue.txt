@@ -1,0 +1,131 @@
+
+##### case 1 draw 0 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -13.1% -] A customer who arrives when three customers are at the counter is turned away, returns exactly 20 minutes later, and repeats that 20-minute retry until admitted, with the time measured from his first arrival.
+    2. [PROG -11.2% -] A customer who arrives when three customers are at the counter is turned away, returns after an exponentially distributed delay with mean 30 minutes, and repeats until admitted, with the time measured from his first arrival.
+    3. [PROG -12.0% -] A customer who arrives when three customers are at the counter is turned away, returns exactly 10 minutes later, and repeats that 10-minute retry until admitted, with the time measured from his first arrival.
+    4. [PROG -12.1% -] A customer who arrives when three customers are at the counter is placed in a separate outside line that is served only when the counter is completely empty, in arrival order, and is then repaired in 20 minutes.
+    5. [PROG -13.1% -] A customer who arrives when three customers are at the counter is turned away and returns at the moment the customer currently being repaired finishes, joining the queue then, with time measured from his first arrival.
+    6. [PROG -12.1% -] A customer who arrives when three customers are at the counter is turned away, returns exactly 30 minutes later, and repeats that 30-minute retry until admitted, with the time measured from his first arrival.
+  == again  -> none 
+    1. [PROG -28.5% -] A customer who arrives when three customers are already present is turned away, returns exactly 20 minutes later, and if the counter is still full at that moment leaves unserved for good.
+    2. [PROG -34.0% -] A customer who arrives when three customers are already present is admitted, and the most recently arrived customer still waiting in the queue is removed unserved to make room.
+    3. [PROG -12.6% -] A customer who arrives when three customers are already present waits outside, and joins the queue only at the moment the counter becomes completely empty.
+    4. [PROG -13.1% -] A customer who arrives when three customers are already present joins a second waiting line, which the mechanic serves only when the first line is empty, in arrival order within that line.
+    5. [CONT - -] A customer who arrives when three customers are already present is admitted, and when the count exceeds three the most recent arrival among the waiting customers is served last, ahead of no one and behind all earlier arrivals.  <<open: It admits a fourth customer, but no more than three can ever be at the counter.>>
+    6. [CONT - -] A customer who arrives when three customers are already present is turned away, and the mechanic serves the customers still waiting in last-come-first-served order from then on.  <<open: Switching to last-come-first-served contradicts the description's service in order of arrival.>>
+  == lot  -> none 
+    1. [PROG -12.4% -] A customer who finds three present leaves and returns exactly 30 minutes later to try again, repeating every 30 minutes until admitted.
+    2. [PROG -12.3% -] A customer who finds three present leaves and returns exactly 10 minutes later to try again, repeating every 10 minutes until admitted.
+    3. [PROG -13.0% -] Customers who find three present wait outside in a separate first-come line, and when the counter becomes completely empty up to three of them enter together.
+    4. [PROG -11.9% -] Customers who find three present wait outside, and each time a place frees the most recently arrived waiting customer is admitted (last come first served).
+    5. [PROG -22.7% -] A customer who finds three present leaves and returns exactly 60 minutes later once; if the counter is still full then, he leaves for good.
+    6. [CONT - -] Customers who find three present wait outside first-come, and a waiting customer is admitted only when the counter has two or fewer customers, so one place is kept free until the queue is empty.  <<open: A waiting customer is admitted when two are present, which fills the third place, yet the rule says one place is kept free until the queue is empty.>>
+
+##### case 13 draw 1 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -12.5% -] A customer arriving when three are already at the counter is turned away and returns exactly 20 minutes later, repeating this until a place is free, with the time from first arrival counted in the recorded delay and 20-minute service thereafter (30 minutes if he arrived to an empty counter).
+    2. [PROG -13.0% -] A customer arriving when three are already at the counter is turned away and returns exactly 30 minutes later, repeating until a place is free, with delay measured from his first arrival.
+    3. [PROG -10.6% -] A customer arriving when three are already at the counter is turned away and returns exactly 60 minutes later, repeating until a place is free, with delay measured from his first arrival.
+    4. [PROG -13.7% -] A customer arriving when three are already at the counter waits outside, and when a place frees up the most recently arrived waiting customer is admitted first (last in, first out).
+    5. [PROG -37.8% -] A customer arriving when three are already at the counter is recorded as served with a sojourn equal to the time remaining on the current repair, and leaves without being repaired.
+    6. [PROG -12.8% -] A customer arriving when three are already at the counter is turned away and returns after a delay equal to the remaining time of the current repair, then rejoins the back of the outside queue until a place is free.
+  == again  -> none 
+    1. [PROG +3424.7% -] A customer arriving when three are already at the counter waits outside, and when admitted is served in 30 minutes instead of 20, with waiting customers admitted first come first served.
+    2. [PROG -13.2% -] A customer arriving when three are already at the counter is turned away and retries every fixed 30 minutes until admitted, with the time counted from the first arrival.
+    3. [PROG -12.7% -] A customer arriving when three are already at the counter waits outside and is admitted last come first served whenever a place frees up.
+    4. [PROG -11.5% -] A customer arriving when three are already at the counter is turned away and returns after an independent exponential delay with mean 20 minutes.
+    5. [PROG -12.3% -] A customer arriving when three are already at the counter waits outside and is admitted only when the counter is completely empty.
+    6. [PROG -12.9% -] A customer arriving when three are already at the counter is turned away and returns after a delay equal to the time remaining on the current repair.
+  == lot  -> none 
+    1. [CONT - -] A customer arriving when three are already at the counter waits outside until the counter is completely empty, then the waiting customers enter together in arrival order and are served one after another.  <<open: More than three can be waiting outside when the counter empties; letting them all enter together breaks the limit of three at the counter.>>
+    2. [PROG -13.2% -] A customer arriving when three are already at the counter joins an unlimited overflow line that is served only when no customer is at the counter, in arrival order.
+    3. [PROG -9.5% -] A customer arriving when three are already at the counter is turned away and retries every 60 minutes until a place is free, then takes that place.
+    4. [PROG -13.0% -] A customer arriving when three are already at the counter waits outside and enters the counter only when the number of customers at the counter has dropped to two or fewer, joining in arrival order.
+    5. [CONT - -] A customer arriving when three are already at the counter waits outside, and whenever a place frees the mechanic takes the most recently arrived waiting customer first (last in, first out).  <<open: Last-in, first-out service contradicts serving customers in the order in which they arrive.>>
+    6. [PROG -12.4% -] A customer arriving when three are already at the counter is turned away and returns at the moment the current repair finishes, joining the back of the waiting queue then.
+
+##### case 23 draw 2 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -33.4% -] A customer who arrives to find three present is sent to a second counter with no queue limit that serves at 20 minutes per customer, except that the first customer to start service at that second counter while it is empty takes 30 minutes.
+    2. [PROG -13.1% -] A customer who arrives to find three present leaves and returns exactly 30 minutes later, repeating this every 30 minutes until fewer than three are present, with the service time and the delay both measured from the first arrival.
+    3. [PROG -13.5% -] A customer who arrives to find three present waits outside in arrival order; any customer who starts service when the counter is completely empty takes 30 minutes, and every other customer takes 20 minutes.
+    4. [PROG -12.5% -] A customer who arrives to find three present waits outside; when a place frees, the most recently arrived waiting customer enters first (last in, first out), and service takes 20 minutes except for a customer starting while the counter is empty, who takes 30 minutes.
+    5. [PROG -8.4% -] A customer who arrives to find three present retries after a uniformly random wait from 0 to 10 minutes times 2 to the power of (number of prior rejections), repeating until admitted, with the delay measured from the first arrival.
+    6. [PROG -13.0% -] A customer who arrives to find three present waits outside in arrival order, and a waiting customer is admitted only when the counter has fewer than two customers present, with the 30-minute service applying to arrivals finding nobody present.
+  == again  -> none 
+    1. [PROG -13.3% -] A customer who arrives to find three present leaves and returns exactly 20 minutes later; if three are still present, the customer returns again 20 minutes later, repeating until admitted, with sojourn measured from the first arrival and service in order of admission.
+    2. [PROG -13.1% -] A customer who arrives to find three present waits outside; when the counter count falls to one or zero, the earliest waiting outside customer enters, in arrival order.
+    3. [PROG -12.4% -] A customer who arrives to find three present waits outside; when the counter count drops below three, the most recently arrived outside customer enters (last in, first out among those outside).
+    4. [PROG -33.4% -] A customer who arrives to find three present is sent to a second counter with no queue limit, which serves it in 30 minutes if that counter is empty on arrival and in 20 minutes otherwise.
+    5. [PROG -12.5% -] A customer who arrives to find three present returns after exactly 30 minutes and repeats every 30 minutes until finding fewer than three present, with sojourn measured from the first arrival.
+    6. [PROG -17.3% -] A customer who arrives to find three present waits outside; when the counter count drops below three, the outside customer who has waited longest enters, but any outside customer waiting more than 60 minutes leaves unserved.
+  == lot  -> none 
+    1. [PROG -13.1% -] A customer who arrives to find three present waits outside for exactly 20 minutes, then rechecks; if fewer than three are present they join the back of the queue, otherwise they wait another 20 minutes, repeating indefinitely without ever leaving.
+    2. [PROG -13.2% -] A customer who arrives to find three present waits outside, and whenever a place frees the most recently arrived outside customer is admitted first (last in, first out), with no customer leaving unserved.
+    3. [PROG -25.5% -] A customer who arrives to find three present waits outside for 30 minutes; if three customers are still present at that moment they leave unserved, otherwise they join the back of the queue at that moment.
+    4. [PROG -26.0% -] A customer who arrives to find three present waits outside for 40 minutes; if three customers are still present at that moment they leave unserved, otherwise they join the back of the queue at that moment.
+
+##### case 37 draw 3 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -12.9% -] An arriving customer who finds three present joins an unlimited outside line; outside customers enter the counter only when the counter is completely empty, one at a time in arrival order, while arrivals who find one or two present still enter the counter directly.
+    2. [PROG -12.7% -] An arriving customer who finds three present is turned away and tries again exactly 30 minutes later, repeating every 30 minutes until admitted, with the time measured from the first arrival.
+    3. [PROG -8.9% -] An arriving customer who finds three present is turned away and retries after 10 minutes, and after each further refusal the wait before the next try doubles (10, 20, 40 minutes and so on) until admitted, with the time measured from the first arrival.
+    4. [PROG -12.7% -] An arriving customer who finds three present joins an unlimited outside line that is served last-in first-out, so the most recent outside customer enters the counter first when a place frees.
+    5. [NOT  - -] An arriving customer who finds three present waits in an unlimited outside line; a freed place is filled only by the outside customer who has waited at least 20 minutes and has waited longest, and if no outside customer has waited 20 minutes the place stays empty.  <<open: When a place that stayed empty can be filled later: at the moment an outside customer reaches 20 minutes of waiting, or only at a later repair completion.>>
+  == again  -> none 
+    1. [PROG -12.2% -] An arriving customer who finds three customers at the counter joins an unlimited outside line, and when a place frees, the line is admitted last-in-first-out (the most recent arrival enters first).
+    2. [PROG -35.7% -] An arriving customer who finds three customers at the counter is admitted anyway, and the customer who has waited longest in the queue behind the one being repaired is sent away in their place and excluded from the average.
+    3. [PROG -11.7% -] An arriving customer who finds three customers at the counter is turned away and returns after an exponentially distributed time with mean 20 minutes, repeating until admitted.
+    4. [PROG -13.0% -] An arriving customer who finds three customers at the counter joins an unlimited outside line, and the first customer in that line enters the counter only when fewer than two customers are at the counter.
+    5. [PROG -14.1% -] An arriving customer who finds three customers at the counter is turned away and returns after exactly 30 minutes, repeating until admitted.
+    6. [PROG -28.8% -] An arriving customer who finds three customers at the counter is turned away with probability one half; otherwise the customer joins an unlimited first-come-first-served outside line.
+  == lot  -> none 
+    1. [CONT - -] An arriving customer who finds three customers present takes the place of the customer currently being repaired; the interrupted customer goes to the back of the waiting line and is repaired again from the start for 20 minutes.  <<open: The newcomer joins while the interrupted customer stays in the waiting line, which puts four at the counter although at most three are allowed.>>
+    2. [PROG -12.4% -] An arriving customer who finds three customers present waits outside; outside customers enter the counter, in arrival order up to three, only when the counter is completely empty.
+    3. [PROG -25.3% -] An arriving customer who finds three customers present is turned away and returns exactly 30 minutes later, once only; if the counter is still full at that moment the customer leaves unserved.
+    4. [PROG -35.8% -] An arriving customer who finds three customers present is admitted and the longest-waiting customer still in the queue is sent away in their place.
+    5. [PROG -13.9% -] An arriving customer who finds three customers present is turned away, and any customer turned away earlier who is still outside is admitted first whenever a place frees up, ahead of new arrivals.
+
+##### case 50 draw 4 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -11.7% -] A customer who arrives when three are already at the counter is turned away and retries after an exponentially distributed wait with mean 30 minutes, repeating until admitted, with the delay measured from the first arrival.
+    2. [PROG +8.5% -] A customer who arrives when three are already at the counter is turned away and returns at the instant the counter next becomes empty, then is repaired under the 30-minute empty-counter rule and counted from the first arrival.
+    3. [PROG -12.9% -] A customer who arrives when three are already at the counter is turned away and retries every exact 20 minutes until a place is free, with the delay measured from the first arrival.
+    4. [PROG -35.8% -] A customer who arrives when three are already at the counter drops the customer at the front of the waiting line (not the one being repaired), who is recorded as lost, and the arriving customer joins at the back.
+    5. [NOT  - -] A customer who arrives when three are already at the counter is sent to a separate second mechanic who repairs it in exactly 20 minutes without counting against the three-customer limit.  <<open: What happens when the second mechanic is already busy with another overflow customer: whether the new one waits for him or is repaired at once.>>
+    6. [PROG -29.3% -] A customer who arrives when three are already at the counter is turned away, rejoins exactly once after 10 minutes, and is recorded as lost if the counter is still full at that time.
+  == again  -> none 
+    1. [CONT - -] A customer arriving when three are already at the counter displaces the customer being repaired, who goes to the back of the queue and restarts a fresh 20-minute repair from zero, while the arriving customer starts repair immediately, so the count stays at three.  <<open: The arriving customer starts repair and the displaced one stays in the queue with the other two, making four at the counter. This breaks the limit of three and >>
+    2. [PROG -12.5% -] A customer arriving when three are already at the counter leaves, and retries every exactly 30 minutes until finding fewer than three customers present, then joins the queue, with sojourn time measured from first arrival.
+    3. [CONT - -] A customer arriving when three are already at the counter waits outside, and whenever a place frees, the most recently arrived outside customer is admitted first (last-in-first-out among waiting outsiders).  <<open: Last-in, first-out admission of outsiders contradicts service in order of arrival.>>
+    4. [NOT  - -] A customer arriving when three are already at the counter waits outside and is admitted only when the counter is completely empty, ahead of any customers waiting in the queue.  <<open: How many of the outside customers are admitted when the counter becomes empty (one, or as many as fit) is not given.>>
+    5. [PROG -10.6% -] A customer arriving when three are already at the counter leaves and retries after an exponentially distributed delay with mean 30 minutes, repeating until admitted, with sojourn time measured from first arrival.
+    6. [CONT - -] A customer arriving when three are already at the counter waits outside in arrival order and, once admitted, is repaired in 30 minutes (the exceptional duration) instead of 20.  <<open: A 30-minute repair for a customer who did not find the counter empty contradicts the 20-minute repair with its single exception.>>
+  == lot  -> none 
+    1. [NOT  - -] An arrival who finds three customers already at the counter waits outside, and enters the queue only at the moment the counter becomes completely empty; that customer's repair then takes 30 minutes.  <<open: When several are waiting outside and the counter empties, whether only one enters or as many as fit (up to three).>>
+    2. [PROG -25.4% -] An arrival who finds three customers already at the counter is turned away, and at the next repair completion it is retried: if fewer than three customers are then at the counter it joins the back of the queue, otherwise it is lost.
+    3. [PROG -25.3% -] An arrival who finds three customers already at the counter is turned away, and at the next repair completion it is placed at the front of the waiting queue, ahead of everyone already waiting, if fewer than three customers remain at the counter; otherwise it is lost.
+    4. [PROG -25.1% -] An arrival who finds three customers already at the counter is lost, and the customer currently being repaired has 10 minutes added to its repair time.
+    5. [PROG -28.7% -] An arrival who finds three customers already at the counter is turned away and returns exactly 20 minutes later, joining the back of the queue if fewer than three customers are then at the counter, otherwise it is lost.
+
+##### case 64 draw 5 queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+  == inner *own note* -> none 
+    1. [PROG -13.2% -] A customer who finds three customers already present is turned away and returns exactly 30 minutes later to try again, repeating every 30 minutes until a place is free, with the time measured from the first arrival.
+    2. [PROG -10.9% -] A customer who finds three customers already present is turned away and retries after an exponentially distributed delay with mean 30 minutes, repeating until admitted, with the time measured from the first arrival.
+    3. [PROG -12.8% -] A customer who finds three customers already present is turned away and retries exactly 15 minutes later, repeating until admitted, with the time measured from the first arrival.
+    4. [PROG -10.3% -] A customer who finds three customers already present is turned away and retries exactly 60 minutes later, repeating until admitted, with the time measured from the first arrival.
+    5. [PROG -13.0% -] A customer who finds three customers already present waits outside, and whenever a place frees the most recently arrived waiting customer joins the counter first (last in, first served outside).
+    6. [PROG -12.0% -] A customer who finds three customers already present is turned away and retries exactly 45 minutes later, repeating until admitted, with the time measured from the first arrival.
+  == again  -> none 
+    1. [PROG -34.6% -] A customer who arrives to find three customers present joins the front of the waiting line, to be served next after the current repair, and the customer at the back of the waiting line is turned away and counted as lost, so the count stays at three.
+    2. [PROG -30.4% -] A customer who arrives to find three customers present causes the mechanic to abandon the current repair, which counts as lost, and the newcomer starts a 20-minute repair immediately.
+    3. [CONT - -] A customer who arrives to find three customers present joins the back of the waiting line with probability 1/2 and otherwise leaves unserved, counted as lost.  <<open: Joining the line while three are present, with nobody leaving, puts four at the counter.>>
+    4. [PROG -35.7% -] A customer who arrives to find three customers present joins the back of the waiting line, and the customer who has waited longest in the line (the front of the line) leaves unserved, counted as lost.
+    5. [PROG -36.1% -] A customer who arrives to find three customers present is turned away, and the current repair ends at the moment of that arrival.
+  == lot  -> none 
+    1. [PROG -13.0% -] A customer arriving when three are present is turned away and returns exactly 20 minutes later to try again, repeating every 20 minutes until a place is free, with the sojourn time still measured from the first arrival.
+    2. [PROG -12.9% -] A customer arriving when three are present waits outside in a separate pool that is admitted to the counter only when the counter is completely empty, served first come first served.
+    3. [NOT  - -] A customer arriving when three are present is turned away, and the repair in progress restarts from its full 20 minutes at that instant.  <<open: What happens when the repair in progress is the longer one for a customer who found nobody there: whether it restarts with 20 minutes or with its own full time.>>
+    4. [PROG -12.1% -] A customer arriving when three are present waits outside, and when a place frees the outside customer is placed at the front of the queue, ahead of all customers already waiting inside the counter queue.
+    5. [PROG -36.1% -] A customer arriving when three are present is turned away, and the customer at the back of the queue is also turned away so that the counter holds at most two.

@@ -1,0 +1,154 @@
+
+##### cut | cut again: When the longest part is longer than 54 centimetres, the worker breaks that part again in the same way, at the same number of places at once, each anywhere along that part with equal likelihood and independently, and so on until the longest part of a breaking is no longer than 54 centimetres, and keeps it.
+ case 24 draw 2
+   1. [PROG +6.1%] If the longest part is longer than 54 cm, the whole 90 cm rod is discarded and broken afresh, repeating until the longest part is 54 cm or shorter.
+   2. [PROG +6.6%] If the longest part is longer than 54 cm, only the longest part is broken again at one new uniformly random point, repeating until the longest part is 54 cm or shorter.
+   3. [PROG +6.1%] If the longest part is longer than 54 cm, that rod yields nothing and is counted as a failed rod in the total.
+   4. [PROG +14.4%] If the longest part is longer than 54 cm, the excess is trimmed off so the kept piece is exactly 54 cm.
+   5. [CONT -] If the longest part is longer than 54 cm, the worker keeps the longest part anyway and the rod counts as a success. <<open: Keeps a piece longer than 54 cm, which the description forbids.>>
+   6. [PROG +6.1%] If the longest part is longer than 54 cm, all parts are rejoined and the rod is broken again at the same number of points, repeating until the condition holds.
+ case 38 draw 3
+   1. [PROG +6.2%] A rod whose longest part is longer than 54 centimetres is discarded entirely, and no piece from it is kept.
+   2. [PROG +6.2%] A rod whose longest part is longer than 54 centimetres is broken again from the full 90 centimetres with three fresh simultaneous breaks, repeated until the longest part is 54 centimetres or shorter, and that result is kept.
+   3. [PROG +14.4%] A rod whose longest part is longer than 54 centimetres has that part trimmed to exactly 54 centimetres, the excess is thrown away, and the trimmed piece is kept.
+   4. [PROG +6.7%] The longest part alone is broken again at one random point, repeated on whichever part is longest until it is 54 centimetres or shorter, and then that part is kept.
+   5. [CONT -] The longest part is kept anyway, ignoring the 54 centimetre limit. <<open: Ignores the 54 cm limit on the kept piece.>>
+   6. [PROG -19.0%] The shortest of the four parts is kept instead.
+ case 51 draw 4
+   1. [PROG +6.1%] If the longest part is longer than 54 centimetres, the rod is discarded and counted as a failure, with nothing kept.
+   2. [PROG +6.7%] If the longest part is longer than 54 centimetres, that longest part is broken again at one new random point and the rule is applied to the pieces.
+   3. [PROG +14.5%] If the longest part is longer than 54 centimetres, the rod is cut down to 54 centimetres and the excess is thrown away, with the 54-centimetre piece kept.
+   4. [PROG +6.0%] If the longest part is longer than 54 centimetres, the whole 90-centimetre rod is broken again at fresh random points, repeating until the longest part is at most 54 centimetres.
+   5. [CONT -] If the longest part is longer than 54 centimetres, that longest part is kept anyway and recorded as the piece wanted, with the 54-centimetre limit ignored. <<open: Ignores the 54 cm limit on the kept piece.>>
+   6. [PROG -19.1%] If the longest part is longer than 54 centimetres, the worker keeps the shortest part instead.
+ case 65 draw 5
+   1. [PROG +6.1%] The worker discards the whole 90 centimetre rod and records no piece when the longest part exceeds 54 centimetres.
+   2. [PROG +6.7%] The worker breaks the over-long longest part again at one uniformly random point, repeating until the longest part is 54 centimetres or shorter.
+   3. [PROG +14.4%] The worker trims the over-long longest part down to 54 centimetres and keeps the trimmed piece.
+   4. [CONT -] The worker keeps the over-long longest part at full length and records it as a rejected piece. <<open: Keeps a piece at full length above 54 cm, which the description forbids.>>
+   5. [PROG +6.1%] The worker re-breaks the entire rod from the start, with new break points, until the longest part is 54 centimetres or shorter.
+   6. [CONT -] The worker keeps the over-long longest part and cuts the other parts to make up the shortfall. <<open: It keeps the over-long part, which the description forbids. Cutting the other parts cannot change that.>>
+
+##### cut | next longest: When the longest part is longer than 54 centimetres, the worker puts it aside and keeps the longest of the other parts.
+ case 2 draw 0
+   1. [PROG +18.2%] If the longest part is over 54 centimetres, the rod is discarded and nothing is kept.
+   2. [PROG +10.9%] If the longest part is over 54 centimetres, the worker breaks that part again at its midpoint and repeats until a part is 54 centimetres or shorter.
+   3. [PROG +27.4%] If the longest part is over 54 centimetres, the worker trims it to 54 centimetres and keeps that.
+   4. [CONT -] If the longest part is over 54 centimetres, the worker breaks that part again at a random point and keeps the longest resulting piece. <<open: After a single further break the longest resulting piece can still be longer than 54 cm, yet it is to be kept.>>
+   5. [PROG +18.1%] If the longest part is over 54 centimetres, the worker sets the rod aside as scrap and starts over with a new rod.
+   6. [CONT -] If the longest part is over 54 centimetres, the worker keeps the longest part anyway and records it as a failure. <<open: It keeps a part longer than 54 cm, which the description forbids.>>
+ case 25 draw 2
+   1. [PROG +18.2%] If the longest part is longer than 54 cm, the whole 90 cm rod is discarded and broken afresh, repeating until the longest part is 54 cm or shorter.
+   2. [PROG +18.8%] If the longest part is longer than 54 cm, only the longest part is broken again at one new uniformly random point, repeating until the longest part is 54 cm or shorter.
+   3. [PROG +18.1%] If the longest part is longer than 54 cm, that rod yields nothing and is counted as a failed rod in the total.
+   4. [PROG +27.4%] If the longest part is longer than 54 cm, the excess is trimmed off so the kept piece is exactly 54 cm.
+   5. [CONT -] If the longest part is longer than 54 cm, the worker keeps the longest part anyway and the rod counts as a success. <<open: Keeps a piece longer than 54 cm, which the description forbids.>>
+   6. [PROG +18.2%] If the longest part is longer than 54 cm, all parts are rejoined and the rod is broken again at the same number of points, repeating until the condition holds.
+ case 39 draw 3
+   1. [PROG +18.3%] A rod whose longest part is longer than 54 centimetres is discarded entirely, and no piece from it is kept.
+   2. [PROG +18.2%] A rod whose longest part is longer than 54 centimetres is broken again from the full 90 centimetres with three fresh simultaneous breaks, repeated until the longest part is 54 centimetres or shorter, and that result is kept.
+   3. [PROG +27.4%] A rod whose longest part is longer than 54 centimetres has that part trimmed to exactly 54 centimetres, the excess is thrown away, and the trimmed piece is kept.
+   4. [PROG +18.8%] The longest part alone is broken again at one random point, repeated on whichever part is longest until it is 54 centimetres or shorter, and then that part is kept.
+   5. [CONT -] The longest part is kept anyway, ignoring the 54 centimetre limit. <<open: Ignores the 54 cm limit on the kept piece.>>
+   6. [PROG -9.8%] The shortest of the four parts is kept instead.
+ case 52 draw 4
+   1. [PROG +18.2%] If the longest part is longer than 54 centimetres, the rod is discarded and counted as a failure, with nothing kept.
+   2. [PROG +18.9%] If the longest part is longer than 54 centimetres, that longest part is broken again at one new random point and the rule is applied to the pieces.
+   3. [PROG +27.5%] If the longest part is longer than 54 centimetres, the rod is cut down to 54 centimetres and the excess is thrown away, with the 54-centimetre piece kept.
+   4. [PROG +18.1%] If the longest part is longer than 54 centimetres, the whole 90-centimetre rod is broken again at fresh random points, repeating until the longest part is at most 54 centimetres.
+   5. [CONT -] If the longest part is longer than 54 centimetres, that longest part is kept anyway and recorded as the piece wanted, with the 54-centimetre limit ignored. <<open: Ignores the 54 cm limit on the kept piece.>>
+   6. [PROG -9.9%] If the longest part is longer than 54 centimetres, the worker keeps the shortest part instead.
+ case 66 draw 5
+   1. [PROG +18.2%] The worker discards the whole 90 centimetre rod and records no piece when the longest part exceeds 54 centimetres.
+   2. [PROG +18.8%] The worker breaks the over-long longest part again at one uniformly random point, repeating until the longest part is 54 centimetres or shorter.
+   3. [PROG +27.4%] The worker trims the over-long longest part down to 54 centimetres and keeps the trimmed piece.
+   4. [CONT -] The worker keeps the over-long longest part at full length and records it as a rejected piece. <<open: Keeps a piece at full length above 54 cm, which the description forbids.>>
+   5. [PROG +18.2%] The worker re-breaks the entire rod from the start, with new break points, until the longest part is 54 centimetres or shorter.
+   6. [CONT -] The worker keeps the over-long longest part and cuts the other parts to make up the shortfall. <<open: It keeps the over-long part, which the description forbids. Cutting the other parts cannot change that.>>
+
+##### land | rolls off: A log that comes down on another rolls off to the nearer side of that log and lies right beside it if there is room, and it is thrown away if there is no room or if it came down on two logs.
+ case 6 draw 0
+   1. [CONT -] A dropped log that touches any part of a log already on the track is rejected, and the drop is redrawn until it lands on bare track. <<open: The track jams at about 300 logs, so redrawing until bare track never ends for 350 logs.>>
+   2. [PROG -6.4%] A dropped log that touches any existing log is placed anyway, and overlapping logs are allowed with the measured wood length taken as the union of their extents.
+   3. [CONT -] A dropped log that touches an existing log is placed anyway, and the overlapped metres are counted twice in the measured wood length. <<open: >>
+   4. [NOT  -] A dropped log that lands on an existing log is placed on top and the log it covers is removed from the track. <<open: It is not said which log is removed when the new log covers two logs.>>
+   5. [CONT -] A dropped log that lands on existing wood is shifted to the nearest position on bare track and placed there. <<open: By estimate, not by running it, the track has no bare position long enough for a log before all 350 are placed, so the shift cannot be carried out.>>
+   6. [PROG -29.4%] A dropped log that lands on existing wood is discarded, and the count of logs dropped is reduced by one.
+ case 17 draw 1
+   1. [PROG -29.0%] A dropped log that overlaps any part of an existing log is discarded, and the drop is counted as used up with no wood added.
+   2. [CONT -] A dropped log that overlaps an existing log is redrawn at a new uniform position and repeated until it fits entirely over bare track, so the final layout is uniform over non-overlapping placements. <<open: The track jams at about 300 logs, so the redrawing never ends for 350 logs.>>
+   3. [PROG -6.9%] Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of all log intervals.
+   4. [NOT  -] A dropped log that overlaps an existing log is slid along the track to the nearest free position on one side and placed there. <<open: To which side the log is slid, and what happens if there is no free position.>>
+   5. [PROG -29.1%] Logs may overlap only if they share an end point, and any interior overlap causes the new log to be rejected.
+   6. [PROG -33.8%] A dropped log that overlaps an existing log is placed on top and then removed at the end, so only logs lying on bare track are counted.
+ case 30 draw 2
+   1. [PROG -29.0%] A dropped log that overlaps any part of a log already lying on the track is rejected and not placed, and the drop counts as wasted.
+   2. [CONT -] A dropped log that overlaps an existing log is rejected and redrawn at a new random position until it fits without overlap, so that 350 logs are placed. <<open: 350 non-overlapping logs cannot be reached by random redrawing. The track jams at about 300.>>
+   3. [PROG -6.9%] Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of the covered stretches.
+   4. [NOT  -] A dropped log that only touches an existing log at an endpoint is accepted, but any overlap in more than a point causes rejection. <<open: It is not said what happens to a rejected log: whether it is lost or drawn again.>>
+   5. [CONT -] A dropped log that overlaps an existing log is placed anyway, and only the top log's stretch is counted as covered. <<open: >>
+   6. [NOT  -] A dropped log that overlaps an existing log is shortened to the free gap it falls into, or discarded if no gap of 3 metres exists. <<open: Which free part the log is shortened to, and how this fits with discarding it when no gap of 3 metres exists (whether shorter gaps are used or the log is thrown away).>>
+ case 44 draw 3
+   1. [CONT -] A dropped log that lies over any part of an existing log is rejected and redrawn at a new uniformly random position until it lies on bare track without touching any log. <<open: The track jams at about 300 logs, so the redrawing never ends for 350 logs.>>
+   2. [PROG -6.5%] A dropped log that lies over an existing log is allowed to lie on top of it, and the metres of track covered are counted as the union of the intervals occupied.
+   3. [CONT -] A dropped log that touches an existing log is placed on top and every metre of the track it covers is counted twice, so the measure is the sum of log lengths within the track. <<open: Counting metres twice contradicts the measure, which is the metres of track with wood on them.>>
+   4. [NOT  -] A dropped log that touches an existing log slides along the track to the nearest free gap and is placed flush against the log it touched. <<open: Which side or gap is taken, which touched log it is placed against when there are two, and what happens if no gap has room.>>
+   5. [NOT  -] A dropped log that lands on an existing log removes that existing log from the track, and both logs are discarded. <<open: What happens when the dropped log lands on two logs: whether one (which one) or both are removed.>>
+   6. [PROG -12.8%] A dropped log that overlaps an existing log by more than half its length is rejected, while smaller overlaps are accepted and counted as the union.
+ case 58 draw 4
+   1. [CONT -] A dropped log that overlaps any log already lying on the track is rejected, and a new random position is drawn until the log lands without touching any other. <<open: 350 logs cannot be placed this way. The track jams at about 300 logs and the redrawing never ends.>>
+   2. [PROG -6.9%] A dropped log that overlaps an existing log is placed anyway, lying on top of it, and the coverage counts the union of all lengths.
+   3. [NOT  -] A dropped log that overlaps an existing log is slid along the track to the nearest free position on one side until it touches the neighbouring log. <<open: To which side the log is slid, and what happens if there is no room.>>
+   4. [NOT  -] A dropped log that lands on an existing log is placed on top of it and then rolls off to the nearest free ground position at the same drop point. <<open: What happens when there is no free position with room for the log, and how far it may roll to find one.>>
+   5. [NOT  -] A dropped log that overlaps an existing log displaces that old log, which is removed from the track, and the new log takes its place. <<open: It is not said which old log goes when two are overlapped, or whether the new log takes the old log's position or stays where it fell.>>
+   6. [PROG -7.9%] A dropped log that overlaps an existing log is placed at the same spot but its overlapping part is cut off, leaving only the free portion on the track.
+ case 71 draw 5
+   1. [PROG -6.7%] A log dropped onto existing wood lies on top and overlaps it, and the measured length is the union of the covered track.
+   2. [PROG -28.8%] A log dropped onto existing wood is discarded, so it is not counted and does not lie on the track.
+   3. [CONT -] A log dropped onto existing wood is redrawn at a new random position until it lies only on bare track. <<open: The track jams at about 300 logs, so redrawing until bare track never ends for 350 logs.>>
+   4. [NOT  -] A log dropped onto existing wood slides along the track to the nearest free gap and comes to rest there. <<open: It is not said whether the free gap must be long enough for the log, how the log rests in a shorter gap, or what happens when no gap fits.>>
+   5. [PROG -6.5%] A log dropped onto existing wood is cut short so it stops at the edge of the existing log.
+   6. [CONT -] A log dropped onto existing wood is counted twice in the total wood length, once for each log. <<open: Counting doubled wood twice contradicts the measure, which is the metres of track with wood on them.>>
+
+##### queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+ case 1 draw 0
+   1. [PROG -33.0%] A customer who arrives when three customers are already at the counter is turned away and leaves unserved, without joining the queue.
+   2. [PROG -12.8%] A customer who arrives when three customers are already at the counter waits outside the counter and joins the queue as soon as a place frees up.
+   3. [NOT  -] A customer who arrives when three customers are already at the counter leaves but returns after a fixed delay to try again (retrial). <<open: The length of the fixed delay before the retry.>>
+   4. [PROG -35.7%] A customer who arrives when three customers are already at the counter is admitted, and the customer who has waited longest in the queue is sent away to make room.
+   5. [CONT -] A customer who arrives when three customers are already at the counter is served immediately ahead of everyone else, ignoring the first-come order. <<open: >>
+   6. [CONT -] A customer who arrives when three customers are already at the counter is admitted anyway, so the count temporarily exceeds three until the next departure. <<open: The count would exceed three, which the description rules out.>>
+ case 13 draw 1
+   1. [PROG -33.0%] A customer arriving when three are already at the counter is turned away and leaves without being served, and is not counted as served.
+   2. [PROG -12.6%] A customer arriving when three are already at the counter waits outside, and joins the counter in arrival order as soon as a place frees up.
+   3. [PROG -11.0%] A customer arriving when three are already at the counter is turned away, and returns after an independent exponential delay with mean 30 minutes.
+   4. [CONT -] A customer arriving when three are already at the counter is accepted and served after the current customer, with the counter allowed to hold four people for that one customer. <<open: The counter would hold four, but no more than three can ever be there.>>
+   5. [PROG -12.6%] A customer arriving when three are already at the counter takes the next free place immediately ahead of the waiting queue, so they are served next after the current repair.
+   6. [PROG -39.0%] A customer arriving when three are already at the counter is recorded as served with zero service time and leaves at once.
+ case 23 draw 2
+   1. [PROG -32.9%] A customer who arrives to find three customers present leaves at once without being served and is not counted in the queue.
+   2. [PROG -12.7%] A customer who arrives to find three customers present waits outside the counter and joins the queue in arrival order when a place frees up.
+   3. [NOT  -] A customer who arrives to find three customers present is sent to a second counter that serves it at the same rate, with no limit on its queue. <<open: Whether a customer who reaches the second counter while it is empty takes the longer time c or 20 minutes there ('same rate' does not settle it).>>
+   4. [CONT -] A customer who arrives to find three customers present joins anyway, so the count rises to four, and that extra customer is served after the others. <<open: The count would rise to four, but no more than three can ever be there.>>
+   5. [PROG -34.0%] A customer who arrives to find three customers present displaces the customer who joined most recently, who then leaves unserved.
+   6. [PROG -12.4%] A customer who arrives to find three customers present waits outside and joins only once the counter is completely empty.
+ case 37 draw 3
+   1. [PROG -33.0%] An arriving customer who finds three customers already at the counter is turned away and leaves unserved, so the queue never holds more than the three customers allowed.
+   2. [PROG -12.5%] An arriving customer who finds three customers already at the counter waits in an unlimited overflow line outside and enters the counter in arrival order when a place frees up.
+   3. [PROG -12.9%] An arriving customer who finds three customers already at the counter is turned away but returns after 20 minutes and tries again, repeating until admitted.
+   4. [PROG -33.9%] An arriving customer who finds three customers already at the counter is admitted, and the most recent arrival still waiting is sent away in their place.
+   5. [CONT -] An arriving customer who finds three customers already at the counter is served next, ahead of everyone already waiting, once the current repair ends. <<open: >>
+ case 50 draw 4
+   1. [PROG -33.1%] A customer who arrives when three customers are already at the counter leaves at once without being served and is counted as lost.
+   2. [PROG -12.5%] A customer who arrives when three customers are already at the counter waits outside the counter and joins the service order when a place frees up.
+   3. [CONT -] A customer who arrives when three customers are already at the counter is served anyway, with the counter temporarily holding four customers. <<open: The counter would hold four, but no more than three can ever be there.>>
+   4. [PROG -34.0%] A customer who arrives when three customers are already at the counter takes the place of the customer at the back of the queue, who is turned away.
+   5. [PROG -12.6%] A customer who arrives when three customers are already at the counter leaves but is recorded and rejoins the queue after 30 minutes.
+   6. [CONT -] A customer who arrives when three customers are already at the counter is served next, ahead of the customer currently being repaired, who is paused. <<open: The newcomer in repair, the paused customer and two waiting make four at the counter, but no more than three can ever be there.>>
+ case 64 draw 5
+   1. [PROG -32.9%] A customer who arrives to find three customers already there is turned away and leaves unserved, counted as lost.
+   2. [PROG -12.8%] A customer who arrives to find three customers already there waits outside the counter and joins the queue when a place frees.
+   3. [CONT -] A customer who arrives to find three customers already there joins anyway, so the count can exceed three. <<open: >>
+   4. [PROG -34.0%] A customer who arrives to find three customers already there replaces the most recently arrived waiting customer, who leaves.
+   5. [NOT  -] A customer who arrives to find three customers already there takes the mechanic's place and is served first. <<open: What happens to the customer being repaired and to that unfinished repair (leaves, waits, resumes or restarts).>>
+   6. [NOT  -] A customer who arrives to find three customers already there is turned away but the mechanic's current repair is cut short. <<open: By how much the current repair is cut short is not given.>>

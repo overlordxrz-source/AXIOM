@@ -1,0 +1,47 @@
+A. discordant cases in the 41
+  inner only 11, again only 0; exact two-sided sign test over cases p = 0.0010; by kind {np.str_('fund'): 1, np.str_('land'): 1, np.str_('news'): 3, np.str_('offers'): 1, np.str_('order'): 2, np.str_('walk'): 3}
+  inner only 8, lot only 0; exact two-sided sign test over cases p = 0.0078; by kind {np.str_('fund'): 1, np.str_('land'): 1, np.str_('news'): 3, np.str_('order'): 1, np.str_('stock'): 1, np.str_('walk'): 1}
+  inner only 7, words only 1; exact two-sided sign test over cases p = 0.0703; by kind {np.str_('land'): 1, np.str_('news'): 3, np.str_('row'): 1, np.str_('walk'): 1}
+  inner only 7, own only 1; exact two-sided sign test over cases p = 0.0703; by kind {np.str_('land'): 1, np.str_('news'): 4, np.str_('walk'): 1}
+  lot only 5, again only 2; exact two-sided sign test over cases p = 0.4531; by kind {np.str_('offers'): 1, np.str_('order'): 1, np.str_('stock'): -1, np.str_('walk'): 2}
+  own only 6, again only 1; exact two-sided sign test over cases p = 0.1250; by kind {np.str_('fund'): 1, np.str_('news'): -1, np.str_('offers'): 1, np.str_('order'): 2, np.str_('walk'): 2}
+B. clusters: kinds / rules (versions) / calls
+ inner less again: t by kind +0.268 [+0.038, +0.499] | t by rule +0.268 [+0.064, +0.473] | t by call +0.268 [+0.078, +0.459] | bootstrap of kinds +0.268 [+0.103, +0.481] | of rules +0.268 [+0.106, +0.444] | every kind counts alike +0.287 [+0.091, +0.483] | sign flips of kinds one-sided 0.0156, two-sided 0.0312 (6 of 10 clusters not zero) | of rules one-sided 0.0156, two-sided 0.0312 (6 of 11 clusters not zero)
+ inner less lot: t by kind +0.195 [+0.013, +0.378] | t by rule +0.195 [+0.031, +0.360] | t by call +0.195 [+0.057, +0.333] | bootstrap of kinds +0.195 [+0.072, +0.378] | of rules +0.195 [+0.075, +0.353] | every kind counts alike +0.272 [+0.033, +0.510] | sign flips of kinds one-sided 0.0156, two-sided 0.0312 (6 of 10 clusters not zero) | of rules one-sided 0.0156, two-sided 0.0312 (6 of 11 clusters not zero)
+ inner less words: t by kind +0.146 [-0.028, +0.321] | t by rule +0.146 [-0.016, +0.309] | t by call +0.146 [+0.029, +0.264] | bootstrap of kinds +0.146 [+0.028, +0.318] | of rules +0.146 [+0.026, +0.303] | every kind counts alike +0.197 [-0.047, +0.440] | sign flips of kinds one-sided 0.0625, two-sided 0.1250 (4 of 10 clusters not zero) | of rules one-sided 0.0625, two-sided 0.1250 (4 of 11 clusters not zero)
+ inner less own: t by kind +0.146 [-0.070, +0.363] | t by rule +0.146 [-0.059, +0.352] | t by call +0.146 [+0.011, +0.282] | bootstrap of kinds +0.146 [+0.000, +0.359] | of rules +0.146 [+0.000, +0.340] | every kind counts alike +0.117 [-0.064, +0.297] | sign flips of kinds one-sided 0.1250, two-sided 0.2500 (3 of 10 clusters not zero) | of rules one-sided 0.1250, two-sided 0.2500 (3 of 11 clusters not zero)
+C. leaving out rules that cannot differ (cut next longest, cut again, queue comes back)
+  cases left 26 {'again': np.float64(0.23), 'own': np.float64(0.42), 'inner': np.float64(0.65), 'lot': np.float64(0.35), 'words': np.float64(0.42)} gain over again +0.423 [+0.218, +0.628] over lot +0.308 [+0.106, +0.509]
+D. lot without its own-note cells; all arms without own note taken together, in the 41
+  lot has the own note in 12 of 41, solved 5 ; words 16 solved 6
+  lot without own note: 29 cases, inner 0.586 lot 0.31 gain +0.276 [+0.008, +0.544] again there 0.31
+  inner less mean of all arms without the own note: +0.213 [+0.012, +0.415] mean of those 0.323
+     flips of kinds one-sided 0.0039, two-sided 0.0078 (8 of 10 clusters not zero)
+E. between the two sets: gain(41) less gain(36)
+  less again, kinds: +0.268 [-0.073, +0.609] p=0.110
+  less again, rules: +0.268 [-0.050, +0.586] p=0.093
+  less lot, kinds: +0.251 [-0.074, +0.575] p=0.116
+  less lot, rules: +0.251 [-0.044, +0.545] p=0.091
+F. gain in the 36 by rule
+   fund|double after a gain 6 {'again': 0, 'own': 3, 'inner': 1, 'lot': 3, 'words': 2}
+   fund|double after a loss 5 {'again': 4, 'own': 2, 'inner': 3, 'lot': 3, 'words': 4}
+   land|takes the place 5 {'again': 5, 'own': 5, 'inner': 2, 'lot': 5, 'words': 5}
+   land|thrown away 2 {'again': 2, 'own': 1, 'inner': 2, 'lot': 2, 'words': 2}
+   merge|smallest first 6 {'again': 6, 'own': 5, 'inner': 5, 'lot': 4, 'words': 6}
+   row|round after round 6 {'again': 3, 'own': 3, 'inner': 5, 'lot': 3, 'words': 4}
+   tank|drained empty 3 {'again': 1, 'own': 2, 'inner': 2, 'lot': 2, 'words': 1}
+   tank|turned away 3 {'again': 1, 'own': 2, 'inner': 2, 'lot': 2, 'words': 1}
+G. mixed logistic model: arm effects fixed, random intercept of rule and of rule x (arm), Laplace-free by quadrature over rule only + parametric bootstrap
+  inner against again: log odds +2.92 +- 1.65, likelihood ratio p = 0.0001 (spread of rules 3.5; ignores that the effect may differ by rule)
+  inner against lot: log odds +2.01 +- 1.51, likelihood ratio p = 0.0053 (spread of rules 3.5; ignores that the effect may differ by rule)
+  inner against words: log odds +1.47 +- 1.46, likelihood ratio p = 0.0375 (spread of rules 3.5; ignores that the effect may differ by rule)
+  inner against own: log odds +1.47 +- 1.47, likelihood ratio p = 0.0375 (spread of rules 3.5; ignores that the effect may differ by rule)
+H. other settling rules, 41 cases
+  closest (registered)         {'again': np.float64(0.27), 'own': np.float64(0.39), 'inner': np.float64(0.54), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+  any fitting rule right       {'again': np.float64(0.27), 'own': np.float64(0.44), 'inner': np.float64(0.54), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+  first fitting rule           {'again': np.float64(0.27), 'own': np.float64(0.41), 'inner': np.float64(0.54), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+  tolerance 1%                 {'again': np.float64(0.27), 'own': np.float64(0.39), 'inner': np.float64(0.54), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+  tolerance 2%, stop may bias  {'again': np.float64(0.27), 'own': np.float64(0.39), 'inner': np.float64(0.54), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.268 [+0.038, +0.499] over lot +0.195 [+0.013, +0.378]
+  right within 3%              {'again': np.float64(0.27), 'own': np.float64(0.37), 'inner': np.float64(0.51), 'lot': np.float64(0.34), 'words': np.float64(0.39)} gain +0.244 [+0.006, +0.482] over lot +0.171 [-0.020, +0.361]
+  right within 10%             {'again': np.float64(0.34), 'own': np.float64(0.44), 'inner': np.float64(0.56), 'lot': np.float64(0.37), 'words': np.float64(0.46)} gain +0.220 [+0.024, +0.415] over lot +0.195 [+0.013, +0.378]
+I. by draw {0: (1, 3, 1, 5), 1: (2, 5, 2, 7), 2: (3, 3, 2, 8), 3: (1, 3, 2, 6), 4: (1, 3, 3, 6), 5: (3, 5, 4, 9)}

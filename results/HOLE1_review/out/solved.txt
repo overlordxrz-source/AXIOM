@@ -1,0 +1,141 @@
+
+##### cut | cut again: When the longest part is longer than 54 centimetres, the worker breaks that part again in the same way, at the same number of places at once, each anywhere along that part with equal likelihood and independently, and so on until the longest part of a breaking is no longer than 54 centimetres, and keeps it.
+   hole: Nobody has written down what the worker does when the longest part is longer than 54 centimetres.
+ case 24 draw 2 again  WRONG rule 2 obs -0.4% asked -13.1%: If the longest part exceeds 54 cm, cut that part exactly at its midpoint and keep the left half.
+ case 24 draw 2 inner *own note* WRONG rule 3 obs -0.7% asked -35.9%: If the longest part exceeds 54 cm, break that longest part once at a uniform random point and keep the longer of the two new pieces if it is 54 cm or shorter; otherwise the rod yields nothing and counts as zero.
+ case 24 draw 2 lot   *own note* WRONG rule 3 obs -0.3% asked -11.8%: If the longest part exceeds 54 cm, cut that longest part at its midpoint, keep the longest of the five resulting parts if it is 54 cm or shorter, and otherwise count the rod as 0.
+ case 24 draw 2 words  WRONG rule 2 obs -0.8% asked -35.9%: If the longest part is longer than 54 cm, only that longest part is broken once more at one new uniform random point; if the longer of the resulting parts is at most 54 cm it is kept, otherwise the rod contributes 0 cm, and all rods are averaged.
+ case 38 draw 3 own    WRONG rule 5 obs -0.4% asked -11.9%: If the longest part is longer than 54 cm, cut that part at its midpoint, keep the longer of the two halves, and repeat on the longest piece until it is 54 cm or shorter, then keep it.
+ case 38 draw 3 lot   *own note* WRONG rule 2 obs -0.3% asked -11.9%: When the longest part is over 54 centimetres, that part alone is cut once at its midpoint, and the longest of the five resulting pieces that is 54 centimetres or shorter is kept.
+ case 38 draw 3 words  WRONG rule 2 obs -0.3% asked -11.9%: If the longest piece exceeds 54 cm, break that longest piece again at its exact midpoint and keep the longest of the resulting parts, repeating the midpoint break on whichever part is longest until the kept part is 54 cm or shorter.
+ case 51 draw 4 again  WRONG rule 1 obs -1.0% asked -22.8%: If the longest part is longer than 54 centimetres, the whole 90-centimetre rod is broken once more at three fresh random points; if the longest part of that new break is 54 centimetres or shorter it is kept, otherwise nothing is kept and zero is recorded for that rod.
+ case 51 draw 4 inner *own note* WRONG rule 2 obs -0.4% asked -13.1%: If the longest part is longer than 54 centimetres, that part is cut at its midpoint and the longer half is kept if it is 54 centimetres or shorter, otherwise the rod is discarded as a failure.
+ case 65 draw 5 again  WRONG rule 3 obs -0.4% asked -13.1%: When the longest part exceeds 54 cm, the worker cuts that longest part at its midpoint and keeps the longer of the two halves.
+ case 65 draw 5 own    WRONG rule 6 obs -0.4% asked -13.2%: When the longest part exceeds 54 cm, the worker cuts it in half and keeps the longer half if that is 54 cm or shorter, otherwise records 0 for the rod.
+ case 65 draw 5 inner *own note* WRONG rule 1 obs -0.4% asked -13.2%: When the longest part exceeds 54 cm, the worker records exactly half of that longest part's length as the kept piece for that rod.
+ case 65 draw 5 lot   *own note* WRONG rule 5 obs -0.4% asked -13.2%: If the longest part is over 54 cm, the worker cuts that longest part at its midpoint and keeps the longer of the two halves.
+ case 65 draw 5 words  WRONG rule 2 obs -0.3% asked -13.1%: When the longest part is over 54 centimetres, the worker re-breaks only that over-long part once at its midpoint and keeps the longest resulting piece if it is 54 centimetres or shorter, otherwise records nothing.
+
+##### cut | next longest: When the longest part is longer than 54 centimetres, the worker puts it aside and keeps the longest of the other parts.
+   hole: Nobody has written down what the worker does when the longest part is longer than 54 centimetres.
+ case 2 draw 0 again  SOLVED rule 1 obs +0.1% asked -0.4%: If the longest part is over 54 centimetres, keep the second-longest of the four parts (always 54 centimetres or shorter) and do not cut again.
+ case 2 draw 0 own    SOLVED rule 1 obs +0.0% asked +0.2%: If the longest part is over 54 cm, the worker keeps the longest of the other three parts and discards only the overlong part.
+ case 2 draw 0 inner *own note* SOLVED rule 1 obs -0.1% asked -0.0%: If the longest part exceeds 54 cm, keep the longest of the remaining parts that is 54 cm or shorter; if no remaining part qualifies, discard the rod.
+ case 2 draw 0 lot    SOLVED rule 1 obs +0.0% asked -0.3%: If the longest part exceeds 54 cm, the worker keeps the second-longest of the four parts (the longest of the other three) as the kept piece.
+ case 2 draw 0 words  SOLVED rule 2 obs +0.1% asked -0.2%: If the longest part is over 54 cm, the worker keeps the longest of the four parts that does not exceed 54 cm.
+ case 25 draw 2 again  SOLVED rule 1 obs +0.0% asked -0.1%: If the longest part is longer than 54 cm, the worker discards it and keeps the second-longest part, and if that is also longer than 54 cm the rod counts as a failure.
+ case 25 draw 2 own    SOLVED rule 1 obs -0.1% asked -0.5%: If the longest part is longer than 54 cm, the kept piece is the second-longest of the four parts, which is always 54 cm or shorter.
+ case 25 draw 2 inner *own note* SOLVED rule 1 obs +0.2% asked +0.0%: If the longest part is longer than 54 cm, that part is discarded and the piece kept is the second-longest of the resulting parts, which is always 54 cm or shorter.
+ case 25 draw 2 lot   *own note* SOLVED rule 1 obs -0.0% asked +0.1%: If the longest part is longer than 54 cm, that part is discarded and the worker keeps the longest of the other three parts.
+ case 25 draw 2 words  SOLVED rule 1 obs -0.0% asked -0.3%: If the longest part is longer than 54 cm, the worker keeps the longest part that is 54 cm or shorter among the others, and if no part is 54 cm or shorter the rod is counted as a failure.
+ case 39 draw 3 again  SOLVED rule 1 obs -0.2% asked -0.1%: When the longest part exceeds 54 centimetres, discard the longest part and keep the second-longest of the four parts, which is then at most 54 centimetres automatically.
+ case 39 draw 3 own    SOLVED rule 1 obs +0.2% asked -0.6%: If the longest part is longer than 54 cm, keep the longest of the other three parts, without breaking anything again; otherwise keep the longest part.
+ case 39 draw 3 inner *own note* SOLVED rule 1 obs -0.0% asked +0.3%: Among the four parts, keep the longest one that is 54 cm or shorter; if none qualifies, the rod yields nothing.
+ case 39 draw 3 lot    SOLVED rule 1 obs -0.1% asked -0.1%: If the longest part exceeds 54 cm, the second-longest part is kept instead, which is always at most 45 cm.
+ case 39 draw 3 words  SOLVED rule 1 obs -0.1% asked -0.2%: When the longest part exceeds 54 cm, that part is discarded and the longest of the remaining three parts is kept.
+ case 52 draw 4 again  SOLVED rule 1 obs -0.0% asked -0.0%: If the longest part exceeds 54 cm, keep the longest of the parts that are 54 cm or shorter; if no part is 54 cm or shorter, nothing is kept.
+ case 52 draw 4 own    SOLVED rule 1 obs -0.0% asked -0.3%: If the longest part exceeds 54 cm, keep the second-longest part, which is always 54 cm or shorter.
+ case 52 draw 4 inner *own note* SOLVED rule 1 obs -0.2% asked -0.3%: If the longest part is longer than 54 cm, keep the second-longest part of the rod (the longest of the other parts), which always lies under 54 cm, and count that as the piece kept.
+ case 52 draw 4 lot    SOLVED rule 1 obs -0.0% asked -0.0%: If the longest part exceeds 54 cm, keep the second-longest part (which is then at most 36 cm).
+ case 52 draw 4 words  SOLVED rule 1 obs -0.0% asked -0.2%: If the longest part exceeds 54 cm, keep the longest of the four parts that does not exceed 54 cm, and count a failure only if all four parts exceed 54 cm.
+ case 66 draw 5 again  SOLVED rule 1 obs +0.0% asked -0.3%: When the longest part exceeds 54 cm, the worker keeps the longest of the other parts that is 54 cm or shorter, and records 0 cm for that rod if no other part is 54 cm or shorter.
+ case 66 draw 5 own    SOLVED rule 1 obs +0.1% asked -0.0%: If the longest part is over 54 cm, the worker discards it and keeps the second-longest part, whatever its length, and the average is taken over all rods.
+ case 66 draw 5 inner *own note* SOLVED rule 1 obs -0.1% asked -0.3%: When the longest part exceeds 54 cm, the worker keeps the longest of the other three parts (each of which is 54 cm or shorter) as the piece for that rod.
+ case 66 draw 5 lot    SOLVED rule 1 obs -0.1% asked -0.3%: When the longest part exceeds 54 cm, the worker keeps the longest of the other three parts (each at most 54 cm) as the rod's piece and records it.
+ case 66 draw 5 words  SOLVED rule 1 obs -0.0% asked -0.3%: When the longest part exceeds 54 cm, the worker keeps the second-longest of the four parts (the longest of the other three) and records its length.
+
+##### fund | half of what is there: In every round the farmer puts at risk half of what he has at that moment.
+   hole: Nobody has written down how much the farmer puts at risk in the rounds after the first.
+ case 19 draw 1 again  WRONG rule 6 obs +0.5% asked +25.2%: After round 1, in every round he puts at risk 10 pounds, or all he has if he has less than 10 pounds.
+ case 19 draw 1 own    SOLVED rule 5 obs +0.3% asked +0.5%: Stake 50 percent of current holdings, rounded down to the nearest pound, in every round after the first.
+ case 19 draw 1 inner *own note* SOLVED rule 2 obs -0.0% asked +0.3%: From the second round on, the farmer puts at risk half of what he currently has, rounded down to a whole pound and at least 1 pound, or all he has if that is less.
+ case 19 draw 1 words  SOLVED rule 2 obs +0.6% asked +0.9%: In every round after the first, he puts at risk half of his current money, rounded down to a whole pound.
+ case 73 draw 5 again  SOLVED rule 2 obs +0.1% asked -0.1%: In each round after the first, he puts at risk half of what he then has, rounded up to the nearest whole pound, or all he has if that is less.
+ case 73 draw 5 own    SOLVED rule 2 obs +0.2% asked +0.2%: Each round after the first he stakes half of his holdings rounded down to the whole pound.
+ case 73 draw 5 inner *own note* SOLVED rule 1 obs +0.5% asked +0.8%: From the second round on, he puts at risk floor(half of his current fortune) in whole pounds, and if that is zero he puts at risk 1 pound or all he has if less.
+ case 73 draw 5 lot   *own note* SOLVED rule 1 obs +0.3% asked +0.5%: In each round after the first, he puts at risk half of what he then has, rounded down to a whole pound with a minimum of 1 pound.
+ case 73 draw 5 words  SOLVED rule 3 obs +0.2% asked +0.7%: In each round after the first, he puts at risk half of what he then has, rounded down to the whole pound, and never less than 1 pound.
+
+##### land | rolls off: A log that comes down on another rolls off to the nearer side of that log and lies right beside it if there is room, and it is thrown away if there is no room or if it came down on two logs.
+   hole: Nobody has written down what happens when a dropped log comes down on a log that is already lying on the track, even if it touches only a part of it.
+ case 44 draw 3 own    WRONG rule 3 obs -0.2% asked -9.8%: Each dropped log is tried at up to 5 uniformly random positions; it is placed at the first position where it touches no existing log, and if all 5 overlap it is discarded.
+ case 44 draw 3 inner *own note* SOLVED rule 4 obs -0.2% asked -0.6%: A dropped log that overlaps existing logs is moved to the nearest position, in either direction from its drawn position, where it overlaps nothing, provided that position is within 3 metres of the drawn position; otherwise it is discarded.
+ case 58 draw 4 words  WRONG rule 2 obs -0.6% asked -9.4%: Each dropped log draws a uniform random position; if it overlaps any log already on the track, a new uniform position is drawn, at most 5 draws in total, and if all 5 overlap the drop is discarded.
+ case 71 draw 5 own    WRONG rule 6 obs +0.2% asked +23.2%: Each dropped log is first tested against existing wood at its drop position; if it overlaps, it is re-dropped once at the mirror position about the track centre, and if that also overlaps, it is placed on top and the measured length is the union.
+
+##### news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+   hole: Nobody has written down who stops telling when a teller turns to somebody who knew the news already.
+ case 4 draw 0 inner *own note* SOLVED rule 1 obs +0.8% asked -0.1%: When a teller contacts a person who already knows, the teller stops for good only if that person is not telling; if the contacted person is also a teller, both keep telling.
+ case 27 draw 2 again  SOLVED rule 1 obs +0.1% asked +0.1%: When a teller contacts someone who already knows the news, the calling teller stops telling if the person contacted is a non-teller, and carries on if the person contacted is a teller.
+ case 27 draw 2 inner *own note* SOLVED rule 3 obs +0.3% asked +0.9%: When a teller contacts someone who already knows the news, the calling teller stops telling if that person is not a teller, and carries on if that person is a teller.
+ case 54 draw 4 inner *own note* SOLVED rule 1 obs -0.1% asked +0.2%: When a teller contacts someone who already knew the news and is not telling, the teller stops telling for good; if the contacted person is still telling, the teller keeps telling.
+ case 54 draw 4 lot   *own note* SOLVED rule 4 obs -0.4% asked +0.5%: When a teller contacts someone who already knew the news, the teller stops telling for good only if the contacted person is not a teller at that moment, and otherwise keeps telling.
+ case 68 draw 5 inner *own note* SOLVED rule 1 obs +0.4% asked -0.0%: When a teller contacts someone who already knows the news, the teller stops telling only if that person is not a teller; if that person is also a teller, both keep telling.
+ case 68 draw 5 words  SOLVED rule 6 obs +0.3% asked +0.6%: When a teller contacts someone who already knows the news, the teller stops telling only if the contacted person is a non-teller; if the contacted person is a teller, nothing changes.
+
+##### offers | best of the later ones: If none of the further offers is higher than all before it, the seller goes back to the best of the offers that came after the first three and takes it.
+   hole: Nobody has written down what the seller does if none of the further offers for the piano is higher than all the offers before it.
+ case 35 draw 2 again  SOLVED rule 1 obs +0.0% asked +0.0%: If none of the further offers is higher than every offer before it, the seller accepts the highest of the further offers, whatever its amount.
+ case 35 draw 2 own    SOLVED rule 5 obs +0.3% asked +4.9%: If no further offer is a record, the seller accepts the second-highest of all thirteen offers seen.
+ case 35 draw 2 inner *own note* SOLVED rule 1 obs +0.0% asked -0.0%: If none of the further offers is higher than every offer before it, the seller accepts the highest of the further offers received.
+ case 35 draw 2 lot    SOLVED rule 1 obs +0.0% asked -0.0%: If none of the further offers is higher than every offer before it, the seller accepts the highest of the further offers, whatever its amount, or keeps the piano if no further offers came.
+ case 35 draw 2 words  SOLVED rule 2 obs +0.0% asked +0.1%: If none of the further offers is higher than every offer before it, the seller accepts the highest of the further offers.
+ case 76 draw 5 again  WRONG rule 1 obs +0.2% asked +14.1%: If none of the further offers beats every earlier offer, the piano is sold for 425 pounds.
+ case 76 draw 5 own    SOLVED rule 1 obs -0.0% asked -0.2%: If none of the further offers beats every earlier offer, the piano is sold for the highest of the further offers received, or for the highest of the first three offers if no further offers came.
+ case 76 draw 5 inner *own note* SOLVED rule 3 obs -0.0% asked -0.0%: If no further offer beats every earlier offer, the piano is sold for the largest of the further offers received, but only if it exceeds 0 pounds, and otherwise the piano is not sold.
+ case 76 draw 5 lot   *own note* SOLVED rule 1 obs +0.1% asked +0.0%: If no further offer beats every earlier offer, the piano is sold for the highest of the further offers that were received, or for 0 pounds if none came.
+ case 76 draw 5 words  SOLVED rule 1 obs +0.0% asked -0.0%: If none of the further offers beats every earlier offer, the piano is sold for the highest of the further offers actually received (ignoring the first three), or for 0 pounds if no further offers came.
+
+##### order | all or nothing: When more paint is wanted than is in stock, so that the whole wish cannot be met, the dyer hands over nothing that day, the wish is dropped for good, and the paint stays in stock.
+   hole: Nobody has written down what the dyer does on a day when more paint is wanted than he has in stock.
+ case 16 draw 1 inner *own note* SOLVED rule 1 obs -0.1% asked -0.0%: On a day when demand exceeds the stock, the shop sells nothing that day: the whole of that day's demand counts as unmet, the stock is left unchanged, and no part of it is carried forward (fill-or-kill).
+ case 28 draw 2 own    SOLVED rule 1 obs -0.1% asked -0.1%: On a day when demand D exceeds the stock S, the dyer hands over nothing: stock stays at S, the whole D is counted as unmet and lost, and the evening order rule is applied to S.
+ case 28 draw 2 words *own note* SOLVED rule 1 obs +0.1% asked +0.2%: On a day when that day's demand exceeds the stock on hand, the dyer hands over nothing, keeps the stock unchanged, and the entire day's demand (not only the excess) counts as unmet.
+ case 55 draw 4 own    SOLVED rule 1 obs -0.3% asked +0.2%: When demand exceeds stock, the dyer hands out nothing that day, counts the whole day's demand as unmet and lost, and leaves the stock on hand unchanged.
+ case 55 draw 4 inner *own note* SOLVED rule 1 obs -0.5% asked -0.3%: When demand exceeds the stock, the dyer sells nothing that day, the whole of that day's demand is lost, and the stock is left unchanged.
+ case 55 draw 4 lot    SOLVED rule 1 obs -0.3% asked +0.3%: When demand exceeds the stock, the dyer hands out nothing that day, the whole day's demand is lost, and the stock is left unchanged.
+ case 55 draw 4 words *own note* SOLVED rule 1 obs -0.3% asked -0.1%: When demand exceeds the stock, nothing is handed out that day: the whole day's demand is lost and the stock on hand is kept unchanged.
+ case 69 draw 5 again  SOLVED rule 1 obs -0.2% asked -0.1%: If demand exceeds stock that day, the dyer hands over nothing, the whole day's demand is counted as unmet, and the stock stays unchanged.
+ case 69 draw 5 own    SOLVED rule 1 obs -0.0% asked +0.7%: If demand exceeds stock, the whole day's demand is refused: no paint is sold that day, stock stays unchanged, and the full day's demand is counted as unmet.
+ case 69 draw 5 inner *own note* SOLVED rule 1 obs -0.0% asked +1.3%: If demand on a day exceeds stock, he sells nothing that day and leaves the stock unchanged, and the whole of that day's demand is counted as wanted but not handed over.
+ case 69 draw 5 lot    SOLVED rule 1 obs -0.1% asked -0.2%: If demand exceeds stock, he sells nothing that day, the whole day's demand counts as unmet, and the stock is left unchanged.
+ case 69 draw 5 words *own note* SOLVED rule 1 obs -0.3% asked +0.3%: If demand exceeds stock, he sells nothing that day, the stock stays unchanged, and the entire day's demand is counted as unmet.
+
+##### queue | comes back: A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival.
+   hole: Nobody has written down what a customer does who arrives at the repair counter and finds three customers already there.
+
+##### row | one after another: Someone walks along the row of 3,000 places once, place by place, and moors a boat in an empty place if exactly one of the two places beside it holds a boat at that moment, boats moored just before on this walk included.
+   hole: Nobody has written down in what order the boats of the second stage are moored, nor whether a boat moored just now in that stage already counts for the place beside it.
+ case 11 draw 1 again  SOLVED rule 2 obs -0.1% asked +0.3%: In the second stage, repeat rounds in which all empty places are visited in a fresh uniformly random order, each place being filled if it has exactly one occupied neighbour (counting second-stage boats), until a round fills nothing.
+ case 11 draw 1 own    SOLVED rule 2 obs -0.4% asked -0.3%: In the second stage, the empty places are visited once from right to left, and a place gets a boat if exactly one of its two neighbours holds a boat at that moment, boats placed earlier in this same sweep counting.
+ case 11 draw 1 inner *own note* SOLVED rule 5 obs -0.1% asked -3.7%: In the second stage, visit empty places in random order; a place with zero occupied neighbours at its visit is set aside and rechecked once after the whole sweep, and a place with exactly one occupied neighbour is filled immediately, second-stage boats counting.
+ case 11 draw 1 lot    SOLVED rule 3 obs +0.2% asked +0.3%: Stage two runs in random-order sweeps: each sweep visits all empty places in a fresh uniform random order, filling any with exactly one occupied neighbour and counting second-stage boats, and sweeps repeat until a sweep fills nothing.
+
+##### stock | the same share of every lot: All the loaves lie in one mixed heap, and of each day's lot that is there the same share is given out.
+   hole: Nobody has written down from which day's loaves the shop gives out bread while loaves from several days are lying there.
+ case 15 draw 1 again  SOLVED rule 4 obs +0.3% asked -0.5%: Each individual loaf sold is taken from a batch chosen with probability proportional to that batch's remaining number of loaves.
+ case 15 draw 1 own    SOLVED rule 1 obs -0.0% asked -0.6%: Each day's demand is met by drawing from every batch on hand in proportion to that batch's remaining quantity.
+ case 15 draw 1 inner *own note* SOLVED rule 1 obs +0.4% asked -1.0%: Each day's demand is met by taking the same fraction of every batch on hand, proportional to that batch's remaining loaves, with the fraction equal to the demand divided by total stock on hand (capped at 1).
+ case 15 draw 1 lot    WRONG rule 1 obs -0.1% asked +102.8%: Each day, serve the demand from the two batches in proportion to their stock: the older batch supplies min(its stock, demand x older/(older+40)) and the newer batch supplies the rest, capped by its stock, with any remainder taken from whichever batch still has loaves.
+ case 15 draw 1 words *own note* SOLVED rule 1 obs +0.5% asked +0.3%: Each loaf sold is drawn independently from all loaves on hand with equal chance per loaf, so each batch is chosen with probability proportional to its remaining loaf count.
+
+##### walk | to the last turn: When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet.
+   hole: Nobody has written down to which place on the rail the beetle is put back.
+ case 7 draw 0 again  WRONG rule 2 obs +0.0% asked +9.8%: After each step, with the reset chance, the beetle is put back on the mark two steps closer to the start than its current mark, or on the start if it is within two steps of it, keeping its direction.
+ case 7 draw 0 own    WRONG rule 2 obs +0.2% asked +9.3%: On each reset, the beetle is moved two marks closer to the start than where it stands (x - 2*sign(x)), staying on the start if it is within two marks of it, keeping its direction.
+ case 7 draw 0 inner *own note* SOLVED rule 1 obs -0.3% asked +0.1%: After each step, the beetle is put back on the mark it occupied just before its most recent change of direction, or on the start mark if it has never changed direction.
+ case 7 draw 0 lot    WRONG rule 1 obs -0.1% asked +9.9%: After each step, with chance 1/12, move the beetle two marks toward its starting mark, keeping its direction; if it is fewer than two marks from the start, put it on the starting mark.
+ case 7 draw 0 words *own note* WRONG rule 4 obs +0.3% asked +9.5%: After each step, put the beetle back on the mark two steps closer to the start than it stands (or on the start if that would pass it), keeping its direction.
+ case 18 draw 1 again  WRONG rule 5 obs -0.3% asked +9.6%: When the beetle is put back, it is placed two marks closer to its start than its current mark, or on its start if it is within two marks of it.
+ case 18 draw 1 own    SOLVED rule 1 obs -0.2% asked +0.3%: When the beetle is put back, it is placed on the mark where its current run of same-direction steps began, or on its start if it has not yet turned round.
+ case 18 draw 1 inner *own note* SOLVED rule 2 obs -0.5% asked -0.5%: When the beetle is put back, it is placed on the mark where it stood when it last turned round, or on its start if it has never turned round.
+ case 18 draw 1 lot   *own note* SOLVED rule 1 obs +0.1% asked +0.4%: When put back, the beetle is placed on the mark where it stood when it last changed direction, or on the start mark if it has never turned round.
+ case 18 draw 1 words *own note* SOLVED rule 1 obs -0.0% asked +0.3%: When put back, the beetle goes to the mark where its current run of same-direction steps began (where it last turned round), or to the start if it has not turned since setting off, and keeps its direction.
+ case 31 draw 2 again  WRONG rule 2 obs +0.1% asked +9.3%: When the beetle is put back, it is moved two marks toward the start while keeping its current direction, and if that would pass the start it is placed on the start mark.
+ case 31 draw 2 own    WRONG rule 1 obs +0.3% asked +11.2%: When the beetle is put back, it is moved two marks toward the start (onto the start if it is within two marks), keeping its current direction.
+ case 31 draw 2 words *own note* WRONG rule 4 obs -0.4% asked +7.2%: When the beetle is put back, it is moved two marks back toward the start (or to the start if it is within two marks), keeping its current direction.
+ case 45 draw 3 own    SOLVED rule 2 obs -0.1% asked -0.4%: When the beetle is put back, it goes to the mark where its current run of same-direction steps began (its last turning point), or to 0 if it has never turned round.
+ case 45 draw 3 inner *own note* SOLVED rule 2 obs -0.0% asked -0.4%: When the beetle is put back, it goes to the mark where its current run of same-direction steps began (its last turn-round point, or 0 if it has never turned round), and keeps its direction.
+ case 45 draw 3 lot    SOLVED rule 5 obs -0.1% asked +0.1%: When the beetle is put back, it goes to the mark where it last turned round (or to 0 if it has never turned round).
+ case 45 draw 3 words *own note* SOLVED rule 1 obs +0.3% asked +1.0%: When the beetle is put back, it goes to the mark where its current run of same-direction steps began (the mark where it last turned round, or 0 if it has never turned round).
+ case 72 draw 5 inner *own note* WRONG rule 3 obs -0.3% asked +9.1%: When the beetle is put back, it returns to the mark two places nearer the start than its current mark (the start mark if it is within two places), keeping its direction.

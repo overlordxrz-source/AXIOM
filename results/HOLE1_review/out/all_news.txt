@@ -1,0 +1,107 @@
+
+##### case 4 draw 0 news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+  == again  -> none 
+    1. [PROG +4.3% -] When the contacted person already knows the news, the teller stops telling with a chance of 80 in 100, otherwise carries on.
+    2. [PROG -19.3% -] When the contacted person already knows the news, the teller stops telling with a chance of 60 in 100, otherwise carries on.
+    3. [PROG +16.3% -] When the contacted person already knows the news, the teller stops telling with a chance of 90 in 100, otherwise carries on.
+    4. [CONT - -] When the contacted person already knows the news and is a teller, that person stops telling, while the calling teller carries on unchanged.  <<open: The calling teller never stops, so at least one teller always remains and the process never ends.>>
+    5. [CONT - -] When the contacted person already knows the news, the teller stops telling with a chance of 40 in 100, and that person, if not a teller, becomes a teller with a chance of 40 in 100.  <<open: It makes people who already knew and are not tellers into tellers, but the description says they never tell it.>>
+    6. [PROG -52.8% -] When the contacted person already knows the news, the teller stops telling only after its second consecutive contact with someone who already knows the news.
+  == inner *own note* -> solved 1
+    1. [PROG +0.8% -0.1%] When a teller contacts a person who already knows, the teller stops for good only if that person is not telling; if the contacted person is also a teller, both keep telling.
+    2. [PROG +39.6% -] When a teller contacts a person who already knows, both stop telling if the contacted person is a teller; if the contacted person is not telling, only the caller stops.
+    3. [PROG -100.0% -] When a teller contacts a person who already knows and that person is a teller, the caller stops and the contacted teller keeps telling; when the contacted person is not telling, nothing changes.
+    4. [PROG -11.1% -] When a teller contacts a person who already knows, the caller stops telling for good, and the contacted person becomes a teller with a chance of 40 in 100.
+    5. [CONT - -] When a teller contacts a person who already knows, the caller keeps telling, and the contacted person becomes a teller with a chance of 40 in 100.  <<open: No teller ever stops, so the process never ends.>>
+  == lot  -> none 
+    1. [CONT - -] A teller stops telling only when the person it turns to is also a teller; if the person contacted is an ordinary knower, the teller carries on.  <<open: The last teller can never stop, so the tellers never run out and the process never ends.>>
+    2. [PROG -52.6% -] A teller stops telling after its second consecutive contact with someone who already knows the news, and its count of such contacts resets to zero whenever it informs someone new.
+    3. [PROG -34.5% -] When the contacted person already knows, the teller stops telling with a chance of 1 in 2 and otherwise carries on.
+    4. [PROG -76.7% -] When the contacted person already knows, the teller stops telling with a chance of 1 in 4 and otherwise carries on.
+    5. [PROG -100.0% -] When the contacted person already knows, the teller stops telling for good and that person is converted to a teller with certainty.
+
+##### case 27 draw 2 news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+  == again  -> solved 1
+    1. [PROG +0.1% +0.1%] When a teller contacts someone who already knows the news, the calling teller stops telling if the person contacted is a non-teller, and carries on if the person contacted is a teller.
+    2. [PROG -99.9% -] When a teller contacts someone who already knows the news and that person is a teller, both the calling teller and that person stop telling; when that person is a non-teller, nothing changes and the caller carries on.
+    3. [PROG -8.6% -] When a teller contacts someone who already knows the news, the calling teller stops telling, and a contacted non-teller becomes a teller with a 40 in 100 chance.
+    4. [PROG -20.1% -] When a teller contacts someone who already knows the news, the calling teller stops telling with a 60 in 100 chance and otherwise carries on.
+    5. [PROG +36.6% -] When a teller contacts someone who already knows the news, the calling teller stops telling and the contacted person, if a teller, also stops telling.
+    6. [CONT - -] When a teller contacts someone who already knows the news, the calling teller stops telling and the contacted person, if a non-teller, becomes a teller with a 100 in 100 chance.  <<open: Every such contact leaves at least one teller, so the tellers never run out and the process never ends.>>
+  == inner *own note* -> solved 3
+    1. [PROG +4.0% -] When a teller contacts someone who already knows the news, the calling teller stops telling with probability 0.8 and otherwise carries on, while the person contacted is unaffected.
+    2. [CONT - -] When a teller contacts someone who already knows the news, the calling teller stops telling only if that person is also a teller; otherwise nothing changes and the caller carries on.  <<open: The last remaining teller can never stop, so the process never ends.>>
+    3. [PROG +0.3% +0.9%] When a teller contacts someone who already knows the news, the calling teller stops telling if that person is not a teller, and carries on if that person is a teller.
+    4. [PROG -26.4% -] When a teller contacts someone who already knows the news, the calling teller stops telling with probability 0.4, and if the person contacted is a teller that person also stops telling.
+    5. [PROG -0.5% +84.0%] When a teller contacts someone who already knows the news, the calling teller stops telling with probability 0.75 and otherwise carries on, while the person contacted is unaffected.
+  == lot  -> none 
+    1. [PROG -20.4% -] When a teller contacts someone who already knows the news, the calling teller stops telling with a 60 in 100 chance, and otherwise carries on.
+    2. [CONT - -] When a teller contacts someone who already knows the news, the calling teller stops telling only if the person contacted is currently a teller; otherwise nothing changes for the calling teller.  <<open: A teller stops only on contacting another teller, so the last teller never stops and the process cannot end.>>
+    3. [PROG -26.3% -] When a teller contacts someone who already knows the news, the calling teller stops telling with a 40 in 100 chance, and if the person contacted is currently a teller, that person also stops telling.
+    4. [CONT - -] When a teller contacts someone who already knows the news, the calling teller stops telling, and the person contacted, if not currently a teller, becomes a teller with a 40 in 100 chance.  <<open: It can make a teller of a knower who did not become one on hearing, but the description says such a person never tells.>>
+    5. [PROG -86.2% -] When a teller contacts someone who already knows the news, the calling teller stops telling with a 20 in 100 chance, and otherwise carries on.
+
+##### case 41 draw 3 news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+  == again  -> none 
+    1. [CONT - -] When a teller contacts a person who already knows the news, the teller stops telling and the contacted person becomes a teller with a chance of 40 in 100.  <<open: It can make a teller of a knower who did not become one on hearing, but the description says such a person never tells.>>
+    2. [PROG -18.8% -] When a teller contacts a person who already knows the news, the teller stops telling with a chance of 60 in 100 and otherwise carries on, and the contacted person is unchanged.
+    3. [PROG -25.6% -] When a teller contacts a person who already knows the news, the contacted person stops telling if they are currently a teller, and the calling teller stops telling with a chance of 40 in 100.
+    4. [PROG +36.7% -] When a teller contacts a person who already knows the news, the teller stops telling and the contacted person, if currently a teller, stops telling as well.
+    5. [PROG -60.3% -] When a teller contacts a person who already knows the news, both the teller and the contacted person independently become or remain tellers with a chance of 40 in 100 each, and the teller otherwise stops.
+  == inner *own note* -> none 
+    1. [PROG +35.5% -] When a teller contacts someone who already knows the news and that person is a stifler, the teller stops telling and the contacted stifler is unchanged; when the contacted person is still a teller, both stop telling.
+    2. [CONT - -] When a teller contacts someone who already knows the news and that person is a teller, the teller stops telling and the contacted teller carries on; when the contacted person is a stifler, the teller carries on.  <<open: The last teller can never stop, so the process never ends.>>
+    3. [PROG -40.7% -] When a teller contacts someone who already knows the news and that person is a stifler, the contacted person becomes a teller with a chance of 40 in 100 and the calling teller always stops telling.
+    4. [CONT - -] When a teller contacts someone who already knows the news and that person is a teller, both continue telling, and when the contacted person is a stifler, the contacted person becomes a teller with a chance of 40 in 100 and the calling teller carries on.  <<open: No teller ever stops, so the process never ends. It also turns people who never tell into tellers.>>
+    5. [PROG -33.9% -] When a teller contacts someone who already knows the news and that person is a stifler, the teller stops telling only with a chance of 40 in 100, and when the contacted person is a teller, the contacted teller stops telling.
+    6. [CONT - -] When a teller contacts someone who already knows the news, the teller stops telling at once only if the contacted person is a teller, and otherwise the teller remains a teller and the contacted person is also made a teller with a chance of 40 in 100.  <<open: A teller stops only on meeting another teller, so at least one teller always remains and the process never ends.>>
+  == lot *own note* -> none 
+    1. [PROG +14.4% -] When a teller contacts someone who already knows the news, the teller stops telling with a chance of 90 in 100 and otherwise keeps telling, while the contacted person is unchanged.
+    2. [PROG +21.0% -] When a teller contacts a stifler (someone who knows but no longer tells), the teller stops; when the contacted person is still a teller, that person stops and the calling teller keeps telling.
+    3. [CONT - -] When a teller contacts someone who is still a teller, both stop telling; when the contacted person is a stifler, the calling teller keeps telling.  <<open: A single remaining teller can never stop, so the process may never end.>>
+    4. [PROG -77.0% -] A teller who has made three consecutive contacts with people who already knew the news stops telling, and this count resets to zero whenever the teller reaches someone who did not know.
+    5. [CONT - -] When a teller contacts a stifler, the teller stops and the stifler becomes a teller with a chance of 40 in 100; when the contacted person is still a teller, only the calling teller stops.  <<open: It can make a teller of a knower who did not become one on hearing, but the description says such a person never tells.>>
+    6. [PROG -99.9% -] When a teller contacts someone who already knows the news, the teller carries on telling if the contacted person is a stifler, and both stop if the contacted person is still a teller.
+
+##### case 54 draw 4 news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+  == again  -> none 
+    1. [PROG +4.8% -] When a teller contacts someone who already knew the news, the teller stops telling for good with chance 4 in 5 and otherwise keeps telling; all other rules stay as stated.
+    2. [CONT - -] When a teller's contact turns out to be someone who already knew the news, the teller redraws the contact uniformly among the people who have not yet heard the news, so that no contact is ever with a knower.  <<open: The contact must be equally likely to be any other person, knowers included; and once everyone has heard there is nobody to redraw.>>
+    3. [CONT - -] After every contact, whether the contacted person is new or already knew the news, the teller stops telling for good with chance 40 in 100; a new hearer still becomes a teller with chance 40 in 100 as stated.  <<open: The description says the teller who brought fresh news carries on as a teller.>>
+    4. [PROG -100.0% -] When a teller contacts someone who already knew the news, the teller stops telling for good only if that person is currently a teller; the contacted person's status is left unchanged, and a teller contacting a non-teller knower keeps telling.
+    5. [PROG -35.1% -] When a teller contacts someone who already knew the news, the teller stops telling for good with chance 1 in 2 and otherwise keeps telling.
+    6. [PROG -8.8% -] When a teller contacts someone who already knew the news, the teller stops telling for good, and the contacted knower becomes a teller with chance 40 in 100.
+  == inner *own note* -> solved 1
+    1. [PROG -0.1% +0.2%] When a teller contacts someone who already knew the news and is not telling, the teller stops telling for good; if the contacted person is still telling, the teller keeps telling.
+    2. [CONT - -] When a teller contacts someone who already knew the news and is still telling, the teller stops telling for good and the contacted teller also stops; if the contacted person is not telling, the teller keeps telling.  <<open: Tellers stop only in pairs, so a single remaining teller can never stop and the process never ends.>>
+    3. [PROG -18.4% -] When a teller contacts someone who already knew the news, the teller stops telling for good with probability 0.6 and otherwise keeps telling.
+    4. [PROG -52.9% -] A teller stops telling for good after its second consecutive contact with an already-informed person; a contact with a fresh hearer resets that count to zero.
+    5. [NOT  - -] When a teller contacts someone who already knew the news and is not telling, the teller stops for good with probability 0.4, and otherwise keeps telling.  <<open: What happens when the contacted person knows the news and is still telling; the rule covers only contacts with people who are not telling.>>
+    6. [CONT - -] When a teller contacts someone who already knew the news and is not telling, that person becomes a teller with probability 0.4, and the contacting teller stops telling for good.  <<open: It can make a teller of a knower who did not become one on hearing, but the description says such a person never tells.>>
+  == lot *own note* -> solved 4
+    1. [PROG -98.7% -] When a teller contacts someone who already knew the news, the teller stops telling for good with a chance of 1 in 10 and otherwise keeps telling.
+    2. [PROG -86.3% -] When a teller contacts someone who already knew the news, the teller stops telling for good with a chance of 1 in 5 and otherwise keeps telling.
+    3. [PROG -17.7% -] When a teller contacts someone who already knew the news, the teller stops telling for good with a chance of 60 in 100 and otherwise keeps telling.
+    4. [PROG -0.4% +0.5%] When a teller contacts someone who already knew the news, the teller stops telling for good only if the contacted person is not a teller at that moment, and otherwise keeps telling.
+    5. [PROG -25.4% -] When a teller contacts someone who already knew the news, the teller stops telling for good with a chance of 40 in 100, and the contacted person also stops telling for good if they were a teller at that moment.
+    6. [PROG -52.3% -] When a teller contacts someone who already knew the news, the teller stops telling for good only after two such contacts in a row with people who already knew it, counting from the teller's last fresh hearer.
+
+##### case 68 draw 5 news | only a silent one stops him: When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on.
+  == again  -> none 
+    1. [PROG -35.1% -] When a teller contacts someone who already knows the news, the teller stops telling with a chance of 1 in 2, and the contacted person changes nothing.
+    2. [CONT - -] When a teller contacts someone who already knows the news, the teller stops telling only if the contacted person is currently a teller, and otherwise carries on unchanged.  <<open: A teller stops only on contacting another teller, so the last teller never stops and the process cannot end.>>
+    3. [PROG -9.9% -] When a teller contacts someone who already knows the news, the teller stops telling for certain, and if the contacted person is not a teller they become a teller with a chance of 40 in 100.
+    4. [CONT - -] When a teller contacts someone who already knows the news, the teller carries on telling, and the contacted person stops telling if they were a teller.  <<open: A teller stops only when another teller contacts them, so the last teller never stops. The process cannot end with no tellers.>>
+    5. [PROG -98.6% -] When a teller contacts someone who already knows the news, the teller stops telling with a chance of 1 in 10, and the contacted person changes nothing.
+  == inner *own note* -> solved 1
+    1. [PROG +0.4% -0.0%] When a teller contacts someone who already knows the news, the teller stops telling only if that person is not a teller; if that person is also a teller, both keep telling.
+    2. [PROG +4.7% -] When a teller contacts someone who already knows the news, the teller stops telling with probability 4/5 on that contact and otherwise carries on.
+    3. [PROG -51.5% -] When a teller contacts someone who already knows the news, the teller stops telling only after its second consecutive contact with someone who already knows, and the count resets whenever it hears a new person.
+    4. [CONT - -] When a teller contacts someone who already knows the news and that person is not a teller, the teller stops and that person becomes a teller with probability 2/5; if that person is a teller, the teller carries on.  <<open: It can make a teller of someone who did not become one on hearing, but the description says such a person never tells the news.>>
+    5. [CONT - -] When a teller contacts someone who already knows the news, the teller stops telling, and the contacted person, if not a teller, is made a teller with probability 2/5.  <<open: It makes tellers of people who already know without telling, whereas the description says they never tell it.>>
+  == lot  -> none 
+    1. [PROG +7.1% -] When a teller contacts someone who already knows the news, the teller stops telling with probability 0.8 and otherwise carries on as a teller unchanged.
+    2. [CONT - -] When a teller contacts someone who already knows the news and that person is currently a teller, the teller stops telling; when that person is not currently a teller, the teller carries on unchanged.  <<open: A teller stops only on contacting another teller, so the last teller never stops and the process cannot end.>>
+    3. [PROG -34.6% -] When a teller contacts someone who already knows the news, the teller stops telling with probability 0.5 and otherwise carries on as a teller unchanged.
+    4. [PROG +13.3% -] When a teller contacts someone who already knows the news, the teller stops telling with probability 0.9 and otherwise carries on as a teller unchanged.
+    5. [PROG -21.0% -] When a teller contacts someone who already knows the news, the teller stops telling with probability 0.6 and otherwise carries on as a teller unchanged.
