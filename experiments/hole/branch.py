@@ -98,8 +98,14 @@ def calls():
                 P.append(dict(id=f"{arm}_{b}_{n}", arm=arm, part=n % 3, cases=g, shelf=sh, prompt=t.strip()))
     dump(P, "calls"); print(len(P), "calls,", sum(len(p["cases"]) for p in P), "answers; stories a call", sorted(len(p["cases"]) for p in P if p["arm"] == "again"), "; words of a call", {a: int(np.mean([len(p["prompt"].split()) for p in P if p["arm"] == a])) for a in ARMS})
     for a in ARMS[2:]: q = [(ownnote(C[c], a) in s, any(ownnote(C[c], a) in t for t in p["shelf"])) for p in P if p["arm"] == a for c, s in zip(p["cases"], p["shelf"])]; print(f"{a}: own note among its six {sum(x for x, _ in q)} of {len(q)}, anywhere in the call {sum(y for _, y in q)}"); assert all(x == y for x, y in q) and (a != "untrue" or not any(y for _, y in q))
-    for i in range(3): open(S + f"branch_{i}.js", "w").write(quiet(h.ask("name-new-rules", "A small model names new rules for short descriptions", [(p["id"], p["prompt"]) for p in P if p["part"] == i], "haiku", extra=", effort: 'medium'")))
-    print("calls in the three scripts", [sum(p["part"] == i for p in P) for i in range(3)])
+    scripts()
+def scripts(name="branch", ids=None):
+    """the calls of calls.json in script files of less than 480,000 bytes, in the order of the file (all arms of one group stand together)"""
+    P = [p for p in J("calls") if ids is None or p["id"] in ids]; part = [[]]
+    for p in P:
+        if sum(len(json.dumps(q)) for q in part[-1]) + len(json.dumps(p["prompt"])) > 440000: part.append([])
+        part[-1].append(p)
+    for i, z in enumerate(part): open(S + f"{name}_{i}.js", "w").write(quiet(h.ask("name-new-rules", "A small model names new rules for short descriptions", [(p["id"], p["prompt"]) for p in z], "haiku", extra=", effort: 'medium'"))); print(f"{name}_{i}.js", len(z), "calls", os.path.getsize(S + f"{name}_{i}.js"), "bytes")
 usable = lambda x: bool(x["answer"]) and not x["tools"] and not x["frame"]
 def take(*wf):
     P = J("calls"); old = {x["id"]: x for x in J("raw")} if os.path.exists(R + "raw.json") else {}
