@@ -1,0 +1,14 @@
+chances .98 .01 .01; B = {1,2}|{3}: saves alone 0.02 | after A = {1}|{2,3} has said '2 or 3': 0.5 | on average over what A says: 0.01
+3 equal answers, only 1 check allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 1, 0), (0, 1, 1)) | pairs with a surplus 0 of 15
+3 equal answers, only 2 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 0, 0), (0, 1, 2)) | pairs with a surplus 0 of 15
+4 equal answers, only 1 check allowed: chance to be right, together over the sum of each alone: at most +0.250 ((0, 1, 0, 1), (0, 1, 1, 0)) | pairs with a surplus 3 of 120
+4 equal answers, only 2 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 1, 0, 0), (0, 1, 1, 1)) | pairs with a surplus 0 of 120
+4 equal answers, only 3 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 0, 0, 0), (0, 1, 2, 3)) | pairs with a surplus 0 of 120
+5 equal answers, only 1 check allowed: chance to be right, together over the sum of each alone: at most +0.200 ((0, 1, 1, 1, 0), (0, 1, 2, 0, 2)) | pairs with a surplus 90 of 1378
+5 equal answers, only 2 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 1, 1, 1, 1), (0, 1, 2, 0, 0)) | pairs with a surplus 0 of 1378
+5 equal answers, only 3 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 1, 0, 0, 0), (0, 1, 1, 1, 1)) | pairs with a surplus 0 of 1378
+5 equal answers, only 4 checks allowed: chance to be right, together over the sum of each alone: at most +0.000 ((0, 0, 0, 0, 0), (0, 1, 2, 3, 4)) | pairs with a surplus 0 of 1378
+   one guess among four: no clue 0.25
+   one guess among four: one 0.5
+   one guess among four: other 0.5
+   one guess among four: both 1.0

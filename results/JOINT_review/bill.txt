@@ -1,0 +1,37 @@
+raw fields ['answer', 'frame', 'id', 'read', 'tokens', 'tools'] | calls 156 | usable flags [('[]', 156)]
+key parts ['items', 'key'] | coder tokens {'written': 742627, 'rules': 2638} a rule 281.5
+story x arm cells 457 cells where my count of rules differs from the coded ones 384 [('words', 63), ('words', 72), ('again', 5), ('untrue', 7), ('untrue', 16)]
+kinds 12 Counter({'land': 13, 'fund': 13, 'cut': 9, 'row': 7, 'queue': 6, 'merge': 6, 'tank': 6, 'news': 5, 'walk': 5, 'order': 4, 'offers': 2, 'stock': 1})
+outcome words Counter({'solved': 239, 'nothing fits': 177, 'wrong': 41})
+  written, as in the note            inner  / again  77:   7667 /  11249 = 0.682  drawn again [0.47, 0.87]  t on 11 (jackknife) [0.48, 0.97]  leave one kind out 0.62..0.72 | per case 4381 / 4821, solved 44 / 33, wrong 5 / 9
+  written, as in the note            inner  / own    77:   7667 /   9484 = 0.808  drawn again [0.61, 0.95]  t on 11 (jackknife) [0.63, 1.03]  leave one kind out 0.78..0.89 | per case 4381 / 4803, solved 44 / 39, wrong 5 / 7
+  written, as in the note            inner  / lot    77:   7667 /   8709 = 0.880  drawn again [0.68, 1.05]  t on 11 (jackknife) [0.68, 1.13]  leave one kind out 0.83..0.94 | per case 4381 / 4298, solved 44 / 38, wrong 5 / 7
+  written, as in the note            inner  / words  77:   7667 /   7942 = 0.965  drawn again [0.72, 1.17]  t on 11 (jackknife) [0.73, 1.27]  leave one kind out 0.92..1.04 | per case 4381 / 4229, solved 44 / 41, wrong 5 / 7
+  written, as in the note            lot    / again  77:   8709 /  11249 = 0.774  drawn again [0.57, 0.99]  t on 11 (jackknife) [0.58, 1.04]  leave one kind out 0.71..0.81 | per case 4298 / 4821, solved 38 / 33, wrong 7 / 9
+  written, as in the note            words  / again  77:   7942 /  11249 = 0.706  drawn again [0.55, 0.83]  t on 11 (jackknife) [0.56, 0.89]  leave one kind out 0.67..0.74 | per case 4229 / 4821, solved 41 / 33, wrong 7 / 9
+  written, as in the note            own    / again  77:   9484 /  11249 = 0.843  drawn again [0.61, 1.05]  t on 11 (jackknife) [0.63, 1.13]  leave one kind out 0.78..0.89 | per case 4803 / 4821, solved 39 / 33, wrong 7 / 9
+  written, as in the note            untrue / again  36:   7558 /  11626 = 0.650  drawn again [0.45, 0.91]  t on 11 (jackknife) [0.45, 0.94]  leave one kind out 0.60..0.72 | per case 3989 / 4844, solved 19 / 15, wrong 3 / 6
+  written, as in the note            near   / again  36:   5522 /  11626 = 0.475  drawn again [0.30, 0.69]  t on 11 (jackknife) [0.30, 0.76]  leave one kind out 0.42..0.52 | per case 3834 / 4844, solved 25 / 15, wrong 3 / 6
+reading a case (prompt letters / 4): {'again': 549, 'own': 573, 'inner': 1216, 'lot': 1216, 'words': 1217, 'near': 1407, 'untrue': 1411}
+  written + namer's reading in full  inner  / again  77:   9796 /  12531 = 0.782  drawn again [0.54, 1.00]  t on 11 (jackknife) [0.55, 1.11]  leave one kind out 0.71..0.83 | per case 5598 / 5370, solved 44 / 33, wrong 5 / 9
+  written + namer's reading in full  inner  / own    77:   9796 /  10615 = 0.923  drawn again [0.69, 1.09]  t on 11 (jackknife) [0.72, 1.18]  leave one kind out 0.89..1.01 | per case 5598 / 5377, solved 44 / 39, wrong 5 / 7
+  written + namer's reading in full  inner  / lot    77:   9796 /  11173 = 0.877  drawn again [0.67, 1.05]  t on 11 (jackknife) [0.68, 1.14]  leave one kind out 0.82..0.94 | per case 5598 / 5514, solved 44 / 38, wrong 5 / 7
+  written + namer's reading in full  inner  / words  77:   9796 /  10228 = 0.958  drawn again [0.72, 1.17]  t on 11 (jackknife) [0.72, 1.27]  leave one kind out 0.91..1.03 | per case 5598 / 5446, solved 44 / 41, wrong 5 / 7
+  written + namer's reading in full  lot    / again  77:  11173 /  12531 = 0.892  drawn again [0.66, 1.13]  t on 11 (jackknife) [0.66, 1.20]  leave one kind out 0.81..0.94 | per case 5514 / 5370, solved 38 / 33, wrong 7 / 9
+  written + namer's reading in full  words  / again  77:  10228 /  12531 = 0.816  drawn again [0.64, 0.96]  t on 11 (jackknife) [0.65, 1.03]  leave one kind out 0.77..0.86 | per case 5446 / 5370, solved 41 / 33, wrong 7 / 9
+  written + a fifth (as registered)  inner  / again  77:   8093 /  11505 = 0.703  drawn again [0.48, 0.90]  t on 11 (jackknife) [0.49, 1.00]  leave one kind out 0.64..0.75 | per case 4625 / 4931, solved 44 / 33, wrong 5 / 9
+  written + a fifth (as registered)  inner  / own    77:   8093 /   9710 = 0.833  drawn again [0.62, 0.98]  t on 11 (jackknife) [0.65, 1.06]  leave one kind out 0.80..0.92 | per case 4625 / 4918, solved 44 / 39, wrong 5 / 7
+  written + a fifth (as registered)  inner  / lot    77:   8093 /   9202 = 0.879  drawn again [0.67, 1.05]  t on 11 (jackknife) [0.68, 1.13]  leave one kind out 0.82..0.94 | per case 4625 / 4541, solved 44 / 38, wrong 5 / 7
+  written + a fifth (as registered)  inner  / words  77:   8093 /   8399 = 0.964  drawn again [0.73, 1.18]  t on 11 (jackknife) [0.73, 1.27]  leave one kind out 0.91..1.04 | per case 4625 / 4472, solved 44 / 41, wrong 5 / 7
+letters of program a rule by arm: {'again': 536, 'own': 521, 'inner': 549, 'lot': 522, 'words': 523, 'near': 527, 'untrue': 538}
+  coding shared out by program length inner  / again  77:   7930 /  11522 = 0.688  drawn again [0.47, 0.88]  t on 11 (jackknife) [0.49, 0.97]  leave one kind out 0.63..0.73 | per case 4531 / 4938, solved 44 / 33, wrong 5 / 9
+  coding shared out by program length inner  / own    77:   7930 /   9627 = 0.824  drawn again [0.62, 0.97]  t on 11 (jackknife) [0.65, 1.05]  leave one kind out 0.79..0.91 | per case 4531 / 4876, solved 44 / 39, wrong 5 / 7
+  coding shared out by program length inner  / lot    77:   7930 /   8854 = 0.896  drawn again [0.69, 1.08]  t on 11 (jackknife) [0.69, 1.16]  leave one kind out 0.84..0.96 | per case 4531 / 4370, solved 44 / 38, wrong 5 / 7
+  coding shared out by program length inner  / words  77:   7930 /   8086 = 0.981  drawn again [0.75, 1.18]  t on 11 (jackknife) [0.76, 1.27]  leave one kind out 0.93..1.05 | per case 4531 / 4306, solved 44 / 41, wrong 5 / 7
+first list (sunk, same for all): 2488
+  with the failed first list         inner  / again  77:  12021 /  17054 = 0.705  drawn again [0.48, 0.91]  t on 11 (jackknife) [0.49, 1.02]  leave one kind out 0.63..0.75 | per case 6869 / 7309, solved 44 / 33, wrong 5 / 9
+  with the failed first list         inner  / own    77:  12021 /  14396 = 0.835  drawn again [0.63, 0.99]  t on 11 (jackknife) [0.65, 1.07]  leave one kind out 0.80..0.92 | per case 6869 / 7292, solved 44 / 39, wrong 5 / 7
+  with the failed first list         inner  / lot    77:  12021 /  13751 = 0.874  drawn again [0.67, 1.05]  t on 11 (jackknife) [0.67, 1.14]  leave one kind out 0.81..0.94 | per case 6869 / 6786, solved 44 / 38, wrong 5 / 7
+  with the failed first list         inner  / words  77:  12021 /  12615 = 0.953  drawn again [0.72, 1.16]  t on 11 (jackknife) [0.72, 1.26]  leave one kind out 0.90..1.02 | per case 6869 / 6717, solved 44 / 41, wrong 5 / 7
+naming only, tokens a case: {'again': 3293, 'own': 3213, 'inner': 2904, 'lot': 2814, 'words': 2715, 'near': 2294, 'untrue': 2402} rules a case {'again': 5.43, 'own': 5.65, 'inner': 5.25, 'lot': 5.27, 'words': 5.38, 'near': 5.47, 'untrue': 5.64}
+void calls left out of the bill: [('words_0_10', 6039), ('inner_1_10', 5283)]

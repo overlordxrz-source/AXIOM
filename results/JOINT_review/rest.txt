@@ -1,0 +1,30 @@
+I. THE JUMP  x = 1-(1-s)exp(-c x^2), smallest solution by bisection on the first sign change
+   s 0.05: jump at c = 5.4111, known before 0.1030, after 0.9956
+   s 0.1: jump at c = 2.9575, known before 0.2155, after 0.9305
+   s 0.15: jump at c = 2.1900, known before 0.3527, after 0.7607
+   s 0.17: jump at c = 2.0325, known before 0.4368, after 0.6217
+   s 0.175: jump at c = 2.0033, known before 0.4798, after 0.5486
+   s 0.176: jump at none
+   1-sqrt(e)/2 = 0.17564
+   c 3: equation 0.0603, 200,000 things by lot 0.0603
+   c 5: equation 0.0797, 200,000 things by lot 0.0812
+   c 5.3: equation 0.0894, 200,000 things by lot 0.0888
+   c 5.5: equation 0.9959, 200,000 things by lot 0.6944
+   worth of one more note, in things it makes known (dx/dc):
+     s 0.05: 1: 0.003  3: 0.005  5: 0.022  5.3: 0.053  5.4: 0.203  5.42: 0.005  5.5: 0.004  7: 0.001
+     s 0.15: 1: 0.036  1.8: 0.102  2.1: 0.331  2.18: 1.418  2.2: 0.641  2.3: 0.393  2.5: 0.214  3: 0.080
+     s 0.17: 1: 0.049  1.9: 0.321  2.02: 1.848  2.04: 2.389  2.1: 0.905  2.3: 0.336
+   but a note whose two premises are known and whose conclusion is not: worth at least 1 in any shelf; share of such notes at c=1: 0.0026
+II. BY PARTS
+   20 100 0.99 [10.5, 6.9, 2.6, 1.1]
+   100 100 0.63 [50.5, 43.0, 33.8, 30.7]
+   100 400 0.98 [50.5, 32.4, 10.4, 2.8]
+   other score law, by lot: [(20, 100, 0.69, np.float64(6.9)), (100, 400, 0.69, np.float64(32.7)), (100, 400, 0.92, np.float64(10.5)), (100, 100, 0.92, np.float64(34.1))]
+   uneven sorts (chance of sort i ~ 1/i, K 100), shelf by the same chances, NO finder: list by lot against 'sorts with most notes first'
+     m 10: list by lot 50.5, by number of notes 36.2   (knowing the chances: 19.3)
+     m 100: list by lot 50.5, by number of notes 24.8   (knowing the chances: 19.3)
+     m 400: list by lot 50.5, by number of notes 21.6   (knowing the chances: 19.3)
+III. T 300, e .1, look .1, join .01, N 1000: first pile read whole, second one note at a time, matches tried at once, stop when found
+   m 70: gain +1.18 +- 0.06
+   m 93: gain +1.94 +- 0.14
+   m 115: gain +1.29 +- 0.26

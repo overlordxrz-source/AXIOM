@@ -1,0 +1,54 @@
+A. gain: printed formula | formula in the program | mine | whole games (+- 2 se).   e m^2 / N in brackets
+  N 1000 T 100 l 0.1 j 0.01 e 0.01 m  50 (0.03):   111.66 |   111.69 |   111.59 |   112.23 +- 0.85
+  N 1000 T 100 l 0.1 j 0.01 e 0.01 m 100 (0.10):   429.50 |   431.91 |   432.23 |   432.51 +- 0.40
+  N 1000 T 300 l 0.1 j 0.01 e 0.001 m 100 (0.01):    34.91 |    34.91 |    34.85 |    34.91 +- 0.63
+  N 1000 T 300 l 0.1 j 0.01 e 0.001 m 300 (0.09):   394.55 |   396.51 |   396.68 |   396.59 +- 0.37
+  N 1000 T 300 l 0.1 j 0.01 e 0.1 m  50 (0.25):    -2.05 |    -1.65 |    -1.26 |    -1.48 +- 2.89
+  N 1000 T 300 l 0.1 j 0.01 e 0.1 m  80 (0.64):    -9.37 |    -3.43 |    -0.54 |     1.07 +- 6.44
+  N 1000 T 300 l 0.1 j 0.01 e 0.1 m  99 (0.98):   -27.98 |    -8.64 |    -1.92 |    -5.41 +- 6.54
+  N 400 T 60 l 0.2 j 0.02 e 0.05 m  10 (0.01):     1.39 |     1.39 |     1.37 |     1.54 +- 0.31
+  N 400 T 60 l 0.2 j 0.02 e 0.05 m  30 (0.11):    31.59 |    31.89 |    31.91 |    31.49 +- 0.65
+  N 400 T 60 l 0.2 j 0.02 e 0.05 m  60 (0.45):    84.20 |   101.71 |   105.97 |   106.24 +- 0.61
+  N 300 T 25 l 0.05 j 0.01 e 1 m   5 (0.08):     4.76 |     4.78 |     4.77 |     5.00 +- 0.56
+  N 300 T 25 l 0.05 j 0.01 e 1 m  10 (0.33):    14.08 |    15.28 |    15.67 |    15.75 +- 0.82
+  N 300 T 25 l 0.05 j 0.01 e 1 m  15 (0.75):    10.15 |    22.16 |    25.04 |    25.16 +- 0.78
+  N 300 T 25 l 0.05 j 0.01 e 1 m  17 (0.96):    -1.38 |    22.54 |    27.46 |    26.60 +- 0.73
+  N 2000 T 40 l 0.3 j 0.05 e 1 m   5 (0.01):    11.19 |    11.19 |    11.19 |    10.57 +- 1.50
+  N 2000 T 40 l 0.3 j 0.05 e 1 m  20 (0.20):   170.50 |   175.18 |   178.00 |   176.26 +- 4.15
+  N 2000 T 40 l 0.3 j 0.05 e 1 m  30 (0.45):   259.03 |   308.31 |   325.87 |   327.81 +- 6.58
+  N 2000 T 40 l 0.3 j 0.05 e 1 m  40 (0.80):   136.00 |   385.30 |   443.35 |   440.45 +- 8.65
+B. saving in checks when the right pair is there, share of the most possible (N/2): printed, order by lot, order by count
+  pairs per answer    0.1:   0.90  0.91  0.91
+  pairs per answer   0.25:   0.75  0.79  0.80
+  pairs per answer    0.5:   0.50  0.63  0.67
+  pairs per answer      1:   0.00  0.43  0.52
+  pairs per answer      2:  -1.00  0.25  0.39
+  pairs per answer      5:  -4.00  0.10  0.25
+  pairs per answer     10:  -9.00  0.05  0.18
+  pairs per answer    100:  -9.00  0.00  0.06
+C. 'a loss at every size', T 300, e .1, look .1, join .01: best size for each way of playing the same shelf
+   game best gain -0.20 at m = 1 | without price of joins: 4.26 at m = 90
+   look one by one best gain 2.01 at m = 93 | without price of joins: 8.27 at m = 114
+   count best gain -0.20 at m = 1 | without price of joins: 33.28 at m = 300
+   printed formula, best over m: -0.20 at 1 | without joins 0.81 at 59
+D. HIDDEN hinge, e = 1 (nothing visible): does searching pay?
+   N 1000 T 30 look 0.1 join 0.01: best gain 258.0 of 500 at m = 30; game by lot 222.1 +- 5.4
+   N 1000 T 100 look 0.1 join 0.01: best gain 10.7 of 500 at m = 36; game by lot 11.6 +- 8.0
+   N 1000 T 30 look 0.1 join 1: best gain -0.6 of 500 at m = 1; game by lot -1.0 +- 0.2
+   N 1000 T 10 look 1 join 0.1: best gain 432.9 of 500 at m = 10; game by lot 427.7 +- 1.0
+E. borders. first m with gain > 0 (mine, best game order by lot) against 4lT^2/N, and against 4lT^2/(N-2jeT^2)
+   N 1000 T 100 l 0.5 j 0.01 e 0.01: first 21; 20; 20
+   N 1000 T 300 l 0.1 j 0.01 e 0.001: first 37; 36; 36
+   N 1000 T 100 l 0.5 j 0.05 e 1: first None; 20; inf
+   N 1000 T 100 l 0.2 j 0.03 e 0.5: first 13; 8; 11
+   N 5000 T 200 l 0.3 j 0.05 e 0.1: first 11; 10; 10
+F. worth of one more note of each sort: where does it stop growing?  (law: e m^2 = N/6 in the printed formula)
+   e 1: grows up to m = 15 (e m^2/N = 0.23; sqrt(N/6e) = 13), falls below 0 at m = 38
+   e 0.1: grows up to m = 50 (e m^2/N = 0.25; sqrt(N/6e) = 41), falls below 0 at m = None
+   e 0.01: grows up to m = 99 (e m^2/N = 0.10; sqrt(N/6e) = 129), falls below 0 at m = None
+G. pairwise finder of quality a: wrong pairs ahead of the right one = (1-a) W; visible hinge of U values: W/(2U). a = .9 is U = 5.0 ; shelf stretch sqrt(U) = 2.24, not 3.16; .86 -> U 3.6, .92 -> U 6.2
+H. chains over a shelf of m notes a step: whole wrong paths against DIFFERENT last notes reached (e m = 2 and 5, k = 8)
+   m 50 e*m 2: paths 517 (formula 510), different last notes 38
+   m 200 e*m 2: paths 525 (formula 510), different last notes 124
+   m 50 e*m 5: paths 497366 (formula 488280), different last notes 49
+   m 200 e*m 5: paths 486778 (formula 488280), different last notes 198
