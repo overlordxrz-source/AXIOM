@@ -22,3 +22,15 @@
 
 **Limits known now:** the notes are written by Claude models, not by strangers; the same models read and judge; "same rule" is a judgement; the rate belongs to notes of this kind and length.
 **Cost:** 1 + 4 + 2 + 4 calls on the owner's plan, the local model once. **Void:** a call with no usable answer is asked once more.
+
+# Result (27 December 2026, read once at 18:25; written 18:26; NOT yet reviewed)
+**Labels as registered:** controls hold (planted 8 of 8 confirmed, by lot 0 of 40, sister rules 0 of 8). **Rate: THIN.** **Finder: BEYOND WORDS, by a hair** (+.116 [+.002, +.261]). [Output](../../results/RATE1/score.txt), [counted afterwards](../../results/RATE1/after.txt).
+
+**1. Relatives do exist among notes nobody wrote for each other.** 17 pairs of 28,680, about 1 in 1,700; 25 of 240 notes have a partner. Examples: a cheese with small faults and a chip with a broken core are both sold under a lower name; days in the Schengen area and heat on a coral reef are both summed over a window that moves along; a caver and a light operator both act on the spoken word only, never on what they see.
+**2. They are few and lumpy.** The 17 pairs are 11 rules. Six of the pairs are one very general rule ("test; if ready go on, if not wait and test again") in four fields. At least two pairs join neighbouring crafts (vines and apple trees; salted fish and salted cabbage), so the number for *far* fields is lower. A lower bound for what the readers missed; both readers found the planted pairs (7 and 8 of 8), but those are cleaner than natural ones.
+**3. What a shelf must be:** for an even chance that one new note finds a partner about 1,200 notes of this kind, if partners fell by lot; lumps make it more. On 239 notes 10% find one.
+**4. The finder.** The first true partner stands at place 2 of 239 (middle note) by step 29, 9 by shared words, 8 by step 0, about 100 by lot. **But two things weaken the label, both counted afterwards:** (a) counted by the 11 rules and not by notes, the lead over shared words is +.077 [-.023, +.177]: not shown; (b) **step 0, the bare meaning of the single words before the model has read anything, does as well on the registered measure** (.931 against .941; +.010). So what beats shared words may be *kinship of words* (needle and needle, salt and brine, boil and bake), not structure seen by the model's inside.
+**5. Not tested:** whether such a partner helps to solve anything.
+
+Forecasts: controls 75%, came true. NEARLY EMPTY 35%, THICK 20%: neither. BEYOND WORDS 15%: came true, a miss of mine, though a thin one.
+**What changes (as registered for THIN):** no solver test on a shelf of a few hundred free notes. First the finder, on a shelf of a few thousand, with step 0 as a rival beside shared words.
