@@ -1,0 +1,9 @@
+# SHELF2, draft: does a link save work at the same quality? (27 December 2026, 06:47; not registered, nothing asked)
+**Why:** [SHELF1](../preregistrations/SHELF1.md), step 2: Haiku alone gets made-up processes right by thinking about 7,000 tokens a question. So "right or wrong" cannot show the use of a link; the price can. That is also closer to the owner's words: a *more efficient* solution by recognising a structure one already has.
+**Kept:** the 192 stories, builds, calls program, limits against leaks, finder figures (nobody has looked at any finder result).
+**Measure:** written tokens (hidden ones included, from the transcripts: largest `output_tokens` of the call) per question *and* share right, for every arm. Prediction to be fixed: *five* against *alone*.
+**Two ways to fix the budget, both cheap to try:** (a) same calls at low effort, where hidden thinking is short: does alone fail there? (4 calls, the same 12 questions; the first killer.) (b) at medium effort: same quality for how much less?
+**Arms:** alone; five by the finder; five without the true ones (the price of useless notes!); five by words; everything. *Five without* must not cost more than *alone* by much, else bad finds eat the gain: a link's worth = saved work x chance of a hit, minus reading and refusing.
+**Rival explanations:** any note lets the solver stop earlier (then *five without* is cheap and wrong); the solver takes the first likely note without checking (then near ones are taken).
+**Order:** finder first (no solver; about 10 minutes of the local model), then (a), then the loop. Usage: a medium call wrote 72,000 to 113,000 tokens; four of them took about 7% of the 5-hour window. Look before each batch.
+**To repair first:** `shelf1.py states` runs under Python 3.9, which refuses `D["alone", *b]`; write `D[("alone",) + b]`.
