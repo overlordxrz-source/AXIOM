@@ -1,0 +1,12 @@
+# After HOLE1: what next (draft, 27 December 2026, 14:30; nothing registered, nothing run)
+**Means.** The week's plan is half used with six days to go; one full five-hour window costs about an eighth of the week. So the next steps must be mostly local computing, and a step with Claude models only where a count says it can win.
+
+**What HOLE1 left open, the weightiest first:** (a) every note was written from the very rule it has to supply; (b) the loop as a whole was not settled, mostly for want of size; (c) nothing on the shelf is unfinished.
+
+|candidate|question|nearest tried, what is different|what speaks against it|cost|
+|---|---|---|---|---|
+|**A. A shelf nobody wrote for us.** The texts that lie on this Mac anyway: manual pages, info books, library descriptions (software, a far field for harbour, beetle and piano). First only a count: for each of the 19 places where the solver fails, does such a text hold the missing rule, and at which place does the inner step bring it?|HRLR: finding on natural material, and whether a natural shelf *has* what is missing|HOLE1 (shelf written from the answers), INNER4/5 (texts by models that knew the law), gates C and R, LIVE2 (natural links, failed; there stated links were wanted, here a rule that a machine can test)|a single field; short dry texts; the stories were made by us; perhaps none of the 19 is there|local model over some thousand passages; one judge for perhaps 400 passages|
+|**B. Open problems on the shelf** (told to the owner as wanted)|HRLR and VC: two unfinished problems finish each other|HOLE1, I-2, CHAIN1|for *one* of the two problems the other's done part is simply a finished note, so most of it would repeat HOLE1 under another name. New are only the search by *what is lacking* and the gain of stopping early, and the latter is proved already in Astra's model|stories, solver, coder: like HOLE1|
+|**C. Look against build with exact methods** ([note](2026-12-27_VC_LOOK_AGAINST_BUILD.md)): puzzles of one look and different hidden operation, a method learned on one field's puzzles tried on another's|VC, second half|F018, F026, F028, SAME_MAP, CARRY1; new: the build that decides is known exactly|theory foretells the coarse answer; the fine one (cheapest for a single puzzle) is not covered|local computing only|
+
+**Leaning:** A's count first (it can end A in an hour), C beside it because it costs no plan and VC has had little of its quarter; B only in the form that is really new: choosing *where to stop* on several problems at once.
