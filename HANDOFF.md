@@ -10,7 +10,7 @@
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points between made surfaces, mainly for practised items; X16: does not carry to other items.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
 - *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
-- *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1 (small local model fails 21 of 24 problems even with the rule in hand).
+- *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1 (small local model fails 21 of 24 problems even with the rule in hand), LOOP1 (Haiku solves 155 of 160 alone: known science shows no use of a link).
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself; two only when *told* that pieces can be exchanged. STUDY1 is the nearest miss of the line below. CHAIN1's layer finds links by trying a complete list, not by seeing them. Seeing gets a job only where the list is too long to try: [long **and deep** shelves](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md), or tries that each cost an experiment.
 - **Never done: one run in which a system finds the link itself, throws out a false one and solves something with it.**
 
@@ -38,7 +38,7 @@
 |---|---|---|
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**, 1 of 24 usable; the rule helps the method, which still fails most|[CALC1](research/preregistrations/CALC1.md) (calculator) registered; its trial starts by itself after SLIP1, the run only if the trial passes|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47); step 8 nearly as good|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
-|**LOOP1** ([plan](research/preregistrations/LOOP1.md))|part 1 running: is there room (Haiku fails alone, a true far relative helps)?|by its table: part 2 = the loop, or stop|
+|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 155 of 160; it knows every law already. The loop was not run|the loop needs a made-up world whose laws nobody can have read|
 |**SLIP1** ([plan](research/preregistrations/SLIP1.md), Ding)|chains being written, states follow by themselves|`slip1.py read`, `fake`, apply the rule|
 |**BOXES, STUDY1, FORM1, CHAIN1** ([list](research/EXPERIMENTS.jsonl))|done, reviewed ([1](research/reviews/REVIEW_BOXES.md), [2](research/reviews/REVIEW_NIGHT1.md)), corrected|-|
 |**Course after that**|[draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md), not in force; its TWIN is set aside|reassess|

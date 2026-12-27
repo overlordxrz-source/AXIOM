@@ -21,3 +21,13 @@ The reason is read off as well: *alone too strong* if more than two thirds of th
 **Already known for part 2** ([count](../../results/LOOP1/share.txt), totals only): a true relative is among the first five in .71 (step 29), .46 (shared words), .08 (blind). Finder's input stays INNER5's text, not the question with numbers. **Deciding pair planned there:** first five by step 29 against the same list without the true relatives, next ones moved up. "All cards at once" is expected to do as well as the loop: seeing pays only when the list is too long to read.
 **Cannot be shown:** that Haiku would not solve it with more time; that laws, situations and texts would look the same if people had written them.
 **Forecasts** (ledger): 12 or more at the first go .22; 6 to 11 .33; fewer than 6 .45; if fewer than 6, then mainly because alone is too strong .75; relative rescues at least a third of what alone fails .80.
+
+## Result of part 1 (03:26): **no room. Haiku alone is far too strong**
+([Read](../../results/LOOP1/read_alone.txt).) 40 of 48 questions kept: 5 thrown out by the checkers, 3 dropped by the writers. **Alone, on about 14 words of working a question, Claude Haiku is right in 155 of 160 tries; 39 of 40 questions at least 3 times of 4.** One question is left with at most 1 of 4, and there only the sign is wrong (asked: by how many points does it fall; answered: -30.1). Fewer than 6 → no room, by the table. Cards were not written: one question cannot become six. No tool used for calculating; 12 calls, all alike in setting.
+**The reason, by the rule:** alone too strong (39 of 40, limit two thirds).
+**What it teaches.**
+1. **For science that has been written down, this solver needs no link.** It has each law already in the field of the question, also for the 19 laws whose *link* nobody was known to state. A link between two known places saves nothing if you can walk to both.
+2. So neither "can it use a relative from another field" nor HRLR is tested here, for or against. "Unfamiliar problem" has to mean *unfamiliar to the solver*, not to us. A test on known laws can show finding, never the use of a find.
+3. The two solvers at hand stand on either side: the 3B model fails even with the rule (ROOM1), Haiku knows it all. Natural laws are finished as a testing ground for the loop with these two.
+**By the rule:** stop tonight; the next world is made up: nobody can have read its laws.
+Forecasts: fewer than 6 (.45) came true, and for the expected reason (.75); 12 or more .22 and 6 to 11 .33 did not; "a relative rescues a third" not run.

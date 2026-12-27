@@ -12,7 +12,7 @@
 ## 2. HRLR: using what was found
 - One fitting note from another trade is used by a plain model on its own; two notes only when *told* that pieces can be exchanged; one *shown* exchange is not enough (3 of 16) (BOXES, FORM1).
 - Where the whole list can be tried, going through it and then asking for exactly what is missing beats seeing (CHAIN1: 8 of 8 against 0 and 1). Seeing has a job only where the list is too long, or each try costs its own experiment.
-- LOOP1, first full loop on natural laws, part 1 (room): *open*.
+- LOOP1, first full loop on natural laws: **no room, loop not run.** Claude Haiku alone solves 155 of 160 on 14 words of working each. For science that has been written down it needs no link: it already knows every law in the field of the question. "Unfamiliar" has to mean unfamiliar *to the solver*. The 3B model fails with the rule in hand, Haiku does not need it: both ends, nothing between.
 ## 3. Understanding and carrying out are two different gaps
 - ROOM1: too hard, 1 of 24 usable; told 17 of 160, alone 3 of 192. On the usable one the content of the rule counts: 6, 0 and 0 of 8 (rule, nothing, true but useless rule).
 - WHY1: told, the method is right in 27 of 63 wrong tries that can be told apart, alone in 6 of 60. *CALC1: open.*
