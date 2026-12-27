@@ -20,3 +20,19 @@ Any extra text makes it try longer (placebo). A mere push to look would do (look
 - Next, if yes: the same with the note not handed over but standing on a shelf among misleading ones. If no, but the mixture is named: work on using links, not on finding them. If neither: far notes must say more than the sort of link.
 - **Even a yes is not HRLR:** I wrote the note knowing the structure, it is handed over, and Haiku knows pendulums from training. One kind of link, one solver.
 Forecasts #543 to #547.
+
+## Result (20:08; [all tries](../../results/PURE1/run.txt), [mixtures named](../../results/PURE1/named.txt), [look-ups](../../results/PURE1/pieces.txt); not reviewed)
+|said besides the tables|right of 8|a true mixture named|written tokens, median|
+|---|---|---|---|
+|nothing|0|0|19,365|
+|look for a regularity|1|1|4,558|
+|placebo note (separate pendulums)|1 (by search alone, 82,109 tokens)|0|22,634|
+|far note (coupled pendulums, two mixtures)|**0**|**0**|4,587|
+|link told|**8**|8|9,735|
+
+Pieces alone: **72 of 72** look-ups right, 8 of 8 sequences. No try used a second command. One answer (look, world 3) came back garbled; it holds no sequence and counts as not right.
+**By the rule: there was room (0 against 8), the pieces are known, and the far note is *not shown* to help: 0 against 1 and 0.** The mixture was not even named, so of the next steps fixed above the third holds: *far notes must say more than the sort of link*.
+**What it shows:** here the unseen link is the *whole* difficulty. With every fact in view and every look-up right the solver fails; one sentence that adds no fact makes it right every time, with half the writing.
+**What the accounts show (read afterwards):** the far note was not ignored. In five of eight the solver says it tested the buttons for being "affine" or "linear" modulo 19, found they are not, and gave up early. It turned "a fixed mixture stays untouched" into "the button is a linear rule". That is a wrong *translation*, not a refused note.
+**How hard is the link to find?** For a small program that knows the sort of link, not at all: it looks at three changes a button makes and compares their direction: 12.6 look-ups, right in 1,600 of 1,600 runs ([finder](../../results/PURE1/finder.txt)). The solver named a true mixture in only 1 of the 32 tries without the link sentence.
+Forecasts: #543 and #544 yes; #545, #546, #547 no (I had expected the mixture to be named with the far note, 60%).

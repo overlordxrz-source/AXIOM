@@ -3,7 +3,8 @@ python3 -B make.py SEED P WORLDS DIST OUTDIR KEY.json ARM,ARM..."""
 import json, os, random, string, sys
 from collections import deque
 seed, p, W, dist, out, keyf, arms = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7].split(",")
-r = random.Random(seed); ids = random.Random(seed + "ids"); key = []; os.makedirs(out, exist_ok=True); B = "ABCD"
+r = random.Random(seed); ids = random.Random(seed + "ids" + ("" if arms[0] == "nothing" else arms[0])); key = []; os.makedirs(out, exist_ok=True); B = "ABCD"
+TR = " Before you search, translate this note: what in the tables plays the part of each thing the note speaks of? Put what the note says as a statement about the tables, and check that statement on several entries."
 for w in range(W):
     while True:
         k, m = r.sample(range(2, p), 2); d = pow(m - k, -1, p)          # x = a + k b, y = a + m b
@@ -29,6 +30,7 @@ for w in range(W):
     add = dict(nothing="",
         link=f"\n\nOne thing that follows from these tables (you can check it on any entry): let x = a + {k}b and y = a + {m}b, both modulo {p}. Buttons {xs[0]} and {xs[1]} change only x and leave y as it is, and the new x depends only on the old x. Buttons {ys[0]} and {ys[1]} change only y and leave x as it is, and the new y depends only on the old y.",
         placebo=f"\n\nOne thing that follows from these tables (you can check it on any entry): every place is reached by each button from exactly one place, so no two entries in the table of one button are equal. Button {ys[0]} leaves exactly {fix} of the {p*p} places as they are. Pressing {xs[0]} and then {xs[1]} leads to the same place as {xs[1]} and then {xs[0]} from exactly {same} of the {p*p} places.",
+        own=f"\n\nOne thing that can happen with tables of this kind (you can check on the entries whether it does here): some buttons may change both numbers and still leave a certain mixture of them as it is, so many times the first plus so many times the second, modulo {p}, and the other buttons may leave another mixture as it is. Written down in these two mixtures instead of a and b, the question falls apart into two small ones.",
         look="\n\nAdvice: before you search, look for a regularity in the tables that makes the question smaller. Often there is one, and finding it costs less than searching without it.",
         far="\n\nA note from quite another field, which may or may not be of use here: Two unlike pendulums hang from one slack string. Whichever of them you push, both soon swing, and the two records look tangled: each swells and fades for no visible reason. But there is one fixed mixture of the two positions, so much of the first plus so much of the second, that some pushes leave quite untouched, and another fixed mixture that the other pushes leave untouched. Written down in these two mixtures instead of the two positions, the tangle falls apart into two simple motions, each running by itself, and a question about both becomes two small ones.",
         farplacebo="\n\nA note from quite another field, which may or may not be of use here: Two unlike pendulums hang from two separate hooks. Whichever of them you push, it swings at a pace of its own, and the pace hardly depends on how wide it swings. What counts is the length: a pendulum four times as long needs twice the time for one swing, one nine times as long needs three times. The weight at the end does not matter at all. This is why a clock with a pendulum can be set by moving the weight a little up or down, and why it runs slow in summer, when the rod grows longer in the warmth, and fast again in winter, when it shrinks.",
@@ -38,6 +40,7 @@ for w in range(W):
 {grid}
 
 The apparatus now shows a={st[0]}, b={st[1]}. Give a sequence of at most {dist + 3} presses after which it shows a={goal[0]}, b={goal[1]}. Such a sequence exists."""
+    add["far_translate"] = add["far"] + TR; add["placebo_translate"] = add["farplacebo"] + TR
     for arm in arms:
         i = "".join(ids.sample(string.ascii_uppercase, 6)); open(f"{out}/{i}.txt", "w").write(base + add[arm] + "\n")
         key.append(dict(id=i, world=w, arm=arm, p=p, k=k, m=m, part=part, T=T, start=st, goal=goal, dist=dist, limit=dist + 3, nearer=inside))
