@@ -10,3 +10,19 @@ Nearest tried: [PURE1](PURE1.md) (its far note; its uncounted trial, sort of lin
 - Own words: a true mixture named in at least 5 of 8 (PURE1's far note: 0): **B**; in at most 2: **A**; between: undecided.
 - Translating as a step: named in at least 5 worlds more with the far note than with the placebo note: a solver can carry the note over itself if told to; the loop then needs only that step. Otherwise not shown.
 - Limits as in PURE1. The worlds are not new to me, only to the solvers. Own words also say it more exactly than the far note does ("so many times the first"): a yes does not separate foreign words from less exact ones.
+
+## Result (20:17; [all tries](../../results/PURE2/run.txt), [mixtures named](../../results/PURE2/named.txt); not reviewed)
+|said besides the tables (same 8 worlds)|a true mixture named|right|written tokens, median|
+|---|---|---|---|
+|*PURE1:* nothing / look / placebo note|0 / 1 / 0|0 / 1 / 1|19,365 / 4,558 / 22,634|
+|*PURE1:* far note|0|0|4,587|
+|far note, translate first|2|2|4,380|
+|placebo note, translate first|0|0|5,180|
+|**sort of link in own words, no numbers**|**8**|**7**|40,102|
+|*PURE1:* link told|8|8|9,735|
+
+No try used a second command; no false mixture was named.
+**By the rule: B.** Knowing the *sort* of link was enough for this solver to find the link itself, in every world, and to use it in seven of eight. The far note, which names the same sort of link, gave nothing: it failed at being carried over. Being told to translate it first is *not shown* to help (2 against 0; 5 were asked for), but in the two worlds in which the translation succeeded the answer followed.
+**So in this pure case the work falls into three steps with very different prices:** which sort of link to look for (the solver never got it by itself: 1 of 32); saying it in terms of the problem at hand (2 of 16 with the far note); finding the link itself (8 of 8 for the model at about 40,000 written tokens; 13 look-ups for a program) and using it (17 of 18 in which both mixtures were known or found).
+**Not shown:** that *foreign* words are the cause and not *less exact* ones (own words say "so many times the first plus so many times the second, modulo 19"); anything about other sorts of link, other solvers, or a note that has to be found first. The worlds are the same in all arms, which makes comparing sharp and generalising weak: 8 worlds of one build.
+Forecasts: #548, #549 yes, #550 no.
