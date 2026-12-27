@@ -1,0 +1,20 @@
+things 5 networks 120 | cases learned from 10867 tried on 10312 | the best that any property of the rule alone can reach on the tried half (told afterwards) 0.623
+   foretold by build of the rule                              right 0.481 (10 groups)
+   foretold by build of the case itself                       right 0.576 (10 groups)
+   foretold by number of settings, as it is                   right 0.693 (25 groups)
+   foretold by number of settings, in 10 equal groups         right 0.622 (9 groups)
+   foretold by how many conditions the network has            right 0.406 (4 groups)
+   foretold by build of the case and settings in 10 groups    right 0.715 (68 groups)
+   foretold by build of the rule and settings in 10 groups    right 0.661 (70 groups)
+   foretold by look and number of settings                    right 0.780 (523 groups)
+   foretold by the same and build of the case                 right 0.861 (803 groups)
+      own set kept by ('smaller', 'larger', 'majority')                        cases   4240 list 0.00 order 0.60 free 0.40
+      own set kept by ()                                                       cases   4215 list 0.17 order 0.42 free 0.41
+      own set kept by ('smaller', 'majority')                                  cases   2654 list 0.00 order 0.52 free 0.48
+      own set kept by ('larger', 'majority')                                   cases   2654 list 0.00 order 0.52 free 0.48
+      own set kept by ('smaller', 'larger', 'majority', 'sum of three')        cases   2501 list 1.00 order 0.00 free 0.00
+      own set kept by ('smaller',)                                             cases   1736 list 0.10 order 0.41 free 0.49
+      own set kept by ('larger',)                                              cases   1736 list 0.10 order 0.41 free 0.49
+      own set kept by ('majority',)                                            cases    808 list 0.00 order 0.53 free 0.47
+      own set kept by ('majority', 'sum of three')                             cases    461 list 1.00 order 0.00 free 0.00
+      own set kept by ('sum of three',)                                        cases    174 list 1.00 order 0.00 free 0.00

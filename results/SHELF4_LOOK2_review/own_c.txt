@@ -1,0 +1,36 @@
+A: words under other treatments, shelf of 4,000
+  step 29 registered                                       own mid     84 other   2527 own/other 0.06 [0.01, 0.25]  own in first 100 0.50
+  words plain                                              own mid    456 other    417 own/other 0.76 [0.25, 2.30]  own in first 100 0.34
+  words centred apart, not scaled (theirs)                 own mid   2746 other   2981 own/other 0.64 [0.24, 1.69]  own in first 100 0.21
+  words, only the stories centred                          own mid   2756 other   2992 own/other 0.63 [0.24, 1.69]  own in first 100 0.21
+  words in 200 joint directions, plain                     own mid     64 other     44 own/other 1.03 [0.28, 3.78]  own in first 100 0.61
+  words in 200 directions, centred + scaled like step 29   own mid   2791 other   2122 own/other 0.71 [0.30, 1.65]  own in first 100 0.18
+  step 29 uncentred                                        own mid      1 other      1 own/other 0.74 [0.60, 0.91]  own in first 100 1.00
+    step 29 registered against words plain 0.29 [0.07, 1.13]
+    step 29 registered against words centred apart, not scaled (theirs) 0.10 [0.03, 0.38]
+    step 29 registered against words, only the stories centred 0.10 [0.03, 0.38]
+    step 29 registered against words in 200 joint directions, plain 1.70 [0.29, 10.02]
+    step 29 registered against words in 200 directions, centred + scaled like step 29 0.09 [0.02, 0.40]
+A4 step 29 registered: places [2718, 682, 1522, 942, 89, 4000, 30, 3919] geometric mean 760; stories dealt anew, as good 0.295
+A4 step 29 uncentred: places [130, 2058, 1803, 1151, 149, 15, 338, 22] geometric mean 235; stories dealt anew, as good 0.431
+A4 words plain: places [1489, 735, 2834, 2802, 2660, 17, 2660, 2660] geometric mean 1136; stories dealt anew, as good 0.328
+C: 38 notes, first six
+  step 29                          23 of 38 = 0.61; stories dealt anew 0.16, as good 0.0000
+  step 29 uncentred                17 of 38 = 0.45; stories dealt anew 0.16, as good 0.0000
+  words plain                      10 of 38 = 0.26; stories dealt anew 0.16, as good 0.0693
+  words centred apart              9 of 38 = 0.24; stories dealt anew 0.16, as good 0.1452
+  words centred apart and scaled   11 of 38 = 0.29; stories dealt anew 0.16, as good 0.0270
+  step 29 less step 29 uncentred              +0.16; only step 29 10, only the other 4; kinds drawn anew -0.03 to +0.35; kinds equal weight, t +0.174 [-0.050, +0.398]; rules as units -0.03 to +0.35
+  step 29 less words plain                    +0.34; only step 29 15, only the other 2; kinds drawn anew +0.18 to +0.53; kinds equal weight, t +0.354 [+0.142, +0.566]; rules as units +0.16 to +0.53
+  step 29 less words centred apart            +0.37; only step 29 16, only the other 2; kinds drawn anew +0.20 to +0.57; kinds equal weight, t +0.382 [+0.163, +0.601]; rules as units +0.18 to +0.56
+  step 29 less words centred apart and scaled +0.32; only step 29 14, only the other 2; kinds drawn anew +0.15 to +0.51; kinds equal weight, t +0.326 [+0.105, +0.548]; rules as units +0.13 to +0.50
+  step 29 alone, kinds as units +0.625 [+0.424, +0.826] against .158; by kind {'row': np.float64(0.67), 'queue': np.float64(1.0), 'cut': np.float64(1.0), 'merge': np.float64(0.33), 'news': np.float64(1.0), 'stock': np.float64(0.33), 'order': np.float64(0.67), 'land': np.float64(0.25), 'walk': np.float64(1.0), 'fund': np.float64(0.25), 'tank': np.float64(0.33), 'offers': np.float64(0.67)} words {'row': np.float64(0.33), 'queue': np.float64(0.67), 'cut': np.float64(0.0), 'merge': np.float64(0.0), 'news': np.float64(0.0), 'stock': np.float64(0.33), 'order': np.float64(0.33), 'land': np.float64(0.0), 'walk': np.float64(0.67), 'fund': np.float64(0.25), 'tank': np.float64(0.0), 'offers': np.float64(0.67)}
+A5: price and gain
+  cases 77 in view in HOLE1 41 front 100 39 both 39 | again/inner where both 10.0 20.0
+  gain of the note over one asking, in view 0.268 kinds drawn anew [0.1   0.486]
+  first+second: 41 in view: note .537 against 1.4 askings 0.33, difference +0.21 kinds drawn anew [0.081 0.367]; ALL 77: note route with a perfect picker 0.56 at 1.4 askings, askings alone 1.4: 0.40, scaled to the seen .43 at one: 0.51
+  second, pulled: 41 in view: note .537 against 1.4 askings 0.34, difference +0.20 kinds drawn anew [0.05  0.403]; ALL 77: note route with a perfect picker 0.56 at 1.4 askings, askings alone 1.4: 0.49, scaled to the seen .43 at one: 0.50
+  second, hardly: 41 in view: note .537 against 1.4 askings 0.30, difference +0.23 kinds drawn anew [0.081 0.431]; ALL 77: note route with a perfect picker 0.56 at 1.4 askings, askings alone 1.4: 0.47, scaled to the seen .43 at one: 0.47
+  if the second reader hands over the right one of 100 with chance 1: all 77 solved 0.558
+  if the second reader hands over the right one of 100 with chance 0.75: all 77 solved 0.526
+  if the second reader hands over the right one of 100 with chance 0.5: all 77 solved 0.494

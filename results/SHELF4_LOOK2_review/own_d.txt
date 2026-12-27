@@ -1,0 +1,30 @@
+n=5 cases 21179; best any property of the rule alone could reach on the tried half (their .688 for n=6)
+   always the most frequent                       same rules, new networks 0.406 | new rules AND new networks 0.407
+   build of the rule (10)                         same rules, new networks 0.481 | new rules AND new networks 0.428
+   look (58)                                      same rules, new networks 0.552 | new rules AND new networks 0.507
+   settings, as it is                             same rules, new networks 0.693 | new rules AND new networks 0.676
+   settings in 10 groups split at powers of two   same rules, new networks 0.649 | new rules AND new networks 0.643
+   settings: a power of two or not (2)            same rules, new networks 0.592 | new rules AND new networks 0.591
+   look and settings                              same rules, new networks 0.780 | new rules AND new networks 0.656
+   look, settings, build                          same rules, new networks 0.806 | new rules AND new networks 0.646
+   networks drawn anew: settings less build [0.173 0.248] ; what build adds to look and settings [0.013 0.039]
+n=6 cases 57405; best any property of the rule alone could reach on the tried half (their .688 for n=6)
+   always the most frequent                       same rules, new networks 0.453 | new rules AND new networks 0.460
+   build of the rule (10)                         same rules, new networks 0.560 | new rules AND new networks 0.451
+   look (58)                                      same rules, new networks 0.622 | new rules AND new networks 0.512
+   settings, as it is                             same rules, new networks 0.755 | new rules AND new networks 0.738
+   settings in 10 groups split at powers of two   same rules, new networks 0.699 | new rules AND new networks 0.683
+   settings: a power of two or not (2)            same rules, new networks 0.593 | new rules AND new networks 0.574
+   look and settings                              same rules, new networks 0.828 | new rules AND new networks 0.653
+   look, settings, build                          same rules, new networks 0.854 | new rules AND new networks 0.689
+   networks drawn anew: settings less build [0.172 0.22 ] ; what build adds to look and settings [0.019 0.032]
+n=7 cases 11992; best any property of the rule alone could reach on the tried half 0.741
+   always the most frequent                       same rules, new networks 0.494 | new rules AND new networks 0.506
+   build of the rule (10)                         same rules, new networks 0.616 | new rules AND new networks 0.593
+   look (58)                                      same rules, new networks 0.665 | new rules AND new networks 0.559
+   settings, as it is                             same rules, new networks 0.727 | new rules AND new networks 0.708
+   settings in 10 groups split at powers of two   same rules, new networks 0.697 | new rules AND new networks 0.690
+   settings: a power of two or not (2)            same rules, new networks 0.648 | new rules AND new networks 0.633
+   look and settings                              same rules, new networks 0.821 | new rules AND new networks 0.672
+   look, settings, build                          same rules, new networks 0.849 | new rules AND new networks 0.692
+   networks drawn anew: settings less build [0.057 0.168] ; what build adds to look and settings [0.015 0.04 ]

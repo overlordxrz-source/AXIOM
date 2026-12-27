@@ -1,0 +1,18 @@
+states (4058, 4, 3072)
+as registered                                              own mid     84 other mid   2528 kind-mid    116 factor 0.061 [0.015, 0.254]  own in first 20 0.39, first 100 0.50; known [2718, 682, 1522, 942, 89, 4000, 30, 3919]
+kinds with own ahead: 12 of 12; per kind factor {'row': 0.216, 'queue': 0.001, 'cut': 0.011, 'merge': 0.929, 'news': 0.005, 'stock': 0.124, 'order': 0.166, 'land': 0.144, 'walk': 0.003, 'fund': 0.397, 'tank': 0.309, 'offers': 0.24}
+exact sign turning of kinds: one-sided p 0.000244140625
+kinds drawn anew, factor 95%: 0.017 0.194  leave one kind out, upper ends ['0.090 [0.026, 0.313]', '0.080 [0.019, 0.330]']
+stories dealt anew to kinds: mean factor 1.006, 95% 0.319..2.482, as good as seen 0.00000
+leave-one-out centre gives the same places: True (it is 12/11 times the same vector)
+centre = mean of 3 other stories by lot: factor 0.078 (from 0.041 to 0.119); own mid 173, other mid 2455
+centre = mean of 6 other stories by lot: factor 0.066 (from 0.053 to 0.086); own mid 122, other mid 2491
+SHELF1 centre not usable [Errno 2] No such file or directory: '/private/tmp/claude-501/s/723110316957/scratchpad/shelf1/shelf.npy'
+far states (50, 8, 3072)
+one centre for all texts (SHELF1's own way)                own mid      1 other mid      1 kind-mid      1 factor 0.738 [0.602, 0.905]  own in first 20 1.00, first 100 1.00; known [135, 2059, 1805, 1155, 149, 15, 337, 22]
+both minus the shelf's mean (pays2)                        own mid      1 other mid      1 kind-mid      1 factor 0.742 [0.603, 0.914]  own in first 20 1.00, first 100 1.00; known [130, 2058, 1803, 1151, 149, 15, 338, 22]
+  places of the 38 notes, uncentred: share at place 1: 0.673 largest 39 own largest 9
+notes also freed from what all notes share                 own mid     32 other mid   2719 kind-mid     79 factor 0.032 [0.007, 0.152]  own in first 20 0.50, first 100 0.58; known [2718, 682, 1522, 942, 89, 4000, 30, 3919]
+A4 stories dealt anew to the 8 passages (1320 ways): geometric mean 760 as good 0.295; 2 or more in the first 100: 0.250; three stories equal weight (844): 0.214; per story [1413, 942, 452]
+C step 29: 23 of 38 0.605
+C stories dealt anew: mean 0.158, 97.5% 0.316, as good 0.00000

@@ -1,0 +1,5 @@
+n=3: sets 255; B2 broken in 0; list best 75; sets kept by majority 165; B3 broken in 0; (list best, kept by sums): {(True, True): 49, (False, False): 116}
+n=4: sets 65535; B2 broken in 0; list best 2051; sets kept by majority 4169; B3 broken in 0; (list best, kept by sums): {(True, True): 257, (False, False): 3912}
+functions of 2 things that respect majority: 6 (2k+2 = 6); hanging on more than one: 0
+functions of 3 things that respect majority: 8 (2k+2 = 8); hanging on more than one: 0
+functions of 4 things that respect majority: 10 (2k+2 = 10); hanging on more than one: 0
