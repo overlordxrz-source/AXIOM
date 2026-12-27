@@ -30,7 +30,7 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 06:49 EET)
+## NOW (27 December 2026, 07:05 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work:** state lives in files, not in a chat. A program refuses a commit when this page is cut off or a registration names nothing already tried.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
@@ -39,8 +39,8 @@
 |---|---|---|
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**, 1 of 24 usable|[CALC1](research/preregistrations/CALC1.md) (calculator): both trials failed, not run; this model is given up as solver|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47); step 8 nearly as good|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
-|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 155 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), made-up world: **stopped**, Haiku works it out by hand, 7,000 tokens a question. Next: [SHELF2](research/preregistrations/SHELF2.md), registered: work saved|
-|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: the reader found nothing inside beyond the output, whose second choice is right in 88% of the slips; not reviewed|fresh review together with LOOP1 and CALC1|
+|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), made-up world: **stopped**, Haiku works it out. [SHELF2](research/preregistrations/SHELF2.md) (work saved): running|
+|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: the reader found nothing inside beyond the output, whose best other digit is right in 93%|[reviewed](research/reviews/REVIEW_MORNING.md) with LOOP1, CALC1: hold, with caveats|
 |**Morning report**|[written](research/assessments/2026-12-27_MORNING_REPORT.md)|sent 05:58|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 

@@ -1,5 +1,5 @@
 # SHELF1, draft: the full loop in a world whose results nobody can have read (27 December 2026, 03:28; not registered, no text written, no model asked)
-**Why:** [LOOP1](../preregistrations/LOOP1.md): Haiku alone solves 155 of 160 questions on known laws. A link can only help where the solver does not already have the answer. And the open hole of [INNER5](../preregistrations/INNER5.md): names and texts came from models that knew the law.
+**Why:** [LOOP1](../preregistrations/LOOP1.md): Haiku alone solves 156 of 160 questions on known laws. A link can only help where the solver does not already have the answer. And the open hole of [INNER5](../preregistrations/INNER5.md): names and texts came from models that knew the law.
 **Nearest tried:** BOXES, STUDY1, CHAIN1 (unknown machines, short lists of notes, all of them tried or a complete list gone through); INNER4/5 (finding on known laws, nothing solved); X12 to X16 (small networks trained on right pairs). **Different:** the result of a build is known only from simulation, so no writer can hint at it; the shelf is long; the finder sees only how a thing is built.
 
 ## The world
