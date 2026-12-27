@@ -19,7 +19,7 @@
 ## 3. Understanding and carrying out are two different gaps
 - ROOM1: too hard, 1 of 24 usable; told 17 of 160, alone 3 of 192. On the usable one the content of the rule counts: 6, 0 and 0 of 8 (rule, nothing, true but useless rule).
 - WHY1: told, the method is right in 27 of 63 wrong tries that can be told apart, alone in 6 of 60. So the rule helps the method, which still fails most of the time.
-- CALC1 (same problems with a calculator): first trial failed, because the model made a call in only 2 of 11 tries. One repair was allowed and made; the second trial is running. If it fails too, this model is given up as solver.
+- CALC1 (same problems with a calculator): first trial failed, because the model made a call in only 2 of 11 tries. One repair was allowed and made; the second trial failed too (2 of 9), so it is **not run** (06:12, after this report went out). Whether sums were the bottleneck stays open; the model is given up as solver.
 ## 4. Before the Ding
 - SLIP1, 414 slips in long sums: **no.** A reader of the inside finds the right digit in 86.5%, a reader of the output in 89.1%, the visible digits alone give 52.9% ([result](../preregistrations/SLIP1.md)). The output is so good that a "yes" would have needed 99%: there was little left to hide.
 - Looked at afterwards, not a test: whether the right digit was ahead inside and then lost, this material cannot tell. But 3.5% of the right digits are written in doubt, while 74% of the slips are: the doubt says *where to look again*.
