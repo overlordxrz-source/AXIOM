@@ -6,3 +6,19 @@ Nearest tried: [VIEWS1](VIEWS1.md), different now: the reviewer's stronger rival
 **Controls:** the backward look is checked to be the exact inverse of the forward look; at 53 and 101 symbols the means must agree with the reviewer's within the noise.
 **What decides:** the *break-even size* of a kind is the smallest counted size from which on the bill is below the rival at every larger counted size. If at 967 symbols with c = 3 the bill is not below the rival in at least 4 of 5 kinds, then "finding and using a view pays" is withdrawn altogether for these worlds and only the exponents of a *given* view remain.
 **Seen before registering:** about six single worlds while testing the program.
+
+## Result (20:48; [table with both view ways and both rivals](../../results/VIEWS2/read.txt); not reviewed)
+Rival's looks divided by the whole bill (finding + looks + 3 for every place turned into the view); above 1 finding and using the view pays. In square brackets: 95% range over redraws of the worlds.
+|exceptions|53 symbols|101|241|479|967|967, 9 a place|967, looks only|
+|---|---|---|---|---|---|---|---|
+|none|.72|.91|**1.31** [1.16, 1.46]|1.66|1.76 [1.46, 2.13]|.72|6.5|
+|1 of 12 operations always moves two parts|.65|.91|**1.21** [1.07, 1.36]|1.28|1.78 [1.49, 2.10]|.73|6.6|
+|30% of places|.64|.82|**1.20** [1.06, 1.36]|1.82|2.64 [2.28, 3.13]|1.07|10.0|
+|50% of places|.49|.78|**1.22** [1.09, 1.36]|1.82|2.68 [2.24, 3.18]|1.08|10.2|
+|70% of places|.46|.63|1.07 [.95, 1.15]|1.47|1.91 [1.59, 2.18]|.77|7.3|
+
+Controls: the backward look was the exact inverse of the forward look in every check; at 53 and 101 symbols the rival by lot agrees with the reviewer's (3,282 against 3,557 without exceptions); every search ended.
+**By the rule:** with one sum a part, finding and using the view pays at 967 symbols in all five kinds. **Break-even size: between 101 and 241 symbols** (a question with 1 to 14 million places) in all five, at 70% not yet clear of chance at 241. If every single product is charged, the lead at 967 symbols is a bare 7% in two kinds and a loss in three.
+**What it means:** the view saves *looks* early (from 53 symbols on in every kind) and *thinking* late. Whether a useful view is worth finding therefore depends on the price of a look against the price of a thought: where looks are dear (an experiment, a long calculation) it pays in small questions already, where looks are as cheap as sums only in large ones.
+**Limits:** made-up worlds, 3 parts, 4 operations a part; the sort of view told; the rival's own bookkeeping free; the finder's bill taken from 101 symbols (53 for the operations kind), not run inside the large worlds; exponents not refitted; a cleverer rival may exist, as the last one did.
+Forecasts: #553 yes, #554 no, #555 yes.
