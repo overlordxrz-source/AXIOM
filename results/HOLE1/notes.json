@@ -1,0 +1,420 @@
+[
+ {
+  "kind": "land",
+  "version": "takes the place",
+  "trade": "sheets of paper falling on a long table",
+  "card": [
+   0,
+   1
+  ],
+  "text": "A clerk lets sheets of paper, each 30 centimetres long, fall one after another onto a narrow table 120 metres long. The sheets always lie lengthwise. The middle of each sheet comes down at a random point of the table, all points equally likely, so a sheet near an end may hang over the edge and still stays. When a falling sheet lands on any sheet already lying there, even catching just a corner of it, the new sheet stays exactly where it fell and every sheet it landed on is gathered up and removed. Sheets it does not touch are left alone. The clerk goes on until he has dropped the number of sheets settled beforehand.",
+  "changed": "Sheets may overhang the table ends; the middle is uniform over the whole table."
+ },
+ {
+  "kind": "row",
+  "version": "one after another",
+  "trade": "young trees planted along a dike",
+  "card": [
+   1,
+   1
+  ],
+  "text": "A forester has 1,200 planting spots in one line along a dike, so long that its ends do not matter, all bare. He visits every spot once, in completely random order. Each spot, independently, has a certain chance of suiting a sapling. He plants a suitable spot only if no tree stands on either of the two nearest spots to its left or the two nearest to its right. When all spots have been visited, he walks the dike once, spot by spot in order, and plants any bare spot where exactly one of the two adjoining spots holds a tree at that moment, counting saplings he set just before on this same walk.",
+  "changed": "In the first round a tree needs two bare spots on each side, not one."
+ },
+ {
+  "kind": "news",
+  "version": "the teller stops",
+  "trade": "a joke going round a boarding school",
+  "card": [
+   2,
+   1
+  ],
+  "text": "A boarding school has 640 pupils. At the start, 40 of them know a new joke, and all 40 are keen to tell it. Time after time one of the current tellers, each as likely as another, goes up to one other pupil, any in the school with equal chance. A pupil new to the joke now hears it and, with a certain fixed chance, becomes a teller too; otherwise never repeats it. A teller who picks someone who already knows it gives up telling it for good, and nothing changes for that listener. A teller also gives up after delivering it to three pupils who had not heard it. This continues until nobody is telling it.",
+  "changed": "A teller also stops after telling three new listeners."
+ },
+ {
+  "kind": "stock",
+  "version": "freshest first",
+  "trade": "medicine in a hospital store",
+  "card": [
+   3,
+   1
+  ],
+  "text": "A hospital store receives 150 fresh vials of an antibiotic every morning. During the day the wards ask for anything from 0 to 300 vials, every amount equally likely and each day independent of the others; part vials may be counted. The store issues as much as it can. Whatever it cannot supply is recorded as owed and is issued from later deliveries until cleared. When several days' batches are on the shelf, the pharmacist issues the freshest batch first, then the next freshest, and so on. A batch may be issued for a set number of days, its arrival day counting as the first. What remains after the last of them is destroyed.",
+  "changed": "Unmet demand is owed and supplied later instead of being dropped."
+ },
+ {
+  "kind": "fund",
+  "version": "half of what is there",
+  "trade": "a captain trading cargoes",
+  "card": [
+   0,
+   2
+  ],
+  "text": "A captain starts trading with 2,000 ducats. For every voyage, the first and all later ones, he spends on cargo exactly half of whatever money he has at that moment. With two chances in five the voyage prospers: he gets his outlay back and gains twice that outlay on top. Otherwise ship's cargo and outlay are lost. He retires from the sea as soon as he holds 500 ducats or less, or as soon as he has reached the fortune he set himself beforehand, or more. In any case he stops after eighteen voyages.",
+  "changed": "A successful voyage gains twice the stake instead of an equal amount."
+ },
+ {
+  "kind": "walk",
+  "version": "to the last turn",
+  "trade": "a monkey on a long rope ladder",
+  "card": [
+   1,
+   2
+  ],
+  "text": "A monkey sits on the middle rung of a very long rope ladder with evenly spaced rungs. It faces up or down at random. Before every climb, the first too, it turns about with chance 1 in 5, then climbs one rung the way it faces, taking 4 seconds. If it is now eight rungs above or below where it began, it is done at once. Otherwise its keeper may, with a certain chance and in no time, lift it back to the rung where it last turned about, or to its starting rung if it has not turned about yet. It then carries on facing as before.",
+  "changed": "Reaching the goal ends it at once, before any putting back can happen."
+ },
+ {
+  "kind": "offers",
+  "version": "nothing",
+  "trade": "choosing somebody for a job after interviews, each with a mark",
+  "card": [
+   2,
+   2
+  ],
+  "text": "A firm interviews applicants one at a time for one post. Two examiners each give a mark from 0 to 60, every value equally likely and independent, and the applicant's score is the average of the two. The first four applicants are always sent away and cannot be recalled. After them, at most a certain fixed number of further applicants are seen. The first of these whose score beats every score before it is hired, and interviewing stops. If none of the further applicants beats all who came before, nobody is hired and the value of the search is 0. Otherwise its value is the hired person's score.",
+  "changed": "Each score is the average of two independent uniform marks."
+ },
+ {
+  "kind": "merge",
+  "version": "any two groups",
+  "trade": "small parishes joining into larger ones",
+  "card": [
+   3,
+   2
+  ],
+  "text": "A diocese starts with 640 small parishes, each standing alone. Time after time, two parishes are merged into one. To choose them, any two of the parishes existing at that moment are taken, every pair equally likely, a never-merged parish counting like any other, however many churches either one holds. After every tenth merger the bishop also founds one brand-new single-church parish, which joins the list and can be chosen like the rest. The merging stops as soon as a set number of parishes remains, counting those that never merged.",
+  "changed": "A new single parish is founded after every tenth merger."
+ },
+ {
+  "kind": "merge",
+  "version": "two persons meet",
+  "trade": "children forming teams at a summer camp",
+  "card": [
+   0,
+   3
+  ],
+  "text": "At a summer camp 600 children are to be formed into teams. They arrive as pairs of bunk mates, and each pair already counts as one team. The counsellor keeps a hat with all 600 names. She draws two names, every child equally likely, and the teams of those two children merge into one. If both already belong to the same team, nothing happens and she draws two names again. After each draw the names go back into the hat. She stops as soon as the number of teams has fallen to the number announced beforehand; a pair that never merged counts as a team.",
+  "changed": "Children start as teams of two, not as singles."
+ },
+ {
+  "kind": "offers",
+  "version": "best of the later ones",
+  "trade": "a driver choosing a camp site along a road, each with a quality",
+  "card": [
+   1,
+   3
+  ],
+  "text": "A driver passes camp sites one after another along a road. Each site's quality is the sum of two independent scores, each anywhere from 0 to 50 with all values equally likely; sites are independent of one another. He drives past the first four whatever they are like, and will never return to those. After them at most a certain number of further sites come. He stops for good at the first of these that is better than every site seen before it. If none of the further sites beats all before it, he turns back to the best of the sites that came after the four he first let go.",
+  "changed": "Quality is a sum of two random scores, so middling sites are more common."
+ },
+ {
+  "kind": "fund",
+  "version": "double after a gain",
+  "trade": "a card player with chips",
+  "card": [
+   2,
+   3
+  ],
+  "text": "A card player sits down with 200 chips. Before each hand he pays the house 5 chips. He then stakes chips: with chance 40 in 100 he wins as many again as he staked, otherwise he loses the stake. His first stake is 100. In later hands, after a win he stakes twice as much as last time, and after a loss he goes back to 100. He can never stake more chips than he holds. He leaves once, after a hand, he has 50 chips or fewer, or a certain target number or more, and in any case after 30 hands.",
+  "changed": "A fixed fee is paid to the house before every hand."
+ },
+ {
+  "kind": "walk",
+  "version": "one step back",
+  "trade": "a token on a long board game",
+  "card": [
+   3,
+   3
+  ],
+  "text": "In a board game, a token starts on the middle square of a long straight track and faces a randomly chosen end. Before every move, the first included, the player rolls a die, and on a six the token turns round. It then advances one square the way it faces. Each move takes half a minute. After every move, even one reaching a goal, a penalty card may, with a fixed chance and taking no time, send the token back to the square it held before that move, undoing only that move. A token sent back also turns round. The game ends when, after move and card, the token stands nine squares from its start, on either side.",
+  "changed": "A token that is put back also reverses its direction."
+ },
+ {
+  "kind": "fund",
+  "version": "double after a loss",
+  "trade": "a gardener with seed grain",
+  "card": [
+   0,
+   4
+  ],
+  "text": "A gardener has 400 handfuls of seed grain and first sows 200. With three chances in ten a season is good: he gets back what he sowed and as much again. Otherwise the crop fails and he recovers only a quarter of the sown seed. After a failed season he sows twice as much as the time before; after a good season he goes back to 200 handfuls. He can never sow more than he has, so then he sows everything. He gives up once he holds 100 handfuls or fewer, stops once he holds his chosen target or more, and stops after thirty seasons at the latest.",
+  "changed": "A failed sowing returns a quarter of the seed instead of nothing."
+ },
+ {
+  "kind": "order",
+  "version": "rest is owed",
+  "trade": "coal at a smithy",
+  "card": [
+   1,
+   4
+  ],
+  "text": "A smithy starts with 600 kilos of coal. Each day the forge wants anything from 0 to 300 kilos, all amounts equally likely, days independent. In the evening, if the bin holds less than a certain level and no load is coming, the smith orders enough to make up the difference between the bin and 600 kilos, plus any coal still owed to the forge. It arrives on the third morning after that evening, before work. When the forge wants more than the bin holds, it gets what is there; the rest is owed and handed over first thing when the next load arrives. It still counts as missing on the day wanted, only once.",
+  "changed": "The order size tops the bin up to the starting amount instead of being fixed."
+ },
+ {
+  "kind": "row",
+  "version": "once, together",
+  "trade": "seats on a long bench in a station hall",
+  "card": [
+   2,
+   4
+  ],
+  "text": "A very long bench in a station hall has 1,800 seats in one row, all empty at first; its ends do not matter. Each seat is offered once to a traveller, the seats taken in completely random order. The traveller sits down if willing, a certain fixed chance independent for each seat, and if nobody is then sitting within two seats on either side. Otherwise that seat stays empty. When every seat has been offered, all empty seats that at that point have exactly one occupied seat directly beside them are filled by newcomers, all at the same instant. Nothing more happens after that.",
+  "changed": "In the first stage a sitter needs two free seats on each side, not one."
+ },
+ {
+  "kind": "stock",
+  "version": "oldest first",
+  "trade": "milk at a dairy counter",
+  "card": [
+   3,
+   4
+  ],
+  "text": "A dairy counter deals with milk in lots. Each morning 70 fresh litres are delivered, except on mornings when at least 100 litres already stand in the cooler, when the van leaves nothing. During the day customers want anything from 0 to 140 litres, all amounts equally likely, independently each day. The clerk sells as much as there is, and unmet wishes are not made good later. When milk from several days is in the cooler, the oldest lot is poured first, then the next oldest, and so on. A lot may be sold for a set number of days, delivery day included, and any remainder is then poured away.",
+  "changed": "No delivery comes on mornings when the cooler already holds plenty."
+ },
+ {
+  "kind": "queue",
+  "version": "waits outside",
+  "trade": "a car wash",
+  "card": [
+   0,
+   5
+  ],
+  "text": "Cars reach a one-bay car wash at completely random moments, on average 15 minutes apart, with exponentially distributed gaps. They are washed one at a time in order of arrival. A wash lasts anywhere from 7 to 13 minutes, all durations equally likely. A car that finds the premises empty, however, needs a fixed longer time, set in advance, because the machine must warm up. The yard holds three cars, including the one being washed. A driver who finds three there waits out in the street and pulls in, in order of arrival, as soon as one of the three has been washed. The time spent in the street counts as waiting.",
+  "changed": "Ordinary wash time varies uniformly instead of being fixed."
+ },
+ {
+  "kind": "cut",
+  "version": "next longest",
+  "trade": "a rope on a sailing ship",
+  "card": [
+   1,
+   5
+  ],
+  "text": "Aboard a sailing ship, a 60-fathom rope has its two ends spliced together into an endless loop. In a gale it parts at several places at the same instant, each place anywhere round the loop, all positions equally likely and independent. The bosun wants the longest of the resulting lengths. His locker, though, will not take any length over 36 fathoms. If the longest length exceeds 36 fathoms, he lays that one aside and takes the longest of the other lengths. The number of places where the loop parts is the same each time it is reckoned.",
+  "changed": "The rope is a closed loop rather than a piece with two free ends."
+ },
+ {
+  "kind": "walk",
+  "version": "to the start",
+  "trade": "a lift moving between floors",
+  "card": [
+   2,
+   5
+  ],
+  "text": "A lift starts at the middle floor of a very tall tower, facing up or down at random. Before every move, the first included, it reverses with chance 1 in 5, then travels one floor in its current direction, taking 8 seconds. After each move, including one that has just reached the target, with a certain fixed chance it is instantly returned to the floor where it started. After such a return it picks up or down afresh at random. The run ends when, after a move and any return, the lift stands 5 floors above or below its starting floor.",
+  "changed": "After being put back, the direction is chosen afresh at random."
+ },
+ {
+  "kind": "order",
+  "version": "part is given",
+  "trade": "hay at a riding stable",
+  "card": [
+   3,
+   5
+  ],
+  "text": "A riding stable starts with 120 bales of hay in the loft. Each day the horses call for anything from 0 to 60 bales, all amounts equally likely, independently from day to day. If the loft holds less than is called for, the groom hands over what is there, and the rest of that call is dropped for good. Each evening the manager counts the bales. If they are below a set reorder mark and no load is already coming, she orders just enough to bring that evening's count back up to 120. The load arrives on the third morning after, before any hay is called for.",
+  "changed": "The order tops the stock up to a level instead of being a fixed quantity."
+ },
+ {
+  "kind": "row",
+  "version": "round after round",
+  "trade": "stalls along a market street",
+  "card": [
+   0,
+   6
+  ],
+  "text": "A market street has 4,500 stall pitches in a single row, so long that its ends hardly matter, all empty at dawn. The market master calls on each pitch exactly once, in completely random order. Its trader is willing with a fixed chance, independently of the others, and sets up only if no stall stands within two pitches on either side at that moment. After every pitch has been called, latecomers fill up: all empty pitches with exactly one stall directly beside them are occupied at the same instant. Then the master looks again and does likewise, round after round, until no such pitch remains.",
+  "changed": "In the first stage a stall needs two clear pitches on each side, not one."
+ },
+ {
+  "kind": "queue",
+  "version": "goes for good",
+  "trade": "a village doctor's waiting room",
+  "card": [
+   1,
+   6
+  ],
+  "text": "Patients reach a village doctor at completely random moments, with exponentially distributed gaps averaging 45 minutes. She sees them singly, in order of arrival. A consultation lasts exactly 30 minutes, except for a patient who walks into an empty surgery, whose consultation takes a certain other fixed time, since she must first get ready. The waiting room and consulting room together hold at most three patients, but a fourth who arrives goes off and never returns; only patients actually seen are counted. After each consultation that leaves someone waiting, the doctor spends 5 minutes tidying before calling the next.",
+  "changed": "A tidying pause follows each consultation when someone is waiting."
+ },
+ {
+  "kind": "queue",
+  "version": "comes back",
+  "trade": "a barber's shop",
+  "card": [
+   2,
+   6
+  ],
+  "text": "Customers come to a one-barber shop at completely random moments, with exponentially distributed gaps averaging 36 minutes. A haircut takes exactly 24 minutes, except that a customer who arrives to find the shop empty takes a certain fixed longer time. No more than three can be inside, including the one in the chair. Someone who finds three there leaves and tries again 120 minutes later, as many times as necessary, and that customer's time is counted from the first arrival. When the chair falls free, the barber takes whoever among those waiting came in most recently.",
+  "changed": "The newest waiting customer is served first instead of order of arrival."
+ },
+ {
+  "kind": "news",
+  "version": "both stop",
+  "trade": "an alarm call in a colony of birds",
+  "card": [
+   3,
+   6
+  ],
+  "text": "A colony holds 3,000 gulls. A fox is spotted, and 150 gulls know it, all of them calling. Again and again one gull calling at that moment, each equally likely, turns to one other gull, any in the colony with equal chance. A gull that had not heard now learns of the fox and, with a certain chance, starts calling too; otherwise it never calls. If the caller turns to a gull that already knew, the caller falls silent for good, and so does the other if it was still calling. A caller also falls silent for good after its eighth turn to another gull. This runs until no gull is calling.",
+  "changed": "Each caller also stops after a limited number of calls."
+ },
+ {
+  "kind": "land",
+  "version": "thrown away",
+  "trade": "posters pasted along a fence",
+  "card": [
+   0,
+   7
+  ],
+  "text": "A bill sticker works along a straight fence 240 metres long. He has posters of two widths, 60 and 90 centimetres, and each time takes one or the other with even chances. He slaps it at a random spot, every position where it fits wholly on the fence being equally likely. If the new poster would overlap one already pasted there, even by a finger's breadth, he throws the new one away and the old one stays as it is. Otherwise it is pasted and remains. A thrown-away poster still counts as one of his tries. He makes the number of tries decided beforehand.",
+  "changed": "Posters come in two widths chosen at random instead of one."
+ },
+ {
+  "kind": "cut",
+  "version": "cut again",
+  "trade": "a strip of leather at a saddler's",
+  "card": [
+   1,
+   7
+  ],
+  "text": "A saddler has a leather strip 150 centimetres long and slashes it at a certain number of places at once. Each place is found by picking two points independently and evenly at random along the leather and cutting halfway between them; places are independent. He wants the longest part, but it must not exceed 90 centimetres. If it does, he takes that longest part and slashes it again in the same way, with the same number of cuts, choosing points along that part. He goes on like this until the longest part from a cutting measures 90 centimetres or less, and keeps it.",
+  "changed": "Cut places are midpoints of two random points, so they favour the middle."
+ },
+ {
+  "kind": "offers",
+  "version": "the last",
+  "trade": "a ship owner looking for a cargo, each with a price",
+  "card": [
+   2,
+   7
+  ],
+  "text": "A ship owner in port hears cargo offers one after another, each priced anywhere from 0 to 80,000 crowns, all amounts equally likely and independent. The first five are always refused and cannot be recovered. After them come at most a certain fixed number of further offers. The owner accepts the first of these that pays more than every offer before it, and the search ends. If none of the further offers beats all earlier ones, the owner has to take the very last offer. For every offer heard, the accepted one included, harbour dues of 600 crowns are subtracted from the earnings.",
+  "changed": "Each offer heard costs harbour dues, deducted from the earnings."
+ },
+ {
+  "kind": "cut",
+  "version": "trimmed",
+  "trade": "a plank in a sawmill",
+  "card": [
+   3,
+   7
+  ],
+  "text": "At a sawmill a 450 centimetre plank goes under a gang of saws that cut it at several places at once. To set each cut, two points are picked anywhere along the plank, all positions equally likely and independent, and the saw is placed midway between them. Every cut is set independently. The sawyer keeps the longest of the resulting boards. The order allows no board over 270 centimetres, so when the longest one exceeds that, he trims it to exactly 270 centimetres. The number of cuts made in the one pass is a set number.",
+  "changed": "Each cut lies midway between two random points, so cuts favour the middle."
+ },
+ {
+  "kind": "news",
+  "version": "only a silent one stops him",
+  "trade": "sailors passing on a tale in a fleet",
+  "card": [
+   0,
+   8
+  ],
+  "text": "A fleet has 40 ships with 30 sailors each. At first 60 sailors know a tale and all of them tell it. Again and again one current teller, each equally likely, turns to another sailor: half the time a random shipmate, half the time a random man from the other ships. A man new to the tale hears it and, with a fixed chance, becomes a teller; otherwise he never tells it. If the listener already knew it and is still telling, both carry on. If the listener is not telling, whether he gave up or never began, the teller stops for good. This lasts until no tellers remain.",
+  "changed": "Half of all tellings go to a shipmate instead of anyone in the fleet."
+ },
+ {
+  "kind": "land",
+  "version": "rolls off",
+  "trade": "boats pulled up along a river bank",
+  "card": [
+   1,
+   8
+  ],
+  "text": "Boats are hauled up lengthwise, one after another, on a straight river bank 900 metres long. Each is equally likely to be 4 or 6 metres long, and first arrives at a random spot, all positions wholly on the bank being equally likely. A certain number of boats come in all. A boat that lands on one already lying there, even partly, is shoved off toward the nearer end of that boat and laid touching it, end to end, if there is room. If there is no room, or if it landed on two boats, it is towed away for good.",
+  "changed": "Boats come in two lengths instead of all the same."
+ },
+ {
+  "kind": "tank",
+  "version": "runs over",
+  "trade": "the coal bunker of a power station",
+  "card": [
+   2,
+   8
+  ],
+  "text": "A power station's coal bunker holds 2,000 tonnes and is empty at the start. Each day the station first burns a fixed tonnage, or whatever is in the bunker if that is less. Later the same day a delivery arrives, its size different every day, exponentially distributed with an average of 500 tonnes and independent from day to day. When a delivery is larger than the space left, the bunker is filled to the very top and only the coal that will not fit is lost. The daily burn is a certain fixed amount.",
+  "changed": "Each day the use comes before the delivery, not after."
+ },
+ {
+  "kind": "tank",
+  "version": "turned away",
+  "trade": "a grain silo at a mill",
+  "card": [
+   3,
+   8
+  ],
+  "text": "A mill's grain silo holds 36 tonnes and starts empty. Each day the mill first grinds a fixed amount of grain from it, or all that is there if there is less. Later that day a farmers' delivery arrives. Its weight differs daily, is exponentially distributed with an average of 9 tonnes, and is independent from day to day. If a delivery is larger than the room left in the silo, the whole of that day's load is turned away and lost, and the silo keeps just what it had. The daily grinding amount is fixed in advance.",
+  "changed": "Grain is used before the day's delivery arrives instead of after."
+ },
+ {
+  "kind": "land",
+  "version": "lies on top",
+  "trade": "rugs thrown down along a corridor",
+  "card": [
+   0,
+   9
+  ],
+  "text": "A porter throws rugs, each 50 centimetres long, one after another onto the floor of a corridor 200 metres long that runs round a courtyard and closes on itself. Each rug lies lengthwise along the corridor and comes down at a random place, every place round the loop being equally likely. When a rug lands on one already there, even partly, it simply stays where it fell, lying across the other. Floor covered by two or more rugs is counted only once when the covered length is reckoned. He throws the number of rugs fixed beforehand, and none is ever moved or taken up.",
+  "changed": "The corridor is a closed loop with no ends."
+ },
+ {
+  "kind": "fund",
+  "version": "always the same",
+  "trade": "a band risking its earnings on concerts",
+  "card": [
+   1,
+   9
+  ],
+  "text": "A band starts with 2,000 pounds in its kitty and stakes money on concerts. At each concert, with chance 3 in 10, it gains as much again as it staked; otherwise the show flops, and only a fifth of the stake comes back from shirt sales, the rest being lost. It stakes 1,000 pounds on the first concert, and the same 1,000 pounds on every concert after, though never more than it has. The band quits as soon as it holds 500 pounds or less, or some chosen target or more, and in any case after 20 concerts.",
+  "changed": "A lost stake is not wholly lost: a fifth comes back."
+ },
+ {
+  "kind": "tank",
+  "version": "drained empty",
+  "trade": "a reservoir behind a dam",
+  "card": [
+   2,
+   9
+  ],
+  "text": "A reservoir behind a dam holds 80 million cubic metres and starts empty. Each day river water first flows in, a different volume every day, exponentially distributed with a mean of 20 million and independent between days. Later that day the waterworks draws a certain fixed volume, but only if that much is there; if there is less, it draws nothing and the water stays. If a day's inflow is more than the remaining room, the reservoir empties itself completely: the stored water is lost along with the whole of that day's inflow.",
+  "changed": "If less than the daily draw is stored, nothing is drawn."
+ },
+ {
+  "kind": "merge",
+  "version": "smallest first",
+  "trade": "drops of fat on a soup",
+  "card": [
+   3,
+   9
+  ],
+  "text": "A cook looks at a pot of soup with 1,200 tiny droplets of fat floating apart. Again and again two drops run together into one. Each time, one of the smallest drops present, meaning one made of the fewest original droplets, merges with any other drop, all the others being equally likely whatever their size. After every tenth merging, the cook's spoon also skims off one drop, picked with equal chance from all those floating, and it is gone. This goes on until only a set number of drops is left, never-merged droplets counting as drops.",
+  "changed": "A random drop is skimmed off after every tenth merging."
+ },
+ {
+  "kind": "order",
+  "version": "all or nothing",
+  "trade": "screws in a small factory",
+  "card": [
+   0,
+   10
+  ],
+  "text": "A small factory starts with 8,000 screws in its bin. Each day the workshop asks for some number from 0 to 4,000, all numbers equally likely, independently of other days. If the bin cannot meet the whole request, not a single screw is issued that day, the request is cancelled for good and the screws stay in the bin. Each evening the storekeeper checks: if the bin holds fewer than a set reorder mark and no delivery is pending, he orders exactly as many as are missing to make 8,000. They arrive on the third morning after that evening, before any request is made.",
+  "changed": "The order tops the stock up to the starting level instead of being a fixed quantity."
+ },
+ {
+  "kind": "stock",
+  "version": "the same share of every lot",
+  "trade": "cut flowers at a stall",
+  "card": [
+   1,
+   10
+  ],
+  "text": "Each morning a flower seller takes in as many fresh stems as are needed to bring her stall up to 120. During the day customers want anything from 0 to 240 stems, all amounts equally likely, days independent; stems count as divisible. She sells as much of that as she can, and unmet wishes are never made up. Stems may be sold for a certain number of days, arrival day included; whatever remains after its last day is binned. Stems of different days stand mixed together in one mass, so every sale takes the same share from each day's lot present.",
+  "changed": "The morning delivery tops the stall up to a level instead of being a fixed amount."
+ }
+]

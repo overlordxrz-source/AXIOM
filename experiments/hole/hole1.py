@@ -57,7 +57,7 @@ def judged(f):
     json.dump(z, open(R + "judges_raw.json", "w"), ensure_ascii=False, indent=0)
     for x in z:
         for m in x["answer"]["matches"]: c = key[x["id"]][m["description"] - 1]; J[x["id"], c["kind"], c["versions"][ord(m["rule"].strip()[0].upper()) - 65], c["draws"][m["list"] - 1]] = (m["verdict"], m["proposal"])
-    n = sum(len(V[k]) for k in F)*DRAWS; assert len(J) == 2*n, (len(J), 2*n); I = [(k, v, d) for k in F for v in V[k] for d in range(DRAWS)]; a, b = ([J[j, *i][0] for i in I] for j in ("judge_0", "judge_1"))
+    n = sum(len(V[k]) for k in F)*DRAWS; assert len(J) == 2*n, (len(J), 2*n); I = [(k, v, d) for k in F for v in V[k] for d in range(DRAWS)]; a, b = ([J[(j,) + i][0] for i in I] for j in ("judge_0", "judge_1"))
     print(f"the judges agree in {sum(x == y for x, y in zip(a, b))} of {n}; SAME by judge 1: {a.count('SAME')}, by judge 2: {b.count('SAME')}"); miss = []; first = 0
     for k in F:
         for v in V[k]:

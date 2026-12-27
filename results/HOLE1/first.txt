@@ -1,0 +1,8 @@
+exact {'PROGRAM': 38}
+list {'CONTRADICTION': 38, 'NOT DETERMINED': 25, 'PROGRAM': 153}
+vague {'NOT DETERMINED': 12}
+tolerance 0.5%: usual rule true of 36: solved 30, wrong 1, nothing fits 5; another true of 78: solved 38, wrong 2, nothing fits 38
+tolerance 1.0%: usual rule true of 36: solved 31, wrong 1, nothing fits 4; another true of 78: solved 41, wrong 2, nothing fits 35
+tolerance 1.5%: usual rule true of 36: solved 31, wrong 1, nothing fits 4; another true of 78: solved 41, wrong 2, nothing fits 35
+tolerance 2.0%: usual rule true of 36: solved 31, wrong 1, nothing fits 4; another true of 78: solved 41, wrong 2, nothing fits 35
+tolerance 3.0%: usual rule true of 36: solved 31, wrong 1, nothing fits 4; another true of 78: solved 41, wrong 4, nothing fits 33
