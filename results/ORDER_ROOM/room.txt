@@ -1,0 +1,7 @@
+questions 228 | a proposed rule fits in 151 | place of the first fitting one {1: 57, 2: 45, 3: 28, 4: 9, 5: 5, 6: 7} mean 2.21 | by lot 3.07 | best possible 1
+written tokens: naming six rules 799 a question, turning one rule into a program 282
+   try all six                                           2489 tokens a question
+   in an order by lot, stop at the first that fits       1943 tokens a question
+   in the solver's own order, stop                       1782 tokens a question
+   ideal order, stop                                     1556 tokens a question
+room for ANY orderer against the solver's own order: 12.7% of the bill; against lot 19.9%
