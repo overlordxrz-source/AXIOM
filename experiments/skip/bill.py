@@ -116,9 +116,9 @@ if __name__ == "__main__":
     part, parts, nets = map(int, sys.argv[1:4]); a = time.time(); out = open(sys.argv[4], "w"); caps = 0
     for i, R in enumerate(orbits()):
         if i % parts != part: continue
-        for n in (12, 24, 48):
+        for n in (12, 48, 192):
             for d in (.5, 1, 1.5, 2, 3):
-                for z in range(nets):
+                for z in range(nets if n < 192 else nets//2):
                     g = play(R, n, int(d*n), random.Random(f"{i} {n} {d} {z}"))
                     if g is None: continue
                     caps += sum(x["by"] == "cap" for x in g["log"]); out.write(json.dumps(dict(rule=i, n=n, d=d, z=z, pre=g["pre"], ecost=g["ecost"], log=[(x["follows"], x["by"], x["up"], x["probe"], x["search"], x["eq"]) for x in g["log"]])) + "\n")
