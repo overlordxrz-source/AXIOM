@@ -11,6 +11,9 @@
 4. **NO ROOM**, and the end: fewer than 8 notes or fewer than 5 rules in which neither draw found it. Otherwise **ROOM**: those notes, at most two for each rule by lot, go on.
 5. **Four arms, twice each, same calls and grouping rule:** *again* (nothing), *partner* (one partner, by lot if there are several), *words* (nearest by shared words among notes that no judge called SAME or PART and that belong to none of the 11 rules), *lot* (one such note by lot). The solver is told that the other note may or may not help. Judged as in 3, all arms mixed.
 
+**Changed after the cuts were read and before the solver was asked** (the cuts hold details of the field that no partner can know: four feet, butter smell, a coloured band): the judges now see the rule *and its deciding part in general words*, as the RATE1 reader had put it, and give two answers: which proposal contains the deciding part (**this decides**, *found*), and which states the whole rule with its details (beside). This makes *found* easier for all arms, own ideas included, so ROOM less likely.
+**Cuts read** ([file](../../results/NAT1/cut.json)): no rest tells its rule, none struck. Several rests ask about the very thing on which the rule turns (124: signs that cannot be read; 221: gaps in the papers; 168: a needle overlooked); that helps every arm alike.
+
 ## Reading (share found, the *rule* is the cluster, t with rules less one)
 **PARTNER FILLS IT:** partner less again at least .25 and partner less lot at least .15, both lower ends above 0. **NO:** upper end of partner less again below .25. Else **NOT SETTLED.** Beside, no label: words against again; the first place alone; either judge.
 On made-up solvers with 7 rules the label FILLS comes in 0% if the partner does nothing, 30% if it lifts .1 to .4, 86% to .6; NO in 76% if it does nothing.
