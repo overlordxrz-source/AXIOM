@@ -1,0 +1,6 @@
+every answer checked: 10062 pairs of clues and 45604 triples, 0 in which a clue is worth more in company; formula against trying every order: 0 differ
+largest surplus of two clues together over the sum of each alone, in dearest checks:
+   every answer checked        0.0
+   last one left needs no check 0.8545 (4, (0, 0, 1, 1), (0, 1, 0, 1), ['2/55', '1/55', '10/11', '2/55'], ['1', '1', '1', '1'])
+   surplus above one check: 0
+python3 -B experiments/skip/joint.py $a  1.15s user 0.03s system 96% cpu 1.225 total

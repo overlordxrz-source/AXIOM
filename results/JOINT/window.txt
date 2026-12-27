@@ -1,0 +1,43 @@
+N 1000, topics 100, look 0.1, join 0.01, wrong pairs let through 0.01: pays from about m = 4; wrong pairs as many as answers at m = 316
+     m   gain in checks: formula, by lot
+     2       -0.2       1.7 +- 4.1
+     5        0.2       0.2 +- 4.1
+    10        3.0       2.4 +- 4.1
+    20       15.9      15.8 +- 4.2
+    50      111.7     109.2 +- 4.6
+   100      431.9     432.5 +- 0.4
+N 1000, topics 100, look 0.5, join 0.01, wrong pairs let through 0.01: pays from about m = 20; wrong pairs as many as answers at m = 316
+     m   gain in checks: formula, by lot
+     2       -1.8      -3.9 +- 4.1
+     5       -3.8      -5.1 +- 4.1
+    10       -5.0      -3.1 +- 4.1
+    20       -0.1       3.0 +- 4.2
+    50       71.7      74.4 +- 4.6
+   100      351.9     352.1 +- 0.4
+N 1000, topics 300, look 0.1, join 0.01, wrong pairs let through 0.1: pays from about m = 36; wrong pairs as many as answers at m = 100
+     m   gain in checks: formula, by lot
+     2       -0.4       0.6 +- 4.1
+     5       -0.9      -1.4 +- 4.1
+    10       -1.5      -0.4 +- 4.1
+    20       -2.3      -6.9 +- 4.1
+    50       -1.6      -2.6 +- 4.1
+   100       -9.0      -6.2 +- 4.1
+   200      -67.0     -25.6 +- 4.1
+   300     -104.9     -41.6 +- 4.1
+N 1000, topics 300, look 0.1, join 0.01, wrong pairs let through 0.001: pays from about m = 36; wrong pairs as many as answers at m = 1000
+     m   gain in checks: formula, by lot
+     2       -0.4       0.1 +- 4.1
+     5       -0.9       1.0 +- 4.1
+    10       -1.4      -0.6 +- 4.1
+    20       -1.8      -3.0 +- 4.1
+    50        3.8       5.7 +- 4.2
+   100       34.9      36.2 +- 4.4
+   200      173.2     169.1 +- 4.6
+   300      396.5     396.4 +- 0.4
+jump, two-premise notes, 5% known at the start (formula: 5.411)
+   5 formula 0.08 by lot [0.08, 0.084, 0.075, 0.082]
+   5.2 formula 0.085 by lot [0.086, 0.081, 0.081, 0.083]
+   5.3 formula 0.089 by lot [0.095, 0.097, 0.09, 0.097]
+   5.5 formula 0.996 by lot [0.996, 0.996, 0.996, 0.996]
+   5.6 formula 0.996 by lot [0.996, 0.996, 0.996, 0.996]
+   5.8 formula 0.997 by lot [0.997, 0.997, 0.997, 0.997]
