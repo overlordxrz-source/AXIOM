@@ -35,3 +35,26 @@ Labels, for a set of cases. *Gain* = *far, inner step* less *again*. **YES:** ga
 **Decision:** *yes* to 1 → the loop is built further, with a shelf not written for these stories. *Any far notes* → the space has no job here, variety has. *No* → this solver does not take such ideas from such notes; it says nothing about other solvers or about whether it needs them.
 **Limits known now:** the far notes were written from the very rules (made to fit; a natural shelf would hold few that fit); one solver; *queue, comes back* needs a figure (100 minutes) that no far note gives, so its 6 cases will hardly be solved in any far arm; the solver may know those fields anyway; six of the twelve kinds got their holes from an agent who knew the purpose; one observation.
 **Void:** a call with another tool, project text or no answer is asked once more, kept, and counted as lost if it fails again.
+
+## Result (27 December 2026, 14:13; read once as registered, [log](../../results/HOLE1/read.txt); **not reviewed yet**)
+Controls hidden in the coding: exact sentences 106 of 107, vague ones refused 54 of 54. All 156 calls usable (two asked once more because of a stray tool call).
+|set|alone again|own links|**far, inner step**|far, by lot|far, by words|
+|---|---|---|---|---|---|
+|all 77 cases|.43|.51|**.57**|.49|.53|
+|41 with a far relative in view|.27|.39|**.54**|.34|.39|
+|36 without|.61|.64|.61|.67|.69|
+
+1. **Question 1 (a far relative is in view): YES.** Gain over *again* +.27 [+.04, +.50], over *lot* +.20 [+.01, +.38]. Where none is in view the gain is .00 [-.37, +.37].
+2. **Question 2 (the whole loop, finder included): NOT SETTLED**, +.14 [-.04, +.32]; over *lot* +.08 [-.07, +.23], over *shared words* +.04 [-.12, +.20].
+3. *Own links* less *again*: +.08 [-.05, +.21].
+4. **Harm** (36 cases): without the true near note not more wrong answers (-.08 [-.26, +.09]: harmless by the registered rule) and not fewer solved (+.11 [-.06, +.28]). Near notes with the true one: .69 against .42.
+5. **Price** for each solved case: *inner* 8,197, *words* 8,503, *lot* 9,318, *own links* 9,767, *again* 11,572 tokens; coding is the larger part everywhere.
+
+**Read with care** (looked at afterwards, [log](../../results/HOLE1/look1.txt), nothing of it decides):
+- **Both lower ends lie just above 0.** The gain comes from few rules: news (4 of 5 against 1), walk (3 of 5 against 0), order (3 of 4 against 1), and one case each in fund, land and offers. Leaving out news, order or walk moves the lower end over *again* to -.01. Turning the signs of whole kinds at random gives as much in 1.6 of 100 cases.
+- Compared within the same case over the three far shelves, an own note in view brings +.16 +- .19: same direction, not shown.
+- Four rules are never helped or never need help: *cut again* and *comes back* (0 of 10 in every arm; the second needs a figure no note gives), *next longest* (all solved by everybody).
+- One solving rule says "fill-or-kill", the words of the note about exchange orders: there the idea was visibly carried over.
+- The one exact control that failed is *walk, to the last turn*, a kind that carries the gain.
+- The own note was written *from* the rule. So this shows that this solver can take the idea out of a far note and put it to work, **not** that a natural shelf holds such notes.
+**Changed after registering, before any value was seen:** the reader of answers accepts two more forms of headings; programs are timed by their own computing time and stopped once they clearly do not fit (checked on 130 programs: one at the very edge settled otherwise).
