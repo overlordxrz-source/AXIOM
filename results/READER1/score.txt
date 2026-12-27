@@ -1,0 +1,18 @@
+38 far notes, 12 stories, both means taken out.  How often a note of the story's own kind stands before one of another kind (blind .5) | the right note among the first six (blind .16), mean of kinds
+   apart: step 29                   0.824 | 0.569   by kinds [0.87, 1.0, 0.99, 0.65, 0.96, 0.73, 0.75, 0.74, 1.0, 0.74, 0.55, 0.9]
+   shared words                     0.579 | 0.271   by kinds [0.63, 0.9, 0.5, 0.41, 0.4, 0.41, 0.63, 0.29, 0.95, 0.51, 0.43, 0.88]
+   together: note less surprising   0.674 | 0.326   by kinds [0.54, 0.85, 0.85, 0.28, 0.9, 0.65, 0.45, 0.6, 0.82, 0.57, 0.7, 0.9]
+   together: says yes               0.546 | 0.181   by kinds [0.59, 0.59, 0.33, 0.56, 0.7, 0.37, 0.68, 0.82, 0.25, 0.44, 0.65, 0.57]
+   reading: both signs              0.654 | 0.292   by kinds [0.62, 0.72, 0.79, 0.38, 0.83, 0.58, 0.55, 0.73, 0.61, 0.57, 0.67, 0.8]
+   apart and reading                0.814 | 0.583   by kinds [0.83, 0.99, 0.99, 0.48, 0.98, 0.77, 0.74, 0.82, 0.97, 0.71, 0.6, 0.9]
+1. reading added to the inner step, gain -0.010 [-0.049, +0.029] | reading alone above blind +0.154 [+0.073, +0.236] -> READING SEES THE KIND BUT ADDS NOTHING SHOWN
+2. the rule is shown: how often its own note stands before the 37 others (blind .5) | before its sister notes of the same story (blind .5)
+   note makes the true rule less surprising   0.718 | 0.806   by kinds [0.95, 0.77, 0.75, 0.86, 0.77, 0.8, 0.57, 0.81, 0.81, 0.76, 0.25, 0.52]
+   the same, sister rules not taken off       0.721 | 0.771   by kinds [0.91, 0.95, 0.58, 0.96, 0.7, 0.88, 0.45, 0.8, 0.95, 0.74, 0.28, 0.44]
+   shared words of rule and note              0.669 | 0.514   by kinds [0.67, 0.98, 0.64, 0.87, 0.46, 0.61, 0.49, 0.58, 0.98, 0.68, 0.64, 0.42]
+   against blind +0.221 [+0.072, +0.369] | against shared words +0.052 [-0.062, +0.166] | among sisters against blind +0.306 [+0.106, +0.505] -> FEELS IT, NOT SHOWN BEYOND WORDS OR BEYOND THE KIND
+3. beside: the 8 known passages of the manuals, share of the 40 passages by lot that stand behind them (blind .5), both means taken out
+   apart: step 29                   [('order', 0.28), ('order', 0.88), ('order', 0.62), ('land', 0.72), ('fund', 1.0), ('fund', 0.0), ('fund', 1.0), ('fund', 0.03)] mean 0.57
+   shared words                     [('order', 0.45), ('order', 0.72), ('order', 0.3), ('land', 0.78), ('fund', 0.03), ('fund', 0.97), ('fund', 0.4), ('fund', 0.03)] mean 0.46
+   together: note less surprising   [('order', 0.0), ('order', 0.82), ('order', 0.65), ('land', 1.0), ('fund', 0.25), ('fund', 0.07), ('fund', 0.7), ('fund', 0.07)] mean 0.45
+   together: says yes               [('order', 0.42), ('order', 0.7), ('order', 0.7), ('land', 0.82), ('fund', 0.8), ('fund', 0.03), ('fund', 0.8), ('fund', 0.55)] mean 0.6

@@ -20,3 +20,34 @@ Nearest tried: [LAYER1](LAYER1.md), different now: there the pairs were supplied
 **Control before the run** ([log](../../results/READER1/check.txt)): reading with the story kept gives the same probabilities as reading in one piece; another story gives others.
 **Forecast:** READING HELPS .30, sees the kind only .40, blind .20, not settled .10. CAN TEACH .35, feels it only .40, not shown .25. Beside: the 8 manual passages stand before two thirds or more of the passages by lot by at least one reading sign: .30.
 **Limits:** old stories, looked at many times: a yes counts only after fresh ones; one small model; one wording of the question; notes written from the rules.
+
+## Result (27 December 2026, 16:49; read once as registered, [score](../../results/READER1/score.txt), raw values in `results/READER1/reader1.json.gz`). Not reviewed.
+3,000 seconds for 2,476 pairs, about 348,000 tokens. No error line.
+|sign|own kind before other kinds (blind .5)|right note among the first six (blind .16)|
+|---|---|---|
+|read apart, step 29 (known)|**.824**|.57|
+|shared words (known)|.579|.27|
+|read together: the note is less surprising|.674|.33|
+|read together: says yes to "same kind of place?"|.546|.18|
+|both reading signs|.654|.29|
+|apart and together|.814|.58|
+
+**1. SEES THE KIND BUT ADDS NOTHING SHOWN.** Added to the inner step the reading changes nothing (-.010 [-.049, +.029]); alone it is above blind (+.154 [+.073, +.236]). **Reading two texts together, the dearer way, was worse here than comparing two inner states made apart.** Asked in words whether the two are alike, the model hardly knows (.546), although its own inner step does (.824).
+**2. FEELS IT, NOT SHOWN BEYOND WORDS.** With the true rule put behind story and note, its own note makes it less surprising than the 37 others do in .718 (needed .75), against blind +.221 [+.072, +.369], against shared words +.052 [-.062, +.166]. So it is no teacher of the registered make. *Among the sister notes of the same story* it is .806 (+.306 [+.106, +.505] over blind), so "or beyond the kind" in the label's name does not apply; that part was shown.
+**3. Passages nobody wrote for the purpose:** mean .45 (less surprising), .60 (says yes), .57 (step 29): no sign, as in SHELF4.
+**Forecasts:** READING HELPS .30 no; CAN TEACH .35 no; 2 NOT SHOWN .25 no.
+**Decision, as registered:** no second reader of this make; no training on this sign as it is.
+**What it says:** for this model a link is in the inner state and not in what it says. The kind of a place can be seen from the story alone; **which of several notes of that kind is the right one shows only when a candidate answer is on the table.** That is what one should expect: the story has a hole exactly where the sisters differ. So half-fitting links cannot be told from true ones by a better picture of the problem alone; they are told apart by *trying*.
+**Limits:** as registered: old stories, one small model, one wording of the question.
+
+### True, half and misleading links, counted on what HOLE1 already measured (looked at afterwards, nothing registered, [log](../../results/READER1/three_kinds.txt))
+*True*: the note tells the missing rule. *Half*: a note of the same kind of place with another rule. *Foreign*: another kind of place.
+|among the first six of 38|true|half|foreign|
+|---|---|---|---|
+|inner step 29|.61|1.26|4.13|
+|shared words|.26|.55|5.18|
+|by lot|.16|.35|5.49|
+
+- The inner step brings true and half links forward by about the same factor (3.9 and 3.6 against lot). **Of the notes of the right kind that it brings, two in three fit only half.**
+- With a true one in view the solver went from .27 to .54 (41 cases, 10 kinds). With only half ones in view: .61 and .61 (36 cases, 5 kinds): **half links gave nothing and, as far as 36 cases can show, took nothing.** Wrong answers 4 and 1.
+- So here the machine that *tries* does the telling apart, and the hidden space only shortens the list. In the terms of [HINT_WORTH](../foundations/H1/HINT_WORTH.md) it is a sieve and not a judge.
