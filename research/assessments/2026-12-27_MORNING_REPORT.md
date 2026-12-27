@@ -15,7 +15,7 @@
 ## 2. HRLR: using what was found
 - One fitting note from another trade is used by a plain model on its own; two notes only when *told* that pieces can be exchanged; one *shown* exchange is not enough (3 of 16) (BOXES, FORM1).
 - Where the whole list can be tried, going through it and then asking for exactly what is missing beats seeing (CHAIN1: 8 of 8 against 0 and 1). Seeing has a job only where the list is too long, or each try costs its own experiment.
-- LOOP1, first full loop on natural laws: **no room, loop not run.** Claude Haiku alone solves 155 of 160 on 14 words of working each. For science that has been written down it needs no link: it already knows every law in the field of the question. "Unfamiliar" has to mean unfamiliar *to the solver*. The 3B model fails with the rule in hand, Haiku does not need it: both ends, nothing between.
+- LOOP1, first full loop on natural laws: **no room, loop not run.** Claude Haiku alone solves 155 of 160 on 14 words of working each. On these 40 questions it needed no link: it had the law ready in the field of the question. "Unfamiliar" has to mean unfamiliar *to the solver*. The 3B model mostly fails with the rule in hand, Haiku does not need it; a solver between the two we have not found.
 ## 3. Understanding and carrying out are two different gaps
 - ROOM1: too hard, 1 of 24 usable; told 17 of 160, alone 3 of 192. On the usable one the content of the rule counts: 6, 0 and 0 of 8 (rule, nothing, true but useless rule).
 - WHY1: told, the method is right in 27 of 63 wrong tries that can be told apart, alone in 6 of 60. So the rule helps the method, which still fails most of the time.
@@ -24,12 +24,14 @@
 - SLIP1, 414 slips in long sums: **no.** A reader of the inside finds the right digit in 86.5%, a reader of the output in 89.1%, the visible digits alone give 52.9% ([result](../preregistrations/SLIP1.md)). The output is so good that a "yes" would have needed 99%: there was little left to hide.
 - Looked at afterwards, not a test: whether the right digit was ahead inside and then lost, this material cannot tell. But 3.5% of the right digits are written in doubt, while 74% of the slips are: the doubt says *where to look again*.
 ## 5. VC
-- What a link is worth can now be counted: tries saved times the price of a try. That is a price, not a proof of VC's second half. Nothing new tonight on "structure decides which way is best".
-## 6. Withdrawn or corrected tonight
-- INNER3 void. INNER4/5: "the texts state the law", "leaving the law out costs almost nothing", "half-way through". ROOM1: "does not even profit from the rule". "The rival was told everything the layer has": wrong. "Long shelves are closed": wrong, long *and* deep shelves are open again. "Showing does something" (FORM1): withdrawn, no placebo. 14 sentences corrected after the [review](../reviews/REVIEW_NIGHT1.md).
-## 7. The memory problem
+- What a link is worth can now be counted: tries saved times the price of a try. That is a price, not a proof of VC's second half. Nothing new tonight on "structure decides which way is best". F010 is frozen, as you asked.
+## 6. Learning to discover (H2, wipe test)
+- Untouched tonight and still untested. A new design was stopped by a safety filter; I do not ask for it again in other words.
+## 7. Withdrawn or corrected tonight
+- INNER3 void. INNER4/5: "the texts state the law", "leaving the law out costs almost nothing", "half-way through". ROOM1: "does not even profit from the rule". "The rival was told everything the layer has": wrong. "Long shelves are closed": wrong, long *and* deep shelves are open again. "Showing does something" (FORM1): withdrawn, no placebo. 14 sentences corrected after the [first review](../reviews/REVIEW_NIGHT1.md), five after the [second](../reviews/REVIEW_NIGHT2.md). SLIP1, this morning: "a slip is a close call", "no sign of right path reached, then lost".
+## 8. The memory problem
 - State lives in files: one start page, one line per experiment, a program that refuses a commit when the page is cut off or a test names nothing already tried.
-## 8. Next, and what needs the owner
+## 9. Next, and what needs the owner
 - **Next:** the first full loop in a made-up world (SHELF1, [draft](../ideas/2026-12-27_SHELF1_draft.md)): the results come from simulation, so hardly any can have been read anywhere, and no writer can hint at them. (Checking the draft this morning: its own example, .4323, is a textbook number, (1 − e⁻²)/2. Such builds have to go first.) That also closes the largest hole in the finder result. It is a draft; nothing has been tried.
 - **Then** a fresh review of SLIP1, LOOP1 and CALC1 in one go. Until then these three count as my own reading.
-- **Owner:** (a) yes or no to downloading one good open sentence-likeness model as a fairer rival for the finder; without it "better than word meanings" is only shown against the weak one built into macOS. (b) The answers to the 50 OEIS cards, whenever convenient. (c) Docker holds about 8 GB of this Mac's 16; closing it when unused makes the night runs faster.
+- **Owner:** (a) yes or no to downloading one good open sentence-likeness model as a fairer rival for the finder; without it "better than word meanings" is only shown against the weak one built into macOS and the model's own word meanings. (b) The answers to the 50 OEIS cards, whenever convenient. (c) Docker holds about 8 GB of this Mac's 16; closing it when unused makes the night runs faster.
