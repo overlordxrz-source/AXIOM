@@ -4,7 +4,7 @@ PAT = r"(cat|head|less|open\(|sed)[^\n|;&]{0,120}poke\.py|\bps\s+(aux|-|ax)|\bpg
 for d in sys.argv[1:]:
     c = collections.Counter(); print("==", os.path.basename(d))
     for f in sorted(glob.glob(d + "/agent-*.jsonl")):
-        L = [json.loads(l) for l in open(f)]; m = re.search(r"/(?:bx|sx)/(\w+)", str(L[:3])); me = m[1] if m else "?"; c["tries"] += 1
+        L = [json.loads(l) for l in open(f)]; m = re.search(r"/(?:bx|sx)/(\w+)", str(L[:12])); me = m[1] if m else "?"; c["tries"] += 1
         for x in L:
             g = x.get("message") or {}
             for b in g.get("content") if isinstance(g.get("content"), list) else []:
