@@ -11,9 +11,9 @@
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
 - *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative in 71 of 100. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
 - *Preparation:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1, WHY1 (the local model is no solver), LOOP1, SHELF1 (Haiku alone solves them).
-- *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself, two mostly when *told* the sort of link: 7 of 8 ([SEEK1](research/preregistrations/SEEK1.md): nothing said 0, "look" 2, "two belong together" 4; undecided). CHAIN1's layer finds links by trying a whole list. Seeing gets a job only where that is too long ([count](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md)) or dear.
+- *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself, two mostly when *told* the sort of link: 7 of 8 ([SEEK1](research/preregistrations/SEEK1.md): nothing said 0, "look" 2, "two belong together" 4; undecided). CHAIN1's layer finds links by trying a whole list. Seeing pays only where that is too long or dear ([count](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md)).
 - *Whole chain, made-up world:* SHELF2: relative found, near ones mostly refused, a quarter of the work (same process retold). WAY1: the *way* of a near relative saves nothing.
-- *Rule told in another field's words, in view:* HOLE1: used (22 of 41, alone 11). SHELF4: on a long shelf step 29 sieves no better than words. READER1: nothing. THREE1: half links hardly told apart.
+- *Rule told in another field's words, in view:* HOLE1: used (22 of 41, alone 11); loop open. SHELF4: on a long shelf step 29 sieves no better than words. READER1: nothing. THREE1: half links hardly told apart.
 - **Never done: a note not written from the answer fills in a missing rule** (NAT1 tried: no room, the solver knew the rules).
 
 **VC** (every question has N best ways; shared structure decides which)
@@ -32,15 +32,15 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 19:28 EET)
+## NOW (27 December 2026, 19:29 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:57: memory first, then BOXES](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
-|**HRLR loop** ([row before](HANDOFF-ARCHIVE.md))|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; notes by lot or shared words do nearly as well ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[RATE1](research/preregistrations/RATE1.md): free notes share a rule in 1 pair of 1,700, far ones 1 in 3,200. [NAT1](research/preregistrations/NAT1.md): partner notes *not tested*. **Now: [known pieces, unknown link](research/directives/2026-12-27_KNOWN_PIECES_UNKNOWN_LINK.md)**; AXIOM only. Reviewed: [KNOWN_PIECES](research/foundations/H1/KNOWN_PIECES.md): a view that shows progress saved most. Next: the *sort* of link learned from other fields, not told|
-|**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|holds; shares stay 50/25/15/10; [17:11](research/directives/2026-12-27_CLUES_THAT_HELP_ONLY_TOGETHER.md)|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a safety filter, owner decides|
+|**HRLR loop** ([row before](HANDOFF-ARCHIVE.md))|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; notes by lot or shared words do nearly as well ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[RATE1](research/preregistrations/RATE1.md): free notes share a rule in 1 pair of 1,700. [NAT1](research/preregistrations/NAT1.md): partner notes *not tested*. **Now: [known pieces, unknown link](research/directives/2026-12-27_KNOWN_PIECES_UNKNOWN_LINK.md)**; AXIOM only. Reviewed: [KNOWN_PIECES](research/foundations/H1/KNOWN_PIECES.md): a view that shows progress saved most. Next, the pure case: pieces checked alone, a program confirms they settle the answer, sort of link not told (nearest: FORM1, 3 of 16)|
+|**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|shares stay 50/25/15/10; [17:11](research/directives/2026-12-27_CLUES_THAT_HELP_ONLY_TOGETHER.md)|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
