@@ -6,7 +6,10 @@
 #include <stdint.h>
 #include <math.h>
 #define G 3
-#define B 12
+#ifndef HH
+#define HH 4
+#endif
+#define B (3*HH)
 typedef uint64_t u64; static u64 s0; static u64 rn(){u64 z=(s0+=0x9E3779B97F4A7C15ULL);z=(z^(z>>30))*0xBF58476D1CE4E5B9ULL;z=(z^(z>>27))*0x94D049BB133111EBULL;return z^(z>>31);}
 static int rr(int n){return (int)(rn()%(u64)n);} static double rd(){return (rn()>>11)*(1.0/9007199254740992.0);}
 static int p,NN,pw[3]; static int *F[B],*pre[B],*nxt[B]; static int part[B]; static int iv[128];
@@ -20,7 +23,7 @@ static void mul(Mat A,Mat C,Mat R){for(int i=0;i<3;i++)for(int j=0;j<3;j++){int 
 static void lot(Mat A){Mat R;for(;;){for(int i=0;i<3;i++)for(int j=0;j<3;j++)A[i][j]=rr(p);if(!inv(A,R))continue;int ok=1;for(int i=0;i<3;i++){int a=0,b=0;for(int j=0;j<3;j++){a+=A[i][j]!=0;b+=R[i][j]!=0;}if(a<2||b<2)ok=0;}if(ok)return;}}
 static void perm(int*t){for(int i=0;i<p;i++)t[i]=i;for(int i=p-1;i>0;i--){int j=rr(i+1);int x=t[i];t[i]=t[j];t[j]=x;}}
 static void world(const char*k,double e){int t[128],t2[128];
- for(int o=0;o<B;o++)part[o]=o/4;for(int i=B-1;i>0;i--){int j=rr(i+1);int x=part[i];part[i]=part[j];part[j]=x;}
+ for(int o=0;o<B;o++)part[o]=o/HH;for(int i=B-1;i>0;i--){int j=rr(i+1);int x=part[i];part[i]=part[j];part[j]=x;}
  for(int o=0;o<B;o++){int q=part[o],s=(q+1+rr(2))%3;perm(t);perm(t2);int*L=NULL;if(!strcmp(k,"amount")){L=malloc(sizeof(int)*p*p*p);for(int a=0;a<p*p;a++)perm(L+a*p);}
   int bad=!strcmp(k,"ops")&&o<(int)e; if(!strcmp(k,"alltwo"))bad=1; char open[128];int no=(int)(e*p+.5);if(no<1)no=1;if(!strcmp(k,"lock")){int z[128];perm(z);for(int i=0;i<p;i++)open[z[i]]=i<no;s=(q+1)%3;}
   for(int x=0;x<NN;x++){int u[3];dec(x,u);int v[3]={u[0],u[1],u[2]};v[q]=t[u[q]];if(bad)v[s]=t2[u[s]];

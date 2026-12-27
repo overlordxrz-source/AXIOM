@@ -1,0 +1,13 @@
+kind | depth | memory | both ends | exchangeability (its groups found in) | hidden view | voted view right in, probes, sums | pair vote right in, sums | voted view: search + probes + sums | same with pair vote   (geometric means of looks)
+clean_0 | 10.0 | 3111162 | 37503 | 9945 (30) | 1310 | 30 of 30, 36, 159 | 30, 5778 | 1560 (n 30) | 7418 (n 30)
+places_0.1 | 7.1 | 1396740 | 5531 | 4080 (30) | 982 | 30 of 30, 36, 159 | 30, 5778 | 1202 (n 30) | 6948 (n 30)
+places_0.3 | 6.5 | 1156598 | 3044 | 4997 (8) | 724 | 30 of 30, 36, 159 | 30, 5778 | 949 (n 30) | 6652 (n 30)
+places_0.5 | 6.0 | 670953 | 1961 | 4377 (0) | 716 | 30 of 30, 41, 173 | 30, 5778 | 960 (n 30) | 6684 (n 30)
+places_0.7 | 5.9 | 699286 | 1813 | 4310 (0) | 1634 | 30 of 30, 74, 274 | 30, 5778 | 2256 (n 30) | 9033 (n 30)
+places_0.8 | 5.9 | 566559 | 1593 | 4065 (0) | 6145 | 30 of 30, 122, 418 | 30, 5778 | 7322 (n 30) | 15188 (n 30)
+places_0.9 | 5.9 | 754282 | 1641 | 4077 (0) | 10801 | 28 of 30, 346, 1088 | 30, 5778 | 14088 (n 30) | 19986 (n 30)
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/views/read.py", line 19, in <module>
+    for l in open(f"results/VIEWS1/w{P}_{k}.txt"):
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/VIEWS1/w101_places_0.95.txt'
