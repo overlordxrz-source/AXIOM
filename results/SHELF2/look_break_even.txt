@@ -1,0 +1,9 @@
+tokens of the shelf a call 40283; written a question {'alone': np.float64(6101.625), 'five': np.float64(1663.5833333333333), 'everything': np.float64(676.5208333333334)}
+a read token like a written one: alone 6315, five 2917, everything with 1, 3, 6, 12, 24 questions a reading [40960, 14104, 7390, 4033, 2355] | cheaper than alone from 8 | cheaper than five from 18
+a read token at a fifth: alone 6144, five 1914, everything with 1, 3, 6, 12, 24 questions a reading [8733, 3362, 2019, 1348, 1012] | cheaper than alone from 2 | cheaper than five from 7
+five: no true card shown in 18 tries, right 0.72; alone on the same questions 0.89
+words: no true card shown in 16 tries, right 0.44; alone on the same questions 0.75
+without: no true card shown in 96 tries, right 0.77; alone on the same questions 0.79
+five named a false one 3 | wrong [(0, 'fund', 3, 'alone right in', 1, 'of 2'), (0, 'tank', 2, 'alone right in', 2, 'of 2'), (1, 'tank', 2, 'alone right in', 2, 'of 2')]
+words named a false one 0 | wrong []
+without named a false one 12 | wrong [(0, 'cut', 1, 'alone right in', 1, 'of 2'), (0, 'land', 1, 'alone right in', 0, 'of 2'), (1, 'order', 0, 'alone right in', 1, 'of 2')]
