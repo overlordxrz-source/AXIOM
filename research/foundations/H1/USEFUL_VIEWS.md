@@ -18,7 +18,11 @@ and going by "most parts right first" costs about s^k looks, against s^g with me
 - **In large worlds a view beats searching from both ends exactly if k(e) < g/2.** Three parts: only on the first stair. Five parts: also on the second.
 - *(Derived, not counted:)* if **every** operation always moves two parts, k is only about the root of g/h. With many parts even such a view, without one clean step, should be worth a lot.
 
-This is an argument, not a proof: it treats the net of steps as random and leaves out constants.
+**One half is proved, for this sort of world** (each operation's table a random rearrangement, each place an exception with chance e independently, the part thrown and its new value by lot).
+**Theorem.** *Fix a set K of k open parts; all others are right and stay untouched. Let mu = k·h·[(1 - e) + e(k - 1)/(g - 1)]. If mu < 1, the mean number of places from which the goal can be reached inside K is at most 1/(1 - mu), however many symbols there are.*
+*Proof.* Go backwards from a place y in K. For each of the k·h operations of open parts exactly one place differs from y only in the operation's own part and is led to y if the step is clean: chance 1 - e. And (k - 1)(s - 1) further places differ from it also in one other open part and are led to y if the exception hits just that part and value: chance e/((g - 1)(s - 1)) each. Together mu on average, for every y. On a way without repetition all steps are drawn independently, so there are mu^n such ways of n steps on average; the sum over n is 1/(1 - mu). ∎
+So **below its stair a view fails for good:** with only k parts open the goal can be reached from a handful of places out of s^k, and the bigger the world the smaller that share. ([Counted](../../../results/VIEWS1/basin.txt): bounds 1.25, 5.00, 2.50, 1.43, 1.84; found with the most symbols 1.24, 5.17 ± about .25, 2.48, 1.42, 1.77; above mu = 1 it grows with the world, 86 to 685.) Ways that change the open set as they go are not covered.
+**The other half is an argument, not a proof:** that above mu = 1 the search really succeeds with about s^k looks. It treats the net of steps as random and leaves out constants. That half is counted:
 |parts, operations a part, exceptions|foretold k|exponent, small worlds|exponent, large worlds|both ends / view, smallest to largest large world|
 |---|---|---|---|---|
 BIGTABLE

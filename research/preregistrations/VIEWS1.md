@@ -69,3 +69,5 @@ Exponents: 1.02 (foretold 1), **1.63** (2), .89 (1), 1.69 (2), 2.11 (2), **2.34*
 (best rival's looks / looks and sums of vote + search; above 1 the view pays although it had to be found; geometric means)
 
 **Which number, had beforehand, foretells the saving?** (hidden view only, 17 kinds, saving against the best rival; *looked at afterwards*) Share of the view's symbols a step leaves alone: .92 and .91 without locks, .65 with them. Cost on shallow practice questions: -.98 and -.94 without, -.70 and -.73 with. Visible progress on the way, which is known only *after* solving: .85 and .80 with locks. By the rule fixed above the connection is **not general**: with locks open a tenth of the time progress is as visible (.73) as with 80% exceptions, and the view then hardly saves (1.1) or loses (.6).
+
+**Added 20:00, not registered:** half of the step law can be proved (a view fails for good below its stair), see [USEFUL_VIEWS](../foundations/H1/USEFUL_VIEWS.md), section 2; check `basin.py`.
