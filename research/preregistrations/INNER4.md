@@ -16,7 +16,7 @@
 **What a yes would not say:** that the model uses this order, or that a link found so helps to solve anything.
 **Forecasts** (ledger): (1) .88; (2) .80; (3) .85; void .07; step 29 also ahead of shared words on the not widely stated laws alone, if at least 6: .70.
 
-## Result (27 December, 01:13): **yes**, all three (not yet reviewed)
+## Result (27 December, 01:13): **yes**, all three (reviewed: established with caveats)
 ([score](../../results/INNER4/score.txt), [second merger](../../results/INNER4/score_second.txt): same verdict.) 48 laws, 210 situations; both mergers found all five planted entries; control .99.
 |order of the candidates (175 to 200)|links to try until the first true one, mean|
 |---|---|
@@ -27,9 +27,17 @@
 |**step 29, fixed beforehand**|**6.0** (half of the questions: 2 or fewer)|
 
 1. (1) yes: 2.1 times fewer than by shared words (1.7 to 2.6), 40 laws to 6, p .00005. 2. (2) yes: 1.8 times fewer than by word vectors (1.5 to 2.2). 3. (3) yes: .13 of the blind tries. Step 29 is again the best of the eight steps, as on the old laws.
-4. **The reading rival gets weaker:** on the 19 laws for which the collectors knew no text that states the link, step 29 needs 6 tries, shared words 16, blind 48; no worse than on the widely stated ones (6, 13, 47). That is the collectors' judgement from memory, not a search.
+4. ~~**The reading rival gets weaker:**~~ on the 19 laws for which the collectors knew no text that states the link, step 29 needs 6 tries, shared words 16, blind 48; no worse than on the widely stated ones (6, 13, 47). That is the collectors' judgement from memory, not a search.
 
-**What it says.** A finished language model carries, half-way through, an order in which things from different fields that obey the same law lie close together, clearly closer than their words show. That is a piece of the space the owner means by HRLR, found in place and not built.
-**What it does not say.** (a) *The texts state the law* ("how the quantities depend on each other"), in the words of their own field. So this is likeness between two *stated* laws. An unfamiliar problem does not state its law. (b) Nothing here shows that the model *uses* this order, or that a link found so helps to solve anything. (c) A good modern sentence-likeness model was not a rival (it would be a download); the one built into macOS is weak.
+**What it says.** ~~A finished language model carries, half-way through, an order in which things from different fields that obey the same law lie close together, clearly closer than their words show. That is a piece of the space the owner means by HRLR, found in place and not built.~~ *(Too strong, see below.)*
+**What it does not say.** (a) ~~*The texts state the law* ("how the quantities depend on each other"), in the words of their own field. So this is likeness between two *stated* laws.~~ *(Wrong, see below.)* An unfamiliar problem does not state its law. (b) Nothing here shows that the model *uses* this order, or that a link found so helps to solve anything. (c) A good modern sentence-likeness model was not a rival (it would be a download); the one built into macOS is weak.
 **By the rule:** step 29 becomes the finding part of the first full loop. **Before that** the gap (a) has to be tested: problem side without its law.
 Forecasts: .88, .80, .85 came true, void .07 did not; not widely stated .70 came true.
+
+### Corrected after the independent review (03:20, [review](../reviews/REVIEW_NIGHT2.md))
+All figures replayed and recomputed with other code. Established with caveats:
+1. **The texts mostly do not state their law.** By the reviewer's reading of all 210: 45 state it, 85 point at a part, 80 say something else. I had only looked at the instruction to the writer, not at the texts. The likeness is one between *descriptions written from names that were chosen for their law*. Where both texts do state it, step 29 has no lead over shared words (2.4 against 2.1 tries).
+2. **The middle step is not shown to be special.** Step 8, with a scale learned on the old laws, needs 7.0 (step 29 leads 1.07 times, p .16). Best rival outside the inner steps: 11.0. A good modern sentence-likeness model is untested.
+3. **Only the nearest partner is near:** a typical one stands at place 24 of about 180. The order needs each component divided by its spread; plain cosine needs 21 tries.
+4. "Not widely stated" is partly made to order (each collector had to bring twelve), so point 4 does not test what the model has read. Seven laws are inequalities that hold for any suitable numbers; without them 5.0 against 12.2.
+**What stands:** an order inside a finished model brings *the nearest situation collected for the same law* forward to place 6 on average, clearly ahead of everything readable from the words. It is an order such a space would need. Whether the model uses it is not tested.

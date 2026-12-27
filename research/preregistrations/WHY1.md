@@ -51,3 +51,6 @@ If ROOM1 reads *room* or *room, but costly*, the sorting is reported and decides
 3. **What we learn:** the rule in hand does change how the problem is set up. The method is right in 27 of 63 wrong tries told against 6 of 60 alone (*own comparison, not planned as a test, three tries per problem*). And even then it is used wrongly in 42 of 70. So this small model has two gaps, one after the other: it often cannot *use* a right rule, and when it can, it often cannot *carry it out*.
 4. Right by a wrong method: 1 of 3 right tries alone, 1 of 9 told.
 Forecasts: more than half of the wrong told tries are M .70, came true (36 of 70, barely); 4 or more .40, came true (5).
+
+### Added after the independent review (03:20, [review](../reviews/REVIEW_NIGHT2.md))
+Confirmed. Problem by problem the method is right more often when told in 11 problems, alone in 3 (sign test p .03). **Weaker than it looked:** the call for a calculator run is close to its limit (5 against 4; problem 22 meets its condition exactly; by the lines of sorter 1 alone 3, no run). 13 of the 27 count only after a sorter undid a slip; without them 14 of 63 against 6 of 60 (p .055). Sorter 1 changed two set-ups after the automatic adviser's comment, and the drafts were not kept.

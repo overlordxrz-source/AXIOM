@@ -17,7 +17,7 @@
 **What a yes would not say:** Haiku knows these laws and may let them shine through although no sentence tells them; the checker sees sentences, not hints. And nothing is solved yet.
 **Forecasts** (ledger): (1) .80; (2) .75; (3) .55; void .05; name alone does as well as or better than the question text (mean tries by step 29) .35.
 
-## Result (27 December, 01:21): **yes**, all three (not yet reviewed)
+## Result (27 December, 01:21): **yes**, all three (reviewed: established with caveats)
 ([score](../../results/INNER5/score.txt), [second merger](../../results/INNER5/score_second.txt): same verdict.) 206 questions, 48 laws; the checker marked 12 of 12 planted law texts and 5 question texts, which were left out; control 1.00.
 |order of the 175 to 200 candidates, for a problem that does not state its law|links to try until the first true one, mean|
 |---|---|
@@ -27,11 +27,19 @@
 |name alone, step 29|15.0|
 |question text, word vectors|13.6|
 |**question text, step 29**|**6.6** (half of the questions: 3 or fewer)|
-|*INNER4: law stated on both sides, step 29*|*5.7*|
+|*INNER4's texts on both sides (~~law stated~~), step 29*|*5.7*|
 
 1. (1) yes: 2.2 times fewer than by shared words (1.8 to 2.8), 40 laws to 7. (2) yes: 1.8 times fewer than by word vectors (1.5 to 2.1). (3) yes: .14 of the blind tries.
-2. **Leaving the law out costs almost nothing** (6.6 against 5.7). So the order does not rest on two wordings of one law: the description of an unsolved situation is enough.
+2. ~~**Leaving the law out costs almost nothing** (6.6 against 5.7). So the order does not rest on two wordings of one law: the description of an unsolved situation is enough.~~ *(Too strong, see below.)*
 3. As good on links that the collectors knew nobody to state (5 tries, 19 laws) as on the others (8).
-**What it says:** the finding half of HRLR, bringing an unsolved problem to its relatives in other fields, is present inside a finished model, at a place that can be read without training. **What it does not say:** that a link found so solves anything; that the model uses it itself; that it works for problems nobody has solved: Haiku, who wrote the questions, knows these laws, and its choice of what to mention can point to them without a sentence that tells. That last point needs problem texts from somebody who does *not* know the law.
+**What it says:** ~~the finding half of HRLR, bringing an unsolved problem to its relatives in other fields, is present inside a finished model, at a place that can be read without training.~~ *(Replaced below.)* **What it does not say:** that a link found so solves anything; that the model uses it itself; that it works for problems nobody has solved: Haiku, who wrote the questions, knows these laws, and its choice of what to mention can point to them without a sentence that tells. That last point needs problem texts from somebody who does *not* know the law.
 **By the rule:** the full loop is built next, starting from the unsolved problem.
 Forecasts: (1) .80, (2) .75, (3) .55 came true; void .05 and "name alone does as well" .35 did not.
+
+### Corrected after the independent review (03:20, [review](../reviews/REVIEW_NIGHT2.md))
+All figures replayed and recomputed with other code. Established with caveats:
+1. **Many questions hint.** By the reviewer's stricter marking 100 of 210 name the mechanism or the very quantity of the law. Those need 4.2 tries. **The other 110 need 9.4 (.20 of blind; shared words 24.4), and all three limits still hold there.** For them, leaving the law out costs 1.4 times the tries, not "almost nothing".
+2. Where the question holds no hint *and* the partner's text says something else than the law: 31 of 76 blind. Better than words (51), above one third.
+3. Step 8 with a learned scale does nearly as well (7.7; step 29 leads 1.04 to 1.09 times, p .08 to .23). Best rival outside the inner steps: 11.7.
+4. **Open:** the names come from collectors who had the law in hand, and one model wrote both sides. Only texts by somebody who does not know the law can settle that.
+**What stands:** for *solved* problems, named by someone with the law in mind and described by a model that knows it, the order brings a prepared relative forward among about 190. It does not say when there is none.
