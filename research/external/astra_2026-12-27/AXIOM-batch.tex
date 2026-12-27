@@ -1,0 +1,315 @@
+\documentclass[10pt,a4paper]{article}
+\setlength{\textwidth}{155mm}\setlength{\textheight}{245mm}\setlength{\oddsidemargin}{2mm}\setlength{\topmargin}{-13mm}\setlength{\headheight}{14pt}\setlength{\headsep}{6mm}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={When can one problem pay for another?},pdfsubject={Exact recovery with shared unknowns}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\XX}{\mathcal X}
+\newcommand{\SSS}{\mathcal S}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\emp}{\varnothing}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\sect}[1]{\par\bigskip{\large\bfseries #1}\par\smallskip}
+\newcommand{\pg}[1]{\clearpage{\LARGE\bfseries #1}\par\medskip}
+\newcommand{\ii}{\mathbf{1}}
+\newcommand{\del}{\mathop{\rm cost}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{14pt}
+\pagestyle{myheadings}
+\markboth{AXIOM \quad / \quad Mathematical research note}{AXIOM \quad / \quad Exact recovery with shared unknowns}
+\raggedbottom
+\ifdefined\XeTeXversion
+  \DeclareFontFamily{TU}{note}{}
+  \DeclareFontShape{TU}{note}{m}{n}{<->"[lmroman10-regular.otf]:mapping=tex-text;"}{}
+  \DeclareFontShape{TU}{note}{m}{it}{<->"[lmroman10-italic.otf]:mapping=tex-text;"}{}
+  \DeclareFontShape{TU}{note}{m}{sc}{<->"[lmromancaps10-regular.otf]:mapping=tex-text;"}{}
+  \DeclareFontShape{TU}{note}{bx}{n}{<->"[lmroman10-bold.otf]:mapping=tex-text;"}{}
+  \DeclareFontShape{TU}{note}{b}{n}{<->"[lmroman10-bold.otf]:mapping=tex-text;"}{}
+  \DeclareFontShape{TU}{note}{m}{sl}{<->"[lmroman10-italic.otf]:mapping=tex-text;"}{}
+  \renewcommand{\rmdefault}{note}
+\fi
+
+\DeclareMathSizes{10.8}{10}{7}{5}
+\begin{document}
+\fontsize{10.8pt}{14pt}\selectfont
+{\small\scshape AXIOM \quad Research note \quad 27 December 2026}\par\medskip
+{\huge\bfseries When can one problem pay for another?}\par
+{\large A sharp threshold for exact recovery with shared unknowns}\par\bigskip
+
+Two systems can agree on \emph{every possible reading and answer for a single problem}, yet have different minimum costs and different numbers of optimal plans when several problems are solved together. The distinction lies in which unknowns persist between problems.
+
+\sect{1 \quad Model and result}
+Let $U$ be a menu of $m$ named tests. Each use costs one unit and returns a deterministic value from an arbitrary alphabet. Let $h\in\HH$ be a common unknown. Instance $i$ has a private input $x_i\in\XX$. Every point of $\HH\times\XX^n$ is allowed. Test $j$ on instance $i$ returns $o_j(h,x_i)$. We require all $n$ answers $f(h,x_i)$ exactly. Assume that the full menu determines the answer and that changing $x$ can change $f(h,x)$ at some fixed $h$.
+
+A plan fixes $S_i\subseteq U$ for each labelled instance \emph{before} any readings. Its cost is $\sum_i |S_i|$. An arbitrary joint decoder may use all readings. Write $C_n$ for minimum cost and $N_n$ for the number of minimum plans. Plans are equal when they buy the same set of instance--test pairs. Ordering, computation, and decoder syntax are free.
+
+\textbf{Main result.} The single-instance relations on page 2 determine integers $1\le c\le m$ and $0\le\beta\le m-c$ for which
+\[
+  \boxed{\quad C_n=cn+\beta \qquad\text{for all } n\ge L=\binom{m}{c}.\quad}
+\]
+For every $m,c$ the starting point $L$ is best possible uniformly over this class. In the same range $N_n$ has an exact finite counting formula. For scalar linear tests the threshold can be much smaller. Pages 7--9 give a family in which the optimal cost for two tasks is only one more than for one. Finishing the first task before starting the second loses that advantage.
+
+\sect{A minimal example of two incomplete methods}
+Let $h=(a,b)$ be two unknown real offsets, $x_i$ an arbitrary real number and $f=x_i$. One ticket buys one of two \emph{pairs} of values
+\[
+     A_i=(a,x_i+b),\qquad B_i=(b,x_i+a).
+\]
+Either test alone leaves an arbitrary offset. Both tests on a single instance work. On two instances, $A_1$ and $B_2$ supply both offsets and both answers. The reverse choice works too. Thus $C_1=2$ and $N_1=1$, while for $n\ge2$,
+\[
+                 C_n=n,\qquad N_n=2^n-2.
+\]
+Every instance needs a reading and both letters must occur. If each instance instead has its own offsets, the one-instance possibilities stay identical, but $C_n=2n$ and $N_n=1$.
+
+\textbf{Scope.} This is a result about the cost of obtaining information in a specific model of the Vagalinski question. Discovering a representation, finding a plan, and evaluating its decoder can each cost more than the readings. No claim of priority or universal optimality is made.
+
+\pg{2 \quad What exactly carries over?}
+Write $o_S(h,x)$ for the tuple of readings indexed by $S$. Define two relations on the common state space. In each line the witnesses $x,x'$ are existentially quantified.
+\begin{align*}
+ R_S&=\{(h,h'):\exists x,x'\quad o_S(h,x)=o_S(h',x')\},\\
+ B_S&=\{(h,h'):\exists x,x'\quad o_S(h,x)=o_S(h',x'),\
+                                  f(h,x)\ne f(h',x')\}.
+\end{align*}
+The first records possible confusion. The second records confusion that can change the answer. Both relations shrink as tests are added. We have $B_S\subseteq R_S$, $B_U=\emp$, and $R_U$ contains the diagonal. The relations need not be transitive.
+
+\textbf{Lemma 1 (exact recovery).} A plan succeeds precisely when
+\[
+        \left(\bigcap_i R_{S_i}\right)\cap
+        \left(\bigcup_i B_{S_i}\right)=\emp.                                      \tag{1}
+\]
+\emph{Proof.} If a common pair lies in both parentheses, select a bad witness for an instance in the union. At every other instance select any witness to matching observations for the same pair. The private inputs are unrestricted, so the two assembled worlds give identical readings and disagree on at least one answer. Conversely, any failure of exact determination supplies just such a pair. With no failure, each attainable transcript has a unique answer tuple. \hfill$\square$
+
+Consequently success depends only on the \emph{support} $\SSS=\{S_1,\ldots,S_n\}$, the distinct local sets used. Duplicating a type already present preserves success. Removing its last occurrence may destroy it.
+
+\sect{Transfer to a different question}
+Allow different tasks with the same named $\HH$ and independent private inputs. Each uses its own $o,f,\XX$. The proof of (1) is unchanged. For a successful past plan $P$, put
+\[
+                   K(P)=\bigcap_{i\in P}R_{S_i},
+\]
+where the intersection runs over the instances of $P$. The plan's raw observations remain available to the decoder.
+
+\textbf{Proposition 2 (transfer order).} Every fixed future plan that works after $Q$ also works after $P$ if and only if $K(P)\subseteq K(Q)$. Here $P,Q$ are successful and the comparison ranges over \emph{all} future task designs on the common state space.
+
+\emph{Proof.} Write $D$ for the intersection of the future $R$'s intersected with the union of the future $B$'s. By (1), a past success followed by this plan fails exactly when its $K$ meets $D$. This proves sufficiency. If $(h_0,h_1)\in K(P)\setminus K(Q)$, the states are distinct. Choose a future task with private bit $v$. Its purchased test returns $(g(h),v)$ where $g$ merges exactly $h_0,h_1$ and otherwise distinguishes all states. The target is $(\ii_{\{h=h_0\}},v)$. Offer an unused second test revealing $h$ to ensure full feasibility. The purchased test's only bad pairs are the two orientations of the chosen pair. Both relations are symmetric, so the test works after $Q$ and fails after $P$. \hfill$\square$
+
+The relation $K$ characterizes which future purchases \emph{guarantee} success. Its knowledge alone need not decode an answer. If only a restricted class of future problems is allowed, the converse can fail.
+
+\pg{3 \quad The sharp uniform threshold}
+Call $S$ \emph{eligible} if $B_S\cap R_U=\emp$, and let $c$ be the smallest eligible size. Every set in a successful plan is eligible since $R_U\subseteq R_S$ for every $S$. The empty set fails eligibility by private variation. The full set is eligible. A size-$c$ eligible set together with $U$ always succeeds by (1).
+
+In a successful support call the size-$c$ types cheap and the larger types expensive. Define
+\[
+   e(\SSS)=\sum_{S\in\SSS}(|S|-c), \qquad
+   \beta=\min_{\substack{\SSS\ \mathrm{successful}\\
+                    \SSS\ \mathrm{contains\ a\ cheap\ type}}} e(\SSS).
+\]
+Only distinct types enter this sum. The full-set construction shows $0\le\beta\le m-c$, also when $c=m$. These definitions use only single-instance relations and a finite search over supports.
+
+\textbf{Theorem 3.} For $n\ge L=\binom mc$, the minimum fixed-plan cost is $nc+\beta$.
+
+\emph{Lower bound.} A successful plan containing a cheap type pays at least $nc$ plus its support's excess, hence at least $nc+\beta$. With no cheap type it pays at least $nc+n$. Fixing $c-1$ tests and adding any remaining test shows
+\[
+                    L\ge m-c+1>\beta.
+\]
+Thus for $n\ge L$ an all-expensive plan costs strictly more than $nc+\beta$.
+
+\emph{Upper bound.} Choose a minimizing support with as few types as possible. Let $k$ count its expensive types and $d$ its cheap ones. Since $k\le\beta$, the bound $k+d\le L$ follows immediately if $d=1$. If $k=0$ it also holds. Suppose $d\ge2$ and $k>0$.
+
+No cheap type can be contained in an expensive type. Deleting such a cheap type leaves the intersection of the $R$'s unchanged, can only shrink the union of the $B$'s, and leaves at least one cheap type. This contradicts minimality of the support size.
+
+Let $V$ be the union of all expensive types. Replace those types by the single type $V$. Both $R_V$ and $B_V$ are contained in the corresponding relations of every replaced type. Thus the replacement succeeds by (1). By the definition of $\beta$,
+\[
+                         k\le\beta\le |V|-c.                                    \tag{2}
+\]
+Count the distinct $c$-subsets contained in at least one expensive type. Each element of $V$ belongs to at least $c$ such subsets. Indeed, in a containing type choose $c$ other elements, then omit one of those $c$. Each subset has $c$ elements, so incidence counting yields at least $|V|$ distinct excluded subsets. Therefore $d\le L-|V|$. Combining with (2) gives $k+d\le L-c$ in this case.
+
+Use every type of the minimizing support once, then fill the remaining slots by repeating any cheap type. Success is unchanged and the cost is exactly $nc+\beta$. \hfill$\square$
+
+\textbf{Correction to the initial argument.} A proposed threshold $\max(1,\beta)$ fails in general. On page 1, $\beta=0$ yet $C_1=2>c$. Two cheap types can be necessary together. The proof above preserves that possibility.
+
+\pg{4 \quad Why the threshold cannot be lowered}
+Fix any $1\le c\le m$. The following system has at most six possible outputs per test. A common state consists of an unknown $c$-subset $J\subseteq U$ and a bit $b$. Fix an ordering of $U$. Each instance privately chooses a $(c-1)$-subset $K_i$, a bit $v_i$, and an index $r_i\in\{1,\ldots,c\}$. Write $j_i^*$ for the $r_i$-th member of $J$. The desired answer is the integer $v_i+b$.
+
+A reading of test $j$ on instance $i$ returns two symbols
+\[
+ \left(\ \begin{cases}
+     \text{blank},&j\in K_i,\\
+     v_i,&j\notin K_i,
+ \end{cases}
+ \quad b\,\ii_{\{j=j_i^*\}}\ \right).
+\]
+Think of the second symbol as a lamp. If $b=1$ exactly one lamp on each instance is lit, at a location in the common set $J$. The lit location may change between instances.
+
+\textbf{Proposition 4.} A fixed plan succeeds precisely when every $S_i$ has at least $c$ elements and every $c$-subset $J$ is contained in at least one $S_i$.
+
+\emph{Proof.} Fewer than $c$ readings on one instance can all be blank, leaving $v_i$ undetermined. If some $J$ is never covered, choose the lit position in $J\setminus S_i$ separately on each instance. Then changing $b$ changes the answers without changing any reading. Conversely, $c$ readings reveal each $v_i$, and a block covering the true $J$ detects a lit lamp whenever $b=1$. The logical OR of all observed lamps gives $b$. \hfill$\square$
+
+One full block plus a $c$-set works, so the local floor is precisely $c$. Using every $c$-subset once gives $\beta=0$. At cost $nc$ every $S_i$ has size $c$, hence covers exactly one $c$-subset. Thus
+\[
+                    C_n=nc\quad\Longleftrightarrow\quad n\ge\binom mc.
+\]
+This proves sharpness. At $n=L$, each type occurs exactly once and $N_L=L!$.
+
+\sect{Change only what persists}
+Now make $J$ private to each instance and keep only $b$ common. The set of possible single-instance tuples of readings and answers is unchanged. But if no block is full, each instance can select a $J_i$ containing an unread position and hide its lamp there. A full block suffices to determine $b$. Thus for $c<m$,
+\[
+                    C_n=nc+(m-c),\qquad N_n=nL^{\,n-1}.
+\]
+An optimum chooses which instance receives the full menu, then picks any $c$-subset for each of the others. If $c=m$, both models require every test and $N_n=1$.
+
+\textbf{Adaptive control.} Restore common $J$ and include its name in every reading. The same lower-bound witnesses use identical $J$ in both worlds, so fixed-plan costs are unchanged. Adaptively, read any $c$ tests on the first instance, then $J$ itself on the second and any $c$ on subsequent instances. For $n\ge2$ the worst cost is exactly $nc$. On an all-dark history, the first $c-1$ distinct tests per instance can be blank, forcing $c$ on each. For one instance with $c<m$, choose $J$ missing the first test. The dark history forces reading all of $J$, so $c+1$ tests are necessary and sufficient. For $c=m$ the cost is $m$.
+
+\pg{5 \quad How many optimal plans are there?}
+For $n\ge L$, let $\mathcal F$ be the family of successful supports that contain a cheap type and have excess $\beta$. For $\SSS\in\mathcal F$ let $k=k(\SSS)$ and $d=d(\SSS)$ count the expensive and cheap types. Define
+\[
+   (n)_k=n(n-1)\cdots(n-k+1),\qquad
+   T(q,d)=\sum_{j=0}^d(-1)^j\binom dj(d-j)^q.
+\]
+Take $(n)_0=1$. By inclusion--exclusion $T(q,d)$ counts functions from $q$ labels onto $d$ specified types. In particular it vanishes for $q<d$.
+
+\textbf{Theorem 5.} For $n\ge L$,
+\[
+                    \boxed{\quad N_n=\sum_{\SSS\in\mathcal F}
+                              (n)_{k(\SSS)}T(n-k(\SSS),d(\SSS)).\quad}
+\]
+\emph{Proof.} Every optimal plan contains a cheap type by the strict lower bound on page 3. Its support has excess at least $\beta$. A repeated expensive type would add positive cost beyond that excess, so each expensive type occurs once and the support has excess exactly $\beta$. Assign its $k$ distinct expensive types to $k$ distinct labelled positions, then assign all other positions onto the $d$ cheap types. Every plan so obtained works by (1) and has the required cost. Each has a unique support, so no plan is counted twice. \hfill$\square$
+
+\textbf{Growth law.} Let $(d_*,k_*)$ be the lexicographically largest $(d,k)$ in $\mathcal F$, and $a_*$ the number of supports attaining that pair. For fixed problem data,
+\[
+                     N_n\sim a_*\,n^{k_*}d_*^{\,n-k_*}.
+\]
+Indeed, at most $d(d-1)^q$ of the $d^q$ assignments miss a type for $q>0$. Thus $T(q,d)\sim d^q$ even for $d=1$. The largest exponential base wins, then the largest polynomial degree. The support family is finite.
+
+\sect{Checks on small instances}
+For $m=3,c=2$ the common model must cover all three pairs. At one or two instances a full block is necessary. For $n\ge3$ every pair must appear at the optimum, giving $N_n=3^n-3\cdot2^n+3$. The model with private $J$ differs starting at three.
+\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+$(C_n,N_n)$ & $n=1$ & $n=2$ & $n=3$ & $n=4$\\ \hline
+Common $J,b$ & $(3,1)$ & $(5,6)$ & $(6,6)$ & $(8,36)$\\
+Private $J$, common $b$ & $(3,1)$ & $(5,6)$ & $(7,27)$ & $(9,108)$\\ \hline
+\end{tabular}
+\end{center}
+The companion script \texttt{axiom\_batch\_check.py} compares attainable transcripts with the support formula in its stated range on fourteen finite systems, including ten fixed-seed tables. It also checks the two lamp models against separate predictions for $n=1,\ldots,4$. For $m=4,c=2$ a separate covering enumeration gives costs $4,6,8,9,11,12$ and counts $1,12,144,96,2160,720$ through $n=6$. The check ran with zero errors and zero warnings. These examples illustrate the proofs.
+
+\pg{6 \quad A stronger bound for scalar linear readings}
+Assume here that $\HH$ and $\XX$ are full finite-dimensional real vector spaces. Each test returns \emph{one scalar} $a_jx+b_jh$ and the scalar target is $px+qh$, with row vectors $a_j,b_j,p,q$ and $p\ne0$. All readings are exact.
+
+\textbf{Proposition 6.} In this model, with $s=C_1$,
+\[
+       0\le\beta\le\min(s,m-c),\qquad
+       C_n=cn+\beta\quad\text{for }n\ge\max(1,\beta).
+\]
+The cost conclusion holds also for the worst-case cost of deterministic adaptive plans.
+
+\emph{Proof.} A linear answer is determined by given linear readings precisely when it belongs to their row span. Otherwise some vector in the measurement kernel changes the answer. On the all-zero input an adaptive plan must therefore purchase a set spanning all targets, since every vector in its kernel follows the same transcript. This gives the fixed-plan lower bound, and fixed plans are allowed adaptively.
+
+A set $S$ is eligible precisely when the rows $a_j$ for $j\in S$ span $p$. Necessity follows by fixing $h$ and varying $x$ in the private kernel. For sufficiency take $(h,h')\in R_U$. There is a private difference $\Delta x_0$ matching all tests at this common displacement. Any other difference matching on $S$ differs from $\Delta x_0$ by a vector annihilated by those $a_j$, hence by $p$. The full match preserves the target by assumption, so the partial match does too.
+
+For an eligible $c$-set the private rows are independent, or a redundant row could be removed. The private linear map onto its $c$ readings is therefore surjective. A private displacement can cancel any common displacement seen by those readings. Thus $R_S=\HH^2$ for every cheap type.
+
+Take a minimizing support. If it has an expensive type, drop all cheap types. The intersection of the $R$'s does not change and the union of bad pairs can only shrink. Its $k\le\beta$ expensive types alone suffice, and a single previously present cheap type may be restored and repeated as necessary. With no expensive type, any one of the cheap types works alone. This constructs cost $cn+\beta$ for $n\ge\max(1,\beta)$. The lower bound on page 3 applies also at $n=\beta$ with a possible tie.
+
+
+The upper bound $\beta\le s$ follows directly. Buy a cheap type and an optimal single-instance set on the same instance. A combination of the cheap readings equals $px+q'h$. Subtract the true answer to learn $(q'-q)h$. That one residual corrects the same cheap combination on all other instances, at excess at most $s$. \hfill$\square$
+
+If a ticket buys a vector, the page 1 counterexample has $\beta=0$ and $C_1=2$. Scalar pricing matters. The general theorems make no such restriction.
+\pg{7 \quad How much can sharing save?}
+
+\textbf{Theorem 7 (a lower bound by identifying inputs).} In the scalar linear setting of page 6, put $s=C_1$. For any $n\ge1$,
+\[
+                 \boxed{\quad C_n\ge \max\{nc,\ s+n-1\}.\quad}
+\]
+If $s>c$, then $\lceil (s-1)/c\rceil\le\beta$. Both bounds can be sharp.
+
+\emph{Proof.} Take any successful plan with $D$ readings and let $M$ be its measurement matrix. By the row span argument there exist coefficient vectors $w_i\in\mathbb R^D$ for which $w_i^\top M$ equals target $i$. These $n$ vectors are independent because each target contains the same nonzero private component $p$ on a different block.
+
+Now restrict the input to the subspace $x_1=\cdots=x_n$. The resulting matrix $M'$ consists of single-instance test rows, possibly repeated. All the target rows now coincide. Consequently
+\[
+             (w_i-w_1)^\top M'=0\quad (2\le i\le n).
+\]
+These $n-1$ relations are independent. A basis of the rows of $M'$ recovers one answer using at most $D-n+1$ tests. Thus $s\le D-n+1$. The other lower bound is the local floor.
+
+For $s>c$ a support attaining $\beta$ must include $k\ge1$ expensive types. Otherwise any cheap type would work alone, since each has universal $R_S$. Delete all cheap types as on page 6. The $k$ remaining blocks cost $kc+\beta$ in total, so
+\[
+             s\le kc+\beta-k+1\le c\beta+1,
+\]
+where $k\le\beta$. This proves the claimed integer lower bound. \hfill$\square$
+
+\sect{A family attaining the bound}
+
+Fix any integer $r\ge2$. Two arbitrary real offsets $a,b$ are common. On each instance the private inputs are arbitrary reals $x,y_1,\ldots,y_{r-1},z_1,\ldots,z_{r-1}$. The goal is $x$. Define the last entries by
+\[
+                  \sum_{j=1}^r y_j=x+b,\qquad
+                  \sum_{j=1}^r z_j=x+a .
+\]
+There are $2r+2$ scalar tests, divided into two groups
+\[
+ \begin{array}{ll}
+ P_j=y_j\quad(1\le j\le r), & P_*=a+\sum_{j=1}^r j y_j,\\
+ Q_j=z_j\quad(1\le j\le r), & Q_*=b+\sum_{j=1}^r j z_j .
+ \end{array}
+\]
+Each complete group reveals a sum distorted by one offset and the exact value of the \emph{other} offset. On two instances buy the full $P$ group on the first and the full $Q$ group on the second. Each gives the other the missing correction. This uses $2r+2$ readings. The next page proves it is optimal and that finishing the first task before touching the second must cost more.
+
+\pg{8 \quad The cost of solving problems in sequence}
+
+\textbf{Theorem 8.} For the family on page 7,
+\[
+ \begin{array}{lll}
+  C_1=2r+1, & N_1=2r,\\[2pt]
+  C_n=rn+2, & N_n=n(n-1)[2(r+1)]^{n-2},&n\ge2 .
+ \end{array}
+\]
+In particular $C_2=C_1+1$. If the first instance must be solved before buying a test on any other instance, the minimum for $n\ge2$ is $rn+r+1$. The two cost statements hold even for adaptive worst-case recovery. The counts concern fixed plans only.
+
+\emph{One instance.} Every linear expression for $x$ is obtained by expanding
+\[
+ \lambda\left(\sum_j y_j-b\right)+(1-\lambda)\left(\sum_j z_j-a\right),
+ \quad a=P_*-\sum_j j y_j,\quad b=Q_*-\sum_j j z_j.
+\]
+Indeed the $y,z,a,b$ variables have exactly one relation, equality of the two parenthesized sums after correction, and replacing $a,b$ by the starred readings is invertible. The coefficients on $P_j,Q_j,P_*,Q_*$ respectively are
+\[
+     \lambda+(1-\lambda)j,\quad 1-\lambda+\lambda j,\quad
+      \lambda-1,\quad -\lambda .
+\]
+For $j=1$ the first two are both 1. The other coefficients vanish at $j/(j-1)$, $-1/(j-1)$ for $j=2,\ldots,r$, and at 1 and 0. All $2r$ roots are distinct. At most one test can be omitted, and each of those $2r$ omissions works.
+
+\emph{Local floor.} With offsets known, an expression for $x$ needs constant coefficients $\lambda$ and $1-\lambda$ on the two ordinary groups after expanding the stars. A nonzero constant group requires at least $r$ purchases. If its star has coefficient $d$, the ordinary coefficients are $\lambda-jd$ for constant $\lambda$, at most one zero when $d\ne0$. Any one omission is possible. Hence $c=r$, with exactly $2(r+1)$ eligible cheap types.
+
+\emph{Joint optimum.} The construction on page 7 solves two instances. Append a cheap type for each additional one since both offsets are known. Appending at least one cheap type proves $\beta\le2$. Theorem 7 gives $\beta\ge2$. Page 6 now gives $C_n=rn+2$ for $n\ge2$.
+
+An optimum has one block of size $r+2$ or two of size $r+1$, all others cheap. In the first case deleting cheap blocks would leave a single solution of cost $r+2<2r+1$. In the second, each larger block must have dependent private rows. Otherwise its $R$ is universal and deleting it and all cheap blocks would leave a single solution of cost $r+1$. A mixed block of size $r+1$ has independent private rows. A dependence inside a group needs the full group. A dependence across groups must represent nonzero opposite constants and needs at least $2r>r+1$ rows. Thus the two larger blocks are full groups, one of each since identical types cannot solve alone. Choose their ordered positions, then any cheap type elsewhere.
+
+\emph{Finishing the first instance before starting another.} The first costs at least $2r+1$ and each later instance at least $r$, even with both offsets known. Buy all but $P_*$ on the first. This gives $b$ using $Q_*$, and the $r$ ordinary $P$ readings now suffice on every other instance. The extra cost of this ordering constraint is exactly $r-1$. \hfill$\square$
+
+\pg{9 \quad What the cost comparison means}
+\textbf{Numerical example.} Set $r=3$. Each task has its own private inputs. Only the two offsets persist in the joint model. The four cost columns below answer different questions.
+\begin{center}
+\begin{tabular}{rrrrr}
+\hline
+Tasks & Private offsets & Sequential & Joint plan & Known offsets\\ \hline
+1 & 7 & 7 & 7 & 3\\
+2 & 14 & 10 & 8 & 6\\
+3 & 21 & 13 & 11 & 9\\
+10 & 70 & 34 & 32 & 30\\ \hline
+\end{tabular}
+\end{center}
+With private offsets the instances share no information. A fixed plan must solve each separately. With known offsets the local floor is attained on each. The two middle columns use identical tests and identical shared unknowns. Only the order constraint changes.
+
+In particular, $C_2=C_1+1$ compares two plans chosen from scratch. After actually spending seven readings on the first instance, one extra reading cannot recover the second. Every joint optimum for two buys four readings on each instance. Neither four-reading set works by itself.
+
+\sect{What to test in AXIOM}
+The difference between solving two tasks jointly and completing one before beginning another isolates the value of exchanging partial results. A system that merely orders complete solutions cannot realize this advantage in the example. The example supplies the equations, the shared coordinates and the observation menu. An HRLR discovery test would have to withhold the correspondence, charge for finding and verifying it, and compare with ordinary elimination when equations are available.
+
+In the finite family on page 4, every single-instance record can be identical in two models with different optimal joint plans. Thus no decision rule using \emph{only the set of possible individual records} can always select the right joint optimum. An experiment needs some way to learn which unknowns persist across instances. With all structure hidden and no such data the task can be underdetermined.
+
+\sect{Checks and provenance}
+The companion \texttt{axiom\_linear\_check.py} enumerates labelled test subsets after discarding sets insufficient even with the offsets given. It checks the remaining schedules by exact integer row elimination. For $r=2$, it gives $(C_n,N_n)=(5,4),(6,2),(8,36)$ for $n=1,2,3$. For $r=3$ it gives $(7,6),(8,2)$ for $n=1,2$. All five instances also passed with known and private offsets, with zero warnings and errors.
+
+Run each companion with Python 3.10 or later using \texttt{python3 -B -W error} followed by its filename. No third-party packages are needed. The proofs had a separate AI review. There has been no human peer review or comprehensive priority search.
+
+The conceptual antecedents in AXIOM are its work on pairs of indistinguishable states, reuse across objectives, and complementary pathways. For background, see the \href{https://ljcr.dmgordon.org/cover.html}{La Jolla Covering Repository} on covering designs and \href{https://www.stat.yale.edu/~pollard/Courses/312.fall2016/Handouts/overparametrized.pdf}{Yale STAT 312/612 notes on estimability} on linear recovery. Here block sizes may vary, and the objective counts individual test purchases. The arguments above are self-contained.
+\end{document}
+

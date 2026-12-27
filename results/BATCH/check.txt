@@ -1,0 +1,14 @@
+r=2, 1 problems: together (5, 4), paper (5, 4) ok; offsets known 2, paper 2; own offsets 5, paper 5
+r=2, 2 problems: together (6, 2), paper (6, 2) ok; first one finished first 7, paper 7; offsets known 4, paper 4; own offsets 10, paper 10
+r=2, 3 problems: together (8, 36), paper (8, 36) ok; first one finished first 9, paper 9; offsets known 6, paper 6
+r=3, 1 problems: together (7, 6), paper (7, 6) ok; offsets known 3, paper 3; own offsets 7, paper 7
+r=3, 2 problems: together (8, 2), paper (8, 2) ok; first one finished first 10, paper 10; offsets known 6, paper 6
+r=3, 3 problems: together (11, 48), paper (11, 48) ok; first one finished first 13, paper 13; offsets known 9, paper 9
+r=4, 1 problems: together (9, 8), paper (9, 8) ok; offsets known 4, paper 4; own offsets 9, paper 9
+r=4, 2 problems: together (10, 2), paper (10, 2) ok; first one finished first 13, paper 13; offsets known 8, paper 8
+control, last reading spoilt (r=3): [(7, 4)] must differ from (7, 6)
+r=3, the best pair: P group on the first and Q group on the second: both solved [True, True] | P alone [False, False] | Q alone [False, False] | all 7 readings of a solved first problem and any one reading of the second 1 of 2 solved
+general theorem: 40 made-up systems with 3 tests, at the threshold and one above, cost and number of best plans by trying every plan on every world: different 0 of 80; (cheap size, extra) seen {(1, 1): 8, (1, 0): 8, (2, 0): 8, (2, 1): 8, (1, 2): 8}; control with a wrong extra: different 80 of 80
+lamps, 3 tests, pairs: [(3, 1), (5, 6), (6, 6), (8, 36)] paper (3,1) (5,6) (6,6) (8,36)
+lamps, 4 tests, pairs: [(4, 1), (6, 12), (8, 144), (9, 96), (11, 2160), (12, 720)] paper costs 4 6 8 9 11 12, counts 1 12 144 96 2160 720
+lamp model world by world, common J: [(0, (3, 1)), (0, (5, 6))] | own J: [(0, (3, 1)), (0, (5, 6))] (rule broken, (cost, plans)); paper common (3,1) (5,6), own (3,1) (5,6)
