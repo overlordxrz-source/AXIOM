@@ -1,0 +1,6 @@
+export const meta = { name: 'pure-solver', description: 'Claude Haiku looks for a short sequence of presses in complete tables, in its head', phases: [{ title: 'Try' }] }
+const SC = { type: 'object', properties: { presses: { type: 'string', description: 'the sequence, letters only, for example ABBAC; empty if you found none' }, how: { type: 'string', description: 'in at most 50 words: how you found it, and which regularity of the tables you used, if any' }, checked: { type: 'boolean', description: 'true if you followed the whole sequence through the tables step by step' } }, required: ['presses', 'how', 'checked'] }
+const ask = id => `Solve one puzzle. Its text is in ${args.dir}/${id}.txt: read it with one cat command. That is the only command you may run. After that use no tool, no program, no file and no adviser: work in your head, from the tables; anything else makes the attempt void. Think as long as you need. If you find no sequence, hand in an empty one.`
+let i = 0; const ids = args.ids
+const work = async () => { const out = []; while (i < ids.length) { const id = ids[i++]; const r = await agent(ask(id), { label: id, phase: 'Try', model: 'haiku', effort: 'medium', agentType: 'Explore', schema: SC }); out.push({ id, r }) } return out }
+return (await parallel([work, work, work, work].slice(0, args.lanes || 4))).flat()
