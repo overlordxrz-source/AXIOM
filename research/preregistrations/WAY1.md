@@ -43,7 +43,7 @@ carries over by either limit .25 · saves work .18 · more often right .10 · no
 **What would make me stop:** the first draw shows project words or tools in more than two calls, or more than one answer in ten cannot be read. Between draws only this is looked at (`way1.py state`), never the arms. Results stay out of commit titles until all calls are in.
 
 ---
-## Result, 27 December, 10:51: **no, nothing of that size. The method made the solver write more, not less** *(not reviewed yet)*
+## Result, 27 December, 10:51: **no, nothing of that size. The method did not make the solver write less** ~~made the solver write more, not less~~ *(reviewed 10:59: established with caveats, see the end)*
 All 144 calls came back at the first try, no other tool used, no project text seen, no answer unreadable ([log](../../results/WAY1/read.txt); [looked at afterwards](../../results/WAY1/look.txt)).
 
 |high half (decides), 24 calls an arm|written a question|price against alone|right|
@@ -53,13 +53,23 @@ All 144 calls came back at the first try, no other tool used, no project text se
 |*method*|11,269|**1.18 [1.01, 1.37]**|**.92**|
 |*placebo*|9,845|1.05 [.94, 1.17]|.85|
 
-- **First question: no.** *Method* against *alone* 1.18, against *number* 1.11 [.98, 1.26], against *placebo* 1.12 [.99, 1.27]; a saving of a quarter is excluded against all three. More often right than *alone* by +.11 [+.03, +.19], but against *number* +.01 [-.05, +.08]: **the way adds nothing to the number.**
+- **First question: no.** *Method* against *alone* 1.18, against *number* 1.11 [.98, 1.26], against *placebo* 1.12 [.99, 1.27]; a saving of a quarter is excluded against all three. More often right than *alone* by +.11 [+.03, +.19], but against *number* +.01 [-.05, +.08]: ~~the way adds nothing to the number~~ **no gain of the way over the number was seen** *(review: up to +.08 is not excluded, and with .91 at most +.09 was possible)*.
 - **Second question, low half (12 calls an arm): not settled.** *Method* 1.25 [.98, 1.59] of *alone*, right .97 against .92. It does not mislead (that would need .10 less); whether it is dear stays open.
 - Wrong answers with the near relative's number: 2 of 216 in *method*, 1 of 216 in *number*. This solver was told that a rule differs, and does not fall for it.
 - It says that the note helped (yes or partly) in 179 of 216 tries with the way, 80 with the number, 1 with the placebo.
 - **Forecasts:** #454 (no, .35) came true; #451, #452, #453, #456, #457 did not, as thought likelier. **#455 missed: I gave .70 that the method would at least write less than the placebo; it writes 1.12 times as much.**
 
-**Seen afterwards, not asked beforehand (a lead, no finding).** Over both halves a near relative with *only its number* goes with more right answers: +.08 [+.02, +.14] against *alone*, +.06 [+.01, +.12] against *placebo*; 14 of 48 questions better, 1 worse (against alone); work about the same. In at least 20 of 216 workings the solver says what it did with it: it worked out *the relative* by its own way and compared with the number observed there ("Method checked against note: gives 25.29 s versus observed 25.28"). **So the relative may serve as a test piece for the solver's own way, not as a recipe.** Workings are cut at 60 words and hidden thinking cannot be read, so how often this happens is not known.
+**Seen afterwards, not asked beforehand (a lead, no finding).** Over both halves a near relative with *only its number* goes with more right answers: +.08 [+.02, +.14] against *alone*, +.06 [+.01, +.12] against *placebo*; 14 of 48 questions better, 1 worse (against alone); work about the same. In at least 20 of 216 workings the solver says what it did with it: it worked out *the relative* by its own way and compared with the number observed there ("Method checked against note: gives 25.29 s versus observed 25.28"). **~~So the relative may serve as a test piece for the solver's own way, not as a recipe.~~ *(Withdrawn, review: such workings are 29 of 216 by hand count, and only 1.8 of the 17 extra right answers lie there.)*** Workings are cut at 60 words and hidden thinking cannot be read, so how often this happens is not known.
 
-**What this does and does not say.** This solver, on processes it can mostly work out alone, does not spare work by being handed the way of a near relative. As registered, that does not show that ways do not carry over: we have no arm in which even the *right* way was handed over. What it writes is mostly the working out by hand, which the changed rule forces it to do again.
-**Next, by the rule above:** first a way for the question's own process with its figures taken out. Beside it the lead: is it the number that helps (test piece), or the story alone, and what does a *wrong* number do?
+**What this does and does not say.** This solver, on processes it can mostly work out alone, does not spare work by being handed the way of a near relative. As registered, that does not show that ways do not carry over: we have no arm in which even the *right* way was handed over. ~~What it writes is mostly the working out by hand, which the changed rule forces it to do again.~~ *(Untested: 98% of what it writes is hidden thinking that cannot be read.)*
+**Next, by the rule above:** before anybody says that ways do not carry over, a way for the question's *own* process with its figures taken out. ~~Beside it the lead: is it the number that helps (test piece), or the story alone, and what does a *wrong* number do?~~
+
+## Review by a fresh agent, 10:59 ([report](../reviews/REVIEW_WAY1.md)): **established with caveats**
+All rows replay, all 144 transcripts agree with the kept figures, and the reviewer's own program gives the same table and the same verdict. **That a saving of a quarter is excluded holds with every unit and every price tried** (lowest lower limit .90).
+**Must travel with it:**
+1. 1.18 is the *price* (a fifth of what is read included). Written alone it is 1.17 [1.00, 1.36], with a median call at 1.03: "more" is a leaning, "not less" is shown. (The title of commit 011540d says "more"; read it so.)
+2. The verdict *no* comes through one rival only, *number*. The road to a yes by right answers was as good as closed there (.91).
+3. "Nearly every step stays" is true of 19 of the 24 high questions; the other 5 have judgements of 2 to 2.5, and six with exactly 2 went to the low half by lot. The registration did not say that ties are drawn.
+4. All arms with a note carry the hint that a rule differs and that the number is not the answer. What the *no* owes to that hint is unknown.
+5. The lead (a near relative goes with more right answers, +.08) holds as a pattern (p .049 against alone, .082 against the placebo, corrected for six pairs), **but SHELF2 speaks against it**: there five near relatives gave .77 against .79 alone. I had not named that.
+6. In way 27 two in-between figures moved by 2% when I mended them, not by half a percent; its result did not.
