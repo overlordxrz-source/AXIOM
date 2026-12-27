@@ -9,7 +9,7 @@
 **What would refute VC-2 in this form:** the description foretells no better than the most frequent winner in the field left out, although it does so inside the fields (the control that it is readable at all).
 **Before any building:** look at what is published on carrying over between families; then a count on paper whether the winners differ enough (at least three methods each best in at least a fifth of the instances), since with one winner everywhere nothing can be told apart.
 
-## What is published (looked up 27 December 2026, 08:50; abstracts only, two searches with general words)
+## What is published (looked up 27 December 2026, 08:45; abstracts only, two searches with general words)
 - **The look alone already picks good methods inside a field.** [ZeroFolio](https://arxiv.org/abs/2604.19753) reads the raw problem file as plain text, with an ordinary text embedding and nearest neighbours, and beats hand-made structural features in 9 of 11 collections (satisfiability, planning-like and graph problems among them). In ordinary collections look and build go together, so such results say nothing for or against VC-2. **That makes the crossing (same look, other build) the only informative part.**
 - Hand-made features carry over badly to problems not seen before (search summary, continuous optimisation; [one of the papers](https://arxiv.org/abs/2501.17663), not read).
 - We did not find a test that crosses look and build on purpose. That is a fact about two searches.
