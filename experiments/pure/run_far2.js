@@ -1,0 +1,12 @@
+export const meta = { name: 'far2-statements', description: 'A model turns a note into statements about an apparatus that a program can test on its tables', phases: [{ title: 'State' }] }
+const SC = { type: 'object', properties: { items: { type: 'array', maxItems: 5, items: { type: 'object', properties: { statement: { type: 'string', description: 'the statement in one or two sentences' }, code: { type: 'string', description: 'Python source of def check(T, p), returning True if the statement holds in the tables T, else False' } }, required: ['statement', 'code'] } } }, required: ['items'] }
+const ask = note => `Use no tools and no adviser; work in your head. Everything you need is in this message.
+
+An apparatus shows two numbers, a and b, each from 0 to 18. It has four buttons, A, B, C and D. What each button does is fixed: the pair shown after a press depends only on the button and on the pair shown before. All of this is known as four complete tables, but you do not get to see them. Later somebody has to find short sequences of presses that lead from one given pair to another, and searching blindly is too long.
+${note ? `\nA note from quite another field, which may or may not be of use here: ${note}\n` : ''}
+Write up to five different statements about what the buttons do to a and b that might hold in these tables and that would make the later task easier if they did.${note ? ' Start from the idea of the note: say what it would mean for these buttons and these two numbers.' : ''} A program will test every statement on the tables. A statement that turns out false costs nothing, so do not write five versions of one guess: let some of them claim less than others, so that one can hold where another fails.
+
+For each statement give a Python function check(T, p). T["A"][a][b] is the pair (new a, new b) after pressing A when a, b are shown, the same for B, C and D; p is 19. It returns True if the statement holds in the tables, else False. If the statement says that some number exists, let the function look for it. Only plain Python, itertools and math; it must finish within a few seconds.`
+let i = 0; const jobs = args.jobs
+const work = async () => { const out = []; while (i < jobs.length) { const j = jobs[i++]; const r = await agent(ask(j.note), { label: j.id, phase: 'State', model: j.model, effort: 'medium', agentType: 'Plan', schema: SC }); out.push({ id: j.id, r }) } return out }
+return (await parallel([work, work, work, work])).flat()

@@ -1,0 +1,322 @@
+[
+{
+"id": "haiku-other-4-1",
+"model": "haiku",
+"note": "Ignore the back-and-forth and follow only the turning points. Subtract the rest reading, then list the largest displacement on one side for each successive full swing. Claim: when friction is proportional to speed, each peak is the same fixed fraction of the one before, whatever its size, so the logarithm of the peak falls in a straight line over time. Test: for each peak, compute the loss to the next peak and plot it against the peak itself. A straight line through zero supports the claim. A constant loss points instead to dry rubbing at the pivot; a loss growing as the peak squared, to turbulent air drag."
+},
+{
+"id": "haiku-laboratory-3-1",
+"model": "haiku",
+"note": "Take equally spaced rows, several per swing, with small sideways displacements L (long) and S (short) from rest and little friction. For a number c, form the column S minus c times L; for each row plot previous entry plus next entry against the entry itself. For exactly two values of c, one positive, one negative, the points fall on a straight line through the origin, within reading error; otherwise they scatter. Each such column is an independent oscillation; L and S mix both. Find both values on the table's first half; check them, slopes unchanged, on the second. If every c passes, only one oscillation was excited: no test."
+},
+{
+"id": "haiku-none-2-1",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-student-2-3",
+"model": "haiku",
+"note": "For small swings, measure each bob's sideways displacement from rest, counting the same side positive. Released suitably, both bobs always pass through rest together, and the short pendulum's displacement divided by the long one's stays constant. Exactly two such ratios exist: positive in the slower motion, negative in the faster. In any free motion, form two quantities at each moment: the short one's displacement minus the negative ratio times the long one's, and the same with the positive ratio. The first oscillates at the slower frequency alone, the second at the faster alone, neither affecting the other. Predict and steer these, then solve back for the bobs."
+},
+{
+"id": "haiku-laboratory-3-2",
+"model": "haiku",
+"note": "Take equally spaced rows, several per swing, with small sideways displacements L (long) and S (short) from rest and little friction. For a number c, form the column S minus c times L; for each row plot previous entry plus next entry against the entry itself. For exactly two values of c, one positive, one negative, the points fall on a straight line through the origin, within reading error; otherwise they scatter. Each such column is an independent oscillation; L and S mix both. Find both values on the table's first half; check them, slopes unchanged, on the second. If every c passes, only one oscillation was excited: no test."
+},
+{
+"id": "haiku-other-2-1",
+"model": "haiku",
+"note": "Judge the dying swing by its turning points. From the table of times and angles, subtract the resting angle and list the successive greatest deflections on one side. For small swings with friction proportional to speed, each greatest deflection is the same fraction of the one before, and the time between them stays constant. Test it by plotting the logarithm of these deflections against their order: a straight line fitted to the first half must predict the second half within reading error. If instead the loss per swing is constant, dry friction at the pivot dominates; if it grows with the deflection's square, air drag does."
+},
+{
+"id": "haiku-none-3-1",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "opus-laboratory-4-1",
+"model": "opus",
+"note": "Take rows equally spaced in time, several per swing, from free small swings, and subtract each bob's rest position. Exactly two mixtures, first displacement plus a constant times second, should each oscillate at one frequency, one constant positive, the other negative. For trial constants compute the mixture and plot next value minus twice present plus previous against present. At a right constant the points form a straight line through zero; either bob alone scatters more. If every constant works, only one frequency was present. Find both constants and slopes on the first half; if they miss the second half by more than reading error, the claim fails."
+},
+{
+"id": "opus-student-1-1",
+"model": "opus",
+"note": "Two unlike pendulums joined by a weak spring, swinging gently without friction, have exactly two normal modes: motions in which both bobs oscillate at one frequency and the ratio of their sideways displacements from rest stays fixed. The ratio is positive in the slower, negative in the faster. Follow the modes, not the bobs. To get a mode's coordinate, multiply each bob's present displacement by its mass and by its signed amplitude when that mode swings alone, then add both products. This sum oscillates at that mode's frequency alone, whatever the other does. A force on a bob drives the sum in proportion to that signed amplitude."
+},
+{
+"id": "haiku-other-2-2",
+"model": "haiku",
+"note": "Judge the dying swing by its turning points. From the table of times and angles, subtract the resting angle and list the successive greatest deflections on one side. For small swings with friction proportional to speed, each greatest deflection is the same fraction of the one before, and the time between them stays constant. Test it by plotting the logarithm of these deflections against their order: a straight line fitted to the first half must predict the second half within reading error. If instead the loss per swing is constant, dry friction at the pivot dominates; if it grows with the deflection's square, air drag does."
+},
+{
+"id": "haiku-student-2-1",
+"model": "haiku",
+"note": "For small swings, measure each bob's sideways displacement from rest, counting the same side positive. Released suitably, both bobs always pass through rest together, and the short pendulum's displacement divided by the long one's stays constant. Exactly two such ratios exist: positive in the slower motion, negative in the faster. In any free motion, form two quantities at each moment: the short one's displacement minus the negative ratio times the long one's, and the same with the positive ratio. The first oscillates at the slower frequency alone, the second at the faster alone, neither affecting the other. Predict and steer these, then solve back for the bobs."
+},
+{
+"id": "haiku-laboratory-1-3",
+"model": "haiku",
+"note": "When two unlike pendulums joined by a weak spring swing gently and freely, add to the first bob's displacement a fixed weight times the second's. Exactly two weights, one positive, one negative, make this combination swing at one frequency. Use equally spaced rows, several per swing, displacements from rest. For a trial weight, plot previous plus next value of the combination against its present value: a right weight gives a straight line through zero; any other, including zero, scatters. If none scatters, only one rhythm was excited. Fit weights and slopes on the first half, freeze them, check the second. Scatter there beyond measurement error refutes this."
+},
+{
+"id": "haiku-other-4-3",
+"model": "haiku",
+"note": "Ignore the back-and-forth and follow only the turning points. Subtract the rest reading, then list the largest displacement on one side for each successive full swing. Claim: when friction is proportional to speed, each peak is the same fixed fraction of the one before, whatever its size, so the logarithm of the peak falls in a straight line over time. Test: for each peak, compute the loss to the next peak and plot it against the peak itself. A straight line through zero supports the claim. A constant loss points instead to dry rubbing at the pivot; a loss growing as the peak squared, to turbulent air drag."
+},
+{
+"id": "opus-none-1-1",
+"model": "opus",
+"note": ""
+},
+{
+"id": "haiku-student-2-2",
+"model": "haiku",
+"note": "For small swings, measure each bob's sideways displacement from rest, counting the same side positive. Released suitably, both bobs always pass through rest together, and the short pendulum's displacement divided by the long one's stays constant. Exactly two such ratios exist: positive in the slower motion, negative in the faster. In any free motion, form two quantities at each moment: the short one's displacement minus the negative ratio times the long one's, and the same with the positive ratio. The first oscillates at the slower frequency alone, the second at the faster alone, neither affecting the other. Predict and steer these, then solve back for the bobs."
+},
+{
+"id": "haiku-none-4-1",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-none-2-3",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-student-1-2",
+"model": "haiku",
+"note": "Two unlike pendulums joined by a weak spring, swinging gently without friction, have exactly two normal modes: motions in which both bobs oscillate at one frequency and the ratio of their sideways displacements from rest stays fixed. The ratio is positive in the slower, negative in the faster. Follow the modes, not the bobs. To get a mode's coordinate, multiply each bob's present displacement by its mass and by its signed amplitude when that mode swings alone, then add both products. This sum oscillates at that mode's frequency alone, whatever the other does. A force on a bob drives the sum in proportion to that signed amplitude."
+},
+{
+"id": "opus-laboratory-1-1",
+"model": "opus",
+"note": "When two unlike pendulums joined by a weak spring swing gently and freely, add to the first bob's displacement a fixed weight times the second's. Exactly two weights, one positive, one negative, make this combination swing at one frequency. Use equally spaced rows, several per swing, displacements from rest. For a trial weight, plot previous plus next value of the combination against its present value: a right weight gives a straight line through zero; any other, including zero, scatters. If none scatters, only one rhythm was excited. Fit weights and slopes on the first half, freeze them, check the second. Scatter there beyond measurement error refutes this."
+},
+{
+"id": "opus-student-4-1",
+"model": "opus",
+"note": "Read each bob's small sideways displacement from rest, at the same instant. The pair has two patterns: a slower, bobs moving the same way, and a faster, bobs opposed. When one runs alone, both bobs turn together and second displacement divided by first stays constant: that pattern's ratio. For any motion, form each pattern's amount: first mass times first displacement, plus second mass times the pattern's ratio times second displacement. Friction aside, each amount oscillates at its own single frequency, unaffected by the other; either bob alone mixes both. Each is driven by force on the first bob plus its ratio times force on the second."
+},
+{
+"id": "opus-none-3-1",
+"model": "opus",
+"note": ""
+},
+{
+"id": "haiku-none-3-3",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-student-3-3",
+"model": "haiku",
+"note": "For small swings, let L and S be the sideways displacements from rest of the long and short pendulum's bobs, positive to the same side. In two special motions both bobs pass through rest together and S divided by L stays constant: the slow ratio, positive, and the fast ratio, negative. Measure both ratios, then form at each instant the slow coordinate, S minus the fast ratio times L, and the fast coordinate, S minus the slow ratio times L. Each oscillates at its own single frequency, unaffected by the other, so its starting value and rate of change fix its future. Together they give back L and S."
+},
+{
+"id": "haiku-student-4-2",
+"model": "haiku",
+"note": "Read each bob's small sideways displacement from rest, at the same instant. The pair has two patterns: a slower, bobs moving the same way, and a faster, bobs opposed. When one runs alone, both bobs turn together and second displacement divided by first stays constant: that pattern's ratio. For any motion, form each pattern's amount: first mass times first displacement, plus second mass times the pattern's ratio times second displacement. Friction aside, each amount oscillates at its own single frequency, unaffected by the other; either bob alone mixes both. Each is driven by force on the first bob plus its ratio times force on the second."
+},
+{
+"id": "haiku-student-3-2",
+"model": "haiku",
+"note": "For small swings, let L and S be the sideways displacements from rest of the long and short pendulum's bobs, positive to the same side. In two special motions both bobs pass through rest together and S divided by L stays constant: the slow ratio, positive, and the fast ratio, negative. Measure both ratios, then form at each instant the slow coordinate, S minus the fast ratio times L, and the fast coordinate, S minus the slow ratio times L. Each oscillates at its own single frequency, unaffected by the other, so its starting value and rate of change fix its future. Together they give back L and S."
+},
+{
+"id": "haiku-none-4-3",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-none-1-3",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "opus-other-4-1",
+"model": "opus",
+"note": "Ignore the back-and-forth and follow only the turning points. Subtract the rest reading, then list the largest displacement on one side for each successive full swing. Claim: when friction is proportional to speed, each peak is the same fixed fraction of the one before, whatever its size, so the logarithm of the peak falls in a straight line over time. Test: for each peak, compute the loss to the next peak and plot it against the peak itself. A straight line through zero supports the claim. A constant loss points instead to dry rubbing at the pivot; a loss growing as the peak squared, to turbulent air drag."
+},
+{
+"id": "haiku-none-4-2",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "opus-laboratory-2-1",
+"model": "opus",
+"note": "Follow combinations, not single bobs. Take both bobs' sideways displacements from rest, at equal time steps, in small, nearly frictionless free swings. Exactly two numbers exist, one positive and one negative, for which the short pendulum's column minus the number times the long one's is a single steady oscillation, though neither column alone is. On the table's first half, try numbers: build the combination and plot the sum of its previous and next entries against the present one. A right number gives a straight line through zero, a wrong one scatters. Then check the second half with both numbers and slopes fixed: points leaving those lines refute the claim."
+},
+{
+"id": "haiku-other-3-1",
+"model": "haiku",
+"note": "For one pendulum losing its swing to friction, follow only the peaks. From a table of time and displacement, subtract the rest value and list the largest displacement on the same side for every swing. Claim: for small swings with friction proportional to speed, each peak is the same fraction of the one before. Test: divide each peak by its predecessor; the ratios must agree within reading error and show no trend. If instead successive peaks differ by equal amounts, sliding friction at the pivot dominates; if the ratios climb toward one as the swing shrinks, drag growing with the square of speed dominates."
+},
+{
+"id": "haiku-none-1-2",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-other-1-2",
+"model": "haiku",
+"note": "To see how a single pendulum's swing dies away, list only the successive peak displacements on one side, measured from rest. What stays constant from peak to peak names the friction. If drag is proportional to speed, the ratio of each peak to the previous one is constant. If dry rubbing at the pivot dominates, the difference between neighbouring peaks is constant. If drag grows with the square of speed, the difference between their reciprocals is constant. Test: compute all three columns and see which shows no trend from large swings to small beyond reading noise; if all drift, several kinds act together."
+},
+{
+"id": "haiku-other-3-2",
+"model": "haiku",
+"note": "For one pendulum losing its swing to friction, follow only the peaks. From a table of time and displacement, subtract the rest value and list the largest displacement on the same side for every swing. Claim: for small swings with friction proportional to speed, each peak is the same fraction of the one before. Test: divide each peak by its predecessor; the ratios must agree within reading error and show no trend. If instead successive peaks differ by equal amounts, sliding friction at the pivot dominates; if the ratios climb toward one as the swing shrinks, drag growing with the square of speed dominates."
+},
+{
+"id": "opus-student-3-1",
+"model": "opus",
+"note": "For small swings, let L and S be the sideways displacements from rest of the long and short pendulum's bobs, positive to the same side. In two special motions both bobs pass through rest together and S divided by L stays constant: the slow ratio, positive, and the fast ratio, negative. Measure both ratios, then form at each instant the slow coordinate, S minus the fast ratio times L, and the fast coordinate, S minus the slow ratio times L. Each oscillates at its own single frequency, unaffected by the other, so its starting value and rate of change fix its future. Together they give back L and S."
+},
+{
+"id": "opus-other-3-1",
+"model": "opus",
+"note": "For one pendulum losing its swing to friction, follow only the peaks. From a table of time and displacement, subtract the rest value and list the largest displacement on the same side for every swing. Claim: for small swings with friction proportional to speed, each peak is the same fraction of the one before. Test: divide each peak by its predecessor; the ratios must agree within reading error and show no trend. If instead successive peaks differ by equal amounts, sliding friction at the pivot dominates; if the ratios climb toward one as the swing shrinks, drag growing with the square of speed dominates."
+},
+{
+"id": "haiku-student-3-1",
+"model": "haiku",
+"note": "For small swings, let L and S be the sideways displacements from rest of the long and short pendulum's bobs, positive to the same side. In two special motions both bobs pass through rest together and S divided by L stays constant: the slow ratio, positive, and the fast ratio, negative. Measure both ratios, then form at each instant the slow coordinate, S minus the fast ratio times L, and the fast coordinate, S minus the slow ratio times L. Each oscillates at its own single frequency, unaffected by the other, so its starting value and rate of change fix its future. Together they give back L and S."
+},
+{
+"id": "opus-other-1-1",
+"model": "opus",
+"note": "To see how a single pendulum's swing dies away, list only the successive peak displacements on one side, measured from rest. What stays constant from peak to peak names the friction. If drag is proportional to speed, the ratio of each peak to the previous one is constant. If dry rubbing at the pivot dominates, the difference between neighbouring peaks is constant. If drag grows with the square of speed, the difference between their reciprocals is constant. Test: compute all three columns and see which shows no trend from large swings to small beyond reading noise; if all drift, several kinds act together."
+},
+{
+"id": "haiku-other-1-1",
+"model": "haiku",
+"note": "To see how a single pendulum's swing dies away, list only the successive peak displacements on one side, measured from rest. What stays constant from peak to peak names the friction. If drag is proportional to speed, the ratio of each peak to the previous one is constant. If dry rubbing at the pivot dominates, the difference between neighbouring peaks is constant. If drag grows with the square of speed, the difference between their reciprocals is constant. Test: compute all three columns and see which shows no trend from large swings to small beyond reading noise; if all drift, several kinds act together."
+},
+{
+"id": "haiku-none-1-1",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-laboratory-1-2",
+"model": "haiku",
+"note": "When two unlike pendulums joined by a weak spring swing gently and freely, add to the first bob's displacement a fixed weight times the second's. Exactly two weights, one positive, one negative, make this combination swing at one frequency. Use equally spaced rows, several per swing, displacements from rest. For a trial weight, plot previous plus next value of the combination against its present value: a right weight gives a straight line through zero; any other, including zero, scatters. If none scatters, only one rhythm was excited. Fit weights and slopes on the first half, freeze them, check the second. Scatter there beyond measurement error refutes this."
+},
+{
+"id": "opus-none-2-1",
+"model": "opus",
+"note": ""
+},
+{
+"id": "haiku-other-3-3",
+"model": "haiku",
+"note": "For one pendulum losing its swing to friction, follow only the peaks. From a table of time and displacement, subtract the rest value and list the largest displacement on the same side for every swing. Claim: for small swings with friction proportional to speed, each peak is the same fraction of the one before. Test: divide each peak by its predecessor; the ratios must agree within reading error and show no trend. If instead successive peaks differ by equal amounts, sliding friction at the pivot dominates; if the ratios climb toward one as the swing shrinks, drag growing with the square of speed dominates."
+},
+{
+"id": "haiku-student-4-1",
+"model": "haiku",
+"note": "Read each bob's small sideways displacement from rest, at the same instant. The pair has two patterns: a slower, bobs moving the same way, and a faster, bobs opposed. When one runs alone, both bobs turn together and second displacement divided by first stays constant: that pattern's ratio. For any motion, form each pattern's amount: first mass times first displacement, plus second mass times the pattern's ratio times second displacement. Friction aside, each amount oscillates at its own single frequency, unaffected by the other; either bob alone mixes both. Each is driven by force on the first bob plus its ratio times force on the second."
+},
+{
+"id": "haiku-laboratory-2-2",
+"model": "haiku",
+"note": "Follow combinations, not single bobs. Take both bobs' sideways displacements from rest, at equal time steps, in small, nearly frictionless free swings. Exactly two numbers exist, one positive and one negative, for which the short pendulum's column minus the number times the long one's is a single steady oscillation, though neither column alone is. On the table's first half, try numbers: build the combination and plot the sum of its previous and next entries against the present one. A right number gives a straight line through zero, a wrong one scatters. Then check the second half with both numbers and slopes fixed: points leaving those lines refute the claim."
+},
+{
+"id": "haiku-laboratory-4-3",
+"model": "haiku",
+"note": "Take rows equally spaced in time, several per swing, from free small swings, and subtract each bob's rest position. Exactly two mixtures, first displacement plus a constant times second, should each oscillate at one frequency, one constant positive, the other negative. For trial constants compute the mixture and plot next value minus twice present plus previous against present. At a right constant the points form a straight line through zero; either bob alone scatters more. If every constant works, only one frequency was present. Find both constants and slopes on the first half; if they miss the second half by more than reading error, the claim fails."
+},
+{
+"id": "haiku-laboratory-4-1",
+"model": "haiku",
+"note": "Take rows equally spaced in time, several per swing, from free small swings, and subtract each bob's rest position. Exactly two mixtures, first displacement plus a constant times second, should each oscillate at one frequency, one constant positive, the other negative. For trial constants compute the mixture and plot next value minus twice present plus previous against present. At a right constant the points form a straight line through zero; either bob alone scatters more. If every constant works, only one frequency was present. Find both constants and slopes on the first half; if they miss the second half by more than reading error, the claim fails."
+},
+{
+"id": "haiku-other-4-2",
+"model": "haiku",
+"note": "Ignore the back-and-forth and follow only the turning points. Subtract the rest reading, then list the largest displacement on one side for each successive full swing. Claim: when friction is proportional to speed, each peak is the same fixed fraction of the one before, whatever its size, so the logarithm of the peak falls in a straight line over time. Test: for each peak, compute the loss to the next peak and plot it against the peak itself. A straight line through zero supports the claim. A constant loss points instead to dry rubbing at the pivot; a loss growing as the peak squared, to turbulent air drag."
+},
+{
+"id": "haiku-laboratory-4-2",
+"model": "haiku",
+"note": "Take rows equally spaced in time, several per swing, from free small swings, and subtract each bob's rest position. Exactly two mixtures, first displacement plus a constant times second, should each oscillate at one frequency, one constant positive, the other negative. For trial constants compute the mixture and plot next value minus twice present plus previous against present. At a right constant the points form a straight line through zero; either bob alone scatters more. If every constant works, only one frequency was present. Find both constants and slopes on the first half; if they miss the second half by more than reading error, the claim fails."
+},
+{
+"id": "opus-none-4-1",
+"model": "opus",
+"note": ""
+},
+{
+"id": "haiku-other-2-3",
+"model": "haiku",
+"note": "Judge the dying swing by its turning points. From the table of times and angles, subtract the resting angle and list the successive greatest deflections on one side. For small swings with friction proportional to speed, each greatest deflection is the same fraction of the one before, and the time between them stays constant. Test it by plotting the logarithm of these deflections against their order: a straight line fitted to the first half must predict the second half within reading error. If instead the loss per swing is constant, dry friction at the pivot dominates; if it grows with the deflection's square, air drag does."
+},
+{
+"id": "opus-laboratory-3-1",
+"model": "opus",
+"note": "Take equally spaced rows, several per swing, with small sideways displacements L (long) and S (short) from rest and little friction. For a number c, form the column S minus c times L; for each row plot previous entry plus next entry against the entry itself. For exactly two values of c, one positive, one negative, the points fall on a straight line through the origin, within reading error; otherwise they scatter. Each such column is an independent oscillation; L and S mix both. Find both values on the table's first half; check them, slopes unchanged, on the second. If every c passes, only one oscillation was excited: no test."
+},
+{
+"id": "haiku-student-1-3",
+"model": "haiku",
+"note": "Two unlike pendulums joined by a weak spring, swinging gently without friction, have exactly two normal modes: motions in which both bobs oscillate at one frequency and the ratio of their sideways displacements from rest stays fixed. The ratio is positive in the slower, negative in the faster. Follow the modes, not the bobs. To get a mode's coordinate, multiply each bob's present displacement by its mass and by its signed amplitude when that mode swings alone, then add both products. This sum oscillates at that mode's frequency alone, whatever the other does. A force on a bob drives the sum in proportion to that signed amplitude."
+},
+{
+"id": "haiku-none-2-2",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-laboratory-2-3",
+"model": "haiku",
+"note": "Follow combinations, not single bobs. Take both bobs' sideways displacements from rest, at equal time steps, in small, nearly frictionless free swings. Exactly two numbers exist, one positive and one negative, for which the short pendulum's column minus the number times the long one's is a single steady oscillation, though neither column alone is. On the table's first half, try numbers: build the combination and plot the sum of its previous and next entries against the present one. A right number gives a straight line through zero, a wrong one scatters. Then check the second half with both numbers and slopes fixed: points leaving those lines refute the claim."
+},
+{
+"id": "opus-student-2-1",
+"model": "opus",
+"note": "For small swings, measure each bob's sideways displacement from rest, counting the same side positive. Released suitably, both bobs always pass through rest together, and the short pendulum's displacement divided by the long one's stays constant. Exactly two such ratios exist: positive in the slower motion, negative in the faster. In any free motion, form two quantities at each moment: the short one's displacement minus the negative ratio times the long one's, and the same with the positive ratio. The first oscillates at the slower frequency alone, the second at the faster alone, neither affecting the other. Predict and steer these, then solve back for the bobs."
+},
+{
+"id": "haiku-student-4-3",
+"model": "haiku",
+"note": "Read each bob's small sideways displacement from rest, at the same instant. The pair has two patterns: a slower, bobs moving the same way, and a faster, bobs opposed. When one runs alone, both bobs turn together and second displacement divided by first stays constant: that pattern's ratio. For any motion, form each pattern's amount: first mass times first displacement, plus second mass times the pattern's ratio times second displacement. Friction aside, each amount oscillates at its own single frequency, unaffected by the other; either bob alone mixes both. Each is driven by force on the first bob plus its ratio times force on the second."
+},
+{
+"id": "haiku-student-1-1",
+"model": "haiku",
+"note": "Two unlike pendulums joined by a weak spring, swinging gently without friction, have exactly two normal modes: motions in which both bobs oscillate at one frequency and the ratio of their sideways displacements from rest stays fixed. The ratio is positive in the slower, negative in the faster. Follow the modes, not the bobs. To get a mode's coordinate, multiply each bob's present displacement by its mass and by its signed amplitude when that mode swings alone, then add both products. This sum oscillates at that mode's frequency alone, whatever the other does. A force on a bob drives the sum in proportion to that signed amplitude."
+},
+{
+"id": "haiku-none-3-2",
+"model": "haiku",
+"note": ""
+},
+{
+"id": "haiku-laboratory-2-1",
+"model": "haiku",
+"note": "Follow combinations, not single bobs. Take both bobs' sideways displacements from rest, at equal time steps, in small, nearly frictionless free swings. Exactly two numbers exist, one positive and one negative, for which the short pendulum's column minus the number times the long one's is a single steady oscillation, though neither column alone is. On the table's first half, try numbers: build the combination and plot the sum of its previous and next entries against the present one. A right number gives a straight line through zero, a wrong one scatters. Then check the second half with both numbers and slopes fixed: points leaving those lines refute the claim."
+},
+{
+"id": "opus-other-2-1",
+"model": "opus",
+"note": "Judge the dying swing by its turning points. From the table of times and angles, subtract the resting angle and list the successive greatest deflections on one side. For small swings with friction proportional to speed, each greatest deflection is the same fraction of the one before, and the time between them stays constant. Test it by plotting the logarithm of these deflections against their order: a straight line fitted to the first half must predict the second half within reading error. If instead the loss per swing is constant, dry friction at the pivot dominates; if it grows with the deflection's square, air drag does."
+},
+{
+"id": "haiku-other-1-3",
+"model": "haiku",
+"note": "To see how a single pendulum's swing dies away, list only the successive peak displacements on one side, measured from rest. What stays constant from peak to peak names the friction. If drag is proportional to speed, the ratio of each peak to the previous one is constant. If dry rubbing at the pivot dominates, the difference between neighbouring peaks is constant. If drag grows with the square of speed, the difference between their reciprocals is constant. Test: compute all three columns and see which shows no trend from large swings to small beyond reading noise; if all drift, several kinds act together."
+},
+{
+"id": "haiku-laboratory-1-1",
+"model": "haiku",
+"note": "When two unlike pendulums joined by a weak spring swing gently and freely, add to the first bob's displacement a fixed weight times the second's. Exactly two weights, one positive, one negative, make this combination swing at one frequency. Use equally spaced rows, several per swing, displacements from rest. For a trial weight, plot previous plus next value of the combination against its present value: a right weight gives a straight line through zero; any other, including zero, scatters. If none scatters, only one rhythm was excited. Fit weights and slopes on the first half, freeze them, check the second. Scatter there beyond measurement error refutes this."
+},
+{
+"id": "haiku-laboratory-3-3",
+"model": "haiku",
+"note": "Take equally spaced rows, several per swing, with small sideways displacements L (long) and S (short) from rest and little friction. For a number c, form the column S minus c times L; for each row plot previous entry plus next entry against the entry itself. For exactly two values of c, one positive, one negative, the points fall on a straight line through the origin, within reading error; otherwise they scatter. Each such column is an independent oscillation; L and S mix both. Find both values on the table's first half; check them, slopes unchanged, on the second. If every c passes, only one oscillation was excited: no test."
+}
+]

@@ -1,0 +1,122 @@
+[
+{
+"id": "haiku-none",
+"n": 0,
+"statement": "Each of the four buttons A, B, C, D permutes the 19x19 grid: its image over all (a, b) in 0..18 squared is every pair in the grid exactly once, so every press can be undone.",
+"code": "def check(T, p):\n    for X in 'ABCD':\n        img = set()\n        for a in range(p):\n            for b in range(p):\n                na, nb = T[X][a][b]\n                if not (0 <= na < p and 0 <= nb < p):\n                    return False\n                img.add((na, nb))\n        if len(img) != p * p:\n            return False\n    return True\n",
+"real": 12,
+"random": 12,
+"renamed": 12,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-none",
+"n": 1,
+"statement": "Each of the four buttons is an involution: pressing it twice from any pair returns the original pair.",
+"code": "def check(T, p):\n    for X in 'ABCD':\n        for a in range(p):\n            for b in range(p):\n                na, nb = T[X][a][b]\n                if not (0 <= na < p and 0 <= nb < p):\n                    return False\n                if tuple(T[X][na][nb]) != (a, b):\n                    return False\n    return True\n",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-none",
+"n": 2,
+"statement": "Each of the four buttons is a bijection of the grid, and for every button X there is some button Y in {A, B, C, D} such that pressing X and then Y returns every pair to itself, so every press has a button that undoes it.",
+"code": "def check(T, p):\n    def bij(X):\n        img = set()\n        for a in range(p):\n            for b in range(p):\n                na, nb = T[X][a][b]\n                if not (0 <= na < p and 0 <= nb < p):\n                    return False\n                img.add((na, nb))\n        return len(img) == p * p\n    if not all(bij(X) for X in 'ABCD'):\n        return False\n    for X in 'ABCD':\n        found = False\n        for Y in 'ABCD':\n            ok = True\n            for a in range(p):\n                for b in range(p):\n                    na, nb = T[X][a][b]\n                    if tuple(T[Y][na][nb]) != (a, b):\n                        ok = False\n                        break\n                if not ok:\n                    break\n            if ok:\n                found = True\n                break\n        if not found:\n            return False\n    return True\n",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-none",
+"n": 3,
+"statement": "At least one of the four buttons is a bijection of the grid, so that button alone can be run backwards.",
+"code": "def check(T, p):\n    for X in 'ABCD':\n        img = set()\n        good = True\n        for a in range(p):\n            for b in range(p):\n                na, nb = T[X][a][b]\n                if not (0 <= na < p and 0 <= nb < p):\n                    good = False\n                    break\n                img.add((na, nb))\n            if not good:\n                break\n        if good and len(img) == p * p:\n            return True\n    return False\n",
+"real": 12,
+"random": 12,
+"renamed": 12,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-none",
+"n": 4,
+"statement": "Starting from the pair (0, 0) and pressing the four buttons in any order, every pair in the grid can be reached.",
+"code": "def check(T, p):\n    from collections import deque\n    start = (0, 0)\n    seen = {start}\n    dq = deque([start])\n    while dq:\n        a, b = dq.popleft()\n        for X in 'ABCD':\n            na, nb = T[X][a][b]\n            if not (0 <= na < p and 0 <= nb < p):\n                return False\n            if (na, nb) not in seen:\n                seen.add((na, nb))\n                dq.append((na, nb))\n    return len(seen) == p * p\n",
+"real": 10,
+"random": 12,
+"renamed": 10,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-oldnote",
+"n": 0,
+"statement": "Each button acts additively on the pair mod 19: for every button X and every two states u, v, T[X][u+v] equals T[X][u] + T[X][v] componentwise mod 19, so each button is a linear map over GF(19).",
+"code": "def check(T, p):\n    B = [(a, b) for a in range(p) for b in range(p)]\n    for X in 'ABCD':\n        f = {s: ((T[X][s[0]][s[1]][0]) % p, (T[X][s[0]][s[1]][1]) % p) for s in B}\n        for (a, b) in B:\n            fa = f[(a, b)]\n            for (c, d) in B:\n                fc = f[(c, d)]\n                fs = f[((a + c) % p, (b + d) % p)]\n                if ((fa[0] + fc[0]) % p, (fa[1] + fc[1]) % p) != fs:\n                    return False\n    return True\n",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-oldnote",
+"n": 1,
+"statement": "Any two buttons commute as maps on the grid: for every pair of buttons X, Y and every state s, applying X after Y gives the same pair as applying Y after X, mod 19.",
+"code": "def check(T, p):\n    def img(X, s):\n        x = T[X][s[0]][s[1]]\n        return (x[0] % p, x[1] % p)\n    for X in 'ABCD':\n        for Y in 'ABCD':\n            for a in range(p):\n                for b in range(p):\n                    s = (a, b)\n                    if img(X, img(Y, s)) != img(Y, img(X, s)):\n                        return False\n    return True\n",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-oldnote",
+"n": 2,
+"statement": "There is a basis of GF(19)^2, made of two independent nonzero vectors w1 and w2, such that every button sends each of w1 and w2 to a scalar multiple of itself mod 19 (a simultaneous eigenbasis for all four buttons).",
+"code": "def check(T, p):\n    def img(X, w):\n        x = T[X][w[0]][w[1]]\n        return (x[0] % p, x[1] % p)\n    def scalar_ok(X, w):\n        x = img(X, w)\n        for lam in range(p):\n            if ((lam * w[0]) % p, (lam * w[1]) % p) == x:\n                return True\n        return False\n    good = []\n    for a in range(p):\n        for b in range(p):\n            if (a, b) == (0, 0):\n                continue\n            if all(scalar_ok(X, (a, b)) for X in 'ABCD'):\n                good.append((a, b))\n    for i in range(len(good)):\n        for j in range(i + 1, len(good)):\n            w1, w2 = good[i], good[j]\n            if (w1[0] * w2[1] - w1[1] * w2[0]) % p != 0:\n                return True\n    return False\n",
+"real": 0,
+"random": 0,
+"renamed": 1,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-oldnote",
+"n": 3,
+"statement": "There is at least one nonzero vector w in GF(19)^2 that every button sends to a scalar multiple of itself mod 19 (a common invariant line shared by all four buttons).",
+"code": "def check(T, p):\n    def img(X, w):\n        x = T[X][w[0]][w[1]]\n        return (x[0] % p, x[1] % p)\n    def scalar_ok(X, w):\n        x = img(X, w)\n        for lam in range(p):\n            if ((lam * w[0]) % p, (lam * w[1]) % p) == x:\n                return True\n        return False\n    for a in range(p):\n        for b in range(p):\n            if (a, b) != (0, 0) and all(scalar_ok(X, (a, b)) for X in 'ABCD'):\n                return True\n    return False\n",
+"real": 0,
+"random": 0,
+"renamed": 1,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "haiku-oldnote",
+"n": 4,
+"statement": "Each individual button has a nonzero fixed vector: for every button X there is a nonzero pair (a, b) with T[X][a][b] equal to (a, b) mod 19, so that some push leaves that state untouched.",
+"code": "def check(T, p):\n    for X in 'ABCD':\n        found = False\n        for a in range(p):\n            for b in range(p):\n                if (a, b) == (0, 0):\n                    continue\n                x = T[X][a][b]\n                if (x[0] % p, x[1] % p) == (a, b):\n                    found = True\n                    break\n            if found:\n                break\n        if not found:\n            return False\n    return True\n",
+"real": 0,
+"random": 3,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+}
+]

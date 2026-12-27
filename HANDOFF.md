@@ -33,18 +33,18 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 23:36 EET)
+## NOW (27 December 2026, 23:40 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
-|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; lot or shared words nearly as good ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). **Next: is the link missing in such notes, not translated, or dropped at a failed check?**|
+|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; lot or shared words nearly as good ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). Next step [FAR2](research/preregistrations/FAR2.md): **stopped by a filter, parked, no rewording, no other model**|
 |**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|shares stay 50/25/15/10; [17:11](research/directives/2026-12-27_CLUES_THAT_HELP_ONLY_TOGETHER.md)|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
-**Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
+**Waits for the owner:** FAR2, any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
 
 ## Tools
 - `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.

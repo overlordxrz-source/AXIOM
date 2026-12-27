@@ -1,0 +1,102 @@
+[
+{
+"id": "control",
+"n": 0,
+"statement": "HIT expected: every button leaves some mixture alone",
+"code": "def check(T,p):\n    return all(any(all((T[c][a][b][0]+n*T[c][a][b][1]-a-n*b)%p==0 for a in range(p) for b in range(p)) for n in range(p)) for c in 'ABCD')",
+"real": 12,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": true,
+"mixture": true
+},
+{
+"id": "control",
+"n": 1,
+"statement": "HIT expected: there is a mixture whose new value depends only on its old value, for every button",
+"code": "def check(T,p):\n    def ok(n):\n        for c in 'ABCD':\n            m={}\n            for a in range(p):\n                for b in range(p):\n                    x=T[c][a][b]\n                    if m.setdefault((a+n*b)%p,(x[0]+n*x[1])%p)!=(x[0]+n*x[1])%p: return False\n        return True\n    return any(ok(n) for n in range(p))",
+"real": 12,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": true,
+"mixture": true
+},
+{
+"id": "control",
+"n": 2,
+"statement": "HIT expected: some two buttons commute",
+"code": "import itertools\ndef check(T,p):\n    g=lambda c,s:T[c][s[0]][s[1]]\n    return any(all(g(x,g(y,(a,b)))==g(y,g(x,(a,b))) for a in range(p) for b in range(p)) for x,y in itertools.combinations('ABCD',2))",
+"real": 12,
+"random": 0,
+"renamed": 12,
+"err": [],
+"structure": true,
+"mixture": false
+},
+{
+"id": "control",
+"n": 3,
+"statement": "no hit: permutation (true everywhere)",
+"code": "def check(T,p):\n    return all(len({T[c][a][b] for a in range(p) for b in range(p)})==p*p for c in 'ABCD')",
+"real": 12,
+"random": 12,
+"renamed": 12,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "control",
+"n": 4,
+"statement": "no hit: affine (false everywhere)",
+"code": "def check(T,p):\n    return all((T[c][1][1][i]-T[c][1][0][i]-T[c][0][1][i]+T[c][0][0][i])%p==0 for c in 'ABCD' for i in (0,1))",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "control",
+"n": 5,
+"statement": "no hit: a+b kept",
+"code": "def check(T,p):\n    return any(all((sum(T[c][a][b])-a-b)%p==0 for a in range(p) for b in range(p)) for c in 'ABCD')",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [],
+"structure": false,
+"mixture": false
+},
+{
+"id": "control",
+"n": 6,
+"statement": "error",
+"code": "import os\ndef check(T,p): return True",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [
+"ERR ImportError('os')"
+],
+"structure": false,
+"mixture": false
+},
+{
+"id": "control",
+"n": 7,
+"statement": "slow",
+"code": "def check(T,p):\n    while True: pass",
+"real": 0,
+"random": 0,
+"renamed": 0,
+"err": [
+"SLOW"
+],
+"structure": false,
+"mixture": false
+}
+]
