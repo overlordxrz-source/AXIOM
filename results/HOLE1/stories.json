@@ -1,0 +1,172 @@
+{
+ "row": {
+  "key": "row",
+  "story": "Along a long quay lie 3,000 mooring places in one single row, so long that its two ends do not matter. At first all are empty. The harbour master calls each mooring place exactly once, in completely random order. A called place gets a boat if its boat owner is willing and neither of the two places directly beside it holds a boat at that moment; otherwise it stays empty. Each owner is willing with the same chance, given below, independently of all the others. When all 3,000 places have been called, there is a second stage: empty places that have a boat in exactly one of the two places beside them get a boat as well.",
+  "unknown": "Nobody has written down in what order the boats of the second stage are moored, nor whether a boat moored just now in that stage already counts for the place beside it.",
+  "first": "In the first years, each boat owner was willing, when his place was called, with a chance of 60 in 100.",
+  "observed": "Over a very long time, the number of the 3,000 mooring places that held a boat when everything was finished, second stage included, was on average {NUMBER} places.",
+  "later": "Later, each boat owner is willing with a chance of only 35 in 100, and everything else is as before, including the unrecorded way the second stage is carried out.",
+  "question": "Under this later chance, how many of the 3,000 mooring places hold a boat in the end, on average over a very long time, in places?",
+  "rules": {
+   "once, together": "All empty mooring places among the 3,000 that have a boat in exactly one of the two places beside them when the calling is over get their boats at the same moment, and that is the end of it.",
+   "one after another": "Someone walks along the row of 3,000 places once, place by place, and moors a boat in an empty place if exactly one of the two places beside it holds a boat at that moment, boats moored just before on this walk included.",
+   "round after round": "All empty places among the 3,000 that have a boat in exactly one of the two places beside them get boats at the same moment, then one looks again and does the same, round after round, until no such place is left."
+  }
+ },
+ "cut": {
+  "key": "cut",
+  "story": "In a glass workshop, the worker takes a glass rod 90 centimetres long and breaks it at several places, all at the same moment. How many places is given below. Each breaking point can fall anywhere along the rod, all positions being equally likely, and each point falls independently of the others. The worker then looks for the longest of the resulting parts, because that is the one wanted. However, the piece that is finally kept must not be longer than 54 centimetres. If the longest part is 54 centimetres or shorter, it is simply kept. This is done with very many rods, each 90 centimetres long at the start.",
+  "unknown": "Nobody has written down what the worker does when the longest part is longer than 54 centimetres.",
+  "first": "In the first years, each rod was broken at three places at the same moment, giving four parts.",
+  "observed": "Over a very long time, the average length of the piece that was finally kept from each rod was {NUMBER} centimetres.",
+  "later": "Later, each rod is broken at only one place, giving two parts, and everything else is as before, including the unrecorded thing done with a part that is too long.",
+  "question": "With one breaking place, what is the average length, in centimetres, of the piece finally kept from each rod, over a very long time?",
+  "rules": {
+   "cut again": "When the longest part is longer than 54 centimetres, the worker breaks that part again in the same way, at the same number of places at once, each anywhere along that part with equal likelihood and independently, and so on until the longest part of a breaking is no longer than 54 centimetres, and keeps it.",
+   "trimmed": "When the longest part is longer than 54 centimetres, the worker shortens it to exactly 54 centimetres and keeps that piece.",
+   "next longest": "When the longest part is longer than 54 centimetres, the worker puts it aside and keeps the longest of the other parts."
+  }
+ },
+ "news": {
+  "key": "news",
+  "story": "A mountain valley has 5,000 people. At first 250 of them know a piece of news, and all 250 are tellers. Again and again, one of those who are tellers at that moment, each equally likely to be the one, turns to one other person, any of the rest of the 5,000 being equally likely. If that person has not heard the news, they hear it now, and with a certain chance, given below, they become a teller themselves; otherwise they know the news but never tell it. The teller who brought them fresh news carries on as a teller. All this goes on until no tellers are left in the valley.",
+  "unknown": "Nobody has written down who stops telling when a teller turns to somebody who knew the news already.",
+  "first": "In the first years, somebody who heard the news for the first time became a teller with a chance of 40 in 100.",
+  "observed": "Over very many such rumours, the number of the 5,000 people who had never heard the news when the telling ended was on average {NUMBER} people.",
+  "later": "Later, somebody who hears the news for the first time becomes a teller with a chance of 80 in 100, and everything else is as before, including the unrecorded habit about who stops telling.",
+  "question": "With this later chance, how many of the 5,000 people never hear the news, on average over very many rumours, in people?",
+  "rules": {
+   "the teller stops": "When a teller turns to somebody who knew the news already, that teller stops telling for good, and nothing changes for the other person.",
+   "both stop": "When a teller turns to somebody who knew the news already, the teller stops telling for good, and so does the other person if that person was still a teller.",
+   "only a silent one stops him": "When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on."
+  }
+ },
+ "order": {
+  "key": "order",
+  "story": "A dyer's workshop starts with 200 litres of paint in stock. Each day some amount of paint is wanted: anything between 0 and 100 litres, all amounts equally likely, independently from one day to the next. Every evening the dyer looks at the stock. If there is less than a certain mark, given below, and no delivery is already on its way, he orders 200 litres. These arrive on the third morning after that evening, before any paint is wanted that day; an order placed on a Monday evening therefore arrives on Thursday morning. This goes on day after day without end.",
+  "unknown": "Nobody has written down what the dyer does on a day when more paint is wanted than he has in stock.",
+  "first": "In the first years, the dyer ordered in the evening when his stock was below 175 litres and no delivery was on its way.",
+  "observed": "Over a very long time, the paint that was wanted but not handed over on the day it was wanted came to an average of {NUMBER} litres per day, counted over all days.",
+  "later": "Later, the mark below which he orders is 50 litres, and everything else is as before, including the unrecorded way he deals with a wish larger than his stock.",
+  "question": "With the mark at 50 litres, how many litres of paint per day, on average over a very long time, are wanted but not handed over on the day they are wanted?",
+  "rules": {
+   "part is given": "When more paint is wanted than is in stock, the dyer hands over what is there, and the rest of the wish is dropped for good.",
+   "all or nothing": "When more paint is wanted than is in stock, so that the whole wish cannot be met, the dyer hands over nothing that day, the wish is dropped for good, and the paint stays in stock.",
+   "rest is owed": "When more paint is wanted than is in stock, the dyer hands over what is there and owes the rest, which he hands over first thing when the next delivery arrives, though it still counts, once, as not handed over on the day it was wanted."
+  }
+ },
+ "walk": {
+  "key": "walk",
+  "story": "A beetle sits on a mark in the middle of a long rail with evenly spaced marks. It sets off in a random direction, either way equally likely. Before every step, the first included, it turns round with a chance of 1 in 4; then it goes one mark on in the direction it now has. Every step takes 10 seconds. After each step, even one that has just brought it to its goal, it is put back with a certain chance, given below; this takes no time, and it keeps the direction it had. It is done when, after a step and any putting back, it stands 6 marks away from where it began, on either side.",
+  "unknown": "Nobody has written down to which place on the rail the beetle is put back.",
+  "first": "In the first years, the beetle was put back after a step with a chance of 1 in 12.",
+  "observed": "Over very many trials, the time from the beetle setting off until it was done was on average {NUMBER} seconds.",
+  "later": "Later, the beetle is put back after a step with a chance of 1 in 5, and everything else is as before, including the unrecorded place to which it is put back.",
+  "question": "With this later chance, how many seconds does it take on average, over very many trials, until the beetle is done?",
+  "rules": {
+   "to the start": "When the beetle is put back, it is put on the mark where it began.",
+   "one step back": "When the beetle is put back, it is put on the mark where it was before the step it has just made, so that only this one step is undone.",
+   "to the last turn": "When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet."
+  }
+ },
+ "tank": {
+  "key": "tank",
+  "story": "On an allotment stands a rain barrel that holds 240 litres. At first it is empty. Each day, rainwater first comes in, a different amount every day: the amount follows an exponential distribution with an average of 60 litres, and each day's amount is independent of the other days. Later the same day, the gardener uses a fixed amount of water from the barrel, given below. If the barrel holds less than that amount, the gardener uses all that is there. Water that stays in the barrel is still there the next day. This goes on day after day without end.",
+  "unknown": "Nobody has written down what happens on a day when more rain comes in than the barrel still has room for.",
+  "first": "In the first years, the gardener used 75 litres per day, or all there was if there was less.",
+  "observed": "Over a very long time, the water lost unused came to an average of {NUMBER} litres per day, counted over all days.",
+  "later": "Later, the gardener uses 48 litres per day, or all there is if there is less, and everything else is as before, including the unrecorded thing that happens when the rain is more than there is room for.",
+  "question": "With 48 litres used per day, how many litres of water per day are lost unused, on average over a very long time?",
+  "rules": {
+   "runs over": "On a day when more rain comes in than there is room for, the barrel is filled to the brim of 240 litres and only the water that does not fit is lost.",
+   "turned away": "On a day when more rain comes in than there is room for, all the rain of that day is turned away and lost, and the barrel keeps just what it had before.",
+   "drained empty": "On a day when more rain comes in than there is room for, the barrel drains itself completely, and the water that was in it is lost together with all the rain that came in that day."
+  }
+ },
+ "queue": {
+  "key": "queue",
+  "story": "At a bicycle repair counter, customers arrive at completely random moments: the gaps between arrivals are exponentially distributed and average 30 minutes. A single mechanic serves them, one at a time, in the order in which they arrive. Each repair takes exactly 20 minutes, with one exception: a customer who arrives to find nobody there takes longer to serve, by an amount of time given below. No more than three customers can ever be at the counter at once, and this count includes the one whose bicycle is being repaired.",
+  "unknown": "Nobody has written down what a customer does who arrives at the repair counter and finds three customers already there.",
+  "first": "In the first years, serving a customer who arrived to find nobody there took exactly 30 minutes.",
+  "observed": "Over a very long time under that condition, the average time from a customer's first arrival to the end of that customer's repair, taken over all customers who were served, was {NUMBER} minutes.",
+  "later": "Now serving a customer who arrives to find nobody there takes exactly 60 minutes, and everything else is as before, including whatever a customer does on finding three there.",
+  "question": "Over a very long time under the new condition, what is the average time in minutes from a customer's first arrival to the end of that customer's repair, taken over all customers who are served?",
+  "rules": {
+   "goes for good": "A customer who finds three there goes away and never comes back, and only the customers who are served are counted.",
+   "waits outside": "A customer who finds three there waits outside and moves in, in order of arrival, as soon as one of the three has been served, and the time spent outside counts.",
+   "comes back": "A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival."
+  }
+ },
+ "merge": {
+  "key": "merge",
+  "story": "A trading season opens with 2,000 traders who each work alone, so that each one counts as a group of one. Then, again and again, two of the groups join into a single firm, which from then on is one group. Each joining therefore leaves one group fewer than before. The joining stops as soon as a certain number of groups is left; that number is given below. In counting the groups, a trader who has never joined anybody counts as a group, just as a firm of several traders does.",
+  "unknown": "Nobody has written down how the two groups of traders that join next are found.",
+  "first": "In the first years, the joining stopped when 1,400 groups were left.",
+  "observed": "Over a very great number of such seasons, each starting afresh with 2,000 lone traders, the average number of traders who had never joined anybody when the joining stopped was {NUMBER} traders.",
+  "later": "Now the joining stops when 900 groups are left, and everything else is as before, including the way the two groups that join next are found.",
+  "question": "Over a very great number of seasons under the new condition, how many traders, on average, have never joined anybody when the joining stops?",
+  "rules": {
+   "any two groups": "Each time, two of the groups then existing join, a lone trader counting as a group, and every pair of groups is equally likely, whatever their sizes.",
+   "two persons meet": "Each time, two traders are drawn from all 2,000, each equally likely, and their groups join; if the two are already in the same group, nothing happens and two others are drawn.",
+   "smallest first": "Each time, one of the smallest groups then existing joins one other group, all the other groups being equally likely, a lone trader counting as a group."
+  }
+ },
+ "stock": {
+  "key": "stock",
+  "story": "A bakery shop receives 40 fresh loaves every morning. During each day some amount of bread is wanted: it can be anything from 0 to 80 loaves, all amounts being equally likely, and each day's amount is independent of the other days. Loaves are treated as divisible, so fractions of a loaf count. The shop gives out as much of the wanted amount as it possibly can, and whatever it cannot give out is never made up later. A loaf can be sold only for a certain number of days, counting the day it comes in as the first; whatever is left of it after the last of those days is thrown away.",
+  "unknown": "Nobody has written down from which day's loaves the shop gives out bread while loaves from several days are lying there.",
+  "first": "In the first years, loaves could be sold for 2 days, the day they came in included.",
+  "observed": "Over a very long time under that condition, the average amount of bread thrown away per day was {NUMBER} loaves.",
+  "later": "Now loaves can be sold for 5 days, the day they come in included, and everything else is as before, including the way the shop chooses which day's loaves to give out.",
+  "question": "Over a very long time under the new condition, how many loaves are thrown away per day on average?",
+  "rules": {
+   "oldest first": "The shop gives out the oldest day's loaves first, then those of the next oldest day, and so on.",
+   "freshest first": "The shop gives out the freshest day's loaves first, then those of the next freshest day, and so on.",
+   "the same share of every lot": "All the loaves lie in one mixed heap, and of each day's lot that is there the same share is given out."
+  }
+ },
+ "land": {
+  "key": "land",
+  "story": "A straight forest track is 1,200 metres long, and at the start no logs lie on it. Logs, each 3 metres long, are then dropped onto it one after another. Every log comes down lengthwise along the track, at a random position: all positions in which the whole log is on the track are equally likely, so no part of a log ever reaches past either end. A certain number of logs is dropped in all, given below. Afterwards, someone measures how many metres of the track have wood lying on them.",
+  "unknown": "Nobody has written down what happens when a dropped log comes down on a log that is already lying on the track, even if it touches only a part of it.",
+  "first": "In the first years, 350 logs were dropped, one after another.",
+  "observed": "Over a very great number of such droppings, each starting with an empty track, the average length of track that had wood lying on it after the last log was {NUMBER} metres.",
+  "later": "Now 2,000 logs are dropped, one after another, and everything else is as before, including what happens when a log comes down on one already lying there.",
+  "question": "Over a very great number of droppings under the new condition, how many metres of the track, on average, have wood lying on them in the end?",
+  "rules": {
+   "lies on top": "A log that comes down on another stays where it came down, across the other one, and the stretch of track that both cover counts only once.",
+   "thrown away": "A log that comes down on one already lying there is thrown away, and the one lying there stays.",
+   "takes the place": "A newly dropped log stays where it came down, and every log it came down on is taken away.",
+   "rolls off": "A log that comes down on another rolls off to the nearer side of that log and lies right beside it if there is room, and it is thrown away if there is no room or if it came down on two logs."
+  }
+ },
+ "fund": {
+  "key": "fund",
+  "story": "A farmer starts with 80 pounds and bets on harvests in rounds. In each round he puts a sum at risk. With a chance of 35 in 100 he wins, gaining as much again as he put at risk; otherwise he loses the sum he put at risk. In the first round he puts 40 pounds at risk. He can never put at risk more than he has. The betting is over as soon as he has 20 pounds or less, or as soon as he has a certain larger sum, given below, or more. In any case it is over after 25 rounds.",
+  "unknown": "Nobody has written down how much the farmer puts at risk in the rounds after the first.",
+  "first": "In the first years, the betting was over as soon as the farmer had 240 pounds or more, with the other ways of ending as described.",
+  "observed": "Over a very great number of such runs of betting, each started with 80 pounds, the average amount the farmer had when the betting was over was {NUMBER} pounds.",
+  "later": "Now the betting is over as soon as the farmer has 400 pounds or more, and everything else is as before, including how much he puts at risk after the first round.",
+  "question": "Over a very great number of runs under the new condition, how many pounds does the farmer have on average when the betting is over?",
+  "rules": {
+   "half of what is there": "In every round the farmer puts at risk half of what he has at that moment.",
+   "always the same": "In every round the farmer puts at risk the same sum as in the first one, 40 pounds.",
+   "double after a loss": "After a lost round the farmer puts at risk twice as much as the last time, and after a won round he puts 40 pounds at risk again.",
+   "double after a gain": "After a won round the farmer puts at risk twice as much as the last time, and after a lost round he puts 40 pounds at risk again."
+  }
+ },
+ "offers": {
+  "key": "offers",
+  "story": "Somebody is selling an old piano, and offers for it come in one after another. Each offer can be any amount from 0 to 500 pounds, all amounts being equally likely, and the offers are independent of one another. The seller always turns down the first three, and those three are then gone for good. After them, at most a certain number of further offers come; that number is given below. The first of these further offers that is higher than every offer before it, the first three included, is taken, and that ends the matter.",
+  "unknown": "Nobody has written down what the seller does if none of the further offers for the piano is higher than all the offers before it.",
+  "first": "In the first years, at most ten further offers came after the first three.",
+  "observed": "Over a very great number of such sales, the average amount the seller got for the piano, counting every sale, was {NUMBER} pounds.",
+  "later": "Now at most three further offers come after the first three, and everything else is as before, including what the seller does when no further offer is higher than all before it.",
+  "question": "Over a very great number of sales under the new condition, how many pounds does the seller get for the piano on average?",
+  "rules": {
+   "the last": "If none of the further offers is higher than all before it, the seller has to take the last offer.",
+   "best of the later ones": "If none of the further offers is higher than all before it, the seller goes back to the best of the offers that came after the first three and takes it.",
+   "nothing": "If none of the further offers is higher than all before it, the seller takes no offer, and the value got is 0 pounds."
+  }
+ }
+}
