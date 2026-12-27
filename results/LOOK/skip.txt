@@ -1,0 +1,39 @@
+n 3 sets with 3 or more 219 | list best 0.178 | order with stopping best 0.89 | order that skips what is already known best 1.0
+  ()                                   54 list 0.333 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('maj',)                             18 list 0.000 order 0.667 order+skip 1.000 | lost by order+skip at most 0.000
+  ('maj', 'sum')                        3 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('max',)                             17 list 0.176 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('max', 'maj')                       31 list 0.000 order 0.806 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min',)                             17 list 0.176 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min', 'maj')                       31 list 0.000 order 0.806 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min', 'max', 'maj')                36 list 0.000 order 0.833 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min', 'max', 'maj', 'sum')         10 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('sum',)                              2 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+2^D rule holds 1.0
+n 4 sets with 3 or more 65399 | list best 0.029 | order with stopping best 0.545 | order that skips what is already known best 0.941
+  ()                                54980 list 0.030 order 0.556 order+skip 0.935 | lost by order+skip at most 0.042
+  ('maj',)                           1212 list 0.000 order 0.411 order+skip 1.000 | lost by order+skip at most 0.000
+  ('maj', 'sum')                       51 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('max',)                           3168 list 0.018 order 0.489 order+skip 0.955 | lost by order+skip at most 0.042
+  ('max', 'maj')                     1060 list 0.000 order 0.462 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min',)                           3168 list 0.018 order 0.489 order+skip 0.955 | lost by order+skip at most 0.042
+  ('min', 'maj')                     1060 list 0.000 order 0.462 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min', 'max', 'maj')               580 list 0.000 order 0.555 order+skip 1.000 | lost by order+skip at most 0.000
+  ('min', 'max', 'maj', 'sum')         70 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+  ('sum',)                             50 list 1.000 order 1.000 order+skip 1.000 | lost by order+skip at most 0.000
+2^D rule holds 1.0
+n 5 majority-kept sets 3469 | order+skip dearer than free choice in 2 | at most by 0.0417
+   smallest 8 24.0 25.0 ['01111', '10000', '11000', '11010', '11100', '11101', '11110', '11111']
+   sets by lot 1684 dearer in 0.146 at most by 0.042
+   sets by lot of the SAME sizes: dearer in 0.113 at most by 0.042
+   the same majority-kept sets, settings not equally likely: dearer in 0.502 at most by 0.182
+n 6 majority-kept sets 2878 | order+skip dearer than free choice in 3 | at most by 0.0417
+   smallest 8 24.0 25.0 ['010100', '010110', '011000', '011001', '011010', '011100', '011110', '110110']
+   sets by lot 1815 dearer in 0.386 at most by 0.042
+   sets by lot of the SAME sizes: dearer in 0.301 at most by 0.047
+   the same majority-kept sets, settings not equally likely: dearer in 0.652 at most by 0.148
+n 7 majority-kept sets 1204 | order+skip dearer than free choice in 9 | at most by 0.0268
+   smallest 11 39.0 40.0 ['0010000', '1010000', '1010100', '1010110', '1011000', '1011100', '1011110', '1011111', '1110000', '1110100', '1110110']
+   sets by lot 1907 dearer in 0.66 at most by 0.042
+   sets by lot of the SAME sizes: dearer in 0.434 at most by 0.042
+   the same majority-kept sets, settings not equally likely: dearer in 0.731 at most by 0.135
