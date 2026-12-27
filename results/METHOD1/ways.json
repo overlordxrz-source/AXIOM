@@ -1,0 +1,317 @@
+[
+{
+"id": 9,
+"way": "What matters is where the trolley is (x bays from the start) and which way it faces. Let R(x) be the average number of moves still to come when at x facing right. By mirror image, facing left at x is the same as R(-x). Before a move it keeps facing right with chance 3/4 and turns with chance 1/4, so R(x) = 1 + 3/4 R(x+1) + 1/4 R(1-x), with R(9) = 0, since at bay 9 it has finished The steps are even, so try R(x) = K + b x - a x^2 and compare both sides. The plain numbers require a = 1 + b. The terms in x require b = -2a. Hence a = 1/3 and b = -2/3. Then R(9) = 0 gives K - 6 - 27 = 0, so K = 33. At the start x = 0, facing either way, there are 33 moves on average. At 48 seconds each that is 1584 seconds.",
+"reaches": 1584.0,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 13,
+"way": "Remember only the old milk z (0 to 32) before delivery: up to 16 it is all yesterday's; above 16, yesterday's is full and the rest is older. With demand D, the next z is z + 16 - D, held at 0, or 32 if D did not even use up the oldest. When z exceeds 16, the oldest, z - 16, loses on average (z-16)^2/64. In the long run z is spread symmetrically about 16: lumps q at 0 and 32, density f between. Balancing arrivals gives f(0) = 1/64 and f'(y) = f(16-y)/32, so f = a cos(y/32) + b sin(y/32), with a = 1/64 and b = a cos 0.5/(1 - sin 0.5) = 0.02634. Half lies below 16: q = 0.5 - 32 (a sin 0.5 + b (1 - cos 0.5)) = 0.1571. Waste = 4q (from the lump at 32) + 512 [2a (0.5 - sin 0.5) + b (0.25 - 2 + 2 cos 0.5)] = 1.027 litres.",
+"reaches": 1.0273,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 14,
+"way": "Look at the yard just after each unloading: 0 to 5 lorries remain, and that number alone fixes the future. During 7 minutes, j lorries arrive with chance a(j)=e^-1/j!; during a cold 14 minutes, b(j)=e^-2·2^j/j!. From i≥1 the next count is i−1 plus arrivals; from 0 it is the arrivals during the cold unloading; anything above 5 becomes 5. In the long run each count j is entered as often as left: p(j)=p(0)b(j)+sum over i from 1 to j+1 of p(i)a(j−i+1). Solve upward for j=0 to 4, then make the total 1: p(0..5)=0.0545, 0.1282, 0.1801, 0.2053, 0.2146, 0.2173. Time per unloading averages 7+14p(0) minutes. Lorries staying find j=0..5 with these same chances; the rest of the time six are there, share 1−1/(1+2p(0)). Average lorries present times minutes per unloading gives time per staying lorry: 7×(sum of j·p(j) + 12p(0)) = 25.9 minutes.",
+"reaches": 25.9246,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 21,
+"way": "Count the people left just after each departure, 0 to 5; nothing else affects the future. If 0, the next service lasts 56 seconds, otherwise 28. Arrivals during it average m = 2 or 1, with chances e^−m m^j/j!, and only the free places fill.\n\nSo from 0 the next departure leaves the number of arrivals (5 or more counts as 5). From n it leaves n−1 plus arrivals, at most 5. In the long run each level is left as often as entered; solve level by level and make the shares total 1: .0545, .1282, .1801, .2053, .2146, .2173.\n\nTotal the customer-seconds during each service. Those present stay throughout. The kth newcomer adds 28 seconds times the expected number of arrivals beyond k (add over the free places). For 0 to 5 this gives 111.79, 42.00, 69.98, 97.86, 125.20, 150.30.\n\nOne customer leaves per service, so the share-weighted sum is the average time: 103.70 seconds.",
+"reaches": 103.698,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 24,
+"way": "Give every net 36 m of its own water: blocks of 72 m, not overlapping, on 14436 m. Take 72 m as the unit, so the line is 200.5 long, and as time the tries per unit: finally 1200×72/14364 = 6.015. Let P(x) be the chance that a stretch x≥1 is still clear. It is spoiled by a block landing wholly inside, rate (x−1)P(x), or sticking s over either end, rate P(x+s), s from 0 to 1. The form P=F(t)e^-(x−1)t satisfies this exactly if F'/F = −2(1−e^-t)/t. Blocks are accepted at rate P(1)=F per unit of line. So F(t)=exp(−2×integral of (1−e^-v)/v), and the filled share is the integral of F. Sum both with weights 1,4,1, taking F every 0.25 up to 2, then every 0.5: F(1)=0.203, F(3)=0.0341, F(6)=0.0088; share up to 6.015 is 0.6955. Nets: 0.6955×200.5 = 139.45, covering 139.45×36 = 5020 m.",
+"reaches": 5020.2558,
+"neglected": "The two ends of the stretch: the share of an endless line is applied to the whole 14436 m.",
+"writer": 2
+},
+{
+"id": 25,
+"way": "A win multiplies the holding by 1.5 and a loss by 0.5. So after w wins and l losses it holds 78 × 1.5^w × 0.5^l, whatever the order; counting w and l is enough.\n\nMake a table of the chance of being at each (w, l) and still playing, one deal at a time. Start with chance 1 at (0,0). Each new entry is 0.6 times the entry with one win fewer plus 0.4 times the entry with one loss fewer. Whenever a position's holding is 156 or more, or 19.5 or less (thousand euros), stop it. Move it to a finished list instead of carrying it on. After twenty deals, finish everything left.\n\nAt most two entries stay alive, so it is quick. Multiply each finished chance by its holding and add.\n\nStopping high has total chance 0.5759 and contributes 105.41 thousand. Stopping low has chance 0.4151 and contributes 6.86. Still trading after deal twenty has chance 0.0090 and contributes 0.66.\n\nTotal: 112.93 thousand euros.",
+"reaches": 112.93,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 27,
+"way": "Units of 136 litres: daily wants even on 0-1, a delivery 2. All that is delivered gets used, so missing = 0.5 - 2/(days per order round) per day. A round is two waiting days plus M(1+r) days, r being stock surviving the wait, M(x) the expected days for wants to total past x: e^x up to 1, e^x-(x-1)e^(x-1) from 1 to 2. Ordering leaves z; r = z minus two days' wants (total s has density s), so average r = average z^3/6, average r^2 = average z^4/12. From full level 1+r above the reorder mark, z has density M(1+r)-M(1+r-z): e-e^(1-z) at r=0, changing per unit r by e-1-e^(1-z). So average z^3 = 0.3697+0.1199 r, giving r = 0.0629; z^4 averages 0.305, so r^2 = 0.0254. Expand: M(1+r) = e+1.718r+0.359r^2 = 2.835. Round 4.835 days. Missing 0.5-2/4.835 = 0.0864 units = 11.75 litres.",
+"reaches": 11.7493,
+"neglected": "Terms in r beyond the square in the round length, and beyond the first power in how r changes the spread of z.",
+"writer": 3
+},
+{
+"id": 30,
+"way": "Work in units of 18 thousand pounds, so each quote is evenly spread from 0 to 1. Only the quotes from the third onward matter. Buying at quote k (4 to 8) happens when quotes 3 to k−1 kept rising and quote k then fell below quote k−1.\n\nLet m = k−3 be the length of that rising run, and x its last and highest value. The chance that m quotes rise in order and end near x is x^(m−1)/(m−1)! per unit of x: all m below x, in just one of their orders. The next quote is lower and worth on average, counting only those cases, x²/2. Adding over x from 0 to 1 gives 1/(2 (m−1)! (m+2)).\n\nFor m = 1 to 5: 1/6, 1/8, 1/20, 1/72, 1/336.\n\nThe ninth quote is forced only if quotes 3 to 8 all rose, chance 1/720, and it averages 1/2, adding 1/1440.\n\nSum: 0.35923. Times 18: 6.466 thousand pounds.",
+"reaches": 6.4661,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 31,
+"way": "A bid from the fourth to the eighth is taken when it is the first, after the third, to beat everything before. For bid j to be the one, two things must happen. No earlier bid from the fourth on beat all before it, which means the highest of the first j−1 is among the first three: chance 3/(j−1). And bid j is the highest of the first j: chance 1/j. Together 3/(j(j−1)). The order in which bids rank says nothing about their sizes, so the accepted sum is that of the highest of j even random sums, on average 36j/(j+1). Each such term is therefore 108/((j−1)(j+1)). For j=4 to 8: 7.200, 4.500, 3.086, 2.250, 1.714, total 18.750. The ninth is reached if the top of the first eight is among the first three, chance 3/8, and it is an ordinary bid averaging 18: that adds 6.750. Sale price: 25.5 thousand francs.",
+"reaches": 25.5,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 39,
+"way": "Measure in loaf lengths, time in drops per loaf length; at the end t = 1200 x 38 / 15162 = 3.0075. Track the chance P(h) that a given stretch of belt, h loaf lengths long (h at least 1), is still bare. It is spoiled by a loaf landing wholly inside it (h-1 places, always accepted), or overhanging one end by a part, which is accepted only if that overhang u is bare too, chance P(h+u)/P(h) with u from 0 to 1, at either end. P = F(t) x e^-(h-1)t satisfies this exactly, if F falls at the relative rate 2(1 - e^-t)/t. So F = e^(-2S), S = t - t^2/(2x2!) + t^3/(3x3!) - t^4/(4x4!) + ... . A loaf is accepted with chance F (its own length bare), so the covered share is the area under F from 0 to 3.0075. Work out F at thirteen equally spaced times, add with weights 1,4,2,4,...,2,4,1 and multiply by a third of the spacing: 0.6436. Times 15200: about 9782 centimetres.",
+"reaches": 9782.2836,
+"neglected": "The slightly different crowding close to the two ends of the belt.",
+"writer": 0
+},
+{
+"id": 41,
+"way": "Measure in units of 68 litres: daily calls are even between 0 and 1, an order brings 2. Follow one round from order to next order. After a delivery the shelf holds 2 (plus a rare trifle), so the next order goes out the evening the calls since delivery first pass 1. The chance that n days' calls still total under 1 is 1/(1x2x...xn); adding these from n=0 gives the expected days, e = 2.718. Each day averages half a unit, so calls by then average e/2 = 1.359, leaving 2 - 1.359 = 0.641 on the shelf when ordering. Then five days pass before the delivery, with calls averaging 2.5. The leftover almost never outlasts them, so the shortfall per round is 2.5 - 0.641 = 1.859. A round lasts 5 + 2.718 = 7.718 days. Missing per day: 1.859/7.718 = 0.2409 units = 16.38 litres.",
+"reaches": 16.3795,
+"neglected": "The rare case (under 1 in 120) that some stock survives the five days; the delivery is taken as meeting an empty shelf.",
+"writer": 3
+},
+{
+"id": 46,
+"way": "Keep track of one morning's batch of 46 litres. The most that can ever be on hand is three batches, today's and those of the two days before, which is 138 litres. A call is for exactly 138 litres, so whenever the colonies call they take everything there is, whether the shelf is full or short. A batch therefore disappears completely at the first call during its three days, and no part of it can be left over after that. It is poured away, whole, only if there is no call on the day it is mixed, none on the next and none on the third. Each day is quiet with chance 2/3, independently, so three quiet days running have chance (2/3)×(2/3)×(2/3) = 8/27. One batch is mixed every day, so the average waste per day equals the average waste per batch: 46 × 8/27 = 13.63 litres.",
+"reaches": 13.6296,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 47,
+"way": "Keep two counts: X pupils who have not heard, and Y still spreading. Those who have stopped need no count, because the choice of listener depends only on who does not know, among all 1680. At the start Y = 84, and of the 1596 others five in six have not heard, so X = 1330.\n\nIn one telling the listener is new with chance X/1680: X falls by 1 and Y rises by 1. Otherwise Y falls by 1. So on average X changes by −X/1680 and Y by 2X/1680 − 1. Dividing, each pupil lost from X changes Y by 2 − 1680/X (upward when positive). Adding these small changes from 1330 down to X gives\n\nY = 84 + 2(1330 − X) − 1680 ln(1330/X).\n\nThe talk ends when Y = 0:\n\n2744 − 2X = 1680 ln(1330/X).\n\nTry values. At X = 437 the two sides are both about 1870; closer work gives X = 436.9 pupils.",
+"reaches": 436.91,
+"neglected": "Chance scatter is ignored: counts follow their average changes, and the number who had already heard is taken at its average, 266.",
+"writer": 1
+},
+{
+"id": 48,
+"way": "For the rest of a round only his distance x from the start, in doors (plus one way, minus the other), and his facing h (+1 or −1) matter. Call T(x,h) the average number of steps still to come.\n\nWith chance 1/4 he keeps h and reaches x+h; with chance 3/4 he turns and reaches x−h, facing −h. So\n\nT(x,h) = 1 + 1/4 T(x+h,h) + 3/4 T(x−h,−h).\n\nHe can only arrive at door +6 facing plus, and at −6 facing minus, so T is zero there.\n\nTry T = A − kx² + mhx. Putting it in, the terms with x² cancel. Matching the hx terms gives m = 2k/3, and matching the plain numbers gives k = 1 + m. So k = 3 and m = 2. At the end, A − 108 + 12 = 0, so A = 96.\n\nAt the start x = 0, so either facing gives 96 steps, and 96 × 35 = 3360 seconds.",
+"reaches": 3359.999999999999,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 51,
+"way": "First the start: of the 2040 - 102 = 1938 others, one in six, 323, already know and keep quiet, leaving 1615 who have not heard. Let x be the number who never hear. Do not follow who tells whom; count the tellings in two ways. During the affair 1615 - x people learn the news and every one of them becomes a teller, so there are 102 + 1615 - x tellers altogether. Each gives up after exactly one telling to someone who already knows. So the number of tellings is (1615 - x) successful ones plus (1717 - x) wasted ones. Second count: while u people have not heard, a telling reaches one of them with chance u/2040, so it takes 2040/u tellings on average to reduce u by one. Adding from u = 1615 down to x gives 2040 x ln(1615/x). So 2040 ln(1615/x) = 3332 - 2x. Try values of x until both sides agree: about 529 members.",
+"reaches": 530.5387,
+"neglected": "Chance scatter around the average counts.",
+"writer": 0
+},
+{
+"id": 60,
+"way": "Only the rounds run and the successes matter. A success multiplies the fund by 1.5, a failure by 0.5, so the order does not matter: after n rounds with w successes the fund is 18 x 3^w / 2^n thousand. Make a table round by round of the chance of being at each w and still running. Start with chance 1 at w = 0. In each new round, the chance at w is 0.6 times the previous chance at w (a failure) plus 0.4 times the previous chance at w-1 (a success). Then check each entry: if its fund is 36 or more, or 4.5 or less, the trials end there, so add chance times fund to a running total and strike the entry out. Only two or three entries stay alive in any round, so twenty rounds are quickly done. After round twenty, add chance times fund for the entries still alive. The running total is the average: about 11.82 thousand euros.",
+"reaches": 11.8206,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 62,
+"way": "Only two numbers matter: groups g and lone pupils s (the other g-s groups are alike for the rule). Each joining lowers g by one. Allowed pairs: lone with lone, s(s-1)/2; lone with larger group, s(g-s). So the chance of two lone pupils is P = (s-1)/(2g-s-1), and lone pupils fall by 1+P = (2g-2)/(2g-s-1) per joining. With a = s-1 and b = g-1 this reads da/db = 2b/(2b-a); follow averages, as the numbers are large. Put a = v b: b dv/db = (2-2v+v^2)/(2-v). Write w = v-1, separate and integrate: ln b = arctan(w) - half ln(1+w^2) + constant. At the start a = b = 1679, so w = 0. At the stop b = 1119: arctan(w) - half ln(1+w^2) = ln(1119/1679) = -0.4058. Trial and error gives w = -0.3594, so s = 1 + (1+w) x 1119 = 717.8 pupils.",
+"reaches": 717.8333,
+"neglected": "Chance scatter: the average fall per joining is applied to the average numbers.",
+"writer": 3
+},
+{
+"id": 67,
+"way": "In bakings (56 kg): bin 2, mean delivery 1. Follow the stock x left after each day, between 0 and 1. A delivery overflows if it exceeds 2-x, and the excess then averages 1, so daily loss equals the chance q of overflow, the average of e^-(2-x). Overflow leaves exactly x = 1. Stock v below 1 comes from an earlier x below v by delivery v-x, or from any x by delivery 1+v-x and baking. With delivery chances e^-size, the density is f(v) = sum over x<=v of e^-(v-x), plus e^-v times the average of e^(x-1), which is q e. Multiply by e^v: e^v f = H(v) + q e, where H adds up e^x over stocks up to v. H grows at rate e^v f, so e^v f grows in proportion to itself from q e: f is flat at q e. Totalling 1: q e + q = 1, q = 0.2689. Loss: 56 x 0.2689 = 15.06 kg a day.",
+"reaches": 15.0607,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 68,
+"way": "A chair stays empty only if both neighbours are then taken. A neighbour called earlier is certainly seated, since this chair was still free. So a chair stays empty exactly when it is called after both neighbours. Of three chairs, the middle one is last in 1 case out of 3, so two thirds of the chairs are filled. At the whistle a pupil leaves if both chairs beside are empty. Take chairs a b c d e, pupil c in the middle. Chair b is empty when called after a and c; chair d is empty when called after c and e. That also guarantees that c is seated. So we need the calling order to go up, down, up, down: a before b, c before b, c before d, e before d. Of the 120 orders of five chairs, 16 fit, a share of 2/15. The share left seated is 2/3 - 2/15 = 8/15, and 8/15 of 3480 is 1856 chairs.",
+"reaches": 1856.0,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 80,
+"way": "Count in batches of 56. Let T be the usable gel carried overnight, 0 to 2. Oldest goes first, so what is left is the newest; T alone tells the ages. Next day's demand D is even from 0 to 2, new T = T+1−D held between 0 and 2, and the excess above 2 is destroyed: on average (T−1)²/4 when T exceeds 1. In the long run T has equal lumps p at 0 and 2 (full and empty mirror each other) and density g between. A level y below 1 is reached, density 1/2, from every old T below y+1, so by the mirroring g'(y)=g(1−y)/2 and g(0)=1/4. Differentiating again, g''=−g/4, so g = cos(y/2)/4 + B sin(y/2), with B=g(1)=0.4215. All chances total 1: p = 1/2 − integral of g from 0 to 1 = 0.1571. Destroyed = p/4 + (1/4)×integral of g(z)(1−z)² over 0 to 1 = 0.0642 batch, that is 3.60 crates daily.",
+"reaches": 3.5951,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 86,
+"way": "Give each desk a random invitation moment from 0 to 1. Look along one side of a desk that is still empty. Let g(s) be the chance that its neighbour on that side is still empty at moment s. That neighbour gets taken in a short instant at u if it is invited then and the next desk beyond is still empty, which again has chance g(u). So g falls at rate g, giving g = e^-s. A desk invited at moment s sits down if both sides are empty, chance e^-s x e^-s. Averaged over s this is (1 - e^-2)/2 = 0.43233, so the first round seats n = 0.43233 x 2280 = 985.7. Now seated users are one or two desks apart. With n gaps and 2280 - n empty desks, the double gaps number 2280 - 2n. In the second step only double gaps fill, both desks. Total: n + 2 (2280 - 2n) = 4560 - 3n, about 1603 desks.",
+"reaches": 1602.8467,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 90,
+"way": "Let x be the number who never hear. At the start 2640 - 132 = 2508 have not heard. Count the tellings in two ways. During the affair 2508 - x people learn it and each starts passing it on, so altogether 132 + 2508 - x = 2640 - x people pass it on. All of them stop in the end, each after exactly two let-downs. Every telling is either news or a let-down, so there are (2508 - x) + 2 (2640 - x) tellings. Second count: while u people have not heard, a telling reaches one of them with chance u/2640, so it takes 2640/u tellings on average to reduce u by one. Adding this from u = 2508 down to x gives 2640 x ln(2508/x). Setting the counts equal: 2640 ln(2508/x) = 7788 - 3x. Try values until they agree: about 156 employees.",
+"reaches": 156.8862,
+"neglected": "Chance scatter around the average counts.",
+"writer": 0
+},
+{
+"id": 98,
+"way": "Measure lengths in units of 13 cm; only the length r now in hand matters. Let m(r) be the average final length, r from 1 to 2. The kept fraction x (longest of three) is at least 1/3, spreads as 6(1−x) above 1/2, and averages 11/18. We cut again only if x exceeds 1/r, at least 1/2, then holding s=xr; otherwise xr is final. Writing this balance out: r²m = −7r³/18 + 3r − 2 + 6×integral from 1 to r of (r−s)m(s). Differentiate twice: r²m'' + 4rm' − 4m = −7r/3, with m(1)=11/18 and, from one differentiation, m'(1)=11/18. Trying powers of r and r ln r gives m = (11/18+7/75)r − (7/75)/r⁴ − (7/15)r ln r. At r=2: 1.4089 − 0.0058 − 0.6469 = 0.7561. The cook is left with 13×0.7561 = 9.83 cm.",
+"reaches": 9.8295,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 101,
+"way": "A win multiplies the purse by 1.5 and a loss by 0.5. So after w wins and l losses it holds 46 × 1.5^w × 0.5^l, whatever the order; counting w and l is enough.\n\nMake a table of the chance of being at each (w, l) and still playing, one round at a time. Start with chance 1 at (0,0). Each new entry is 0.4 times the entry with one win fewer plus 0.6 times the entry with one loss fewer. Whenever a position's purse is 92 or more, or 11.50 or less, stop it. Move it to a finished list instead of carrying it on. After twenty rounds, finish everything left.\n\nAt most two entries stay alive, so it is quick. Multiply each finished chance by its purse and add.\n\nQuitting high has total chance 0.2105 and contributes 22.407 pounds. Quitting low has chance 0.7882 and contributes 7.754. Still playing after round twenty has chance 0.0014 and contributes 0.047.\n\nTotal: 30.21 pounds.",
+"reaches": 30.208,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 103,
+"way": "Take the rope as 1; we stop at one half. The longest of three pieces, as a share v, has chance density 18v-6 from 1/3 to 1/2 and 6(1-v) above 1/2. Count how often a piece of length y above one half is ever in hand: call that density n(y). It comes straight from the whole rope, or from a longer piece x with share y/x (above 1/2): n(y) = 6(1-y) + integral from y to 1 of n(x) 6(1-y/x) dx/x. Differentiating twice gives y^2 n'' = 6n, with n(1) = 0 and n'(1) = -6, so n = 1.2(y^-2 - y^3). The game ends from piece x when the share is at most 1/(2x) = c; average length kept then is x times (3c^2 - 2c^3 - 7/18), that is g(x) = 3/(4x) - 1/(4x^2) - 7x/18. Answer: g(1) for the whole rope, 1/9, plus the integral of n(x)g(x) from 1/2 to 1, 0.2669. Total 0.3781, times 88 = 33.27 metres.",
+"reaches": 33.2692,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 106,
+"way": "Count the turns (one spreader turning to someone) in two ways. Let x be the number who never hear. At the start 2760 - 138 = 2622 have not heard, so 2622 - x learn it during the affair. A quarter of them become spreaders, so altogether there are 138 + (2622 - x)/4 spreaders. All of them eventually stop, each after exactly two letdowns. Every turn is either news to the listener or a letdown, so the number of turns is (2622 - x) + 2 x (138 + (2622 - x)/4). Second count: while u people have not heard, a turn reaches one of them with chance u/2760, so it takes 2760/u turns on average to reduce u by one. Adding this from u = 2622 down to x gives 2760 x ln(2622/x). Set the two counts equal: 2760 ln(2622/x) = 1.5 (2622 - x) + 276. Try values of x until both sides agree: x is about 961 staff.",
+"reaches": 963.0178,
+"neglected": "Chance scatter around the average counts, very small with thousands of people.",
+"writer": 0
+},
+{
+"id": 114,
+"way": "Follow how many a worker leaves behind on walking out: 0, 1 or 2. That is enough, because the next shower starts afresh, and arrivals have no memory. Arrivals in 32 minutes number none with chance e^-1=0.3679, one 0.3679, two or more 0.2642; in 64 minutes: none 0.1353, two or more 0.5940. After leaving 0, the next user takes 64 minutes. Long-run shares balance: p0 = 0.1353 p0 + 0.3679 p1; p2 = 0.5940 p0 + 0.2642 p1 + 0.6321 p2; total 1. So p0=0.1503, p1=0.3533, p2=0.4964. These are also what admitted workers find on arrival. Time per departure, including idle waiting (32 on average after leaving 0): T = 32 + 64 p0 = 41.62. Admissions come once per T, all arrivals once per 32, so the place is empty, one, two with chances p x 32/T, and full otherwise. Average number present times T (people = admission rate x stay) gives stay = 32(p1+2 p2) + 3(T-32) = 71.93 minutes.",
+"reaches": 71.934,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 126,
+"way": "Look at the shop just after each departure: it holds 0, 1 or 2 people, and that settles what follows. The next service lasts 24 seconds if it is empty (after waiting for someone), otherwise 12. Arrivals are chance, so the number coming in 24 seconds averages 1, in 12 seconds 0.5, with chances e^−m m^j/j!; places are limited to three.\n\nFrom 0, the next departure leaves 0, 1, 2 with chances .368, .368, .264; from 1: .607, .303, .090; from 2: leaves 1 or 2 with .607, .393. Balancing gives long-run shares .3798, .3958, .2243.\n\nNow total the customer-seconds spent during one service. Those present stay throughout. For each free place k, the kth newcomer adds on average 24 seconds times the expected number of arrivals beyond k. This gives 35.32, 14.95 and 26.56.\n\nEach service sends out one customer, so weight by the shares: average time 25.29 seconds.",
+"reaches": 25.289,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 127,
+"way": "Only the deals made and won matter: a win multiplies the money by 1.5, a loss by 0.5, so after n deals with w wins she has 88 x 3^w / 2^n euros. Make a table, deal by deal, of the chance of each w among the cases where she is still trading. Start with chance 1 at w = 0. After each deal the chance at w is 0.4 times the old chance at w (a loss) plus 0.6 times the old chance at w-1 (a win). Then check each entry's money: if it is 352 or more, or 22 or less, she quits there, so add chance times money to a running total and remove the entry. Only a few entries remain alive at any time, so twenty rows are manageable. After the twentieth deal, add chance times money for all entries still alive. The running total is her average money on quitting, about 181 euros.",
+"reaches": 181.4202,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 130,
+"way": "Only two counts matter: crews k and lone workers m. Meetings that change nothing can be skipped, so follow joinings; each lowers k by one, 2340 joinings in all. Among possible joining pairs there are m(m−1)/2 pairs of two loners, removing 2 loners, and m(k−m) pairs of one loner with a crew, removing 1. The average number removed is therefore 2(k−1)/(2k−m−1). Put K=k−1 and M=m−1 and treat these large counts as changing smoothly: dM/dK = 2K/(2K−M). Now set M=K(1−w). This turns into (1+w)dw/(1+w²) = −dK/K, so arctan w + ½ln(1+w²) + ln K stays constant. At the start M=K=4679, so w=0. At the end K=2339, hence arctan w + ½ln(1+w²) = ln(4679/2339) = 0.6934. Trial and error gives w=0.599. So m = 1 + 2339×(1−0.599) = 938 lone workers.",
+"reaches": 938.1922,
+"neglected": "Chance scatter of the number of loners around its average, and the stepwise nature of the joinings.",
+"writer": 2
+},
+{
+"id": 133,
+"way": "A seat stays empty exactly when it is called after both neighbours, because a neighbour called earlier always sits down (this seat being still free). So of three seats the middle one is last, and empty, with chance 1/3; two adjacent seats can never both be empty. A guest remains if both neighbouring seats are occupied, or both empty. Take five seats in a row, a b c d e, to settle the middle one, c; all 120 calling orders are equally likely. Both b and d are empty when b comes after a and c, and d after c and e: 16 orders, chance 2/15, and then c is surely occupied. All of b, c, d are occupied when none is empty. At least one is empty with chance 1/3+1/3+1/3 − 2/15 (only b and d can coincide), so all occupied has chance 2/15. A seat keeps its guest with chance 4/15: 5880×4/15 = 1568 seats.",
+"reaches": 1568.0,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 140,
+"way": "Count in rounds from one delivery to the next; each starts with 192 kilos and nothing on the way, so all rounds are alike. Measure stock in units of 96, one day's largest need, and let u(x) be the average number of days needed to empty a stock x. One day passes, then whatever remains must be emptied: u(x) = 1 + the integral of u over remainders from x−1 (or 0) to x. Up to x=1 this gives u'=u, so u=e^x. From 1 to 2 it gives u' = u(x) − e^(x−1), solved by u = e^x (1 − (x−1)/e). So a full store, x=2, lasts e²−e = 4.671 days. The order placed that evening arrives on the third morning, leaving 2 empty days: a round is 6.671 days. Needs average 48 kilos a day whatever the stock, and each round exactly 192 are supplied. Missing per day = 48 − 192/6.671 = 19.22 kilos.",
+"reaches": 19.2177,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 141,
+"way": "Count in units of 24 tonnes. Only the stock left overnight matters; it lies between 0 and 1. A delivery exceeds y with chance e^-y, and once it exceeds any level, the excess again averages 1. Guess that the overnight stock is spread evenly, density C, below 1, with a lump P exactly at 1 (bunker was filled and one load taken). Check: a new level y below 1 comes either from no departure (old x below y, delivery y−x), giving C(1−e^-y), or from a departure (delivery y+1−x), giving e^-y (C(1−1/e)+P). This stays equal to C for every y only if P=C/e. The new lump is the chance of reaching 2, the average of e^-(2−x), which also gives C/e. So the shape repeats itself. Total C+P=1 gives P = 1/(e+1). Ice is lost with chance P, on average one unit then: 24/(e+1) = 6.45 tonnes a day.",
+"reaches": 6.4546,
+"neglected": "",
+"writer": 2
+},
+{
+"id": 145,
+"way": "In units of 128 litres: daily need is even on 0-1, a tanker brings 2. Nothing is ordered until the store is empty, so every round is alike: it starts with exactly 2, runs until the total need passes 2, then stands empty for two days. The expected number of days for need to pass a total x is found by counting: add the chances that n days stay under x. Up to 1 that chance is x^n/n!, total e^x. Between 1 and 2, remove cases where one day alone exceeds 1: (x^n - n(x-1)^n)/n!, total e^x - (x-1)e^(x-1). At x = 2 that is e^2 - e = 4.671 days. Each day averages half a unit, so the total need by then averages 2.335; only 2 was there, so 0.335 is missed on the emptying day. The two waiting days miss 2 x 0.5 = 1 more. Per round: 1.335 missed in 4.671 + 2 = 6.671 days, that is 0.2002 units or 25.62 litres a day.",
+"reaches": 25.6236,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 149,
+"way": "In loads of 18 sacks: shed 4, mean delivery 1, stock after collection 0 to 3. An overflow's excess averages one load, so daily loss equals q, the chance of ending at exactly 3. Let T(v) be the long-run chance that stock exceeds v. Tonight's stock exceeds v if stock plus delivery exceeds v+1: either yesterday's stock already did, chance T(v+1), or the delivery carried it over. With no memory, the second chance equals the density of the sum at v+1. So T(v) = T(v+1) - T'(v), with T = 0 from 3 on. Solve downward from T(3-) = q: on 2-3, T = q e^(3-v); on 1-2, T = q(e^(3-v) - (2-v)e^(2-v)); on 0-1, with s = 1-v, T = q e^s (e^2 - e - e s + s^2/2). Stock ends empty only from y below 1 with delivery under 1-y: 1 - T(0) = integral over 0-1 of e^(y-1)(1-T(y)). This gives q = e^-1/(e^3-3e^2+2e-1/6) = 0.1154, so 2.077 sacks a day.",
+"reaches": 2.0769,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 152,
+"way": "For the rest of a round only two things matter: how many places x the attendant is from his starting loom (plus one way, minus the other) and which way he faces, h (+1 or −1). Call T(x,h) the average number of walks from one loom to the next still to come.\n\nWith chance 1/4 he keeps h and reaches x+h; with chance 3/4 he turns and reaches x−h, facing −h. So\n\nT(x,h) = 1 + 1/4 T(x+h,h) + 3/4 T(x−h,−h).\n\nHe can only reach place +6 facing plus, and −6 facing minus, so T is zero there.\n\nTry T = A − kx² + mhx. Putting it in, the x² terms cancel. Matching the hx terms gives m = 2k/3, and matching the plain numbers gives k = 1 + m. So k = 3 and m = 2. At the end, A − 108 + 12 = 0, so A = 96.\n\nAt the start x = 0: 96 walks, and 96 × 6 = 576 minutes.",
+"reaches": 575.9999999999998,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 153,
+"way": "Count in deliveries (26 litres); demand is even between 0 and 2. Each morning only two leftovers matter: yesterday's milk x and the day-before's y. Yesterday's thirst D alone fixes x = 1-D if D<1, else 0: so x is 0 half the time, otherwise even on 0 to 1. Let z be yesterday morning's x, same spread. If D<1 (half the days), x is even on 0-1 and y=z. If D>1, x=0 and y=z minus an even 0-1 excess, floored at 0. Today's waste: under thirst 1, all of y; otherwise the excess e over 1 uses x first, then y, leaving y-(e-x), between 0 and y. Average over e: waste = y/2 + [x y + integral of (y-s) for s from 0 to min(y,1-x)]/2. Average this. First case: z=0 gives nothing; z even (chance half) gives 7/16, so 7/32. Second case: x=0, waste y/2+y^2/4; y has density (1-y)/2, giving 5/96. Mean of the two cases: (21/96+5/96)/2 = 13/96 of 26 = 3.52 litres.",
+"reaches": 3.5208,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 155,
+"way": "Count prices as fractions of 24. Only the third price and the six after it matter. The manager is still waiting after j-1 offers only if the j prices from the third onward have risen every time. All orders of j random prices are equally likely, so that has chance 1/j! (j! = 1 x 2 x ... x j), and the latest of them is then the highest of j random prices. He buys at offer j if the new price falls below that highest value m. This has chance m, and the price then averages m/2, so it contributes m x m/2. The highest of j random prices has average square j/(j+2). So offer j contributes (1/j!) x j/(j+2) / 2. Add this for j = 1 to 6: 0.16667, 0.12500, 0.05000, 0.01389, 0.00298, 0.00052. If all seven prices rise, he pays the last, the highest of seven, averaging 7/8, with chance 1/5040: 0.00017. Total 0.35923, times 24 is 8.62 euros.",
+"reaches": 8.6214,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 159,
+"way": "The middle piece can never be more than half of what was cut: it and the longest piece together are at most the whole, and the longest is at least as long. So after the very first pair of cuts the kept piece is 23 cm or less, and the work stops. Only the average middle piece of one cutting is needed. As a share of the strip, the three pieces are all equally likely combinations adding to 1. The chance that one given piece exceeds x, and another too, is (1-2x)^2; all three exceed x with chance (1-3x)^2 when x is below 1/3. The middle piece exceeds x when at least two do: 3(1-2x)^2 - 2(1-3x)^2, the last term dropping out above 1/3. Its rate of fall shows how the middle length is spread: 12x up to 1/3, then 12(1-2x) up to 1/2. Averaging x over this gives 4/27 + 7/54 = 5/18. So the piece is 46 x 5/18 = 12.78 cm.",
+"reaches": 12.7778,
+"neglected": "",
+"writer": 0
+},
+{
+"id": 161,
+"way": "All that matters for the rest of a run is the robot's distance x from its starting slot (plus one way, minus the other) and its heading h (+1 or −1). Call T(x,h) the average number of moves still to come.\n\nWith chance 3/4 it keeps h and goes to x+h; with chance 1/4 it turns about and goes to x−h with heading −h. So\n\nT(x,h) = 1 + 3/4 T(x+h,h) + 1/4 T(x−h,−h).\n\nIt can only arrive at slot +9 heading plus, and at −9 heading minus, so T is zero there.\n\nTry T = A − kx² + mhx. Putting it in, the x² terms cancel. Matching the hx terms gives m = −2k, and matching the plain numbers gives k = 1 + m. So k = 1/3 and m = −2/3. At the end, A − 27 − 6 = 0, so A = 33.\n\nAt the start x = 0, so either heading gives 33 moves, and 33 × 24 = 792 seconds.",
+"reaches": 792.0,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 163,
+"way": "Measure in net widths. Possible left ends fill about 399 widths, so tries per width of wire number t = 1200/399 = 3.008; treat t as a clock running evenly. Follow P, the chance that a chosen stretch of length h (at least one width) is still wholly bare; a net goes on exactly when its own width is bare. The stretch is spoiled by a try landing wholly inside (h-1 places), or one sticking out by y (between 0 and 1) at either side, which hangs only if length h+y was bare. So dP/dt = -(h-1)P - 2 x (sum of P(h+y) over y from 0 to 1). P = F(t)e^-(h-1)t fits, with F'/F = -2(1-e^-t)/t. Thus F = exp(-2 I), I(t) = integral of (1-e^-u)/u. Nets arrive on each width of wire at rate F, so the covered fraction is the integral of F up to t. Weighting heights 1,4,2,...,4,1 (12 steps; 6 inside for I) gives 0.6436; times 18400 = 11842 cm.",
+"reaches": 11841.6298,
+"neglected": "The two wire ends (they change the total by about 0.1%) and the difference between exactly 1200 tries and an even random stream of them.",
+"writer": 3
+},
+{
+"id": 166,
+"way": "Follow only the fraction x of the dough that one round keeps. The longest of three pieces has spread 18x−6 for x from 1/3 to 1/2, and 6(1−x) from 1/2 to 1; its average is 11/18. Each round lowers the logarithm of the length by −ln x, on average s = the integral of (−ln x) times that spread = 0.5192. Starting far above 9 cm, the rounds' starting lengths fall evenly on the logarithmic scale, so a length between L and L+dL is met with chance dL/(sL). Such a piece ends the job if xL is 9 or less, leaving xL. Add up over all L above 9: for a given x, L runs from 9 to 9/x, and xL times dL/(sL) totals 9(1−x)/s. Average over x: final length = 9 × (1 − 11/18) / s = 9 × 0.3889 / 0.5192 = 6.74 cm.",
+"reaches": 6.7415,
+"neglected": "The leftover influence of the 54 cm start; the start is treated as very far above 9 cm.",
+"writer": 2
+},
+{
+"id": 169,
+"way": "Only the order of tries matters. A hook stays bare only if both neighbours already carry lamps when it is tried. A neighbour tried before it always gets a lamp, because this hook is then still bare. So a hook stays bare exactly when it comes last of itself and its two neighbours: chance 1/3. Lamps hung: 2/3 of the hooks.\n\nA lamp is taken down when both neighbouring hooks are bare. Call five hooks in a row a, x, b, y, c. We need x later than a and b, and y later than b and c. (The middle lamp is then hung.) Give each hook a random time between 0 and 1. For a given time b, the chance that x is later than both a and b is (1 − b²)/2, and the same for y. Averaging (1 − b²)²/4 over b gives (1 − 2/3 + 1/5)/4 = 2/15.\n\nLamps left: 2760 × (2/3 − 2/15) = 2760 × 8/15 = 1472.",
+"reaches": 1472.0,
+"neglected": "",
+"writer": 1
+},
+{
+"id": 174,
+"way": "Scale prices to run from 0 to 1. She goes on only while quotes keep rising from the third one. So she books quote 3+m (m from 1 to 6) exactly when the m quotes numbered 3 to 2+m are in rising order and the next is cheaper than the last of them. The chance that m even draws are rising with the top one near y is y^(m-1)/(m-1)! per unit of y (all below y, and only one order in (m-1)! counts). The next quote t must be under y; its price summed over those cases is y^2/2. Integrating y^(m+1)/(2(m-1)!) over 0 to 1 gives 1/(2(m-1)!(m+2)): 1/6, 1/8, 1/20, 1/72, 1/336, 1/1920. One case is left: all seven quotes 3 to 9 rise, and she pays the ninth, the top of seven: integral of y x y^6/6! = 1/5760. Total 0.35923, times 38 = 13.65 euros.",
+"reaches": 13.6506,
+"neglected": "",
+"writer": 3
+},
+{
+"id": 179,
+"way": "Only two numbers matter: T teams and s clerks still alone, since any larger team behaves like any other. Draws between two large teams change nothing and can be skipped. Every join lowers T by 1.\n\nThe pairs that join number s(s−1)/2 (two singles) and s(T−s) (a single and a large team). So a join uses two singles with chance about s/(2T−s), otherwise one. Thus each join removes on average 1 + s/(2T−s) = 2T/(2T−s) singles.\n\nWrite u = s/T, the share of teams that are single clerks. Then\n\nT du/dT = (u² − 2u + 2)/(2 − u).\n\nPut w = u − 1 and add up the small changes, starting at T = 4440, w = 0:\n\narctan w − ½ ln(1 + w²) = ln(T/4440).\n\nAt T = 2220 the right side is ln ½ = −0.6931. Trial values (angle in radians) give w = −0.5991, so u = 0.4009 and s = 0.4009 × 2220 = 889.9 clerks.",
+"reaches": 889.9,
+"neglected": "Chance scatter is ignored (singles follow their average change, join by join, treated as smooth), and s−1 is taken as s.",
+"writer": 1
+}
+]

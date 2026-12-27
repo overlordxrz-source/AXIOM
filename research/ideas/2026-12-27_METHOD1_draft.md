@@ -18,3 +18,14 @@
 - **Methods** are being written now (material only, no solver asked) by four agents who get story and known number, not the question it will serve, and may not say what would change under other rules.
 - **Solvers without the project's frame** (no project rules, no commit titles), else the run is void; no results in commit titles while calls are to come.
 - **The call is the unit.** SHELF2's two draws of the same arm differed by a factor of two, so more than two draws, and the arms of a group are asked side by side.
+
+## Design as decided at 07:57 (to be registered; program `experiments/shelf/method1.py` not written yet)
+- **Ways:** 45 written ([ways](../../results/METHOD1/ways.json)), own numbers within 1.1% of the known ones. One writer (texts of `writer` 2) asked an adviser although told not to: the texts are material, their truth is what is checked. **Being checked now** (workflow `wf_32d3c851-24d`, files in the scratchpad `method1/`: `check0/1.json`, `rate0/1.json`): two agents carry out every way as written and simulate the story; two others judge, blind, how much of the way carries over to its question (0 to 3).
+- **Solver frame:** `agentType: 'Explore'`, model haiku, effort medium: a probe showed no project rules and no commit titles (only the folder's name and the list of skills). Check every transcript for the words HRLR, SHELF, METHOD1: found → call void.
+- **Arms (4):** *alone*; *number* (near story + its number); *method* (the same + the way); *placebo* (story + number + way of another kind). Same head in the three arms with notes: the note's number is never the answer, at least one rule differs, use what helps.
+- **Calls of 6 questions, 6 different kinds; placebo notes come from the other 6 kinds,** so that no note helps another question of the call. 8 calls a draw and arm, 3 draws: 96 calls. Arms of one group are asked side by side, order of arms turning.
+- **Groups by carry-over:** the 24 questions with the higher mean judgement in 4 calls, the 24 lower in the other 4 (ties by lot).
+- **Price:** written tokens + a fifth of the tokens read (frame left out), call by call, against each rival; unit = call; every draw printed separately.
+- **Limits:** *method carries over* = against each of *alone*, *number*, *placebo*: price at most .75, range below 1, below 1 in every draw, and right at most .05 less often (range above -.15); **or** right at least .10 more often than each (range above 0, sign the same in every draw) at a price of at most 1.10. Else no. Second question, decides nothing about the first: is the saving (method against placebo) larger in the high half than in the low half?
+- **Harm:** answers within 4% of the near relative's number after conversion.
+- **Before the first call:** program tested on made-up solvers, registration, forecasts, no results in commit titles until all calls are in.
