@@ -18,7 +18,7 @@ Beside, no label: true and half against foreign; true against *misleading* ones 
 **Forecast:** A by itself: TELLS (either form) .40, KIND ONLY .50. A with alternatives: TELLS (either form) .50, beyond words .30. True before misleading ones .75 or more in A: .65.
 **Limits:** old texts, written from the rules by language models; one model; no solving here.
 
-## Result (27 December 2026, 16:52; run and read once as registered, [score](../../results/THREE1/score.txt)): four times **TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS.** Not reviewed.
+## Result (27 December 2026, 16:52; run and read once as registered, [score](../../results/THREE1/score.txt)): four times **TELLS TRUE FROM HALF, NOT SHOWN BEYOND WORDS.** ~~Not reviewed.~~ [Reviewed](../reviews/REVIEW_READER1_THREE1.md) 17:00: **established with caveats** (labels and numbers hold; sentences struck through below went too far).
 114 texts, 15,972 tokens. Share of cases in which the true note stands before the other (blind .5):
 |question|signal|true before half|less shared words|true before foreign|half before foreign|true before misleading|
 |---|---|---|---|---|---|---|
@@ -27,11 +27,11 @@ Beside, no label: true and half against foreign; true against *misleading* ones 
 |A, alternatives on the table|step 29|.688 [.512, .863]|+.007 [-.239, +.253]||||
 |B, alternatives on the table|step 29|**.854 [.739, .970]**|+.160 [-.016, +.335]||||
 
-1. **Misleading links are mostly thrown out:** foreign notes that share *more* words with the question than the true note still stand behind it in 86 of 100. The kind of place is seen well (.92).
+1. ~~**Misleading links are mostly thrown out:**~~ Foreign notes that happen to share *more* words (two or three stems; none was written to mislead) stand behind the true one in 86 of 100 comparisons, but nearly four of the first six are still foreign and the *nearest* note is foreign in a third of the questions. The kind of place is seen well (.92), better than by words and by plain word vectors (+.10 to +.18).
 2. **Half links are told apart only weakly** (.65 to .69) when each text stands alone, and shared words do about as well (.61, .62). Among the first six of 38: .79 true and 1.32 half notes.
-3. **With the alternatives on the table it gets clear** (.85 in B), but plain word vectors (step 0) give .80 there and shared words .69: *what helps is comparing the alternatives, not the depth of the model.*
-**Decision, as registered:** words do this last job; the hidden space is not needed for it. It is needed for the kind.
+3. ~~**With the alternatives on the table it gets clear** (.85 in B), but plain word vectors (step 0) give .80 there and shared words .69: *what helps is comparing the alternatives, not the depth of the model.*~~ For told stories, which differ *only* in the rule sentence, comparing the alternatives makes it clear (.85; still .875 when nobody says which notes are sisters). For near notes it does not help (.69 against .68, and .60, not above blind, without being told the sisters). A lead of depth over word vectors (.80) is not shown.
+**Decision, as registered:** we go on with words for this last job; ~~the hidden space is not needed for it. It is needed for the kind.~~ that they do it *as well* is not shown (B: +.16 [-.02, +.34]).
 **Forecasts:** A tells .40 yes; A with alternatives beyond words .30 no; misleading .65 yes.
-**What it says about HRLR:** three sorts of link need three different things. *Misleading* ones: the hidden space, one look per text. *Half* ones: a list of alternatives compared with one another, cheap words suffice. *Whether the rule is true at all*: trying it. No single likeness score does all three.
+~~**What it says about HRLR:** three sorts of link need three different things. *Misleading* ones: the hidden space, one look per text. *Half* ones: a list of alternatives compared with one another, cheap words suffice. *Whether the rule is true at all*: trying it. No single likeness score does all three.~~ **What it says about HRLR:** *two ways of comparing the same states did two jobs.* Each text against a background of other texts shows the kind; the proposals for one story against each other show the rule. Whether a rule is true was not tested, nor whether one score could do both.
 **Next, not registered:** use it. A solver's own proposed rules are ordered by the shelf before the dear step (writing and running a program for each); counted is the whole bill until the true rule is found. A ceiling first: with six proposals ordering saves at most the five needless tries.
 **Limits:** as registered; intervals over 12 kinds; four labels read, none corrected for that.
