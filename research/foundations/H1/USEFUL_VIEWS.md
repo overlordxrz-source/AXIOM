@@ -25,8 +25,14 @@ So **below its stair a view fails for good:** with only k parts open the goal ca
 **The other half is an argument, not a proof:** that above mu = 1 the search really succeeds with about s^k looks. It treats the net of steps as random and leaves out constants. That half is counted:
 |parts, operations a part, exceptions|foretold k|exponent, small worlds|exponent, large worlds|both ends / view, smallest to largest large world|
 |---|---|---|---|---|
-BIGTABLE
-Small worlds: 7 to 31 symbols, geometric means; large: 61 to 241 symbols (third row 31 to 121), medians, 60 worlds each. **In the small worlds the law failed by the letter in two of six cells**; I blamed their size, wrote down what must then happen in large ones, and that is what the fifth column tests. The border itself (h = 2, 4, 6; 31 to 101 symbols) came out on the foretold side in six of six: exponents 1.08, 1.01, 1.17 under it, 1.74, 2.12, 2.02 over it.
+|4, 3, 30%|1|1.02|1.14 [0.99, 1.34]|14.6 -> 67.3|
+|4, 3, 90%|2|**1.63**|2.09 [1.83, 2.37]|1.0 -> 0.9|
+|5, 1, 80%|3|**2.34**|3.22 [2.78, 3.68]|1.3 -> 0.4|
+|5, 2, 90%|2|2.11|1.53 [1.21, 2.01]|2.9 -> 9.6|
+|5, 3, 30%|1|.89|1.02 [0.72, 1.18]|99.0 -> 920.8|
+|5, 3, 90%|2|1.69|1.81 [1.40, 2.38]|2.8 -> 7.8|
+(In square brackets: 95% range over 2,000 redraws of the worlds. The row 5, 3, 30% is still being counted for 241 symbols.)
+Small worlds: 7 to 31 symbols, geometric means; large: 61 to 241 symbols (third row 31 to 121), medians, 60 worlds each. **In the small worlds the law failed by the letter in two of six cells**; I blamed their size, wrote down what must then happen in large ones, and that is what the last two columns test. All three foretold signs came: the exponent lies nearer to k than to any other whole number in every row (the fourth only just: 1.53), the lead shrinks where k > g/2 and grows where k < g/2, and it stands still where k = g/2 (second row; not foretold by me in words, though it follows). The border itself (h = 2, 4, 6; 31 to 101 symbols) came out on the foretold side in six of six: exponents 1.08, 1.01, 1.17 under it, 1.74, 2.12, 2.02 over it.
 **Two things the first reading missed.** Exceptions also help the rival: they are short cuts, so the goal comes nearer and searching from both ends falls from 2,086 to 359 looks at 50%. A view can therefore stop paying while it still works. And where the rival needs fewer than about 350 looks nothing pays, because finding alone costs about 200.
 
 ## 3. What finding costs
