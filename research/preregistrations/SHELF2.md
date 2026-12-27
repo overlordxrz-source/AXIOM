@@ -1,0 +1,29 @@
+# SHELF2: does a link save work at the same quality? (27 December 2026)
+*Fixed by the commit that adds this file. No finder result has been looked at, no model has been asked for this test.*
+**Nearest tried:** [SHELF1](SHELF1.md) (same world; stopped at step 2: Claude Haiku alone gets 34 of 48 tries right, mostly derived, at about 7,000 written tokens a question), [LOOP1](LOOP1.md) (known laws, 155 of 160 right alone), E001 (rewriting a problem saved nothing clear), X2b (transfer saved no training steps). **Different now:** the *work* is measured, hidden thinking included, and set against the work without a link.
+**Which question:** HRLR, "never done: one run in which a system finds the link itself, throws out a false one and solves something with it"; and the owner's central question, a *more efficient* solution through a structure one already has. **Rivals:** any notes make the solver stop earlier; the solver takes the likeliest note without checking; shared words find the link just as well; reading the whole shelf does as well. **What changes:** *met* → next stage hands over a method, not a number. *Saves, but dear or misleading when nothing fits* → refusing is the wall. *Not met* → a link of this kind has no worth for this solver, and the loop of finder plus ready-made solver is dropped on this shelf.
+
+## Taken over unchanged from SHELF1
+The 192 stories and 48 builds, texts of questions and notes, answer form, "right" (within 4%), "a card is taken", the check against leaks, and the finder's step with its limits (*sees the build*, *sees the kind*, *not usable*, *needed*). Only the first is new to be run: `shelf1.py finder`. Not usable → no loop.
+
+## Steps and limits ([program](../../experiments/shelf/shelf2.py))
+1. **Finder**, as in SHELF1 step 4.
+2. **Which setting.** Haiku alone at *low* effort, the same 12 questions as in SHELF1, 4 draws. At most 1 of 4 right in at least 9 of 12 → **quality** decides, at low effort. Else → **price** decides, at medium effort. No third setting is tried.
+3. **Loop.** 48 questions, one per build, 2 draws, four calls of 12 a draw. **Every arm gets the same groups of questions**, clean of leaks for all short lists at once. Arms *five*, *without*, *alone* first; then *by words* and *everything* if the plan's limit allows, else they are left out and that is said.
+
+**Price.** Unit: the call (8 per arm). Work = `output_tokens` in the transcript of the call, hidden thinking included; ratios of arms call by call (geometric mean, 95% range). Share right: builds as units.
+
+|limit|what it rules out|
+|---|---|
+|*saves*: *five* writes at most .50 of *alone*, range below .75|no saving|
+|*good*: *five* is right at most .05 less often than *alone*, range above -.15|cheap and wrong|
+|*by the link*: in at least 40% of tries the whole chain is there (right number, true card named, a card of the same kind beside it refused), **and** useless notes do not give the same bargain: *five* writes at most .67 of *without* (range below 1) or is right at least .15 more often (range above 0)|any notes make it stop earlier|
+|*unmisled*: *without* is right at most .10 less often than *alone*|misleading connections|
+|*cheap*: *without* writes at most 1.25 of *alone*|nothing transfers, and looking costs too much|
+**Met:** all five. **Saves work, but dear or misleading when nothing fits:** the first three. **Not met:** else.
+**Quality** (only if step 2 says so): the limits of SHELF1 step 5, unchanged. The other of the two readings is printed beside and decides nothing.
+
+**Stated beforehand:** *saves* alone is nearly certain where the finder brings a true card, since copying is cheap; the weight lies on the other four. Reading is not in the price; words read stand beside every arm. A call with any other tool is left out in all arms' group. The small model's own work for the finder (about 5 minutes for 192 stories, once) is not in the price either.
+**Tried on made-up solvers** (`fake`): uses links and checks → met; uses links without checking → saves, but misleading; never uses a link → not met; any notes make it stop earlier → not met; weak on foot → decided by quality.
+**What it cannot show.** A true relative is the same process in other clothes: a number and a conversion are handed over, not a method. One solver, one world, writers who knew every rule. Nothing about VC.
+**Forecasts** (ledger): finder usable .65 (#446), needed .20 (#447), quality decides .35 (#448), met .30 (#449), *cheap* .60 (#450).

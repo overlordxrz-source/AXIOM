@@ -1,4 +1,4 @@
-# SHELF2, draft: does a link save work at the same quality? (27 December 2026, 06:47; not registered, nothing asked)
+# SHELF2, draft: does a link save work at the same quality? (27 December 2026, 06:47; not registered, nothing asked) → registered as [SHELF2](../preregistrations/SHELF2.md), 06:58
 **Why:** [SHELF1](../preregistrations/SHELF1.md), step 2: Haiku alone gets made-up processes right by thinking about 7,000 tokens a question. So "right or wrong" cannot show the use of a link; the price can. That is also closer to the owner's words: a *more efficient* solution by recognising a structure one already has.
 **Kept:** the 192 stories, builds, calls program, limits against leaks, finder figures (nobody has looked at any finder result).
 **Measure:** written tokens (hidden ones included, from the transcripts: largest `output_tokens` of the call) per question *and* share right, for every arm. Prediction to be fixed: *five* against *alone*.
