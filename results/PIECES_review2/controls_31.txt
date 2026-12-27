@@ -1,0 +1,10 @@
+mixed                                  direct finder claims a view in 200 of 200, it is the hidden one in 200 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 27932, with the claimed or listed view median 162 (20 worlds)
+by lot (as in the text)                direct finder claims a view in 0 of 200, it is the hidden one in 0 | list finder: hidden view in 0 of 20
+two parts, same amount                 direct finder claims a view in 200 of 200, it is the hidden one in 0 | list finder: hidden view in 0 of 20 | goals 6 away: memory median 101564, with the claimed or listed view median 221 (20 worlds)
+amount depends on another part         direct finder claims a view in 200 of 200, it is the hidden one in 200 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 91286, with the claimed or listed view median 209 (20 worlds)
+amount depends on both others          direct finder claims a view in 200 of 200, it is the hidden one in 200 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 112313, with the claimed or listed view median 208 (20 worlds)
+two parts, own tables                  direct finder claims a view in 0 of 200, it is the hidden one in 0 | list finder: hidden view in 20 of 20
+1 of 12 operations moves two parts     direct finder claims a view in 0 of 200, it is the hidden one in 0 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 40552, with the claimed or listed view median 190 (20 worlds)
+second part at 10% of places           direct finder claims a view in 2 of 200, it is the hidden one in 2 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 56170, with the claimed or listed view median 274 (20 worlds)
+second part at 30% of places           direct finder claims a view in 0 of 200, it is the hidden one in 0 | list finder: hidden view in 20 of 20 | goals 6 away: memory median 92270, with the claimed or listed view median 262 (20 worlds)
+python3 -B controls.py 31 200  34.74s user 0.08s system 99% cpu 34.827 total

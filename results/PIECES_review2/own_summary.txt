@@ -1,0 +1,87 @@
+== own_31_1_400.txt 400 worlds
+  mem         mean         425 median        390 10-90%       177       732
+  randorder   mean        5272 median        782 10-90%        65     13957
+  lastfirst   mean       30039 median      24348 10-90%      1382     64073
+  restarts    mean         805 median        531 10-90%        81      1875
+  shown       mean        1526 median        794 10-90%        72      3667
+  wrong       mean        1601 median        860 10-90%       109      3720
+  twoended    mean          72 median         56 10-90%        27       129
+  commute     mean         441 median        440 10-90%       424       460
+  view        mean          34 median         34 10-90%        31        36
+  viewscored  mean          29 median         30 10-90%        26        33
+  list_full   mean       35748 median      35748 10-90%     35748     35748
+  list_early  mean       10835 median      11137 10-90%      8960     12148
+  full1       mean       11916 median      11916 10-90%     11916     11916
+  early1      mean        8251 median       8376 10-90%      7198      9150
+  commute groups right 400 | list right with 3 probes 400 early gives same 400 | right with 1 probe 400
+  mem/(view+36): ratio of means 6.1, median of ratios 5.6, 10-90% 2.6 10.2
+  randorder/(view+36): ratio of means 75.6, median of ratios 11.2, 10-90% 0.9 193.8
+  lastfirst/(view+36): ratio of means 430.9, median of ratios 348.2, 10-90% 19.8 926.9
+  twoended/(view+36): ratio of means 1.0, median of ratios 0.8, 10-90% 0.4 1.9
+  commute/(view+36): ratio of means 6.3, median of ratios 6.4, 10-90% 6.0 6.6
+  shown/(view+36): ratio of means 21.9, median of ratios 11.5, 10-90% 1.0 52.7
+== own_31_2_300.txt 300 worlds
+  mem         mean       33158 median      32002 10-90%     19655     46116
+  randorder   mean       23574 median      15142 10-90%      3022     56477
+  lastfirst   mean       33973 median      28286 10-90%      5994     67347
+  restarts    mean      144551 median      78120 10-90%     13302    378294
+  shown       mean       48115 median      37090 10-90%      6299    105678
+  wrong       mean       48391 median      38231 10-90%      6141    104244
+  twoended    mean        1030 median        969 10-90%       548      1546
+  commute     mean         886 median        884 10-90%       692      1087
+  view        mean         139 median        136 10-90%        90       195
+  viewscored  mean         114 median        112 10-90%        76       156
+  list_full   mean       35748 median      35748 10-90%     35748     35748
+  list_early  mean       10715 median      11014 10-90%      8767     12174
+  full1       mean       11916 median      11916 10-90%     11916     11916
+  early1      mean        8186 median       8368 10-90%      7039      9131
+  commute groups right 300 | list right with 3 probes 300 early gives same 300 | right with 1 probe 300
+  mem/(view+36): ratio of means 189.3, median of ratios 187.0, 10-90% 137.1 236.7
+  randorder/(view+36): ratio of means 134.6, median of ratios 87.3, 10-90% 17.3 331.5
+  lastfirst/(view+36): ratio of means 194.0, median of ratios 159.7, 10-90% 35.1 432.9
+  twoended/(view+36): ratio of means 5.9, median of ratios 5.6, 10-90% 3.7 8.3
+  commute/(view+36): ratio of means 5.1, median of ratios 5.1, 10-90% 4.0 6.3
+  shown/(view+36): ratio of means 274.7, median of ratios 202.7, 10-90% 36.7 655.7
+== own_53_2_200.txt 200 worlds
+  mem         mean       53543 median      52524 10-90%     30826     79807
+  randorder   mean      100261 median      64888 10-90%      5339    254406
+  lastfirst   mean      145903 median     120969 10-90%     20870    312374
+  restarts    mean      151506 median      91782 10-90%      9486    384966
+  shown       mean      102872 median      84012 10-90%     13056    216560
+  wrong       mean       86893 median      60286 10-90%      9928    195971
+  twoended    mean        1121 median       1082 10-90%       629      1655
+  commute     mean        1109 median       1126 10-90%       833      1380
+  view        mean         145 median        141 10-90%        93       204
+  viewscored  mean         126 median        120 10-90%        88       171
+  list_full   mean      103068 median     103068 10-90%    103068    103068
+  list_early  mean       28067 median      28557 10-90%     23905     31236
+  full1       mean       34356 median      34356 10-90%     34356     34356
+  early1      mean       23645 median      23992 10-90%     20657     25904
+  commute groups right 200 | list right with 3 probes 200 early gives same 200 | right with 1 probe 200
+  mem/(view+36): ratio of means 295.7, median of ratios 289.0, 10-90% 218.0 385.7
+  randorder/(view+36): ratio of means 553.7, median of ratios 348.3, 10-90% 28.0 1570.4
+  lastfirst/(view+36): ratio of means 805.7, median of ratios 652.7, 10-90% 120.2 1773.9
+  twoended/(view+36): ratio of means 6.2, median of ratios 6.0, 10-90% 3.9 8.9
+  commute/(view+36): ratio of means 6.1, median of ratios 6.2, 10-90% 4.9 7.8
+  shown/(view+36): ratio of means 568.1, median of ratios 474.0, 10-90% 94.5 1255.7
+== own_53_3_150.txt 150 worlds
+  mem         mean      728154 median     727906 10-90%    543443    921353
+  randorder   mean      191284 median     166690 10-90%     29589    379831
+  lastfirst   mean      158059 median     128110 10-90%     16862    344120
+  shown       mean      569376 median     505124 10-90%     86832   1079086
+  wrong       mean      487568 median     433270 10-90%     35880    969262
+  twoended    mean       17566 median      16146 10-90%     11488     26288
+  commute     mean        4342 median       4298 10-90%      3256      5531
+  view        mean         839 median        827 10-90%       490      1222
+  viewscored  mean         556 median        540 10-90%       354       767
+  list_full   mean      103068 median     103068 10-90%    103068    103068
+  list_early  mean       27833 median      28170 10-90%     23579     31435
+  full1       mean       34356 median      34356 10-90%     34356     34356
+  early1      mean       23425 median      23553 10-90%     20579     25903
+  commute groups right 150 | list right with 3 probes 150 early gives same 150 | right with 1 probe 150
+  mem/(view+36): ratio of means 832.0, median of ratios 856.2, 10-90% 685.3 1071.5
+  randorder/(view+36): ratio of means 218.6, median of ratios 183.1, 10-90% 45.8 514.8
+  lastfirst/(view+36): ratio of means 180.6, median of ratios 152.8, 10-90% 19.7 449.1
+  twoended/(view+36): ratio of means 20.1, median of ratios 21.2, 10-90% 13.4 28.7
+  commute/(view+36): ratio of means 5.0, median of ratios 5.0, 10-90% 3.8 6.7
+  shown/(view+36): ratio of means 650.6, median of ratios 607.5, 10-90% 103.3 1301.9

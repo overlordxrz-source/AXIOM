@@ -1,0 +1,18 @@
+means over 200 worlds (100 at depth 8, 9); bill in looks and in "one multiplication-and-addition = 1", the unit of the direct finder; scoring a new place in the view = 9 (3 products of 3), or 3 if only the moved part is scored anew
+p depth | memory randorder twoended commutingF | view: looks, new places scored | direct finder bill as in the text (36+159+looks), with scoring 9, with scoring 3 | list in full, giving up early (sums of 3 products) | by parts, looks | direct pays against memory in % of worlds: text bill, with scoring 9 ; against two-ended: text bill, scoring 9
+31 1 | 6 6 6 416 | 6, 5 | 201, 246, 216 | 35748, 11020, with 1 probe 8403 | 2 | 0 0 ; 0 0   (commuting ok 200/200)
+31 2 | 55 2905 16 427 | 20, 18 | 215, 375, 269 | 35748, 10839, with 1 probe 8264 | 5 | 0 0 ; 0 0   (commuting ok 200/200)
+31 3 | 410 6440 71 442 | 34, 29 | 229, 493, 317 | 35748, 10846, with 1 probe 8301 | 7 | 71 33 ; 0 0   (commuting ok 200/200)
+31 4 | 2604 11563 134 523 | 58, 51 | 253, 710, 405 | 35748, 10789, with 1 probe 8256 | 17 | 100 100 ; 1 0   (commuting ok 200/200)
+31 5 | 10735 18576 575 676 | 94, 80 | 289, 1005, 528 | 35748, 10702, with 1 probe 8208 | 25 | 100 100 ; 96 6   (commuting ok 200/200)
+31 6 | 32638 24691 972 900 | 139, 113 | 334, 1354, 674 | 35748, 10905, with 1 probe 8276 | 34 | 100 100 ; 100 11   (commuting ok 200/200)
+53 1 | 6 6 6 504 | 6, 5 | 201, 245, 216 | 103068, 27621, with 1 probe 23339 | 2 | 0 0 ; 0 0   (commuting ok 200/200)
+53 2 | 59 7197 16 514 | 21, 19 | 216, 386, 273 | 103068, 27737, with 1 probe 23279 | 5 | 0 0 ; 0 0   (commuting ok 200/200)
+53 3 | 470 16900 78 534 | 34, 31 | 229, 509, 322 | 103068, 27503, with 1 probe 23225 | 8 | 84 35 ; 0 0   (commuting ok 200/200)
+53 4 | 3012 30221 128 616 | 57, 52 | 252, 724, 409 | 103068, 28071, with 1 probe 23636 | 16 | 100 100 ; 0 0   (commuting ok 200/200)
+53 5 | 14078 68979 610 767 | 98, 88 | 293, 1085, 557 | 103068, 28115, with 1 probe 23624 | 26 | 100 100 ; 97 6   (commuting ok 200/200)
+53 6 | 55598 94785 1122 1132 | 155, 133 | 350, 1543, 748 | 103068, 27713, with 1 probe 23349 | 37 | 100 100 ; 100 8   (commuting ok 200/200)
+53 7 | 153870 133011 3822 1876 | 254, 212 | 449, 2359, 1086 | 103068, 27768, with 1 probe 23428 | 64 | 100 100 ; 100 87   (commuting ok 200/200)
+53 8 | 372666 186865 6702 2903 | 472, 359 | 667, 3901, 1745 | 103068, 27419, with 1 probe 23181 | 94 | 100 100 ; 100 96   (commuting ok 100/100)
+53 9 | 686478 195100 16778 4150 | 777, 525 | 972, 5697, 2547 | 103068, 28163, with 1 probe 23642 | 119 | 100 100 ; 100 100   (commuting ok 100/100)
+python3 -B depth.py  8.27s user 0.07s system 96% cpu 8.648 total
