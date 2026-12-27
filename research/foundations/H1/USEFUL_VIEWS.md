@@ -1,0 +1,44 @@
+# When is a view with exceptions still worth having, and what does it cost to find? (27 December 2026, 19:58)
+**Status:** derived by the primary session, counted in made-up worlds, forecasts and failures in [VIEWS1](../../preregistrations/VIEWS1.md). **NOT REVIEWED.**
+**Question** ([the owner and Astra, 19:35](../../directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)): "Under what conditions does a representation remain useful despite exceptions? How cheaply can a solver recognize its usefulness without already knowing the underlying decomposition?" It starts from the reviewer's counterexample to [KNOWN_PIECES, section 6](KNOWN_PIECES.md): with 1 of 12 operations moving two parts my finder failed in 200 of 200 worlds, although the view was worth a great deal.
+
+**Words.** A *view* is a way of writing down the state. It has g *parts*, each with s possible values; h operations belong to each part. A *clean* step changes only its own part; an *exception* also throws a second part. e = share of exceptions. *Look* = finding out what one operation does at one place. *Both ends* = searching from the start and backwards from the goal until they meet: the strongest rival that knows no view.
+
+## 1. The counterexample, answered
+The finder failed because it insisted that *all* changes made by one operation point the same way. If instead the observed changes **vote** and the most common directions win, the view is found in 100 of 100 worlds (31 symbols) and 40 of 40 (53), with 36 looks and 159 sums. Whole bill, finding included: **497 against 2,335** for both ends, and 712 against 5,321 in the larger world.
+
+## 2. When a view survives: the staircase
+Keep k parts open and leave the other g - k as they are, already right. An operation of an open part can be used if it is clean or if the part it throws is open too, that is with chance (1 - e) + e(k - 1)/(g - 1). Long ways exist among places with at most k parts wrong if on average more than one usable step leads on (the usual border for random nets). So the view's *width* is
+
+**k(e) = the smallest k with k·h·[(1 - e) + e(k - 1)/(g - 1)] > 1**
+
+and going by "most parts right first" costs about s^k looks, against s^g with memory only and about s^(g/2) from both ends.
+
+- **Exceptions do not break a view, they widen it, one stair at a time.** The first stair ends at e = 1 - 1/h: with 4 operations a part a view may be wrong at three quarters of all places and still split the question completely.
+- **In large worlds a view beats searching from both ends exactly if k(e) < g/2.** Three parts: only on the first stair. Five parts: also on the second.
+- *(Derived, not counted:)* if **every** operation always moves two parts, k is only about the root of g/h. With many parts even such a view, without one clean step, should be worth a lot.
+
+This is an argument, not a proof: it treats the net of steps as random and leaves out constants.
+|parts, operations a part, exceptions|foretold k|exponent, small worlds|exponent, large worlds|both ends / view, smallest to largest large world|
+|---|---|---|---|---|
+BIGTABLE
+Small worlds: 7 to 31 symbols, geometric means; large: 61 to 241 symbols (third row 31 to 121), medians, 60 worlds each. **In the small worlds the law failed by the letter in two of six cells**; I blamed their size, wrote down what must then happen in large ones, and that is what the fifth column tests. The border itself (h = 2, 4, 6; 31 to 101 symbols) came out on the foretold side in six of six: exponents 1.08, 1.01, 1.17 under it, 1.74, 2.12, 2.02 over it.
+**Two things the first reading missed.** Exceptions also help the rival: they are short cuts, so the goal comes nearer and searching from both ends falls from 2,086 to 359 looks at 50%. A view can therefore stop paying while it still works. And where the rival needs fewer than about 350 looks nothing pays, because finding alone costs about 200.
+
+## 3. What finding costs
+- **It does not grow with the world.** 36 to 43 looks up to 50% exceptions, about 75 to 96 at 70%, about 350 to 400 at 90%, the same with 31, 53 and 101 symbols, while the saving grows with every symbol. So for each view on a low enough stair there is a size of question from which on finding it pays.
+- **Exceptions that scatter do little harm, exceptions that are regular do much.** If an operation throws now this, now that, the wrong directions share the votes. If it always moves the *same two* parts, there is no clean direction to vote for: with every operation like that the vote finds the view in 2 of 100 worlds, and with 6 of 12 it misses it in 6 of 40 although the view is worth having there. **So my claim "every useful view can be found in few looks" is withdrawn.** A vote over pairs of changes finds nearly all of them, but costs 5,800 sums and more and hardly ever paid (once in 42 rows).
+- **Not in the bill:** I told the finder that the parts are mixed by plain sums and that there are three. That is knowledge of the *sort* of view.
+
+## 4. Need a solver know beforehand that a view is good?
+**No.** Work by the view and by the best other way in turn. *The cost is at most twice the cheaper of the two, plus what finding cost.* (Proof: whichever is cheaper is done when the other has used as many looks.) Every step is a real look, so a false view wastes time and never gives a false answer. In a large question the bet costs a factor of 2 at worst and wins a power of s.
+**Signs to be had beforehand,** without knowing the parts (hidden view, 17 kinds of world, rank correlation with the saving; *looked at afterwards*): how much of the view a step leaves alone .92 and .91; cost of shallow practice questions the solver sets itself -.98 and -.94. **Both fail with locks** (an operation works only while another part stands right): .65 and -.70 to -.73. With locks shallow questions are cheap in *every* view, right or wrong. Practice on easy questions then says nothing about hard ones.
+
+## 5. VC, HRLR, Before the Ding: what is and is not connected
+- **VC** (which way is cheapest is decided by the build): here yes, and by a number, k against g/2. The best way changes from "by the view" to "from both ends" where k crosses g/2. Built worlds only.
+- **HRLR** (finding the view): possible here at a price that does not grow with the world, *if the sort of view is known*. Which sort to look for is the part a far field could supply; tested separately in [PURE1](../../preregistrations/PURE1.md).
+- **Before the Ding** (progress visible before the answer): visible progress goes with the saving (.85 and .80), but it is known only after solving, is partly true by construction, and the same visibility (.73 to .75) stands beside savings from .2 (a loss) to 2.8. **By the rule fixed beforehand: no general connection shown.** Useful view and visible progress are not the same thing; locks tear them apart.
+
+## 6. Limits and relatives
+Worlds built by me; goals by lot; exceptions by chance and only one extra part; in section 2 the view is given; searching with the view from both ends at once was not tried and may be cheaper still. Nothing here is about language models.
+**Known elsewhere:** the border is that of random nets and branching processes. A *width* in which the cost of planning is exponential, and goals solved one after the other, are known from planning ([Lipovetzky and Geffner 2012](https://gwern.net/doc/reinforcement-learning/model/2012-lipovetzky.pdf), search summary only). I did not find, and did not search widely for, the formula for k(e). Novelty unconfirmed.
