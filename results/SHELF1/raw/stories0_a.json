@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "story": "In our kitchen 840 gnocchi go into one huge pot, all of them loose. As the water moves, two lumps bump into each other; a loose gnocco counts as a lump of its own. It is always just two at a time, and every pair of lumps in the pot is equally likely to be the pair. If at least one of the two is a loose gnocco, they stick and stay one lump. If both are already clumps of two or more, they bounce apart. This goes on until only 560 lumps, loose ones included, are left, and then we drain the pot.",
+  "question": "How many gnocchi are still loose when we drain the pot?",
+  "unit": "gnocchi"
+ },
+ {
+  "id": 3,
+  "story": "At our swimming pool one regular starts the evening with 18 euros and bets with the lifeguard on race after race. Each time he stakes exactly half of whatever money he has at that moment. In 60 of 100 races, by pure chance, he wins and gains as much as he staked; otherwise he loses the stake. He stops as soon as he holds 72 euros or more, or as soon as he is down to 4.50 euros or less. If neither happens, he goes home after the twentieth race. Coins can be split as finely as needed.",
+  "question": "On average over very many such evenings, how much money does he take home?",
+  "unit": "euros"
+ },
+ {
+  "id": 7,
+  "story": "On our rock a narrow ledge runs all the way round, with 2040 nesting spots side by side, so the last spot is next to the first. In spring the spots are tried one at a time, in completely random order, each exactly once. A bird settles on the spot being tried unless both neighbouring spots are already occupied, in which case it stays empty. When every spot has been tried, all birds that have exactly one occupied neighbouring spot leave, all at the same moment, judged by how things stood before anyone left. Birds with no neighbour or with two stay. Nobody comes afterwards.",
+  "question": "How many birds remain on the ledge?",
+  "unit": "birds"
+ },
+ {
+  "id": 8,
+  "story": "In our computer hall stand 2040 machines, none of them cabled to any other, so each is a network of its own. A technician joins them step by step. Each time he picks two different networks, every pair of the networks present at that moment being equally likely, whatever their size, and runs one cable between them, so they become a single network. A lone machine counts as a network. He carries on until only 1020 networks remain, and then goes home.",
+  "question": "How many machines are still not cabled to any other when he stops?",
+  "unit": "machines"
+ },
+ {
+  "id": 10,
+  "story": "A deckhand on our fishing boat starts the season with 18 pounds and wagers with the skipper on haul after haul. Each time he puts up exactly half of all the money he has just then. By pure chance, in 60 of 100 hauls he wins and gains as much as he put up; otherwise that half is gone. He quits as soon as he has 36 pounds or more, or as soon as he has 4.50 pounds or less. If neither happens, the wagering ends after the twentieth haul. Money can be split as finely as needed.",
+  "question": "On average over very many such seasons, how much money does he end up with?",
+  "unit": "pounds"
+ },
+ {
+  "id": 14,
+  "story": "Timber lorries come to our forest sawmill at random moments, on average 7 minutes apart; one is as likely to turn up at any moment as at any other, whenever the last one came. A single crane unloads them one at a time, in order of arrival. A driver who finds six lorries already there, counting the one being unloaded, drives off for good. Unloading takes exactly 7 minutes. But if a lorry arrives when no lorry is there at all, the crane is cold, and that one unloading takes exactly 14 minutes. This goes on for months on end.",
+  "question": "On average over a very long time, how long does a lorry that stays spend from arriving until it is unloaded?",
+  "unit": "minutes"
+ },
+ {
+  "id": 23,
+  "story": "Every morning our computer centre is granted a fresh batch of 62 node-hours. A batch can be used on the day it arrives and on the two days after; on the third morning after it came, whatever is left of it lapses. Each day the users ask for some amount between nothing and 124 node-hours, any amount in that range being as likely as any other. The newest batch is used up first, then yesterday's, then the oldest. Requests that cannot be met that day are simply dropped and do not carry over.",
+  "question": "On average over a very long time, how many node-hours lapse unused per day?",
+  "unit": "node-hours"
+ },
+ {
+  "id": 24,
+  "story": "Along a straight stretch of fishing ground 14400 metres long, boats try to set nets in one line, each net 36 metres long. They come one after another, 1200 in all. Each drops its net at a completely random place, every position where the whole net lies within the stretch being equally likely. The net may stay only if there are at least 36 metres of free water between it and every net already lying there. Otherwise the boat hauls it straight back and does not try again. Nets that stay are never moved.",
+  "question": "When all 1200 boats have had their turn, what total length of the stretch is covered by nets?",
+  "unit": "metres"
+ },
+ {
+  "id": 28,
+  "story": "Our observatory cools its detectors with liquid nitrogen. Every morning a fresh delivery of 62 litres arrives. A delivery can be used on the day it comes and on the two following days; on the third morning after its arrival, anything left of it is poured away. Each day the instruments call for some quantity between nothing and 124 litres, every quantity in that range being equally likely. The oldest nitrogen is always drawn first, then the next oldest, then the newest. If there is not enough, the shortfall is just lost and never made up later.",
+  "question": "On average over a very long time, how many litres are poured away per day?",
+  "unit": "litres"
+ },
+ {
+  "id": 33,
+  "story": "In our railway yard stand 2640 wagons, all uncoupled, each on its own. The shunters work step by step. Each time, two of the separate units in the yard are chosen at random, a unit being either a lone wagon or a coupled string, and every pair of units being equally likely. If at least one of the two is a lone wagon, they are coupled into one string. If both are strings of two or more wagons, they are left as they are. Work stops when 1320 units remain, lone wagons included.",
+  "question": "How many wagons are still standing alone when work stops?",
+  "unit": "wagons"
+ },
+ {
+  "id": 39,
+  "story": "Our bakery has a long still belt, 15200 centimetres from end to end, and loaves 38 centimetres long are dropped onto it lengthwise, one after another, 1200 in all. Each lands at a completely random place, every position where the whole loaf is on the belt being equally likely. If a falling loaf would overlap or touch one already lying there, it is thrown away. Otherwise it stays exactly where it landed and is never pushed along. There is no spare attempt for a thrown-away loaf.",
+  "question": "After all 1200 drops, what total length of the belt is covered by loaves?",
+  "unit": "centimetres"
+ },
+ {
+  "id": 40,
+  "story": "Our football club has 6360 members. At first 318 of them, one in twenty, know that the manager is leaving, and they are keen to tell. Again and again, one of those still keen, each equally likely, turns to a member picked completely at random from all 6360, possibly someone who has heard already, even himself. A member who had not heard now knows and becomes keen to tell too. If the member already knew, the teller notes a disappointment; at his second disappointment he stops telling for good. This lasts until nobody is keen any more.",
+  "question": "How many members never hear the news?",
+  "unit": "members"
+ }
+]

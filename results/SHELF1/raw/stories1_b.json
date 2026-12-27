@@ -1,0 +1,218 @@
+[
+ {
+  "id": 61,
+  "story": "At our museum, a volunteer runs a fundraising wager with a pot that begins at 22 pounds. In each round she puts a quarter of whatever is in the pot at that moment on a bet with a patron. In 60 cases out of 100 she wins, and as much as she staked is added; otherwise the stake is gone. After each round she checks the pot. She stops at once if it has reached 44 pounds or more, or has sunk to 5.50 pounds or less. In any event she stops after the twentieth round.",
+  "question": "On average, how much is in the pot when she stops?",
+  "unit": "pounds"
+ },
+ {
+  "id": 63,
+  "story": "At the pool, an old lane rope 32 metres long is being cut down for reuse. The attendant makes two cuts at the same moment, each at a spot anywhere along the rope, every spot as likely as any other and neither cut depending on the other. That gives three pieces. He keeps the longest and throws the other two away. If the kept piece is still longer than 16 metres, he does the same to it, again with two cuts anywhere along it. He stops as soon as the piece in his hand is 16 metres or shorter.",
+  "question": "On average, how long is the piece he ends up with?",
+  "unit": "metres"
+ },
+ {
+  "id": 65,
+  "story": "Our bank branch has a night safe that holds at most 104 bundles of notes. Each day one delivery arrives, 52 bundles on average, not necessarily a whole number. Its size is wholly unpredictable: picture notes pouring in, where the flow is equally likely to stop at any point, however much has already come. Whatever does not fit in the safe is turned away and lost to us. After the delivery, the same day, three quarters of everything then in the safe is paid out, and the remaining quarter stays for the next day. This goes on day after day.",
+  "question": "Over a very long time, how many bundles per day are turned away on average?",
+  "unit": "bundles per day"
+ },
+ {
+  "id": 69,
+  "story": "In our harbour there is a straight quay 12,800 metres long. Barges, each 32 metres long, turn up one after another, 1,200 in all. Each makes for a stretch of quay chosen blindly: its position may be anywhere at all that keeps the whole barge alongside, every position equally likely. It may moor there only if at least 32 metres of clear water remain between it and every barge already moored, on either side. Otherwise it leaves and never returns. A moored barge never moves. The quay ends themselves need no clearance.",
+  "question": "After all 1,200 have tried, what total length of quay is taken up by barges, on average, not counting the gaps?",
+  "unit": "metres"
+ },
+ {
+  "id": 72,
+  "story": "At our theatre there is one make-up chair. Performers drop in at unpredictable moments, any instant being as likely as another regardless of who came before, 16 minutes apart on average. Someone who finds three people already there, counting the one in the chair, goes away for good. Others wait and are done one at a time in order of arrival. A person who finds the room empty on arriving takes 16 minutes in the chair. A person who finds anybody there on arriving takes only 8 minutes, even if the chair is free of others by the time their turn comes.",
+  "question": "For those who stay, how long on average from arriving to being finished?",
+  "unit": "minutes"
+ },
+ {
+  "id": 79,
+  "story": "A dairy cooperative has 4680 members. At the start 234 of them have heard that the milk price will change, and all of these are spreading it. Again and again, one of those still spreading is picked, each equally likely, and speaks to one of the 4680 members, anybody at all with equal chance, even possibly himself. If the listener had not heard, he now knows, but only in one case out of four does he start spreading it too. If the listener already knew, the speaker notes a disappointment, and at his second one he stops spreading for good. It ends when nobody is spreading.",
+  "question": "On average, how many members never hear of it?",
+  "unit": "members"
+ },
+ {
+  "id": 80,
+  "story": "At our mine, a fresh batch of 56 crates of blasting gel arrives every morning. A batch may be used on the day it arrives and on the two days after; on the following morning whatever is left of it is destroyed. Each day the crews ask for some amount anywhere between nothing and 112 crates, every amount equally likely, fractions of crates included, each day independently of the others. The store always hands out the oldest gel first. If there is not enough, the crews get what there is and the shortfall is forgotten.",
+  "question": "Over a very long time, how many crates per day are destroyed on average?",
+  "unit": "crates per day"
+ },
+ {
+  "id": 83,
+  "story": "On a sea cliff, 840 birds of our colony start out each on its own. Then, time after time, two of the parties then present are drawn together: any two different parties are equally likely to be the pair, whatever their size, and a lone bird counts as a party. The two become one party and never split. This carries on, one meeting after another, until only 420 parties remain. Then the watching stops.",
+  "question": "On average, how many birds are still on their own at that point?",
+  "unit": "birds"
+ },
+ {
+  "id": 86,
+  "story": "Our computer centre has 2280 desks set in one closed ring, so every desk has a neighbour on each side. Users are invited to the desks one desk at a time, in a shuffled order, each desk exactly once. The user for a desk sits down only if both neighbouring desks are empty at that moment; otherwise it stays empty. When all desks have been offered, a second step follows: every empty desk that has exactly one occupied neighbour gets a user. These are all decided from the room as it stood after the first round, and they all sit down at the same instant.",
+  "question": "On average, how many desks are occupied in the end?",
+  "unit": "desks"
+ },
+ {
+  "id": 88,
+  "story": "At a vineyard there is a single grape press. Growers pull up with their loads at unpredictable moments, every instant equally likely whatever happened before, 27 minutes apart on average. A grower who finds the press unused and nobody there stays. One who finds anybody there, pressing or waiting, turns round and leaves for good in half of the cases, as by a coin toss, and otherwise joins the queue, however long it is. Loads are pressed one at a time in order of arrival, and each takes exactly 27 minutes.",
+  "question": "For the growers who stay, how long on average from arrival until their pressing is finished?",
+  "unit": "minutes"
+ },
+ {
+  "id": 90,
+  "story": "A museum employs 2640 people. At first 132 of them have heard that a famous painting is a copy, and each of these is passing it on. Time after time, one of those still passing it on is picked, all equally likely, and tells one of the 2640, chosen with equal chance from everyone, the teller included. A listener to whom it is news starts passing it on as well. If the listener knew it already, the teller has had a let-down; after the second let-down that teller stops for good. All goes quiet when nobody is passing it on.",
+  "question": "On average, how many employees never hear the rumour?",
+  "unit": "employees"
+ },
+ {
+  "id": 92,
+  "story": "Our bakery uses special rye flour. On one day in four, by chance and independently of other days, a big order calls for 112 sacks; on other days none is needed. If the shelves hold less than is called for, we use what there is and the rest of that order is simply lost. Each evening, if fewer than 56 sacks remain and no delivery is already on its way, we order 112 sacks. They arrive on the third morning after that evening, before the day's baking: ordered Monday evening, they are here Thursday morning.",
+  "question": "Over a very long time, how many sacks per day are wanted but missing, on average?",
+  "unit": "sacks per day"
+ },
+ {
+  "id": 94,
+  "story": "Our radio station gives away promotional shirts. Each day the callers claim some number anywhere between none and 188, every amount in that range equally likely, fractions not worried about, each day on its own. If the cupboard holds too few, it is emptied and the unmet claims are dropped. In the evening, if fewer than 188 shirts are left and no shipment is already coming, the station orders 376. The shipment arrives on the third morning after the order, before any callers: an order placed on Monday evening is there on Thursday morning.",
+  "question": "Over a very long run, how many shirts per day are claimed but not available, on average?",
+  "unit": "shirts per day"
+ },
+ {
+  "id": 95,
+  "story": "A railway buffet car depot receives 12 trays of fresh sandwiches every morning. A tray is good on its arrival day and the next two days; the morning after that, any of it still left is binned. Each day, by the toss of a fair coin, either no trays at all are called for or 24 trays are. When they are called for, the oldest sandwiches go out first. If there are fewer than 24 trays in the depot, all go, and the missing ones are not supplied later.",
+  "question": "Over a very long time, how many trays per day end up in the bin, on average?",
+  "unit": "trays per day"
+ },
+ {
+  "id": 96,
+  "story": "A railway maintenance yard keeps a stock of sleepers. On any day the track gangs ask for some quantity anywhere from nothing up to 32 sleepers, all quantities equally likely, part sleepers allowed, one day having no bearing on the next. A request that cannot be fully met gets whatever is there, and the rest is never made up. Each evening the storekeeper orders 64 sleepers if fewer than 32 remain and no load is already on the way. The load arrives on the sixth morning after that evening, ahead of the day's requests.",
+  "question": "Over a very long time, how many sleepers per day are asked for but not supplied, on average?",
+  "unit": "sleepers per day"
+ },
+ {
+  "id": 99,
+  "story": "A trawler hunts along a line of fishing grounds, starting at her home ground, heading east or west by equal chance. Before each move the skipper reverses her heading in one case out of four. Then she moves one ground onward, which takes 22 hours. After each move, in one case out of ten, a squall blows her straight back to the home ground at once, keeping the heading she had; this can happen even when that move had just brought her to her goal. The trip ends when, after a move and any squall, she is six grounds from home, on either side.",
+  "question": "On average, how long does a trip take?",
+  "unit": "hours"
+ },
+ {
+  "id": 101,
+  "story": "A postal clerk plays a game with a purse that starts at 46 pounds. Each round he stakes half of what the purse then holds. With 40 chances in 100 he wins, gaining as much as he staked; otherwise the stake is lost. After every round he looks at the purse, and he quits if it holds 92 pounds or more, or 11.50 pounds or less. If neither has happened, he plays again, but never more than twenty rounds altogether.",
+  "question": "On average, how much is in the purse when he quits?",
+  "unit": "pounds"
+ },
+ {
+  "id": 102,
+  "story": "The dairy's buyer trades cheese lots on his own account, beginning with 84 euros. In every deal he commits half of all the money he has at that moment. Six deals in ten, by chance, go well and earn him as much again as he committed; in the other four he loses what he committed. He gives up trading once he has 336 euros or more after a deal, or 21 euros or less. Failing either, he stops after his twentieth deal.",
+  "question": "On average, how much money does he have when he stops?",
+  "unit": "euros"
+ },
+ {
+  "id": 104,
+  "story": "In rehearsal at our theatre, an actor starts on the centre mark of a long line of floor marks, facing left or right with equal chance. Before every step there is one chance in four that the director turns him about; otherwise he keeps facing the same way. He then steps to the next mark in the direction he faces, and each step, done with full ceremony, takes 21 seconds. The turning itself takes no time. The exercise ends the moment he stands six marks from the centre, on either side.",
+  "question": "On average, how long does the exercise last?",
+  "unit": "seconds"
+ },
+ {
+  "id": 108,
+  "story": "At a huge swimming gala, 3120 swimmers start out each alone, to be formed into relay squads. Repeatedly, two of the squads then existing are drawn, every pair of different squads equally likely, a lone swimmer counting as a squad. If together they would have more than three members, nothing happens and they stay as they were. Otherwise they merge into one squad for good. The drawing goes on until only 1560 squads are left.",
+  "question": "On average, how many swimmers are still on their own then?",
+  "unit": "swimmers"
+ },
+ {
+  "id": 110,
+  "story": "A chemical works has a tank for spent acid that holds up to 112 barrels. Each day a single discharge comes from the reactors, 56 barrels on average. How big it is cannot be foreseen: the outflow is equally liable to cut off at any instant, no matter how much has already run out. Anything beyond the tank's room overflows and is lost. After that, the same day, the treatment unit draws 56 barrels from the tank, or all of it if there is less. This repeats every day.",
+  "question": "Over a very long time, how many barrels per day overflow, on average?",
+  "unit": "barrels per day"
+ },
+ {
+  "id": 114,
+  "story": "At a chemical works there is one decontamination shower. Workers arrive at unpredictable moments, each instant as likely as any other regardless of the last arrival, 32 minutes apart on average. A worker who finds three already there, the one showering included, goes elsewhere and does not return. Others are served one at a time in order of arrival. Someone who arrives to find the place empty needs 64 minutes, because the water must be heated; someone who finds anybody there on arriving needs only 32 minutes.",
+  "question": "For those who stay, what is the average time from arrival to leaving the shower finished?",
+  "unit": "minutes"
+ },
+ {
+  "id": 115,
+  "story": "Sea birds of our colony build along a straight ledge 18,400 centimetres long. Nests are each 46 centimetres wide. Over the season 1,200 building attempts happen one after another, each at a place anywhere along the ledge that keeps the whole nest on it, all places equally likely. If the new nest overlaps no existing one, it stays. If it overlaps one or more, a squabble follows and the new nest and every nest it overlaps are all destroyed, leaving that stretch bare. Nests it does not overlap are unharmed.",
+  "question": "After all 1,200 attempts, what total length of ledge is covered by nests, on average?",
+  "unit": "centimetres"
+ },
+ {
+  "id": 118,
+  "story": "A bank has 4080 deposit boxes arranged in a closed circle, so each has two neighbours. Clerks visit the boxes one by one in a shuffled order, each box once. A box is filled on its visit unless both its neighbours are already filled. After the whole round, every box is reset at one and the same moment, judged by how things stood at the end of the round: a box is now filled if exactly one of its two neighbours was filled, and empty otherwise, whatever it held itself.",
+  "question": "On average, how many boxes are filled in the end?",
+  "unit": "boxes"
+ },
+ {
+  "id": 125,
+  "story": "Our school is selling an old piano, and bids arrive one at a time. Each bid can be anything from nothing to 12 pounds, all amounts equally likely, independent of the others. The head turns down the first three no matter what, just to get a feel. From then on she accepts the first bid that beats every bid received before it, those three included. At most six more bids will come after the three; if none of the first five of these has won her over, she must accept the sixth, whatever it is.",
+  "question": "On average, what price does the piano fetch?",
+  "unit": "pounds"
+ },
+ {
+  "id": 130,
+  "story": "At a great mine, 4680 workers each start alone, and crews form by chance meetings. Each time, two of the existing crews are drawn, any two different ones being equally likely, a lone worker counting as a crew. If both have more than one member, they part again with nothing changed. If at least one of the two is a lone worker, they join into one crew permanently. Meetings continue until just 2340 crews remain.",
+  "question": "On average, how many workers are still alone at that point?",
+  "unit": "workers"
+ },
+ {
+  "id": 133,
+  "story": "A theatre in the round has 5880 seats in a single closed circle, every seat with a neighbour to each side. Seats are called one at a time in a shuffled order, each once. The guest called to a seat sits down unless both neighbouring seats are already occupied, in which case the seat stays empty. When every seat has been called, all guests look left and right together. Each one with exactly one occupied neighbouring seat gets up and leaves, all at the same moment, judged by how the circle stood before anyone rose.",
+  "question": "On average, how many seats remain occupied?",
+  "unit": "seats"
+ },
+ {
+  "id": 145,
+  "story": "A forestry camp keeps diesel in drums. Each day the machines need some amount anywhere between nothing and 128 litres, every amount equally likely, each day independently. If the store has less than needed, it is drained and the missing fuel is never made up. In the evening, only if the store is completely empty and no tanker is already on its way, the foreman orders 256 litres. The tanker arrives on the third morning after the order, before work starts: ordered Monday evening, delivered Thursday morning.",
+  "question": "Over a very long time, how many litres per day are needed but unavailable, on average?",
+  "unit": "litres per day"
+ },
+ {
+  "id": 153,
+  "story": "A school kitchen gets 26 litres of fresh milk every morning. Milk may be served on the day it comes and on the two following days; on the morning after that, what remains of it is poured away. Each day the children want some quantity anywhere between nothing and 52 litres, all quantities equally likely, days being independent. The cook always serves the freshest milk first, going to older milk only when the newer is used up. Any thirst beyond the stock goes unmet and is forgotten.",
+  "question": "Over a very long time, how many litres per day are poured away, on average?",
+  "unit": "litres per day"
+ },
+ {
+  "id": 157,
+  "story": "A theatre collects rainwater for its stage fountain in a cistern holding 64 buckets. Once each day a shower adds water, 16 buckets on average. The size of a shower is quite unpredictable: the rain is as likely to stop at one instant as another, however much has already fallen. Water that will not fit runs off and is lost. After the shower, the fountain show that day draws 16 buckets, or everything in the cistern if there is less. So it goes, day after day.",
+  "question": "Over a very long time, how many buckets per day run off and are lost, on average?",
+  "unit": "buckets per day"
+ },
+ {
+  "id": 163,
+  "story": "A vineyard has one straight wire 18,400 centimetres long, and pickers come to hang nets on it, each net 46 centimetres wide. There are 1,200 nets, brought one after another. Each picker aims blindly: the net may land anywhere that keeps it wholly on the wire, every position equally likely. If it would overlap a net already hanging, it is thrown away for good. Otherwise it stays there permanently. Nets may sit as close together as they like so long as they do not overlap.",
+  "question": "After all 1,200 have been tried, what total length of wire is covered by nets, on average?",
+  "unit": "centimetres"
+ },
+ {
+  "id": 166,
+  "story": "A baker starts with a rope of dough 54 centimetres long. She slashes it twice at the same instant, each slash falling anywhere along the rope, all points equally likely and neither slash affecting the other. Of the three pieces she keeps the longest and sets the rest aside for good. If that piece is still longer than 9 centimetres, she slashes it twice in the same manner and again keeps the longest. She stops as soon as the piece before her is 9 centimetres or less.",
+  "question": "On average, how long is the final piece?",
+  "unit": "centimetres"
+ },
+ {
+  "id": 169,
+  "story": "In a mine, 2760 lamp hooks are fixed around a tunnel loop that closes on itself, so each hook has one neighbour on either side. Miners try the hooks one at a time in a shuffled order, each hook once. A lamp is hung on the hook unless both neighbouring hooks already carry lamps. When all hooks have been tried, the foreman has every lamp with no lamp on either neighbouring hook taken down, all at the same moment. Lamps with at least one lit neighbour stay.",
+  "question": "On average, how many lamps are left hanging?",
+  "unit": "lamps"
+ },
+ {
+  "id": 177,
+  "story": "A theatre has a straight rail 12,800 centimetres long above its stage, and 1,200 banners, each 32 centimetres wide, are pinned up one after another. Each goes anywhere along the rail that keeps it wholly on it, every position equally likely. The newest banner always stays. Any banner already there that it overlaps, even slightly, is torn down entirely and discarded, leaving its uncovered part of the rail bare. Banners it does not overlap are left alone.",
+  "question": "After the last banner is up, what total length of rail is covered by banners, on average?",
+  "unit": "centimetres"
+ },
+ {
+  "id": 186,
+  "story": "A bakery chain has 3120 staff. At first 156 have heard a secret recipe change, and all of them are telling it. Time after time, one current teller is picked, all equally likely, and speaks to anyone of the 3120 with equal chance, possibly himself. A listener new to it becomes a teller too. If the listener already knew and is another person still telling, that listener loses heart and stops telling, while the speaker goes on. If the listener knew but had already stopped, or is the speaker himself, the speaker stops. It ends when no tellers remain.",
+  "question": "On average, how many staff never hear of it?",
+  "unit": "staff"
+ },
+ {
+  "id": 187,
+  "story": "A miner has a fuse cord 64 metres long. He chops it in two places at once, each chop landing anywhere along the cord, every spot equally likely, independently of the other. This leaves three pieces. He keeps the middle-sized one, neither the longest nor the shortest, and discards the other two. If what he holds is still longer than a sixth of the original 64 metres, he chops it in the same way again. He stops once his piece is no longer than that.",
+  "question": "On average, how long is the piece he is left holding?",
+  "unit": "metres"
+ }
+]
