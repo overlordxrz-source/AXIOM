@@ -1,0 +1,322 @@
+{
+"judge_0": [
+{
+"kind": "tank",
+"versions": [
+"turned away",
+"drained empty",
+"runs over"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "news",
+"versions": [
+"the teller stops",
+"both stop",
+"only a silent one stops him"
+],
+"draws": [
+2,
+1,
+0
+]
+},
+{
+"kind": "merge",
+"versions": [
+"smallest first",
+"any two groups",
+"two persons meet"
+],
+"draws": [
+1,
+2,
+0
+]
+},
+{
+"kind": "land",
+"versions": [
+"takes the place",
+"thrown away",
+"lies on top",
+"rolls off"
+],
+"draws": [
+1,
+0,
+2
+]
+},
+{
+"kind": "row",
+"versions": [
+"once, together",
+"round after round",
+"one after another"
+],
+"draws": [
+0,
+1,
+2
+]
+},
+{
+"kind": "offers",
+"versions": [
+"best of the later ones",
+"the last",
+"nothing"
+],
+"draws": [
+0,
+1,
+2
+]
+},
+{
+"kind": "queue",
+"versions": [
+"comes back",
+"waits outside",
+"goes for good"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "walk",
+"versions": [
+"to the start",
+"one step back",
+"to the last turn"
+],
+"draws": [
+0,
+2,
+1
+]
+},
+{
+"kind": "stock",
+"versions": [
+"oldest first",
+"freshest first",
+"the same share of every lot"
+],
+"draws": [
+0,
+1,
+2
+]
+},
+{
+"kind": "order",
+"versions": [
+"part is given",
+"all or nothing",
+"rest is owed"
+],
+"draws": [
+0,
+2,
+1
+]
+},
+{
+"kind": "cut",
+"versions": [
+"cut again",
+"next longest",
+"trimmed"
+],
+"draws": [
+0,
+2,
+1
+]
+},
+{
+"kind": "fund",
+"versions": [
+"double after a loss",
+"always the same",
+"double after a gain",
+"half of what is there"
+],
+"draws": [
+1,
+0,
+2
+]
+}
+],
+"judge_1": [
+{
+"kind": "fund",
+"versions": [
+"double after a loss",
+"always the same",
+"half of what is there",
+"double after a gain"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "offers",
+"versions": [
+"best of the later ones",
+"the last",
+"nothing"
+],
+"draws": [
+1,
+0,
+2
+]
+},
+{
+"kind": "merge",
+"versions": [
+"any two groups",
+"two persons meet",
+"smallest first"
+],
+"draws": [
+0,
+2,
+1
+]
+},
+{
+"kind": "land",
+"versions": [
+"thrown away",
+"rolls off",
+"takes the place",
+"lies on top"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "queue",
+"versions": [
+"comes back",
+"waits outside",
+"goes for good"
+],
+"draws": [
+2,
+1,
+0
+]
+},
+{
+"kind": "row",
+"versions": [
+"once, together",
+"one after another",
+"round after round"
+],
+"draws": [
+1,
+0,
+2
+]
+},
+{
+"kind": "order",
+"versions": [
+"rest is owed",
+"part is given",
+"all or nothing"
+],
+"draws": [
+1,
+0,
+2
+]
+},
+{
+"kind": "walk",
+"versions": [
+"to the last turn",
+"to the start",
+"one step back"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "stock",
+"versions": [
+"oldest first",
+"the same share of every lot",
+"freshest first"
+],
+"draws": [
+2,
+0,
+1
+]
+},
+{
+"kind": "cut",
+"versions": [
+"next longest",
+"trimmed",
+"cut again"
+],
+"draws": [
+2,
+1,
+0
+]
+},
+{
+"kind": "news",
+"versions": [
+"the teller stops",
+"only a silent one stops him",
+"both stop"
+],
+"draws": [
+1,
+2,
+0
+]
+},
+{
+"kind": "tank",
+"versions": [
+"drained empty",
+"turned away",
+"runs over"
+],
+"draws": [
+1,
+0,
+2
+]
+}
+]
+}

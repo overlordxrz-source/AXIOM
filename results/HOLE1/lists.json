@@ -1,0 +1,470 @@
+[
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "news",
+"rules": [
+"The teller who turns to someone who already knows the news stops telling for good, and the person contacted is unchanged.",
+"The teller keeps telling after turning to someone who already knows the news, so nothing changes.",
+"The person who already knows the news becomes a teller with the same 40 in 100 chance.",
+"When the contacted person already knows, the teller stops telling with a chance of 40 in 100 and otherwise carries on.",
+"When the contacted person already knows, both the teller and that person stop telling.",
+"When the contacted person already knows, that person is reset to a teller with a chance of 40 in 100."
+]
+},
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "stock",
+"rules": [
+"The shop gives out the oldest loaves first, so the earliest day's loaves go before later ones.",
+"The shop gives out the newest loaves first, so the most recently baked loaves go before older ones.",
+"The shop draws proportionally from each day's lot in equal shares, so every day's loaves run down together.",
+"The shop picks which day's loaves to use at random, each lot equally likely, for each sale.",
+"The shop gives out the loaves with the fewest days of sale left first, which is the same as oldest first here.",
+"The shop uses the loaves from the day with the most stock remaining first."
+]
+},
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "fund",
+"rules": [
+"Each round he puts at risk the largest sum that will not take him past the target, that is the smaller of his fortune and the target minus his fortune.",
+"Each round he puts at risk the same 40 pounds as in the first round, as long as he has that much.",
+"Each round he puts at risk half of his current fortune, rounded down.",
+"Each round he puts at risk the smallest possible sum, 1 pound.",
+"Each round he puts at risk his whole fortune, so he is either broke or at the target.",
+"Each round he puts at risk the largest sum he can afford without falling below 20 pounds."
+]
+},
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "walk",
+"rules": [
+"After each step, the beetle is put back on the mark it started from.",
+"After each step, the beetle is put back on the mark it has just left, before that step.",
+"After each step, the beetle is put back on a mark chosen uniformly at random from the rail.",
+"After each step, the beetle is put back on the mark it has just reached, so it stays where it stopped.",
+"After each step, the beetle is put back on the mark one step back toward its starting point.",
+"After each step, the beetle is put back on the mark of the rail nearest to its goal on the same side."
+]
+},
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "offers",
+"rules": [
+"If no further offer beats the first three, the seller accepts the best of the first three offers.",
+"If no further offer beats the first three, the piece is not sold at all.",
+"If no further offer beats the first three, the seller accepts the last of the further offers that came.",
+"If no further offer beats the first three, the seller accepts 0 pounds.",
+"If no further offer beats the first three, the seller accepts the highest offer among all the further offers.",
+"If no further offer beats the first three, the seller lowers the threshold and takes the first further offer that beats the third one."
+]
+},
+{
+"id": "list_0_1",
+"draw": 0,
+"kind": "cut",
+"rules": [
+"If the longest part is over 54 centimetres, the rod is discarded and nothing is kept.",
+"If the longest part is over 54 centimetres, the worker breaks that part again at its midpoint and repeats until a part is 54 centimetres or shorter.",
+"If the longest part is over 54 centimetres, the worker trims it to 54 centimetres and keeps that.",
+"If the longest part is over 54 centimetres, the worker breaks that part again at a random point and keeps the longest resulting piece.",
+"If the longest part is over 54 centimetres, the worker sets the rod aside as scrap and starts over with a new rod.",
+"If the longest part is over 54 centimetres, the worker keeps the longest part anyway and records it as a failure."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "queue",
+"rules": [
+"A customer who arrives when three customers are already at the counter is turned away and leaves unserved, without joining the queue.",
+"A customer who arrives when three customers are already at the counter waits outside the counter and joins the queue as soon as a place frees up.",
+"A customer who arrives when three customers are already at the counter leaves but returns after a fixed delay to try again (retrial).",
+"A customer who arrives when three customers are already at the counter is admitted, and the customer who has waited longest in the queue is sent away to make room.",
+"A customer who arrives when three customers are already at the counter is served immediately ahead of everyone else, ignoring the first-come order.",
+"A customer who arrives when three customers are already at the counter is admitted anyway, so the count temporarily exceeds three until the next departure."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "tank",
+"rules": [
+"Rain that would take the barrel above 240 litres runs off and is lost, so the barrel is set to exactly 240 litres.",
+"Rain above the 240-litre limit is kept in an overflow store and is poured into the barrel on later days as room appears.",
+"On a day when rain exceeds the free room, the gardener's 75 litres are taken from the barrel first, and only then is the remaining rain capped at 240 litres with the excess lost.",
+"Rain above the 240-litre limit is treated as if the gardener had drawn it, so it counts toward that day's use.",
+"On any day when rain overflows the barrel, the barrel is emptied to zero and the overflow is discarded.",
+"Rain above the 240-litre limit is discarded before the day's rain is added, so the barrel keeps only the previous day's water."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "merge",
+"rules": [
+"The next pair to join is chosen uniformly at random among all pairs of current groups, each pair equally likely.",
+"The next pair to join is chosen with probability proportional to the product of the two group sizes.",
+"A group is chosen uniformly at random first, and then it joins a uniformly random other group.",
+"The two smallest current groups are always joined next, with ties broken at random.",
+"The two largest current groups are always joined next, with ties broken at random.",
+"The next pair is chosen only among groups of equal size, uniformly at random, and if no such pair exists the two smallest groups join."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "land",
+"rules": [
+"A dropped log that touches any part of a log already on the track is rejected, and the drop is redrawn until it lands on bare track.",
+"A dropped log that touches any existing log is placed anyway, and overlapping logs are allowed with the measured wood length taken as the union of their extents.",
+"A dropped log that touches an existing log is placed anyway, and the overlapped metres are counted twice in the measured wood length.",
+"A dropped log that lands on an existing log is placed on top and the log it covers is removed from the track.",
+"A dropped log that lands on existing wood is shifted to the nearest position on bare track and placed there.",
+"A dropped log that lands on existing wood is discarded, and the count of logs dropped is reduced by one."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "row",
+"rules": [
+"In the second stage, empty places are visited from one end of the quay to the other, and a boat moored in that stage counts immediately for the next place visited.",
+"In the second stage, every empty place with a boat in exactly one neighbouring place is filled simultaneously, using only the boats that were present at the end of the first stage.",
+"In the second stage, empty places are visited in random order, and a boat moored in that stage counts immediately for later places.",
+"In the second stage, an empty place gets a boat only if the single neighbouring boat is one from the first stage, and boats moored in the second stage never count.",
+"In the second stage, an empty place gets a boat only if it has boats on both sides, the places with one boat being left empty.",
+"In the second stage, empty places are filled from the left end of the quay in order, each one judged against the state left by the boats of stage one only."
+]
+},
+{
+"id": "list_0_0",
+"draw": 0,
+"kind": "order",
+"rules": [
+"When demand exceeds the stock, the dyer sells all the stock that is there and the unmet part of the demand is lost, leaving the stock at zero.",
+"When demand exceeds the stock, the unmet part is recorded as backorder and is filled from the next delivery before any other paint is sold.",
+"When demand exceeds the stock, the dyer refuses the whole day's demand, and the stock stays unchanged.",
+"When demand exceeds the stock, the dyer sells all the stock and also places an emergency order of 200 litres that same evening, bypassing the reorder mark rule.",
+"When demand exceeds the stock, the unmet part is bought from an outside supplier, and the own stock stays at zero.",
+"When demand exceeds the stock, the dyer sells all the stock and treats the day as having triggered the reorder mark, so a further order is placed that evening only if none is on its way."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "walk",
+"rules": [
+"When the beetle is put back, it is placed on the mark where it started the walk.",
+"When the beetle is put back, it is placed on the mark it stood on just before its last step, undoing that step.",
+"When the beetle is put back, it is placed on the mark it stood on two steps earlier.",
+"When the beetle is put back, it is placed on the mark it has reached furthest from its start so far, on the side it is now facing.",
+"When the beetle is put back, it is placed on a mark drawn uniformly at random from the five marks on each side of its start.",
+"When the beetle is put back, it is placed on the mark of its previous put-back, or on its start if it has never been put back."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "tank",
+"rules": [
+"Rain that would take the barrel above 240 litres is lost, the barrel is set to 240 litres, and the gardener then draws 75 litres (or all that is left) from it.",
+"Rain that would take the barrel above 240 litres is kept outside in a spare vessel and poured into the barrel the next day before that day's rain.",
+"When rain would overflow the barrel, the whole barrel is emptied and the day's rain is discarded, and the gardener draws nothing that day.",
+"When rain would overflow the barrel, the excess is carried over and added to the next day's rain as an extra amount, while the barrel is kept at 240 litres.",
+"When rain would overflow the barrel, the gardener draws 75 litres first, and the rain is then added up to the 240-litre limit, with the rest lost.",
+"When rain would overflow the barrel, the barrel is refilled to 240 litres and the excess is counted as extra water that the gardener may use on that same day only."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "merge",
+"rules": [
+"Each joining picks two groups uniformly at random among all current groups, each group being equally likely whatever its size.",
+"Each joining picks two traders uniformly at random from all 2,000 traders, and merges their two groups (the pair is discarded if both are already in the same group).",
+"Each joining merges the two smallest current groups, breaking ties by the earliest formed.",
+"Each joining merges the two largest current groups, breaking ties by the earliest formed.",
+"Each joining picks a group with probability proportional to its number of traders, then picks a second group uniformly among the others, and merges them.",
+"Each joining picks two groups with probability proportional to the product of their sizes, so that larger firms are more likely to join."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "fund",
+"rules": [
+"The farmer puts 40 pounds at risk in every round, or all he has if he has less than 40.",
+"The farmer puts at risk exactly the sum that would take him to 240 pounds if he wins, or all he has if that is less.",
+"The farmer puts at risk all he has in every round.",
+"The farmer puts at risk 1 pound in every round after the first.",
+"The farmer puts at risk 10 percent of what he currently has, rounded to the nearest pound, in every round after the first.",
+"The farmer doubles his previous stake after a loss and returns to 40 pounds after a win, never risking more than he has."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "news",
+"rules": [
+"A teller who turns to someone who already knows the news stops telling at once, and the person contacted does not change.",
+"A teller who turns to someone who already knows the news stops telling with a chance of 40 in 100, and otherwise carries on.",
+"A teller who turns to someone who already knows the news carries on telling unchanged, so tellers only stop when the valley is saturated.",
+"A teller who turns to someone who already knows the news stops telling, and the person contacted also stops telling if they were a teller.",
+"A teller who turns to someone who already knows the news stops telling with a chance of 60 in 100, and otherwise carries on.",
+"A teller who turns to someone who already knows the news stops telling only if that person is not a teller, and otherwise carries on."
+]
+},
+{
+"id": "list_1_1",
+"draw": 1,
+"kind": "cut",
+"rules": [
+"If the longest part is longer than 54 centimetres, the whole rod is discarded and the worker breaks a fresh 90-centimetre rod in the same way.",
+"If the longest part is longer than 54 centimetres, the worker breaks that longest part again at its midpoint and keeps the longer half.",
+"If the longest part is longer than 54 centimetres, the worker cuts 54 centimetres off that part and keeps the 54-centimetre piece.",
+"If the longest part is longer than 54 centimetres, the worker discards it and keeps the next longest part, provided that one is 54 centimetres or shorter.",
+"If the longest part is longer than 54 centimetres, the worker keeps that part anyway and records the rod as a failure.",
+"If the longest part is longer than 54 centimetres, the worker breaks the rod again at one further point chosen uniformly along the longest part, and repeats until the longest piece is 54 centimetres or shorter."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "row",
+"rules": [
+"In the second stage, empty places are visited in left-to-right order, and a boat moored in that stage does count as a neighbour for the places beside it, so two adjacent places can never both receive a second-stage boat.",
+"In the second stage, empty places are visited in a uniformly random order, and a boat moored in that stage counts as a neighbour for later checks.",
+"In the second stage, every empty place with exactly one occupied neighbour is filled simultaneously, judged only on the first-stage configuration, so no second-stage boat counts for any other place.",
+"In the second stage, empty places are visited left to right, but a boat moored in that stage does not count as a neighbour for any later check.",
+"In the second stage, empty places are visited in random order, and a second-stage boat does not count for neighbouring places.",
+"In the second stage, a place with exactly one occupied neighbour gets a boat only if that neighbour is an original first-stage boat, with second-stage boats ignored in both directions."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "land",
+"rules": [
+"A dropped log that overlaps any part of an existing log is discarded, and the drop is counted as used up with no wood added.",
+"A dropped log that overlaps an existing log is redrawn at a new uniform position and repeated until it fits entirely over bare track, so the final layout is uniform over non-overlapping placements.",
+"Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of all log intervals.",
+"A dropped log that overlaps an existing log is slid along the track to the nearest free position on one side and placed there.",
+"Logs may overlap only if they share an end point, and any interior overlap causes the new log to be rejected.",
+"A dropped log that overlaps an existing log is placed on top and then removed at the end, so only logs lying on bare track are counted."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "order",
+"rules": [
+"Demand beyond the stock is lost: the shop sells all the paint it has that day, and the unmet part of that day's demand is simply gone.",
+"Demand beyond the stock is backlogged and filled from the next delivery, so stock can go negative and the shortfall is carried to later days.",
+"Demand beyond the stock is lost, and on any day with a shortfall the dyer places an immediate extra order of 200 litres that same day.",
+"Demand beyond the stock is backlogged, and a negative stock level is treated as zero for the evening ordering check so no order is placed while stock is negative.",
+"Demand beyond the stock is lost, and the stock is reset to zero, with any delivery already on its way cancelled.",
+"Demand beyond the stock is backlogged, and the evening ordering check ignores the backlog and uses only the physical paint on hand."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "stock",
+"rules": [
+"The shop gives out bread from the oldest batch first (first in, first out), so loaves are sold in the order they came in.",
+"The shop gives out bread from the newest batch first (last in, first out), so the most recently delivered loaves are sold before older ones.",
+"For each sale, the shop picks one of the batches still on hand with equal probability, regardless of age.",
+"The shop gives out bread from the largest batch on hand first, regardless of the batch's age.",
+"The shop gives out bread from the oldest batch first on weekdays and from the newest batch first at weekends.",
+"The shop gives out bread from the batch with the most remaining days of shelf life first, which is newest first."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "queue",
+"rules": [
+"A customer arriving when three are already at the counter is turned away and leaves without being served, and is not counted as served.",
+"A customer arriving when three are already at the counter waits outside, and joins the counter in arrival order as soon as a place frees up.",
+"A customer arriving when three are already at the counter is turned away, and returns after an independent exponential delay with mean 30 minutes.",
+"A customer arriving when three are already at the counter is accepted and served after the current customer, with the counter allowed to hold four people for that one customer.",
+"A customer arriving when three are already at the counter takes the next free place immediately ahead of the waiting queue, so they are served next after the current repair.",
+"A customer arriving when three are already at the counter is recorded as served with zero service time and leaves at once."
+]
+},
+{
+"id": "list_1_0",
+"draw": 1,
+"kind": "offers",
+"rules": [
+"If no further offer beats all earlier offers, the seller keeps the piano and no sale is made.",
+"If no further offer beats all earlier offers, the seller accepts the last of the further offers, the tenth offer after the first three.",
+"If no further offer beats all earlier offers, the seller accepts the highest of the further offers that came after the first three.",
+"If no further offer beats all earlier offers, the seller keeps taking offers beyond the tenth until one beats all earlier offers, with no cap on the count.",
+"If no further offer beats all earlier offers, the seller accepts the highest of the first three offers, which are gone for good, so the choice is restricted to them.",
+"If no further offer beats all earlier offers, the seller relists the piano and restarts the whole process with a fresh first three offers."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "cut",
+"rules": [
+"If the longest part is longer than 54 cm, the whole 90 cm rod is discarded and broken afresh, repeating until the longest part is 54 cm or shorter.",
+"If the longest part is longer than 54 cm, only the longest part is broken again at one new uniformly random point, repeating until the longest part is 54 cm or shorter.",
+"If the longest part is longer than 54 cm, that rod yields nothing and is counted as a failed rod in the total.",
+"If the longest part is longer than 54 cm, the excess is trimmed off so the kept piece is exactly 54 cm.",
+"If the longest part is longer than 54 cm, the worker keeps the longest part anyway and the rod counts as a success.",
+"If the longest part is longer than 54 cm, all parts are rejoined and the rod is broken again at the same number of points, repeating until the condition holds."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "row",
+"rules": [
+"In the second stage, the empty places are filled one by one from left to right, and each boat moored in that stage immediately counts for the places beside it.",
+"In the second stage, the empty places are filled one by one in a uniformly random order, and each boat moored in that stage immediately counts for the places beside it.",
+"In the second stage, every qualifying empty place is filled simultaneously, judged only on the boats present at the end of the first stage.",
+"In the second stage, the empty places are filled from left to right, but boats moored in that stage do not count for their neighbours.",
+"In the second stage, the empty places are filled in a uniformly random order, and boats moored in that stage do not count for their neighbours.",
+"In the second stage, the process repeats in sweeps from left to right until no further empty place qualifies, with newly moored boats counting for their neighbours."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "walk",
+"rules": [
+"When the beetle is put back, it is returned to the starting mark on the rail, keeping its current direction.",
+"When the beetle is put back, it is returned to the mark it occupied just before its last step, keeping its current direction.",
+"When the beetle is put back, it is placed on a uniformly random mark within 6 marks of the start, keeping its current direction.",
+"When the beetle is put back, it is placed at the midpoint between its position after the step and the start, keeping its current direction.",
+"When the beetle is put back, it is placed on a uniformly random mark on the rail, and its direction is re-drawn at random.",
+"When the beetle is put back, it is moved one mark back toward the start while keeping its current direction."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "land",
+"rules": [
+"A dropped log that overlaps any part of a log already lying on the track is rejected and not placed, and the drop counts as wasted.",
+"A dropped log that overlaps an existing log is rejected and redrawn at a new random position until it fits without overlap, so that 350 logs are placed.",
+"Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of the covered stretches.",
+"A dropped log that only touches an existing log at an endpoint is accepted, but any overlap in more than a point causes rejection.",
+"A dropped log that overlaps an existing log is placed anyway, and only the top log's stretch is counted as covered.",
+"A dropped log that overlaps an existing log is shortened to the free gap it falls into, or discarded if no gap of 3 metres exists."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "tank",
+"rules": [
+"Rain that exceeds the remaining room spills out and is lost, leaving the barrel exactly full at 240 litres.",
+"On an overflow day, the whole day's rain is discarded and the barrel keeps the previous day's level.",
+"Rain is clipped to the remaining room, and the excess is carried over to the next day as a queued inflow.",
+"On an overflow day, the gardener draws water first and the rain is added only up to the room left after that draw.",
+"Rain that exceeds the remaining room is stored in an unlimited overflow tank that the gardener can draw on later.",
+"On an overflow day, the barrel is emptied before the rain is added, so the day starts from zero."
+]
+},
+{
+"id": "list_2_0",
+"draw": 2,
+"kind": "stock",
+"rules": [
+"Bread is given out from the oldest loaves first, so loaves from the earliest morning are used before those from later mornings.",
+"Bread is given out from the newest loaves first, so loaves from the most recent morning are used before older ones.",
+"Bread is given out from all loaves on hand in equal shares, so each morning's stock is drawn down proportionally.",
+"Bread is given out from the loaves nearest to expiry, with ties broken by taking the newest first.",
+"Bread is given out from a uniformly random loaf among those on hand, regardless of their age.",
+"Bread is given out from the oldest loaves first, but only when the older stock is at least half of the day's wanted amount, otherwise newest first."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "offers",
+"rules": [
+"If none of the further offers is higher than every offer before it, the seller keeps the piano and makes no sale.",
+"If none of the further offers is higher than every offer before it, the seller accepts the last further offer, whatever its amount.",
+"If none of the further offers is higher than every offer before it, the seller accepts the highest offer received among the first three and the further offers.",
+"If none of the further offers is higher than every offer before it, the seller accepts the first further offer, whatever its amount.",
+"If none of the further offers is higher than every offer before it, the seller sells the piano at the lowest possible price of 0 pounds.",
+"If none of the further offers is higher than every offer before it, the seller goes back to the first three offers and accepts the earliest of them."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "order",
+"rules": [
+"Demand that exceeds the stock on hand is lost, the stock falls to zero, and the shortfall is not carried forward.",
+"Demand that exceeds the stock on hand is backordered, the stock is allowed to go negative, and the shortfall is filled from the next delivery.",
+"Demand that exceeds the stock on hand is partly met from an emergency purchase outside the system, which brings the stock to exactly zero at a cost.",
+"On a day when demand exceeds the stock on hand, the dyer places an extra 200 litre order that evening, which arrives on the third morning after.",
+"On a day when demand exceeds the stock on hand, the dyer places a 200 litre order at once, regardless of the mark and of any delivery already on its way.",
+"On a day when demand exceeds the stock on hand, the unmet demand is kept as a queue that is served from the next day's stock before that day's demand."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "merge",
+"rules": [
+"Each joining picks two distinct current groups uniformly at random from all pairs of groups, regardless of how many traders they contain.",
+"Each joining picks two groups independently, each with probability proportional to its number of traders.",
+"Each joining merges the two smallest groups currently existing, with ties broken at random.",
+"Each joining picks one group uniformly at random and merges it with the largest group currently existing.",
+"Each joining picks a trader uniformly at random among all 2,000 traders and merges that trader's group with the group of a second trader picked uniformly at random.",
+"Each joining merges the two groups formed most recently."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "queue",
+"rules": [
+"A customer who arrives to find three customers present leaves at once without being served and is not counted in the queue.",
+"A customer who arrives to find three customers present waits outside the counter and joins the queue in arrival order when a place frees up.",
+"A customer who arrives to find three customers present is sent to a second counter that serves it at the same rate, with no limit on its queue.",
+"A customer who arrives to find three customers present joins anyway, so the count rises to four, and that extra customer is served after the others.",
+"A customer who arrives to find three customers present displaces the customer who joined most recently, who then leaves unserved.",
+"A customer who arrives to find three customers present waits outside and joins only once the counter is completely empty."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "fund",
+"rules": [
+"In each round after the first, the farmer puts at risk the largest sum he can without going above the target, namely the smaller of his fortune and the target minus his fortune.",
+"In each round after the first, the farmer puts at risk 1 pound.",
+"In each round after the first, the farmer puts at risk half of his current fortune.",
+"In each round after the first, the farmer puts at risk 40 pounds, the same as in the first round, capped at his fortune.",
+"In each round after the first, the farmer puts at risk the amount that would bring him exactly to the target if he wins, or his whole fortune if that is smaller.",
+"In each round after the first, the farmer puts at risk his current fortune minus 20 pounds, so that a loss leaves him at the 20 pound mark."
+]
+},
+{
+"id": "list_2_1",
+"draw": 2,
+"kind": "news",
+"rules": [
+"When a teller contacts someone who already knows the news, the teller stops telling and becomes a non-teller, while the person contacted is unaffected.",
+"When a teller contacts someone who already knows the news, that person stops telling if they were a teller, while the calling teller carries on.",
+"When a teller contacts someone who already knows the news, both the calling teller and the person contacted stop telling.",
+"When a teller contacts someone who already knows the news, that person, if not a teller, is reactivated and becomes a teller with the 40 in 100 chance.",
+"When a teller contacts someone who already knows the news, the calling teller stops telling with the 40 in 100 chance, and otherwise carries on.",
+"When a teller contacts someone who already knows the news, nothing changes for either person, and the calling teller carries on."
+]
+}
+]
