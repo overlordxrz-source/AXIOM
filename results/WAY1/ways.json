@@ -43,10 +43,11 @@
 },
 {
 "id": 27,
-"way": "Units of 136 litres: daily wants even on 0-1, a delivery 2. All that is delivered gets used, so missing = 0.5 - 2/(days per order round) per day. A round is two waiting days plus M(1+r) days, r being stock surviving the wait, M(x) the expected days for wants to total past x: e^x up to 1, e^x-(x-1)e^(x-1) from 1 to 2. Ordering leaves z; r = z minus two days' wants (total s has density s), so average r = average z^3/6, average r^2 = average z^4/12. From full level 1+r above the reorder mark, z has density M(1+r)-M(1+r-z): e-e^(1-z) at r=0, changing per unit r by e-1-e^(1-z). So average z^3 = 0.3697+0.1199 r, giving r = 0.0629; z^4 averages 0.305, so r^2 = 0.0254. Expand: M(1+r) = e+1.718r+0.359r^2 = 2.835. Round 4.835 days. Missing 0.5-2/4.835 = 0.0864 units = 11.75 litres.",
+"way": "Units of 136 litres: daily wants even on 0-1, a delivery 2. All that is delivered gets used, so missing = 0.5 - 2/(days per order round) per day. A round is two waiting days plus M(1+r) days, r being stock surviving the wait, M(x) the expected days for wants to total past x: e^x up to 1, e^x-(x-1)e^(x-1) from 1 to 2. Ordering leaves z; r = z minus two days' wants (total s has density s), so average r = average z^3/6, average r^2 = average z^4/12. From full level 1+r above the reorder mark, z has density M(1+r)-M(1+r-z): e-e^(1-z) at r=0, changing per unit r by e-1-e^(1-z). So average z^3 = 0.3697+0.1199 r, giving r = 0.0629; z^4 averages 0.311, so r^2 = 0.0259. Expand: M(1+r) = e+1.718r+0.359r^2 = 2.836. Round 4.836 days. Missing 0.5-2/4.836 = 0.0864 units = 11.75 litres.",
 "reaches": 11.7493,
 "neglected": "Terms in r beyond the square in the round length, and beyond the first power in how r changes the spread of z.",
-"writer": 3
+"writer": 3,
+"before": "Units of 136 litres: daily wants even on 0-1, a delivery 2. All that is delivered gets used, so missing = 0.5 - 2/(days per order round) per day. A round is two waiting days plus M(1+r) days, r being stock surviving the wait, M(x) the expected days for wants to total past x: e^x up to 1, e^x-(x-1)e^(x-1) from 1 to 2. Ordering leaves z; r = z minus two days' wants (total s has density s), so average r = average z^3/6, average r^2 = average z^4/12. From full level 1+r above the reorder mark, z has density M(1+r)-M(1+r-z): e-e^(1-z) at r=0, changing per unit r by e-1-e^(1-z). So average z^3 = 0.3697+0.1199 r, giving r = 0.0629; z^4 averages 0.305, so r^2 = 0.0254. Expand: M(1+r) = e+1.718r+0.359r^2 = 2.835. Round 4.835 days. Missing 0.5-2/4.835 = 0.0864 units = 11.75 litres."
 },
 {
 "id": 30,
@@ -99,10 +100,11 @@
 },
 {
 "id": 51,
-"way": "First the start: of the 2040 - 102 = 1938 others, one in six, 323, already know and keep quiet, leaving 1615 who have not heard. Let x be the number who never hear. Do not follow who tells whom; count the tellings in two ways. During the affair 1615 - x people learn the news and every one of them becomes a teller, so there are 102 + 1615 - x tellers altogether. Each gives up after exactly one telling to someone who already knows. So the number of tellings is (1615 - x) successful ones plus (1717 - x) wasted ones. Second count: while u people have not heard, a telling reaches one of them with chance u/2040, so it takes 2040/u tellings on average to reduce u by one. Adding from u = 1615 down to x gives 2040 x ln(1615/x). So 2040 ln(1615/x) = 3332 - 2x. Try values of x until both sides agree: about 529 members.",
+"way": "First the start: of the 2040 - 102 = 1938 others, one in six, 323, already know and keep quiet, leaving 1615 who have not heard. Let x be the number who never hear. Do not follow who tells whom; count the tellings in two ways. During the affair 1615 - x people learn the news and every one of them becomes a teller, so there are 102 + 1615 - x tellers altogether. Each gives up after exactly one telling to someone who already knows. So the number of tellings is (1615 - x) successful ones plus (1717 - x) wasted ones. Second count: while u people have not heard, a telling reaches one of them with chance u/2040, so it takes 2040/u tellings on average to reduce u by one. Adding from u = 1615 down to x gives 2040 x ln(1615/x). So 2040 ln(1615/x) = 3332 - 2x. Try values of x until both sides agree: about 530 members.",
 "reaches": 530.5387,
 "neglected": "Chance scatter around the average counts.",
-"writer": 0
+"writer": 0,
+"before": "First the start: of the 2040 - 102 = 1938 others, one in six, 323, already know and keep quiet, leaving 1615 who have not heard. Let x be the number who never hear. Do not follow who tells whom; count the tellings in two ways. During the affair 1615 - x people learn the news and every one of them becomes a teller, so there are 102 + 1615 - x tellers altogether. Each gives up after exactly one telling to someone who already knows. So the number of tellings is (1615 - x) successful ones plus (1717 - x) wasted ones. Second count: while u people have not heard, a telling reaches one of them with chance u/2040, so it takes 2040/u tellings on average to reduce u by one. Adding from u = 1615 down to x gives 2040 x ln(1615/x). So 2040 ln(1615/x) = 3332 - 2x. Try values of x until both sides agree: about 529 members."
 },
 {
 "id": 60,
@@ -148,10 +150,11 @@
 },
 {
 "id": 90,
-"way": "Let x be the number who never hear. At the start 2640 - 132 = 2508 have not heard. Count the tellings in two ways. During the affair 2508 - x people learn it and each starts passing it on, so altogether 132 + 2508 - x = 2640 - x people pass it on. All of them stop in the end, each after exactly two let-downs. Every telling is either news or a let-down, so there are (2508 - x) + 2 (2640 - x) tellings. Second count: while u people have not heard, a telling reaches one of them with chance u/2640, so it takes 2640/u tellings on average to reduce u by one. Adding this from u = 2508 down to x gives 2640 x ln(2508/x). Setting the counts equal: 2640 ln(2508/x) = 7788 - 3x. Try values until they agree: about 156 employees.",
+"way": "Let x be the number who never hear. At the start 2640 - 132 = 2508 have not heard. Count the tellings in two ways. During the affair 2508 - x people learn it and each starts passing it on, so altogether 132 + 2508 - x = 2640 - x people pass it on. All of them stop in the end, each after exactly two let-downs. Every telling is either news or a let-down, so there are (2508 - x) + 2 (2640 - x) tellings. Second count: while u people have not heard, a telling reaches one of them with chance u/2640, so it takes 2640/u tellings on average to reduce u by one. Adding this from u = 2508 down to x gives 2640 x ln(2508/x). Setting the counts equal: 2640 ln(2508/x) = 7788 - 3x. Try values until they agree: about 157 employees.",
 "reaches": 156.8862,
 "neglected": "Chance scatter around the average counts.",
-"writer": 0
+"writer": 0,
+"before": "Let x be the number who never hear. At the start 2640 - 132 = 2508 have not heard. Count the tellings in two ways. During the affair 2508 - x people learn it and each starts passing it on, so altogether 132 + 2508 - x = 2640 - x people pass it on. All of them stop in the end, each after exactly two let-downs. Every telling is either news or a let-down, so there are (2508 - x) + 2 (2640 - x) tellings. Second count: while u people have not heard, a telling reaches one of them with chance u/2640, so it takes 2640/u tellings on average to reduce u by one. Adding this from u = 2508 down to x gives 2640 x ln(2508/x). Setting the counts equal: 2640 ln(2508/x) = 7788 - 3x. Try values until they agree: about 156 employees."
 },
 {
 "id": 98,
@@ -176,10 +179,11 @@
 },
 {
 "id": 106,
-"way": "Count the turns (one spreader turning to someone) in two ways. Let x be the number who never hear. At the start 2760 - 138 = 2622 have not heard, so 2622 - x learn it during the affair. A quarter of them become spreaders, so altogether there are 138 + (2622 - x)/4 spreaders. All of them eventually stop, each after exactly two letdowns. Every turn is either news to the listener or a letdown, so the number of turns is (2622 - x) + 2 x (138 + (2622 - x)/4). Second count: while u people have not heard, a turn reaches one of them with chance u/2760, so it takes 2760/u turns on average to reduce u by one. Adding this from u = 2622 down to x gives 2760 x ln(2622/x). Set the two counts equal: 2760 ln(2622/x) = 1.5 (2622 - x) + 276. Try values of x until both sides agree: x is about 961 staff.",
+"way": "Count the turns (one spreader turning to someone) in two ways. Let x be the number who never hear. At the start 2760 - 138 = 2622 have not heard, so 2622 - x learn it during the affair. A quarter of them become spreaders, so altogether there are 138 + (2622 - x)/4 spreaders. All of them eventually stop, each after exactly two letdowns. Every turn is either news to the listener or a letdown, so the number of turns is (2622 - x) + 2 x (138 + (2622 - x)/4). Second count: while u people have not heard, a turn reaches one of them with chance u/2760, so it takes 2760/u turns on average to reduce u by one. Adding this from u = 2622 down to x gives 2760 x ln(2622/x). Set the two counts equal: 2760 ln(2622/x) = 1.5 (2622 - x) + 276. Try values of x until both sides agree: x is about 963 staff.",
 "reaches": 963.0178,
 "neglected": "Chance scatter around the average counts, very small with thousands of people.",
-"writer": 0
+"writer": 0,
+"before": "Count the turns (one spreader turning to someone) in two ways. Let x be the number who never hear. At the start 2760 - 138 = 2622 have not heard, so 2622 - x learn it during the affair. A quarter of them become spreaders, so altogether there are 138 + (2622 - x)/4 spreaders. All of them eventually stop, each after exactly two letdowns. Every turn is either news to the listener or a letdown, so the number of turns is (2622 - x) + 2 x (138 + (2622 - x)/4). Second count: while u people have not heard, a turn reaches one of them with chance u/2760, so it takes 2760/u turns on average to reduce u by one. Adding this from u = 2622 down to x gives 2760 x ln(2622/x). Set the two counts equal: 2760 ln(2622/x) = 1.5 (2622 - x) + 276. Try values of x until both sides agree: x is about 961 staff."
 },
 {
 "id": 114,
@@ -204,10 +208,11 @@
 },
 {
 "id": 130,
-"way": "Only two counts matter: crews k and lone workers m. Meetings that change nothing can be skipped, so follow joinings; each lowers k by one, 2340 joinings in all. Among possible joining pairs there are m(m−1)/2 pairs of two loners, removing 2 loners, and m(k−m) pairs of one loner with a crew, removing 1. The average number removed is therefore 2(k−1)/(2k−m−1). Put K=k−1 and M=m−1 and treat these large counts as changing smoothly: dM/dK = 2K/(2K−M). Now set M=K(1−w). This turns into (1+w)dw/(1+w²) = −dK/K, so arctan w + ½ln(1+w²) + ln K stays constant. At the start M=K=4679, so w=0. At the end K=2339, hence arctan w + ½ln(1+w²) = ln(4679/2339) = 0.6934. Trial and error gives w=0.599. So m = 1 + 2339×(1−0.599) = 938 lone workers.",
+"way": "Only two counts matter: crews k and lone workers m. Meetings that change nothing can be skipped, so follow joinings; each lowers k by one, 2340 joinings in all. Among possible joining pairs there are m(m−1)/2 pairs of two loners, removing 2 loners, and m(k−m) pairs of one loner with a crew, removing 1. The average number removed is therefore 2(k−1)/(2k−m−1). Put K=k−1 and M=m−1 and treat these large counts as changing smoothly: dM/dK = 2K/(2K−M). Now set M=K(1−w). This turns into (1+w)dw/(1+w²) = −dK/K, so arctan w + ½ln(1+w²) + ln K stays constant. At the start M=K=4679, so w=0. At the end K=2339, hence arctan w + ½ln(1+w²) = ln(4679/2339) = 0.6934. Trial and error gives w=0.599. So m = 1 + 2339×(1−0.599) = 939 lone workers.",
 "reaches": 938.1922,
 "neglected": "Chance scatter of the number of loners around its average, and the stepwise nature of the joinings.",
-"writer": 2
+"writer": 2,
+"before": "Only two counts matter: crews k and lone workers m. Meetings that change nothing can be skipped, so follow joinings; each lowers k by one, 2340 joinings in all. Among possible joining pairs there are m(m−1)/2 pairs of two loners, removing 2 loners, and m(k−m) pairs of one loner with a crew, removing 1. The average number removed is therefore 2(k−1)/(2k−m−1). Put K=k−1 and M=m−1 and treat these large counts as changing smoothly: dM/dK = 2K/(2K−M). Now set M=K(1−w). This turns into (1+w)dw/(1+w²) = −dK/K, so arctan w + ½ln(1+w²) + ln K stays constant. At the start M=K=4679, so w=0. At the end K=2339, hence arctan w + ½ln(1+w²) = ln(4679/2339) = 0.6934. Trial and error gives w=0.599. So m = 1 + 2339×(1−0.599) = 938 lone workers."
 },
 {
 "id": 133,

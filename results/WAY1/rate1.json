@@ -1,0 +1,290 @@
+[
+ {
+  "id": 112,
+  "differs": "Demand is all-or-nothing (36, chance 1/3), not uniform; an order takes three batches, the whole shelf.",
+  "score": 1,
+  "must_change": "Densities, loss formula and balance equations all go; only following old stock remains."
+ },
+ {
+  "id": 26,
+  "differs": "Spreader stops after second let-down, not first; nobody has heard beforehand; other numbers.",
+  "score": 2,
+  "must_change": "Spreader count must become remaining let-downs (or two classes); news adds two, start changes."
+ },
+ {
+  "id": 9,
+  "differs": "Turning chance 1/4 instead of 3/4; nine bays; 48 seconds.",
+  "score": 3,
+  "must_change": "Probabilities, boundary and step time; solve the same matching equations again."
+ },
+ {
+  "id": 151,
+  "differs": "Disk holds four units not two; removes a unit or everything, not exactly one or nothing.",
+  "score": 1,
+  "must_change": "Stock range, balance equations, lumps and density shape all new; flat density fails."
+ },
+ {
+  "id": 163,
+  "differs": "Nets may touch; no 36 m clearance required; other lengths.",
+  "score": 3,
+  "must_change": "Block equals the net itself; line length and time change, same equation and integration."
+ },
+ {
+  "id": 186,
+  "differs": "One wasted telling stops the listener or the speaker, not two let-downs per teller; other numbers.",
+  "score": 3,
+  "must_change": "Each teller accounts for one wasted telling instead of two."
+ },
+ {
+  "id": 106,
+  "differs": "New listener spreads with chance 1/4; two let-downs; nobody has heard beforehand.",
+  "score": 3,
+  "must_change": "Teller count 138 plus a quarter of learners; two let-downs each; start value."
+ },
+ {
+  "id": 148,
+  "differs": "Merge refused only if combined size exceeds three, so pairs and triples behave differently.",
+  "score": 1,
+  "must_change": "Must also track pairs; joining chances and equations made anew."
+ },
+ {
+  "id": 94,
+  "differs": "Order when below one day's maximum, not only when empty, so stock remains at delivery.",
+  "score": 1,
+  "must_change": "Rounds no longer alike; leftover distribution and round length must be found anew."
+ },
+ {
+  "id": 144,
+  "differs": "Final rule: pan exactly if one neighbour had one, own state ignored, instead of removing isolated lamps.",
+  "score": 2,
+  "must_change": "Combine the two neighbours' chances into exactly-one; first step and joint chance reused."
+ },
+ {
+  "id": 70,
+  "differs": "Stake is a quarter not half; win chance 0.6; starting sum 84.",
+  "score": 3,
+  "must_change": "Multipliers 1.25 and 0.75, probabilities and limits in the same table."
+ },
+ {
+  "id": 137,
+  "differs": "One in six already heard; all new listeners spread; one let-down stops.",
+  "score": 3,
+  "must_change": "Start value, teller count and one let-down each in the same two counts."
+ },
+ {
+  "id": 66,
+  "differs": "Three quarters of the contents are sent, not exactly one unit or nothing.",
+  "score": 1,
+  "must_change": "Flat-plus-lump guess and balance fail; only stock tracking and memoryless excess remain."
+ },
+ {
+  "id": 171,
+  "differs": "Stop at a sixth, not half, so many cuttings occur instead of one.",
+  "score": 1,
+  "must_change": "Middle-share spread reusable; the whole repeated-cutting calculation must be built."
+ },
+ {
+  "id": 83,
+  "differs": "Every pair merges, including two larger parties.",
+  "score": 2,
+  "must_change": "Average lone birds lost per meeting and the resulting equation worked out anew."
+ },
+ {
+  "id": 2,
+  "differs": "Win chance 0.6 instead of 0.4; starting sum 96.",
+  "score": 3,
+  "must_change": "Swap probabilities and scale the limits."
+ },
+ {
+  "id": 20,
+  "differs": "Only patients with no neighbour leave, not those with exactly one.",
+  "score": 3,
+  "must_change": "Final condition: seated share minus the isolated share already computed."
+ },
+ {
+  "id": 19,
+  "differs": "Upper limit is four times the start, not double; start 36.",
+  "score": 3,
+  "must_change": "Upper stopping limit and starting sum."
+ },
+ {
+  "id": 138,
+  "differs": "Service times are one and half mean gaps, not two and one; other units.",
+  "score": 3,
+  "must_change": "Arrival-count chances during services and time numbers."
+ },
+ {
+  "id": 167,
+  "differs": "Turning chance 1/4 instead of 3/4; 11 seconds per step.",
+  "score": 3,
+  "must_change": "Probabilities and step time; resolve the same matching equations."
+ },
+ {
+  "id": 7,
+  "differs": "Sit unless both neighbours occupied, not only if both empty; then leaving instead of filling.",
+  "score": 1,
+  "must_change": "First-round calculation and second step both made anew; only random order idea helps."
+ },
+ {
+  "id": 24,
+  "differs": "Nets need 36 m clear water between them.",
+  "score": 2,
+  "must_change": "Recast each net with its clearance as a double block; new length and time."
+ },
+ {
+  "id": 48,
+  "differs": "Turning chance 3/4 instead of 1/4; six doors; 35 seconds.",
+  "score": 3,
+  "must_change": "Probabilities, boundary and step time in the same equations."
+ },
+ {
+  "id": 29,
+  "differs": "Middle piece kept, not longest, so one cutting always suffices.",
+  "score": 1,
+  "must_change": "Kept-share distribution and average derived anew; the recursion falls away."
+ },
+ {
+  "id": 128,
+  "differs": "Accept a quote below all earlier ones, not just the previous; at most two more.",
+  "score": 1,
+  "must_change": "Rising-run argument replaced by minimum-of-all-quotes reasoning."
+ },
+ {
+  "id": 28,
+  "differs": "Oldest drawn first instead of freshest first.",
+  "score": 1,
+  "must_change": "State transitions, state distribution and waste formula all new."
+ },
+ {
+  "id": 135,
+  "differs": "Freshest used first instead of oldest first.",
+  "score": 1,
+  "must_change": "Total stock no longer fixes ages; state, equations and waste made anew."
+ },
+ {
+  "id": 115,
+  "differs": "An overlapping newcomer destroys itself and every nest it overlaps.",
+  "score": 1,
+  "must_change": "Bare-stretch equations made anew because removals reopen space."
+ },
+ {
+  "id": 30,
+  "differs": "Accept a quote cheaper than the previous one, not a record high.",
+  "score": 1,
+  "must_change": "Record and rank argument replaced by rising-run integrals."
+ },
+ {
+  "id": 105,
+  "differs": "Bee is lifted back to the middle with chance 1/10 after steps.",
+  "score": 2,
+  "must_change": "Add reset term to the equation; quadratic trial fails, solve anew."
+ },
+ {
+  "id": 33,
+  "differs": "Only the numbers of units at start and stop.",
+  "score": 3,
+  "must_change": "Start and stop counts."
+ },
+ {
+  "id": 183,
+  "differs": "Accept an offer topping all earlier ones, not one below its predecessor.",
+  "score": 1,
+  "must_change": "Rising-run argument replaced by record argument."
+ },
+ {
+  "id": 37,
+  "differs": "Start 1320, stop at two thirds rather than half.",
+  "score": 3,
+  "must_change": "Start count and stopping ratio."
+ },
+ {
+  "id": 190,
+  "differs": "A call takes two batches, not the whole shelf; call chance 1/2.",
+  "score": 1,
+  "must_change": "One-batch argument fails; must follow ages of stock."
+ },
+ {
+  "id": 189,
+  "differs": "Win chance 0.4, stake limits double and quarter of 42.",
+  "score": 3,
+  "must_change": "Probabilities, start and limits in the same table."
+ },
+ {
+  "id": 96,
+  "differs": "Order below one day's maximum, not when empty; arrival on sixth morning.",
+  "score": 2,
+  "must_change": "Days to order use level one; show leftover is used up before delivery."
+ },
+ {
+  "id": 63,
+  "differs": "Stop at half rather than a sixth, so very few cuttings.",
+  "score": 1,
+  "must_change": "Log-scale long-run step is invalid; an exact recursion is needed."
+ },
+ {
+  "id": 75,
+  "differs": "Calls are all-or-nothing 56 with chance 1/4; order below half; third morning.",
+  "score": 2,
+  "must_change": "Days to order, leftover and waiting-period demand recomputed; round ratio stays."
+ },
+ {
+  "id": 170,
+  "differs": "Room for three instead of six; mean gap 21 minutes.",
+  "score": 3,
+  "must_change": "Capacity limit and time unit."
+ },
+ {
+  "id": 185,
+  "differs": "Half of arrivals finding anyone leave; no room limit; no slow first service.",
+  "score": 2,
+  "must_change": "Thinned arrivals; infinitely many levels need a new way of solving and averaging."
+ },
+ {
+  "id": 86,
+  "differs": "Sit unless both neighbours occupied; then isolated pupils' rule replaces filling step.",
+  "score": 1,
+  "must_change": "Occupancy chances and second step made anew; only random order idea helps."
+ },
+ {
+  "id": 67,
+  "differs": "Bin holds two units, takes exactly one or nothing, not one or all.",
+  "score": 2,
+  "must_change": "Balance relation for the stock and its boundary redone."
+ },
+ {
+  "id": 124,
+  "differs": "Accept a higher offer, not cheaper; at most two more.",
+  "score": 3,
+  "must_change": "Mirror prices and shorten the run lengths."
+ },
+ {
+  "id": 143,
+  "differs": "New board always stays and removes overlapped old ones.",
+  "score": 0,
+  "must_change": "Bare-stretch rejection method does not apply; survival depends on later boards."
+ },
+ {
+  "id": 131,
+  "differs": "Mill takes a unit or everything there, not exactly one or nothing.",
+  "score": 2,
+  "must_change": "Balance and guessed shape, with lump at empty, worked out anew."
+ },
+ {
+  "id": 21,
+  "differs": "Slow service two mean gaps, normal one; room for six.",
+  "score": 3,
+  "must_change": "Arrival chances, capacity and times."
+ },
+ {
+  "id": 145,
+  "differs": "Order only when empty, not below one day's maximum.",
+  "score": 3,
+  "must_change": "Leftover is zero and need passes two; same round formula."
+ },
+ {
+  "id": 111,
+  "differs": "Stop at a sixth, not half.",
+  "score": 2,
+  "must_change": "Integral equation must cover shares below half over several ranges and be re-solved."
+ }
+]
