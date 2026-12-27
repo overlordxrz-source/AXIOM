@@ -32,7 +32,7 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 16:20 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
+## NOW (27 December 2026, 16:33 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
@@ -40,10 +40,10 @@
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (blind 47)|texts by somebody who does not know the law; a sentence model as rival (download: owner)|
 |**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may mislead when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). **[HOLE1](research/preregistrations/HOLE1.md)**: **used when in view, with caveats** ([review](research/reviews/REVIEW_HOLE1.md)). **[SHELF4](research/preregistrations/SHELF4.md)** (long shelf): **coarse sieve** ([review](research/reviews/REVIEW_SHELF4_LOOK2.md)). **[READER1](research/preregistrations/READER1.md)** (reads both texts together): running|
-|**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|checked, holds|owner decides the shares; review PARTNER|
+|**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|holds; [shares stay 50/25/15/10](research/directives/2026-12-27_SHARES_STAY_SKIP_AND_LINKS.md)|[SKIP1](research/preregistrations/SKIP1.md) (price of a skip): running|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 
-**Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding, package v4 for Astra (only after the 50 cards).
+**Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding, package v4 (after the 50 cards).
 
 ## Tools
 - `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.

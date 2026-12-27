@@ -1,0 +1,72 @@
+r = 2, sizes tried [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; formulas 2r+2=6 3r+1=7 3r+2=8 4r+1=9 4r+2=10
+true world P, also allowed -    fewest   6 (2 plans) | one finished by itself 7 (48 plans)  <-- not all / dearer
+true world P, also allowed A    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world P, also allowed B    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world A, also allowed -    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world A, also allowed P    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world B, also allowed -    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world B, also allowed P    fewest   7 (8 plans) | one finished by itself 7 (8 plans)  ALL cheapest finish one
+true world P, also allowed N    fewest   8 (16 plans) | one finished by itself 8 (16 plans)  ALL cheapest finish one
+true world P, also allowed AN   fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world P, also allowed BN   fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world A, also allowed B    fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world A, also allowed PB   fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world B, also allowed A    fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world B, also allowed PA   fewest   8 (8 plans) | one finished by itself 8 (8 plans)  ALL cheapest finish one
+true world P, also allowed AB   fewest   9 (32 plans) | one finished by itself 9 (32 plans)  ALL cheapest finish one
+true world P, also allowed ABN  fewest   9 (32 plans) | one finished by itself 9 (32 plans)  ALL cheapest finish one
+true world A, also allowed N    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world A, also allowed PN   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world A, also allowed BN   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world A, also allowed PBN  fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world B, also allowed N    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world B, also allowed PN   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world B, also allowed AN   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world B, also allowed PAN  fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed -    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed P    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed A    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed B    fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed PA   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed PB   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed AB   fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+true world N, also allowed PAB  fewest  10 (16 plans) | one finished by itself 10 (16 plans)  ALL cheapest finish one
+2 s
+        2.83 real         1.26 user         0.15 sys
+            35192832  maximum resident set size
+r = 3, sizes tried [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]; formulas 2r+2=8 3r+1=10 3r+2=11 4r+1=13 4r+2=14
+true world P, also allowed -    fewest   8 (2 plans) | one finished by itself 10 (96 plans)  <-- not all / dearer
+true world P, also allowed A    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world P, also allowed B    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world A, also allowed -    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world A, also allowed P    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world B, also allowed -    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world B, also allowed P    fewest  10 (12 plans) | one finished by itself 10 (12 plans)  ALL cheapest finish one
+true world P, also allowed N    fewest  11 (24 plans) | one finished by itself 11 (24 plans)  ALL cheapest finish one
+true world P, also allowed AN   fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world P, also allowed BN   fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world A, also allowed B    fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world A, also allowed PB   fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world B, also allowed A    fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world B, also allowed PA   fewest  11 (12 plans) | one finished by itself 11 (12 plans)  ALL cheapest finish one
+true world P, also allowed AB   fewest  13 (108 plans) | one finished by itself 13 (108 plans)  ALL cheapest finish one
+true world P, also allowed ABN  fewest  13 (108 plans) | one finished by itself 13 (108 plans)  ALL cheapest finish one
+true world A, also allowed N    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world A, also allowed PN   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world A, also allowed BN   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world A, also allowed PBN  fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world B, also allowed N    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world B, also allowed PN   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world B, also allowed AN   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world B, also allowed PAN  fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed -    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed P    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed A    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed B    fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed PA   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed PB   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed AB   fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+true world N, also allowed PAB  fewest  14 (36 plans) | one finished by itself 14 (36 plans)  ALL cheapest finish one
+11 s
+       12.07 real         8.93 user         0.40 sys
+           203767808  maximum resident set size

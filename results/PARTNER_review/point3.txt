@@ -1,0 +1,9 @@
+1. her rule [(0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0)] kept by []
+2. kinds with three places: 54 of 255 kept by none; of these with a non-trivial operation left: 0
+3. two kinds, each kept by one of the four: ['smaller'] ['larger'] ; one operation keeping BOTH: []
+4. (hard puzzle solvable, a setting exists, q can be yes, p and q show four pairs): count {(True, True, True, True): 323, (False, True, False, False): 277}
+5. 4 settings, 3 questions: 36 classes of (which pairs cross, yes counts); classes with more than one cost (list, total of free choice): 0 
+5. 5 settings, 4 questions: 1776 classes of (which pairs cross, yes counts); classes with more than one cost (list, total of free choice): 0 
+5. 6 settings, 4 questions: 2999 classes of (which pairs cross, yes counts); classes with more than one cost (list, total of free choice): 8 e.g. {(4, 16): ['0000', '0001', '0010', '0100', '0111', '1111'], (3, 16): ['0000', '0001', '0010', '0101', '0110', '1111']} crossing (False, False, False, True, True, True)
+5. 8 settings, 4 questions: 2871 classes of (which pairs cross, yes counts); classes with more than one cost (list, total of free choice): 601 e.g. {(4, 26): ['0000', '0001', '0010', '0011', '0100', '0111', '1000', '1011'], (4, 24): ['0000', '0001', '0010', '0011', '0100', '0111', '1001', '1010']} crossing (False, True, True, True, True, True)
+   same without fixing yes counts, 4 settings, no pair crosses: [(3, 8), (3, 9)]

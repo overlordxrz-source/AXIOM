@@ -1,0 +1,64 @@
+-- r=2: 2r+2=6 3r+2=8 4r+1=9 4r+2=10
+policy partner-or-none             r=2 world P: wrong 0/3000, readings [8]
+policy partner-or-none             r=2 world A: wrong 3000/3000, readings [8]
+policy partner-or-none             r=2 world B: wrong 0/3000, readings [10]
+policy partner-or-none             r=2 world N: wrong 0/3000, readings [10]
+policy with half partners          r=2 world P: wrong 0/3000, readings [9]
+policy with half partners          r=2 world A: wrong 0/3000, readings [10]
+policy with half partners          r=2 world B: wrong 0/3000, readings [10]
+policy with half partners          r=2 world N: wrong 0/3000, readings [10]
+joint plan, told partner           r=2 world P: wrong 0/3000, readings [6]
+joint plan, told partner           r=2 world A: wrong 3000/3000, readings [6]
+joint plan, told partner           r=2 world B: wrong 3000/3000, readings [6]
+joint plan, told partner           r=2 world N: wrong 3000/3000, readings [6]
+-- r=3: 2r+2=8 3r+2=11 4r+1=13 4r+2=14
+policy partner-or-none             r=3 world P: wrong 0/3000, readings [11]
+policy partner-or-none             r=3 world A: wrong 3000/3000, readings [11]
+policy partner-or-none             r=3 world B: wrong 0/3000, readings [14]
+policy partner-or-none             r=3 world N: wrong 0/3000, readings [14]
+policy with half partners          r=3 world P: wrong 0/3000, readings [13]
+policy with half partners          r=3 world A: wrong 0/3000, readings [14]
+policy with half partners          r=3 world B: wrong 0/3000, readings [14]
+policy with half partners          r=3 world N: wrong 0/3000, readings [14]
+joint plan, told partner           r=3 world P: wrong 0/3000, readings [8]
+joint plan, told partner           r=3 world A: wrong 3000/3000, readings [8]
+joint plan, told partner           r=3 world B: wrong 3000/3000, readings [8]
+joint plan, told partner           r=3 world N: wrong 3000/3000, readings [8]
+-- r=5: 2r+2=12 3r+2=17 4r+1=21 4r+2=22
+policy partner-or-none             r=5 world P: wrong 0/3000, readings [17]
+policy partner-or-none             r=5 world A: wrong 3000/3000, readings [17]
+policy partner-or-none             r=5 world B: wrong 0/3000, readings [22]
+policy partner-or-none             r=5 world N: wrong 0/3000, readings [22]
+policy with half partners          r=5 world P: wrong 0/3000, readings [21]
+policy with half partners          r=5 world A: wrong 0/3000, readings [22]
+policy with half partners          r=5 world B: wrong 0/3000, readings [22]
+policy with half partners          r=5 world N: wrong 0/3000, readings [22]
+joint plan, told partner           r=5 world P: wrong 0/3000, readings [12]
+joint plan, told partner           r=5 world A: wrong 3000/3000, readings [12]
+joint plan, told partner           r=5 world B: wrong 3000/3000, readings [12]
+joint plan, told partner           r=5 world N: wrong 3000/3000, readings [12]
+-- coincidences: offsets and all else drawn from 0..9 (probability 1 no longer holds)
+policy partner-or-none, small      r=3 world P: wrong 0/3000, readings [11]
+policy partner-or-none, small      r=3 world N: wrong 261/3000, readings [11, 14]
+policy with half partners, small   r=3 world P: wrong 0/3000, readings [13]
+policy with half partners, small   r=3 world A: wrong 0/3000, readings [13, 14]
+policy with half partners, small   r=3 world B: wrong 0/3000, readings [13, 14]
+policy with half partners, small   r=3 world N: wrong 176/3000, readings [13, 14]
+-- strangers whose offsets follow ANOTHER continuous law
+joint plan reading the law         r=2 world P: wrong 0/3000, readings [6]
+joint plan reading the law         r=2 world N: wrong 0/3000, readings [10]
+joint plan reading the law         r=3 world P: wrong 0/3000, readings [8]
+joint plan reading the law         r=3 world N: wrong 0/3000, readings [14]
+-- hint of price t bought first, share p of pairs are partners, r=3, strangers possible: mean cost with hint, without
+   p=1 t=0.2: 8.20 11.00 pays | p*r = 3
+   p=1 t=1: 9.00 11.00 pays | p*r = 3
+   p=1 t=2: 10.00 11.00 pays | p*r = 3
+   p=1 t=2.9: 10.90 11.00 pays | p*r = 3
+   p=0.5 t=0.2: 11.20 12.50 pays | p*r = 1.5
+   p=0.5 t=1: 12.00 12.50 pays | p*r = 1.5
+   p=0.5 t=2: 13.00 12.50 does not pay | p*r = 1.5
+   p=0.5 t=2.9: 13.90 12.50 does not pay | p*r = 1.5
+   p=0.1 t=0.2: 13.60 13.70 pays | p*r = 0.3
+   p=0.1 t=1: 14.40 13.70 does not pay | p*r = 0.3
+   p=0.1 t=2: 15.40 13.70 does not pay | p*r = 0.3
+   p=0.1 t=2.9: 16.30 13.70 does not pay | p*r = 0.3
