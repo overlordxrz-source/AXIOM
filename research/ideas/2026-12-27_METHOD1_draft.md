@@ -1,0 +1,13 @@
+# METHOD1, draft: does a *method* from a near relative save work where its number cannot help? (27 December 2026; not registered, nothing asked)
+**Why:** [SHELF2](../preregistrations/SHELF2.md) hands over a number and a conversion between two tellings of the *same* process. The owner asks for more: a way of solving carried over to a problem that is only *related*. SHELF2's own rule says: met → next stage hands over a method, not a number (waits for the review).
+**What is already known:** the arm *without* of SHELF2 shows near relatives with their number only. It gained nothing: right .77 against .79 alone, work not settled.
+**Idea.** The 48 questions, true relatives taken out. With each question comes one near relative of the same kind, from another trade, in which one or two rules differ, picked by the finder. Arms, alike in everything else:
+- *alone*;
+- *near + number* (as in *without*, one card);
+- *near + method*: the same card with a worked way to its number, in the words of its own trade, with every step, so that the changed rule has to be carried through;
+- *placebo*: a worked way of about the same length for a process of another kind.
+**Measure:** as in SHELF2, call by call, **what is read counted from the start**, number of questions per call fixed; share right.
+**What would count:** *near + method* writes clearly less than *alone* **and** than *placebo*, at no loss of quality; or is right clearly more often at the same work.
+**Rivals:** the solver knows each method already (then no gain: link worth nothing for this solver, as in LOOP1); any worked example makes it write less (placebo); the method misleads because the changed rule is overlooked (then answers fit the near relative: can be counted, its number is known).
+**First, cheap:** (1) who writes the methods, and are they right? A program must follow each written method and get the known number; else thrown out. (2) Is there room? Alone needs about 6,100 tokens a question here, and is wrong in one of five. (3) Do methods in fact carry over inside a kind? For each pair: how many steps stay the same, counted before any solver is asked.
+**Seen in SHELF2 and to be watched:** with easy cards in a call, the rest of the call was solved less well (.72 against .89, few tries). So in METHOD1 every question of a call gets the same sort of card.
