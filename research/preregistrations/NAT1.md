@@ -26,3 +26,11 @@ On made-up solvers with 7 rules the label FILLS comes in 0% if the partner does 
 
 **Limits known now:** only 4 of the 11 rules join really far fields, so nothing general can be said about far links; the partner is handed over, finding it costs nothing here; pairs were chosen because judges called them the same, so a yes says that the solver *takes up* an unmarked relative, not that relatives are common; the solver is a small model of the family that wrote and judged; one note in view, not six.
 **Void:** a call without a usable answer or with a stray tool is asked once more. **Cost:** 1 + 8 + 2 calls, then 16 + 2.
+
+# Result (27 December 2026, 18:41; written 18:42; pilot, NOT reviewed): **NO ROOM.** The note arms were not run, as registered.
+**The solver alone names the deciding part in 38 of 50 lists of three (both judges), in 33 of 50 at the first place.** Left over: 4 notes, 3 rules (needed: 8 and 5). The judges agree on found or not in 42 of 50. [Output](../../results/NAT1/room.txt). Forecast NO ROOM 50%: came true.
+**What it means.** The likeness the judges saw is real enough, but for this solver it is worth nothing: it already knows how kelp is cut, how a stage manager calls a cue and how salt is weighed. A partner from another field can only help where the solver lacks the rule. LOOP1 said the same of twelve described problems (156 of 160 alone).
+**What it does not mean.** Not that natural partners are useless: that was not tested. Whether the solver knew each rule from its own field or carried it over by itself cannot be told apart here.
+**The outcome hangs on the judges' question.** I had changed it before the solver was asked. Counted by the *whole* rule with its details (butter smell, coloured band) only 8 of 50 are found; by that measure there would have been room, but room for details that no partner from another field can supply.
+**Slip:** the eight solver calls ran at once instead of four at a time (project limit). The program now runs four at a time.
+**What changes (as registered):** no larger shelf of free notes about known trades. The material has to hold rules the solver cannot know: things found out in private work and written down for another purpose. Nothing of that kind is chosen yet.

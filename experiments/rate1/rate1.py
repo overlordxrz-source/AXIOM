@@ -36,7 +36,7 @@ Answer with one line for each pair and nothing else, in this form: pair number |
 """
 def wf(name, desc, P):
     """P: (label, model, prompt)"""
-    print("export const meta = " + json.dumps(dict(name=name, description=desc, phases=[dict(title="Ask")])) + "\nconst P = " + json.dumps(P, ensure_ascii=False) + "\nreturn await parallel(P.map(([l, m, p]) => () => agent(p, { label: l, phase: 'Ask', model: m, agentType: 'Explore' }).then(a => ({ id: l, answer: a }))))")
+    print("export const meta = " + json.dumps(dict(name=name, description=desc, phases=[dict(title="Ask")])) + "\nconst P = " + json.dumps(P, ensure_ascii=False) + "\nconst out = []; let next = 0\nawait parallel(Array.from({ length: 4 }, () => async () => { while (next < P.length) { const [l, m, p] = P[next++]; let a = null; try { a = await agent(p, { label: l, phase: 'Ask', model: m, agentType: 'Explore' }) } catch (e) { a = null } out.push({ id: l, answer: a }) } }))\nreturn out")
 def fields(): wf("name-fields", "A small model lists fields of activity", [("fields", "haiku", FIELDS)])
 def take(name, f):
     d = json.JSONDecoder(); t = open(f).read()
