@@ -54,7 +54,8 @@ def shelf():
 def states(out):
     import numpy as np; sys.path.insert(0, os.path.join(H, "..", "inner")); import inner2 as I; from nb import load
     m, t, c = load(); T = [x["story"] + " " + x["question"] for x in shelf()]; ids = [[c["bos_token_id"]] + t.encode(s, add_special_tokens=False).ids for s in T]; A = np.zeros((len(T), len(I.KEEP), c["hidden_size"]), np.float32); o = sorted(range(len(T)), key=lambda i: len(ids[i]))
-    for i in range(0, len(o), 4): g = o[i:i + 4]; A[g] = I.batch(m, [ids[j] for j in g], I.KEEP)
+    import mlx.core as mx; mx.set_cache_limit(10 ** 9)
+    for i in range(0, len(o), 4): mx.clear_cache(); g = o[i:i + 4]; A[g] = I.batch(m, [ids[j] for j in g], I.KEEP)
     assert np.isfinite(A).all(); np.save(out + "/shelf.npy", A); json.dump(T, open(out + "/shelf_texts.json", "w")); print(A.shape, I.KEEP)
 def sims(out):
     import numpy as np; sys.path[:0] = [os.path.join(H, "..", d) for d in ("inner", "known")]; from match1 import stems; from sklearn.feature_extraction.text import TfidfVectorizer; import inner2 as I
