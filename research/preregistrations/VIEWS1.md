@@ -39,3 +39,33 @@ and best-first by parts right has to look through about s^k places, instead of s
 Exponents: 1.02 (foretold 1), **1.63** (2), .89 (1), 1.69 (2), 2.11 (2), **2.34** (3). Two of six miss by more than .35, and 5 parts, 1 operation, 80% lies nearer to 2 than to 3: **by the letter the step law failed there.** The border test before it held in all six cells (1.08, 1.01, 1.17 under; 1.74, 2.12, 2.02 over).
 **A reason that can be tested:** the law speaks of large worlds. In the missed cell a chain among places with two parts open dies out after 1/(1 - .8) = 5 steps on average, and those worlds had only 7 to 17 symbols, so chains that die out are still long enough. That is an excuse until it foretells something. In large worlds it must go away.
 **Run** (`big.c`, stores only the places visited; five worlds of two cells seen in a try run): the same six cells, 60 worlds a size, s = 61, 121, 241, and s = 31, 61, 121 for (5, 1, 80%) (up to 25 thousand million places); at most 20 million places stored a search, medians. Foretold: the exponent between the smallest and the largest size lies nearer to k than to any other whole number, in all six. And the law says who wins in the end: at (5, 1, 80%) k = 3 > 5/2, so the view's lead over both ends, 1.4 with 17 symbols, must *shrink*; at (5, 3, 90%) and (5, 2, 90%) k = 2 < 5/2, so it must *grow*. If one of these fails, the law is withdrawn, not mended again.
+
+## What came out in the counted worlds (19:56; [bills](../../results/VIEWS1/bill.txt), [31](../../results/VIEWS1/read_31.txt), [53](../../results/VIEWS1/read_53.txt), [101](../../results/VIEWS1/read_101.txt) symbols)
+**Failed by the letter, all kept:**
+- *Theory 1, share solved in one go* (#528): one cell of 32 off by more than .05, the one exactly at the border (h = 2, 50%): .065 where 0 was foretold.
+- *Theory 2* (vote): with 53 symbols and 6 of 12 operations always moving two parts, the hidden view beats both rivals and the vote misses it in **6 of 40** worlds, more than 10%. So "every view that is still useful can be found in few looks" does **not** stand. The dearer vote over pairs finds it in 39 of 40 at 5,800 sums. In every other kind in which the view beats both rivals the vote missed none or 4%.
+- *Forecast d* (#531): at 50% exceptions and 31 symbols the full bill (465) is above both ends (359).
+- *Forecast f* (#533): the cost of shallow practice questions does not foretell the cost of deep ones over all kinds (.29 and .35): locks make shallow questions cheap for every view.
+- *Forecast h* (#535) and the *step law in small worlds* (#538), see above.
+
+**Bills corrected on advice before review:** my first table counted the search by vote only in worlds in which the vote returned a view. Now a world without one is charged the probes, the sums and both ends. The savings "against memory" in the first tables (up to 295) are against the weak rival; what counts is the best rival against the full bill:
+
+|exceptions|31 symbols|53|101|
+|---|---|---|---|
+|none|2.7|4.1|6.4|
+|1 of 12 operations always moves two parts|**4.7**|**7.5**|not run|
+|3 of 12|2.3|4.2|not run|
+|6 of 12|.93|1.5|not run|
+|10% of all places|1.8|2.7|3.4|
+|30%|1.1|2.0|3.2|
+|50%|.77|1.6|2.0|
+|60%|.61|.83|1.5|
+|70%|.37|.43|.80|
+|80%|.23|.32|.22|
+|90%|.11|.11|.12|
+|every operation moves two parts|.11|.22|not run|
+|lock open half the time / a fifth / a tenth|2.7 / 1.1 / .75|3.1 / 2.8 / 1.1|not run|
+
+(best rival's looks / looks and sums of vote + search; above 1 the view pays although it had to be found; geometric means)
+
+**Which number, had beforehand, foretells the saving?** (hidden view only, 17 kinds, saving against the best rival; *looked at afterwards*) Share of the view's symbols a step leaves alone: .92 and .91 without locks, .65 with them. Cost on shallow practice questions: -.98 and -.94 without, -.70 and -.73 with. Visible progress on the way, which is known only *after* solving: .85 and .80 with locks. By the rule fixed above the connection is **not general**: with locks open a tenth of the time progress is as visible (.73) as with 80% exceptions, and the view then hardly saves (1.1) or loses (.6).
