@@ -1,0 +1,102 @@
+kind | depth | memory | both ends | exchangeability (its groups found in) | hidden view | voted view right in, probes, sums | pair vote right in, sums | voted view: search + probes + sums | same with pair vote   (geometric means of looks)
+clean_0 | 7.0 | 52713 | 2086 | 1268 (100) | 252 | 100 of 100, 36, 159 | 100, 5778 | 476 (n 100) | 6135 (n 100)
+places_0.1 | 5.5 | 40498 | 776 | 1738 (100) | 215 | 100 of 100, 36, 159 | 100, 5778 | 427 (n 100) | 6062 (n 100)
+places_0.3 | 4.9 | 26118 | 445 | 2814 (9) | 192 | 100 of 100, 36, 160 | 100, 5778 | 409 (n 100) | 6049 (n 100)
+places_0.5 | 4.7 | 24971 | 359 | 2744 (0) | 224 | 100 of 100, 43, 180 | 100, 5778 | 465 (n 100) | 6085 (n 100)
+places_0.7 | 4.5 | 18254 | 298 | 2653 (0) | 346 | 100 of 100, 96, 340 | 100, 5778 | 813 (n 100) | 6266 (n 100)
+places_0.8 | 4.5 | 20150 | 303 | 2667 (0) | 487 | 98 of 100, 156, 519 | 100, 5778 | 1311 (n 100) | 6631 (n 100)
+places_0.9 | 4.5 | 21645 | 315 | 2671 (0) | 1004 | 88 of 100, 396, 1236 | 100, 5778 | 2980 (n 95) | 7501 (n 100)
+places_0.95 | 4.4 | 15911 | 251 | 2598 (0) | 1100 | 23 of 100, 556, 1686 | 99, 5778 | 3514 (n 37) | 7633 (n 100)
+ops_1 | 6.9 | 83604 | 2335 | 5257 (0) | 283 | 100 of 100, 36, 159 | 100, 5778 | 497 (n 100) | 6149 (n 100)
+ops_3 | 5.9 | 49097 | 1010 | 3743 (0) | 228 | 100 of 100, 37, 163 | 100, 6009 | 449 (n 100) | 6181 (n 100)
+ops_6 | 5.1 | 31323 | 518 | 2978 (0) | 244 | 96 of 100, 72, 266 | 100, 6240 | 547 (n 99) | 6304 (n 100)
+alltwo_0 | 4.5 | 17310 | 308 | 2677 (0) | 671 | 2 of 100, 564, 1701 | 93, 13825 | 3286 (n 15) | 8195 (n 98)
+amount_0 | 4.7 | 18729 | 359 | 2758 (0) | 135 | 100 of 100, 36, 159 | 100, 5778 | 344 (n 100) | 5972 (n 100)
+lock_0.5 | 8.0 | 66151 | 1997 | 4866 (0) | 514 | 100 of 100, 36, 159 | 100, 5778 | 751 (n 100) | 6464 (n 100)
+lock_0.2 | 12.2 | 67089 | 2014 | 4753 (0) | 1389 | 100 of 100, 69, 258 | 100, 21982 | 1861 (n 100) | 16401 (n 100)
+lock_0.1 | 17.0 | 46895 | 2026 | 4991 (0) | 1775 | 100 of 100, 138, 466 | 95, 64535 | 2693 (n 100) | 40231 (n 95)
+
+kind | view | cost | practice (geometric mean cost) | symbols a step leaves alone | visible progress | memory/cost
+clean_0 | hidden | 252 | 54 | 0.64 | 0.85 | 209.6
+clean_0 | twothirds | 369 | 77 | 0.43 | 0.75 | 142.9
+clean_0 | shown | 32712 | 896 | 0.04 | 0.51 | 1.6
+clean_0 | wrong | 38389 | 944 | 0.03 | 0.49 | 1.4
+places_0.1 | hidden | 215 | 65 | 0.62 | 0.80 | 188.5
+places_0.1 | twothirds | 325 | 97 | 0.41 | 0.73 | 124.7
+places_0.1 | shown | 25458 | 958 | 0.04 | 0.50 | 1.6
+places_0.1 | wrong | 25919 | 964 | 0.04 | 0.50 | 1.6
+places_0.3 | hidden | 192 | 105 | 0.55 | 0.79 | 136.3
+places_0.3 | twothirds | 279 | 153 | 0.37 | 0.72 | 93.7
+places_0.3 | shown | 20537 | 1343 | 0.03 | 0.51 | 1.3
+places_0.3 | wrong | 19472 | 1442 | 0.03 | 0.51 | 1.3
+places_0.5 | hidden | 224 | 138 | 0.49 | 0.78 | 111.6
+places_0.5 | twothirds | 396 | 208 | 0.34 | 0.68 | 63.0
+places_0.5 | shown | 20362 | 1522 | 0.03 | 0.51 | 1.2
+places_0.5 | wrong | 19331 | 1620 | 0.03 | 0.49 | 1.3
+places_0.7 | hidden | 346 | 239 | 0.43 | 0.76 | 52.7
+places_0.7 | twothirds | 811 | 409 | 0.30 | 0.69 | 22.5
+places_0.7 | shown | 18574 | 1726 | 0.03 | 0.50 | 1.0
+places_0.7 | wrong | 17365 | 1688 | 0.03 | 0.48 | 1.1
+places_0.8 | hidden | 487 | 344 | 0.40 | 0.73 | 41.4
+places_0.8 | twothirds | 855 | 578 | 0.28 | 0.65 | 23.6
+places_0.8 | shown | 19722 | 1782 | 0.03 | 0.51 | 1.0
+places_0.8 | wrong | 21237 | 1719 | 0.03 | 0.48 | 0.9
+places_0.9 | hidden | 1004 | 594 | 0.37 | 0.75 | 21.6
+places_0.9 | twothirds | 1237 | 750 | 0.26 | 0.67 | 17.5
+places_0.9 | shown | 20291 | 1841 | 0.03 | 0.49 | 1.1
+places_0.9 | wrong | 19452 | 1846 | 0.03 | 0.50 | 1.1
+places_0.95 | hidden | 1100 | 726 | 0.36 | 0.72 | 14.5
+places_0.95 | twothirds | 1150 | 879 | 0.25 | 0.66 | 13.8
+places_0.95 | shown | 14482 | 1786 | 0.03 | 0.51 | 1.1
+places_0.95 | wrong | 15176 | 1822 | 0.03 | 0.50 | 1.0
+ops_1 | hidden | 283 | 62 | 0.62 | 0.81 | 295.1
+ops_1 | twothirds | 463 | 84 | 0.42 | 0.73 | 180.4
+ops_1 | shown | 35784 | 1059 | 0.03 | 0.51 | 2.3
+ops_1 | wrong | 39098 | 1066 | 0.03 | 0.50 | 2.1
+ops_3 | hidden | 228 | 75 | 0.57 | 0.81 | 215.1
+ops_3 | twothirds | 385 | 112 | 0.39 | 0.74 | 127.5
+ops_3 | shown | 27779 | 1246 | 0.03 | 0.50 | 1.8
+ops_3 | wrong | 25703 | 1239 | 0.03 | 0.50 | 1.9
+ops_6 | hidden | 244 | 122 | 0.50 | 0.75 | 128.6
+ops_6 | twothirds | 391 | 198 | 0.34 | 0.68 | 80.1
+ops_6 | shown | 20853 | 1524 | 0.03 | 0.51 | 1.5
+ops_6 | wrong | 21403 | 1554 | 0.03 | 0.51 | 1.5
+alltwo_0 | hidden | 671 | 539 | 0.35 | 0.74 | 25.8
+alltwo_0 | twothirds | 1190 | 746 | 0.25 | 0.66 | 14.5
+alltwo_0 | shown | 17533 | 1801 | 0.03 | 0.49 | 1.0
+alltwo_0 | wrong | 16099 | 1770 | 0.03 | 0.50 | 1.1
+amount_0 | hidden | 135 | 75 | 0.65 | 0.87 | 139.2
+amount_0 | twothirds | 202 | 117 | 0.43 | 0.77 | 92.9
+amount_0 | shown | 24985 | 1248 | 0.03 | 0.50 | 0.7
+amount_0 | wrong | 22543 | 1287 | 0.03 | 0.49 | 0.8
+lock_0.5 | hidden | 514 | 19 | 0.34 | 0.79 | 128.6
+lock_0.5 | twothirds | 1190 | 23 | 0.22 | 0.72 | 55.6
+lock_0.5 | shown | 58763 | 60 | 0.01 | 0.48 | 1.1
+lock_0.5 | wrong | 47275 | 61 | 0.01 | 0.50 | 1.4
+lock_0.2 | hidden | 1389 | 9 | 0.13 | 0.75 | 48.3
+lock_0.2 | twothirds | 3507 | 9 | 0.08 | 0.70 | 19.1
+lock_0.2 | shown | 68294 | 11 | 0.00 | 0.50 | 1.0
+lock_0.2 | wrong | 56213 | 11 | 0.01 | 0.52 | 1.2
+lock_0.1 | hidden | 1775 | 7 | 0.07 | 0.73 | 26.4
+lock_0.1 | twothirds | 4763 | 7 | 0.04 | 0.67 | 9.8
+lock_0.1 | shown | 40297 | 8 | 0.00 | 0.50 | 1.2
+lock_0.1 | wrong | 44609 | 8 | 0.00 | 0.50 | 1.1
+all cells (64): rank correlation with the cost: practice 0.29, left alone -0.92, visible progress -0.84 | with the saving against memory: practice -0.58, left alone 0.86, visible progress 0.89
+without locks (52): rank correlation with the cost: practice 0.74, left alone -0.86, visible progress -0.84 | with the saving against memory: practice -0.95, left alone 0.85, visible progress 0.89
+choosing among the four views: cost of the chosen/cost of the best, geometric mean, by practice | by 'left alone' | looks for practice
+clean_0 | 1.05 | 1.03 | 15464
+places_0.1 | 1.07 | 1.05 | 16379
+places_0.3 | 1.18 | 1.11 | 19278
+places_0.5 | 1.17 | 1.11 | 20706
+places_0.7 | 1.26 | 1.13 | 24228
+places_0.8 | 1.52 | 1.24 | 26781
+places_0.9 | 1.92 | 1.65 | 29476
+places_0.95 | 1.65 | 1.71 | 30789
+ops_1 | 1.07 | 1.04 | 16369
+ops_3 | 1.10 | 1.07 | 18139
+ops_6 | 1.22 | 1.13 | 20184
+alltwo_0 | 1.45 | 1.35 | 28753
+amount_0 | 1.09 | 1.08 | 18076
+lock_0.5 | 1.16 | 1.05 | 3504
+lock_0.2 | 1.27 | 1.35 | 561
+lock_0.1 | 1.09 | 1.28 | 263

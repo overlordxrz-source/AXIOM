@@ -21,3 +21,6 @@ Bills: looks and sums apart, then added one to one. **Beside:** the share of wor
 - A **connection** of the three questions is claimed only as far as one number measured beforehand foretells the saving (forecasts f, g). If visible progress is high where the view saves nothing (locks), the connection is **not** general; that is what the locks are for.
 - None of this is about language models.
 Forecasts in the ledger (#528 and the six after it).
+
+## Added 19:45, after the runs with 31 and 53 symbols, before the run with 101
+Seen: exceptions hurt the view slowly but help the rival fast: they are shortcuts, the goal comes nearer (7.0 to 4.5 steps), and searching from both ends falls from 2,086 to 359 looks. From some share on, the rival wins although the view still works. **What theory 1 then says:** below e = 1 - 1/h = .75 the view's cost grows about like one part, that of both ends about like the root of the whole world; so the advantage must *grow* with the number of symbols below the border, and not above it. Run: 101 symbols (1,030,301 places), 30 worlds each, disturbance at 0, 10, 30, 50, 60, 70, 80, 90% of places; 60% also with 31 and 53. Wrong if the ratio at 30% or 50% is not larger than with 53 symbols.
