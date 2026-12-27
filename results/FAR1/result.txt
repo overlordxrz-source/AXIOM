@@ -1,0 +1,22 @@
+general     named  0 (both 0), right  0 of 12; wrong hand-ins 0; void 0; relay 0; written tokens median 21963, all 381164; named by writer {}; worlds 0:- 1:- 2:- 3:- 4:- 5:- 6:- 7:- 8:- 9:- 10:- 11:-
+laboratory  named  0 (both 0), right  4 of 12; wrong hand-ins 0; void 0; relay 0; written tokens median 51387, all 662731; named by writer {}; worlds 0:- 1:- 2:- 3:- 4:R 5:R 6:- 7:R 8:- 9:R 10:- 11:-
+other       named  0 (both 0), right  1 of 12; wrong hand-ins 2; void 0; relay 0; written tokens median 42887, all 560576; named by writer {}; worlds 0:- 1:- 2:- 3:- 4:- 5:- 6:- 7:- 8:- 9:- 10:R 11:-
+own         named 12 (both 12), right 12 of 12; wrong hand-ins 0; void 0; relay 0; written tokens median 48253, all 620034; named by writer {0: 12}; worlds 0:R 1:R 2:R 3:R 4:R 5:R 6:R 7:R 8:R 9:R 10:R 11:R
+student     named  0 (both 0), right  0 of 12; wrong hand-ins 0; void 0; relay 0; written tokens median 24106, all 309165; named by writer {}; worlds 0:- 1:- 2:- 3:- 4:- 5:- 6:- 7:- 8:- 9:- 10:- 11:-
+named laboratory against other: 0 to 0, p = 1.000
+right laboratory against other: 4 to 1, p = 0.375
+named student against other: 0 to 0, p = 1.000
+right student against other: 0 to 1, p = 1.000
+named general against other: 0 to 0, p = 1.000
+right general against other: 0 to 1, p = 1.000
+named laboratory against general: 0 to 0, p = 1.000
+right laboratory against general: 4 to 0, p = 0.125
+named laboratory against student: 0 to 0, p = 1.000
+right laboratory against student: 4 to 0, p = 0.125
+named student against general: 0 to 0, p = 1.000
+right student against general: 0 to 0, p = 1.000
+named own against laboratory: 12 to 0, p = 0.000
+right own against laboratory: 8 to 0, p = 0.008
+named own against student: 12 to 0, p = 0.000
+right own against student: 12 to 0, p = 0.000
+60 tries read; void: []

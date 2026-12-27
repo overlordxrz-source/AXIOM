@@ -40,3 +40,20 @@ Nearest tried: [PURE3](PURE3.md) (exact and loose note, both by me, who knew the
 **Forecasts** (ledger #556 to #559): the run counts 85%; CARRIES 30%; NOT ENOUGH 25%; student or laboratory beats general with p <= .05 20%.
 **Supplied by me:** the worlds; the subject (I know that two joined pendulums have the puzzle's build; I asked for *unlike* ones after a first set on identical ones named only sum and difference; that set is kept in the file and not used, except its fourth note, the control); the handing over. So this tests *using* a far text, not finding it, and not whether a system would make the link by itself.
 **Limits known now:** one build of worlds, one small solver of the same family as the writers, four texts an arm (not twelve independent ones), one try a cell. The first set of writers was relayed the owner's one-word message "update"; harmless as far as I can see.
+
+## Result (23:28; [table](../../results/FAR1/result.txt), [all accounts, shuffled, without the arm](../../results/FAR1/tries.blind.txt); NOT yet reviewed)
+|arm, 12 worlds each|hidden mixture named|right answer|written tokens, median|speaks of "linear" or "affine"|
+|---|---|---|---|---|
+|general|**0**|0|21,963|12|
+|student|**0**|0|24,106|7|
+|laboratory|**0**|4|51,387|2|
+|other (control)|0|1|42,887|2|
+|own words|**12**|12|48,253|3|
+
+**By the rule: the run counts (12 and 0), and the outcome is NOT ENOUGH.** None of the 36 tries with a far note named a hidden mixture. Own words against each far note: 12 worlds to 0, p = .0005. The four right answers with the laboratory note came from plain search from both ends (all four accounts say so, none names a mixture); against the control 4 to 1, p = .38. No label for exactness: all three levels are at 0. My reading of the accounts and the pattern search agree in 60 of 60; no try was void.
+**What the solver did with the notes** *(read afterwards, from accounts of at most 50 words and one statement; the thinking is not kept)*: with the *general* note all 12 accounts report a test whether the tables are linear or affine (control 2), find that they are not, and mostly conclude "no shortcut". So something *was* carried over from the pendulums, but it was their linearity, which is false here and which no general note mentions; the two undisturbed mixtures, which are true here, were not. With the student note 7 did so. With the laboratory note hardly any account mentions the note at all.
+**So what did PURE3's exact pendulum sentence have that these lack?** *(a guess to be tested, not a finding)* It said what a *push* does: "some pushes may change both positions and still leave a certain mixture of them as it is". These notes say how the pair *moves by itself in time*. The puzzle has buttons and no time. The deciding statement, *which actions leave which mixture alone*, is not what these writers thought worth telling, though it is true of pendulums and some student notes come near it ("a force on a bob drives the sum in proportion to …"). It also kept "modulo 19".
+**What it means for HRLR.** Handing over a text by a writer who does not know the problem did nothing here, however exact, for this solver, though the same solver uses the same link in every world once it is said in the puzzle's terms. The gap is not the search for the numbers (it finds those itself) but the step from "what is true of pendulums" to "what to check in these tables".
+**Not shown:** that far texts cannot help (one build of worlds, one small model, one subject, four writers, one note at a time); that exactness does not matter in general (nothing moved, so nothing can be compared); why. A true rate of up to 22% in one arm is not excluded (up to 8% over all 36, if they were one kind).
+**What changes (as registered):** next is a step of its own that rewrites the note as statements about the puzzle, and lets the tables decide which hold. Forecasts: #556 yes, #557 no, #558 yes, #559 no.
+**Departures:** the second and third block ran as one batch (the first had cost 2% of the 5-hour limit); I had seen accounts of the first block, unsorted, before the second began; nothing was changed.
