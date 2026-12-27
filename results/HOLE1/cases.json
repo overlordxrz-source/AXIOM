@@ -12,11 +12,6 @@
 {
 "draw": 0,
 "kind": "cut",
-"version": "cut again"
-},
-{
-"draw": 0,
-"kind": "cut",
 "version": "next longest"
 },
 {
@@ -32,22 +27,12 @@
 {
 "draw": 0,
 "kind": "land",
-"version": "thrown away"
+"version": "takes the place"
 },
 {
 "draw": 0,
 "kind": "land",
 "version": "rolls off"
-},
-{
-"draw": 0,
-"kind": "walk",
-"version": "to the start"
-},
-{
-"draw": 0,
-"kind": "walk",
-"version": "one step back"
 },
 {
 "draw": 0,
@@ -191,6 +176,211 @@
 },
 {
 "draw": 2,
+"kind": "offers",
+"version": "best of the later ones"
+},
+{
+"draw": 3,
+"kind": "row",
+"version": "round after round"
+},
+{
+"draw": 3,
+"kind": "queue",
+"version": "comes back"
+},
+{
+"draw": 3,
+"kind": "cut",
+"version": "cut again"
+},
+{
+"draw": 3,
+"kind": "cut",
+"version": "next longest"
+},
+{
+"draw": 3,
+"kind": "merge",
+"version": "smallest first"
+},
+{
+"draw": 3,
+"kind": "news",
+"version": "only a silent one stops him"
+},
+{
+"draw": 3,
+"kind": "land",
+"version": "thrown away"
+},
+{
+"draw": 3,
+"kind": "land",
+"version": "takes the place"
+},
+{
+"draw": 3,
+"kind": "land",
+"version": "rolls off"
+},
+{
+"draw": 3,
+"kind": "walk",
+"version": "to the last turn"
+},
+{
+"draw": 3,
+"kind": "fund",
+"version": "double after a loss"
+},
+{
+"draw": 3,
+"kind": "fund",
+"version": "double after a gain"
+},
+{
+"draw": 3,
+"kind": "tank",
+"version": "drained empty"
+},
+{
+"draw": 4,
+"kind": "row",
+"version": "round after round"
+},
+{
+"draw": 4,
+"kind": "queue",
+"version": "comes back"
+},
+{
+"draw": 4,
+"kind": "cut",
+"version": "cut again"
+},
+{
+"draw": 4,
+"kind": "cut",
+"version": "next longest"
+},
+{
+"draw": 4,
+"kind": "merge",
+"version": "smallest first"
+},
+{
+"draw": 4,
+"kind": "news",
+"version": "only a silent one stops him"
+},
+{
+"draw": 4,
+"kind": "order",
+"version": "all or nothing"
+},
+{
+"draw": 4,
+"kind": "land",
+"version": "thrown away"
+},
+{
+"draw": 4,
+"kind": "land",
+"version": "takes the place"
+},
+{
+"draw": 4,
+"kind": "land",
+"version": "rolls off"
+},
+{
+"draw": 4,
+"kind": "fund",
+"version": "double after a loss"
+},
+{
+"draw": 4,
+"kind": "fund",
+"version": "double after a gain"
+},
+{
+"draw": 4,
+"kind": "tank",
+"version": "turned away"
+},
+{
+"draw": 4,
+"kind": "tank",
+"version": "drained empty"
+},
+{
+"draw": 5,
+"kind": "row",
+"version": "round after round"
+},
+{
+"draw": 5,
+"kind": "queue",
+"version": "comes back"
+},
+{
+"draw": 5,
+"kind": "cut",
+"version": "cut again"
+},
+{
+"draw": 5,
+"kind": "cut",
+"version": "next longest"
+},
+{
+"draw": 5,
+"kind": "merge",
+"version": "smallest first"
+},
+{
+"draw": 5,
+"kind": "news",
+"version": "only a silent one stops him"
+},
+{
+"draw": 5,
+"kind": "order",
+"version": "all or nothing"
+},
+{
+"draw": 5,
+"kind": "land",
+"version": "takes the place"
+},
+{
+"draw": 5,
+"kind": "land",
+"version": "rolls off"
+},
+{
+"draw": 5,
+"kind": "walk",
+"version": "to the last turn"
+},
+{
+"draw": 5,
+"kind": "fund",
+"version": "half of what is there"
+},
+{
+"draw": 5,
+"kind": "fund",
+"version": "double after a loss"
+},
+{
+"draw": 5,
+"kind": "fund",
+"version": "double after a gain"
+},
+{
+"draw": 5,
 "kind": "offers",
 "version": "best of the later ones"
 }

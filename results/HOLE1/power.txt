@@ -1,5 +1,19 @@
-nothing helps              {'YES': np.float64(0.01), 'ANY FAR NOTES': np.float64(0.01), 'NO': np.float64(0.47), 'NOT SETTLED': np.float64(0.51)}
-far idea helps a little    {'YES': np.float64(0.11), 'ANY FAR NOTES': np.float64(0.14), 'NO': np.float64(0.06), 'NOT SETTLED': np.float64(0.69)}
-far idea helps             {'YES': np.float64(0.59), 'ANY FAR NOTES': np.float64(0.19), 'NO': np.float64(0.0), 'NOT SETTLED': np.float64(0.22)}
-far idea helps much        {'YES': np.float64(0.91), 'ANY FAR NOTES': np.float64(0.06), 'NO': np.float64(0.0), 'NOT SETTLED': np.float64(0.03)}
-any far notes help         {'YES': np.float64(0.03), 'ANY FAR NOTES': np.float64(0.76), 'NO': np.float64(0.0), 'NOT SETTLED': np.float64(0.21)}
+mean chance alone 0.24 | own note in view: inner 41 lot 15
+nothing helps                      inner less again -0.00 | 
+     question 1, own note in view (41): YES 0.00, ANY FAR NOTES 0.00, HELPS, CAUSE NOT SEPARATED 0.01, NO 0.35, NOT SETTLED 0.62 
+     question 2, whole loop (77)    : YES 0.00, ANY FAR NOTES 0.00, HELPS, CAUSE NOT SEPARATED 0.01, NO 0.57, NOT SETTLED 0.42
+own note is used 1 time in 4       inner less again +0.09 | 
+     question 1, own note in view (41): YES 0.11, ANY FAR NOTES 0.03, HELPS, CAUSE NOT SEPARATED 0.16, NO 0.02, NOT SETTLED 0.69 
+     question 2, whole loop (77)    : YES 0.04, ANY FAR NOTES 0.02, HELPS, CAUSE NOT SEPARATED 0.07, NO 0.12, NOT SETTLED 0.76
+own note is used every other time  inner less again +0.18 | 
+     question 1, own note in view (41): YES 0.48, ANY FAR NOTES 0.09, HELPS, CAUSE NOT SEPARATED 0.23, NO 0.00, NOT SETTLED 0.20 
+     question 2, whole loop (77)    : YES 0.16, ANY FAR NOTES 0.05, HELPS, CAUSE NOT SEPARATED 0.25, NO 0.01, NOT SETTLED 0.54
+own note is used 3 times in 4      inner less again +0.27 | 
+     question 1, own note in view (41): YES 0.88, ANY FAR NOTES 0.04, HELPS, CAUSE NOT SEPARATED 0.07, NO 0.00, NOT SETTLED 0.01 
+     question 2, whole loop (77)    : YES 0.35, ANY FAR NOTES 0.12, HELPS, CAUSE NOT SEPARATED 0.28, NO 0.00, NOT SETTLED 0.24
+own note is used nearly always     inner less again +0.36 | 
+     question 1, own note in view (41): YES 1.00, ANY FAR NOTES 0.00, HELPS, CAUSE NOT SEPARATED 0.00, NO 0.00, NOT SETTLED 0.00 
+     question 2, whole loop (77)    : YES 0.56, ANY FAR NOTES 0.18, HELPS, CAUSE NOT SEPARATED 0.18, NO 0.00, NOT SETTLED 0.08
+any six far notes help             inner less again +0.21 | 
+     question 1, own note in view (41): YES 0.02, ANY FAR NOTES 0.24, HELPS, CAUSE NOT SEPARATED 0.17, NO 0.01, NOT SETTLED 0.56 
+     question 2, whole loop (77)    : YES 0.03, ANY FAR NOTES 0.52, HELPS, CAUSE NOT SEPARATED 0.13, NO 0.01, NOT SETTLED 0.31

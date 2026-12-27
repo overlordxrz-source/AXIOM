@@ -13,7 +13,7 @@
 - *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1 (small local model fails 21 of 24 with the rule in hand), LOOP1, SHELF1 (Haiku alone solves known laws and made-up processes).
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself; two only when *told* that pieces can be exchanged. STUDY1 is the nearest miss of the line below. CHAIN1's layer finds links by trying a complete list, not by seeing them. Seeing gets a job only where the list is too long to try: [long **and deep** shelves](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md), or tries that each cost an experiment.
 - *Whole chain, made-up world:* SHELF2: relative found, near ones mostly refused, solved for a quarter of the work (same process retold). WAY1: the *way* of a near relative saves no work.
-- **Never done: a far relative fills in a rule the solver cannot work out** ([HOLE1](research/ideas/2026-12-27_HOLE1_draft.md), draft).
+- **Never done: a far relative fills in a rule the solver cannot work out** ([HOLE1](research/preregistrations/HOLE1.md), running).
 
 **VC** (every question has N best ways; shared structure decides which)
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved fully, parked.
@@ -40,7 +40,7 @@
 |---|---|---|
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**|this model is given up as solver|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47)|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
-|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may be dear or misleading when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). **Now: HOLE1**, being built|
+|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may be dear or misleading when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). **Now: HOLE1**|
 |**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing found inside beyond the output|[reviewed](research/reviews/REVIEW_MORNING.md): holds, with caveats|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 

@@ -51,7 +51,7 @@ def keepcode(name, *wf):
             try: k = q["key"][p["id"]][x["description"] - 1][x["rule"] - 1]
             except IndexError: bad.append((p["id"], x)); continue
             o[k] = dict(I[k], status=x["status"], missing=x.get("missing", ""), code=L.whole(I[k]["kind"], x) if x["status"] == "PROGRAM" else "")
-    dump(o, name); print("rules", len(I), "answered", len(o), "| written by the coder in all", tok, "| void or odd", bad[:5], "| not answered", sorted({g for g in q["key"] for z in q["key"][g] for k in z if k not in o}))
+    dump(o, name); dump(dict(written=tok, rules=len(I)), name + "_cost"); print("rules", len(I), "answered", len(o), "| written by the coder in all", tok, "| void or odd", bad[:5], "| not answered", sorted({g for g in q["key"] for z in q["key"][g] for k in z if k not in o}))
 def control(D):
     e = [k for k in D if k.startswith("exact")]; ok = 0; Q = h.st()
     for k in e: x = D[k]; kind = x["kind"]; v = next(w for w in V[kind] if Q[kind]["rules"][w] == x["text"]); ok += all(L.value(x, w) is not None and abs(L.value(x, w)/h.true(kind, v, s) - 1) < .015 for w, s in ((0, "observed"), (1, "asked")))
@@ -73,28 +73,33 @@ NOTES = "With each description come six notes on how other things run, in other 
 OWN = "For each description first think of three things from quite different fields in which something is built alike at the unknown place, and of what is done there; name them in one line. Then carry over what might hold here too. "
 def gave(x):
     y = L.value(x, 0); return f"gives {h.fig(y)}" if y is not None else "leaves something open: " + x["missing"] if x["status"] == "NOT DETERMINED" else "cannot be carried out here"
-def shelf(c, arm, r):
-    if arm in ("again", "own"): return []
-    far = arm in ("inner", "lot", "words"); N = J("far" if far else "notes"); o = J(("far" if far else "notes") + "_orders")["words" if arm == "words" else "step 29"][c["kind"]]
+def first6(c, arm):
+    """the six notes of a case that do not depend on chance (order as found)"""
+    far = arm in ("inner", "words"); N = J("far" if far else "notes"); o = J(("far" if far else "notes") + "_orders")["words" if arm == "words" else "step 29"][c["kind"]]
     if arm == "untrue": o = [j for j in o if (N[j]["kind"], N[j]["version"]) != (c["kind"], c["version"])]
-    if arm == "lot": o = r.sample(range(len(N)), 6)
-    return r.sample(o[:6], 6)
+    return o[:6]
+def ownnote(c, arm): N = J("far" if arm in ("inner", "lot", "words") else "notes"); return next(j for j, n in enumerate(N) if (n["kind"], n["version"]) == (c["kind"], c["version"]))
 def calls():
+    """two cases share a call only if they are of different kinds and neither one's own note lies among the six of the other, in any arm"""
     r = random.Random("hole1 branches"); C = J("cases"); T = firsts(); P = []; N = {f: J(f) for f in ("far", "notes")}
-    for d in range(6):
-        Q = r.sample([i for i, c in enumerate(C) if c["draw"] == d], sum(c["draw"] == d for c in C)); G = []
-        for i in Q:
-            g = next((g for g in G if len(g) < 4 and all(C[j]["kind"] != C[i]["kind"] for j in g)), None)
-            if g is None: G.append(g := [])
-            g.append(i)
-        for n, g in enumerate(G):
-            for arm in r.sample(ARMS if d < 3 else ARMS[:5], 7 if d < 3 else 5):
+    for b, (D, arms) in enumerate((((0, 1, 2), ARMS), ((3, 4, 5), ARMS[:5]))):
+        I = [i for i, c in enumerate(C) if c["draw"] in D]; det = [a for a in arms if a in ("inner", "words", "near", "untrue")]; six = {(i, a): set(first6(C[i], a)) for i in I for a in det}; own = {(i, a): ownnote(C[i], a) for i in I for a in det}
+        ok = {(i, j) for i in I for j in I if C[i]["kind"] != C[j]["kind"] and all(own[i, a] not in six[j, a] and own[j, a] not in six[i, a] for a in det)}; best = None
+        for _ in range(3000):
+            G = []
+            for i in r.sample(I, len(I)):
+                g = next((g for g in G if len(g) < 4 and all((i, j) in ok for j in g)), None); (G.append([i]) if g is None else g.append(i))
+            if best is None or len(G) < len(best): best = G
+        for n, g in enumerate(best):
+            for arm in r.sample(arms, len(arms)):
                 t = HEAD.replace("COUNT", str(len(g))).replace("ADD", OWN if arm == "own" else NOTES if arm not in ("again",) else "").replace("LINE", "LINKS: <three things and their fields, a few words each>\n" if arm == "own" else ""); sh = []
                 for m, i in enumerate(g, 1):
-                    c = C[i]; k = c["kind"]; s = shelf(c, arm, r); sh.append(s); t += f"DESCRIPTION {m}: {h.holed(k)} {h.st()[k]['observed'].replace('{NUMBER}', h.fig(h.true(k, c['version'], 'observed')))}\nTRIED ALREADY:\n" + "\n".join(f"- {x['text']} ({gave(x)})" for x in T[d, k]) + ("\nNOTES:\n" + "\n".join(f"* {N['far' if arm in ('inner', 'lot', 'words') else 'notes'][j]['text']}" for j in s) if s else "") + "\n\n"
-                P.append(dict(id=f"{arm}_{d}_{n}", arm=arm, draw=d, cases=g, shelf=sh, prompt=t.strip()))
-    dump(P, "calls"); print(len(P), "calls,", sum(len(p["cases"]) for p in P), "answers; words of a call", {a: int(np.mean([len(p["prompt"].split()) for p in P if p["arm"] == a])) for a in ARMS}); Z = [[p for p in P if p["draw"] in q] for q in ((0, 1), (2, 3), (4, 5))]
-    for i, z in enumerate(Z): open(S + f"branch_{i}.js", "w").write(quiet(h.ask("name-new-rules", "A small model names new rules for short descriptions", [(p["id"], p["prompt"]) for p in z], "haiku", extra=", effort: 'medium'")))
+                    c = C[i]; k = c["kind"]; mates = {ownnote(C[j], "lot") for j in g if j != i}; q = [] if arm in ("again", "own") else r.sample([j for j in range(len(N["far"])) if j not in mates], 6) if arm == "lot" else r.sample(first6(c, arm), 6); sh.append(q); t += f"DESCRIPTION {m}: {h.holed(k)} {h.st()[k]['observed'].replace('{NUMBER}', h.fig(h.true(k, c['version'], 'observed')))}\nTRIED ALREADY:\n" + "\n".join(f"- {x['text']} ({gave(x)})" for x in T[c["draw"], k]) + ("\nNOTES:\n" + "\n".join(f"* {N['far' if arm in ('inner', 'lot', 'words') else 'notes'][j]['text']}" for j in q) if q else "") + "\n\n"
+                P.append(dict(id=f"{arm}_{b}_{n}", arm=arm, part=n % 3, cases=g, shelf=sh, prompt=t.strip()))
+    dump(P, "calls"); print(len(P), "calls,", sum(len(p["cases"]) for p in P), "answers; stories a call", sorted(len(p["cases"]) for p in P if p["arm"] == "again"), "; words of a call", {a: int(np.mean([len(p["prompt"].split()) for p in P if p["arm"] == a])) for a in ARMS})
+    for a in ARMS[2:]: q = [(ownnote(C[c], a) in s, any(ownnote(C[c], a) in t for t in p["shelf"])) for p in P if p["arm"] == a for c, s in zip(p["cases"], p["shelf"])]; print(f"{a}: own note among its six {sum(x for x, _ in q)} of {len(q)}, anywhere in the call {sum(y for _, y in q)}"); assert all(x == y for x, y in q) and (a != "untrue" or not any(y for _, y in q))
+    for i in range(3): open(S + f"branch_{i}.js", "w").write(quiet(h.ask("name-new-rules", "A small model names new rules for short descriptions", [(p["id"], p["prompt"]) for p in P if p["part"] == i], "haiku", extra=", effort: 'medium'")))
+    print("calls in the three scripts", [sum(p["part"] == i for p in P) for i in range(3)])
 usable = lambda x: bool(x["answer"]) and not x["tools"] and not x["frame"]
 def take(*wf):
     P = J("calls"); old = {x["id"]: x for x in J("raw")} if os.path.exists(R + "raw.json") else {}
@@ -116,19 +121,21 @@ def table(P, C, D, ok):
         if p["id"] in ok:
             for i, c in enumerate(p["cases"]): o[c, p["arm"]] = L.settle([x for _, x in sorted(by.get((p["id"], i), []), key=lambda z: z[0])], C[c]["kind"], C[c]["version"])[0]
     return o
-def report(C, o, say=print):
+def report(C, o, say=print, view=None):
     K = np.array([list(F).index(c["kind"]) for c in C]); f = lambda a, w, I: np.array([o[i, a] == w for i in I], float); full = [i for i in range(len(C)) if all((i, a) in o for a in ARMS[:5])]; sub = [i for i in full if all((i, a) in o for a in ARMS)]; s = lambda v: f"{v[0]:+.2f} [{v[1]:+.2f}, {v[2]:+.2f}]"
     for I, A in ((full, ARMS[:5]), (sub, ARMS)):
         say(f"--- {len(I)} cases in {len(set(K[I]))} kinds, draws {sorted({C[i]['draw'] for i in I})}")
         for a in A: g = [i for i in I]; say(f"{a:7s} solved {f(a, 'solved', I).mean():.2f}, wrong {f(a, 'wrong', I).mean():.2f}, nothing fits {f(a, 'nothing fits', I).mean():.2f} | solved by draw", [round(float(np.mean([o[i, a] == 'solved' for i in I if C[i]['draw'] == d])), 2) for d in sorted({C[i]['draw'] for i in I})])
     for a, b in (("inner", "again"), ("inner", "lot"), ("inner", "words"), ("own", "again"), ("lot", "again")): say(f"{a} less {b}, solved: {s(W.ci(f(a, 'solved', full) - f(b, 'solved', full), K[full]))}")
-    v = W.verdict(f("again", "solved", full), f("inner", "solved", full), f("lot", "solved", full), K[full]); say("-> first question: " + v)
-    if sub: e = W.ci(f("untrue", "wrong", sub) - f("again", "wrong", sub), K[sub]); u = W.ci(f("near", "solved", sub) - f("again", "solved", sub), K[sub]); say(f"near less again, solved: {s(u)}; near without the true one less again, wrong: {s(e)} -> {'MISLEADS' if e[0] >= .10 and e[1] > 0 else 'HARMLESS' if e[2] < .10 else 'NOT SETTLED'}")
+    w = lambda I: W.verdict(f("again", "solved", I), f("inner", "solved", I), f("lot", "solved", I), K[I]); v = w(full); say("-> question 2, the whole loop: " + v)
+    if view:
+        for name, I in (("own far note among the six", [i for i in full if view[i]]), ("own far note not among them", [i for i in full if not view[i]])): say(f"{name} ({len(I)} cases, {len(set(K[I]))} kinds): solved " + ", ".join(f"{a} {f(a, 'solved', I).mean():.2f}" for a in ARMS[:5]) + f"; inner less again {s(W.ci(f('inner', 'solved', I) - f('again', 'solved', I), K[I]))}, inner less lot {s(W.ci(f('inner', 'solved', I) - f('lot', 'solved', I), K[I]))}"); say(f"   -> question 1, a far relative in view: {w(I)}" if view[I[0]] else "")
+    if sub: e = W.ci(f("untrue", "wrong", sub) - f("again", "wrong", sub), K[sub]); u = W.ci(f("near", "solved", sub) - f("again", "solved", sub), K[sub]); x = W.ci(f("untrue", "solved", sub) - f("again", "solved", sub), K[sub]); say(f"near without the true one less again, solved: {s(x)} -> {'CROWDS OUT' if x[0] <= -.10 and x[2] < 0 else 'no crowding out shown'}"); say(f"near less again, solved: {s(u)}; near without the true one less again, wrong: {s(e)} -> {'MISLEADS' if e[0] >= .10 and e[1] > 0 else 'HARMLESS' if e[2] < .10 else 'NOT SETTLED'}")
     return v
 def read():
-    P, C, D, X = J("calls"), J("cases"), J("code2"), {x["id"]: x for x in J("raw") if usable(x)}; control(D); o = table(P, C, D, set(X)); report(C, o); K = J("code2_calls"); dump([dict(case=i, arm=a, out=w) for (i, a), w in o.items()], "outcomes")
+    P, C, D, X = J("calls"), J("cases"), J("code2"), {x["id"]: x for x in J("raw") if usable(x)}; control(D); o = table(P, C, D, set(X)); view = {c: ownnote(C[c], "inner") in s for p in P if p["arm"] == "inner" for c, s in zip(p["cases"], p["shelf"])}; report(C, o, view=view); cost = J("code2_cost"); per = cost["written"]/cost["rules"]; dump([dict(case=i, arm=a, out=w) for (i, a), w in o.items()], "outcomes")
     k = np.polyfit([len(p["prompt"].split()) for p in P if p["id"] in X], [X[p["id"]]["read"] for p in P if p["id"] in X], 1)[1]
-    for a in ARMS: q = [p for p in P if p["arm"] == a and p["id"] in X]; n = sum(len(p["cases"]) for p in q); w = sum(X[p["id"]]["tokens"] for p in q)/n; rd = sum(X[p["id"]]["read"] - k for p in q)/n; print(f"{a:7s} a case: written {w:.0f}, read {rd:.0f}, price {w + .2*rd:.0f}; for each solved case {(w + .2*rd)/max(1e-9, np.mean([o[c, a] == 'solved' for p in q for c in p['cases']])):.0f}")
+    for a in ARMS: q = [p for p in P if p["arm"] == a and p["id"] in X]; n = sum(len(p["cases"]) for p in q); w = sum(X[p["id"]]["tokens"] for p in q)/n; rd = sum(X[p["id"]]["read"] - k for p in q)/n; nr = sum(q2.startswith(a + "_") for q2 in D if "|" in q2)/n; ran = sum(q2.startswith(a + "_") and D[q2]["status"] == "PROGRAM" for q2 in D if "|" in q2)/n; w += nr*per; print(f"{a:7s} a case: rules {nr:.1f}, programs tried {ran:.1f}; written (naming and coding) {w:.0f}, read by the namer {rd:.0f}, price {w + .2*rd:.0f}; for each solved case {(w + .2*rd)/max(1e-9, np.mean([o[c, a] == 'solved' for p in q for c in p['cases']])):.0f}")
     N = J("far")
     for a in ("inner", "lot", "words"): z = [(any((N[j]["kind"], N[j]["version"]) == (C[c]["kind"], C[c]["version"]) for j in s), o[c, a] == "solved") for p in P if p["arm"] == a and p["id"] in X for c, s in zip(p["cases"], p["shelf"])]; print(f"{a:6s} its own far note among the six in {np.mean([x for x, _ in z]):.2f}: solved with it {np.mean([y for x, y in z if x] or [0]):.2f}, without {np.mean([y for x, y in z if not x] or [0]):.2f}")
 def fake():
