@@ -1,0 +1,9 @@
+two_with 11 street+steady whole right tests 21 | NOTE 3 (postmen walk: house to place, base-16 digit view) | Map house x to walk place p (even x: p=x/2; odd x: p=2048+(4095-x)/2). The apparatus adds 2075 to p mod 4096, then returns the house at the new place. So after 
+two_with 16 street+jump whole UNKNOWN tests 24 | Note 2 (turn order: even hives ascending, then odd hives descending) and note 1 (step decided by the last four | With p = turn position of x (even x: p=x/2; odd x: p=4095-(x-1)/2), f(x) = turn^-1((p + K[p mod 16]) mod 4096), where K is a fixed 16-entry step table. All 24 p
+two_with 12 heap+steady whole right tests 24 | none | Let T(x)=x(x+1)/2 mod 4096 (a bijection). The apparatus satisfies T(f(x)) = T(x)+2531 mod 4096, so f is conjugate to a translation. After 10^6 strokes the weigh
+two_with 15 street+belt whole UNKNOWN tests 14 | none | No rule identified for the apparatus. Each of the four workshop notes is self-consistent on its own strokes, but none fits the 14 tested values f(0), f(1), f(2)
+two_with 13 grid+digits whole UNKNOWN tests 18 | none | No rule found. Four workshop notes were checked against their own strokes: the cord note (rev-add-rev, constant 2631) fits all 16 strokes; the reaping note (ste
+two_with 17 mirror+jump whole UNKNOWN tests 16 | none | No rule found that fits all 16 probes and the three questions. Probes give f(n)-n = 1792 for n in {0..5, 8, 16, 32, 64, 128}, 838 for n in {256, 257, 384}, 4042
+two_with 14 mirror+belt whole UNKNOWN tests 23 | none | No rule found. Data (23 of 24 tests): f(x)=16x+7 for x=0..8, but f(16)=256, f(32)=527, f(256)=6, f(4095)=4094, f(4094)=4078, f(4088)=3982, f(2556)=4040, f(2557)
+two_with 18 crossings+digits whole UNKNOWN tests 24 | none | No rule found. The 24 measured values fit no single family from the notes (bit-reversal plus shift, reaping transpose with 16-step table, Gray change-count with
+{'two_with': {'right': 2, 'UNKNOWN': 6}}

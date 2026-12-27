@@ -42,3 +42,17 @@ In (b) ~~c grows like the *sum* of the parts~~ a false link costs 31 at every de
 - **VC.** One question, one set of facts: the best way changes from "try with memory" to "look for a cut first" at p = c/M. Which way is best depends on the build (are there parts) *and* on what the solver can see and look up. ~~With the same operations and bare names the cut is worth at most 2b.~~
 - **Limits.** Clean parts, one sort of link, goals by lot, facts read in one direction only (reading them backwards from the goal roughly halves the depth for both; Theorem 2 is not proved for that). c the same whether the link holds or not. Nothing here was tried on a language model.
 - **Known elsewhere** (from memory, not looked up): Theorem 1 is immediate; counting words with exchangeable letters is Cartier and Foata; independent subgoals and stored combinations are Korf's; that lemmas shorten proofs without bound is known from proof theory; Theorem 3 is the usual rule for opening a box at a price. **Not looked up, novelty unconfirmed:** the bound 2b in Theorem 2 and the use made of them together.
+
+## 6. A link that gives the view in which progress shows (added 19:05; counted, **not reviewed**)
+The review showed: *seeing* progress was worth far more than knowing who touches what. So the next question: **the parts are there, but what is shown mixes them. What is the link worth that unmixes them, and what does it cost to find?** Every shown symbol is a sum of all three hidden parts; every operation moves one hidden part, so it changes all shown symbols ([program](../../../experiments/pieces/view.py), [second](../../../experiments/pieces/view_direct.py)). All facts are known one by one; the view follows from them.
+|3 parts x 4 operations|memory|most *shown* symbols right first|a wrong view by lot|the right view|
+|---|---|---|---|---|
+|31 symbols, depth 3|431|3,585|575|36 probes + 33|
+|31 symbols, depth 6|36,757|56,355|42,093|36 + 149|
+|53 symbols, depth 6|50,267|66,582|73,695|36 + 147|
+|53 symbols, depth 9|618,771|395,085|442,947|**36 + 698**|
+
+(mean looks in 12, 12, 8 and 6 worlds: rough) **In the view as shown, going by progress does not help; in the right view the same simple habit saves a factor of about 800.** Nothing new was learned about the world, the 36 probes are looks at known facts.
+**What finding costs depends on the finder.** Trying the whole list of possible views (993 or 2,863): 35,748 or 103,068 sums. If a sum costs as much as a look, that pays at depth 9 (factor 6), breaks even at depth 6 with 31 symbols, and loses in the other two rows. Reading the view off the changes ("all changes made by one operation point the same way"): 159 sums, right in 500 of 500 worlds, nothing claimed in 500 worlds without parts; pays from depth 3 on ([output](../../../results/PIECES/view_direct.txt)).
+**So the owner's second question has this answer here:** finding a link costs less than it saves when the question is deep enough to pay for the finder, and a good finder moves that border from depth 6 to 9 down to depth 3.
+**Limits.** I built the worlds, and I told both finders that the mixing is a plain sum and what to look for (the "sort of link"). That knowledge is the expensive part and is not in the bill. One build, three parts, small counts of worlds at depth 9. Splitting mixed signals into independent parts is a known field; nothing here is claimed as new.
