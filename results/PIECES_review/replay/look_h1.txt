@@ -1,0 +1,24 @@
+  depth 3; share of places at which an operation also moves a second part: cost of looking and trying part by part | works | memory search | both in a row, if trying fails
+     0        33 | 1.00 |    180 |     33
+     0.3      50 | 0.88 |    284 |     86
+     0.6      44 | 0.33 |    292 |    241
+     0.8      36 | 0.05 |    327 |    346
+     0.9      32 | 0.03 |    369 |    392
+     1        31 | 0.00 |    401 |    432
+     parts independent with chance p, otherwise always entangled: looking pays from p = 0.1751; rule (looking and trying)/(memory search) = 0.1729
+  depth 6; share of places at which an operation also moves a second part: cost of looking and trying part by part | works | memory search | both in a row, if trying fails
+     0        49 | 1.00 |   5310 |     49
+     0.3      57 | 0.72 |   3471 |   1012
+     0.6      46 | 0.15 |   3644 |   3143
+     0.8      35 | 0.03 |   1824 |   1813
+     0.9      32 | 0.00 |   3212 |   3244
+     1        31 | 0.00 |   2598 |   2629
+     parts independent with chance p, otherwise always entangled: looking pays from p = 0.00585; rule (looking and trying)/(memory search) = 0.0058
+  depth 9; share of places at which an operation also moves a second part: cost of looking and trying part by part | works | memory search | both in a row, if trying fails
+     0        79 | 1.00 |  20262 |     79
+     0.3      59 | 0.78 |   3380 |    820
+     0.6      46 | 0.05 |   2592 |   2509
+     0.8      35 | 0.00 |   2815 |   2850
+     0.9      33 | 0.00 |   3130 |   3163
+     1        31 | 0.00 |   2393 |   2424
+     parts independent with chance p, otherwise always entangled: looking pays from p = 0.00155; rule (looking and trying)/(memory search) = 0.0015

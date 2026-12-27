@@ -1,0 +1,9 @@
+parts x ops, depth | symbols | memory, bare names | finding + parts | R1 best-first by parts right | R2 novelty | failures (parts, R2)
+2 x 3, 2 | 40 | 18 | 18 + 4 | 11 | 7 | 0, 0 of 12 | 0s
+2 x 3, 8 | 200 | 32472 | 18 + 137 | 566 | 539 | 0, 0 of 12 | 0s
+3 x 4, 3 | 60 | 563 | 36 + 8 | 34 | 22 | 0, 0 of 12 | 0s
+3 x 4, 6 | 60 | 58905 | 36 + 38 | 164 | 261 | 0, 0 of 12 | 0s
+3 x 4, 9 | 150 | 3055706 | 36 + 142 | 908 | 1169 | 0, 0 of 12 | 13s
+4 x 3, 12 | 60 | - | 36 + 97 | 1216 | 1429 | 0, 0 of 12 | 0s
+6 x 3, 24 | 200 | - | 54 + 427 | 31138 | 14628 | 0, 0 of 6 | 0s
+python3 -B own_split.py  13.95s user 0.17s system 99% cpu 14.150 total

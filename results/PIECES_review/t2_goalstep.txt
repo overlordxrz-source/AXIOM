@@ -1,0 +1,6 @@
+symbols per part | b | d | g | G | proved least (g+1)/2 | cut + goal's name, mean | memory, mean | memory/cut | 2b
+60 | 6 | 5 | 456 | 350 | 228 | 150 | 1281 | 8.5 | 12
+150 | 6 | 7 | 3296 | 2964 | 1648 | 308 | 11840 | 38.5 | 12
+400 | 6 | 8 | 13060 | 10791 | 6530 | 829 | 47129 | 56.8 | 12
+1000 | 6 | 10 | 107565 | 93649 | 53783 | 1892 | 363736 | 192.3 | 12
+python3 -B t2_goalstep.py  7.90s user 0.11s system 99% cpu 8.024 total

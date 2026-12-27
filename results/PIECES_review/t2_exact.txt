@@ -1,0 +1,3 @@
+questions 6378; optimum below (g+1)/2: 0; author's tree below the optimum (impossible): 0; tree worse than the optimum: 1202, by a factor of at most 1.56
+memory/optimum beyond 2bG/(g+1): 0 (largest share 1.00); with g>=G (2937 questions): beyond 2b 0, beyond b 0, largest ratio/b 1.00
+python3 -B t2_exact.py 11  0.75s user 0.01s system 99% cpu 0.766 total
