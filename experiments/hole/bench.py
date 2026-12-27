@@ -130,18 +130,18 @@ C = {"row": (.6, .35), "queue": (30, 60), "cut": (3, 1), "merge": (1400, 900), "
 import json, sys, re
 BAD = re.compile(r"\bimport\b|\bopen\b|\bexec\b|\beval\b|__|\bgetattr\b|\bglobals\b|\binput\b|\bos\b|\bsys\b")
 def one(code, c, seconds, seed, target=.0025):
-    """mean of run() and its relative error, within a time limit; runs in a process of its own"""
+    """mean of run() and its relative error, within a limit of computing time (own seconds, not the clock on the wall, so that other programs on the Mac do not make it less exact); runs in a process of its own"""
     import random, heapq, math, bisect, itertools, collections, time, builtins, statistics; from collections import deque, Counter, defaultdict
     if BAD.search(code): raise ValueError("forbidden word")
     ok = {k: getattr(builtins, k) for k in dir(builtins) if k not in ("open", "exec", "eval", "compile", "input", "__import__", "breakpoint", "globals", "locals", "vars", "getattr", "setattr", "delattr")}
-    env = dict(__builtins__=ok, heapq=heapq, math=math, bisect=bisect, itertools=itertools, collections=collections, deque=deque, Counter=Counter, defaultdict=defaultdict, statistics=statistics, random=random); exec(code, env); t = time.time(); q = []
+    env = dict(__builtins__=ok, heapq=heapq, math=math, bisect=bisect, itertools=itertools, collections=collections, deque=deque, Counter=Counter, defaultdict=defaultdict, statistics=statistics, random=random); exec(code, env); clock = time.process_time; t = clock(); q = []
     while True:
         q.append(float(env["run"](random.Random(f"{seed}/{len(q)}"), c))); n = len(q); m = sum(q)/n
         if n >= 6:
             e = (sum((a - m)**2 for a in q)/(n - 1)/n)**.5; rel = e/abs(m) if m else 0.0
-            if rel < target or time.time() - t > seconds: return m, rel, n
-        elif time.time() - t > seconds: return m, None, n
+            if rel < target or clock() - t > seconds: return m, rel, n
+        elif clock() - t > seconds: return m, None, n
 if __name__ == "__main__":                      # one program: {"code", "c", "seconds", "seed"} on standard input
     import resource; a = json.load(sys.stdin); resource.setrlimit(resource.RLIMIT_CPU, (int(a["seconds"]*2 + 20),)*2)
-    try: print(json.dumps(one(a["code"], a["c"], a["seconds"], a["seed"])))
+    try: print(json.dumps(one(a["code"], a["c"], a["seconds"], a["seed"], a.get("target", .0025))))
     except BaseException as e: print(json.dumps(dict(error=f"{type(e).__name__}: {e}"[:200])))
