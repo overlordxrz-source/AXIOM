@@ -10,13 +10,15 @@ Data of [HOLE1](../preregistrations/HOLE1.md), nothing new asked. Counted afterw
 ## 2. After the own list has failed (77 cases): what did a solved question cost? ([bill](../../results/ORDER_ROOM/link_bill.txt))
 |six far notes by the inner step, against|tokens for each solved question|ratio [range over 12 kinds]|
 |---|---|---|
-|asking again without notes|7,667 against 11,249|**.68 [.47, .87]**|
+|asking again without notes|7,667 against 11,249|**.68 [.47, .87]** (reading not counted)|
 |the solver's own links to other fields|7,667 against 9,484|.81 [.61, .95]|
 |six far notes by lot|7,667 against 8,709|.88 [.68, 1.05]|
 |six far notes by shared words|7,667 against 7,942|.97 [.73, 1.18]|
 
 **With far notes a solved question cost about a third less. That the *finder* is the reason is not shown:** notes by lot save nearly as much (.77 [.57, .98]), and so do near notes with the true one taken out (.65 [.45, .91]). Part of the saving is that the solver writes less when it has something to read.
 
+**Reading:** a question with six notes read about 820 tokens more. If a read token counted as much as a written one, .68 would become about .8 (estimate from the lengths of the prompts). The local finder is still not in it.
+
 ## 3. What this says about the owner's question (a link found and checked for less than it saves)
 Not answered. For it a test needs: (a) notes not written from the answers; (b) notes by lot as the rival, not only "no notes"; (c) finder, reading and failed checks in the bill; (d) a shelf in which many notes fit nothing. (a) is what has never been done here, and the material on this Mac did not give it (SHELF3 void, manuals).
-- **Room if notes are tried one at a time** ([count](../../results/ORDER_ROOM/notes_or_own.txt)): the true note is among the first six in 53 of 100 failed cases (words 27). Carrying one note over may then cost at most about 1,200 tokens if it never goes wrong, about 600 if it goes right in 6 of 10.
+- **Room if notes are tried one at a time** ([count](../../results/ORDER_ROOM/notes_or_own.txt)): the true note is among the first six in 53 of 100 failed cases (words 27). Carrying one note over may then cost at most about 1,200 tokens if it never goes wrong, about 600 if it goes right in 6 of 10. *Against the fairer rival, six notes by lot:* about 800 and 370.

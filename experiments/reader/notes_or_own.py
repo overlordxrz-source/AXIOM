@@ -19,3 +19,5 @@ p = np.bincount([place(O["step 29"], *q) for q in hard], minlength=38)/len(hard)
 print(f"after the own list has failed: asking again {t:.0f} tokens for naming + up to 6 programs, solves {ag:.2f}: at most {(t + 6*per)/ag:.0f} tokens for each solved")
 for m in (6, 12, 38):
     a = left(m); print(f"   going down {m:2d} notes, stop at the hit: {a:.1f} notes tried, hits {cum[m - 1]:.2f}; carrying one note over may cost at most {((t + 6*per)/ag*cum[m - 1])/a - per:.0f} tokens for the notes to be the cheaper way (kindest case), {((t + 6*per)/ag*cum[m - 1]*.6)/a - per:.0f} if 6 in 10 are carried over rightly")
+lot = 8709  # tokens a solved question, six notes by lot (link_bill.py)
+for m in (6, 12): print(f"   against six notes by LOT instead of asking again, {m:2d} notes: at most {lot*cum[m - 1]/left(m) - per:.0f} tokens (kindest case), {lot*cum[m - 1]*.6/left(m) - per:.0f} if 6 in 10 are carried over rightly")
