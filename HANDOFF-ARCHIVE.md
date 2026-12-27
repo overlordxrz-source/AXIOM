@@ -1162,3 +1162,5 @@ which is a download that needs the owner's yes.
 Predict before running (registry first, commit, then run). Positive *and* negative controls. Independent review
 before a result enters the ledgers as established. Nothing leaves the machine unless the owner asks. At most 2 heavy
 jobs; this work so far needs none (everything runs in seconds to minutes on CPU).
+
+Moved here 27 December 2026, 12:30 (the line under TRIED says the same): |**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing found inside beyond the output|[reviewed](research/reviews/REVIEW_MORNING.md): holds, with caveats|
