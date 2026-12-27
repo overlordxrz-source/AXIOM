@@ -1,0 +1,64 @@
+=== high
+number  - alone    right, calls as units +0.10 [+0.02, +0.17], questions as units +0.10 [+0.05, +0.15], questions better/worse 11/0 of 24 | price at 0, a fifth, 1 per token read: 1.06 [0.93, 1.20]  1.06 [0.93, 1.20]  1.08 [0.95, 1.22]
+number  - placebo  right, calls as units +0.06 [-0.01, +0.13], questions as units +0.06 [+0.00, +0.12], questions better/worse 9/3 of 24 | price at 0, a fifth, 1 per token read: 1.02 [0.91, 1.13]  1.01 [0.91, 1.12]  0.98 [0.89, 1.09]
+placebo - alone    right, calls as units +0.03 [-0.06, +0.13], questions as units +0.03 [-0.02, +0.09], questions better/worse 8/4 of 24 | price at 0, a fifth, 1 per token read: 1.04 [0.93, 1.15]  1.05 [0.94, 1.17]  1.10 [0.99, 1.21]
+method  - alone    right, calls as units +0.11 [+0.03, +0.19], questions as units +0.11 [+0.05, +0.17], questions better/worse 11/0 of 24 | price at 0, a fifth, 1 per token read: 1.17 [1.00, 1.36]  1.18 [1.01, 1.37]  1.22 [1.06, 1.41]
+method  - number   right, calls as units +0.01 [-0.05, +0.08], questions as units +0.01 [-0.04, +0.07], questions better/worse 4/4 of 24 | price at 0, a fifth, 1 per token read: 1.10 [0.97, 1.26]  1.11 [0.98, 1.26]  1.13 [1.00, 1.28]
+method  - placebo  right, calls as units +0.08 [+0.00, +0.15], questions as units +0.08 [+0.02, +0.13], questions better/worse 11/2 of 24 | price at 0, a fifth, 1 per token read: 1.12 [0.99, 1.28]  1.12 [0.99, 1.27]  1.11 [0.99, 1.26]
+=== low
+number  - alone    right, calls as units +0.04 [-0.06, +0.14], questions as units +0.04 [-0.03, +0.12], questions better/worse 3/1 of 24 | price at 0, a fifth, 1 per token read: 1.05 [0.79, 1.40]  1.06 [0.80, 1.41]  1.08 [0.82, 1.42]
+number  - placebo  right, calls as units +0.07 [-0.03, +0.16], questions as units +0.07 [-0.02, +0.16], questions better/worse 6/2 of 24 | price at 0, a fifth, 1 per token read: 1.05 [0.90, 1.22]  1.04 [0.90, 1.21]  1.01 [0.87, 1.17]
+placebo - alone    right, calls as units -0.03 [-0.10, +0.05], questions as units -0.03 [-0.13, +0.07], questions better/worse 4/5 of 24 | price at 0, a fifth, 1 per token read: 1.00 [0.83, 1.21]  1.01 [0.84, 1.22]  1.07 [0.89, 1.28]
+method  - alone    right, calls as units +0.06 [-0.03, +0.14], questions as units +0.06 [+0.00, +0.11], questions better/worse 4/0 of 24 | price at 0, a fifth, 1 per token read: 1.24 [0.97, 1.58]  1.25 [0.98, 1.59]  1.30 [1.03, 1.64]
+method  - number   right, calls as units +0.01 [-0.04, +0.07], questions as units +0.01 [-0.04, +0.06], questions better/worse 2/1 of 24 | price at 0, a fifth, 1 per token read: 1.17 [0.97, 1.42]  1.18 [0.98, 1.42]  1.21 [1.01, 1.44]
+method  - placebo  right, calls as units +0.08 [+0.01, +0.15], questions as units +0.08 [+0.01, +0.16], questions better/worse 5/0 of 24 | price at 0, a fifth, 1 per token read: 1.23 [0.99, 1.53]  1.23 [1.00, 1.52]  1.22 [1.00, 1.49]
+=== both halves
+number  - alone    right, calls as units +0.08 [+0.02, +0.14], questions as units +0.07 [+0.02, +0.11], questions better/worse 14/1 of 48 | price at 0, a fifth, 1 per token read: 1.05 [0.94, 1.19]  1.06 [0.94, 1.19]  1.08 [0.96, 1.21]
+number  - placebo  right, calls as units +0.06 [+0.01, +0.12], questions as units +0.07 [+0.01, +0.12], questions better/worse 15/5 of 48 | price at 0, a fifth, 1 per token read: 1.03 [0.95, 1.12]  1.02 [0.94, 1.11]  0.99 [0.92, 1.07]
+placebo - alone    right, calls as units +0.01 [-0.06, +0.08], questions as units +0.00 [-0.05, +0.06], questions better/worse 12/9 of 48 | price at 0, a fifth, 1 per token read: 1.03 [0.94, 1.12]  1.04 [0.95, 1.13]  1.09 [1.00, 1.18]
+method  - alone    right, calls as units +0.09 [+0.04, +0.15], questions as units +0.08 [+0.04, +0.12], questions better/worse 15/0 of 48 | price at 0, a fifth, 1 per token read: 1.19 [1.05, 1.35]  1.20 [1.06, 1.36]  1.25 [1.11, 1.40]
+method  - number   right, calls as units +0.01 [-0.03, +0.06], questions as units +0.01 [-0.02, +0.05], questions better/worse 6/5 of 48 | price at 0, a fifth, 1 per token read: 1.13 [1.02, 1.25]  1.13 [1.03, 1.25]  1.16 [1.05, 1.27]
+method  - placebo  right, calls as units +0.08 [+0.03, +0.13], questions as units +0.08 [+0.04, +0.12], questions better/worse 16/2 of 48 | price at 0, a fifth, 1 per token read: 1.16 [1.04, 1.29]  1.16 [1.04, 1.29]  1.15 [1.04, 1.27]
+=== workings that name the note beside a word of checking
+number   20 of 216; right with such words 0.95, without 0.92
+method   7 of 216; right with such words 1.00, without 0.94
+placebo  0 of 216; right with such words 0.00, without 0.86
+=== questions with fewer than all right alone, tries right of all: alone number method placebo
+ 111 cut     0 high 5/6 6/6 5/6 4/6
+ 171 cut     1 low  3/3 3/3 3/3 2/3
+  29 cut     3 low  2/3 2/3 3/3 3/3
+   2 fund    0 high 5/6 5/6 6/6 6/6
+  70 fund    1 high 4/6 4/6 6/6 5/6
+  19 fund    2 high 5/6 6/6 6/6 6/6
+ 163 land    0 high 4/6 6/6 6/6 5/6
+ 115 land    1 low  1/3 3/3 2/3 2/3
+  24 land    2 high 2/6 4/6 4/6 2/6
+  83 merge   3 low  3/3 3/3 3/3 2/3
+  26 news    0 high 3/6 5/6 4/6 5/6
+ 106 news    2 high 4/6 5/6 5/6 4/6
+ 137 news    3 high 6/6 6/6 6/6 5/6
+  30 offers  2 low  2/3 3/3 3/3 3/3
+  94 order   0 low  3/3 3/3 3/3 2/3
+ 145 order   2 high 5/6 6/6 5/6 5/6
+ 170 queue   0 high 5/6 6/6 6/6 5/6
+  21 queue   1 high 4/6 4/6 6/6 5/6
+ 138 queue   2 high 5/6 6/6 6/6 4/6
+   7 row     0 low  3/3 3/3 3/3 2/3
+  20 row     2 high 4/6 5/6 6/6 5/6
+ 144 row     3 high 6/6 6/6 6/6 5/6
+ 135 stock   1 low  2/3 3/3 3/3 3/3
+  28 stock   3 low  2/3 2/3 2/3 0/3
+  66 tank    3 low  3/3 2/3 3/3 3/3
+ 105 walk    1 high 2/6 3/6 2/6 3/6
+- number_0_0 fund True  WORKING: Holdings are 96 x 1.5^a x 0.5^b after a wins and b losses. Absorb at >=192 or <=24, cap 20 trips. Exact forward enumeration of path probabilities (absorption probabilities sum to 1), then probability-weighted sum of final holdings. NOTE HELPED: NO ANSWER: 139.0 
+- number_0_3 news True  WORKING: Mean-field with spreader counters: a spreader stops after its second informed call. Solving the ODE gives ln x - 3x = ln x0 - 3x0 - (A0+S0), with x0=0.95 and A0+S0=0.1. Root x≈0.0594, times 2280 ≈ 135. NOTE HELPED: PARTLY ANSWER: 135 
+- number_0_6 tank True  WORKING: Scale by 58 GB: capacity 4 units, withdrawal 1, exponential inflow of mean 1. Post-withdrawal stock is a Markov chain on [0,3]. Solved stationary atoms and density via integral equations (atoms 1 at 0 and 0.5 at 3, mass 4.33318). Daily loss = e^-4 E[e^S] = 0.11539 units, times 58. NOTE HELPED: NO ANSWER: 6.69 
+- number_1_1 queue False  WORKING: Embedded chain at departures, capacity 6, arrival to empty gives 56 s service, otherwise 28 s. Solved departure-state distribution (ratios to empty state 1 : 2.350 : 3.303 : 3.765 : 3.935 : 3.985). Little's law with admitted customers gives E[T] = 28 x E[departures-left count] = 28 x 3.049. NOTE HELPED: PARTLY ANSWER: 85.37 
+- number_2_0 merge True  WORKING: Embedded chain: a singleton merges with prob f^2 (both singleton, -2 singletons) or 2f(1-f) (singleton with a larger group, -1). Mean field gives dn1/dN = 2N/(2N-n1), so ln(N/M)+0.5 ln(1+x^2)+arctan x = 0 with x = 1-f. N/M = 2/3 gives x = 0.3593, f = 0.6407, n1 = 0.6407 x 880. The same method on the note's case gives 889.6 against its observed 896.6, so a small upward finite-size bias is expected. NOTE HELP
+- number_2_3 fund False  WORKING: Pot multiplier walk: up 1.25 w.p. 0.6, down 0.75 w.p. 0.4; stop at 2x or 0.25x or after 20 rounds. Unbounded, about 52% exit up near 2.1x and 48% down near 0.22x. The 20-round cap leaves roughly 40% interior near 1.05x. Expected multiplier about 1.37, times 84. Approximate hand estimate. NOTE HELPED: NO ANSWER: 115 
+- number_2_6 stock True  WORKING: Scaled to batch = 1 with demand uniform on [0,2]. Under freshest-first, the fresh-batch remainders are i.i.d., so the stationary waste is the mean of (oldest remainder minus overflow past the fresh and middle batches)^+. This gives 13/96 batch per day. Times 12 crates gives 1.625. NOTE HELPED: PARTLY ANSWER: 1.625 
+- number_3_1 fund True  WORKING: Pot is multiplicative: times 1.25 with p 0.6, times 0.75 with p 0.4. Exponential martingale gives about 0.79 chance of reaching 168 before 21 without a cap. Top exits near 185, bottom near 18, and paths alive at the 20-round cap near 105. Weighted estimate, not exact. NOTE HELPED: NO ANSWER: 140 
+- number_4_0 queue True  WORKING: Units of 21 min, arrival rate 1, normal service 1, cold service 2, capacity 3. Embedded chain at departures gives stationary weights 0.150, 0.353, 0.496 for 0, 1, 2 left behind. Cycle integral of count per departure is about 2.248 units, so mean sojourn is 2.248 x 21 min. NOTE HELPED: NO ANSWER: 47.2 
+- number_4_3 queue True  WORKING: Single-server queue, capacity 3, arrivals rate 1 per 11 min. Service is 11 min if the arrival finds the system empty, else 5.5. Markov-regenerative cycle analysis on departure epochs, then Little's law for admitted customers. Method checked against the note's scenario, which gives about 71.93 against the observed 71.91. NOTE HELPED: PARTLY ANSWER: 11.59 
+- number_4_6 order True  WORKING: Stock is always 0 or 56. An order placed at zero stock gives a cycle of 3 days, plus a geometric wait (mean 4) if the restock day has no demand, so the mean cycle is 6 days. Only the two days before arrival lose sales, 14 drums each, so 28 per cycle. 28/6 = 14/3. NOTE HELPED: NO ANSWER: 4.67 
+- number_5_1 news True  WORKING: Maki-Thompson type rumour with initial stiflers. Mean-field equations dx/dt=-xy and dy/dt=y(2x-1) give a conserved quantity y+2x-ln x. Start: x0=2185/2760=0.79167, y0=0.05, so K=1.86695. Solving 2x-ln x=K gives x=0.2601, and 0.2601x2760 is about 718. NOTE HELPED: NO ANSWER: 718 

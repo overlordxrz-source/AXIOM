@@ -1,0 +1,23 @@
+calls read 144 of 144; tokens read = 1.97 x words + 40987 (frame, equal for all, left out)
+=== high half: most steps carry over, by the judges (DECIDES)
+alone    written   9612 | price (written + a fifth of read)   9661 a question | right 0.81 | by draw: written [8333, 10633, 11053, 9701, 9449, 8503], right [0.83, 0.79, 0.71, 0.83, 0.83, 0.88]
+number   written  10150 | price (written + a fifth of read)  10243 a question | right 0.91 | by draw: written [9406, 9947, 9965, 9134, 12289, 10155], right [0.96, 0.88, 0.92, 0.92, 0.96, 0.83]
+method   written  11269 | price (written + a fifth of read)  11429 a question | right 0.92 | by draw: written [11875, 10503, 11624, 11324, 11600, 10684], right [0.96, 0.88, 0.96, 0.92, 0.96, 0.88]
+placebo  written   9845 | price (written + a fifth of read)  10009 a question | right 0.85 | by draw: written [8845, 9974, 10651, 9719, 10704, 9177], right [0.75, 0.92, 0.92, 0.83, 0.88, 0.79]
+method against alone    price 1.18 [1.01, 1.37], by draw [1.37, 1.01, 1.04, 1.17, 1.22, 1.29] | right +0.11 [+0.03, +0.19], by draw [0.13, 0.08, 0.25, 0.08, 0.12, 0.0] | saves False, better False
+method against number   price 1.11 [0.98, 1.26], by draw [1.24, 1.08, 1.19, 1.2, 0.92, 1.06] | right +0.01 [-0.05, +0.08], by draw [0.0, -0.0, 0.04, 0.0, 0.0, 0.04] | saves False, better False
+method against placebo  price 1.12 [0.99, 1.27], by draw [1.3, 1.04, 1.05, 1.13, 1.07, 1.15] | right +0.08 [+0.00, +0.15], by draw [0.21, -0.04, 0.04, 0.08, 0.08, 0.08] | saves False, better False
+-> NO: NOTHING OF THAT SIZE
+=== low half: little carries over (what a method costs that does not fit)
+alone    written   8962 | price (written + a fifth of read)   9012 a question | right 0.92 | by draw: written [7689, 10241, 8955], right [1.0, 0.88, 0.88]
+number   written   9270 | price (written + a fifth of read)   9364 a question | right 0.96 | by draw: written [9982, 9246, 8580], right [0.92, 1.0, 0.96]
+method   written  11152 | price (written + a fifth of read)  11314 a question | right 0.97 | by draw: written [12049, 11175, 10229], right [1.0, 0.96, 0.96]
+placebo  written   8712 | price (written + a fifth of read)   8872 a question | right 0.89 | by draw: written [8266, 9503, 8364], right [0.96, 0.83, 0.88]
+method against alone    price 1.25 [0.98, 1.59], by draw [1.59, 1.11, 1.11] | right +0.06 [-0.03, +0.14], by draw [0.0, 0.08, 0.08] | saves False, better False
+method against number   price 1.18 [0.98, 1.42], by draw [1.22, 1.1, 1.23] | right +0.01 [-0.04, +0.07], by draw [0.08, -0.04, 0.0] | saves False, better False
+method against placebo  price 1.23 [1.00, 1.52], by draw [1.44, 1.09, 1.2] | right +0.08 [+0.01, +0.15], by draw [0.04, 0.12, 0.08] | saves False, better False
+-> where little carries over: NOT SETTLED
+alone    unreadable 0 | wrong with the near relative's number 0 of 216 | note helped {'YES': 0, 'PARTLY': 0, 'NO': 0, None: 216}
+number   unreadable 0 | wrong with the near relative's number 1 of 216 | note helped {'YES': 15, 'PARTLY': 65, 'NO': 136, None: 0}
+method   unreadable 0 | wrong with the near relative's number 2 of 216 | note helped {'YES': 35, 'PARTLY': 144, 'NO': 37, None: 0}
+placebo  unreadable 0 | wrong with the near relative's number 1 of 216 | note helped {'YES': 0, 'PARTLY': 1, 'NO': 215, None: 0}
