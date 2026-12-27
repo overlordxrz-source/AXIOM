@@ -1,0 +1,30 @@
+far                right 0 found 0 tokens median 4587 [5680, 20044, 3311, 2210, 9567, 11832, 3494, 1876]
+link               right 8 found 8 tokens median 9735 [11106, 10411, 9182, 8727, 9920, 9550, 12356, 7211]
+look               right 1 found 1 tokens median 4558 [27775, 2112, 6050, 3770, 7457, 1895, 5347, 3473]
+nothing            right 0 found 0 tokens median 19365 [19175, 19555, 77941, 11873, 24277, 74922, 7217, 5981]
+farplacebo         right 1 found 0 tokens median 22634 [4316, 38810, 3974, 82109, 4504, 69861, 6457, 39397]
+far_translate      right 2 found 2 tokens median 4380 [19554, 2981, 1835, 12346, 5115, 17166, 2100, 3645]
+placebo_translate  right 0 found 0 tokens median 5180 [4900, 3207, 5577, 2935, 2972, 7609, 5460, 9611]
+own                right 7 found 8 tokens median 40102 [17082, 27666, 64149, 35262, 38653, 60676, 66812, 41551]
+link vs nothing: right (8, 0, 0.0078125)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.0625
+link vs look: right (7, 0, 0.015625)  found (7, 0, 0.015625)  tokens (exact sign-flip on log) p=0.0625
+link vs farplacebo: right (7, 0, 0.015625)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.3516
+link vs far: right (8, 0, 0.0078125)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.0703
+far vs nothing: right (0, 0, 1)  found (0, 0, 1)  tokens (exact sign-flip on log) p=0.0156
+far vs farplacebo: right (0, 1, 1)  found (0, 0, 1)  tokens (exact sign-flip on log) p=0.1016
+far vs look: right (0, 1, 1)  found (0, 1, 1)  tokens (exact sign-flip on log) p=0.9062
+own vs far: right (7, 0, 0.015625)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.0078
+own vs far_translate: right (6, 1, 0.125)  found (6, 0, 0.03125)  tokens (exact sign-flip on log) p=0.0156
+own vs placebo_translate: right (7, 0, 0.015625)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.0078
+own vs nothing: right (7, 0, 0.015625)  found (8, 0, 0.0078125)  tokens (exact sign-flip on log) p=0.0859
+own vs look: right (7, 1, 0.0703125)  found (7, 0, 0.015625)  tokens (exact sign-flip on log) p=0.0156
+own vs link: right (0, 1, 1)  found (0, 0, 1)  tokens (exact sign-flip on log) p=0.0078
+far_translate vs placebo_translate: right (2, 0, 0.5)  found (2, 0, 0.5)  tokens (exact sign-flip on log) p=0.7188
+far_translate vs far: right (2, 0, 0.5)  found (2, 0, 0.5)  tokens (exact sign-flip on log) p=0.9453
+tries without the finished link, by tokens: threshold, tries at least that long, found by arm
+0 {'far': (0, 8), 'look': (1, 8), 'nothing': (0, 8), 'farplacebo': (0, 8), 'far_translate': (2, 8), 'placebo_translate': (0, 8), 'own': (8, 8)}
+10000 {'far': (0, 2), 'look': (1, 1), 'nothing': (0, 6), 'farplacebo': (0, 4), 'far_translate': (2, 3), 'placebo_translate': (0, 0), 'own': (8, 8)}
+15000 {'far': (0, 1), 'look': (1, 1), 'nothing': (0, 5), 'farplacebo': (0, 4), 'far_translate': (2, 2), 'placebo_translate': (0, 0), 'own': (8, 8)}
+17000 {'far': (0, 1), 'look': (1, 1), 'nothing': (0, 5), 'farplacebo': (0, 4), 'far_translate': (2, 2), 'placebo_translate': (0, 0), 'own': (8, 8)}
+20000 {'far': (0, 1), 'look': (1, 1), 'nothing': (0, 3), 'farplacebo': (0, 4), 'far_translate': (0, 0), 'placebo_translate': (0, 0), 'own': (7, 7)}
+hypergeometric both successes of far_translate among the 4 worlds whose two mixtures are a+cb or ca+b with |c|<=4: 0.21428571428571427

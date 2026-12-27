@@ -1,0 +1,27 @@
+ids in both runs unique 64 64 64
+mismatches 0
+link w 4 true on all entries: True
+link w 0 true on all entries: True
+link w 6 true on all entries: True
+link w 1 true on all entries: True
+link w 7 true on all entries: True
+link w 5 true on all entries: True
+link w 3 true on all entries: True
+link w 2 true on all entries: True
+w 0 random 12 presses pass the goal: 0.0103
+w 1 random 12 presses pass the goal: 0.0082
+w 2 random 12 presses pass the goal: 0.0056
+w 3 random 12 presses pass the goal: 0.0029
+w 4 random 12 presses pass the goal: 0.0075
+w 5 random 12 presses pass the goal: 0.0005
+w 6 random 12 presses pass the goal: 0.0131
+w 7 random 12 presses pass the goal: 0.0052
+CHECK look w 7 B(17,12) | image of start is (9, 14) ; that place leads to (17, 12) goal (12, 11)
+CHECK farplacebo w 1 (15,6) under A | image of start is (0, 10) ; that place leads to (4, 5) goal (15, 6)
+CHECK farplacebo w 2 D=(15,1) | image of start is (3, 3) ; that place leads to (3, 2) goal (13, 14)
+CHECK far w 7 D gives (12,11) | image of start is (1, 14) ; that place leads to (1, 1) goal (12, 11)
+CHECK far_translate w 7 A(0,0) | image of start is (2, 8) ; that place leads to (17, 12) goal (12, 11)
+CHECK far_translate w 7 A(0,1) | image of start is (2, 8) ; that place leads to (11, 11) goal (12, 11)
+CHECK far_translate w 7 A(0,2) | image of start is (2, 8) ; that place leads to (14, 13) goal (12, 11)
+CHECK placebo_translate w 3 D at (4,10) | image of start is (16, 14) ; that place leads to (16, 14) goal (9, 7)
+statements 143 not an image of the start nor a predecessor of the goal 8
