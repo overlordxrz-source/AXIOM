@@ -12,7 +12,7 @@ For each rule answer with one of these:
 - NOT DETERMINED, if somebody acting on the rule would have to decide something for himself that could change the result by more than a hundredth: a time, a share or a number that is not given, an order that is not given, which one of several is meant. Say in `missing` what is left open. Never fill such a gap yourself, even if you think you know what is meant. What makes no difference to the result you may choose freely.
 - CONTRADICTION, if the rule cannot be carried out in this process or contradicts the description.
 
-Judge the words of each rule by themselves; do not try to guess which rule is the real one, and do not improve a rule. Do not use any tool, file or adviser.
+A rule speaks only of the unknown place: words such as "each round", "always" or "after each step" mean every time that place is reached, and that alone is no contradiction. Judge the words of each rule by themselves; do not try to guess which rule is the real one, and do not improve a rule. Do not use any tool, file or adviser.
 
 """
 SCHEMA = dict(type="object", required=["rules"], properties=dict(rules=dict(type="array", items=dict(type="object", required=["description", "rule", "status"], properties=dict(description=dict(type="integer"), rule=dict(type="integer"), status=dict(type="string", enum=["PROGRAM", "NOT DETERMINED", "CONTRADICTION"]), lines=dict(type="string"), whole=dict(type="string"), missing=dict(type="string"))))))

@@ -10,7 +10,7 @@
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points between made surfaces, mainly for practised items; X16: does not carry to other items.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Where an answer is cheap to check, trying everything beats recognising the structure.
 - *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step; seen afterwards: middle steps prefer the relative to the look-alike in 71 of 100. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
-- *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1 (small local model fails 21 of 24 problems even with the rule in hand), LOOP1, SHELF1 (Haiku alone solves known laws and works out made-up processes).
+- *Preparation only:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1 (small local model fails 21 of 24 with the rule in hand), LOOP1, SHELF1 (Haiku alone solves known laws and made-up processes).
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself; two only when *told* that pieces can be exchanged. STUDY1 is the nearest miss of the line below. CHAIN1's layer finds links by trying a complete list, not by seeing them. Seeing gets a job only where the list is too long to try: [long **and deep** shelves](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md), or tries that each cost an experiment.
 - *Whole chain, made-up world:* SHELF2: relative found, near ones mostly refused, solved for a quarter of the work (same process retold). WAY1: the *way* of a near relative saves no work.
 - **Never done: a far relative fills in a rule the solver cannot work out** ([HOLE1](research/ideas/2026-12-27_HOLE1_draft.md), draft).
@@ -31,7 +31,7 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 10:59 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
+## NOW (27 December 2026, 11:33 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
 **How we work:** state lives in files; a program refuses a commit when this page is cut off or a registration names nothing tried.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
@@ -40,8 +40,8 @@
 |---|---|---|
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**|this model is given up as solver|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47)|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
-|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may be dear or misleading when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). Next: HOLE1|
-|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing found inside beyond the output|[reviewed](research/reviews/REVIEW_MORNING.md) with LOOP1, CALC1: hold, with caveats|
+|**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may be dear or misleading when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). **Now: HOLE1**, being built|
+|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing found inside beyond the output|[reviewed](research/reviews/REVIEW_MORNING.md): holds, with caveats|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding (40 networks, designed), package v4 for Astra (only after the 50 cards).

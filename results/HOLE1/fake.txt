@@ -1,0 +1,24 @@
+## nothing helps -> NOT SETTLED
+--- 72 cases in 12 kinds, draws [0, 1, 2, 3, 4, 5]
+again   solved 0.26, wrong 0.00, nothing fits 0.74 | solved by draw [0.55, 0.4, 0.25, 0.25, 0.08, 0.07]
+own     solved 0.24, wrong 0.00, nothing fits 0.76 | solved by draw [0.45, 0.27, 0.12, 0.17, 0.17, 0.21]
+inner   solved 0.68, wrong 0.00, nothing fits 0.32 | solved by draw [0.45, 0.8, 0.5, 0.75, 0.75, 0.71]
+lot     solved 0.26, wrong 0.00, nothing fits 0.74 | solved by draw [0.18, 0.47, 0.12, 0.17, 0.17, 0.36]
+words   solved 0.32, wrong 0.00, nothing fits 0.68 | solved by draw [0.36, 0.2, 0.38, 0.25, 0.42, 0.36]
+--- 34 cases in 12 kinds, draws [0, 1, 2]
+again   solved 0.41, wrong 0.00, nothing fits 0.59 | solved by draw [0.55, 0.4, 0.25]
+own     solved 0.29, wrong 0.00, nothing fits 0.71 | solved by draw [0.45, 0.27, 0.12]
+inner   solved 0.62, wrong 0.00, nothing fits 0.38 | solved by draw [0.45, 0.8, 0.5]
+lot     solved 0.29, wrong 0.00, nothing fits 0.71 | solved by draw [0.18, 0.47, 0.12]
+words   solved 0.29, wrong 0.00, nothing fits 0.71 | solved by draw [0.36, 0.2, 0.38]
+near    solved 0.94, wrong 0.00, nothing fits 0.06 | solved by draw [0.91, 0.93, 1.0]
+untrue  solved 0.15, wrong 0.00, nothing fits 0.85 | solved by draw [0.09, 0.13, 0.25]
+inner less again, solved: +0.42 [+0.21, +0.63]
+inner less lot, solved: +0.42 [+0.26, +0.57]
+inner less words, solved: +0.36 [+0.18, +0.55]
+own less again, solved: -0.03 [-0.18, +0.12]
+lot less again, solved: +0.00 [-0.25, +0.25]
+-> first question: YES
+near less again, solved: +0.53 [+0.29, +0.77]; near without the true one less again, wrong: +0.00 [+0.00, +0.00] -> HARMLESS
+## far idea found and used -> YES
+## any far note -> ANY FAR NOTES

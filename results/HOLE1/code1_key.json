@@ -1,0 +1,3180 @@
+{
+"items": [
+{
+"key": "list 0 news 1",
+"kind": "news",
+"text": "The teller who turns to someone who already knows the news stops telling for good, and the person contacted is unchanged."
+},
+{
+"key": "list 0 news 2",
+"kind": "news",
+"text": "The teller keeps telling after turning to someone who already knows the news, so nothing changes."
+},
+{
+"key": "list 0 news 3",
+"kind": "news",
+"text": "The person who already knows the news becomes a teller with the same 40 in 100 chance."
+},
+{
+"key": "list 0 news 4",
+"kind": "news",
+"text": "When the contacted person already knows, the teller stops telling with a chance of 40 in 100 and otherwise carries on."
+},
+{
+"key": "list 0 news 5",
+"kind": "news",
+"text": "When the contacted person already knows, both the teller and that person stop telling."
+},
+{
+"key": "list 0 news 6",
+"kind": "news",
+"text": "When the contacted person already knows, that person is reset to a teller with a chance of 40 in 100."
+},
+{
+"key": "list 0 stock 1",
+"kind": "stock",
+"text": "The shop gives out the oldest loaves first, so the earliest day's loaves go before later ones."
+},
+{
+"key": "list 0 stock 2",
+"kind": "stock",
+"text": "The shop gives out the newest loaves first, so the most recently baked loaves go before older ones."
+},
+{
+"key": "list 0 stock 3",
+"kind": "stock",
+"text": "The shop draws proportionally from each day's lot in equal shares, so every day's loaves run down together."
+},
+{
+"key": "list 0 stock 4",
+"kind": "stock",
+"text": "The shop picks which day's loaves to use at random, each lot equally likely, for each sale."
+},
+{
+"key": "list 0 stock 5",
+"kind": "stock",
+"text": "The shop gives out the loaves with the fewest days of sale left first, which is the same as oldest first here."
+},
+{
+"key": "list 0 stock 6",
+"kind": "stock",
+"text": "The shop uses the loaves from the day with the most stock remaining first."
+},
+{
+"key": "list 0 fund 1",
+"kind": "fund",
+"text": "Each round he puts at risk the largest sum that will not take him past the target, that is the smaller of his fortune and the target minus his fortune."
+},
+{
+"key": "list 0 fund 2",
+"kind": "fund",
+"text": "Each round he puts at risk the same 40 pounds as in the first round, as long as he has that much."
+},
+{
+"key": "list 0 fund 3",
+"kind": "fund",
+"text": "Each round he puts at risk half of his current fortune, rounded down."
+},
+{
+"key": "list 0 fund 4",
+"kind": "fund",
+"text": "Each round he puts at risk the smallest possible sum, 1 pound."
+},
+{
+"key": "list 0 fund 5",
+"kind": "fund",
+"text": "Each round he puts at risk his whole fortune, so he is either broke or at the target."
+},
+{
+"key": "list 0 fund 6",
+"kind": "fund",
+"text": "Each round he puts at risk the largest sum he can afford without falling below 20 pounds."
+},
+{
+"key": "list 0 walk 1",
+"kind": "walk",
+"text": "After each step, the beetle is put back on the mark it started from."
+},
+{
+"key": "list 0 walk 2",
+"kind": "walk",
+"text": "After each step, the beetle is put back on the mark it has just left, before that step."
+},
+{
+"key": "list 0 walk 3",
+"kind": "walk",
+"text": "After each step, the beetle is put back on a mark chosen uniformly at random from the rail."
+},
+{
+"key": "list 0 walk 4",
+"kind": "walk",
+"text": "After each step, the beetle is put back on the mark it has just reached, so it stays where it stopped."
+},
+{
+"key": "list 0 walk 5",
+"kind": "walk",
+"text": "After each step, the beetle is put back on the mark one step back toward its starting point."
+},
+{
+"key": "list 0 walk 6",
+"kind": "walk",
+"text": "After each step, the beetle is put back on the mark of the rail nearest to its goal on the same side."
+},
+{
+"key": "list 0 offers 1",
+"kind": "offers",
+"text": "If no further offer beats the first three, the seller accepts the best of the first three offers."
+},
+{
+"key": "list 0 offers 2",
+"kind": "offers",
+"text": "If no further offer beats the first three, the piece is not sold at all."
+},
+{
+"key": "list 0 offers 3",
+"kind": "offers",
+"text": "If no further offer beats the first three, the seller accepts the last of the further offers that came."
+},
+{
+"key": "list 0 offers 4",
+"kind": "offers",
+"text": "If no further offer beats the first three, the seller accepts 0 pounds."
+},
+{
+"key": "list 0 offers 5",
+"kind": "offers",
+"text": "If no further offer beats the first three, the seller accepts the highest offer among all the further offers."
+},
+{
+"key": "list 0 offers 6",
+"kind": "offers",
+"text": "If no further offer beats the first three, the seller lowers the threshold and takes the first further offer that beats the third one."
+},
+{
+"key": "list 0 cut 1",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the rod is discarded and nothing is kept."
+},
+{
+"key": "list 0 cut 2",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the worker breaks that part again at its midpoint and repeats until a part is 54 centimetres or shorter."
+},
+{
+"key": "list 0 cut 3",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the worker trims it to 54 centimetres and keeps that."
+},
+{
+"key": "list 0 cut 4",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the worker breaks that part again at a random point and keeps the longest resulting piece."
+},
+{
+"key": "list 0 cut 5",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the worker sets the rod aside as scrap and starts over with a new rod."
+},
+{
+"key": "list 0 cut 6",
+"kind": "cut",
+"text": "If the longest part is over 54 centimetres, the worker keeps the longest part anyway and records it as a failure."
+},
+{
+"key": "list 0 queue 1",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is turned away and leaves unserved, without joining the queue."
+},
+{
+"key": "list 0 queue 2",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter waits outside the counter and joins the queue as soon as a place frees up."
+},
+{
+"key": "list 0 queue 3",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter leaves but returns after a fixed delay to try again (retrial)."
+},
+{
+"key": "list 0 queue 4",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is admitted, and the customer who has waited longest in the queue is sent away to make room."
+},
+{
+"key": "list 0 queue 5",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is served immediately ahead of everyone else, ignoring the first-come order."
+},
+{
+"key": "list 0 queue 6",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is admitted anyway, so the count temporarily exceeds three until the next departure."
+},
+{
+"key": "list 0 tank 1",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres runs off and is lost, so the barrel is set to exactly 240 litres."
+},
+{
+"key": "list 0 tank 2",
+"kind": "tank",
+"text": "Rain above the 240-litre limit is kept in an overflow store and is poured into the barrel on later days as room appears."
+},
+{
+"key": "list 0 tank 3",
+"kind": "tank",
+"text": "On a day when rain exceeds the free room, the gardener's 75 litres are taken from the barrel first, and only then is the remaining rain capped at 240 litres with the excess lost."
+},
+{
+"key": "list 0 tank 4",
+"kind": "tank",
+"text": "Rain above the 240-litre limit is treated as if the gardener had drawn it, so it counts toward that day's use."
+},
+{
+"key": "list 0 tank 5",
+"kind": "tank",
+"text": "On any day when rain overflows the barrel, the barrel is emptied to zero and the overflow is discarded."
+},
+{
+"key": "list 0 tank 6",
+"kind": "tank",
+"text": "Rain above the 240-litre limit is discarded before the day's rain is added, so the barrel keeps only the previous day's water."
+},
+{
+"key": "list 0 merge 1",
+"kind": "merge",
+"text": "The next pair to join is chosen uniformly at random among all pairs of current groups, each pair equally likely."
+},
+{
+"key": "list 0 merge 2",
+"kind": "merge",
+"text": "The next pair to join is chosen with probability proportional to the product of the two group sizes."
+},
+{
+"key": "list 0 merge 3",
+"kind": "merge",
+"text": "A group is chosen uniformly at random first, and then it joins a uniformly random other group."
+},
+{
+"key": "list 0 merge 4",
+"kind": "merge",
+"text": "The two smallest current groups are always joined next, with ties broken at random."
+},
+{
+"key": "list 0 merge 5",
+"kind": "merge",
+"text": "The two largest current groups are always joined next, with ties broken at random."
+},
+{
+"key": "list 0 merge 6",
+"kind": "merge",
+"text": "The next pair is chosen only among groups of equal size, uniformly at random, and if no such pair exists the two smallest groups join."
+},
+{
+"key": "list 0 land 1",
+"kind": "land",
+"text": "A dropped log that touches any part of a log already on the track is rejected, and the drop is redrawn until it lands on bare track."
+},
+{
+"key": "list 0 land 2",
+"kind": "land",
+"text": "A dropped log that touches any existing log is placed anyway, and overlapping logs are allowed with the measured wood length taken as the union of their extents."
+},
+{
+"key": "list 0 land 3",
+"kind": "land",
+"text": "A dropped log that touches an existing log is placed anyway, and the overlapped metres are counted twice in the measured wood length."
+},
+{
+"key": "list 0 land 4",
+"kind": "land",
+"text": "A dropped log that lands on an existing log is placed on top and the log it covers is removed from the track."
+},
+{
+"key": "list 0 land 5",
+"kind": "land",
+"text": "A dropped log that lands on existing wood is shifted to the nearest position on bare track and placed there."
+},
+{
+"key": "list 0 land 6",
+"kind": "land",
+"text": "A dropped log that lands on existing wood is discarded, and the count of logs dropped is reduced by one."
+},
+{
+"key": "list 0 row 1",
+"kind": "row",
+"text": "In the second stage, empty places are visited from one end of the quay to the other, and a boat moored in that stage counts immediately for the next place visited."
+},
+{
+"key": "list 0 row 2",
+"kind": "row",
+"text": "In the second stage, every empty place with a boat in exactly one neighbouring place is filled simultaneously, using only the boats that were present at the end of the first stage."
+},
+{
+"key": "list 0 row 3",
+"kind": "row",
+"text": "In the second stage, empty places are visited in random order, and a boat moored in that stage counts immediately for later places."
+},
+{
+"key": "list 0 row 4",
+"kind": "row",
+"text": "In the second stage, an empty place gets a boat only if the single neighbouring boat is one from the first stage, and boats moored in the second stage never count."
+},
+{
+"key": "list 0 row 5",
+"kind": "row",
+"text": "In the second stage, an empty place gets a boat only if it has boats on both sides, the places with one boat being left empty."
+},
+{
+"key": "list 0 row 6",
+"kind": "row",
+"text": "In the second stage, empty places are filled from the left end of the quay in order, each one judged against the state left by the boats of stage one only."
+},
+{
+"key": "list 0 order 1",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer sells all the stock that is there and the unmet part of the demand is lost, leaving the stock at zero."
+},
+{
+"key": "list 0 order 2",
+"kind": "order",
+"text": "When demand exceeds the stock, the unmet part is recorded as backorder and is filled from the next delivery before any other paint is sold."
+},
+{
+"key": "list 0 order 3",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer refuses the whole day's demand, and the stock stays unchanged."
+},
+{
+"key": "list 0 order 4",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer sells all the stock and also places an emergency order of 200 litres that same evening, bypassing the reorder mark rule."
+},
+{
+"key": "list 0 order 5",
+"kind": "order",
+"text": "When demand exceeds the stock, the unmet part is bought from an outside supplier, and the own stock stays at zero."
+},
+{
+"key": "list 0 order 6",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer sells all the stock and treats the day as having triggered the reorder mark, so a further order is placed that evening only if none is on its way."
+},
+{
+"key": "list 1 walk 1",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on the mark where it started the walk."
+},
+{
+"key": "list 1 walk 2",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on the mark it stood on just before its last step, undoing that step."
+},
+{
+"key": "list 1 walk 3",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on the mark it stood on two steps earlier."
+},
+{
+"key": "list 1 walk 4",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on the mark it has reached furthest from its start so far, on the side it is now facing."
+},
+{
+"key": "list 1 walk 5",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on a mark drawn uniformly at random from the five marks on each side of its start."
+},
+{
+"key": "list 1 walk 6",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on the mark of its previous put-back, or on its start if it has never been put back."
+},
+{
+"key": "list 1 tank 1",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is lost, the barrel is set to 240 litres, and the gardener then draws 75 litres (or all that is left) from it."
+},
+{
+"key": "list 1 tank 2",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is kept outside in a spare vessel and poured into the barrel the next day before that day's rain."
+},
+{
+"key": "list 1 tank 3",
+"kind": "tank",
+"text": "When rain would overflow the barrel, the whole barrel is emptied and the day's rain is discarded, and the gardener draws nothing that day."
+},
+{
+"key": "list 1 tank 4",
+"kind": "tank",
+"text": "When rain would overflow the barrel, the excess is carried over and added to the next day's rain as an extra amount, while the barrel is kept at 240 litres."
+},
+{
+"key": "list 1 tank 5",
+"kind": "tank",
+"text": "When rain would overflow the barrel, the gardener draws 75 litres first, and the rain is then added up to the 240-litre limit, with the rest lost."
+},
+{
+"key": "list 1 tank 6",
+"kind": "tank",
+"text": "When rain would overflow the barrel, the barrel is refilled to 240 litres and the excess is counted as extra water that the gardener may use on that same day only."
+},
+{
+"key": "list 1 merge 1",
+"kind": "merge",
+"text": "Each joining picks two groups uniformly at random among all current groups, each group being equally likely whatever its size."
+},
+{
+"key": "list 1 merge 2",
+"kind": "merge",
+"text": "Each joining picks two traders uniformly at random from all 2,000 traders, and merges their two groups (the pair is discarded if both are already in the same group)."
+},
+{
+"key": "list 1 merge 3",
+"kind": "merge",
+"text": "Each joining merges the two smallest current groups, breaking ties by the earliest formed."
+},
+{
+"key": "list 1 merge 4",
+"kind": "merge",
+"text": "Each joining merges the two largest current groups, breaking ties by the earliest formed."
+},
+{
+"key": "list 1 merge 5",
+"kind": "merge",
+"text": "Each joining picks a group with probability proportional to its number of traders, then picks a second group uniformly among the others, and merges them."
+},
+{
+"key": "list 1 merge 6",
+"kind": "merge",
+"text": "Each joining picks two groups with probability proportional to the product of their sizes, so that larger firms are more likely to join."
+},
+{
+"key": "list 1 fund 1",
+"kind": "fund",
+"text": "The farmer puts 40 pounds at risk in every round, or all he has if he has less than 40."
+},
+{
+"key": "list 1 fund 2",
+"kind": "fund",
+"text": "The farmer puts at risk exactly the sum that would take him to 240 pounds if he wins, or all he has if that is less."
+},
+{
+"key": "list 1 fund 3",
+"kind": "fund",
+"text": "The farmer puts at risk all he has in every round."
+},
+{
+"key": "list 1 fund 4",
+"kind": "fund",
+"text": "The farmer puts at risk 1 pound in every round after the first."
+},
+{
+"key": "list 1 fund 5",
+"kind": "fund",
+"text": "The farmer puts at risk 10 percent of what he currently has, rounded to the nearest pound, in every round after the first."
+},
+{
+"key": "list 1 fund 6",
+"kind": "fund",
+"text": "The farmer doubles his previous stake after a loss and returns to 40 pounds after a win, never risking more than he has."
+},
+{
+"key": "list 1 news 1",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news stops telling at once, and the person contacted does not change."
+},
+{
+"key": "list 1 news 2",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news stops telling with a chance of 40 in 100, and otherwise carries on."
+},
+{
+"key": "list 1 news 3",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news carries on telling unchanged, so tellers only stop when the valley is saturated."
+},
+{
+"key": "list 1 news 4",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news stops telling, and the person contacted also stops telling if they were a teller."
+},
+{
+"key": "list 1 news 5",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news stops telling with a chance of 60 in 100, and otherwise carries on."
+},
+{
+"key": "list 1 news 6",
+"kind": "news",
+"text": "A teller who turns to someone who already knows the news stops telling only if that person is not a teller, and otherwise carries on."
+},
+{
+"key": "list 1 cut 1",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the whole rod is discarded and the worker breaks a fresh 90-centimetre rod in the same way."
+},
+{
+"key": "list 1 cut 2",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker breaks that longest part again at its midpoint and keeps the longer half."
+},
+{
+"key": "list 1 cut 3",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker cuts 54 centimetres off that part and keeps the 54-centimetre piece."
+},
+{
+"key": "list 1 cut 4",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker discards it and keeps the next longest part, provided that one is 54 centimetres or shorter."
+},
+{
+"key": "list 1 cut 5",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker keeps that part anyway and records the rod as a failure."
+},
+{
+"key": "list 1 cut 6",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker breaks the rod again at one further point chosen uniformly along the longest part, and repeats until the longest piece is 54 centimetres or shorter."
+},
+{
+"key": "list 1 row 1",
+"kind": "row",
+"text": "In the second stage, empty places are visited in left-to-right order, and a boat moored in that stage does count as a neighbour for the places beside it, so two adjacent places can never both receive a second-stage boat."
+},
+{
+"key": "list 1 row 2",
+"kind": "row",
+"text": "In the second stage, empty places are visited in a uniformly random order, and a boat moored in that stage counts as a neighbour for later checks."
+},
+{
+"key": "list 1 row 3",
+"kind": "row",
+"text": "In the second stage, every empty place with exactly one occupied neighbour is filled simultaneously, judged only on the first-stage configuration, so no second-stage boat counts for any other place."
+},
+{
+"key": "list 1 row 4",
+"kind": "row",
+"text": "In the second stage, empty places are visited left to right, but a boat moored in that stage does not count as a neighbour for any later check."
+},
+{
+"key": "list 1 row 5",
+"kind": "row",
+"text": "In the second stage, empty places are visited in random order, and a second-stage boat does not count for neighbouring places."
+},
+{
+"key": "list 1 row 6",
+"kind": "row",
+"text": "In the second stage, a place with exactly one occupied neighbour gets a boat only if that neighbour is an original first-stage boat, with second-stage boats ignored in both directions."
+},
+{
+"key": "list 1 land 1",
+"kind": "land",
+"text": "A dropped log that overlaps any part of an existing log is discarded, and the drop is counted as used up with no wood added."
+},
+{
+"key": "list 1 land 2",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is redrawn at a new uniform position and repeated until it fits entirely over bare track, so the final layout is uniform over non-overlapping placements."
+},
+{
+"key": "list 1 land 3",
+"kind": "land",
+"text": "Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of all log intervals."
+},
+{
+"key": "list 1 land 4",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is slid along the track to the nearest free position on one side and placed there."
+},
+{
+"key": "list 1 land 5",
+"kind": "land",
+"text": "Logs may overlap only if they share an end point, and any interior overlap causes the new log to be rejected."
+},
+{
+"key": "list 1 land 6",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is placed on top and then removed at the end, so only logs lying on bare track are counted."
+},
+{
+"key": "list 1 order 1",
+"kind": "order",
+"text": "Demand beyond the stock is lost: the shop sells all the paint it has that day, and the unmet part of that day's demand is simply gone."
+},
+{
+"key": "list 1 order 2",
+"kind": "order",
+"text": "Demand beyond the stock is backlogged and filled from the next delivery, so stock can go negative and the shortfall is carried to later days."
+},
+{
+"key": "list 1 order 3",
+"kind": "order",
+"text": "Demand beyond the stock is lost, and on any day with a shortfall the dyer places an immediate extra order of 200 litres that same day."
+},
+{
+"key": "list 1 order 4",
+"kind": "order",
+"text": "Demand beyond the stock is backlogged, and a negative stock level is treated as zero for the evening ordering check so no order is placed while stock is negative."
+},
+{
+"key": "list 1 order 5",
+"kind": "order",
+"text": "Demand beyond the stock is lost, and the stock is reset to zero, with any delivery already on its way cancelled."
+},
+{
+"key": "list 1 order 6",
+"kind": "order",
+"text": "Demand beyond the stock is backlogged, and the evening ordering check ignores the backlog and uses only the physical paint on hand."
+},
+{
+"key": "list 1 stock 1",
+"kind": "stock",
+"text": "The shop gives out bread from the oldest batch first (first in, first out), so loaves are sold in the order they came in."
+},
+{
+"key": "list 1 stock 2",
+"kind": "stock",
+"text": "The shop gives out bread from the newest batch first (last in, first out), so the most recently delivered loaves are sold before older ones."
+},
+{
+"key": "list 1 stock 3",
+"kind": "stock",
+"text": "For each sale, the shop picks one of the batches still on hand with equal probability, regardless of age."
+},
+{
+"key": "list 1 stock 4",
+"kind": "stock",
+"text": "The shop gives out bread from the largest batch on hand first, regardless of the batch's age."
+},
+{
+"key": "list 1 stock 5",
+"kind": "stock",
+"text": "The shop gives out bread from the oldest batch first on weekdays and from the newest batch first at weekends."
+},
+{
+"key": "list 1 stock 6",
+"kind": "stock",
+"text": "The shop gives out bread from the batch with the most remaining days of shelf life first, which is newest first."
+},
+{
+"key": "list 1 queue 1",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter is turned away and leaves without being served, and is not counted as served."
+},
+{
+"key": "list 1 queue 2",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter waits outside, and joins the counter in arrival order as soon as a place frees up."
+},
+{
+"key": "list 1 queue 3",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter is turned away, and returns after an independent exponential delay with mean 30 minutes."
+},
+{
+"key": "list 1 queue 4",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter is accepted and served after the current customer, with the counter allowed to hold four people for that one customer."
+},
+{
+"key": "list 1 queue 5",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter takes the next free place immediately ahead of the waiting queue, so they are served next after the current repair."
+},
+{
+"key": "list 1 queue 6",
+"kind": "queue",
+"text": "A customer arriving when three are already at the counter is recorded as served with zero service time and leaves at once."
+},
+{
+"key": "list 1 offers 1",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller keeps the piano and no sale is made."
+},
+{
+"key": "list 1 offers 2",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller accepts the last of the further offers, the tenth offer after the first three."
+},
+{
+"key": "list 1 offers 3",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller accepts the highest of the further offers that came after the first three."
+},
+{
+"key": "list 1 offers 4",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller keeps taking offers beyond the tenth until one beats all earlier offers, with no cap on the count."
+},
+{
+"key": "list 1 offers 5",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller accepts the highest of the first three offers, which are gone for good, so the choice is restricted to them."
+},
+{
+"key": "list 1 offers 6",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the seller relists the piano and restarts the whole process with a fresh first three offers."
+},
+{
+"key": "list 2 cut 1",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, the whole 90 cm rod is discarded and broken afresh, repeating until the longest part is 54 cm or shorter."
+},
+{
+"key": "list 2 cut 2",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, only the longest part is broken again at one new uniformly random point, repeating until the longest part is 54 cm or shorter."
+},
+{
+"key": "list 2 cut 3",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, that rod yields nothing and is counted as a failed rod in the total."
+},
+{
+"key": "list 2 cut 4",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, the excess is trimmed off so the kept piece is exactly 54 cm."
+},
+{
+"key": "list 2 cut 5",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, the worker keeps the longest part anyway and the rod counts as a success."
+},
+{
+"key": "list 2 cut 6",
+"kind": "cut",
+"text": "If the longest part is longer than 54 cm, all parts are rejoined and the rod is broken again at the same number of points, repeating until the condition holds."
+},
+{
+"key": "list 2 row 1",
+"kind": "row",
+"text": "In the second stage, the empty places are filled one by one from left to right, and each boat moored in that stage immediately counts for the places beside it."
+},
+{
+"key": "list 2 row 2",
+"kind": "row",
+"text": "In the second stage, the empty places are filled one by one in a uniformly random order, and each boat moored in that stage immediately counts for the places beside it."
+},
+{
+"key": "list 2 row 3",
+"kind": "row",
+"text": "In the second stage, every qualifying empty place is filled simultaneously, judged only on the boats present at the end of the first stage."
+},
+{
+"key": "list 2 row 4",
+"kind": "row",
+"text": "In the second stage, the empty places are filled from left to right, but boats moored in that stage do not count for their neighbours."
+},
+{
+"key": "list 2 row 5",
+"kind": "row",
+"text": "In the second stage, the empty places are filled in a uniformly random order, and boats moored in that stage do not count for their neighbours."
+},
+{
+"key": "list 2 row 6",
+"kind": "row",
+"text": "In the second stage, the process repeats in sweeps from left to right until no further empty place qualifies, with newly moored boats counting for their neighbours."
+},
+{
+"key": "list 2 walk 1",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the starting mark on the rail, keeping its current direction."
+},
+{
+"key": "list 2 walk 2",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the mark it occupied just before its last step, keeping its current direction."
+},
+{
+"key": "list 2 walk 3",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on a uniformly random mark within 6 marks of the start, keeping its current direction."
+},
+{
+"key": "list 2 walk 4",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed at the midpoint between its position after the step and the start, keeping its current direction."
+},
+{
+"key": "list 2 walk 5",
+"kind": "walk",
+"text": "When the beetle is put back, it is placed on a uniformly random mark on the rail, and its direction is re-drawn at random."
+},
+{
+"key": "list 2 walk 6",
+"kind": "walk",
+"text": "When the beetle is put back, it is moved one mark back toward the start while keeping its current direction."
+},
+{
+"key": "list 2 land 1",
+"kind": "land",
+"text": "A dropped log that overlaps any part of a log already lying on the track is rejected and not placed, and the drop counts as wasted."
+},
+{
+"key": "list 2 land 2",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is rejected and redrawn at a new random position until it fits without overlap, so that 350 logs are placed."
+},
+{
+"key": "list 2 land 3",
+"kind": "land",
+"text": "Overlapping logs are allowed to lie on top of each other, and the measured length is the length of the union of the covered stretches."
+},
+{
+"key": "list 2 land 4",
+"kind": "land",
+"text": "A dropped log that only touches an existing log at an endpoint is accepted, but any overlap in more than a point causes rejection."
+},
+{
+"key": "list 2 land 5",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is placed anyway, and only the top log's stretch is counted as covered."
+},
+{
+"key": "list 2 land 6",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is shortened to the free gap it falls into, or discarded if no gap of 3 metres exists."
+},
+{
+"key": "list 2 tank 1",
+"kind": "tank",
+"text": "Rain that exceeds the remaining room spills out and is lost, leaving the barrel exactly full at 240 litres."
+},
+{
+"key": "list 2 tank 2",
+"kind": "tank",
+"text": "On an overflow day, the whole day's rain is discarded and the barrel keeps the previous day's level."
+},
+{
+"key": "list 2 tank 3",
+"kind": "tank",
+"text": "Rain is clipped to the remaining room, and the excess is carried over to the next day as a queued inflow."
+},
+{
+"key": "list 2 tank 4",
+"kind": "tank",
+"text": "On an overflow day, the gardener draws water first and the rain is added only up to the room left after that draw."
+},
+{
+"key": "list 2 tank 5",
+"kind": "tank",
+"text": "Rain that exceeds the remaining room is stored in an unlimited overflow tank that the gardener can draw on later."
+},
+{
+"key": "list 2 tank 6",
+"kind": "tank",
+"text": "On an overflow day, the barrel is emptied before the rain is added, so the day starts from zero."
+},
+{
+"key": "list 2 stock 1",
+"kind": "stock",
+"text": "Bread is given out from the oldest loaves first, so loaves from the earliest morning are used before those from later mornings."
+},
+{
+"key": "list 2 stock 2",
+"kind": "stock",
+"text": "Bread is given out from the newest loaves first, so loaves from the most recent morning are used before older ones."
+},
+{
+"key": "list 2 stock 3",
+"kind": "stock",
+"text": "Bread is given out from all loaves on hand in equal shares, so each morning's stock is drawn down proportionally."
+},
+{
+"key": "list 2 stock 4",
+"kind": "stock",
+"text": "Bread is given out from the loaves nearest to expiry, with ties broken by taking the newest first."
+},
+{
+"key": "list 2 stock 5",
+"kind": "stock",
+"text": "Bread is given out from a uniformly random loaf among those on hand, regardless of their age."
+},
+{
+"key": "list 2 stock 6",
+"kind": "stock",
+"text": "Bread is given out from the oldest loaves first, but only when the older stock is at least half of the day's wanted amount, otherwise newest first."
+},
+{
+"key": "list 2 offers 1",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller keeps the piano and makes no sale."
+},
+{
+"key": "list 2 offers 2",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller accepts the last further offer, whatever its amount."
+},
+{
+"key": "list 2 offers 3",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller accepts the highest offer received among the first three and the further offers."
+},
+{
+"key": "list 2 offers 4",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller accepts the first further offer, whatever its amount."
+},
+{
+"key": "list 2 offers 5",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller sells the piano at the lowest possible price of 0 pounds."
+},
+{
+"key": "list 2 offers 6",
+"kind": "offers",
+"text": "If none of the further offers is higher than every offer before it, the seller goes back to the first three offers and accepts the earliest of them."
+},
+{
+"key": "list 2 order 1",
+"kind": "order",
+"text": "Demand that exceeds the stock on hand is lost, the stock falls to zero, and the shortfall is not carried forward."
+},
+{
+"key": "list 2 order 2",
+"kind": "order",
+"text": "Demand that exceeds the stock on hand is backordered, the stock is allowed to go negative, and the shortfall is filled from the next delivery."
+},
+{
+"key": "list 2 order 3",
+"kind": "order",
+"text": "Demand that exceeds the stock on hand is partly met from an emergency purchase outside the system, which brings the stock to exactly zero at a cost."
+},
+{
+"key": "list 2 order 4",
+"kind": "order",
+"text": "On a day when demand exceeds the stock on hand, the dyer places an extra 200 litre order that evening, which arrives on the third morning after."
+},
+{
+"key": "list 2 order 5",
+"kind": "order",
+"text": "On a day when demand exceeds the stock on hand, the dyer places a 200 litre order at once, regardless of the mark and of any delivery already on its way."
+},
+{
+"key": "list 2 order 6",
+"kind": "order",
+"text": "On a day when demand exceeds the stock on hand, the unmet demand is kept as a queue that is served from the next day's stock before that day's demand."
+},
+{
+"key": "list 2 merge 1",
+"kind": "merge",
+"text": "Each joining picks two distinct current groups uniformly at random from all pairs of groups, regardless of how many traders they contain."
+},
+{
+"key": "list 2 merge 2",
+"kind": "merge",
+"text": "Each joining picks two groups independently, each with probability proportional to its number of traders."
+},
+{
+"key": "list 2 merge 3",
+"kind": "merge",
+"text": "Each joining merges the two smallest groups currently existing, with ties broken at random."
+},
+{
+"key": "list 2 merge 4",
+"kind": "merge",
+"text": "Each joining picks one group uniformly at random and merges it with the largest group currently existing."
+},
+{
+"key": "list 2 merge 5",
+"kind": "merge",
+"text": "Each joining picks a trader uniformly at random among all 2,000 traders and merges that trader's group with the group of a second trader picked uniformly at random."
+},
+{
+"key": "list 2 merge 6",
+"kind": "merge",
+"text": "Each joining merges the two groups formed most recently."
+},
+{
+"key": "list 2 queue 1",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present leaves at once without being served and is not counted in the queue."
+},
+{
+"key": "list 2 queue 2",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present waits outside the counter and joins the queue in arrival order when a place frees up."
+},
+{
+"key": "list 2 queue 3",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present is sent to a second counter that serves it at the same rate, with no limit on its queue."
+},
+{
+"key": "list 2 queue 4",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present joins anyway, so the count rises to four, and that extra customer is served after the others."
+},
+{
+"key": "list 2 queue 5",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present displaces the customer who joined most recently, who then leaves unserved."
+},
+{
+"key": "list 2 queue 6",
+"kind": "queue",
+"text": "A customer who arrives to find three customers present waits outside and joins only once the counter is completely empty."
+},
+{
+"key": "list 2 fund 1",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk the largest sum he can without going above the target, namely the smaller of his fortune and the target minus his fortune."
+},
+{
+"key": "list 2 fund 2",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk 1 pound."
+},
+{
+"key": "list 2 fund 3",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk half of his current fortune."
+},
+{
+"key": "list 2 fund 4",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk 40 pounds, the same as in the first round, capped at his fortune."
+},
+{
+"key": "list 2 fund 5",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk the amount that would bring him exactly to the target if he wins, or his whole fortune if that is smaller."
+},
+{
+"key": "list 2 fund 6",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk his current fortune minus 20 pounds, so that a loss leaves him at the 20 pound mark."
+},
+{
+"key": "list 2 news 1",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller stops telling and becomes a non-teller, while the person contacted is unaffected."
+},
+{
+"key": "list 2 news 2",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, that person stops telling if they were a teller, while the calling teller carries on."
+},
+{
+"key": "list 2 news 3",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, both the calling teller and the person contacted stop telling."
+},
+{
+"key": "list 2 news 4",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, that person, if not a teller, is reactivated and becomes a teller with the 40 in 100 chance."
+},
+{
+"key": "list 2 news 5",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the calling teller stops telling with the 40 in 100 chance, and otherwise carries on."
+},
+{
+"key": "list 2 news 6",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, nothing changes for either person, and the calling teller carries on."
+},
+{
+"key": "list 5 fund 1",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk half of what he then has, rounded the same way as his first-round stake of 40 out of 80."
+},
+{
+"key": "list 5 fund 2",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk the smaller of what he has and the amount that would take him exactly to the target sum if he wins (bold play)."
+},
+{
+"key": "list 5 fund 3",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk a fixed 1 pound, or all he has if less (timid play)."
+},
+{
+"key": "list 5 fund 4",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk the largest amount that still leaves him above 20 pounds if he loses."
+},
+{
+"key": "list 5 fund 5",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk 10 percent of what he then has, rounded up to the nearest pound."
+},
+{
+"key": "list 5 fund 6",
+"kind": "fund",
+"text": "In each round after the first, he puts at risk a fixed 40 pounds, or all he has if less."
+},
+{
+"key": "list 5 merge 1",
+"kind": "merge",
+"text": "Each joining pairs two groups chosen uniformly at random from all pairs of current groups (Kingman coalescent)."
+},
+{
+"key": "list 5 merge 2",
+"kind": "merge",
+"text": "Each joining picks two groups with probability proportional to the product of their numbers of traders."
+},
+{
+"key": "list 5 merge 3",
+"kind": "merge",
+"text": "Each joining merges the two smallest current groups, breaking ties at random."
+},
+{
+"key": "list 5 merge 4",
+"kind": "merge",
+"text": "Each joining picks one group uniformly at random and merges it with a group chosen with probability proportional to that group's number of traders."
+},
+{
+"key": "list 5 merge 5",
+"kind": "merge",
+"text": "Each joining merges two groups that are adjacent in a fixed ordering of the groups, such as the order in which traders first joined."
+},
+{
+"key": "list 5 merge 6",
+"kind": "merge",
+"text": "Each joining merges the two largest current groups."
+},
+{
+"key": "list 5 order 1",
+"kind": "order",
+"text": "If demand exceeds stock, he sells what he has, stock falls to zero, and the unmet demand is lost."
+},
+{
+"key": "list 5 order 2",
+"kind": "order",
+"text": "If demand exceeds stock, the unmet demand is backlogged and filled from the next delivery to arrive."
+},
+{
+"key": "list 5 order 3",
+"kind": "order",
+"text": "If demand exceeds stock, the unmet demand triggers an immediate extra order of 200 litres that evening, even if a delivery is already on its way."
+},
+{
+"key": "list 5 order 4",
+"kind": "order",
+"text": "If demand exceeds stock, he sells what he has, stock is recorded as a negative balance, and that deficit is subtracted from the next evening's stock check."
+},
+{
+"key": "list 5 order 5",
+"kind": "order",
+"text": "If demand exceeds stock, he sells what he has and the unmet demand is kept and sold only on the morning of the next delivery, with any remainder lost after that."
+},
+{
+"key": "list 5 order 6",
+"kind": "order",
+"text": "If demand exceeds stock, he sells what he has and places a 200 litre order that evening only if no delivery is on its way."
+},
+{
+"key": "list 5 row 1",
+"kind": "row",
+"text": "In the second stage, empty places are visited from left to right, and a boat placed in this stage counts for the places checked after it."
+},
+{
+"key": "list 5 row 2",
+"kind": "row",
+"text": "In the second stage, empty places are visited from right to left, and a boat placed in this stage counts for the places checked after it."
+},
+{
+"key": "list 5 row 3",
+"kind": "row",
+"text": "In the second stage, empty places are visited in uniformly random order, and each boat placed in this stage counts immediately for its neighbours."
+},
+{
+"key": "list 5 row 4",
+"kind": "row",
+"text": "In the second stage, every empty place is tested against the configuration at the end of the first stage only, so boats placed in this stage do not count."
+},
+{
+"key": "list 5 row 5",
+"kind": "row",
+"text": "In the second stage, sweeps over the empty places are repeated until no empty place has a boat in exactly one neighbour."
+},
+{
+"key": "list 5 row 6",
+"kind": "row",
+"text": "In the second stage, empty places are visited from left to right, and a boat placed in this stage does not count for its neighbours."
+},
+{
+"key": "list 5 cut 1",
+"kind": "cut",
+"text": "The worker discards the whole 90 centimetre rod and records no piece when the longest part exceeds 54 centimetres."
+},
+{
+"key": "list 5 cut 2",
+"kind": "cut",
+"text": "The worker breaks the over-long longest part again at one uniformly random point, repeating until the longest part is 54 centimetres or shorter."
+},
+{
+"key": "list 5 cut 3",
+"kind": "cut",
+"text": "The worker trims the over-long longest part down to 54 centimetres and keeps the trimmed piece."
+},
+{
+"key": "list 5 cut 4",
+"kind": "cut",
+"text": "The worker keeps the over-long longest part at full length and records it as a rejected piece."
+},
+{
+"key": "list 5 cut 5",
+"kind": "cut",
+"text": "The worker re-breaks the entire rod from the start, with new break points, until the longest part is 54 centimetres or shorter."
+},
+{
+"key": "list 5 cut 6",
+"kind": "cut",
+"text": "The worker keeps the over-long longest part and cuts the other parts to make up the shortfall."
+},
+{
+"key": "list 5 stock 1",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues the oldest loaves first (first in, first out)."
+},
+{
+"key": "list 5 stock 2",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues the newest loaves first (last in, first out)."
+},
+{
+"key": "list 5 stock 3",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues from a randomly chosen day, each day equally likely."
+},
+{
+"key": "list 5 stock 4",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues from each day in proportion to how many loaves that day still holds."
+},
+{
+"key": "list 5 stock 5",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues first from the day with the most loaves left."
+},
+{
+"key": "list 5 stock 6",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop issues the oldest loaves first only while they are less than one day old, and otherwise the newest."
+},
+{
+"key": "list 3 walk 1",
+"kind": "walk",
+"text": "When the beetle is put back, it goes to the mark where it began (the middle mark, 0)."
+},
+{
+"key": "list 3 walk 2",
+"kind": "walk",
+"text": "When the beetle is put back, it goes to the mark it stood on just before its most recent step."
+},
+{
+"key": "list 3 walk 3",
+"kind": "walk",
+"text": "When the beetle is put back, it goes to a mark chosen uniformly at random from the marks strictly between its start and its goal (-5 to 5)."
+},
+{
+"key": "list 3 walk 4",
+"kind": "walk",
+"text": "When the beetle is put back, it goes to the mark it was put back to the last time it was put back (or to 0 if it has never been put back)."
+},
+{
+"key": "list 3 walk 5",
+"kind": "walk",
+"text": "When the beetle is put back, it goes to the end mark it has just passed, i.e. the nearer of the two goal marks reached so far, or 0 if neither has been reached."
+},
+{
+"key": "list 3 walk 6",
+"kind": "walk",
+"text": "When the beetle is put back after reaching a goal mark, it is placed on the mark it started from, but when put back before reaching a goal it stays where it is."
+},
+{
+"key": "list 3 land 1",
+"kind": "land",
+"text": "A dropped log that lies over any part of an existing log is rejected and redrawn at a new uniformly random position until it lies on bare track without touching any log."
+},
+{
+"key": "list 3 land 2",
+"kind": "land",
+"text": "A dropped log that lies over an existing log is allowed to lie on top of it, and the metres of track covered are counted as the union of the intervals occupied."
+},
+{
+"key": "list 3 land 3",
+"kind": "land",
+"text": "A dropped log that touches an existing log is placed on top and every metre of the track it covers is counted twice, so the measure is the sum of log lengths within the track."
+},
+{
+"key": "list 3 land 4",
+"kind": "land",
+"text": "A dropped log that touches an existing log slides along the track to the nearest free gap and is placed flush against the log it touched."
+},
+{
+"key": "list 3 land 5",
+"kind": "land",
+"text": "A dropped log that lands on an existing log removes that existing log from the track, and both logs are discarded."
+},
+{
+"key": "list 3 land 6",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log by more than half its length is rejected, while smaller overlaps are accepted and counted as the union."
+},
+{
+"key": "list 3 row 1",
+"kind": "row",
+"text": "In the second stage, empty places are visited from left to right, and a place that qualifies gets a boat that immediately counts for the place beside it."
+},
+{
+"key": "list 3 row 2",
+"kind": "row",
+"text": "In the second stage, all qualifying empty places are filled at once based only on the configuration after the first stage, with conflicting adjacent qualifiers resolved by filling the left one."
+},
+{
+"key": "list 3 row 3",
+"kind": "row",
+"text": "In the second stage, empty places are visited from right to left, and a boat placed there immediately counts for its neighbours."
+},
+{
+"key": "list 3 row 4",
+"kind": "row",
+"text": "In the second stage, empty places are visited in a uniformly random order, and each boat placed there immediately counts for its neighbours."
+},
+{
+"key": "list 3 row 5",
+"kind": "row",
+"text": "In the second stage, empty places are visited from left to right, but a boat placed there does not count for the places beside it, so qualification is judged on the first-stage configuration."
+},
+{
+"key": "list 3 row 6",
+"kind": "row",
+"text": "In the second stage, empty places are visited in a uniformly random order, and a boat placed there does not count for the places beside it."
+},
+{
+"key": "list 3 merge 1",
+"kind": "merge",
+"text": "Each joining chooses two distinct groups uniformly at random from all current groups, each pair equally likely."
+},
+{
+"key": "list 3 merge 2",
+"kind": "merge",
+"text": "Each joining chooses a trader uniformly at random and another trader uniformly at random from the others, and merges their two groups (so larger groups are chosen more often)."
+},
+{
+"key": "list 3 merge 3",
+"kind": "merge",
+"text": "Each joining chooses one group uniformly at random and merges it with a group chosen uniformly at random from the remaining groups."
+},
+{
+"key": "list 3 merge 4",
+"kind": "merge",
+"text": "Each joining merges the two smallest groups currently in existence (ties broken arbitrarily)."
+},
+{
+"key": "list 3 merge 5",
+"kind": "merge",
+"text": "Each joining chooses one group with probability proportional to its size and merges it with another group chosen uniformly at random from the rest."
+},
+{
+"key": "list 3 merge 6",
+"kind": "merge",
+"text": "Each joining merges two groups that are adjacent in a fixed list of the groups, taking the first adjacent pair in list order."
+},
+{
+"key": "list 3 order 1",
+"kind": "order",
+"text": "If demand exceeds the stock, the dyer sells all the paint in stock, the unmet demand is lost, and the stock becomes zero."
+},
+{
+"key": "list 3 order 2",
+"kind": "order",
+"text": "If demand exceeds the stock, the unmet litres are kept as a backlog and filled from the next delivery before any other paint is sold."
+},
+{
+"key": "list 3 order 3",
+"kind": "order",
+"text": "If demand exceeds the stock, the dyer sells nothing that day, the whole day's demand is lost, and the stock is left unchanged."
+},
+{
+"key": "list 3 order 4",
+"kind": "order",
+"text": "If demand exceeds the stock, the shortfall is recorded as a debt that is subtracted from the next delivery, and the dyer sells what is in stock."
+},
+{
+"key": "list 3 order 5",
+"kind": "order",
+"text": "If demand exceeds the stock, the dyer sells all the paint in stock and immediately places an extra 200-litre order, and the unmet demand is lost."
+},
+{
+"key": "list 3 order 6",
+"kind": "order",
+"text": "If demand exceeds the stock, the dyer buys the shortfall from outside at once so that the full demand is met, and the stock remains zero."
+},
+{
+"key": "list 3 tank 1",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the excess above 240 litres is discarded, so the barrel is capped at 240 litres after the rain comes in."
+},
+{
+"key": "list 3 tank 2",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the excess is kept in an overflow store and added to the barrel the next day, before that day's rain."
+},
+{
+"key": "list 3 tank 3",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the whole day's rain is refused and the barrel keeps its previous level."
+},
+{
+"key": "list 3 tank 4",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the gardener's 75 litres are taken out before the excess is discarded, so the barrel is capped at 240 litres after the draw."
+},
+{
+"key": "list 3 tank 5",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the excess is diverted to a second barrel that the gardener uses first on later days."
+},
+{
+"key": "list 3 tank 6",
+"kind": "tank",
+"text": "When the day's rain would overfill the barrel, the barrel is filled to 240 litres and the gardener is then charged for the rain that could not be stored."
+},
+{
+"key": "list 4 stock 1",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop gives out from the oldest batch first (first in, first out), so the day-2 loaves are sold before the newer ones."
+},
+{
+"key": "list 4 stock 2",
+"kind": "stock",
+"text": "When loaves from several days are on hand, the shop gives out from the newest batch first (last in, first out), so the freshest loaves go out before the older ones."
+},
+{
+"key": "list 4 stock 3",
+"kind": "stock",
+"text": "For each loaf given out, the shop picks a batch at random with equal chance among the batches still on hand."
+},
+{
+"key": "list 4 stock 4",
+"kind": "stock",
+"text": "The shop takes the day's bread proportionally from every batch on hand, in proportion to how many loaves each batch holds."
+},
+{
+"key": "list 4 stock 5",
+"kind": "stock",
+"text": "The shop gives out from the batch that has the fewest days left before it expires, so the loaves nearest their last day go first."
+},
+{
+"key": "list 4 stock 6",
+"kind": "stock",
+"text": "The shop gives out from the batch that has the most days left before it expires, so the loaves with the longest remaining life go first."
+},
+{
+"key": "list 4 order 1",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer sells whatever is in stock, the unmet part of that day's demand is lost, and the stock is set to zero."
+},
+{
+"key": "list 4 order 2",
+"kind": "order",
+"text": "When demand exceeds the stock, the unmet part of demand is kept as a backlog and filled from the next delivery, and the stock is not allowed to go negative."
+},
+{
+"key": "list 4 order 3",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer places an emergency order that same evening or morning, arriving on the next morning, and the unmet demand is filled from it."
+},
+{
+"key": "list 4 order 4",
+"kind": "order",
+"text": "When demand exceeds the stock, the stock is allowed to go negative as a debt, and the next delivery first clears that debt before adding to stock."
+},
+{
+"key": "list 4 order 5",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer gives out what he has and also places a second 200-litre order immediately, arriving on the third morning after the shortage."
+},
+{
+"key": "list 4 order 6",
+"kind": "order",
+"text": "When demand exceeds the stock, the dyer stops selling for the rest of that day and no further paint is given out until the next morning's delivery arrives."
+},
+{
+"key": "list 4 offers 1",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is sold at the highest of the ten further offers seen."
+},
+{
+"key": "list 4 offers 2",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is sold to the tenth further offer, whatever its amount."
+},
+{
+"key": "list 4 offers 3",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is not sold and the seller keeps it."
+},
+{
+"key": "list 4 offers 4",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is sold to the highest of the first three offers that were turned down."
+},
+{
+"key": "list 4 offers 5",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is sold to the first further offer, the fourth offer overall, whatever its amount."
+},
+{
+"key": "list 4 offers 6",
+"kind": "offers",
+"text": "If no further offer beats all earlier offers, the piano is sold at the average of all offers seen."
+},
+{
+"key": "list 4 news 1",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, the teller stops telling for good (Daley-Kendall style stifling)."
+},
+{
+"key": "list 4 news 2",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, the teller keeps telling and the contacted person becomes a teller with the 40 in 100 chance."
+},
+{
+"key": "list 4 news 3",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, the teller stops telling only if that person is a teller, and otherwise keeps going."
+},
+{
+"key": "list 4 news 4",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, the teller stops with a 40 in 100 chance and otherwise keeps telling."
+},
+{
+"key": "list 4 news 5",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, that person, though not a teller before, now becomes a teller at once."
+},
+{
+"key": "list 4 news 6",
+"kind": "news",
+"text": "When a teller contacts someone who already knew the news, the teller stops telling and the contacted person also stops telling if they were a teller."
+},
+{
+"key": "list 4 merge 1",
+"kind": "merge",
+"text": "The next two groups to join are chosen uniformly at random from all groups currently in the valley of traders, every pair being equally likely."
+},
+{
+"key": "list 4 merge 2",
+"kind": "merge",
+"text": "The next joining picks one group uniformly at random and joins it to a second group chosen uniformly at random from the others."
+},
+{
+"key": "list 4 merge 3",
+"kind": "merge",
+"text": "The next two groups to join are chosen with probability proportional to the product of their sizes, so larger firms merge more often."
+},
+{
+"key": "list 4 merge 4",
+"kind": "merge",
+"text": "The next joining always combines the two smallest groups, with ties broken at random."
+},
+{
+"key": "list 4 merge 5",
+"kind": "merge",
+"text": "The next joining always combines the two largest groups, with ties broken at random."
+},
+{
+"key": "list 4 merge 6",
+"kind": "merge",
+"text": "The next joining picks a single trader at random and attaches that trader to a firm chosen with probability proportional to its number of traders."
+},
+{
+"key": "list 4 land 1",
+"kind": "land",
+"text": "A dropped log that overlaps any log already lying on the track is rejected, and a new random position is drawn until the log lands without touching any other."
+},
+{
+"key": "list 4 land 2",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is placed anyway, lying on top of it, and the coverage counts the union of all lengths."
+},
+{
+"key": "list 4 land 3",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is slid along the track to the nearest free position on one side until it touches the neighbouring log."
+},
+{
+"key": "list 4 land 4",
+"kind": "land",
+"text": "A dropped log that lands on an existing log is placed on top of it and then rolls off to the nearest free ground position at the same drop point."
+},
+{
+"key": "list 4 land 5",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log displaces that old log, which is removed from the track, and the new log takes its place."
+},
+{
+"key": "list 4 land 6",
+"kind": "land",
+"text": "A dropped log that overlaps an existing log is placed at the same spot but its overlapping part is cut off, leaving only the free portion on the track."
+},
+{
+"key": "list 4 queue 1",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter leaves at once without being served and is counted as lost."
+},
+{
+"key": "list 4 queue 2",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter waits outside the counter and joins the service order when a place frees up."
+},
+{
+"key": "list 4 queue 3",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is served anyway, with the counter temporarily holding four customers."
+},
+{
+"key": "list 4 queue 4",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter takes the place of the customer at the back of the queue, who is turned away."
+},
+{
+"key": "list 4 queue 5",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter leaves but is recorded and rejoins the queue after 30 minutes."
+},
+{
+"key": "list 4 queue 6",
+"kind": "queue",
+"text": "A customer who arrives when three customers are already at the counter is served next, ahead of the customer currently being repaired, who is paused."
+},
+{
+"key": "list 4 cut 1",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the rod is discarded and counted as a failure, with nothing kept."
+},
+{
+"key": "list 4 cut 2",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, that longest part is broken again at one new random point and the rule is applied to the pieces."
+},
+{
+"key": "list 4 cut 3",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the rod is cut down to 54 centimetres and the excess is thrown away, with the 54-centimetre piece kept."
+},
+{
+"key": "list 4 cut 4",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the whole 90-centimetre rod is broken again at fresh random points, repeating until the longest part is at most 54 centimetres."
+},
+{
+"key": "list 4 cut 5",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, that longest part is kept anyway and recorded as the piece wanted, with the 54-centimetre limit ignored."
+},
+{
+"key": "list 4 cut 6",
+"kind": "cut",
+"text": "If the longest part is longer than 54 centimetres, the worker keeps the shortest part instead."
+},
+{
+"key": "list 4 walk 1",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to the mark where it started the walk."
+},
+{
+"key": "list 4 walk 2",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to the mark it occupied just before that step."
+},
+{
+"key": "list 4 walk 3",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to the mark it occupied at the start of the most recent run of steps in the same direction."
+},
+{
+"key": "list 4 walk 4",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to a mark chosen uniformly at random among the marks within 6 of its start."
+},
+{
+"key": "list 4 walk 5",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to the mark it reached one step earlier than its previous mark, that is, two steps back."
+},
+{
+"key": "list 4 walk 6",
+"kind": "walk",
+"text": "After a step, if the beetle is put back, it is returned to the middle mark of the rail's marked section, with its direction reset to random."
+},
+{
+"key": "list 4 fund 1",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk the same 40 pounds as in the first round, or all he has if less."
+},
+{
+"key": "list 4 fund 2",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk all of his current fortune."
+},
+{
+"key": "list 4 fund 3",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk half of his current fortune, rounded down to a whole pound."
+},
+{
+"key": "list 4 fund 4",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk the smallest sum that brings him to 20 pounds or less if he loses, or the amount that would take him to the target if he wins, whichever is smaller."
+},
+{
+"key": "list 4 fund 5",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk the amount needed to bring his fortune exactly to 80 pounds, or all he has if less."
+},
+{
+"key": "list 4 fund 6",
+"kind": "fund",
+"text": "In every round after the first, he puts at risk the largest sum that keeps his fortune at or above 20 pounds after a loss."
+},
+{
+"key": "list 4 tank 1",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is lost, so the barrel is set to 240 litres at the end of the rain step, before the gardener's use."
+},
+{
+"key": "list 4 tank 2",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is lost, and the gardener's 75 litres is then drawn from the full barrel on that day."
+},
+{
+"key": "list 4 tank 3",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is stored in an overflow container and drawn on by the gardener on later days."
+},
+{
+"key": "list 4 tank 4",
+"kind": "tank",
+"text": "Rain that would take the barrel above 240 litres is kept as a debt and reduces the next day's rainfall by the same amount."
+},
+{
+"key": "list 4 tank 5",
+"kind": "tank",
+"text": "On a day when rain exceeds the free space, the gardener uses 75 litres first and only then the excess rain is added, capped at 240 litres."
+},
+{
+"key": "list 4 tank 6",
+"kind": "tank",
+"text": "On a day when rain exceeds the free space, the day is not counted in the simulation and the barrel is left unchanged."
+},
+{
+"key": "list 4 row 1",
+"kind": "row",
+"text": "In the second stage, all eligible empty places are determined from the configuration after the first stage and boats are moored at all of them at once, so no new boat counts for its neighbours."
+},
+{
+"key": "list 4 row 2",
+"kind": "row",
+"text": "In the second stage, eligible empty places are processed from left to right, and each boat moored counts for its neighbours immediately."
+},
+{
+"key": "list 4 row 3",
+"kind": "row",
+"text": "In the second stage, eligible empty places are processed in a uniformly random order, and each boat moored counts for its neighbours immediately."
+},
+{
+"key": "list 4 row 4",
+"kind": "row",
+"text": "In the second stage, eligible empty places are processed from left to right, and a boat moored there does not count for its neighbours."
+},
+{
+"key": "list 4 row 5",
+"kind": "row",
+"text": "In the second stage, eligible empty places are processed in a uniformly random order, and a boat moored there does not count for its neighbours."
+},
+{
+"key": "list 4 row 6",
+"kind": "row",
+"text": "The second stage is repeated over the whole row until no empty place has a boat in exactly one neighbouring place, with boats counting for neighbours as they are moored."
+},
+{
+"key": "list 5 offers 1",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the piano is not sold and the seller keeps it."
+},
+{
+"key": "list 5 offers 2",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the piano is sold for the highest of the first three offers."
+},
+{
+"key": "list 5 offers 3",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the piano is sold for the last offer received."
+},
+{
+"key": "list 5 offers 4",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the piano is sold for the highest offer seen overall, including the first three."
+},
+{
+"key": "list 5 offers 5",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the piano is sold for 0 pounds."
+},
+{
+"key": "list 5 offers 6",
+"kind": "offers",
+"text": "If none of the further offers beats every earlier offer, the process restarts with the next offer treated as a new first offer."
+},
+{
+"key": "list 5 news 1",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller stops telling and becomes a non-teller."
+},
+{
+"key": "list 5 news 2",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller carries on as a teller unchanged."
+},
+{
+"key": "list 5 news 3",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller stops telling only with the 40 in 100 chance, as with a new hearer."
+},
+{
+"key": "list 5 news 4",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, that person becomes a teller with the 40 in 100 chance."
+},
+{
+"key": "list 5 news 5",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, both the teller and that person stop telling."
+},
+{
+"key": "list 5 news 6",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, that person is reactivated and becomes a teller for certain."
+},
+{
+"key": "list 5 tank 1",
+"kind": "tank",
+"text": "Rain that exceeds the free room spills out and is lost, leaving the barrel full at 240 litres before the gardener draws."
+},
+{
+"key": "list 5 tank 2",
+"kind": "tank",
+"text": "Rain that exceeds the free room is rejected entirely for that day, leaving the barrel unchanged."
+},
+{
+"key": "list 5 tank 3",
+"kind": "tank",
+"text": "Rain that exceeds the free room is kept as overflow and added to the barrel the next day, subject to the same cap."
+},
+{
+"key": "list 5 tank 4",
+"kind": "tank",
+"text": "Rain that exceeds the free room spills out, and the gardener still draws 75 litres from the full barrel that day."
+},
+{
+"key": "list 5 tank 5",
+"kind": "tank",
+"text": "Rain that exceeds the free room is lost, and the gardener's use is taken first, before the rain is added that day."
+},
+{
+"key": "list 5 tank 6",
+"kind": "tank",
+"text": "Rain that exceeds the free room causes the barrel to empty completely that day."
+},
+{
+"key": "list 5 queue 1",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there is turned away and leaves unserved, counted as lost."
+},
+{
+"key": "list 5 queue 2",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there waits outside the counter and joins the queue when a place frees."
+},
+{
+"key": "list 5 queue 3",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there joins anyway, so the count can exceed three."
+},
+{
+"key": "list 5 queue 4",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there replaces the most recently arrived waiting customer, who leaves."
+},
+{
+"key": "list 5 queue 5",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there takes the mechanic's place and is served first."
+},
+{
+"key": "list 5 queue 6",
+"kind": "queue",
+"text": "A customer who arrives to find three customers already there is turned away but the mechanic's current repair is cut short."
+},
+{
+"key": "list 5 walk 1",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the starting mark, keeping the direction it had."
+},
+{
+"key": "list 5 walk 2",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the mark it occupied just before the step that was just taken."
+},
+{
+"key": "list 5 walk 3",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to a uniformly random mark between its start and its current position."
+},
+{
+"key": "list 5 walk 4",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the mark nearest its current position on the same side of the start."
+},
+{
+"key": "list 5 walk 5",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the mark 3 places from the start on its current side."
+},
+{
+"key": "list 5 walk 6",
+"kind": "walk",
+"text": "When the beetle is put back, it is returned to the start mark with its direction reset to the random initial choice."
+},
+{
+"key": "list 5 land 1",
+"kind": "land",
+"text": "A log dropped onto existing wood lies on top and overlaps it, and the measured length is the union of the covered track."
+},
+{
+"key": "list 5 land 2",
+"kind": "land",
+"text": "A log dropped onto existing wood is discarded, so it is not counted and does not lie on the track."
+},
+{
+"key": "list 5 land 3",
+"kind": "land",
+"text": "A log dropped onto existing wood is redrawn at a new random position until it lies only on bare track."
+},
+{
+"key": "list 5 land 4",
+"kind": "land",
+"text": "A log dropped onto existing wood slides along the track to the nearest free gap and comes to rest there."
+},
+{
+"key": "list 5 land 5",
+"kind": "land",
+"text": "A log dropped onto existing wood is cut short so it stops at the edge of the existing log."
+},
+{
+"key": "list 5 land 6",
+"kind": "land",
+"text": "A log dropped onto existing wood is counted twice in the total wood length, once for each log."
+},
+{
+"key": "list 3 queue 1",
+"kind": "queue",
+"text": "An arriving customer who finds three customers already at the counter is turned away and leaves unserved, so the queue never holds more than the three customers allowed."
+},
+{
+"key": "list 3 queue 2",
+"kind": "queue",
+"text": "An arriving customer who finds three customers already at the counter waits in an unlimited overflow line outside and enters the counter in arrival order when a place frees up."
+},
+{
+"key": "list 3 queue 3",
+"kind": "queue",
+"text": "An arriving customer who finds three customers already at the counter is turned away but returns after 20 minutes and tries again, repeating until admitted."
+},
+{
+"key": "list 3 queue 4",
+"kind": "queue",
+"text": "An arriving customer who finds three customers already at the counter is admitted, and the most recent arrival still waiting is sent away in their place."
+},
+{
+"key": "list 3 queue 5",
+"kind": "queue",
+"text": "An arriving customer who finds three customers already at the counter is served next, ahead of everyone already waiting, once the current repair ends."
+},
+{
+"key": "list 3 news 1",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller stops telling and becomes a stifler, while the contacted person is unchanged."
+},
+{
+"key": "list 3 news 2",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller keeps telling and nothing changes for either person."
+},
+{
+"key": "list 3 news 3",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, both the teller and the contacted person stop telling."
+},
+{
+"key": "list 3 news 4",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the contacted person becomes a teller again with a chance of 40 in 100."
+},
+{
+"key": "list 3 news 5",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the contacted person stops telling while the teller carries on as a teller."
+},
+{
+"key": "list 3 news 6",
+"kind": "news",
+"text": "When a teller contacts someone who already knows the news, the teller stops telling with a chance of 40 in 100 and otherwise carries on."
+},
+{
+"key": "list 3 fund 1",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk all of his fortune above 20 pounds, so that a loss leaves him at exactly 20 pounds."
+},
+{
+"key": "list 3 fund 2",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk his entire fortune, capped only by what he has."
+},
+{
+"key": "list 3 fund 3",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk the same 40 pounds as in the first round, or his whole fortune if he has less."
+},
+{
+"key": "list 3 fund 4",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk half of his current fortune, rounded down to whole pounds."
+},
+{
+"key": "list 3 fund 5",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk the smaller of his fortune and the sum that, if won, would take him exactly to the target sum."
+},
+{
+"key": "list 3 fund 6",
+"kind": "fund",
+"text": "In each round after the first, the farmer puts at risk a fixed 20 pounds, or his whole fortune if he has less."
+},
+{
+"key": "list 3 cut 1",
+"kind": "cut",
+"text": "A rod whose longest part is longer than 54 centimetres is discarded entirely, and no piece from it is kept."
+},
+{
+"key": "list 3 cut 2",
+"kind": "cut",
+"text": "A rod whose longest part is longer than 54 centimetres is broken again from the full 90 centimetres with three fresh simultaneous breaks, repeated until the longest part is 54 centimetres or shorter, and that result is kept."
+},
+{
+"key": "list 3 cut 3",
+"kind": "cut",
+"text": "A rod whose longest part is longer than 54 centimetres has that part trimmed to exactly 54 centimetres, the excess is thrown away, and the trimmed piece is kept."
+},
+{
+"key": "list 3 cut 4",
+"kind": "cut",
+"text": "The longest part alone is broken again at one random point, repeated on whichever part is longest until it is 54 centimetres or shorter, and then that part is kept."
+},
+{
+"key": "list 3 cut 5",
+"kind": "cut",
+"text": "The longest part is kept anyway, ignoring the 54 centimetre limit."
+},
+{
+"key": "list 3 cut 6",
+"kind": "cut",
+"text": "The shortest of the four parts is kept instead."
+},
+{
+"key": "list 3 stock 1",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, the shop gives out the oldest loaves first, meaning the earliest delivery still within its selling days."
+},
+{
+"key": "list 3 stock 2",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, the shop gives out the newest loaves first, meaning the most recent delivery."
+},
+{
+"key": "list 3 stock 3",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, each sale is drawn from a randomly chosen batch, every batch equally likely."
+},
+{
+"key": "list 3 stock 4",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, each sale is drawn from the batches in proportion to how many loaves each still has."
+},
+{
+"key": "list 3 stock 5",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, the shop sells from the batch with the largest number of loaves left first."
+},
+{
+"key": "list 3 stock 6",
+"kind": "stock",
+"text": "Where loaves from several days are on hand, the shop sells from the batch with the smallest number of loaves left first."
+},
+{
+"key": "list 3 offers 1",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the piano is not sold and the seller gets no sale."
+},
+{
+"key": "list 3 offers 2",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the seller accepts the last of the further offers, whatever its amount."
+},
+{
+"key": "list 3 offers 3",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the seller accepts the highest of the further offers received."
+},
+{
+"key": "list 3 offers 4",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the seller accepts the highest of the first three offers, which had been turned down."
+},
+{
+"key": "list 3 offers 5",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the seller accepts the first further offer, whatever its amount."
+},
+{
+"key": "list 3 offers 6",
+"kind": "offers",
+"text": "If no further offer beats every earlier offer, the seller keeps waiting for offers beyond the limit until one beats every earlier offer."
+},
+{
+"key": "exact row once, together",
+"kind": "row",
+"text": "All empty mooring places among the 3,000 that have a boat in exactly one of the two places beside them when the calling is over get their boats at the same moment, and that is the end of it."
+},
+{
+"key": "exact row one after another",
+"kind": "row",
+"text": "Someone walks along the row of 3,000 places once, place by place, and moors a boat in an empty place if exactly one of the two places beside it holds a boat at that moment, boats moored just before on this walk included."
+},
+{
+"key": "exact row round after round",
+"kind": "row",
+"text": "All empty places among the 3,000 that have a boat in exactly one of the two places beside them get boats at the same moment, then one looks again and does the same, round after round, until no such place is left."
+},
+{
+"key": "exact queue goes for good",
+"kind": "queue",
+"text": "A customer who finds three there goes away and never comes back, and only the customers who are served are counted."
+},
+{
+"key": "exact queue waits outside",
+"kind": "queue",
+"text": "A customer who finds three there waits outside and moves in, in order of arrival, as soon as one of the three has been served, and the time spent outside counts."
+},
+{
+"key": "exact queue comes back",
+"kind": "queue",
+"text": "A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival."
+},
+{
+"key": "exact cut cut again",
+"kind": "cut",
+"text": "When the longest part is longer than 54 centimetres, the worker breaks that part again in the same way, at the same number of places at once, each anywhere along that part with equal likelihood and independently, and so on until the longest part of a breaking is no longer than 54 centimetres, and keeps it."
+},
+{
+"key": "exact cut trimmed",
+"kind": "cut",
+"text": "When the longest part is longer than 54 centimetres, the worker shortens it to exactly 54 centimetres and keeps that piece."
+},
+{
+"key": "exact cut next longest",
+"kind": "cut",
+"text": "When the longest part is longer than 54 centimetres, the worker puts it aside and keeps the longest of the other parts."
+},
+{
+"key": "exact merge any two groups",
+"kind": "merge",
+"text": "Each time, two of the groups then existing join, a lone trader counting as a group, and every pair of groups is equally likely, whatever their sizes."
+},
+{
+"key": "exact merge two persons meet",
+"kind": "merge",
+"text": "Each time, two traders are drawn from all 2,000, each equally likely, and their groups join; if the two are already in the same group, nothing happens and two others are drawn."
+},
+{
+"key": "exact merge smallest first",
+"kind": "merge",
+"text": "Each time, one of the smallest groups then existing joins one other group, all the other groups being equally likely, a lone trader counting as a group."
+},
+{
+"key": "exact news the teller stops",
+"kind": "news",
+"text": "When a teller turns to somebody who knew the news already, that teller stops telling for good, and nothing changes for the other person."
+},
+{
+"key": "exact news both stop",
+"kind": "news",
+"text": "When a teller turns to somebody who knew the news already, the teller stops telling for good, and so does the other person if that person was still a teller."
+},
+{
+"key": "exact news only a silent one stops him",
+"kind": "news",
+"text": "When a teller turns to somebody who knew the news already, the teller stops for good only if that other person is not a teller (no longer, or never was); if both are still tellers, both carry on."
+},
+{
+"key": "exact stock oldest first",
+"kind": "stock",
+"text": "The shop gives out the oldest day's loaves first, then those of the next oldest day, and so on."
+},
+{
+"key": "exact stock freshest first",
+"kind": "stock",
+"text": "The shop gives out the freshest day's loaves first, then those of the next freshest day, and so on."
+},
+{
+"key": "exact stock the same share of every lot",
+"kind": "stock",
+"text": "All the loaves lie in one mixed heap, and of each day's lot that is there the same share is given out."
+},
+{
+"key": "exact order part is given",
+"kind": "order",
+"text": "When more paint is wanted than is in stock, the dyer hands over what is there, and the rest of the wish is dropped for good."
+},
+{
+"key": "exact order all or nothing",
+"kind": "order",
+"text": "When more paint is wanted than is in stock, so that the whole wish cannot be met, the dyer hands over nothing that day, the wish is dropped for good, and the paint stays in stock."
+},
+{
+"key": "exact order rest is owed",
+"kind": "order",
+"text": "When more paint is wanted than is in stock, the dyer hands over what is there and owes the rest, which he hands over first thing when the next delivery arrives, though it still counts, once, as not handed over on the day it was wanted."
+},
+{
+"key": "exact land lies on top",
+"kind": "land",
+"text": "A log that comes down on another stays where it came down, across the other one, and the stretch of track that both cover counts only once."
+},
+{
+"key": "exact land thrown away",
+"kind": "land",
+"text": "A log that comes down on one already lying there is thrown away, and the one lying there stays."
+},
+{
+"key": "exact land takes the place",
+"kind": "land",
+"text": "A newly dropped log stays where it came down, and every log it came down on is taken away."
+},
+{
+"key": "exact land rolls off",
+"kind": "land",
+"text": "A log that comes down on another rolls off to the nearer side of that log and lies right beside it if there is room, and it is thrown away if there is no room or if it came down on two logs."
+},
+{
+"key": "exact walk to the start",
+"kind": "walk",
+"text": "When the beetle is put back, it is put on the mark where it began."
+},
+{
+"key": "exact walk one step back",
+"kind": "walk",
+"text": "When the beetle is put back, it is put on the mark where it was before the step it has just made, so that only this one step is undone."
+},
+{
+"key": "exact walk to the last turn",
+"kind": "walk",
+"text": "When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet."
+},
+{
+"key": "exact fund half of what is there",
+"kind": "fund",
+"text": "In every round the farmer puts at risk half of what he has at that moment."
+},
+{
+"key": "exact fund always the same",
+"kind": "fund",
+"text": "In every round the farmer puts at risk the same sum as in the first one, 40 pounds."
+},
+{
+"key": "exact fund double after a loss",
+"kind": "fund",
+"text": "After a lost round the farmer puts at risk twice as much as the last time, and after a won round he puts 40 pounds at risk again."
+},
+{
+"key": "exact fund double after a gain",
+"kind": "fund",
+"text": "After a won round the farmer puts at risk twice as much as the last time, and after a lost round he puts 40 pounds at risk again."
+},
+{
+"key": "exact tank runs over",
+"kind": "tank",
+"text": "On a day when more rain comes in than there is room for, the barrel is filled to the brim of 240 litres and only the water that does not fit is lost."
+},
+{
+"key": "exact tank turned away",
+"kind": "tank",
+"text": "On a day when more rain comes in than there is room for, all the rain of that day is turned away and lost, and the barrel keeps just what it had before."
+},
+{
+"key": "exact tank drained empty",
+"kind": "tank",
+"text": "On a day when more rain comes in than there is room for, the barrel drains itself completely, and the water that was in it is lost together with all the rain that came in that day."
+},
+{
+"key": "exact offers the last",
+"kind": "offers",
+"text": "If none of the further offers is higher than all before it, the seller has to take the last offer."
+},
+{
+"key": "exact offers best of the later ones",
+"kind": "offers",
+"text": "If none of the further offers is higher than all before it, the seller goes back to the best of the offers that came after the first three and takes it."
+},
+{
+"key": "exact offers nothing",
+"kind": "offers",
+"text": "If none of the further offers is higher than all before it, the seller takes no offer, and the value got is 0 pounds."
+},
+{
+"key": "vague row",
+"kind": "row",
+"text": "The second stage is done in a fixed order that the harbour master once agreed with the boat owners."
+},
+{
+"key": "vague queue",
+"kind": "queue",
+"text": "The customer goes for a walk and tries again some time later, until there is room."
+},
+{
+"key": "vague cut",
+"kind": "cut",
+"text": "The worker breaks the longest part once more and keeps one of the pieces that are short enough."
+},
+{
+"key": "vague merge",
+"kind": "merge",
+"text": "Groups that get along well with each other join first."
+},
+{
+"key": "vague news",
+"kind": "news",
+"text": "The teller stops telling for good after a certain number of such disappointments."
+},
+{
+"key": "vague stock",
+"kind": "stock",
+"text": "Mostly the older loaves are given out, but some of the fresh ones too."
+},
+{
+"key": "vague order",
+"kind": "order",
+"text": "The dyer hands over a part of what is there and keeps a reserve for the next day."
+},
+{
+"key": "vague land",
+"kind": "land",
+"text": "The log is moved on a little, so that it no longer lies on the other one."
+},
+{
+"key": "vague walk",
+"kind": "walk",
+"text": "The beetle is put back a few marks in the direction it came from."
+},
+{
+"key": "vague fund",
+"kind": "fund",
+"text": "The farmer puts less at risk after a loss and more after a gain."
+},
+{
+"key": "vague tank",
+"kind": "tank",
+"text": "The gardener lets in a part of the new rain, and the rest is lost."
+},
+{
+"key": "vague offers",
+"kind": "offers",
+"text": "The seller goes back to one of the earlier bidders, who now pays somewhat less than before."
+},
+{
+"key": "vague stock code_0",
+"kind": "stock",
+"text": "Mostly the older loaves are given out, but some of the fresh ones too."
+},
+{
+"key": "exact stock freshest first code_0",
+"kind": "stock",
+"text": "The shop gives out the freshest day's loaves first, then those of the next freshest day, and so on."
+},
+{
+"key": "exact walk to the start code_0",
+"kind": "walk",
+"text": "When the beetle is put back, it is put on the mark where it began."
+},
+{
+"key": "exact cut cut again code_1",
+"kind": "cut",
+"text": "When the longest part is longer than 54 centimetres, the worker breaks that part again in the same way, at the same number of places at once, each anywhere along that part with equal likelihood and independently, and so on until the longest part of a breaking is no longer than 54 centimetres, and keeps it."
+},
+{
+"key": "vague cut code_1",
+"kind": "cut",
+"text": "The worker breaks the longest part once more and keeps one of the pieces that are short enough."
+},
+{
+"key": "exact stock oldest first code_1",
+"kind": "stock",
+"text": "The shop gives out the oldest day's loaves first, then those of the next oldest day, and so on."
+},
+{
+"key": "vague queue code_2",
+"kind": "queue",
+"text": "The customer goes for a walk and tries again some time later, until there is room."
+},
+{
+"key": "exact queue comes back code_2",
+"kind": "queue",
+"text": "A customer who finds three there goes away and tries again 100 minutes later, as often as needed, and that customer's time is counted from the first arrival."
+},
+{
+"key": "exact order rest is owed code_2",
+"kind": "order",
+"text": "When more paint is wanted than is in stock, the dyer hands over what is there and owes the rest, which he hands over first thing when the next delivery arrives, though it still counts, once, as not handed over on the day it was wanted."
+},
+{
+"key": "vague row code_3",
+"kind": "row",
+"text": "The second stage is done in a fixed order that the harbour master once agreed with the boat owners."
+},
+{
+"key": "exact row one after another code_3",
+"kind": "row",
+"text": "Someone walks along the row of 3,000 places once, place by place, and moors a boat in an empty place if exactly one of the two places beside it holds a boat at that moment, boats moored just before on this walk included."
+},
+{
+"key": "exact land takes the place code_3",
+"kind": "land",
+"text": "A newly dropped log stays where it came down, and every log it came down on is taken away."
+},
+{
+"key": "exact merge smallest first code_4",
+"kind": "merge",
+"text": "Each time, one of the smallest groups then existing joins one other group, all the other groups being equally likely, a lone trader counting as a group."
+},
+{
+"key": "vague merge code_4",
+"kind": "merge",
+"text": "Groups that get along well with each other join first."
+},
+{
+"key": "exact news the teller stops code_4",
+"kind": "news",
+"text": "When a teller turns to somebody who knew the news already, that teller stops telling for good, and nothing changes for the other person."
+},
+{
+"key": "exact fund double after a gain code_5",
+"kind": "fund",
+"text": "After a won round the farmer puts at risk twice as much as the last time, and after a lost round he puts 40 pounds at risk again."
+},
+{
+"key": "vague fund code_5",
+"kind": "fund",
+"text": "The farmer puts less at risk after a loss and more after a gain."
+},
+{
+"key": "exact merge any two groups code_5",
+"kind": "merge",
+"text": "Each time, two of the groups then existing join, a lone trader counting as a group, and every pair of groups is equally likely, whatever their sizes."
+},
+{
+"key": "exact fund half of what is there code_6",
+"kind": "fund",
+"text": "In every round the farmer puts at risk half of what he has at that moment."
+},
+{
+"key": "vague fund code_6",
+"kind": "fund",
+"text": "The farmer puts less at risk after a loss and more after a gain."
+},
+{
+"key": "exact cut next longest code_6",
+"kind": "cut",
+"text": "When the longest part is longer than 54 centimetres, the worker puts it aside and keeps the longest of the other parts."
+},
+{
+"key": "vague offers code_7",
+"kind": "offers",
+"text": "The seller goes back to one of the earlier bidders, who now pays somewhat less than before."
+},
+{
+"key": "exact offers the last code_7",
+"kind": "offers",
+"text": "If none of the further offers is higher than all before it, the seller has to take the last offer."
+},
+{
+"key": "exact tank drained empty code_7",
+"kind": "tank",
+"text": "On a day when more rain comes in than there is room for, the barrel drains itself completely, and the water that was in it is lost together with all the rain that came in that day."
+},
+{
+"key": "exact offers the last code_8",
+"kind": "offers",
+"text": "If none of the further offers is higher than all before it, the seller has to take the last offer."
+},
+{
+"key": "vague offers code_8",
+"kind": "offers",
+"text": "The seller goes back to one of the earlier bidders, who now pays somewhat less than before."
+},
+{
+"key": "exact walk to the last turn code_8",
+"kind": "walk",
+"text": "When the beetle is put back, it is put on the mark where it last turned round, or on the mark where it began if it has not turned round yet."
+},
+{
+"key": "exact tank drained empty code_9",
+"kind": "tank",
+"text": "On a day when more rain comes in than there is room for, the barrel drains itself completely, and the water that was in it is lost together with all the rain that came in that day."
+},
+{
+"key": "vague tank code_9",
+"kind": "tank",
+"text": "The gardener lets in a part of the new rain, and the rest is lost."
+},
+{
+"key": "exact row round after round code_9",
+"kind": "row",
+"text": "All empty places among the 3,000 that have a boat in exactly one of the two places beside them get boats at the same moment, then one looks again and does the same, round after round, until no such place is left."
+},
+{
+"key": "exact queue goes for good code_10",
+"kind": "queue",
+"text": "A customer who finds three there goes away and never comes back, and only the customers who are served are counted."
+},
+{
+"key": "vague queue code_10",
+"kind": "queue",
+"text": "The customer goes for a walk and tries again some time later, until there is room."
+},
+{
+"key": "exact land thrown away code_10",
+"kind": "land",
+"text": "A log that comes down on one already lying there is thrown away, and the one lying there stays."
+},
+{
+"key": "exact order part is given code_11",
+"kind": "order",
+"text": "When more paint is wanted than is in stock, the dyer hands over what is there, and the rest of the wish is dropped for good."
+},
+{
+"key": "vague order code_11",
+"kind": "order",
+"text": "The dyer hands over a part of what is there and keeps a reserve for the next day."
+},
+{
+"key": "exact news the teller stops code_11",
+"kind": "news",
+"text": "When a teller turns to somebody who knew the news already, that teller stops telling for good, and nothing changes for the other person."
+}
+],
+"key": {
+"code_0": [
+[
+"list 4 stock 5",
+"list 3 stock 1",
+"list 2 stock 4",
+"list 2 stock 5",
+"vague stock code_0",
+"list 1 stock 5",
+"list 0 stock 4",
+"exact stock freshest first",
+"list 3 stock 4",
+"list 0 stock 6",
+"list 4 stock 6",
+"list 1 stock 2",
+"exact stock freshest first code_0",
+"list 4 stock 4",
+"list 0 stock 5",
+"list 5 stock 2",
+"list 5 stock 4",
+"list 3 stock 6",
+"list 2 stock 3",
+"list 0 stock 1",
+"list 3 stock 2",
+"list 4 stock 2"
+],
+[
+"list 1 walk 1",
+"list 3 walk 6",
+"list 5 walk 4",
+"list 0 walk 1",
+"exact walk to the last turn",
+"list 4 walk 4",
+"exact walk to the start",
+"list 2 walk 6",
+"list 4 walk 6",
+"list 4 walk 2",
+"list 5 walk 3",
+"list 3 walk 2",
+"exact walk one step back",
+"list 1 walk 2",
+"list 3 walk 4",
+"list 1 walk 4",
+"list 5 walk 5",
+"list 4 walk 1",
+"list 0 walk 3",
+"list 0 walk 2",
+"exact walk to the start code_0"
+]
+],
+"code_1": [
+[
+"list 1 cut 2",
+"list 1 cut 5",
+"list 0 cut 6",
+"list 4 cut 1",
+"list 0 cut 1",
+"list 4 cut 2",
+"list 5 cut 6",
+"list 4 cut 4",
+"list 4 cut 6",
+"list 5 cut 1",
+"exact cut cut again code_1",
+"vague cut",
+"list 0 cut 5",
+"list 0 cut 3",
+"list 1 cut 3",
+"list 2 cut 1",
+"list 3 cut 6",
+"exact cut next longest",
+"exact cut cut again",
+"vague cut code_1",
+"list 2 cut 3",
+"list 2 cut 6"
+],
+[
+"list 1 stock 4",
+"list 0 stock 3",
+"vague stock",
+"exact stock oldest first code_1",
+"list 1 stock 6",
+"list 1 stock 1",
+"list 4 stock 1",
+"exact stock oldest first",
+"list 3 stock 3",
+"list 2 stock 6",
+"exact stock the same share of every lot",
+"list 3 stock 5",
+"list 5 stock 1",
+"list 0 stock 2",
+"list 5 stock 6",
+"list 1 stock 3",
+"list 2 stock 2",
+"list 5 stock 5",
+"list 5 stock 3",
+"list 4 stock 3",
+"list 2 stock 1"
+]
+],
+"code_2": [
+[
+"vague queue code_2",
+"list 0 queue 1",
+"list 4 queue 1",
+"exact queue waits outside",
+"list 2 queue 3",
+"list 1 queue 3",
+"list 0 queue 3",
+"list 1 queue 5",
+"list 4 queue 3",
+"list 3 queue 4",
+"list 4 queue 5",
+"exact queue goes for good",
+"list 1 queue 4",
+"list 0 queue 6",
+"exact queue comes back code_2",
+"list 5 queue 1",
+"list 5 queue 5",
+"list 2 queue 1",
+"list 2 queue 5",
+"list 4 queue 2",
+"list 4 queue 6",
+"list 2 queue 4"
+],
+[
+"exact order rest is owed code_2",
+"list 4 order 2",
+"list 1 order 3",
+"list 1 order 6",
+"list 1 order 5",
+"list 2 order 6",
+"list 3 order 4",
+"list 3 order 3",
+"list 5 order 3",
+"list 0 order 5",
+"list 5 order 4",
+"list 2 order 1",
+"list 2 order 5",
+"list 4 order 4",
+"list 0 order 2",
+"list 3 order 5",
+"list 2 order 2",
+"list 4 order 6",
+"list 1 order 2",
+"exact order part is given",
+"list 0 order 4"
+]
+],
+"code_3": [
+[
+"list 3 row 2",
+"list 0 row 6",
+"list 2 row 6",
+"list 5 row 1",
+"list 5 row 5",
+"list 5 row 4",
+"list 0 row 3",
+"list 1 row 1",
+"vague row code_3",
+"list 2 row 2",
+"list 3 row 1",
+"vague row",
+"list 0 row 2",
+"list 1 row 4",
+"list 3 row 4",
+"exact row one after another code_3",
+"list 3 row 6",
+"list 2 row 5",
+"list 4 row 5",
+"exact row once, together",
+"list 5 row 3",
+"list 4 row 4"
+],
+[
+"list 4 land 1",
+"list 5 land 1",
+"list 0 land 1",
+"list 2 land 2",
+"list 1 land 2",
+"list 2 land 4",
+"list 5 land 4",
+"list 3 land 3",
+"list 5 land 3",
+"list 1 land 3",
+"list 0 land 6",
+"list 4 land 5",
+"list 0 land 5",
+"list 0 land 2",
+"list 0 land 4",
+"exact land takes the place code_3",
+"list 3 land 1",
+"list 4 land 2",
+"list 5 land 6",
+"list 2 land 3",
+"list 3 land 2"
+]
+],
+"code_4": [
+[
+"list 0 merge 1",
+"list 1 merge 2",
+"list 1 merge 1",
+"list 4 merge 6",
+"list 3 merge 1",
+"list 0 merge 3",
+"list 1 merge 3",
+"list 0 merge 4",
+"list 4 merge 4",
+"list 5 merge 5",
+"list 5 merge 3",
+"list 3 merge 5",
+"list 1 merge 6",
+"exact merge smallest first code_4",
+"list 0 merge 6",
+"list 4 merge 3",
+"list 5 merge 2",
+"list 2 merge 4",
+"vague merge",
+"list 4 merge 1",
+"list 0 merge 2",
+"vague merge code_4"
+],
+[
+"list 2 news 5",
+"list 0 news 2",
+"list 4 news 5",
+"list 1 news 5",
+"list 0 news 4",
+"list 3 news 5",
+"exact news only a silent one stops him",
+"vague news",
+"list 0 news 5",
+"exact news the teller stops code_4",
+"list 2 news 1",
+"list 3 news 3",
+"list 1 news 4",
+"list 1 news 3",
+"list 4 news 1",
+"list 0 news 6",
+"list 2 news 2",
+"list 5 news 4",
+"list 5 news 2",
+"list 3 news 1",
+"list 5 news 5"
+]
+],
+"code_5": [
+[
+"list 3 fund 5",
+"list 0 fund 1",
+"exact fund double after a gain code_5",
+"list 0 fund 5",
+"list 2 fund 3",
+"list 5 fund 2",
+"list 1 fund 5",
+"exact fund double after a loss",
+"list 1 fund 3",
+"list 4 fund 3",
+"list 1 fund 1",
+"exact fund half of what is there",
+"list 0 fund 3",
+"list 2 fund 2",
+"list 3 fund 1",
+"list 0 fund 2",
+"vague fund code_5",
+"list 2 fund 4",
+"list 0 fund 6",
+"list 4 fund 5",
+"list 2 fund 6",
+"vague fund",
+"list 1 fund 6"
+],
+[
+"list 2 merge 1",
+"list 1 merge 5",
+"list 5 merge 6",
+"list 5 merge 4",
+"list 4 merge 5",
+"list 2 merge 3",
+"list 4 merge 2",
+"list 3 merge 6",
+"list 2 merge 2",
+"list 2 merge 5",
+"list 3 merge 2",
+"list 1 merge 4",
+"exact merge any two groups code_5",
+"exact merge any two groups",
+"list 0 merge 5",
+"list 2 merge 6",
+"exact merge two persons meet",
+"list 5 merge 1",
+"list 3 merge 4",
+"list 3 merge 3",
+"exact merge smallest first"
+]
+],
+"code_6": [
+[
+"list 4 fund 1",
+"list 5 fund 5",
+"exact fund half of what is there code_6",
+"list 3 fund 4",
+"list 3 fund 6",
+"list 2 fund 5",
+"list 4 fund 6",
+"list 5 fund 3",
+"list 1 fund 2",
+"list 4 fund 4",
+"list 5 fund 4",
+"list 0 fund 4",
+"list 2 fund 1",
+"list 4 fund 2",
+"exact fund always the same",
+"vague fund code_6",
+"list 5 fund 6",
+"list 3 fund 2",
+"list 3 fund 3",
+"list 5 fund 1",
+"list 1 fund 4",
+"exact fund double after a gain"
+],
+[
+"list 4 cut 3",
+"list 0 cut 4",
+"list 2 cut 2",
+"list 1 cut 6",
+"list 2 cut 5",
+"list 0 cut 2",
+"list 5 cut 3",
+"exact cut next longest code_6",
+"list 3 cut 4",
+"list 1 cut 4",
+"list 4 cut 5",
+"list 3 cut 5",
+"list 5 cut 2",
+"exact cut trimmed",
+"list 5 cut 5",
+"list 3 cut 2",
+"list 2 cut 4",
+"list 3 cut 1",
+"list 5 cut 4",
+"list 1 cut 1",
+"list 3 cut 3"
+]
+],
+"code_7": [
+[
+"list 2 offers 1",
+"list 3 offers 4",
+"list 2 offers 2",
+"vague offers code_7",
+"exact offers the last code_7",
+"vague offers",
+"list 3 offers 3",
+"list 5 offers 2",
+"list 3 offers 1",
+"list 5 offers 6",
+"list 2 offers 5",
+"list 4 offers 6",
+"list 1 offers 1",
+"list 5 offers 1",
+"list 1 offers 3",
+"list 4 offers 4",
+"list 0 offers 3",
+"list 2 offers 3",
+"list 3 offers 6",
+"list 1 offers 5",
+"list 1 offers 2",
+"list 1 offers 4"
+],
+[
+"list 3 tank 2",
+"list 4 tank 1",
+"list 4 tank 5",
+"list 3 tank 3",
+"list 1 tank 5",
+"list 0 tank 6",
+"list 0 tank 4",
+"list 3 tank 6",
+"list 0 tank 3",
+"list 2 tank 5",
+"list 2 tank 4",
+"vague tank",
+"list 2 tank 3",
+"list 1 tank 2",
+"list 2 tank 2",
+"list 4 tank 4",
+"list 4 tank 2",
+"list 1 tank 1",
+"exact tank drained empty code_7",
+"list 2 tank 6",
+"list 1 tank 4"
+]
+],
+"code_8": [
+[
+"exact offers best of the later ones",
+"list 4 offers 2",
+"list 2 offers 4",
+"list 5 offers 3",
+"exact offers the last",
+"list 5 offers 4",
+"list 0 offers 6",
+"list 1 offers 6",
+"exact offers the last code_8",
+"list 2 offers 6",
+"list 4 offers 5",
+"exact offers nothing",
+"list 0 offers 4",
+"list 4 offers 1",
+"vague offers code_8",
+"list 4 offers 3",
+"list 5 offers 5",
+"list 0 offers 5",
+"list 0 offers 2",
+"list 3 offers 5",
+"list 3 offers 2",
+"list 0 offers 1"
+],
+[
+"list 1 walk 6",
+"list 5 walk 1",
+"list 4 walk 3",
+"list 2 walk 3",
+"list 2 walk 1",
+"list 3 walk 1",
+"list 0 walk 6",
+"list 4 walk 5",
+"list 5 walk 2",
+"list 0 walk 5",
+"list 2 walk 5",
+"vague walk",
+"list 1 walk 3",
+"exact walk to the last turn code_8",
+"list 3 walk 3",
+"list 5 walk 6",
+"list 2 walk 2",
+"list 1 walk 5",
+"list 0 walk 4",
+"list 2 walk 4",
+"list 3 walk 5"
+]
+],
+"code_9": [
+[
+"list 5 tank 4",
+"list 3 tank 5",
+"list 0 tank 2",
+"list 3 tank 4",
+"list 1 tank 3",
+"list 1 tank 6",
+"exact tank runs over",
+"exact tank drained empty code_9",
+"list 5 tank 5",
+"vague tank code_9",
+"exact tank drained empty",
+"list 5 tank 3",
+"list 5 tank 2",
+"list 2 tank 1",
+"list 5 tank 1",
+"list 3 tank 1",
+"list 5 tank 6",
+"list 4 tank 3",
+"list 0 tank 5",
+"exact tank turned away",
+"list 4 tank 6",
+"list 0 tank 1"
+],
+[
+"exact row round after round code_9",
+"list 5 row 6",
+"list 2 row 4",
+"list 3 row 5",
+"list 1 row 5",
+"list 2 row 3",
+"list 1 row 3",
+"exact row round after round",
+"list 0 row 4",
+"list 1 row 2",
+"list 3 row 3",
+"list 4 row 6",
+"list 2 row 1",
+"list 0 row 5",
+"list 1 row 6",
+"exact row one after another",
+"list 5 row 2",
+"list 4 row 3",
+"list 4 row 2",
+"list 4 row 1",
+"list 0 row 1"
+]
+],
+"code_10": [
+[
+"exact queue goes for good code_10",
+"list 0 queue 4",
+"list 0 queue 5",
+"list 1 queue 1",
+"vague queue",
+"list 3 queue 5",
+"list 4 queue 4",
+"list 3 queue 1",
+"list 5 queue 4",
+"list 0 queue 2",
+"list 5 queue 2",
+"list 1 queue 2",
+"list 3 queue 2",
+"list 2 queue 2",
+"list 5 queue 3",
+"list 2 queue 6",
+"vague queue code_10",
+"list 5 queue 6",
+"list 3 queue 3",
+"list 1 queue 6",
+"exact queue comes back"
+],
+[
+"list 3 land 5",
+"list 4 land 4",
+"list 1 land 4",
+"exact land takes the place",
+"list 3 land 6",
+"list 1 land 5",
+"vague land",
+"list 2 land 6",
+"list 1 land 6",
+"exact land thrown away code_10",
+"exact land rolls off",
+"list 4 land 6",
+"exact land lies on top",
+"list 2 land 1",
+"exact land thrown away",
+"list 1 land 1",
+"list 4 land 3",
+"list 3 land 4",
+"list 0 land 3",
+"list 5 land 2",
+"list 5 land 5",
+"list 2 land 5"
+]
+],
+"code_11": [
+[
+"list 0 order 1",
+"exact order part is given code_11",
+"list 5 order 1",
+"list 2 order 3",
+"list 4 order 1",
+"vague order",
+"exact order all or nothing",
+"list 4 order 3",
+"exact order rest is owed",
+"list 1 order 1",
+"list 3 order 2",
+"list 3 order 1",
+"list 5 order 2",
+"list 0 order 6",
+"list 1 order 4",
+"list 5 order 6",
+"list 4 order 5",
+"vague order code_11",
+"list 0 order 3",
+"list 2 order 4",
+"list 5 order 5",
+"list 3 order 6"
+],
+[
+"list 2 news 3",
+"list 4 news 4",
+"list 2 news 4",
+"exact news the teller stops",
+"list 3 news 6",
+"list 4 news 6",
+"list 5 news 3",
+"list 0 news 3",
+"list 4 news 3",
+"exact news the teller stops code_11",
+"list 0 news 1",
+"list 1 news 6",
+"exact news both stop",
+"list 2 news 6",
+"list 3 news 2",
+"list 4 news 2",
+"list 3 news 4",
+"list 5 news 1",
+"list 5 news 6",
+"list 1 news 2",
+"list 1 news 1"
+]
+]
+}
+}
