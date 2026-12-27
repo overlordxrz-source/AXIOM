@@ -8,3 +8,16 @@ Nearest tried: [PURE2](PURE2.md) (the two opposite corners), READER1 (a rule tol
 **What decides** (at least 6 of 8 = high, at most 2 = low)
 - loose own high, exact foreign low: *foreign nouns* are what stops the note. Exact foreign high, loose own low: *inexactness* is. Both high: either cure alone is enough. Both low: both are needed. Anything else: undecided, numbers reported as they are.
 - Limits: one try a world and arm, eight worlds of one build, one solver. Corners measured at different times (the same evening, same settings).
+
+## Result (20:28; [all tries](../../results/PURE3/run.txt), [mixtures named](../../results/PURE3/named.txt))
+True mixture named / right, of 8 (written tokens, median):
+||loose|exact, with "you can check it"|
+|---|---|---|
+|**pendulum words**|0 / 0 (4,587)|**5 / 4** (15,556)|
+|**the puzzle's own words**|**5 / 4** (11,794)|8 / 7 (40,102)|
+
+In one more world of *loose, own* the solver gave the right direction in which each button moves, which is the same knowledge, without naming the mixtures; read that way it is 6. No false mixture was named.
+**By the rule: undecided** (6 were asked for a "high", at most 2 for a "low"; both new corners lie between). Neither foreign words alone nor looseness alone is *the* cause.
+**What the four corners show together** *(read afterwards)*: each cure alone lifts the note from 0 to about 5 of 8, both together to 8. **A note in another field's words can carry the link, if it says it exactly:** 5 against 0 for the loose one in the same worlds (paired, one-sided p = .031), right 4 against 0 (p = .0625). So my reading in PURE2, that the far note failed because it came from a far field, is not supported as it stood.
+**Not separated:** exact form and the invitation to check moved together (reviewer's remark, made before the run was over); one try a corner and world; the corners were measured one after another; solvers under a be-quick instruction.
+Forecasts #551, #552: no.
