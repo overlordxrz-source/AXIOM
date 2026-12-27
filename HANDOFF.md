@@ -32,14 +32,14 @@
 - *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
-## NOW (27 December 2026, 18:54 EET)
+## NOW (27 December 2026, 18:55 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:57: memory first, then BOXES](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
-|**HRLR loop** ([row before](HANDOFF-ARCHIVE.md))|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; notes by lot or shared words do nearly as well ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[RATE1](research/preregistrations/RATE1.md): free notes share a rule in 1 pair of 1,700, far ones 1 in 3,200; best finder so far: a large model reading all. [NAT1](research/preregistrations/NAT1.md): solver names the cut-out rule alone in 38 of 50; partner notes *not tested*. **Now: [known pieces, unknown link](research/directives/2026-12-27_KNOWN_PIECES_UNKNOWN_LINK.md)**; AXIOM material only. Derived: [KNOWN_PIECES](research/foundations/H1/KNOWN_PIECES.md)|
+|**HRLR loop** ([row before](HANDOFF-ARCHIVE.md))|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; notes by lot or shared words do nearly as well ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[RATE1](research/preregistrations/RATE1.md): free notes share a rule in 1 pair of 1,700, far ones 1 in 3,200; best finder so far: a large model reading all. [NAT1](research/preregistrations/NAT1.md): solver names the cut-out rule alone in 38 of 50; partner notes *not tested*. **Now: [known pieces, unknown link](research/directives/2026-12-27_KNOWN_PIECES_UNKNOWN_LINK.md)**; AXIOM material only. Derived: [KNOWN_PIECES](research/foundations/H1/KNOWN_PIECES.md); [SEEK1](research/preregistrations/SEEK1.md)|
 |**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|holds; shares stay 50/25/15/10; [17:11](research/directives/2026-12-27_CLUES_THAT_HELP_ONLY_TOGETHER.md)|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a safety filter, owner decides|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
