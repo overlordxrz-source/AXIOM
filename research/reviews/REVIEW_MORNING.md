@@ -2,7 +2,9 @@
 *Packet: [PACKET_MORNING.md](PACKET_MORNING.md). IN PROGRESS until this line is removed. My programs and outputs: `/private/tmp/claude-501/s/723110316957/scratchpad/review_morning/`. I began on the texts of commit `21689f0`; at 06:48 (`2b98567`, `dac4e07`) the author changed LOOP1.md and the morning report while I worked. Quotes below are from the texts as they stand after that change.*
 
 ## Verdicts
-(pending two computations)
+- **SLIP1: established with caveats.** All figures replay, and the inner states are the right ones (74 checks with my own code, 14 of them by writing the chain anew). The "no" by the fixed rule stands and is firmer than reported. Caveats: (a) neither rival was at full strength: an untrained rule on the output gives .935 and the visible digits give .988, so a "yes" was out of reach from the start and the test says little about the inside; (b) the inside reader is hampered by 150 directions, and its step is one layer before the output; (c) one model, first slips only, sums only; (d) sentences 3 to 8 below.
+- **LOOP1 part 1: established with caveats.** "No room" by the fixed table stands, with 156 right, not 155. Caveats: (a) hidden thinking was left free (about 416 tokens a try), so the short budget the design wanted was not in force; (b) 40 exercise-like questions written from the law; (c) "what it teaches" generalises beyond them (sentences 12 to 15).
+- **CALC1: "both trials failed, not run" is established as stated. The explanation beside it is not:** the sentence that the told tries failed in the set-up and not in a sum is false for one of its two tries, and must be withdrawn (sentence 1). "Whether sums were the bottleneck stays open" may stay.
 
 ## Rows
 |row|result|evidence|
@@ -20,7 +22,10 @@
 - Reading the three repairs (`git diff 2f5559f 22d04b1`): each fixes a real fault, none touches readers, limits or the choice of rows. A **fourth** change to the same function came after the commit (04:56, memory limit, `git diff 22d04b1 01d069f`); it is harmless but SLIP1.md does not mention it.
 - "27 of 6,291 places (rounding at near ties)" leaves out that **21 of the 27 are slips**, and in all 21 the right digit comes first. Gaps there are 0 to .75 of a score, scores move in steps of .125 or more, so near ties is right. But it means: in 5% of the slips the model writes the right digit when the same text is computed in one go.
 
-**(2) Is the inside reader handicapped?** (own readers: pending)
+**(2) Is the inside reader handicapped?** **Yes, somewhat; the "no" survives.** (`own.py`, own folds, same kind of reader; chosen after seeing results, so these numbers describe and decide nothing)
+- Step 43 with 50 / 150 / 300 / 600 directions: **.896** / .853 / .812 / .831. Fewer directions do better, so 150 is too many for 414 slips, and .865 is a property of this reader. The best I got is level with the trained output reader (.899) and below the plain rule (.935).
+- By step, 150 directions: 8: .357, 15: .362, 22: .676, 29: .449, 36: .413, 40: .696, 43: .853. The truly middle steps are far behind.
+- "Beyond the output" was not what the program tested: it set inside *alone* against output *alone*. I ran output scores *plus* 150 inner directions against output scores alone: step 22 -.027 [-.060, +.006], step 40 -.070 [-.105, -.035], step 43 -.029 [-.060, +.002]. No gain. (SMALLPENDING)
 - What a yes needed: .891 + .10 = .991, that is 410 of 414. SLIP1.md says so.
 - The step picked, 43, is one layer before the end (of 44). It is not "one middle step": the result is about the state just before the output.
 - The positive control in `fake` plants the right digit as strongly as the written one, in 400 numbers, with 650 slips. It shows that the program can say yes to a strong signal, not that this reader finds a weak one among 3,072 numbers and 414 slips.
@@ -53,7 +58,7 @@
 |4|SLIP1.md, table|"**output** (best rival) \| .891", "seen (visible digits only) \| .529"|Not the best rival: "highest of the other nine scores" needs no training and gives .935; the visible digits give .988. The registered figures may stay, but as "trained reader of the output / of the digits", with these two beside them|
 |5|SLIP1.md, RESULT|"In 27 of 6,291 places the digit written was not the likeliest … (rounding at near ties)" and "the right digit is the output's second choice in **88%**"|Say that 21 of the 27 are slips and that the right digit comes first there. Then the share is 88% second, 5% first, together 93.5%|
 |6|SLIP1.md, looked at afterwards|"In 81% the slip is one too many or one too few: a carry."|81% are neighbours; 76% (314 of 414) go the way a wrong carry sends them, 23 neighbours cannot be a carry (`carry.py`). "A carry" is a reading, not a count|
-|7|SLIP1.md, RESULT heading; morning report sentence 3|"found nothing inside beyond the output"|(pending: inside plus output against output)|
+|7|SLIP1.md, RESULT heading; morning report sentence 3|"found nothing inside beyond the output"|The registered comparison is inside *alone* against output *alone*. Fair: "the reader of the inside did no better than the reader of the output". My own run of both together against the output finds no gain either, so "nothing beyond" now has some support, for linear readers of this size only|
 |8|SLIP1.md, table|"inside (last of the seven steps picked …)"|Add: step 43 of 44, one layer before the output. The result is about that step|
 |9|CALC1.md, RESULT|"this small model, in its short form, does not take up a calculator on these problems by itself, neither when told to nor after one worked example"|It did in 4 of 20 tries, all on one of the three problems reached. Fair: "made a call in 4 of 20 tries, on three spare problems; too few for the trial"|
 |10|CALC1.md, first trial|"with a long problem before it, it does not"|Length as the cause was not tested, and 2 of 11 did|
