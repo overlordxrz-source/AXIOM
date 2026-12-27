@@ -1,0 +1,17 @@
+effort medium
+--- quality (decides at low effort)
+builds 19; left out because solved alone in every draw: 29
+five       right 0.95 | true card there 0.89, named 0.89 | whole chain 0.89 | false card named 0.03 | NONE with a card's number 0.00 | any card taken 0.92 | unreadable 0.00 | words of working 33
+without    right 0.61 | true card there 0.00, named 0.00 | whole chain 0.00 | false card named 0.08 | NONE with a card's number 0.03 | any card taken 0.11 | unreadable 0.00 | words of working 48
+words      right 0.87 | true card there 0.79, named 0.79 | whole chain 0.79 | false card named 0.00 | NONE with a card's number 0.00 | any card taken 0.79 | unreadable 0.00 | words of working 36
+alone      right 0.47 | true card there 0.00, named 0.00 | whole chain 0.00 | false card named 0.00 | NONE with a card's number 0.00 | any card taken 0.00 | unreadable 0.00 | words of working 41
+everything right 1.00 | true card there 1.00, named 1.00 | whole chain 1.00 | false card named 0.00 | NONE with a card's number 0.00 | any card taken 1.00 | unreadable 0.00 | words of working 33
+five minus without +0.34 [+0.17, +0.51] | limits: right True, lead True, whole chain True, refuses True -> MET
+--- price (decides at medium effort)
+five       written tokens a question    1664 | against alone 0.25 [0.18, 0.34] | right 0.95, against alone +0.16 [+0.06, +0.25] | tokens per right answer 1755
+without    written tokens a question    6552 | against alone 1.00 [0.73, 1.36] | right 0.77, against alone -0.02 [-0.10, +0.06] | tokens per right answer 8500
+words      written tokens a question    1763 | against alone 0.26 [0.20, 0.36] | right 0.91, against alone +0.11 [+0.01, +0.22] | tokens per right answer 1945
+alone      written tokens a question    6102 | against alone 1.00 [1.00, 1.00] | right 0.79, against alone +0.00 [+0.00, +0.00] | tokens per right answer 7707
+everything written tokens a question     677 | against alone 0.11 [0.10, 0.12] | right 1.00, against alone +0.21 [+0.13, +0.28] | tokens per right answer 677
+five right more often than without +0.18 [+0.08, +0.28] | written tokens, five against without 0.25 [0.17, 0.36] | whole chain in five 0.81 | a card taken in without 0.14
+limits {'saves': True, 'good': True, 'by_the_link': True, 'unmisled': True, 'cheap': True} -> MET

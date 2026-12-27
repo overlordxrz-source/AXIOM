@@ -11,3 +11,10 @@
 **Rivals:** the solver knows each method already (then no gain: link worth nothing for this solver, as in LOOP1); any worked example makes it write less (placebo); the method misleads because the changed rule is overlooked (then answers fit the near relative: can be counted, its number is known).
 **First, cheap:** (1) who writes the methods, and are they right? A program must follow each written method and get the known number; else thrown out. (2) Is there room? Alone needs about 6,100 tokens a question here, and is wrong in one of five. (3) Do methods in fact carry over inside a kind? For each pair: how many steps stay the same, counted before any solver is asked.
 **Seen in SHELF2 and to be watched:** with easy cards in a call, the rest of the call was solved less well (.72 against .89, few tries). So in METHOD1 every question of a call gets the same sort of card.
+
+## After the review of SHELF2 (07:52)
+- **Nearest tried:** SHELF2 *without* (near relative with number only: open), FORM1 and BOXES (a shown exchange did little, a *told* form helped; made-up machines), WHY1 (told rule helps the method of a small model), X1 to E003b (method supplied by us: carrying over saves a lot where trying is dear). Different now: the method belongs to a *near* relative and must be changed; work is counted; placebo.
+- **Card:** for each question the first story of its kind but another build in the order of step 29 ([list](../../results/SHELF2/near_first.json)), fixed before any method is written. **Placebo:** a card with method from the same pool, other kind, by lot: no new texts.
+- **Methods** are being written now (material only, no solver asked) by four agents who get story and known number, not the question it will serve, and may not say what would change under other rules.
+- **Solvers without the project's frame** (no project rules, no commit titles), else the run is void; no results in commit titles while calls are to come.
+- **The call is the unit.** SHELF2's two draws of the same arm differed by a factor of two, so more than two draws, and the arms of a group are asked side by side.

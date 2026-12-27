@@ -69,7 +69,7 @@ def price(T, raw, P, say=print):
     g = dict(saves=f[0][0] <= .5 and f[0][2] < .75, good=f[2][0] >= -.05 and f[2][1] > -.15, by_the_link=chain >= .4 and ((l[0] <= .67 and l[2] < 1) or (e[0] >= .15 and e[1] > 0)), unmisled=w[2][0] >= -.10, cheap=w[0][0] <= 1.25); g = {a: bool(x) for a, x in g.items()}
     v = "MET" if all(g.values()) else "SAVES WORK, BUT DEAR OR MISLEADING WHEN NOTHING FITS" if g["saves"] and g["good"] and g["by_the_link"] else "NOT MET"; say(f"limits {g} -> {v}"); return v
 def rows(step):
-    X = A.shelf(); J = json.load(open(R2 + f"calls_{step}.json")); raw = json.load(open(R2 + f"raw_{step}.json")); raw = [dict(x, text=x["text"].replace("\\n", "\n")) if (x["text"] or "").startswith("SubagentHandback(") else x for x in raw]; have = {x["id"] for x in raw if not x["tools"]}; P = [p for p in J["calls"] if p["id"] in have]; return X, P, raw, A.rows(X, P, raw), J["effort"]
+    X = A.shelf(); J = json.load(open(R2 + f"calls_{step}.json")); raw = json.load(open(R2 + f"raw_{step}.json")); raw = [dict(x, text=x["text"].split("message: \"", 1)[-1].replace("\\n", "\n")) if (x["text"] or "").startswith("SubagentHandback(") else x for x in raw]; have = {x["id"] for x in raw if not x["tools"]}; P = [p for p in J["calls"] if p["id"] in have]; return X, P, raw, A.rows(X, P, raw), J["effort"]
 def read(step):
     X, P, raw, T, effort = rows(step)
     if step == "low":
