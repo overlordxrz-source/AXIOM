@@ -1,0 +1,386 @@
+[
+ {
+  "n": 15,
+  "row": 56,
+  "field": "biology and medicine",
+  "situation": "Peptide identification with reversed protein sequences",
+  "description": "Mass spectra are matched against a database of protein sequences, including reversed decoy sequences. Each candidate match receives a score, and a cutoff decides which identifications are accepted. Which cutoff keeps wrong identifications rare?",
+  "rule": "Hits on matched empty decoys, scaled by numbers, estimate the false ones among the real hits. // E[false hits above c] = (n_real_null / n_decoy) E[decoy hits above c]"
+ },
+ {
+  "n": 16,
+  "row": 61,
+  "field": "chemistry",
+  "situation": "Possible compositions of short peptides",
+  "description": "Short chains are built from a set of amino acids, and each chain's sequence and length can be listed. How many distinct short peptides exist at each length, and how can that count be found?",
+  "rule": "The number of ways to share n identical units among k labelled kinds is one fixed count. // W = C(n + k - 1, n)"
+ },
+ {
+  "n": 40,
+  "row": 169,
+  "field": "social science",
+  "situation": "Members quitting a community as friends leave",
+  "description": "Members of a community, each with friends inside it. When friends leave, members may also leave. How many members leave in total, and does quitting spread through the community?",
+  "rule": "Repeatedly removing members with too few partners leaves the largest self-supporting set, whatever the order of removal. // core = largest S with |N(i) in S| >= k for every i in S"
+ },
+ {
+  "n": 12,
+  "row": 47,
+  "field": "social science",
+  "situation": "Entry fee at an overcrowded national park",
+  "description": "A national park with an entry fee, where visitor numbers respond to the fee and to crowding. Managers can set the fee and measure visitors and congestion. What fee should be charged to balance visitors' enjoyment against the park's costs?",
+  "rule": "The best toll equals the harm one more user does to all the others; with it, selfish choice becomes the best choice for all. // toll = x c'(x), since c(x) + x c'(x) = d(x c(x))/dx"
+ },
+ {
+  "n": 1,
+  "row": 0,
+  "field": "chemistry",
+  "situation": "Dimers adsorbing until no adjacent sites remain",
+  "description": "Pairs of molecules land on a grid of surface spots, each covering two neighbouring spots, and no spot can be used twice. The arrangements reached by random arrival can be counted. How many spots are left empty at the end?",
+  "rule": "Any pairing that cannot be extended reaches at least half the largest possible number of pairs. // |M_maximal| >= |M_max| / 2"
+ },
+ {
+  "n": 46,
+  "row": 200,
+  "field": "economics and finance",
+  "situation": "Some borrower in a loan pool defaults",
+  "description": "A pool of loans is made to many borrowers, and each borrower may fail to repay. Given the chance of each failure and the links between borrowers, what is the chance that at least one borrower defaults?",
+  "rule": "The chance that at least one of several mishaps happens never exceeds the sum of their separate chances, however they depend on each other. // P(E1 or ... or En) <= min(1, sum p_i)"
+ },
+ {
+  "n": 34,
+  "row": 141,
+  "field": "economics and finance",
+  "situation": "Upstreamness of industries in supply chains",
+  "description": "Industries sit in chains where goods pass from raw inputs through many stages to final buyers. Input-output tables let us place each industry along these chains. What we would like to know is where each industry sits in them.",
+  "rule": "Each member's rank is one plus the weighted mean rank of those it is linked to, with the outside counted as rank zero. // h_i = 1 + sum_j w_ij h_j, sum_j w_ij <= 1"
+ },
+ {
+  "n": 45,
+  "row": 193,
+  "field": "social science",
+  "situation": "Polarisation of opinions on a fixed scale",
+  "description": "Individuals hold opinions on a fixed scale and move closer to or further from one another in pairwise exchanges. One can measure how spread out the opinions become over time. What would one like to know about how that spread develops?",
+  "rule": "The variance of a bounded quantity with a given mean is largest when all values sit at the two ends. // var(x) <= (U - mean)(mean - L), L <= x <= U"
+ },
+ {
+  "n": 18,
+  "row": 71,
+  "field": "engineering",
+  "situation": "Nested triple-voting redundancy",
+  "description": "Three copies of a unit vote on each output, and this voting is repeated in layers, with each level's output feeding the next. The number of layers and copies can be set. How reliable is the final output when components fail?",
+  "rule": "With nested bare majorities, the smallest share that prevails is the product of the majority fractions of the levels. // f_min = product over levels l of (floor(n_l/2)+1)/n_l"
+ },
+ {
+  "n": 44,
+  "row": 190,
+  "field": "engineering",
+  "situation": "Bolted joint giving way in shear",
+  "description": "Steel bolts clamp two plates together, and the plates are pushed sideways against the bolts. We can choose bolt size, number and clamp force, and measure the load at which the joint slips or a bolt breaks. What load will make the joint fail?",
+  "rule": "Sliding starts when the sideways push exceeds a fixed share of the pressing force. // stick while |T| <= mu N"
+ },
+ {
+  "n": 2,
+  "row": 4,
+  "field": "chemistry",
+  "situation": "Maximum size of a branched dendrimer molecule",
+  "description": "A tree-like molecule grows by adding branches at each generation of building blocks; we can choose the number of generations and the branching pattern. What is the largest size such a branched molecule can reach?",
+  "rule": "A limited number of links per member caps how many can lie within k steps. // n(k) <= 1 + d * sum_{i=0}^{k-1} (d-1)^i"
+ },
+ {
+  "n": 31,
+  "row": 130,
+  "field": "biology and medicine",
+  "situation": "Two gene copies complementing along a pathway",
+  "description": "A pathway needs products from two genes, and each copy of a gene can be altered independently. Mutant combinations are tested for function. When does losing one copy of each gene together disrupt the pathway?",
+  "rule": "When all parts are needed, backing up every part is at least as safe as backing up the whole chain. // (1 - (1-p)^2)^n >= 1 - (1 - p^n)^2"
+ },
+ {
+  "n": 33,
+  "row": 137,
+  "field": "biology and medicine",
+  "situation": "Walk-in patients seeing a single doctor",
+  "description": "Patients arrive without appointments at a clinic where one doctor sees each patient for a varying time. Waiting time and queue length can be measured. Which arrival pattern or scheduling keeps waiting acceptable?",
+  "rule": "With random arrivals at one server, the mean wait grows as busy share over idle share, and more when service is irregular. // W = rho S (1 + c^2) / (2 (1 - rho))"
+ },
+ {
+  "n": 6,
+  "row": 23,
+  "field": "economics and finance",
+  "situation": "Deadweight loss of a tax",
+  "description": "A tax is placed on a good bought and sold in a market, and buyers and sellers each change how much they trade. Measured: the tax rate and quantity traded. Question: how much value is lost to the economy that nobody collects as revenue?",
+  "rule": "Work done against a resistance that rises in proportion is half the final force times the distance. // W = F x / 2 = k x^2 / 2"
+ },
+ {
+  "n": 35,
+  "row": 145,
+  "field": "biology and medicine",
+  "situation": "Flexible regions of folded proteins",
+  "description": "Parts of a folded protein chain move more than others, and each part has a measured amount of movement. Which parts are mobile, and what determines how mobile each one is?",
+  "rule": "Free motions minus locked-in stresses equals freedoms minus constraints. // F - S = d N - E - r, r rigid-body motions"
+ },
+ {
+  "n": 21,
+  "row": 85,
+  "field": "brain and mind",
+  "situation": "Explaining away in causal reasoning",
+  "description": "Several possible causes can produce the same observed effect. Learning that one cause is present changes how strongly one believes the others. How does confirming one cause change belief in the other causes?",
+  "rule": "Among cases kept because at least one of two independent features is present, the two features look opposed. // A, B independent, C = A or B: P(A|B,C) = P(A) < P(A|C)"
+ },
+ {
+  "n": 27,
+  "row": 111,
+  "field": "brain and mind",
+  "situation": "Reading a stimulus from a neuron population",
+  "description": "A group of neurons responds to a stimulus with noisy spike counts. How accurately can the stimulus be decoded from the joint activity of the population?",
+  "rule": "No unbiased estimate scatters less than one over the information in the data. // var(estimate) >= 1/I(theta), I = E[(d ln p / d theta)^2]"
+ },
+ {
+  "n": 41,
+  "row": 174,
+  "field": "engineering",
+  "situation": "Equal illuminance spot between two street lamps",
+  "description": "Two street lamps of different brightness on a road, with a point between them where the light falling on the road is equally bright from both. One would like to know where that point lies, given the lamps' heights and positions.",
+  "rule": "Two inverse-square sources balance at the point where the distances go as the square roots of the strengths. // d1/d2 = sqrt(S1/S2), d1 + d2 = D"
+ },
+ {
+  "n": 20,
+  "row": 80,
+  "field": "economics and finance",
+  "situation": "Regrading a loan between credit classes",
+  "description": "A bank sorts loans into credit-quality classes, and a loan can be moved to another class when its borrower's record changes. Each class carries its own capital charge and yield. What rule should decide when a loan is moved?",
+  "rule": "Moving a member whose value lies between two group averages from the higher group to the lower one raises both averages (the reverse move lowers both). // mean_A < x < mean_B: move x from B to A, then mean_A and mean_B both rise"
+ },
+ {
+  "n": 37,
+  "row": 153,
+  "field": "chemistry",
+  "situation": "Yields of parallel first steps under stronger irradiation",
+  "description": "Light-driven reactions start from one molecule and branch into several competing first products. Set: light intensity and wavelength. Measured: the share of each product formed. Question: what fraction of the reaction goes down each first branch?",
+  "rule": "Two quantities that both rise with one shared driver are never negatively related. // cov(f(Z), g(Z)) >= 0 for increasing f and g"
+ },
+ {
+  "n": 24,
+  "row": 101,
+  "field": "economics and finance",
+  "situation": "Consolidating freight lots under handling charges",
+  "description": "Small freight lots can be merged into full loads, and each handling step adds a fee. Lot sizes and fees can be measured. What is the best way to group lots into shipments?",
+  "rule": "The cheapest way to merge everything into one, when each merge costs the combined size, is always to join the two smallest (or, reversed, to split in that pattern). // min sum_i w_i depth_i over binary merge trees; merge the two smallest w repeatedly"
+ },
+ {
+  "n": 28,
+  "row": 117,
+  "field": "earth and climate",
+  "situation": "Days a river runs far above mean discharge",
+  "description": "A river's daily flow varies around its long-term average from day to day. How many days in a year does the flow exceed a threshold set well above that average, and how are those days spread through the year?",
+  "rule": "At most one in k can hold k times the average or more. // x >= 0: share{x >= k mean} <= 1/k"
+ },
+ {
+  "n": 9,
+  "row": 33,
+  "field": "economics and finance",
+  "situation": "Workers specialising when practice pays increasingly",
+  "description": "Workers repeat a set of tasks and gain skill from practice, and firms can choose how to split the work among them. Which split of tasks would firms settle on, and what would it produce?",
+  "rule": "With rising returns, the best division of a fixed total gives everything to one use. // f convex, f(0) = 0: max sum f(x_i) with sum x_i = X is f(X)"
+ },
+ {
+  "n": 13,
+  "row": 49,
+  "field": "economics and finance",
+  "situation": "Benchmark rate taken from dealer quotes",
+  "description": "A benchmark interest rate is built from bank quotes, many with no trades behind them. We can compare quotes with actual transactions. What we would like to know is how reliable the published rate is.",
+  "rule": "As long as bad values are in the minority, the middle value stays within the range of the good ones. // #bad < n/2: min good <= median <= max good"
+ },
+ {
+  "n": 8,
+  "row": 31,
+  "field": "social science",
+  "situation": "Picking seed people to spread an idea",
+  "description": "A few people are chosen in a social network to begin passing on an idea; one can count how many others eventually adopt it. Question: how far can a small chosen group carry the idea through the network?",
+  "rule": "With diminishing returns, always taking the best next item gets at least a fixed large share (about 63 percent) of the best possible. // F(greedy k) >= (1 - (1 - 1/k)^k) F(best k), F monotone submodular"
+ },
+ {
+  "n": 43,
+  "row": 188,
+  "field": "biology and medicine",
+  "situation": "Average lifespan from a survival curve",
+  "description": "Individuals are followed over time, and some die while others are still alive when observation ends. The fraction still alive at each age is recorded. What average lifespan do these partly finished records imply?",
+  "rule": "The average excess over a level is the area under the share-still-above curve beyond that level; from level zero it is the average itself. // E max(X - a, 0) = integral_a^inf P(X > x) dx; a = 0, X >= 0: E[X] = integral_0^inf P(X > x) dx"
+ },
+ {
+  "n": 22,
+  "row": 88,
+  "field": "biology and medicine",
+  "situation": "Matching layer of an ultrasound probe",
+  "description": "A thin layer sits between a piezoelectric crystal and the body, and its thickness and acoustic impedance can be chosen. Sound waves pass through it into tissue. Which layer settings carry sound into tissue well?",
+  "rule": "A layer a quarter wavelength thick, with impedance the geometric mean of its two neighbours, removes the reflection. // z_m = sqrt(z1 z2), thickness = lambda/4"
+ },
+ {
+  "n": 5,
+  "row": 18,
+  "field": "brain and mind",
+  "situation": "Two-interval forced choice hearing accuracy",
+  "description": "A listener hears two short sound intervals on each trial and must say which one holds the target; the share of correct answers is recorded at several sound levels. Question: how small a difference can the ear detect, and what limits it?",
+  "rule": "The area under the hit-versus-false-alarm curve equals the chance that a random signal case scores above a random noise case. // integral H dF = P(X_signal > X_noise), ties count half"
+ },
+ {
+  "n": 26,
+  "row": 107,
+  "field": "biology and medicine",
+  "situation": "Scaffold strand routing in DNA origami",
+  "description": "A long single strand of DNA is folded into a flat shape by short strands that bind at chosen spots. One can choose where the short strands bind and inspect the result. What would one like to know about which paths the long strand can take through the shape?",
+  "rule": "The cheapest closed tour of all links repeats only the cheapest pairing of the unbalanced junctions. // L_min = sum_e c_e + min over pairings M of odd nodes of sum dist(u,v)"
+ },
+ {
+  "n": 38,
+  "row": 163,
+  "field": "economics and finance",
+  "situation": "Risk-neutral pricing of derivatives",
+  "description": "Option contracts pay out depending on the future price of an underlying asset that moves randomly. One can observe the asset price and the market price of the contract. What fair value should such a contract have, and how can it be computed?",
+  "rule": "Weighting each drawn item by its wanted chance over its actual chance of being drawn gives the wanted population's average; with one over the chance of being found it gives the full total. // E_q[f] = E_p[(q/p) f]; Total = sum_i y_i / pi_i"
+ },
+ {
+  "n": 39,
+  "row": 166,
+  "field": "economics and finance",
+  "situation": "Runway landing fees by aircraft size",
+  "description": "Landing fees charged at an airport for each aircraft type, with each aircraft's size and weight recorded. One would like to know how the fee an airline pays changes as aircraft become larger.",
+  "rule": "The cost of each piece is split equally among all who depend on it, and each one's share is the sum over the pieces it uses. // share_i = sum over pieces e used by i of c_e / n_e"
+ },
+ {
+  "n": 36,
+  "row": 150,
+  "field": "engineering",
+  "situation": "Clutch engaging two spinning shafts",
+  "description": "Two shafts spinning at different speeds are joined by a friction clutch that is pressed in gradually, and once it engages the speeds match. What torque is transmitted, and how much energy is lost during engagement?",
+  "rule": "Joining two stores at unlike levels releases half their series capacity times the squared gap. // dE = (1/2) C1 C2/(C1 + C2) (u1 - u2)^2"
+ },
+ {
+  "n": 3,
+  "row": 11,
+  "field": "brain and mind",
+  "situation": "Menu breadth versus depth when scanning for items",
+  "description": "A person searches a hierarchical menu in which each level offers a set number of options before the target appears. One can vary how many options per level and how many levels there are. Which menu layout lets a person find the target fastest?",
+  "rule": "When every level costs its own branching number, the total is least at a branching of e per level. // T(n) = n R^(1/n), least at n = ln R"
+ },
+ {
+  "n": 7,
+  "row": 28,
+  "field": "social science",
+  "situation": "Interviewing random callers until every district answers",
+  "description": "Random phone callers are interviewed one at a time, and each caller's district is recorded across many districts. How many random calls must be made before every district has answered?",
+  "rule": "The expected number of random draws until every equally likely kind has been seen is the number of kinds times its harmonic sum. // E[draws] = M (1 + 1/2 + ... + 1/M)"
+ },
+ {
+  "n": 14,
+  "row": 55,
+  "field": "economics and finance",
+  "situation": "Shareholder resolutions",
+  "description": "A firm has owners who hold different numbers of shares and vote yes or no on proposals put to a meeting. One can choose which proposals to bring and count who supports each. What would one like to know about how such votes come out?",
+  "rule": "The whole acts exactly when the weighted sum of its yes inputs reaches a quota. // y = 1 if sum_i w_i x_i >= q, else 0"
+ },
+ {
+  "n": 29,
+  "row": 120,
+  "field": "earth and climate",
+  "situation": "Error of satellite soil moisture products",
+  "description": "Satellites estimate the water content of surface soil, and ground stations give reference values. We can compare the two across regions and seasons. What we would like to know is how far the satellite values miss the true moisture.",
+  "rule": "Three readings of one thing with independent errors reveal each instrument's own noise. // sigma1^2 = E[(x1 - x2)(x1 - x3)]"
+ },
+ {
+  "n": 47,
+  "row": 204,
+  "field": "physics",
+  "situation": "Estimating a constant from readings with bounded error",
+  "description": "A fixed quantity is read many times, each reading within a known bound of the true value. The number of readings and the bound are set. How precisely can the constant be pinned down from these readings?",
+  "rule": "To make the worst miss as small as possible, choose the point halfway between the two extremes. // argmin_c max_i |x_i - c| = (max x + min x)/2"
+ },
+ {
+  "n": 4,
+  "row": 13,
+  "field": "social science",
+  "situation": "Disagreement between two voters' rankings",
+  "description": "Two people each rank the same set of candidates from first to last. The pairs they order differently can be counted, and agreement measures can be computed. How can one quantify how far apart two rankings are?",
+  "rule": "The fewest neighbour swaps that turn one order into another equals the number of pairs standing in opposite order. // d = #{i < j : pi(i) > pi(j)}"
+ },
+ {
+  "n": 48,
+  "row": 209,
+  "field": "computing",
+  "situation": "Web request latency",
+  "description": "A user's request travels through several servers and networks before a reply returns, and each step takes a variable time. One can measure total round trip times and choose server settings. What would one like to know about what makes the time slow for most users?",
+  "rule": "The average and the middle value never differ by more than one standard deviation. // |mean - median| <= sigma"
+ },
+ {
+  "n": 19,
+  "row": 74,
+  "field": "engineering",
+  "situation": "Wireless power transfer between resonant coils",
+  "description": "Two resonant coils, one transmitting and one receiving, separated by an air gap; one can vary the gap, the frequency and the coil shapes and measure the power delivered to the load. Question: how efficiently can power cross the gap, and what limits it?",
+  "rule": "The best efficiency of a coupled converter, relative to the loss-free limit, depends on one coupling number only. // eta_max / eta_reversible = (sqrt(1+M) - 1) / (sqrt(1+M) + 1)"
+ },
+ {
+  "n": 11,
+  "row": 42,
+  "field": "social science",
+  "situation": "Disagreements among voters across yes-no questions",
+  "description": "Voters each answer yes or no to a set of questions, so every pair of voters agrees on some questions and disagrees on others; the disagreements can be counted for every pair. Question: what overall pattern do these disagreement counts form across a real electorate?",
+  "rule": "The total separation over all pairs is the sum, over dividers, of the number on one side times the number on the other. // sum_{pairs} d(i,j) = sum_e k_e (N - k_e)"
+ },
+ {
+  "n": 32,
+  "row": 135,
+  "field": "earth and climate",
+  "situation": "Temperature agreement between three weather stations",
+  "description": "Three stations record temperatures at nearby sites over the same days. Measured: daily readings from each. Question: how closely do the three records agree, and which station can be trusted when they disagree?",
+  "rule": "Two strong correlations confine the third to a narrow band. // |r13 - r12 r23| <= sqrt((1 - r12^2)(1 - r23^2))"
+ },
+ {
+  "n": 42,
+  "row": 177,
+  "field": "physics",
+  "situation": "Wick contractions of quantum field operators",
+  "description": "Products of quantum field operators can be grouped into pairs, and each pair gives a contraction. What is the closed expression obtained by summing every possible pairing of a product of such operators?",
+  "rule": "An even set can be fully paired up in as many ways as the product of the odd numbers below its size. // W = (2n-1)!! = 1*3*5*...*(2n-1)"
+ },
+ {
+  "n": 17,
+  "row": 65,
+  "field": "biology and medicine",
+  "situation": "Microbe growth on sugar with maintenance need",
+  "description": "Microbes are grown in a broth where sugar is the only food, and they also use some energy just to stay alive. One can set the sugar supply and measure their growth. What would one like to know about how fast they can grow under these conditions?",
+  "rule": "Output is zero up to a fixed upkeep, then a fixed share of the surplus. // y = k max(0, x - m)"
+ },
+ {
+  "n": 30,
+  "row": 125,
+  "field": "ecology",
+  "situation": "Evenness of species abundances",
+  "description": "A community has several species, each with some number of individuals, and the counts can be spread across the species in many patterns. One can sample the community and measure how the counts are distributed. What would one like to know about how to compare communities by this spread?",
+  "rule": "A transfer from a larger to a smaller holder, no greater than their gap, never raises a total of upward-curving terms. // x_i > x_j, 0 < d <= x_i - x_j: f(x_i-d) + f(x_j+d) <= f(x_i) + f(x_j), f convex"
+ },
+ {
+  "n": 23,
+  "row": 91,
+  "field": "economics and finance",
+  "situation": "Size of a public park",
+  "description": "A city sets aside land for a park, which brings benefits to residents and uses land and money. Each added area adds both. What area should the park have?",
+  "rule": "A level enjoyed jointly by all is best where the summed marginal gains of all users equal the marginal cost. // sum_i B_i'(g) = C'(g)"
+ },
+ {
+  "n": 10,
+  "row": 37,
+  "field": "engineering",
+  "situation": "Cross-correlating two amplifiers to reveal source noise",
+  "description": "Two amplifiers record the same source signal, and each adds its own electronic noise. From their shared fluctuations, how much of the measured variation comes from the common source itself?",
+  "rule": "For two copies with equal private noise, the shared variance is their covariance and the private variance is half the mean squared difference. // V_shared = cov(x,y); V_private = E(x-y)^2 / 2"
+ },
+ {
+  "n": 25,
+  "row": 102,
+  "field": "chemistry",
+  "situation": "Outlying titration among a few replicates",
+  "description": "Repeated titrations of the same solution give slightly different volumes, and one reading lies far from the others. The replicate values and their spread can be recorded. How should one decide whether that odd reading may be discarded?",
+  "rule": "No member of a group of n can lie further from the mean than the square root of n minus one standard deviations. // |x_i - mean| <= sigma sqrt(n - 1), sigma with divisor n"
+ }
+]

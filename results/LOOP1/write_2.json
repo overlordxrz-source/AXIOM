@@ -1,0 +1,170 @@
+[
+ {
+  "n": 16,
+  "field": "chemistry",
+  "situation": "Possible compositions of short peptides",
+  "description": "Short chains are built from a set of amino acids, and each chain's sequence and length can be listed. How many distinct short peptides exist at each length, and how can that count be found?",
+  "rule": "The number of ways to share n identical units among k labelled kinds is one fixed count. // W = C(n + k - 1, n)"
+ },
+ {
+  "n": 12,
+  "field": "social science",
+  "situation": "Entry fee at an overcrowded national park",
+  "description": "A national park with an entry fee, where visitor numbers respond to the fee and to crowding. Managers can set the fee and measure visitors and congestion. What fee should be charged to balance visitors' enjoyment against the park's costs?",
+  "rule": "The best toll equals the harm one more user does to all the others; with it, selfish choice becomes the best choice for all. // toll = x c'(x), since c(x) + x c'(x) = d(x c(x))/dx"
+ },
+ {
+  "n": 46,
+  "field": "economics and finance",
+  "situation": "Some borrower in a loan pool defaults",
+  "description": "A pool of loans is made to many borrowers, and each borrower may fail to repay. Given the chance of each failure and the links between borrowers, what is the chance that at least one borrower defaults?",
+  "rule": "The chance that at least one of several mishaps happens never exceeds the sum of their separate chances, however they depend on each other. // P(E1 or ... or En) <= min(1, sum p_i)"
+ },
+ {
+  "n": 45,
+  "field": "social science",
+  "situation": "Polarisation of opinions on a fixed scale",
+  "description": "Individuals hold opinions on a fixed scale and move closer to or further from one another in pairwise exchanges. One can measure how spread out the opinions become over time. What would one like to know about how that spread develops?",
+  "rule": "The variance of a bounded quantity with a given mean is largest when all values sit at the two ends. // var(x) <= (U - mean)(mean - L), L <= x <= U"
+ },
+ {
+  "n": 44,
+  "field": "engineering",
+  "situation": "Bolted joint giving way in shear",
+  "description": "Steel bolts clamp two plates together, and the plates are pushed sideways against the bolts. We can choose bolt size, number and clamp force, and measure the load at which the joint slips or a bolt breaks. What load will make the joint fail?",
+  "rule": "Sliding starts when the sideways push exceeds a fixed share of the pressing force. // stick while |T| <= mu N"
+ },
+ {
+  "n": 31,
+  "field": "biology and medicine",
+  "situation": "Two gene copies complementing along a pathway",
+  "description": "A pathway needs products from two genes, and each copy of a gene can be altered independently. Mutant combinations are tested for function. When does losing one copy of each gene together disrupt the pathway?",
+  "rule": "When all parts are needed, backing up every part is at least as safe as backing up the whole chain. // (1 - (1-p)^2)^n >= 1 - (1 - p^n)^2"
+ },
+ {
+  "n": 6,
+  "field": "economics and finance",
+  "situation": "Deadweight loss of a tax",
+  "description": "A tax is placed on a good bought and sold in a market, and buyers and sellers each change how much they trade. Measured: the tax rate and quantity traded. Question: how much value is lost to the economy that nobody collects as revenue?",
+  "rule": "Work done against a resistance that rises in proportion is half the final force times the distance. // W = F x / 2 = k x^2 / 2"
+ },
+ {
+  "n": 21,
+  "field": "brain and mind",
+  "situation": "Explaining away in causal reasoning",
+  "description": "Several possible causes can produce the same observed effect. Learning that one cause is present changes how strongly one believes the others. How does confirming one cause change belief in the other causes?",
+  "rule": "Among cases kept because at least one of two independent features is present, the two features look opposed. // A, B independent, C = A or B: P(A|B,C) = P(A) < P(A|C)"
+ },
+ {
+  "n": 41,
+  "field": "engineering",
+  "situation": "Equal illuminance spot between two street lamps",
+  "description": "Two street lamps of different brightness on a road, with a point between them where the light falling on the road is equally bright from both. One would like to know where that point lies, given the lamps' heights and positions.",
+  "rule": "Two inverse-square sources balance at the point where the distances go as the square roots of the strengths. // d1/d2 = sqrt(S1/S2), d1 + d2 = D"
+ },
+ {
+  "n": 37,
+  "field": "chemistry",
+  "situation": "Yields of parallel first steps under stronger irradiation",
+  "description": "Light-driven reactions start from one molecule and branch into several competing first products. Set: light intensity and wavelength. Measured: the share of each product formed. Question: what fraction of the reaction goes down each first branch?",
+  "rule": "Two quantities that both rise with one shared driver are never negatively related. // cov(f(Z), g(Z)) >= 0 for increasing f and g"
+ },
+ {
+  "n": 28,
+  "field": "earth and climate",
+  "situation": "Days a river runs far above mean discharge",
+  "description": "A river's daily flow varies around its long-term average from day to day. How many days in a year does the flow exceed a threshold set well above that average, and how are those days spread through the year?",
+  "rule": "At most one in k can hold k times the average or more. // x >= 0: share{x >= k mean} <= 1/k"
+ },
+ {
+  "n": 13,
+  "field": "economics and finance",
+  "situation": "Benchmark rate taken from dealer quotes",
+  "description": "A benchmark interest rate is built from bank quotes, many with no trades behind them. We can compare quotes with actual transactions. What we would like to know is how reliable the published rate is.",
+  "rule": "As long as bad values are in the minority, the middle value stays within the range of the good ones. // #bad < n/2: min good <= median <= max good"
+ },
+ {
+  "n": 43,
+  "field": "biology and medicine",
+  "situation": "Average lifespan from a survival curve",
+  "description": "Individuals are followed over time, and some die while others are still alive when observation ends. The fraction still alive at each age is recorded. What average lifespan do these partly finished records imply?",
+  "rule": "The average excess over a level is the area under the share-still-above curve beyond that level; from level zero it is the average itself. // E max(X - a, 0) = integral_a^inf P(X > x) dx; a = 0, X >= 0: E[X] = integral_0^inf P(X > x) dx"
+ },
+ {
+  "n": 5,
+  "field": "brain and mind",
+  "situation": "Two-interval forced choice hearing accuracy",
+  "description": "A listener hears two short sound intervals on each trial and must say which one holds the target; the share of correct answers is recorded at several sound levels. Question: how small a difference can the ear detect, and what limits it?",
+  "rule": "The area under the hit-versus-false-alarm curve equals the chance that a random signal case scores above a random noise case. // integral H dF = P(X_signal > X_noise), ties count half"
+ },
+ {
+  "n": 38,
+  "field": "economics and finance",
+  "situation": "Risk-neutral pricing of derivatives",
+  "description": "Option contracts pay out depending on the future price of an underlying asset that moves randomly. One can observe the asset price and the market price of the contract. What fair value should such a contract have, and how can it be computed?",
+  "rule": "Weighting each drawn item by its wanted chance over its actual chance of being drawn gives the wanted population's average; with one over the chance of being found it gives the full total. // E_q[f] = E_p[(q/p) f]; Total = sum_i y_i / pi_i"
+ },
+ {
+  "n": 36,
+  "field": "engineering",
+  "situation": "Clutch engaging two spinning shafts",
+  "description": "Two shafts spinning at different speeds are joined by a friction clutch that is pressed in gradually, and once it engages the speeds match. What torque is transmitted, and how much energy is lost during engagement?",
+  "rule": "Joining two stores at unlike levels releases half their series capacity times the squared gap. // dE = (1/2) C1 C2/(C1 + C2) (u1 - u2)^2"
+ },
+ {
+  "n": 7,
+  "field": "social science",
+  "situation": "Interviewing random callers until every district answers",
+  "description": "Random phone callers are interviewed one at a time, and each caller's district is recorded across many districts. How many random calls must be made before every district has answered?",
+  "rule": "The expected number of random draws until every equally likely kind has been seen is the number of kinds times its harmonic sum. // E[draws] = M (1 + 1/2 + ... + 1/M)"
+ },
+ {
+  "n": 29,
+  "field": "earth and climate",
+  "situation": "Error of satellite soil moisture products",
+  "description": "Satellites estimate the water content of surface soil, and ground stations give reference values. We can compare the two across regions and seasons. What we would like to know is how far the satellite values miss the true moisture.",
+  "rule": "Three readings of one thing with independent errors reveal each instrument's own noise. // sigma1^2 = E[(x1 - x2)(x1 - x3)]"
+ },
+ {
+  "n": 4,
+  "field": "social science",
+  "situation": "Disagreement between two voters' rankings",
+  "description": "Two people each rank the same set of candidates from first to last. The pairs they order differently can be counted, and agreement measures can be computed. How can one quantify how far apart two rankings are?",
+  "rule": "The fewest neighbour swaps that turn one order into another equals the number of pairs standing in opposite order. // d = #{i < j : pi(i) > pi(j)}"
+ },
+ {
+  "n": 19,
+  "field": "engineering",
+  "situation": "Wireless power transfer between resonant coils",
+  "description": "Two resonant coils, one transmitting and one receiving, separated by an air gap; one can vary the gap, the frequency and the coil shapes and measure the power delivered to the load. Question: how efficiently can power cross the gap, and what limits it?",
+  "rule": "The best efficiency of a coupled converter, relative to the loss-free limit, depends on one coupling number only. // eta_max / eta_reversible = (sqrt(1+M) - 1) / (sqrt(1+M) + 1)"
+ },
+ {
+  "n": 32,
+  "field": "earth and climate",
+  "situation": "Temperature agreement between three weather stations",
+  "description": "Three stations record temperatures at nearby sites over the same days. Measured: daily readings from each. Question: how closely do the three records agree, and which station can be trusted when they disagree?",
+  "rule": "Two strong correlations confine the third to a narrow band. // |r13 - r12 r23| <= sqrt((1 - r12^2)(1 - r23^2))"
+ },
+ {
+  "n": 17,
+  "field": "biology and medicine",
+  "situation": "Microbe growth on sugar with maintenance need",
+  "description": "Microbes are grown in a broth where sugar is the only food, and they also use some energy just to stay alive. One can set the sugar supply and measure their growth. What would one like to know about how fast they can grow under these conditions?",
+  "rule": "Output is zero up to a fixed upkeep, then a fixed share of the surplus. // y = k max(0, x - m)"
+ },
+ {
+  "n": 23,
+  "field": "economics and finance",
+  "situation": "Size of a public park",
+  "description": "A city sets aside land for a park, which brings benefits to residents and uses land and money. Each added area adds both. What area should the park have?",
+  "rule": "A level enjoyed jointly by all is best where the summed marginal gains of all users equal the marginal cost. // sum_i B_i'(g) = C'(g)"
+ },
+ {
+  "n": 25,
+  "field": "chemistry",
+  "situation": "Outlying titration among a few replicates",
+  "description": "Repeated titrations of the same solution give slightly different volumes, and one reading lies far from the others. The replicate values and their spread can be recorded. How should one decide whether that odd reading may be discarded?",
+  "rule": "No member of a group of n can lie further from the mean than the square root of n minus one standard deviations. // |x_i - mean| <= sigma sqrt(n - 1), sigma with divisor n"
+ }
+]

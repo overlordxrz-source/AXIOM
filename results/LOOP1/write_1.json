@@ -1,0 +1,170 @@
+[
+ {
+  "n": 15,
+  "field": "biology and medicine",
+  "situation": "Peptide identification with reversed protein sequences",
+  "description": "Mass spectra are matched against a database of protein sequences, including reversed decoy sequences. Each candidate match receives a score, and a cutoff decides which identifications are accepted. Which cutoff keeps wrong identifications rare?",
+  "rule": "Hits on matched empty decoys, scaled by numbers, estimate the false ones among the real hits. // E[false hits above c] = (n_real_null / n_decoy) E[decoy hits above c]"
+ },
+ {
+  "n": 40,
+  "field": "social science",
+  "situation": "Members quitting a community as friends leave",
+  "description": "Members of a community, each with friends inside it. When friends leave, members may also leave. How many members leave in total, and does quitting spread through the community?",
+  "rule": "Repeatedly removing members with too few partners leaves the largest self-supporting set, whatever the order of removal. // core = largest S with |N(i) in S| >= k for every i in S"
+ },
+ {
+  "n": 1,
+  "field": "chemistry",
+  "situation": "Dimers adsorbing until no adjacent sites remain",
+  "description": "Pairs of molecules land on a grid of surface spots, each covering two neighbouring spots, and no spot can be used twice. The arrangements reached by random arrival can be counted. How many spots are left empty at the end?",
+  "rule": "Any pairing that cannot be extended reaches at least half the largest possible number of pairs. // |M_maximal| >= |M_max| / 2"
+ },
+ {
+  "n": 34,
+  "field": "economics and finance",
+  "situation": "Upstreamness of industries in supply chains",
+  "description": "Industries sit in chains where goods pass from raw inputs through many stages to final buyers. Input-output tables let us place each industry along these chains. What we would like to know is where each industry sits in them.",
+  "rule": "Each member's rank is one plus the weighted mean rank of those it is linked to, with the outside counted as rank zero. // h_i = 1 + sum_j w_ij h_j, sum_j w_ij <= 1"
+ },
+ {
+  "n": 18,
+  "field": "engineering",
+  "situation": "Nested triple-voting redundancy",
+  "description": "Three copies of a unit vote on each output, and this voting is repeated in layers, with each level's output feeding the next. The number of layers and copies can be set. How reliable is the final output when components fail?",
+  "rule": "With nested bare majorities, the smallest share that prevails is the product of the majority fractions of the levels. // f_min = product over levels l of (floor(n_l/2)+1)/n_l"
+ },
+ {
+  "n": 2,
+  "field": "chemistry",
+  "situation": "Maximum size of a branched dendrimer molecule",
+  "description": "A tree-like molecule grows by adding branches at each generation of building blocks; we can choose the number of generations and the branching pattern. What is the largest size such a branched molecule can reach?",
+  "rule": "A limited number of links per member caps how many can lie within k steps. // n(k) <= 1 + d * sum_{i=0}^{k-1} (d-1)^i"
+ },
+ {
+  "n": 33,
+  "field": "biology and medicine",
+  "situation": "Walk-in patients seeing a single doctor",
+  "description": "Patients arrive without appointments at a clinic where one doctor sees each patient for a varying time. Waiting time and queue length can be measured. Which arrival pattern or scheduling keeps waiting acceptable?",
+  "rule": "With random arrivals at one server, the mean wait grows as busy share over idle share, and more when service is irregular. // W = rho S (1 + c^2) / (2 (1 - rho))"
+ },
+ {
+  "n": 35,
+  "field": "biology and medicine",
+  "situation": "Flexible regions of folded proteins",
+  "description": "Parts of a folded protein chain move more than others, and each part has a measured amount of movement. Which parts are mobile, and what determines how mobile each one is?",
+  "rule": "Free motions minus locked-in stresses equals freedoms minus constraints. // F - S = d N - E - r, r rigid-body motions"
+ },
+ {
+  "n": 27,
+  "field": "brain and mind",
+  "situation": "Reading a stimulus from a neuron population",
+  "description": "A group of neurons responds to a stimulus with noisy spike counts. How accurately can the stimulus be decoded from the joint activity of the population?",
+  "rule": "No unbiased estimate scatters less than one over the information in the data. // var(estimate) >= 1/I(theta), I = E[(d ln p / d theta)^2]"
+ },
+ {
+  "n": 20,
+  "field": "economics and finance",
+  "situation": "Regrading a loan between credit classes",
+  "description": "A bank sorts loans into credit-quality classes, and a loan can be moved to another class when its borrower's record changes. Each class carries its own capital charge and yield. What rule should decide when a loan is moved?",
+  "rule": "Moving a member whose value lies between two group averages from the higher group to the lower one raises both averages (the reverse move lowers both). // mean_A < x < mean_B: move x from B to A, then mean_A and mean_B both rise"
+ },
+ {
+  "n": 24,
+  "field": "economics and finance",
+  "situation": "Consolidating freight lots under handling charges",
+  "description": "Small freight lots can be merged into full loads, and each handling step adds a fee. Lot sizes and fees can be measured. What is the best way to group lots into shipments?",
+  "rule": "The cheapest way to merge everything into one, when each merge costs the combined size, is always to join the two smallest (or, reversed, to split in that pattern). // min sum_i w_i depth_i over binary merge trees; merge the two smallest w repeatedly"
+ },
+ {
+  "n": 9,
+  "field": "economics and finance",
+  "situation": "Workers specialising when practice pays increasingly",
+  "description": "Workers repeat a set of tasks and gain skill from practice, and firms can choose how to split the work among them. Which split of tasks would firms settle on, and what would it produce?",
+  "rule": "With rising returns, the best division of a fixed total gives everything to one use. // f convex, f(0) = 0: max sum f(x_i) with sum x_i = X is f(X)"
+ },
+ {
+  "n": 8,
+  "field": "social science",
+  "situation": "Picking seed people to spread an idea",
+  "description": "A few people are chosen in a social network to begin passing on an idea; one can count how many others eventually adopt it. Question: how far can a small chosen group carry the idea through the network?",
+  "rule": "With diminishing returns, always taking the best next item gets at least a fixed large share (about 63 percent) of the best possible. // F(greedy k) >= (1 - (1 - 1/k)^k) F(best k), F monotone submodular"
+ },
+ {
+  "n": 22,
+  "field": "biology and medicine",
+  "situation": "Matching layer of an ultrasound probe",
+  "description": "A thin layer sits between a piezoelectric crystal and the body, and its thickness and acoustic impedance can be chosen. Sound waves pass through it into tissue. Which layer settings carry sound into tissue well?",
+  "rule": "A layer a quarter wavelength thick, with impedance the geometric mean of its two neighbours, removes the reflection. // z_m = sqrt(z1 z2), thickness = lambda/4"
+ },
+ {
+  "n": 26,
+  "field": "biology and medicine",
+  "situation": "Scaffold strand routing in DNA origami",
+  "description": "A long single strand of DNA is folded into a flat shape by short strands that bind at chosen spots. One can choose where the short strands bind and inspect the result. What would one like to know about which paths the long strand can take through the shape?",
+  "rule": "The cheapest closed tour of all links repeats only the cheapest pairing of the unbalanced junctions. // L_min = sum_e c_e + min over pairings M of odd nodes of sum dist(u,v)"
+ },
+ {
+  "n": 39,
+  "field": "economics and finance",
+  "situation": "Runway landing fees by aircraft size",
+  "description": "Landing fees charged at an airport for each aircraft type, with each aircraft's size and weight recorded. One would like to know how the fee an airline pays changes as aircraft become larger.",
+  "rule": "The cost of each piece is split equally among all who depend on it, and each one's share is the sum over the pieces it uses. // share_i = sum over pieces e used by i of c_e / n_e"
+ },
+ {
+  "n": 3,
+  "field": "brain and mind",
+  "situation": "Menu breadth versus depth when scanning for items",
+  "description": "A person searches a hierarchical menu in which each level offers a set number of options before the target appears. One can vary how many options per level and how many levels there are. Which menu layout lets a person find the target fastest?",
+  "rule": "When every level costs its own branching number, the total is least at a branching of e per level. // T(n) = n R^(1/n), least at n = ln R"
+ },
+ {
+  "n": 14,
+  "field": "economics and finance",
+  "situation": "Shareholder resolutions",
+  "description": "A firm has owners who hold different numbers of shares and vote yes or no on proposals put to a meeting. One can choose which proposals to bring and count who supports each. What would one like to know about how such votes come out?",
+  "rule": "The whole acts exactly when the weighted sum of its yes inputs reaches a quota. // y = 1 if sum_i w_i x_i >= q, else 0"
+ },
+ {
+  "n": 47,
+  "field": "physics",
+  "situation": "Estimating a constant from readings with bounded error",
+  "description": "A fixed quantity is read many times, each reading within a known bound of the true value. The number of readings and the bound are set. How precisely can the constant be pinned down from these readings?",
+  "rule": "To make the worst miss as small as possible, choose the point halfway between the two extremes. // argmin_c max_i |x_i - c| = (max x + min x)/2"
+ },
+ {
+  "n": 48,
+  "field": "computing",
+  "situation": "Web request latency",
+  "description": "A user's request travels through several servers and networks before a reply returns, and each step takes a variable time. One can measure total round trip times and choose server settings. What would one like to know about what makes the time slow for most users?",
+  "rule": "The average and the middle value never differ by more than one standard deviation. // |mean - median| <= sigma"
+ },
+ {
+  "n": 11,
+  "field": "social science",
+  "situation": "Disagreements among voters across yes-no questions",
+  "description": "Voters each answer yes or no to a set of questions, so every pair of voters agrees on some questions and disagrees on others; the disagreements can be counted for every pair. Question: what overall pattern do these disagreement counts form across a real electorate?",
+  "rule": "The total separation over all pairs is the sum, over dividers, of the number on one side times the number on the other. // sum_{pairs} d(i,j) = sum_e k_e (N - k_e)"
+ },
+ {
+  "n": 42,
+  "field": "physics",
+  "situation": "Wick contractions of quantum field operators",
+  "description": "Products of quantum field operators can be grouped into pairs, and each pair gives a contraction. What is the closed expression obtained by summing every possible pairing of a product of such operators?",
+  "rule": "An even set can be fully paired up in as many ways as the product of the odd numbers below its size. // W = (2n-1)!! = 1*3*5*...*(2n-1)"
+ },
+ {
+  "n": 30,
+  "field": "ecology",
+  "situation": "Evenness of species abundances",
+  "description": "A community has several species, each with some number of individuals, and the counts can be spread across the species in many patterns. One can sample the community and measure how the counts are distributed. What would one like to know about how to compare communities by this spread?",
+  "rule": "A transfer from a larger to a smaller holder, no greater than their gap, never raises a total of upward-curving terms. // x_i > x_j, 0 < d <= x_i - x_j: f(x_i-d) + f(x_j+d) <= f(x_i) + f(x_j), f convex"
+ },
+ {
+  "n": 10,
+  "field": "engineering",
+  "situation": "Cross-correlating two amplifiers to reveal source noise",
+  "description": "Two amplifiers record the same source signal, and each adds its own electronic noise. From their shared fluctuations, how much of the measured variation comes from the common source itself?",
+  "rule": "For two copies with equal private noise, the shared variance is their covariance and the private variance is half the mean squared difference. // V_shared = cov(x,y); V_private = E(x-y)^2 / 2"
+ }
+]
