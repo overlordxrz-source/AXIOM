@@ -1,0 +1,25 @@
+# NAT1: does a partner that nobody wrote for it fill in a missing rule? (registered 27 December 2026, 18:37, before any rule was cut out; forecasts #515 to #517; pilot)
+**Fundamental question:** HRLR. On the list as *never done: a note not written from the answer fills in a missing rule.* RATE1 found that two freely written notes from different fields sometimes tell the same rule. Is that only an opinion of two judges, or can a solver *do* something with it?
+**Nearest tried:** [HOLE1](HOLE1.md) (22 of 41 with a fitting far note, alone 11), different now: there the far notes were written *from* the missing rules; here nobody knew of any pair. [RATE1](RATE1.md) only counted. BLIND1: free notes against 38 given rules, 0 of 40.
+**Why before a better finder** (RATE1 registered "first the finder" for THIN): if the *true* partner, handed over, does not help, no finder is worth building. No shelf and no finder take part here, so that decision is prepared, not overruled.
+**Competing explanations:** the solver knows such rules anyway (own ideas); any other note loosens its thinking (note by lot); a note with the same words does as well (nearest by shared words).
+
+## Run ([program](../../experiments/rate1/nat1.py) with all prompts)
+1. **Material:** the 25 notes of RATE1's 17 confirmed pairs, 11 rules. One Opus call takes the shared rule out of each note; it sees the rule in general words, not the partner. I read the cuts *before* the solver is asked; a note whose rest still tells the rule is struck and named here.
+2. **Solver alone first:** Haiku 5.5 names three rules for each hole, twice, in 8 calls; notes of one rule never share a call.
+3. **Two judges** (Sonnet, Opus), blind to the arm, say which of the three states the rule. *Found* = both say one does.
+4. **NO ROOM**, and the end: fewer than 8 notes or fewer than 5 rules in which neither draw found it. Otherwise **ROOM**: those notes, at most two for each rule by lot, go on.
+5. **Four arms, twice each, same calls and grouping rule:** *again* (nothing), *partner* (one partner, by lot if there are several), *words* (nearest by shared words among notes that no judge called SAME or PART and that belong to none of the 11 rules), *lot* (one such note by lot). The solver is told that the other note may or may not help. Judged as in 3, all arms mixed.
+
+## Reading (share found, the *rule* is the cluster, t with rules less one)
+**PARTNER FILLS IT:** partner less again at least .25 and partner less lot at least .15, both lower ends above 0. **NO:** upper end of partner less again below .25. Else **NOT SETTLED.** Beside, no label: words against again; the first place alone; either judge.
+On made-up solvers with 7 rules the label FILLS comes in 0% if the partner does nothing, 30% if it lifts .1 to .4, 86% to .6; NO in 76% if it does nothing.
+
+|outcome|what changes|
+|---|---|
+|NO ROOM|free notes about known trades hold nothing this solver would not think of. No larger shelf of such notes; the material must hold rules the solver cannot know|
+|PARTNER FILLS IT|the link is worth something once found. Next: a shelf of a thousand notes or more with finders side by side: a large model that reads everything, step 29, step 0, shared words, lot, with every token charged|
+|NO|the likeness that judges see is no help to this solver; no finder is built for it|
+
+**Limits known now:** only 4 of the 11 rules join really far fields, so nothing general can be said about far links; the partner is handed over, finding it costs nothing here; pairs were chosen because judges called them the same, so a yes says that the solver *takes up* an unmarked relative, not that relatives are common; the solver is a small model of the family that wrote and judged; one note in view, not six.
+**Void:** a call without a usable answer or with a stray tool is asked once more. **Cost:** 1 + 8 + 2 calls, then 16 + 2.
