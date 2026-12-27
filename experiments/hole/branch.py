@@ -15,7 +15,7 @@ def back(*wf):
         o.append(dict(user=u, answer=(so or hb or txt or [None])[-1], tokens=sum(m.values()), read=inn[0] if inn else 0, tools=[q["name"] for q in use if q["name"] not in ("SubagentHandback", "StructuredOutput")], frame=frame(D)))
     return o
 def rules(t, n):
-    g = {int(m[1]): m[2] for m in re.finditer(r"(?ms)^\W*D(?:ESCRIPTION)?\s*(\d+)\W*?$(.*?)(?=^\W*D(?:ESCRIPTION)?\s*\d+\W*?$|\Z)", t or "")}; return [[m[1].strip() for m in re.finditer(r"(?m)^\s*\**\d+[.)]\**\s*(.+)$", g.get(i, ""))][:6] for i in range(1, n + 1)], [(re.search(r"LINKS\W*?:(.*)", g.get(i, "")) or ["", ""])[1].strip() for i in range(1, n + 1)]
+    g = {int(m[1]): m[2] for m in re.finditer(r"(?ms)^\W*(?:D(?:ESCRIPTION)?)?\s*(\d+)\W*?$(.*?)(?=^\W*(?:D(?:ESCRIPTION)?)?\s*\d+\W*?$|\Z)", t or "")}; return [[m[1].strip() for m in re.finditer(r"(?m)^\s*\**\d+[.)]\**\s*(.+)$", g.get(i, ""))][:6] for i in range(1, n + 1)], [(re.search(r"LINKS\W*?:(.*)", g.get(i, "")) or ["", ""])[1].strip() for i in range(1, n + 1)]
 def morelists():
     r = random.Random("hole1 more lists"); P = []
     for d in (3, 4, 5):

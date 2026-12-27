@@ -1,0 +1,11 @@
+controls: odd number of ones ['sum of three'] | exactly one [] | not all alike [] | if a and b then c ['smaller'] | at least two ['larger', 'majority']
+rules 255 | no combining operation (hard) 54
+1 allowed combinations:  8 rules, hard  0; {'smaller': 8, 'larger': 8, 'majority': 8, 'sum of three': 8} | only by sums 0 | only by comparing 0
+2 allowed combinations: 28 rules, hard  0; {'smaller': 19, 'larger': 19, 'majority': 28, 'sum of three': 28} | only by sums 0 | only by comparing 0
+3 allowed combinations: 56 rules, hard  8; {'smaller': 27, 'larger': 27, 'majority': 48, 'sum of three': 0} | only by sums 0 | only by comparing 48
+4 allowed combinations: 70 rules, hard 18; {'smaller': 28, 'larger': 28, 'majority': 44, 'sum of three': 14} | only by sums 2 | only by comparing 38
+5 allowed combinations: 56 rules, hard 18; {'smaller': 22, 'larger': 22, 'majority': 24, 'sum of three': 0} | only by sums 0 | only by comparing 38
+6 allowed combinations: 28 rules, hard 10; {'smaller': 12, 'larger': 12, 'majority': 12, 'sum of three': 0} | only by sums 0 | only by comparing 18
+7 allowed combinations:  8 rules, hard  0; {'smaller': 4, 'larger': 4, 'majority': 0, 'sum of three': 0} | only by sums 0 | only by comparing 8
+8 allowed combinations:  1 rules, hard  0; {'smaller': 1, 'larger': 1, 'majority': 1, 'sum of three': 1} | only by sums 0 | only by comparing 0
+groups with the same outward look (number of combinations and how many ones each has) 63 | holding both easy and hard rules 5 with 45 of 255 rules | best guess from the look right in 240 of 255 | always saying the more frequent 201
