@@ -1,0 +1,11 @@
+1. where in the table does knowing the build help most?  blind/build per size, density and price, mean over kinds, eight largest
+   (blind/build, blind/look, things, conditions per thing, price) [(1.116, 1.124, 12, 2, 10), (1.107, 1.093, 48, 3, 10), (1.105, 1.096, 192, 2, 10000), (1.093, 1.062, 12, 3, 10), (1.073, 1.113, 192, 3, 10), (1.052, 1.03, 12, 1.5, 100), (1.044, 1.092, 192, 3, 10000), (1.038, 1.052, 12, 1, 100)]
+2. one habit for all: follow; probe only if a question costs 1,000 looks or more; ask all if it costs 1
+   price     1: ask all  mean 1.006, dearest kind 1.07, kinds above 1.10: 0 of 78
+   price    10: follow   mean 1.110, dearest kind 1.48, kinds above 1.10: 26 of 78
+   price   100: follow   mean 1.041, dearest kind 1.29, kinds above 1.10: 9 of 78
+   price  1000: probe    mean 1.082, dearest kind 2.02, kinds above 1.10: 13 of 78
+   price 10000: probe    mean 1.203, dearest kind 8.14, kinds above 1.10: 10 of 78
+3. 'budget' against all-knowing: largest single bill per price {1: 14.0, 10: 3.46, 100: 2.87, 1000: 3.15, 10000: 7.36}
+   following itself stopped once it has cost as much as asking everything: largest single bill against the all-knowing one {1: 3.92, 10: 2.17, 100: 4.62, 1000: 40.62, 10000: 400.62}
+4. all kinds of build equally frequent instead of all rules: blind/build {1: 1.001, 10: 1.039, 100: 1.068, 1000: 1.087, 10000: 1.081}

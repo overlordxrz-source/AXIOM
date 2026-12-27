@@ -1,0 +1,33 @@
+kinds of rule 78 {'sums and others': 17, 'comparing only': 41, 'none': 18, 'sums only': 2} | cells 15 | puzzles 7894 | capped searches 104
+bill as a multiple of the all-knowing solver's, mean over kinds of rule
+question = 1 looks | ask all 1.01, follow 4.76, probe 10.52, search 136.13, equations 3.58, equations+follow 7.66, budget 5.21
+     chooser: blind 1.006, look (number of allowed combinations) 1.004, build (kept by which operations) 1.005 | blind/build 1.001 [1.000, 1.003] look/build 1.000 [0.995, 1.003] blind/look 1.002 [1.000, 1.006]
+     by build: sums only: best ask all, blind 1.00, look 1.00, build 1.00 | sums and others: best ask all, blind 1.02, look 1.01, build 1.02 | comparing only: best ask all, blind 1.00, look 1.00, build 1.00 | none: best ask all, blind 1.00, look 1.00, build 1.00
+question = 10 looks | ask all 1.66, follow 1.11, probe 1.82, search 16.46, equations 1.44, equations+follow 1.66, budget 1.60
+     chooser: blind 1.108, look (number of allowed combinations) 1.057, build (kept by which operations) 1.081 | blind/build 1.024 [1.003, 1.047] look/build 0.977 [0.957, 0.996] blind/look 1.048 [1.022, 1.078]
+     by build: sums only: best follow, blind 1.10, look 1.11, build 1.00 | sums and others: best follow, blind 1.13, look 1.09, build 1.09 | comparing only: best equations, blind 1.13, look 1.05, build 1.10 | none: best follow, blind 1.04, look 1.03, build 1.04
+question = 100 looks | ask all 5.13, follow 1.04, probe 1.21, search 4.58, equations 2.33, equations+follow 1.34, budget 1.47
+     chooser: blind 1.041, look (number of allowed combinations) 1.034, build (kept by which operations) 1.031 | blind/build 1.010 [1.002, 1.025] look/build 1.004 [0.995, 1.013] blind/look 1.006 [0.998, 1.016]
+     by build: sums only: best follow, blind 1.28, look 1.14, build 1.02 | sums and others: best follow, blind 1.02, look 1.02, build 1.02 | comparing only: best follow, blind 1.02, look 1.02, build 1.02 | none: best follow, blind 1.07, look 1.07, build 1.06
+question = 1000 looks | ask all 13.64, follow 1.17, probe 1.08, search 1.53, equations 3.47, equations+follow 1.22, budget 1.18
+     chooser: blind 1.044, look (number of allowed combinations) 1.037, build (kept by which operations) 1.030 | blind/build 1.014 [1.001, 1.033] look/build 1.007 [0.997, 1.018] blind/look 1.007 [0.996, 1.021]
+     by build: sums only: best equations, blind 1.36, look 1.13, build 1.03 | sums and others: best follow, blind 1.02, look 1.01, build 1.00 | comparing only: best probe, blind 1.03, look 1.03, build 1.02 | none: best probe, blind 1.08, look 1.08, build 1.07
+question = 10000 looks | ask all 47.80, follow 1.65, probe 1.20, search 1.06, equations 4.69, equations+follow 1.42, budget 1.04
+     chooser: blind 1.030, look (number of allowed combinations) 1.015, build (kept by which operations) 1.015 | blind/build 1.015 [1.005, 1.032] look/build 1.000 [0.988, 1.007] blind/look 1.015 [1.003, 1.033]
+     by build: sums only: best equations, blind 1.32, look 1.07, build 1.01 | sums and others: best follow, blind 1.01, look 1.00, build 1.00 | comparing only: best probe, blind 1.01, look 1.01, build 1.00 | none: best budget, blind 1.07, look 1.03, build 1.05
+largest bill of 'budget' against the all-knowing one, single puzzle: 14.0
+share of all skips that is seen by following / by probing as well / by equations, and looks of thinking per question
+   sums only        n  12: skips 0.82 of all questions; seen by following 0.858, + probing 0.923, equations 1.000; looks per open question: probe 13.5, search 39.6, dearest 170; open questions that turn out skippable 0.385
+   sums only        n  48: skips 0.87 of all questions; seen by following 0.916, + probing 0.934, equations 1.000; looks per open question: probe 18.0, search 162.0, dearest 3180; open questions that turn out skippable 0.357
+   sums only        n 192: skips 0.88 of all questions; seen by following 0.934, + probing 0.939, equations 1.000; looks per open question: probe 20.5, search 5894.6, dearest 308043; open questions that turn out skippable 0.327
+   sums and others  n  12: skips 0.73 of all questions; seen by following 1.000, + probing 1.000, equations 1.000; looks per open question: probe 7.0, search 15.4, dearest 132; open questions that turn out skippable 0.000
+   sums and others  n  48: skips 0.74 of all questions; seen by following 1.000, + probing 1.000, equations 1.000; looks per open question: probe 7.1, search 40.2, dearest 484; open questions that turn out skippable 0.000
+   sums and others  n 192: skips 0.75 of all questions; seen by following 1.000, + probing 1.000, equations 1.000; looks per open question: probe 7.3, search 137.1, dearest 1938; open questions that turn out skippable 0.000
+   comparing only   n  12: skips 0.54 of all questions; seen by following 0.968, + probing 1.000, equations 0.318; looks per open question: probe 13.8, search 38.3, dearest 281; open questions that turn out skippable 0.036
+   comparing only   n  48: skips 0.58 of all questions; seen by following 0.990, + probing 1.000, equations 0.315; looks per open question: probe 16.9, search 128.3, dearest 1455; open questions that turn out skippable 0.014
+   comparing only   n 192: skips 0.59 of all questions; seen by following 0.997, + probing 1.000, equations 0.315; looks per open question: probe 18.2, search 464.1, dearest 7994; open questions that turn out skippable 0.004
+   none             n  12: skips 0.68 of all questions; seen by following 0.883, + probing 0.969, equations 0.259; looks per open question: probe 15.1, search 37.5, dearest 318; open questions that turn out skippable 0.201
+   none             n  48: skips 0.72 of all questions; seen by following 0.947, + probing 0.978, equations 0.265; looks per open question: probe 21.0, search 143.3, dearest 5118; open questions that turn out skippable 0.123
+   none             n 192: skips 0.73 of all questions; seen by following 0.971, + probing 0.982, equations 0.267; looks per open question: probe 25.7, search 3016.3, dearest 398096; open questions that turn out skippable 0.074
+control, a rule that forbids nothing: skips 0 | search against ask all at 100 looks 7.537
+python3 -B experiments/skip/score.py $S/log?.jsonl  3.09s user 0.05s system 99% cpu 3.145 total
