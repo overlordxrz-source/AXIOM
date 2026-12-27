@@ -7,7 +7,7 @@
 **Rival explanations:** any note lets the solver stop earlier (then *five without* is cheap and wrong); the solver takes the first likely note without checking (then near ones are taken).
 **Order:** finder first (no solver; about 10 minutes of the local model), then (a), then the loop. Usage: a medium call wrote 72,000 to 113,000 tokens; what that takes from the 5-hour window was not measured (other agents ran beside it): look just before and after the first batch.
 
-## Fixed points before registering (after advice, 06:50)
+## Fixed points before registering (after advice, 06:48)
 - **Token count checked:** a call is one message; its `output_tokens` in the transcript (72,342 to 112,860) hold the hidden thinking. The workflow's own figure (222,116 for four calls) counts only what goes in (55,524 a call). LOOP1 at low effort: 4,020 to 6,755 a call. So low effort is about a fifteenth of the work.
 - **Unit of price is the call, not the question:** the same groups of questions in every arm, clean for all arms at once, compared call by call.
 - **"Five is cheaper than alone" is nearly certain, copying is cheap.** Limits also for: *five* is right no less often than *alone* (margin fixed); *without* loses no accuracy to near cards (misleading links); *without* costs at most a fixed share more than *alone* (nothing transfers).
