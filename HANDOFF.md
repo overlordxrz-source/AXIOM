@@ -33,7 +33,7 @@
 
 ## NOW (27 December 2026, 10:59 EET; [morning report](research/assessments/2026-12-27_MORNING_REPORT.md))
 **One writer:** the session "Project AXIOM research initiation" (first account). Any other session: do not write, commit or start programs.
-**How we work:** state lives in files, not in a chat. A program refuses a commit when this page is cut off or a registration names nothing already tried.
+**How we work:** state lives in files; a program refuses a commit when this page is cut off or a registration names nothing tried.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md), [21:49](research/directives/2026-12-26_LOSING_CONTEXT_BIGGER_CIRCLES.md), [21:57: memory first, then BOXES overnight, report in the morning](research/directives/2026-12-26_FIX_MEMORY_THEN_BOXES_OVERNIGHT.md)): **F010 paper work is stopped**; the owner publishes. Real attempts, no more preparing for preparing. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
@@ -41,7 +41,7 @@
 |**ROOM1, WHY1** ([1](research/preregistrations/ROOM1.md), [2](research/preregistrations/WHY1.md))|reviewed: **too hard**|this model is given up as solver|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): an inner step brings the nearest true far relative after 6 to 9 tries of about 190 (best rival outside 11 to 12, blind 47)|texts by somebody who does not know the law; a good sentence model as rival (download: owner)|
 |**LOOP1** ([result](research/preregistrations/LOOP1.md))|**no room**: Haiku alone solves 156 of 160. The loop was not run|[SHELF1](research/preregistrations/SHELF1.md), [SHELF2](research/preregistrations/SHELF2.md), work counted: **saves work; may be dear or misleading when nothing fits** ([review](research/reviews/REVIEW_SHELF2.md)). **[WAY1](research/preregistrations/WAY1.md)** (a *way*): **no** ([review](research/reviews/REVIEW_WAY1.md)). Next: HOLE1|
-|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: the reader found nothing inside beyond the output, whose best other digit is right in 93%|[reviewed](research/reviews/REVIEW_MORNING.md) with LOOP1, CALC1: hold, with caveats|
+|**SLIP1** ([result](research/preregistrations/SLIP1.md), Ding)|**no**: nothing found inside beyond the output|[reviewed](research/reviews/REVIEW_MORNING.md) with LOOP1, CALC1: hold, with caveats|
 |**OEIS1**|paused, not closed. Judge b's second half was stopped by a safety filter: no third agent, no new wording, I do not judge the cards. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data kept in `scratch/oeis1_keep/`; steps in the [archive](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair training test of the Ding (40 networks, designed), package v4 for Astra (only after the 50 cards).

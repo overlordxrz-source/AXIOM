@@ -1,0 +1,310 @@
+[
+ {
+  "kind": "order",
+  "hole": "Nobody has written down what is done on a day when more is wanted than is there.",
+  "versions": [
+   {
+    "name": "part is given",
+    "rule": "What is there is handed over, and the rest of the wish is dropped for good."
+   },
+   {
+    "name": "all or nothing",
+    "rule": "If the whole wish cannot be met, nothing is handed over that day; the wish is dropped for good and the goods stay in stock."
+   },
+   {
+    "name": "rest is owed",
+    "rule": "What is there is handed over, and the rest is owed and is handed over first thing when the next goods arrive (it still counts as missing on the day it was wanted, once)."
+   }
+  ],
+  "usual_guess": "part is given",
+  "settings": {
+   "observed": {
+    "start": 4,
+    "amount ordered": 4,
+    "days until delivery": 3,
+    "wanted per day, at most": 2,
+    "order when below": 3.5
+   },
+   "asked": {
+    "start": 4,
+    "amount ordered": 4,
+    "days until delivery": 3,
+    "wanted per day, at most": 2,
+    "order when below": 1
+   }
+  },
+  "unit": "amount",
+  "numbers": {
+   "part is given": {
+    "observed": 0.025407,
+    "asked": 0.29374
+   },
+   "all or nothing": {
+    "observed": 0.06939,
+    "asked": 0.38815
+   },
+   "rest is owed": {
+    "observed": 0.037067,
+    "asked": 0.44807
+   }
+  },
+  "smallest_gap_observed": 0.3146,
+  "smallest_gap_asked": 0.1337
+ },
+ {
+  "kind": "land",
+  "hole": "Nobody has written down what happens when a piece comes down on one that is lying there already.",
+  "versions": [
+   {
+    "name": "lies on top",
+    "rule": "It stays where it came down, across the other one, and what both cover counts once."
+   },
+   {
+    "name": "thrown away",
+    "rule": "The new piece is thrown away and the one lying there stays."
+   },
+   {
+    "name": "takes the place",
+    "rule": "The new piece stays where it came down, and every piece it came down on is taken away."
+   },
+   {
+    "name": "rolls off",
+    "rule": "It rolls off to the nearer side of the piece it came down on and lies right beside it if there is room, and is thrown away if there is not or if it came down on two pieces."
+   }
+  ],
+  "usual_guess": "lies on top",
+  "settings": {
+   "observed": {
+    "strip": 400,
+    "pieces": 350
+   },
+   "asked": {
+    "strip": 400,
+    "pieces": 2000
+   }
+  },
+  "unit": "length",
+  "numbers": {
+   "lies on top": {
+    "observed": 233.16,
+    "asked": 397.01
+   },
+   "thrown away": {
+    "observed": 177.55,
+    "asked": 274.25
+   },
+   "takes the place": {
+    "observed": 165.45,
+    "asked": 199.15
+   },
+   "rolls off": {
+    "observed": 250.02,
+    "asked": 323.17
+   }
+  },
+  "smallest_gap_observed": 0.0674,
+  "smallest_gap_asked": 0.1514
+ },
+ {
+  "kind": "walk",
+  "hole": "After a step, also after the one that would have been the last, it is now and then put back (how often is known); nobody has written down to where. It then goes on in the direction it had.",
+  "versions": [
+   {
+    "name": "to the start",
+    "rule": "It is put back to the start."
+   },
+   {
+    "name": "one step back",
+    "rule": "It is put back to where it was before this step, so that only this step is undone."
+   },
+   {
+    "name": "to the last turn",
+    "rule": "It is put back to the place where it last turned round, or to the start if it has not turned round yet."
+   }
+  ],
+  "usual_guess": "to the start",
+  "settings": {
+   "observed": {
+    "places away": 6,
+    "chance to turn round before a step": 0.25,
+    "chance to be put back after a step": 0.08333333333333333
+   },
+   "asked": {
+    "places away": 6,
+    "chance to turn round before a step": 0.25,
+    "chance to be put back after a step": 0.2
+   }
+  },
+  "unit": "time",
+  "numbers": {
+   "to the start": {
+    "observed": 23.021,
+    "asked": 42.485
+   },
+   "one step back": {
+    "observed": 18.119,
+    "asked": 21.866
+   },
+   "to the last turn": {
+    "observed": 20.559,
+    "asked": 29.429
+   }
+  },
+  "smallest_gap_observed": 0.1069,
+  "smallest_gap_asked": 0.257
+ },
+ {
+  "kind": "fund",
+  "hole": "In the first round half of S is put at risk; nobody has written down how much is put at risk in the rounds after it (it is never more than there is).",
+  "versions": [
+   {
+    "name": "half of what is there",
+    "rule": "In every round half of what is there at that moment is put at risk."
+   },
+   {
+    "name": "always the same",
+    "rule": "In every round the same sum as in the first one is put at risk."
+   },
+   {
+    "name": "double after a loss",
+    "rule": "After a loss twice as much as the last time is put at risk, after a gain the first sum again."
+   },
+   {
+    "name": "double after a gain",
+    "rule": "After a gain twice as much as the last time is put at risk, after a loss the first sum again."
+   }
+  ],
+  "usual_guess": "half of what is there",
+  "settings": {
+   "observed": {
+    "first put at risk": 0.5,
+    "rounds at most": 25,
+    "chance to gain as much again": 0.35,
+    "over when down to": 0.25,
+    "over when it has reached": 3
+   },
+   "asked": {
+    "first put at risk": 0.5,
+    "rounds at most": 25,
+    "chance to gain as much again": 0.35,
+    "over when down to": 0.25,
+    "over when it has reached": 5
+   }
+  },
+  "unit": "money",
+  "numbers": {
+   "half of what is there": {
+    "observed": 0.41036,
+    "asked": 0.33045
+   },
+   "always the same": {
+    "observed": 0.19,
+    "asked": 0.077036
+   },
+   "double after a loss": {
+    "observed": 0.29893,
+    "asked": 0.13293
+   },
+   "double after a gain": {
+    "observed": 0.35711,
+    "asked": 0.24599
+   }
+  },
+  "smallest_gap_observed": 0.1298,
+  "smallest_gap_asked": 0.2556
+ },
+ {
+  "kind": "tank",
+  "hole": "Nobody has written down what happens on a day when more comes in than there is still room for.",
+  "versions": [
+   {
+    "name": "runs over",
+    "rule": "The tank is filled to the brim and only what does not fit is lost."
+   },
+   {
+    "name": "turned away",
+    "rule": "All that comes in on that day is turned away and lost, and the tank keeps what it had."
+   },
+   {
+    "name": "drained empty",
+    "rule": "The tank drains itself completely, and what was in it is lost together with all that came in on that day."
+   }
+  ],
+  "usual_guess": "runs over",
+  "settings": {
+   "observed": {
+    "comes in per day, on average": 1,
+    "room": 4,
+    "used per day": 1.25
+   },
+   "asked": {
+    "comes in per day, on average": 1,
+    "room": 4,
+    "used per day": 0.8
+   }
+  },
+  "unit": "amount",
+  "numbers": {
+   "runs over": {
+    "observed": 0.060147,
+    "asked": 0.22158
+   },
+   "turned away": {
+    "observed": 0.14385,
+    "asked": 0.26728
+   },
+   "drained empty": {
+    "observed": 0.1783,
+    "asked": 0.35868
+   }
+  },
+  "smallest_gap_observed": 0.1932,
+  "smallest_gap_asked": 0.171
+ },
+ {
+  "kind": "offers",
+  "hole": "Nobody has written down what is taken if none of the later offers was better than all before it (the offers let go at first are gone for good).",
+  "versions": [
+   {
+    "name": "the last",
+    "rule": "The last offer has to be taken."
+   },
+   {
+    "name": "best of the later ones",
+    "rule": "One goes back to the best of the offers that came after those let go at first."
+   },
+   {
+    "name": "nothing",
+    "rule": "No offer is taken, and the value is 0."
+   }
+  ],
+  "usual_guess": "the last",
+  "settings": {
+   "observed": {
+    "let go at first": 3,
+    "more offers at most": 10
+   },
+   "asked": {
+    "let go at first": 3,
+    "more offers at most": 3
+   }
+  },
+  "unit": "money",
+  "numbers": {
+   "the last": {
+    "observed": 0.75984,
+    "asked": 0.62495
+   },
+   "best of the later ones": {
+    "observed": 0.84718,
+    "asked": 0.73191
+   },
+   "nothing": {
+    "observed": 0.65231,
+    "asked": 0.40961
+   }
+  },
+  "smallest_gap_observed": 0.1031,
+  "smallest_gap_asked": 0.1461
+ }
+]

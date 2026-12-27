@@ -1,0 +1,276 @@
+[
+ {
+  "kind": "row",
+  "hole": "After the round of asking, empty places with exactly one taken place beside them get filled as well. Nobody has written down in what order that goes, and whether a place filled just now already counts for the one beside it.",
+  "versions": [
+   {
+    "name": "once, together",
+    "rule": "All empty places that have exactly one taken place beside them at the end of the asking are filled at the same moment, and that is the end of it."
+   },
+   {
+    "name": "one after another",
+    "rule": "One goes along the row once, place by place, and fills an empty place if exactly one of the two beside it is taken at that moment, places filled just before included."
+   },
+   {
+    "name": "round after round",
+    "rule": "All empty places with exactly one taken place beside them are filled at the same moment, then one looks again and does the same, until there is no such place left."
+   }
+  ],
+  "usual_guess": "once, together",
+  "settings": {
+   "observed": {
+    "chance that a place asked is willing": 0.6
+   },
+   "asked": {
+    "chance that a place asked is willing": 0.35
+   }
+  },
+  "unit": "count",
+  "numbers": {
+   "once, together": {
+    "observed": 0.71079,
+    "asked": 0.5993
+   },
+   "one after another": {
+    "observed": 0.65084,
+    "asked": 0.74773
+   },
+   "round after round": {
+    "observed": 0.78051,
+    "asked": 0.85296
+   }
+  },
+  "smallest_gap_observed": 0.0843,
+  "smallest_gap_asked": 0.1234
+ },
+ {
+  "kind": "queue",
+  "hole": "At most three can be there at a time, the one being served included. Nobody has written down what somebody does who comes and finds three there.",
+  "versions": [
+   {
+    "name": "goes for good",
+    "rule": "Who finds three there goes away and never comes back; only those who were served are counted."
+   },
+   {
+    "name": "waits outside",
+    "rule": "Who finds three there waits outside and moves in, in order of arrival, as soon as one of the three has been served; the time outside counts."
+   },
+   {
+    "name": "comes back",
+    "rule": "Who finds three there goes away and tries again 5 S later, as often as needed; the time counts from the first arrival."
+   }
+  ],
+  "usual_guess": "goes for good",
+  "settings": {
+   "observed": {
+    "average time between arrivals, in S": 1.5,
+    "most there at a time": 3,
+    "serving time for one who finds nobody there, in S": 1.5
+   },
+   "asked": {
+    "average time between arrivals, in S": 1.5,
+    "most there at a time": 3,
+    "serving time for one who finds nobody there, in S": 3
+   }
+  },
+  "unit": "time",
+  "numbers": {
+   "goes for good": {
+    "observed": 1.87448,
+    "asked": 2.65251
+   },
+   "waits outside": {
+    "observed": 2.43765,
+    "asked": 3.42979
+   },
+   "comes back": {
+    "observed": 2.7943,
+    "asked": 4.77069
+   }
+  },
+  "smallest_gap_observed": 0.1276,
+  "smallest_gap_asked": 0.2266
+ },
+ {
+  "kind": "cut",
+  "hole": "A piece is cut at random places and the longest part is wanted, but it must not be longer than allowed. Nobody has written down what is done when the longest part is still too long.",
+  "versions": [
+   {
+    "name": "cut again",
+    "rule": "The longest part is cut again in the same way, and so on, until the longest part of a cutting is no longer than allowed."
+   },
+   {
+    "name": "trimmed",
+    "rule": "The longest part is shortened to exactly the greatest length allowed."
+   },
+   {
+    "name": "next longest",
+    "rule": "The part that is too long is put aside and the longest of the other parts is taken."
+   }
+  ],
+  "usual_guess": "cut again",
+  "settings": {
+   "observed": {
+    "longest piece allowed, in S": 0.6,
+    "cuts made at the same time": 3
+   },
+   "asked": {
+    "longest piece allowed, in S": 0.6,
+    "cuts made at the same time": 1
+   }
+  },
+  "unit": "length",
+  "numbers": {
+   "cut again": {
+    "observed": 0.43285,
+    "asked": 0.49521
+   },
+   "trimmed": {
+    "observed": 0.49493,
+    "asked": 0.59065
+   },
+   "next longest": {
+    "observed": 0.38863,
+    "asked": 0.27035
+   }
+  },
+  "smallest_gap_observed": 0.1022,
+  "smallest_gap_asked": 0.1616
+ },
+ {
+  "kind": "merge",
+  "hole": "S single ones join into groups, always two groups into one, until a certain number of groups is left. Nobody has written down how the two groups that join next are found.",
+  "versions": [
+   {
+    "name": "any two groups",
+    "rule": "Any two of the groups there are join, a single one counting as a group, all equally likely, whatever their size."
+   },
+   {
+    "name": "two persons meet",
+    "rule": "Two members are drawn from all S, each equally likely, and their groups join; if they are in the same group already, nothing happens and two others are drawn."
+   },
+   {
+    "name": "smallest first",
+    "rule": "Each time one of the smallest groups there are joins any other group, all others equally likely."
+   }
+  ],
+  "usual_guess": "any two groups",
+  "settings": {
+   "observed": {
+    "groups left at the end, as a share of S": 0.7
+   },
+   "asked": {
+    "groups left at the end, as a share of S": 0.45
+   }
+  },
+  "unit": "count",
+  "numbers": {
+   "any two groups": {
+    "observed": 0.48917,
+    "asked": 0.20247
+   },
+   "two persons meet": {
+    "observed": 0.5484,
+    "asked": 0.3311
+   },
+   "smallest first": {
+    "observed": 0.45047,
+    "asked": 0.0906
+   }
+  },
+  "smallest_gap_observed": 0.0791,
+  "smallest_gap_asked": 0.3885
+ },
+ {
+  "kind": "news",
+  "hole": "Tellers pass a piece of news on to anybody they happen to turn to. Nobody has written down who stops telling when a teller turns to somebody who knew it already.",
+  "versions": [
+   {
+    "name": "the teller stops",
+    "rule": "The teller stops for good, and nothing changes for the other one."
+   },
+   {
+    "name": "both stop",
+    "rule": "The teller stops for good, and so does the other one if he was still telling."
+   },
+   {
+    "name": "only a silent one stops him",
+    "rule": "The teller stops for good only if the other one is not telling (any more, or never did); if both are still telling, both go on."
+   }
+  ],
+  "usual_guess": "the teller stops",
+  "settings": {
+   "observed": {
+    "share who know it at first, and tell": 0.05,
+    "chance that one who hears it becomes a teller": 0.4
+   },
+   "asked": {
+    "share who know it at first, and tell": 0.05,
+    "chance that one who hears it becomes a teller": 0.8
+   }
+  },
+  "unit": "count",
+  "numbers": {
+   "the teller stops": {
+    "observed": 0.44695,
+    "asked": 0.26182
+   },
+   "both stop": {
+    "observed": 0.49882,
+    "asked": 0.33608
+   },
+   "only a silent one stops him": {
+    "observed": 0.36278,
+    "asked": 0.09905
+   }
+  },
+  "smallest_gap_observed": 0.104,
+  "smallest_gap_asked": 0.221
+ },
+ {
+  "kind": "stock",
+  "hole": "Every morning a fresh lot comes in, and what has been there too long is thrown away. Nobody has written down from which lot the goods are given out during the day.",
+  "versions": [
+   {
+    "name": "oldest first",
+    "rule": "The oldest lot is given out first, then the next oldest, and so on."
+   },
+   {
+    "name": "freshest first",
+    "rule": "The freshest lot is given out first, then the next freshest, and so on."
+   },
+   {
+    "name": "the same share of every lot",
+    "rule": "It is all one mixed heap: of every lot that is there the same share is given out."
+   }
+  ],
+  "usual_guess": "oldest first",
+  "settings": {
+   "observed": {
+    "wanted per day": "anything between nothing and 2 S, equally likely",
+    "days until a lot is thrown away": 2
+   },
+   "asked": {
+    "wanted per day": "anything between nothing and 2 S, equally likely",
+    "days until a lot is thrown away": 5
+   }
+  },
+  "unit": "amount",
+  "numbers": {
+   "oldest first": {
+    "observed": 0.10405,
+    "asked": 0.03627
+   },
+   "freshest first": {
+    "observed": 0.16689,
+    "asked": 0.10407
+   },
+   "the same share of every lot": {
+    "observed": 0.13878,
+    "asked": 0.06861
+   }
+  },
+  "smallest_gap_observed": 0.1684,
+  "smallest_gap_asked": 0.3407
+ }
+]

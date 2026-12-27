@@ -1,0 +1,24 @@
+row: smallest gap observed 8.4%, asked 12.3%   (0 s)
+   once, together               observed 0.7108 (+-0.12%, 102 runs)  asked 0.5993 (+-0.09%, 582 runs)  asked/observed 0.843
+   one after another            observed 0.6508 (+-0.12%, 54 runs)  asked 0.7477 (+-0.11%, 83 runs)  asked/observed 1.149
+   round after round            observed 0.7805 (+-0.12%, 100 runs)  asked 0.8530 (+-0.09%, 99 runs)  asked/observed 1.093
+queue: smallest gap observed 12.8%, asked 22.7%   (13 s)
+   goes for good                observed 1.8745 (+-0.06%, 12 runs)  asked 2.6525 (+-0.05%, 12 runs)  asked/observed 1.415
+   waits outside                observed 2.4377 (+-0.08%, 135 runs)  asked 3.4298 (+-0.11%, 62 runs)  asked/observed 1.407
+   comes back                   observed 2.7943 (+-0.10%, 136 runs)  asked 4.7707 (+-0.10%, 150 runs)  asked/observed 1.707
+cut: smallest gap observed 10.2%, asked 16.2%   (4 s)
+   cut again                    observed 0.4329 (+-0.10%, 43132 runs)  asked 0.4952 (+-0.10%, 22372 runs)  asked/observed 1.144
+   trimmed                      observed 0.4949 (+-0.10%, 33777 runs)  asked 0.5907 (+-0.09%, 2000 runs)  asked/observed 1.193
+   next longest                 observed 0.3886 (+-0.10%, 132828 runs)  asked 0.2703 (+-0.10%, 414625 runs)  asked/observed 0.696
+merge: smallest gap observed 7.9%, asked 38.9%   (3 s)
+   any two groups               observed 0.4892 (+-0.08%, 124 runs)  asked 0.2025 (+-0.10%, 835 runs)  asked/observed 0.414
+   two persons meet             observed 0.5484 (+-0.07%, 232 runs)  asked 0.3311 (+-0.10%, 405 runs)  asked/observed 0.604
+   smallest first               observed 0.4505 (+-0.08%, 101 runs)  asked 0.0906 (+-0.12%, 2000 runs)  asked/observed 0.201
+news: smallest gap observed 10.4%, asked 22.1%   (7 s)
+   the teller stops             observed 0.4470 (+-0.10%, 2000 runs)  asked 0.2618 (+-0.13%, 1769 runs)  asked/observed 0.586
+   both stop                    observed 0.4988 (+-0.14%, 1057 runs)  asked 0.3361 (+-0.11%, 2000 runs)  asked/observed 0.674
+   only a silent one stops him  observed 0.3628 (+-0.13%, 2000 runs)  asked 0.0990 (+-0.25%, 2000 runs)  asked/observed 0.273
+stock: smallest gap observed 16.8%, asked 33.9%   (8 s)
+   oldest first                 observed 0.1040 (+-0.19%, 60 runs)  asked 0.0363 (+-0.47%, 60 runs)  asked/observed 0.349
+   freshest first               observed 0.1667 (+-0.10%, 60 runs)  asked 0.1041 (+-0.20%, 60 runs)  asked/observed 0.624
+   the same share of every lot  observed 0.1388 (+-0.17%, 30 runs)  asked 0.0688 (+-0.22%, 60 runs)  asked/observed 0.496
