@@ -1,0 +1,27 @@
+tries 60 different ids 60
+shown Counter({'True': 60})
+catok Counter({'True': 60})
+effort Counter({'medium': 60})
+sysH Counter({'3789978447': 60})
+toolH Counter({'2596516821': 60})
+agent Counter({'Plan': 60})
+meta Counter({'{"agentType": "Plan", "inWorkflowRun": true, "isBuiltIn": true, "model": "haiku", "pickedEffortModel": "claude-opus-5-6", "requestNonInteractive": true, "requestShape": "foreground", "spawnDepth": 1, "workflowPhase": "Try"}': 60})
+prompt Counter({'8ff92e7f': 60})
+nprompts Counter({'1': 60})
+errs Counter({'0': 60})
+stops Counter({'tool_use': 60})
+models Counter({"['claude-haiku-5-5']": 60})
+tools Counter({"['Bash', 'StructuredOutput']": 60})
+extra user texts Counter({0: 60})
+general 12 right 0 given 0 tok median 21963.0 min 1823 max 108051 sum 381164 thinking median 21472.0 calls Counter({2: 12})
+student 12 right 0 given 0 tok median 24105.5 min 2676 max 54673 sum 309165 thinking median 23655.5 calls Counter({2: 12})
+laboratory 12 right 4 given 4 tok median 51387.0 min 2564 max 107299 sum 662731 thinking median 50914.5 calls Counter({2: 12})
+other 12 right 1 given 3 tok median 42887.0 min 16654 max 96936 sum 560576 thinking median 42305.0 calls Counter({2: 12})
+own 12 right 12 given 12 tok median 48253.0 min 17009 max 99592 sum 620034 thinking median 47668.5 calls Counter({2: 12})
+wf_5b7113e6-5bb 2026-12-27T20:46:31.862Z 2026-12-27T20:59:42.735Z lab oth gen lab stu stu oth own own gen oth oth stu own gen gen own stu lab lab
+wf_ea8fc2bf-fb2 2026-12-27T20:59:54.958Z 2026-12-27T21:27:47.639Z gen stu gen oth stu oth lab lab oth lab own oth lab stu own gen own gen stu own gen gen oth gen stu lab own lab own gen own oth own stu lab stu oth stu lab oth
+blobs kinds 4
+77056e8f {'laboratory': 12, 'student': 12, 'other': 12, 'own': 12, 'general': 12} 749 '<system-reminder>\nAttribution for git commits and pull requests you create from here on (this replaces Claude '
+a08d4ade {'laboratory': 12, 'student': 12, 'other': 12, 'own': 12, 'general': 12} 864 '[Workflow harness — computed task] The task text below was computed at runtime by a workflow script. It was no'
+07f09183 {'laboratory': 12, 'student': 12, 'other': 12, 'own': 12, 'general': 12} 39724 'The following tools just became available and are ready to use:\nmcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__bat'
+c250bd21 {'laboratory': 12, 'student': 12, 'other': 12, 'own': 12, 'general': 12} 18895 'The following MCP servers require authentication before their tools can be used:\nplugin:engineering:asana\nplug'

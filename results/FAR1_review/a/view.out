@@ -1,0 +1,102 @@
+user {'other': 36, 'own': 36, 'laboratory': 36, 'general': 36, 'student': 36}
+attachment {'other': 204, 'own': 204, 'laboratory': 204, 'general': 204, 'student': 204}
+data-flow-records {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12}
+api-request-shape {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12}
+api-request-blob {'other': 36, 'own': 36, 'laboratory': 36, 'general': 36, 'student': 36}
+api-request {'other': 24, 'own': 24, 'laboratory': 24, 'general': 24, 'student': 24}
+assistant {'other': 48, 'own': 48, 'laboratory': 48, 'general': 48, 'student': 48}
+('advisor_tool', 'e46698e4') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 92
+('auto_mode', '87968888') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 164
+('credential_org', 'a6e59e29') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 141
+('date', 'd1edc6fb') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 38
+('deferred_tools_delta', '8b955467') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 12375
+('deferred_tools_delta', '6c2ae35c') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 475
+('deferred_tools_record', '4cd88c02') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 2174
+('environment', '1575b491') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 311
+('mcp_instructions_delta', 'c33b1903') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 30383
+('model', '33d3fe64') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 262
+('prompt_snapshot', 'fcaab2d2') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 4854
+('prompt_snapshot', '51175d4d') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 100137
+('remote_session_change', '4a8aea5a') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 269
+('session_context', '44fabe7c') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 42
+('skill_listing', '119a8a9c') {'other': 12, 'own': 12, 'laboratory': 12, 'general': 12, 'student': 12} 34623
+('structured_output', '54176707') {'other': 1} 1116
+('structured_output', 'f98ea1fc') {'own': 1} 1012
+('structured_output', '7361d74e') {'other': 1} 900
+('structured_output', '033e6adb') {'laboratory': 1} 537
+('structured_output', 'd5eed6b4') {'general': 1} 860
+('structured_output', '0dedc5a1') {'laboratory': 1} 422
+('structured_output', '5b22f23d') {'student': 1} 952
+('structured_output', 'd7df8903') {'general': 1} 859
+('structured_output', 'e23ca7c3') {'general': 1} 1116
+('structured_output', '516c88ec') {'laboratory': 1} 793
+('structured_output', 'd159e343') {'general': 1} 749
+('structured_output', 'b988a45d') {'student': 1} 649
+('structured_output', 'b9b0cb09') {'laboratory': 1} 727
+('structured_output', 'cbc60515') {'own': 1} 1245
+('structured_output', '9db4ed04') {'student': 1} 759
+('structured_output', '313a9306') {'other': 1} 869
+('structured_output', 'f30764b7') {'student': 1} 869
+('structured_output', '4b9143d2') {'other': 1} 872
+('structured_output', '110b492c') {'own': 1} 1262
+('structured_output', 'd04e3203') {'own': 1} 866
+('structured_output', '58311979') {'general': 1} 827
+('structured_output', 'a3397a8f') {'laboratory': 1} 829
+('structured_output', '5c904032') {'laboratory': 1} 641
+('structured_output', '0497e9fe') {'student': 1} 783
+('structured_output', 'bcad9e95') {'other': 1} 782
+('structured_output', '6771eb5e') {'other': 1} 736
+('structured_output', 'ff23263b') {'student': 1} 838
+('structured_output', 'e5d4e8fb') {'general': 1} 910
+('structured_output', '6f6e6c50') {'own': 1} 840
+('structured_output', '1ffadbda') {'laboratory': 1} 827
+('structured_output', '9be41591') {'other': 1} 819
+('structured_output', '008d9f75') {'general': 1} 852
+('structured_output', 'faa61a78') {'other': 1} 733
+('structured_output', '00dd6d6e') {'laboratory': 1} 806
+('structured_output', 'febd2ed9') {'general': 1} 900
+('structured_output', '01d12d19') {'general': 1} 871
+('structured_output', 'ab0a6710') {'laboratory': 1} 838
+('structured_output', '58a6be31') {'other': 1} 926
+('structured_output', 'd62a2e8e') {'student': 1} 750
+('structured_output', '8974b55b') {'general': 1} 907
+('structured_output', '9806e808') {'own': 1} 840
+('structured_output', 'c9d87c81') {'own': 1} 951
+('structured_output', '202b2526') {'general': 1} 882
+('structured_output', 'e8520b79') {'own': 1} 1261
+('structured_output', '4ebba540') {'own': 1} 686
+('structured_output', '49185a8d') {'other': 1} 605
+('structured_output', '9a51b528') {'other': 1} 779
+('structured_output', '2ea022df') {'other': 1} 890
+('structured_output', 'a0866a31') {'student': 1} 1104
+('structured_output', '73a86db5') {'student': 1} 901
+('structured_output', 'a23934cc') {'student': 1} 928
+('structured_output', 'f34e05e7') {'laboratory': 1} 1039
+('structured_output', '8a64d9ff') {'laboratory': 1} 917
+('structured_output', '36344103') {'own': 1} 810
+('structured_output', '61c98efb') {'general': 1} 909
+('structured_output', '65051e09') {'student': 1} 655
+('structured_output', 'e086f4eb') {'own': 1} 925
+('structured_output', 'ee524143') {'own': 1} 1431
+('structured_output', 'f0bf4b3f') {'laboratory': 1} 699
+('structured_output', 'b6bedc56') {'student': 1} 1008
+AXIOM 1 ['imary working directory: /Users/overlord/Projects/AXIOM  - Is a git repository: true  - Platform: da']
+pendul 0 []
+mixture 0 []
+invariant 0 []
+conserv 0 []
+hidden 8 ['saying whether the pane is currently displayed or hidden (a hidden pane still works, but its page ru', 'ther the pane is currently displayed or hidden (a hidden pane still works, but its page runs as a ba']
+puzzle 1 ['rged. The computed task text follows:   Solve one puzzle. Its text is in /private/tmp/claude-501/s/N']
+HRLR 0 []
+linear 1 ['adog plugin:engineering:github plugin:engineering:linear plugin:engineering:notion plugin:engineerin']
+affine 0 []
+eigen 0 []
+normal mode 0 []
+representation 0 []
+analog 6 ['lls are available for use with the Skill tool:  - analogy-bridge: Bring the owner (Dimitar) in as a ', '-domain thinker by explaining the problem through analogies, then turning his ideas into tests. Use ']
+cross-domain 3 ['analogy-bridge: Bring the owner (Dimitar) in as a cross-domain thinker by explaining the problem thr', 'lso use whenever the owner offers an analogy or a cross-domain link. Pairs with inventive-math (gene']
+CLAUDE.md 6 ["r's own instructions about these lines, such as a CLAUDE.md or memory rule, take precedence over thi", 'bugs (plus, from medium up on most models, broken CLAUDE.md rules; for cleanups, see /simplify) at t']
+coordinates 13 ['her images are returned interleaved with outputs; coordinates you write in THIS batch refer to the s', 'her images are returned interleaved with outputs; coordinates you write in THIS batch refer to the s']
+research 16 ['ndent-review checks a finished result. - directed-research-loop: Structure for attacking open proble', 's many sessions. Use when running a multi-session research program in math, physics, or any domain a']
+Do not use 2 ['he user the assistant MUST avoid using emojis.\\n- Do not use a colon before tool calls. Text like \\"', 'he user the assistant MUST avoid using emojis.\\n- Do not use a colon before tool calls. Text like \\"']
+update 13 ['_guide mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__update  The following deferred tools are now avail', 'd-tasks__run_scheduled_task mcp__scheduled-tasks__update_scheduled_task mcp__terminal__list_terminal']

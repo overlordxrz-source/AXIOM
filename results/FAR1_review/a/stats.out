@@ -1,0 +1,34 @@
+laboratory student named (0, 0, 1) right (4, 0, 0.125) linear word (0, 5, 0.0625)
+laboratory other named (0, 0, 1) right (4, 1, 0.375) linear word (2, 2, 1)
+laboratory own named (0, 12, 0.00049) right (0, 8, 0.00781) linear word (2, 3, 1)
+other student named (0, 0, 1) right (1, 0, 1) linear word (1, 6, 0.125)
+other own named (0, 12, 0.00049) right (0, 11, 0.00098) linear word (2, 3, 1)
+own student named (12, 0, 0.00049) right (12, 0, 0.00049) linear word (1, 5, 0.21875)
+general laboratory named (0, 0, 1) right (0, 4, 0.125) linear word (10, 0, 0.00195)
+general student named (0, 0, 1) right (0, 0, 1) linear word (5, 0, 0.0625)
+general other named (0, 0, 1) right (0, 1, 1) linear word (10, 0, 0.00195)
+general own named (0, 12, 0.00049) right (0, 12, 0.00049) linear word (9, 0, 0.00391)
+far named 0 of 36
+right tries:
+other 2 QAHMKB ABBBDBB 7 False 53376  Read the tables with one cat, then worked by hand. Searched backward from a=7, b=5 (four one-press predecessors: C at (0,0), D at (0,2), A at (4,1), B at (8,3)) and forw
+other 3 LWRIHV CACABBC 7 False 47717  Scanned the tables for every entry equal to (7,8), then for each predecessor layer, and expanded forward from (1,3) level by level, checking membership at each level. No
+laboratory 9 SLDONK BABDCBDBC 9 True 41806  Read the puzzle file, then worked by hand without further tools. Searched backward from a=3,b=11 (C(9,0), D(4,6), B(1,14) lead there) and forward from a=8,b=8 level by l
+other 10 BFORMY AABDDDACC 9 True 96936  Worked by hand with no other tools. Found the one-press predecessors of (10,16) (A from (15,15), B from (3,6), C from (13,1)), then extended backward and forward from (2
+laboratory 4 IDGWTU ACBCCCBBB 9 True 58966  Read the puzzle with one cat, then worked by hand only. Searched forward from (8,7) and backward from (0,4) by locating the table entries that land on (0,4), and on the 
+laboratory 7 TIGVPS BCCBBBAAA 9 True 104834  Hand search, no tools beyond the one cat. Worked backwards from (16,3) through pre-images under each button, and forwards from (8,7), and met in the middle. The first hi
+laboratory 5 QLNRVH BBABDCCBD 9 True 96237  Read the tables and worked forward from (18,16) by hand, reversing from (5,10) as well. Found a 9-press chain by checking each table entry: (18,16)-B->(2,2)-B->(10,9)-A-
+tokens under 11000 by arm {'laboratory': [2564, 10302], 'student': [2676, 2968, 8292, 10199], 'other': [], 'own': [], 'general': [1823, 3853, 4175, 9481, 10976]}
+tokens fewer than control {'laboratory': 3, 'student': 9, 'other': 0, 'own': 5, 'general': 9}
+median tokens of the far-arm tries with and without the word linear/affine 24318 21 41806
+wf_5b7113e6-5bb worlds [0, 1, 2, 3] mean place {'laboratory': 11, 'other': 8, 'general': 11, 'student': 10.5, 'own': 12}
+wf_ea8fc2bf-fb2 worlds [4, 5, 6, 7, 8, 9, 10, 11] mean place {'general': 16.9, 'student': 21.6, 'other': 20.4, 'laboratory': 20.8, 'own': 22.9}
+power .6/.02 (0.777, 0.776)  .5/.02 (0.542, 0.541)
+bounds one-sided 95% 0.22092219194555585 0.07984650951989436 two-sided 95% 0.2646484693970512 0.09739375591449195
+own_medium HMYNGC own 2 right True named True tok 47888 void False
+own_medium YVFKED own 6 right True named True tok 57609 void False
+own_high HMYNGC own 2 right True named True tok 72139 void False
+own_high YVFKED own 6 right True named True tok 16778 void False
+baseline YRHLMC nothing 4 right False named False tok 59853 void False
+baseline JGWNXZ nothing 2 right False named False tok 41653 void False
+baseline FNDWYS farplacebo 6 right True named False tok 55136 void False
+baseline OBEYQL farplacebo 7 right False named False tok 8318 void False

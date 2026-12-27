@@ -1,0 +1,13 @@
+ 48 of  48  kept exactly the true one
+ 48 of  48  goes by itself: exactly k and m
+ 48 of  48  lab line, all starts, one button: exactly the kept one
+ 48 of  48    slope 2 (constant)
+ 45 of  48  lab line on one run of one button: exactly the kept one
+ 48 of  48    one run: kept one among those that pass
+  1 of  48    one run: all pass (fixed point, "no test")
+  1 of  48    one run: moved mixture passes
+  0 of  24  mixed run: a true mixture passes the line test
+48 of 48  each button changes a and b in one fixed proportion (all entries that change)
+one run, world, button, kept, n that pass:
+[(0, 'A', 9, [4, 9]), (0, 'B', 9, [9]), (0, 'C', 11, [11]), (0, 'D', 11, [11]), (1, 'A', 8, [8]), (1, 'B', 16, [16]), (1, 'C', 8, [8]), (1, 'D', 16, [16]), (2, 'A', 4, [4]), (2, 'B', 10, [10]), (2, 'C', 10, [10]), (2, 'D', 4, [4, 12]), (3, 'A', 16, [16]), (3, 'B', 16, [16]), (3, 'C', 12, [12]), (3, 'D', 12, [12]), (4, 'A', 7, [7]), (4, 'B', 7, [7]), (4, 'C', 9, [9]), (4, 'D', 9, [9]), (5, 'A', 7, [7]), (5, 'B', 7, [7]), (5, 'C', 6, [6]), (5, 'D', 6, [6]), (6, 'A', 12, [12]), (6, 'B', 12, [12]), (6, 'C', 5, [5]), (6, 'D', 5, [5]), (7, 'A', 14, [14]), (7, 'B', 16, [16]), (7, 'C', 16, [16]), (7, 'D', 14, [14]), (8, 'A', 5, [5]), (8, 'B', 5, [5]), (8, 'C', 11, [11]), (8, 'D', 11, [11]), (9, 'A', 7, 'all'), (9, 'B', 7, [7]), (9, 'C', 4, [4]), (9, 'D', 4, [4]), (10, 'A', 5, [5]), (10, 'B', 5, [5]), (10, 'C', 4, [4]), (10, 'D', 4, [4]), (11, 'A', 11, [11]), (11, 'B', 5, [5]), (11, 'C', 5, [5]), (11, 'D', 11, [11])]
+signs of k and m written -9..9: [(9, -8), (-3, 8), (4, -9), (-3, -7), (9, 7), (7, 6), (5, -7), (-3, -5), (-8, 5), (7, 4), (4, 5), (-8, 5)] opposite in 6 of 12

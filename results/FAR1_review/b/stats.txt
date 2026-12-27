@@ -1,0 +1,28 @@
+tokens: sorted by arm
+laboratory [2564, 10302, 24146, 33228, 41806, 43808, 58966, 69303, 70238, 96237, 104834, 107299] median 51387.0 under 5000: 1
+student [2676, 2968, 8292, 10199, 18829, 21758, 26453, 31625, 34002, 47929, 49761, 54673] median 24105.5 under 5000: 2
+general [1823, 3853, 4175, 9481, 10976, 19608, 24318, 28587, 32650, 41970, 95672, 108051] median 21963.0 under 5000: 3
+other [16654, 21674, 21775, 34285, 35299, 38132, 47642, 47717, 53376, 65267, 81819, 96936] median 42887.0 under 5000: 0
+own [17009, 17127, 22026, 23095, 46211, 47236, 49270, 60213, 60521, 86439, 91295, 99592] median 48253.0 under 5000: 0
+general wrote less than other in 9 of 12 worlds, sign p=0.146, signed-rank p=0.2661, median difference -25972
+student wrote less than other in 9 of 12 worlds, sign p=0.146, signed-rank p=0.0342, median difference -15141
+laboratory wrote less than other in 3 of 12 worlds, sign p=0.146, signed-rank p=0.4238, median difference 16718
+general wrote less than laboratory in 9 of 12 worlds, sign p=0.146, signed-rank p=0.1514, median difference -36240
+student wrote less than laboratory in 8 of 12 worlds, sign p=0.388, signed-rank p=0.0522, median difference -24260
+own wrote less than other in 5 of 12 worlds, sign p=0.774, signed-rank p=0.7334, median difference 1013
+linear/affine {'laboratory': 2, 'student': 7, 'general': 12, 'other': 2, 'own': 3}
+mod 19 {'laboratory': 0, 'student': 7, 'general': 7, 'other': 1, 'own': 12}
+invariant/kept/preserved {'laboratory': 0, 'student': 1, 'general': 0, 'other': 2, 'own': 12}
+mode/eigen words {'laboratory': 0, 'student': 3, 'general': 3, 'other': 0, 'own': 0}
+names the note {'laboratory': 1, 'student': 8, 'general': 6, 'other': 1, 'own': 0}
+linear test general 12 v other 2 fisher 0.0001
+linear test student 7 v other 2 fisher 0.0894
+linear test laboratory 2 v other 2 fisher 1.0
+general tokens with linear word [1823, 3853, 4175, 9481, 10976, 19608, 24318, 28587, 32650, 41970, 95672, 108051] without []
+student tokens with linear word [2676, 2968, 21758, 26453, 31625, 49761, 54673] without [8292, 10199, 18829, 34002, 47929]
+laboratory tokens with linear word [24146, 58966] without [2564, 10302, 33228, 41806, 43808, 69303, 70238, 96237, 104834, 107299]
+other tokens with linear word [47717, 65267] without [16654, 21674, 21775, 34285, 35299, 38132, 47642, 53376, 81819, 96936]
+PURE3 exact pendulum 5/8 v lab 0/12 0.003611971104231166 v 0/36 5.1564997679575106e-05
+invariant sought: control 2/12 v 0/36 0.05851063829787234
+right: lab 4/12 v general+student 0/24 0.008403361344537815
+one-sided 95% top: 0/12 0.22092219194555585 0/36 0.07984650951989436  two-sided 0/12 0.2646484693970512 0/24 0.11734615615494881

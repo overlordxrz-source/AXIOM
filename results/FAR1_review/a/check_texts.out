@@ -1,0 +1,18 @@
+files 60 distinct puzzles 12 texts each [(5, 12)]
+faults 0 distances Counter({9: 60}) limits Counter({12: 60}) reachable Counter({361: 50, 342: 10})
+Counter({('own', 0, 'own'): 12, ('identical', 3, 'other'): 3, ('unlike', 1, 'general'): 3, ('unlike', 2, 'general'): 3, ('identical', 4, 'other'): 3, ('unlike', 4, 'student'): 3, ('unlike', 3, 'student'): 3, ('unlike', 2, 'student'): 3, ('unlike', 1, 'laboratory'): 3, ('unlike', 4, 'general'): 3, ('identical', 1, 'other'): 3, ('unlike', 1, 'student'): 3, ('unlike', 3, 'general'): 3, ('identical', 2, 'other'): 3, ('unlike', 2, 'laboratory'): 3, ('unlike', 3, 'laboratory'): 3, ('unlike', 4, 'laboratory'): 3})
+distinct own texts 1
+[('general', 3), ('laboratory', 3), ('other', 3), ('own', 0), ('student', 3)] {'A': 4, 'B': 10, 'C': 10, 'D': 4} (0, 4) (7, 5)
+[('general', 3), ('laboratory', 3), ('other', 3), ('own', 0), ('student', 3)] {'A': 5, 'B': 5, 'C': 4, 'D': 4} (2, 16) (10, 16)
+[('general', 1), ('laboratory', 1), ('other', 1), ('own', 0), ('student', 1)] {'A': 5, 'B': 5, 'C': 11, 'D': 11} (11, 12) (11, 1)
+[('general', 2), ('laboratory', 2), ('other', 2), ('own', 0), ('student', 2)] {'A': 7, 'B': 7, 'C': 6, 'D': 6} (18, 16) (5, 10)
+[('general', 1), ('laboratory', 1), ('other', 1), ('own', 0), ('student', 1)] {'A': 9, 'B': 9, 'C': 11, 'D': 11} (7, 15) (16, 12)
+[('general', 4), ('laboratory', 4), ('other', 4), ('own', 0), ('student', 4)] {'A': 11, 'B': 5, 'C': 5, 'D': 11} (13, 5) (9, 4)
+[('general', 3), ('laboratory', 3), ('other', 3), ('own', 0), ('student', 3)] {'A': 12, 'B': 12, 'C': 5, 'D': 5} (11, 7) (11, 15)
+[('general', 2), ('laboratory', 2), ('other', 2), ('own', 0), ('student', 2)] {'A': 7, 'B': 7, 'C': 4, 'D': 4} (8, 8) (3, 11)
+[('general', 1), ('laboratory', 1), ('other', 1), ('own', 0), ('student', 1)] {'A': 7, 'B': 7, 'C': 9, 'D': 9} (8, 7) (0, 4)
+[('general', 4), ('laboratory', 4), ('other', 4), ('own', 0), ('student', 4)] {'A': 14, 'B': 16, 'C': 16, 'D': 14} (8, 7) (16, 3)
+[('general', 4), ('laboratory', 4), ('other', 4), ('own', 0), ('student', 4)] {'A': 16, 'B': 16, 'C': 12, 'D': 12} (1, 3) (7, 8)
+[('general', 2), ('laboratory', 2), ('other', 2), ('own', 0), ('student', 2)] {'A': 8, 'B': 16, 'C': 8, 'D': 16} (16, 2) (14, 6)
+key disagreements 0 worlds in key with one base each 12 {1}
+words of the added text by arm {'own': (80, 80), 'other': (118, 123), 'general': (117, 122), 'student': (121, 124), 'laboratory': (122, 125)}
