@@ -15,3 +15,22 @@ Nearest tried: [HOLE1](HOLE1.md), different now: 4,000 texts by strangers around
 **Forecast:** FINDS .30, FRONT PART ONLY .40, TOO FAR BACK .10, STYLE OR NOTHING .20. Middle place of the 8 strangers' passages 400 or better: .40.
 **Controls:** made-up states give STYLE OR NOTHING twice (seeds 1 and 2). Sizes and rule fixed here.
 **Limits:** planted notes were written from the rules; one model, one step; own notes include sister rules of the same place in the story, as in HOLE1; runs only while fewer than two other heavy programs use the Mac, waits otherwise.
+
+## Result (27 December 2026, 15:47; run and read once as registered, [log](../../results/SHELF4/rank.txt)): **FRONT PART ONLY** (not reviewed yet)
+4,058 texts, 378,083 tokens, 29 minutes of reading by the local model (and 16 of waiting for others). Made-up states: STYLE OR NOTHING twice. No error line.
+|order of the 4,000 strangers' texts|own notes, middle place|own notes among the first 20|notes of other kinds, middle place|own against other kinds, factor|
+|---|---|---|---|---|
+|blind|2,000|.005|2,000|1|
+|shared words|456|.18|418|.76 [.25, 2.30]|
+|word vectors (step 0)|1,493|.08|2,272|.41 [.17, .96]|
+|step 8|222|.32|2,491|.11 [.02, .46]|
+|**step 29**|**84** (by kinds: 116)|**.39**|2,528|**.06 [.01, .25]**|
+
+1. **The manner of writing is not what the inner step sees:** notes of other kinds, by the same hand, lie at 2,528, no better than blind. Shared words do bring them forward (418), so for words it *is* the manner.
+2. **It is all or nothing by kind.** In 8 of 12 stories at least one own note is among the first 20 of 4,000 (queue, walk, news, stock, land, tank, fund, cut), in 10 among the first 100. *merge* and *offers* are lost (nearest own note at 1,307 and 268).
+3. **Not shown to be ahead of shared words** (.29 [.07, 1.13]), and too far back for a finder without a second look: middle kind 116.
+4. **In the manuals' own language, the case that counts, hardly anything:** the 8 passages known to hold a fitting rule lie at 30, 89, 682, 942, 1,522, 2,718, 3,919 and 4,000. Two of the four passages on doubling the waiting time are in front, the other two at the very end; the *all or nothing* of `git apply` is not in front.
+
+**The count that the label asks for** ([log](../../results/SHELF4/pays.txt), made after the result): a second reader that goes through the first 100 of 4,000 would meet an own planted note in 10 of 12 stories, for .4 of the price of asking the solver once more. On the whole shelf (71,896) the same share is 1,800 texts, the price of about 7 more askings; and 7 more askings alone would solve about .73 of the cases of HOLE1 (from its own first and second lists), more than one fitting note did (.54). **So a second reader pays on a short shelf and not on the real one, for this solver and these rules.** A link has a job only where asking again does not help: here 4 of 19 rules (*comes back*, *rolls off*, *double after a gain*, *to the last turn*), each solved in at most one asking of ten.
+**Forecasts:** FINDS .30 no, STYLE OR NOTHING .20 no, strangers' passages at 400 or better .40 no (1,232).
+**What this changes:** the finder that was good among 38 notes is a good *first sieve* on a shelf of strangers (it throws away 97% and keeps an own note in 10 of 12 stories), no finder. HOLE1's finder figure is not explained by manner. Whether it can see build in texts that were not written for the purpose stays open and looks doubtful.
