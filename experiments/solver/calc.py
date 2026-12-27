@@ -5,7 +5,10 @@ LIMIT=3000; CALLS=20; MOVE=70      # written words per try, calls per try, shift
 TOOL={"type":"function","function":{"name":"calculator","description":"Computes one arithmetic expression exactly and returns the number. Allowed: numbers, + - * / **, parentheses, sqrt, exp, log (natural), log2, log10, sin, cos, tan, asin, acos, atan, sinh, cosh, tanh, atanh (angles in radians), radians(x), degrees(x), factorial, comb, floor, ceil, abs, min, max, sum([..]), pi, e.","parameters":{"type":"object","properties":{"expression":{"type":"string","description":"the expression, for example 3*sin(radians(16))/2"}},"required":["expression"]}}}
 SYSTEM="You solve problems step by step. Do every calculation with the calculator tool instead of in your head. You can call it as often as you need. When you have the result, answer in words.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n"+json.dumps(TOOL)+"\n</tools>\n\nFor each function call, output the function name and arguments within the following XML format:\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>"
 OPEN='<|im_start|>assistant\n<think>\n\n</think>\n\n'
-def first(q): return '<|im_start|>system\n'+SYSTEM+'<|im_end|>\n<|im_start|>user\n'+q+'<|im_end|>\n'+OPEN
+# the one repair allowed after the first trial (2 of 11 tries made a call): one worked example of a dialogue with a call, the same in both arms, about jars, so that it holds no rule and no sum of the problems
+SHOWN=('A box holds 37 rows of 24 jars. One jar weighs 0.46 kilograms. What do all jars of the box weigh together?\n\nWork it out step by step. Then write one last line of exactly this form, with one plain number in the unit "kilograms":\nANSWER: number',
+ 'The weight of all jars is the number of rows times the jars in a row times the weight of one jar.\n<tool_call>\n<function=calculator>\n<parameter=expression>\n37*24*0.46\n</parameter>\n</function>\n</tool_call>','408.48','All jars together weigh 408.48 kilograms.\nANSWER: 408.48')
+def first(q): U,A,E='<|im_start|>user\n','<|im_end|>\n',SHOWN; return '<|im_start|>system\n'+SYSTEM+A+U+E[0]+A+OPEN+E[1]+A+U[:-1]+'\n<tool_response>\n'+E[2]+'\n</tool_response>'+A+OPEN+E[3]+A+U+q+A+OPEN
 def calls(t):
     """expressions of all calls in one turn"""
     o=[]
@@ -33,7 +36,7 @@ def compute(e):
 def attempt(m,tok,q,seed):
     """one try -> text with all calls and answers, words written, ended by itself, list of (expression, answer)"""
     import gen,mlx.core as mx,mlx.nn as nn; from mlx_lm.models.cache import KVCache; from mlx_lm.models.base import create_causal_mask
-    mx.random.seed(seed); mem=[KVCache() for _ in range(2*len(m.model.layers))]; stop=tok.token_to_id(gen.END); n=0; log=[]; whole=''; fed=attempt.fed=[]
+    mx.set_cache_limit(10**9); mx.clear_cache(); mx.random.seed(seed); mem=[KVCache() for _ in range(2*len(m.model.layers))]; stop=tok.token_to_id(gen.END); n=0; log=[]; whole=''; fed=attempt.fed=[]
     def step(x):
         h=m.model.embed_tokens(x); L=x.shape[1]; past=mem[0].offset; mask=mx.where(create_causal_mask(L,past),0,mx.finfo(h.dtype).min).astype(h.dtype) if L>1 else None; i=0
         for _ in range(2):

@@ -18,3 +18,20 @@
 
 ## Added 27 December, 04:40: three repairs to the program, before any inner state was read
 The chains are written (1,300, because 1,200 held fewer than 400 slips: 414 slips, 583 right to the end, 62 wrong length, 241 other errors, all counted by the program and none looked at by hand). The step that computes the inner states then stopped three times: (1) a single digit is encoded as a word sign and the digit, not as one piece; (2) it asked for the inner steps with the switch that throws them away; (3) seen while repairing: encoding the answer alone put a word sign before its first digit that the model never wrote, so the inner states would have belonged to a slightly different text. Now prompt and answer are encoded in one piece; the number of pieces agrees with what the model wrote in all but 7 of 1,300 chains (those are cut at the end). My chain script had printed "states done" although the step had failed. Readers, limits and the rule are unchanged.
+
+## RESULT, 27 December, 05:52: **no.** The right digit is not hidden: it is the output's own second choice
+[Output of the program](../../results/SLIP1/read.txt), [made-up data](../../results/SLIP1/fake.txt), 414 slips, states sha256 `8b57ca45f41c300b`. In 27 of 6,291 places the digit written was not the likeliest when all is computed in one go (rounding at near ties).
+|reader|finds the right digit at a slip (guessing .111)|
+|---|---|
+|inside (last of the seven steps picked in all five parts)|.865|
+|**output** (best rival)|**.891**|
+|seen (visible digits only)|.529|
+
+Inside minus output −.027, 95% range −.058 to +.005; the range ends below .10, so **no**. Control, right digits dealt at random: .135 (allowed .071 to .151). Decision as fixed: the inner part of DING3 is dropped for this model. Reported beside: the right digit is the output's second choice in **88%** of the slips.
+**What this does not say.** The rival is so good that a *yes* would have needed .99: the test shows that the output already tells nearly everything, not that the inside is empty. One small model, sums only, first slip only. That a model's doubt goes with its errors is known; nothing is claimed as new.
+
+**Looked at afterwards, deciding nothing** ([1](../../results/SLIP1/look.txt), [2](../../results/SLIP1/look2.txt)):
+- *A slip is a close call that falls the wrong way.* Chance of the written digit, median .84; of the right one .15; of both together 1.00. At right digits the first choice leads by .999. In 81% the slip is one too many or one too few: a carry.
+- *The doubt shows where to look again.* Places where the first choice leads by less than .9 are 3.5% of the right digits and hold 74% of the slips; about one flagged place in five is a slip. Simply taking the second choice there breaks more than it mends (1,140 against 270), so a second look needs a real check.
+- *No sign of "right path reached, then lost".* A reader trained on right digits only finds right and written digit level at every inner step up to 40 of 44 (right one ahead in 46 to 51%); only the last steps decide (22%). The model stands undecided to the end, then the coin falls.
+**Forecasts:** #396 no, #397 **yes** (.50), #398 no, #399 no, #400 yes. *Not yet reviewed by a fresh agent.*

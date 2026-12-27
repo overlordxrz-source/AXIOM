@@ -1,0 +1,13 @@
+--- right digit inside: False
+slips 650 | guessing among nine digits .111
+{'seen': 0.246, 'output': 0.526, 'inside': 0.238} | step picked in each fifth: [1, 2, 2, 1, 2]
+place of the right digit in the output's own order at the slip: {1: 0.006, 2: 0.417, 3: 0.086, 4: 0.082, 5: 0.08}
+inside minus output: -0.288 [-0.337, -0.239]
+control, right digits of the slips dealt at random: 0.095 (must be near .111)
+--- right digit inside: True
+slips 650 | guessing among nine digits .111
+{'seen': 0.246, 'output': 0.526, 'inside': 0.992} | step picked in each fifth: [1, 1, 1, 1, 1]
+place of the right digit in the output's own order at the slip: {1: 0.006, 2: 0.417, 3: 0.086, 4: 0.082, 5: 0.08}
+inside minus output: +0.466 [+0.427, +0.505]
+control, right digits of the slips dealt at random: 0.094 (must be near .111)
+python3 -B experiments/slip/slip1.py fake  13.07s user 1.02s system 91% cpu 15.393 total

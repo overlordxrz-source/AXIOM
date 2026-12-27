@@ -1,0 +1,5 @@
+slips 414 | guessing among nine digits .111
+{'seen': 0.529, 'output': 0.891, 'inside': 0.865} | step picked in each fifth: [43, 43, 43, 43, 43]
+place of the right digit in the output's own order at the slip: {1: 0.051, 2: 0.884, 3: 0.041, 4: 0.012, 5: 0.01}
+inside minus output: -0.027 [-0.058, +0.005]
+control, right digits of the slips dealt at random: 0.135 (must be near .111)
