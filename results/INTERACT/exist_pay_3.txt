@@ -1,0 +1,31 @@
+1  {'worlds': 150, 'F_sizes': 32240, 'classes': 361, 'upper_ok': 150, 'trivial_ok': 150, 'fixes_class': 50, 'left_ok': 50, 'left_fails_without': 57, 'copy_classes': 361, 'copy_strictly_cheaper': 0, 'max_save': 3, 'save_eq_Dpi': 8, 'save_pos': 97, 'DF_max': 4, 'Dpi_max': 4, 'control_DF_le_Dpi_fails': 62}
+2  L | solver | p | worst entries against the adversary | mean entries, live place by lot, no adversary
+   (4, 'broom, place by place', 4, 16, 10.1)
+   (4, 'gadget, decoder', 4, 14, 11.2)
+   (4, 'gadget, place by place', 4, 16, 9.5)
+   (4, 'broom, twin: 4 candidates', 4, 16, 11.1)
+   (8, 'broom, place by place', 8, 32, 18.9)
+   (8, 'gadget, decoder', 8, 22, 14.5)
+   (8, 'gadget, place by place', 8, 32, 17.7)
+   (8, 'broom, twin: 4 candidates', 4, 16, 10.1)
+   (16, 'broom, place by place', 16, 64, 35.2)
+   (16, 'gadget, decoder', 16, 38, 22.5)
+   (16, 'gadget, place by place', 16, 64, 28.4)
+   (16, 'broom, twin: 4 candidates', 4, 16, 11.1)
+   (32, 'broom, place by place', 32, 128, 79.9)
+   (32, 'gadget, decoder', 32, 70, 41.8)
+   (32, 'gadget, place by place', 32, 128, 64.4)
+   (32, 'broom, twin: 4 candidates', 4, 16, 9.1)
+2  whole readings, gadget, L = 8 : readings 4 entries 22 accepted True swaps 0
+2  whole readings, gadget, L = 32 : readings 4 entries 70 accepted True swaps 0
+2  controls: plan claimed after reading only A and B accepted: False | the true pair, read, accepted: True
+2  {'runs': 960, 'below_p': 0, 'refused_honest': 0, 'swap_inconsistent': 0}
+3  L | worst readings | worst entries | 3 log2 L + 6 | fresh (2L readings, 4L entries) | floor p = L entries if places could be swapped
+   8 17 34 15.0 (16, 32) 8
+   16 20 40 18.0 (32, 64) 16
+   32 23 46 21.0 (64, 128) 32
+   64 26 52 24.0 (128, 256) 64
+   128 27 54 27.0 (256, 512) 128
+   256 30 60 30.0 (512, 1024) 256
+3  L = 8: pairs answering x0: [(('r', 3), ('s', 3))] | triples answering x0: 40
+3  {'worlds': 672, 'found': 672, 'fallback': 0, 'bits_as_built': 336}
