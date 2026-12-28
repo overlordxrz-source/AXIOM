@@ -32,7 +32,7 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](research/preregistrations/LOST2.md) runs.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (28 December 2026, 12:17 EET)
+## NOW (28 December 2026, 12:45 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
@@ -43,7 +43,7 @@
 |**VC first** ([roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md))|28 Dec: **VC 50**, HRLR 25, 15, 10. **[Five questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md)**: best ways; what makes a view easy; shared build; questions helping each other; finding links unsolved|Next on paper: when are cheap relations easy to find? **Stopped by a filter on 28 Dec, parked:** second crossing design, source review of INTERACT. [SKIP1](research/preregistrations/SKIP1.md): under 5%. Made-to-measure following: filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
-**Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
+**Pace:** weekly limit 78% used at 12:18 on 28 Dec (resets 2 Jan 16:00): one fresh reviewer per result, no other agents. **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
 
 ## Tools
 - `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.
