@@ -1,0 +1,5 @@
+# POPULAR29 · 29 December 2026
+
+Nearest tried: [BRIDGE29](BRIDGE29.md) observed an assignment advantage under a supplied one-to-one promise. [FARORDER](FARORDER.md) and [LINKBILL](LINKBILL.md) give evidence that discounting frequently liked notes can itself help. Post hoc diagnostic on reused BRIDGE29 data. Is explicit assignment still useful against simple independent predictions corrected for popularity?
+
+Same two views, three held batches and 38-way stress check. Compare each fixed score (fusion primary, layer 29 secondary) with the better independent top choice among uncorrected, subtract column mean, subtract half of top-ten column mean, subtract half of column maximum, and subtract half of best *other* row per column. Ties within 1e-12 share credit. Report held macro by kind, equal views as before. Require ≥5 points over the highest average and improvement in both views vs that rival on held fusion. Control: the first three column corrections after uncorrected must preserve each optimum assignment's total on the original scores. Check prior results. No tuning. This tests only those simple rivals.
