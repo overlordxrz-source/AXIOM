@@ -1,18 +1,15 @@
 """Saved predictions. Real labels are loaded only after both planted modes and null."""
-from pathlib import Path
 import numpy as np
-root=Path('scratch/lost2/read')
 def score(mode,threshold):
     print(mode, 'agreement', threshold,'| n fire changed gains losses net-last net-A last-accuracy A-accuracy')
     stats=[]
     for k in ('ratio','rest','digit','count'):
-        with np.load(root/f'{mode}_{k}.npz') as raw:
-            y,P,A,W=[raw[k+'/'+name] for name in ('y','P','A','W')]
-        assert P.shape==(9,len(y),10) and A.shape==P[0].shape
-        assert np.isfinite(P).all() and np.allclose(P.sum(2),1,atol=1e-5)
-        votes=np.eye(10)[P[1:6].argmax(2)].sum(0)
+        with np.load('results/BRIDGE29/source/votes.npz') as raw:
+            y,P,A=[raw[f'{mode}_{k}/'+name] for name in ('y','P','A')]
+        assert P.shape==(9,len(y)) and A.shape==P[0].shape
+        votes=np.eye(10)[P[1:6]].sum(0)
         fire=votes.max(1)>=threshold
-        last=P[-1].argmax(1); base=A.argmax(1)
+        last=P[-1]; base=A
         guess=np.where(fire,votes.argmax(1),last)
         gains=(guess==y)&(last!=y); losses=(last==y)&(guess!=y)
         row=np.array([(gains.sum()-losses.sum())/len(y),np.mean(guess==y)-np.mean(base==y),np.mean(last==y),np.mean(base==y)])
