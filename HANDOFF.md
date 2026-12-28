@@ -43,7 +43,7 @@
 |**VC first** ([roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md))|28 Dec: **VC 50**, HRLR 25, 15, 10. **[Five questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md)**|VC: rests for the allowance. LOST2 rests. **Stopped by a filter on 28 Dec, parked:** second crossing design, source review of INTERACT. [SKIP1](research/preregistrations/SKIP1.md): under 5%. Made-to-measure following: filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
-**Pace:** weekly limit 90% at 21:30 on 28 Dec (resets 2 Jan 16:00); stay in the allowance: one reviewer per result. **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
+**Pace:** weekly limit 92% at 22:25 on 28 Dec (resets 2 Jan 16:00); stay in the allowance: one reviewer per result. **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
 
 ## Tools
 - `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.
