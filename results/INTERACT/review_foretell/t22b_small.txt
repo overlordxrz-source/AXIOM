@@ -1,0 +1,9 @@
+k=2 n=3 generic    : whole group 6 (claimed 6); every smaller group = n|A|: True; look prices = true prices for all groups: True; look's whole-group price 6
+k=2 n=3 coincidence: whole group 5 (claimed 5); every smaller group = n|A|: True; look prices = true prices for all groups: False; look's whole-group price 6
+python3 t22b.py 2 3 1 look  0.04s user 0.01s system 94% cpu 0.053 total
+k=3 n=3 generic    : whole group 9 (claimed 9); every smaller group = n|A|: True; look prices = true prices for all groups: True; look's whole-group price 9
+k=3 n=3 coincidence: whole group 8 (claimed 8); every smaller group = n|A|: True; look prices = true prices for all groups: False; look's whole-group price 9
+python3 t22b.py 3 3 2 look  0.17s user 0.01s system 98% cpu 0.185 total
+k=4 n=3 generic    : whole group 12 (claimed 12); every smaller group = n|A|: True; look prices = true prices for all groups: True; look's whole-group price 12
+k=4 n=3 coincidence: whole group 11 (claimed 11); every smaller group = n|A|: True; look prices = true prices for all groups: False; look's whole-group price 12
+python3 t22b.py 4 3 3 look  1.49s user 0.01s system 99% cpu 1.507 total

@@ -1,0 +1,9 @@
+k=3 n=5 generic    : whole group 15 (claimed 15); every smaller group = n|A|: True
+k=3 n=5 coincidence: whole group 12 (claimed 12); every smaller group = n|A|: True
+python3 t22b.py 3 5 4  7.23s user 0.04s system 99% cpu 7.278 total
+k=4 n=4 generic    : whole group 16 (claimed 16); every smaller group = n|A|: True
+k=4 n=4 coincidence: whole group 14 (claimed 14); every smaller group = n|A|: True
+python3 t22b.py 4 4 5  14.94s user 0.07s system 99% cpu 15.030 total
+k=5 n=3 generic    : whole group 15 (claimed 15); every smaller group = n|A|: True
+k=5 n=3 coincidence: whole group 14 (claimed 14); every smaller group = n|A|: True
+python3 t22b.py 5 3 6  7.07s user 0.04s system 99% cpu 7.117 total
