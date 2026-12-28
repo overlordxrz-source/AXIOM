@@ -1,0 +1,51 @@
+Reader and rules on made-up machines (fake.py, fake_in.py; 700 questions of one kind scored, two other kinds to fit the carried reader; right answers drawn from A's own chances; mark of size 1.0 planted in 8% of the attempts). Commands: inside.py ... lost|said|null a; inside_rule.py --brief
+== lost: mark in steps 22 to 39
+reader carried over from other kinds, inside: log loss gained over the output: +0.0693 [+0.0316, +0.1069]
+  right answers gained over the output: +0.0300 [+0.0105, +0.0495]
+  over step 8: +0.0741 [+0.0363, +0.1119]
+  over the last state: +0.0773 [+0.0383, +0.1163]
+  over its own scores guessed back from the last state: +0.0697 [+0.0317, +0.1077]
+  last state over the output: -0.0080 [-0.0142, -0.0019]
+  excess of answers right inside and wrong outside: +0.0160 [-0.0003, +0.0323]
+reader fitted on the same kind, inside: log loss gained over the output: +0.0031 [-0.0095, +0.0157]
+  right answers gained over the output: +0.0086 [-0.0062, +0.0234]
+  over the last state: -0.0012 [-0.0137, +0.0112]
+  over its own scores guessed back from the last state: +0.0070 [-0.0067, +0.0207]
+  last state over the output: +0.0043 [-0.0002, +0.0089]
+  last state over the output, half the questions: -0.0122 [-0.0259, +0.0014]
+  excess of answers right inside and wrong outside: -0.0101 [-0.0228, +0.0025]
+READING: REACHED INSIDE AND LOST
+== said
+reader carried over from other kinds, inside: log loss gained over the output: +0.0693 [+0.0316, +0.1069]
+  right answers gained over the output: +0.0300 [+0.0105, +0.0495]
+  over step 8: +0.0741 [+0.0363, +0.1119]
+  over the last state: +0.0507 [+0.0164, +0.0851]
+  over its own scores guessed back from the last state: -0.0317 [-0.0461, -0.0172]
+  last state over the output: +0.0186 [+0.0002, +0.0369]
+  excess of answers right inside and wrong outside: +0.0160 [-0.0003, +0.0323]
+reader fitted on the same kind, inside: log loss gained over the output: +0.0031 [-0.0095, +0.0157]
+  right answers gained over the output: +0.0086 [-0.0062, +0.0234]
+  over the last state: -0.0019 [-0.0169, +0.0132]
+  over its own scores guessed back from the last state: -0.0131 [-0.0295, +0.0032]
+  last state over the output: +0.0050 [-0.0075, +0.0174]
+  last state over the output, half the questions: -0.0180 [-0.0377, +0.0018]
+  excess of answers right inside and wrong outside: -0.0101 [-0.0228, +0.0025]
+READING: REACHED INSIDE, NOT SAID; not shown to be lost before the end
+== null
+reader carried over from other kinds, inside: log loss gained over the output: -0.0020 [-0.0112, +0.0072]
+  right answers gained over the output: +0.0114 [-0.0034, +0.0262]
+  over step 8: +0.0028 [-0.0068, +0.0125]
+  over the last state: +0.0060 [-0.0054, +0.0174]
+  over its own scores guessed back from the last state: +0.0011 [-0.0089, +0.0112]
+  last state over the output: -0.0080 [-0.0142, -0.0019]
+  excess of answers right inside and wrong outside: -0.0045 [-0.0163, +0.0073]
+reader fitted on the same kind, inside: log loss gained over the output: -0.0040 [-0.0121, +0.0042]
+  right answers gained over the output: -0.0043 [-0.0165, +0.0079]
+  over the last state: -0.0083 [-0.0152, -0.0014]
+  over its own scores guessed back from the last state: -0.0041 [-0.0103, +0.0022]
+  last state over the output: +0.0043 [-0.0002, +0.0089]
+  last state over the output, half the questions: -0.0122 [-0.0259, +0.0014]
+  excess of answers right inside and wrong outside: -0.0183 [-0.0295, -0.0070]
+READING: UNDECIDED
+
+(One kind of 700 questions is too few for the reading NOTHING: its range must end below .02.)

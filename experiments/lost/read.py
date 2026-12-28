@@ -13,15 +13,16 @@ def rank(z): return (-z).argsort(1).argsort(1)
 def shape(z):
     """what a score table shows about each digit: its score, its square, first, second, third place, the scores of its neighbours"""
     z = np.maximum(z - z.max(1, keepdims=True), -15.) / 5; r = rank(z); lo = np.full((len(z), 1), z.min()); return np.stack([z, z ** 2, r == 0, r == 1, r == 2, np.c_[lo, z[:, :-1]], np.c_[z[:, 1:], lo]], 2).astype(float)
-def simple(z, s):
-    n = len(z); return np.concatenate([shape(z), np.broadcast_to(eye, (n, 10, 10))] + [eye[s[:, j]][:, :, None] for j in range(s.shape[1])], 2)
-def full(z, s):
-    n = len(z); c = np.maximum(z - z.max(1, keepdims=True), -15.) / 5; return np.concatenate([simple(z, s), np.einsum("ij,nk->nijk", eye, c).reshape(n, 10, 100)], 2)
+def simple(z, s, u=None):
+    """u: further numbers seen in the output (chance of any digit, of the likeliest other word), each with a weight of its own for every digit"""
+    n = len(z); return np.concatenate([shape(z), np.broadcast_to(eye, (n, 10, 10))] + [eye[s[:, j]][:, :, None] for j in range(s.shape[1])] + ([] if u is None else [np.einsum("ij,nk->nijk", eye, u).reshape(n, 10, 10 * u.shape[1])]), 2)
+def full(z, s, u=None):
+    n = len(z); c = np.maximum(z - z.max(1, keepdims=True), -15.) / 5; return np.concatenate([simple(z, s, u), np.einsum("ij,nk->nijk", eye, c).reshape(n, 10, 100)], 2)
 def folds(g, k, seed): u = np.unique(g); np.random.RandomState(seed).shuffle(u); m = {x: i % k for i, x in enumerate(u)}; return np.array([m[x] for x in g])
 nll = lambda p, y: -np.log(p[np.arange(len(y)), y] + 1e-12)
-def setright(z, s, y, g, extra=None, seed=0):
+def setright(z, s, y, g, u=None, seed=0):
     """chances for every question from a reader fitted on the other questions; the reader's form is picked on fitting questions only"""
-    V = [(simple(z, s), r) for r in (1e-4, 1e-3, 1e-2)] + [(full(z, s), r) for r in (1e-3, 1e-2, 1e-1)]; F = folds(g, 5, seed); p = np.zeros((len(y), 10)); pick = []
+    V = [(simple(z, s), r) for r in (1e-4, 1e-3, 1e-2)] + ([] if u is None else [(simple(z, s, u), r) for r in (1e-3, 1e-2)]) + [(full(z, s, u), r) for r in (1e-3, 1e-2, 1e-1)]; F = folds(g, 5, seed); p = np.zeros((len(y), 10)); pick = []
     for f in range(5):
         tr, te = F != f, F == f; J = folds(g[tr], 4, seed + 1); L = [nll(soft(z[tr]), y[tr]).mean()]
         for P, r in V: Q = P[tr]; L.append(np.mean([nll(soft(Q[J == j] @ fit(Q[J != j], y[tr][J != j], r)), y[tr][J == j]).mean() for j in range(4)]))
@@ -35,9 +36,9 @@ def dial(p, G, d, y, F):
     q = p.copy(); P = (eye[G] * d[:, None])[:, :, None]; m = []
     for f in range(5): t = fit(P[F != f], y[F != f], 1e-6, np.log(p[F != f] + 1e-12)); m.append(t[0]); q[F == f] = soft(np.log(p[F == f] + 1e-12) + P[F == f] @ t)
     return q, np.mean(m)
-def one(D, y=None, G=None, seed=0):
+def one(D, y=None, G=None, seed=0, d=None):
     z2 = np.array([d["z2"] for d in D]); z1 = np.array([d["z1"] for d in D]); y = np.array([d["y"] for d in D]) if y is None else y; s = np.array([d["s"] for d in D], int).reshape(len(D), -1); g = np.array([d["g"] for d in D]); I = np.arange(len(D))
-    W = z2.argmax(1); G = z1.argmax(1) if G is None else G; d = G != W; p, F, pick = setright(z2, s, y, g, seed=seed); q, mu = dial(p, G, d, y, F); a = p.argmax(1)
+    W = np.array([x["said"] for x in D]) if "said" in D[0] else z2.argmax(1); G = z1.argmax(1) if G is None else G; d = (G != W) if d is None else d; p, F, pick = setright(z2, s, y, g, seed=seed); q, mu = dial(p, G, d, y, F); a = p.argmax(1)
     return dict(n=len(D), y=y, G=G, W=W, d=d, p=p, F=F, g=g, s=s, z1=z1, z2=z2, pick=pick, mu=mu, D=d.mean(), draft=(G == y).mean(), out=(W == y).mean(), A=(a == y).mean(), second=(rank(z2)[I, y] == 1)[W != y].mean(), surf=[(s[:, j] == y).mean() for j in range(s.shape[1])], const=np.bincount(y).max() / len(y),
                 lost=((G == y) & d).mean(), found=((W == y) & d).mean(), foretold=(p[I, G] * d).mean(), E=mean(d * ((G == y) - p[I, G]), g), gain=mean(nll(p, y) - nll(q, y), g), right=mean((q.argmax(1) == y) * 1. - (a == y), g))
 def state(r, X, share=1., seed=0):
