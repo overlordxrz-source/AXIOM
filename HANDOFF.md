@@ -27,20 +27,20 @@
 - **Never done: the wipe test.** A new design was stopped by a safety filter; not to be asked again in other words.
 
 **Before the Ding** (is the right answer on its way before it shows?)
-- *During training:* CROSS1, ORIGIN1 (well tuned, the jump nearly vanishes), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
-- *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): the hidden state tells a little more about the true answer than a wrong output does (76.7 against 72.9; chance 50).
-- *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
-- *Yardstick (draft):* [every honest machine loses some right early answers; only the excess counts](research/foundations/DING/REACHED_AND_LOST.md); LOST1 in work.
-- **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
+- *During training:* CROSS1, ORIGIN1 (well tuned: jump nearly gone), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
+- *Inside a small network:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): the hidden state tells a little more than a wrong output (76.7 against 72.9; chance 50).
+- *Language model, slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
+- *Yardstick (draft):* [honest machines lose some right early answers; only the excess counts](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](research/preregistrations/LOST2.md) runs.
+- **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (27 December 2026, 23:40 EET)
+## NOW (28 December 2026, 11:05 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 |work|state|next step|
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
-|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): next is the Ding|
+|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): Ding: LOST2, then written attempts|
 |[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)|shares stay 50/25/15/10|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
