@@ -30,7 +30,7 @@
 - *During training:* CROSS1, ORIGIN1 (well tuned, the jump nearly vanishes), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network, before its answer:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): the hidden state tells a little more about the true answer than a wrong output does (76.7 against 72.9; chance 50).
 - *Inside a language model, at a slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
-- *Only planned:* DING3 ([draft](research/assessments/2026-12-26_REFOCUS_DRAFT.md)), inner part dropped.
+- *Yardstick (draft):* [every honest machine loses some right early answers; only the excess counts](research/foundations/DING/REACHED_AND_LOST.md); LOST1 in work.
 - **Never done: one attempt of a language model followed step by step, right path reached and then lost.**
 
 ## NOW (27 December 2026, 23:40 EET)
@@ -40,8 +40,8 @@
 |work|state|next step|
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
-|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse; lot or shared words nearly as good ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): next is the Ding|
-|**[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)**|shares stay 50/25/15/10; [17:11](research/directives/2026-12-27_CLUES_THAT_HELP_ONLY_TOGETHER.md)|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
+|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): next is the Ding|
+|[Astra's roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md)|shares stay 50/25/15/10|[SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).

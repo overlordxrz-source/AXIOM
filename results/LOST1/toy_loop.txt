@@ -1,0 +1,39 @@
+--- machine 0
+questions as in training: right 0.635, mean first chance 0.639
+   draft after round 1: right 0.529 | changes its mind D 0.326 | lost 0.0674, foretold 0.0690, excess -0.0016 +- 0.0010 | best dial lowers the log loss by 0.000024 (at least 0.000015 by statement 6), so excess at most 0.0020
+   draft after round 2: right 0.586 | changes its mind D 0.213 | lost 0.0545, foretold 0.0560, excess -0.0015 +- 0.0009 | best dial lowers the log loss by 0.000028 (at least 0.000021 by statement 6), so excess at most 0.0017
+   draft after round 3: right 0.622 | changes its mind D 0.107 | lost 0.0330, foretold 0.0337, excess -0.0007 +- 0.0007 | best dial lowers the log loss by 0.000010 (at least 0.000009 by statement 6), so excess at most 0.0007
+strange questions: right 0.607, mean first chance 0.700
+   draft after round 1: right 0.488 | changes its mind D 0.389 | lost 0.0822, foretold 0.0659, excess +0.0162 +- 0.0011 | best dial lowers the log loss by 0.002565 (at least 0.001353 by statement 6), so excess at most 0.0223
+   draft after round 2: right 0.553 | changes its mind D 0.256 | lost 0.0663, foretold 0.0573, excess +0.0090 +- 0.0010 | best dial lowers the log loss by 0.000953 (at least 0.000630 by statement 6), so excess at most 0.0110
+   draft after round 3: right 0.598 | changes its mind D 0.123 | lost 0.0393, foretold 0.0370, excess +0.0024 +- 0.0007 | best dial lowers the log loss by 0.000112 (at least 0.000092 by statement 6), so excess at most 0.0026
+strange questions, last layer fitted anew on 200,000 others: right 0.615, mean first chance 0.611
+   draft after round 1: right 0.488 | changes its mind D 0.382 | lost 0.0779, foretold 0.0758, excess +0.0020 +- 0.0011 | best dial lowers the log loss by 0.000036 (at least 0.000021 by statement 6), so excess at most 0.0026
+   draft after round 2: right 0.553 | changes its mind D 0.254 | lost 0.0632, foretold 0.0620, excess +0.0012 +- 0.0009 | best dial lowers the log loss by 0.000015 (at least 0.000011 by statement 6), so excess at most 0.0014
+   draft after round 3: right 0.598 | changes its mind D 0.140 | lost 0.0424, foretold 0.0412, excess +0.0012 +- 0.0007 | best dial lowers the log loss by 0.000024 (at least 0.000020 by statement 6), so excess at most 0.0013
+--- machine 1
+questions as in training: right 0.620, mean first chance 0.614
+   draft after round 1: right 0.487 | changes its mind D 0.385 | lost 0.0696, foretold 0.0714, excess -0.0018 +- 0.0010 | best dial lowers the log loss by 0.000030 (at least 0.000017 by statement 6), so excess at most 0.0024
+   draft after round 2: right 0.553 | changes its mind D 0.264 | lost 0.0605, foretold 0.0614, excess -0.0009 +- 0.0009 | best dial lowers the log loss by 0.000008 (at least 0.000006 by statement 6), so excess at most 0.0010
+   draft after round 3: right 0.603 | changes its mind D 0.135 | lost 0.0397, foretold 0.0394, excess +0.0003 +- 0.0007 | best dial lowers the log loss by 0.000002 (at least 0.000001 by statement 6), so excess at most 0.0003
+strange questions: right 0.569, mean first chance 0.662
+   draft after round 1: right 0.451 | changes its mind D 0.397 | lost 0.0734, foretold 0.0671, excess +0.0063 +- 0.0010 | best dial lowers the log loss by 0.000391 (at least 0.000200 by statement 6), so excess at most 0.0088
+   draft after round 2: right 0.504 | changes its mind D 0.288 | lost 0.0633, foretold 0.0613, excess +0.0020 +- 0.0009 | best dial lowers the log loss by 0.000046 (at least 0.000028 by statement 6), so excess at most 0.0026
+   draft after round 3: right 0.550 | changes its mind D 0.159 | lost 0.0444, foretold 0.0447, excess -0.0004 +- 0.0008 | best dial lowers the log loss by 0.000002 (at least 0.000002 by statement 6), so excess at most 0.0004
+strange questions, last layer fitted anew on 200,000 others: right 0.580, mean first chance 0.576
+   draft after round 1: right 0.451 | changes its mind D 0.414 | lost 0.0763, foretold 0.0747, excess +0.0016 +- 0.0011 | best dial lowers the log loss by 0.000022 (at least 0.000012 by statement 6), so excess at most 0.0022
+   draft after round 2: right 0.504 | changes its mind D 0.313 | lost 0.0683, foretold 0.0672, excess +0.0011 +- 0.0010 | best dial lowers the log loss by 0.000013 (at least 0.000008 by statement 6), so excess at most 0.0014
+   draft after round 3: right 0.550 | changes its mind D 0.202 | lost 0.0544, foretold 0.0529, excess +0.0015 +- 0.0009 | best dial lowers the log loss by 0.000030 (at least 0.000022 by statement 6), so excess at most 0.0017
+--- machine 2
+questions as in training: right 0.649, mean first chance 0.647
+   draft after round 1: right 0.499 | changes its mind D 0.393 | lost 0.0765, foretold 0.0781, excess -0.0017 +- 0.0010 | best dial lowers the log loss by 0.000024 (at least 0.000014 by statement 6), so excess at most 0.0022
+   draft after round 2: right 0.584 | changes its mind D 0.243 | lost 0.0608, foretold 0.0616, excess -0.0008 +- 0.0009 | best dial lowers the log loss by 0.000008 (at least 0.000006 by statement 6), so excess at most 0.0010
+   draft after round 3: right 0.632 | changes its mind D 0.118 | lost 0.0361, foretold 0.0364, excess -0.0003 +- 0.0007 | best dial lowers the log loss by 0.000002 (at least 0.000002 by statement 6), so excess at most 0.0003
+strange questions: right 0.573, mean first chance 0.678
+   draft after round 1: right 0.466 | changes its mind D 0.380 | lost 0.0810, foretold 0.0731, excess +0.0079 +- 0.0011 | best dial lowers the log loss by 0.000564 (at least 0.000326 by statement 6), so excess at most 0.0104
+   draft after round 2: right 0.527 | changes its mind D 0.264 | lost 0.0697, foretold 0.0625, excess +0.0072 +- 0.0010 | best dial lowers the log loss by 0.000574 (at least 0.000396 by statement 6), so excess at most 0.0087
+   draft after round 3: right 0.565 | changes its mind D 0.143 | lost 0.0456, foretold 0.0424, excess +0.0031 +- 0.0008 | best dial lowers the log loss by 0.000170 (at least 0.000138 by statement 6), so excess at most 0.0035
+strange questions, last layer fitted anew on 200,000 others: right 0.587, mean first chance 0.584
+   draft after round 1: right 0.466 | changes its mind D 0.387 | lost 0.0781, foretold 0.0799, excess -0.0018 +- 0.0011 | best dial lowers the log loss by 0.000027 (at least 0.000016 by statement 6), so excess at most 0.0023
+   draft after round 2: right 0.527 | changes its mind D 0.273 | lost 0.0674, foretold 0.0667, excess +0.0007 +- 0.0010 | best dial lowers the log loss by 0.000005 (at least 0.000004 by statement 6), so excess at most 0.0009
+   draft after round 3: right 0.565 | changes its mind D 0.173 | lost 0.0502, foretold 0.0486, excess +0.0016 +- 0.0008 | best dial lowers the log loss by 0.000038 (at least 0.000030 by statement 6), so excess at most 0.0018
