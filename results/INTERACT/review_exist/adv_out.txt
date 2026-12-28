@@ -1,0 +1,28 @@
+D  L | solver | worst vs exchange adversary | worst over all live places (no adversary) | runs below p | earlier answers changed | plans refused | runs
+   (3, 'ratio', 8, 10, 0, 0, 0, 18)
+   (3, 'copy', 6, 6, 0, 0, 0, 18)
+   (4, 'ratio', 10, 10, 0, 0, 0, 24)
+   (4, 'copy', 7, 7, 0, 0, 0, 24)
+   (8, 'ratio', 18, 18, 0, 0, 0, 48)
+   (8, 'copy', 11, 11, 0, 0, 0, 48)
+   (16, 'ratio', 34, 34, 0, 0, 0, 96)
+   (16, 'copy', 19, 19, 0, 0, 0, 96)
+   (32, 'ratio', 66, 66, 0, 0, 0, 192)
+   (32, 'copy', 35, 34, 0, 0, 0, 192)
+   (64, 'ratio', 130, 130, 0, 0, 0, 384)
+   (64, 'copy', 67, 67, 0, 0, 0, 384)
+D  controls: claim after A, B only accepted: False | claim with 3 of 4 entries accepted: False
+R  L | worst readings over ALL live places, both orientations, both labellings | worst entries | worlds | found
+   8 17 34 32 32
+   16 20 40 64 64
+   32 23 46 128 128
+   64 26 52 256 256
+   128 29 58 512 512
+   256 32 64 1024 1024
+R  L=8 orient 1: pairs answering x0 [(('r', 3), ('s', 3))] | triples 40 | triples with no reading of the live place 12 | bits as built True
+R  L=8 orient -1: pairs answering x0 [(('r', 3), ('s', 3))] | triples 40 | triples with no reading of the live place 12 | bits as built True
+        5.69 real         5.65 user         0.03 sys
+            17874944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
