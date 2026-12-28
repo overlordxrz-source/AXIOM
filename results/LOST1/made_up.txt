@@ -1,0 +1,37 @@
+Made-up machines with a known answer (28 December 2026). A: honest output (fake.py SEED 2000 0); B: output that underuses the draft (weights 2.4 and .2 in place of 2.24 and .56), 1,500 questions, inner states made with and without the draft in the last one
+A, seed 1
+ALL KINDS, equal weight, excess -0.0032 [-0.0087, +0.0022]
+ALL KINDS, equal weight, log loss gained -0.0002 [-0.0008, +0.0004]
+ALL KINDS, equal weight, right answers gained +0.0002 [-0.0011, +0.0014]
+A, seed 2
+ALL KINDS, equal weight, excess -0.0007 [-0.0062, +0.0048]
+ALL KINDS, equal weight, log loss gained +0.0000 [-0.0007, +0.0008]
+ALL KINDS, equal weight, right answers gained -0.0012 [-0.0029, +0.0006]
+A, seed 3
+ALL KINDS, equal weight, excess +0.0014 [-0.0042, +0.0070]
+ALL KINDS, equal weight, log loss gained -0.0004 [-0.0011, +0.0002]
+ALL KINDS, equal weight, right answers gained -0.0002 [-0.0018, +0.0015]
+B, last state shows the draft: 0
+ALL KINDS, equal weight, excess +0.0513 [+0.0373, +0.0653]
+ALL KINDS, equal weight, log loss gained +0.0248 [+0.0124, +0.0372]
+ALL KINDS, equal weight, right answers gained +0.0107 [-0.0025, +0.0239]
+    a, reader of the last state: log loss gained over the output with 1/4, 1/2, all of the questions -0.0243 [-0.0344, -0.0142], -0.0139 [-0.0197, -0.0081], -0.0043 [-0.0071, -0.0014] | right 0.595 | draft beyond it: excess +0.0519 [+0.0379, +0.0660], dial +0.90, log loss gained +0.0251 [+0.0127, +0.0375] | reader of the state after round one against reader of the last state: +0.0101 [-0.0055, +0.0258]
+    a, draft guessed back from the last state: 5% of its scores, same digit in 0.22 | log loss gained by the guessed draft -0.0001 [-0.0013, +0.0010], by the real one beyond it +0.0252 [+0.0127, +0.0376], excess beyond it +0.0517 [+0.0377, +0.0658]
+ALL KINDS, equal weight, excess of the draft over the reader of the last state +0.0519 [+0.0379, +0.0660]
+ALL KINDS, equal weight, log loss gained by the draft over it +0.0251 [+0.0127, +0.0375]
+ALL KINDS, equal weight, state after round one against last state +0.0101 [-0.0055, +0.0258]
+ALL KINDS, equal weight, log loss gained by the draft guessed back from the last state -0.0001 [-0.0013, +0.0010]
+ALL KINDS, equal weight, log loss gained by the real draft beyond the guessed one +0.0252 [+0.0127, +0.0376]
+ALL KINDS, equal weight, excess beyond the guessed draft +0.0517 [+0.0377, +0.0658]
+B, last state shows the draft: 1
+ALL KINDS, equal weight, excess +0.0513 [+0.0373, +0.0653]
+ALL KINDS, equal weight, log loss gained +0.0248 [+0.0124, +0.0372]
+ALL KINDS, equal weight, right answers gained +0.0107 [-0.0025, +0.0239]
+    a, reader of the last state: log loss gained over the output with 1/4, 1/2, all of the questions -0.0243 [-0.0344, -0.0142], -0.0156 [-0.0275, -0.0038], +0.0240 [+0.0036, +0.0445] | right 0.604 | draft beyond it: excess +0.0175 [+0.0037, +0.0314], dial +0.25, log loss gained +0.0019 [-0.0015, +0.0053] | reader of the state after round one against reader of the last state: -0.0182 [-0.0332, -0.0031]
+    a, draft guessed back from the last state: 100% of its scores, same digit in 0.97 | log loss gained by the guessed draft +0.0261 [+0.0134, +0.0388], by the real one beyond it -0.0005 [-0.0010, +0.0001], excess beyond it +0.0002 [-0.0135, +0.0139]
+ALL KINDS, equal weight, excess of the draft over the reader of the last state +0.0175 [+0.0037, +0.0314]
+ALL KINDS, equal weight, log loss gained by the draft over it +0.0019 [-0.0015, +0.0053]
+ALL KINDS, equal weight, state after round one against last state -0.0182 [-0.0332, -0.0031]
+ALL KINDS, equal weight, log loss gained by the draft guessed back from the last state +0.0261 [+0.0134, +0.0388]
+ALL KINDS, equal weight, log loss gained by the real draft beyond the guessed one -0.0005 [-0.0010, +0.0001]
+ALL KINDS, equal weight, excess beyond the guessed draft +0.0002 [-0.0135, +0.0139]
