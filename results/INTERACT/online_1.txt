@@ -1,0 +1,4 @@
+2  k = 5, t = 2, n = 2: fresh question costs exactly n in 40 of 40 draws (other questions known, other bundles partly bought); 3 of 3 groups of t cost n + t - 1 from their bundle
+2  k = 6, t = 3, n = 3: fresh question costs exactly n in 25 of 25 draws (other questions known, other bundles partly bought); 3 of 3 groups of t cost n + t - 1 from their bundle
+1  {'worlds': 43, 'orders': 564, 'broken': 0, 'joint_broken': 0} | largest greedy / joint price 1.25 (joint, greedy, tree, T) = (4, 5, 5, 4) | tree / joint: median 1.0 largest 1.67
+55 s
