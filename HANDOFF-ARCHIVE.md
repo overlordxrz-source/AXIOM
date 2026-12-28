@@ -1171,3 +1171,19 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 *Moved out of NOW on 27 December, 20:40 (row HRLR loop):* Asked: [known pieces](research/directives/2026-12-27_KNOWN_PIECES_UNKNOWN_LINK.md), [useful views](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md); AXIOM only. Reviewed: [KNOWN_PIECES](research/foundations/H1/KNOWN_PIECES.md): a view that shows progress saved most.
 *Out of TRIED, HRLR, made-up machines (CHAIN1):* Seeing pays only where that is too long or dear ([count](research/assessments/2026-12-27_LONG_SHELVES_COUNT.md)).
+
+## Handoff before Dimitar passed AXIOM to Astra on 29 December
+
+## NOW (28 December 2026, 22:21 EET)
+**One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
+**In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
+
+|work|state|next step|
+|---|---|---|
+|**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): 6 to 9 tries of 190|texts by someone who does not know the law|
+|**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders coarse|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): Ding: LOST2, then written attempts|
+|**VC first** ([roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md))|28 Dec: **VC 50**, HRLR 25, 15, 10. **[Five questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md)**|VC: rests for the allowance. LOST2 rests. **Stopped by a filter on 28 Dec, parked:** second crossing design, source review of INTERACT. [SKIP1](research/preregistrations/SKIP1.md): under 5%. Made-to-measure following: filter, parked|
+|**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
+
+**Pace:** weekly limit 92% at 22:25 on 28 Dec (resets 2 Jan 16:00); stay in the allowance: one reviewer per result. **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
+
