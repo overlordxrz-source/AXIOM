@@ -6,11 +6,13 @@
 *Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. Every experiment on one line: [list](research/EXPERIMENTS.jsonl), asked with `python3 scripts/recall.py tried WORDS`. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md), [older order](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
+- [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) exact minimum evidence for equivalence links and optimal checking order on a cycle.
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
-- *Structure decides:* F018 (simplified problems keep the best cost in 74%), F026, F028, SAME_MAP (same laws and goal: same bills), CARRY1. [By others](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md): build decides easy finite puzzles; LOOK2: in part. [Astra](research/reviews/REVIEW_ASTRA_BATCH.md), [unsure](research/foundations/H1/PARTNER_UNSURE.md). [All joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) : savings can hide from every pair; finding them is hard. [Which knowledge helps](research/foundations/H1/KNOWING.md): a map if facts are single numbers; cheap relations decide all prices. [One at a time](research/foundations/H1/ONLINE_QUESTIONS.md): unforeseen groups lose. [Near links](research/foundations/H1/LOCAL_LINKS.md): savings stay near. [Facts](research/foundations/H1/FACTS_AND_METHODS.md), [pays?](research/foundations/H1/EXIST_PAY.md), [foretold](research/foundations/H1/FORETELL.md), [least view](research/foundations/H1/MINIMAL_VIEW.md), [shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md): shared work hides in groups; insisting loses up to a price. [Views with exceptions](research/foundations/H1/USEFUL_VIEWS.md): found by a vote ([VIEWS2](research/preregistrations/VIEWS2.md)).
+- *Structure decides:* F018, F026, F028, SAME_MAP, CARRY1, LOOK2 (partial). [VC background](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). [Joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) hide savings from every pair. KNOWING, LOCAL_LINKS, ONLINE_QUESTIONS, FORETELL, MINIMAL_VIEW, FACTS_AND_METHODS, EXIST_PAY. [Shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md) show how deadlines lose savings. VIEWS2 finds views with exceptions by vote.
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
+- BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Cheap to check: trying everything wins.
@@ -22,21 +24,24 @@
 - **Never done: a note not written from the answer fills in a missing rule** (NAT1 tried: no room, the solver knew the rules).
 
 **Learning to discover** (wipe test: does the finder stay better after its finds are erased?)
+- BRIDGE29 learner and FARORDER transfer missed. [PAIRLEARN](research/foundations/H1/PAIRLEARN.md) gives bounded total extra checks for fixed hidden pairings with memory, linear under random turnover.
 - H2-E1 inconclusive, H2-E2 failed; X8 stored pieces made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: a simpler rival did as well. Seven fields counted, none passed.
 - **Never done: the wipe test.** Stopped by a safety filter; not to be asked again in other words.
 
 **Before the Ding** (is the right answer on its way before it shows?)
+- BRIDGE29 on LOST2: middle vote gained 0.26 points vs last, below 1. Readers include output features.
 - *During training:* CROSS1, ORIGIN1 (well tuned: jump nearly gone), METHOD1, DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): a little more than a wrong output (76.7 against 72.9).
 - *Slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output (second choice right in 88%).
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 01:26 EET)
-**One writer:** Astra (Codex), owner handover after Claude paused, 29 Dec. Other writers wait for handback.
+## NOW (29 December 2026, 01:49 EET)
+**One writer:** Astra finished the [owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after Claude paused at 599ca0cd. No writer active. Next authorized session takes the pen after checking for other writers.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
-[Owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after 599ca0cd. All four tracks, [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). Claude paused at 92%. Prior details in [archive](HANDOFF-ARCHIVE.md).
+[Read the report](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No job running from this batch. Reproduce from local data with `python3 -B experiments/bridge29/replay.py` at 9315cf46. Nine logs matched a clean export. Forecasts 613–623 scored. All results independently agent-reviewed. No novelty claim.
+**Next:** stable identities were handed to the solver. Test whether a representation can recover useful pairs across renamed tasks. Separate vocabulary from structure. First match the known-pair bill and make shuffled identities lose. Stop before costly runs if those fail or a simple rival ties. Preserve exact checks and charge for finding the map. No fresh language-model evaluation in this batch.
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
 ## Tools

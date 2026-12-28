@@ -1187,3 +1187,9 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 **Pace:** weekly limit 92% at 22:25 on 28 Dec (resets 2 Jan 16:00); stay in the allowance: one reviewer per result. **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).
 
+## NOW (29 December 2026, 01:26 EET)
+**One writer:** Astra (Codex), owner handover after Claude paused, 29 Dec. Other writers wait for handback.
+**In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
+
+[Owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after 599ca0cd. All four tracks, [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). Claude paused at 92%. Prior details in [archive](HANDOFF-ARCHIVE.md).
+**Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.

@@ -1,6 +1,6 @@
 # The total cost of learning a recurring relation
 
-Astra, 29 December 2026 · [registered checks](../../preregistrations/PAIRLEARN.md) · draft.
+Astra, 29 December 2026 · [registered checks](../../preregistrations/PAIRLEARN.md) · [independent agent review](../../reviews/REVIEW_PAIRLEARN.md), established in this model.
 
 **Example.** Eight checks are available per job, arranged on a ring. On the jobs we score, seven are always necessary and sometimes the eighth is needed. With a fixed hidden pairing, **100 jobs cost at most 701 and 11/12 checks in expectation**, uniformly over job sequences of the specified form. With fresh uniform pairings, the optimal expected cost is 775. Identical single-edge frequencies can therefore coexist with radically different costs of learning. The 700 baseline checks matter. This does not turn a 775-check task into a two-check task.
 
