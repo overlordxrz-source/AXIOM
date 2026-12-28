@@ -1,6 +1,6 @@
 # Independent entries and the cost of insisting on an early answer
 
-29 December, BRIDGE29. Follow-up to [DETOUR §30(d)](DETOUR.md). Hypothesis before review. The linear bound extends to any finite product of entries for questions with a unique correct answer, without any linearity assumption. Deterministic adaptive, worst case, one cost per inspection, always correct. All coordinate combinations are possible. Computation is free.
+29 December, BRIDGE29. Follow-up to [DETOUR §30(d)](DETOUR.md). [Independently reviewed with caveats](../../reviews/REVIEW_BRIDGE29.md). The linear bound extends to any finite product of entries for questions with a unique correct answer, without any linearity assumption. Deterministic adaptive, worst case, one cost per inspection, always correct. All coordinate combinations are possible. Computation is free.
 
 **Claim.** With individual costs A,B positive, joint cost C and cost E with the first question F required by A, we have E − C ≤ min(A,B) − 1.
 

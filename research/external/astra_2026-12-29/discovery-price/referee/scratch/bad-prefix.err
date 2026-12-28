@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Documents/Codex/2026-12-26/new-chat/work/discovery-price/referee/scratch/bad-prefix.py", line 101, in <module>
+    orders(3,3,Q(1))
+    ~~~~~~^^^^^^^^^^
+  File "/Users/overlord/Documents/Codex/2026-12-26/new-chat/work/discovery-price/referee/scratch/bad-prefix.py", line 92, in orders
+    assert gain == Q(k,n)*(t-price*(2*n-k+2)/2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
