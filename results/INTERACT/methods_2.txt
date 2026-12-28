@@ -1,0 +1,8 @@
+1  {'worlds': 60, 'prices': 720, 'differ': 0, 'supports_changed': 60, 'blocks': 51, 'block_add_broken': 0, 'bridged': 53, 'bridged_add_fails': 5}
+2  {'brooms': 40, 'price_ok': 40, 'plans_only_live': 40, 'pendant_in_plan': 0, 'all_dead_infinite': 40}
+2  L = 6, looks [0, 0, 0, 0, 0, 0]: p = 6; worst case without the twin {'place by place': 12, 'one reading of each first': 12, 'by lot': 12}; with it {'place by place': 12, 'one reading of each first': 12, 'by lot': 12}; with it, live place by lot: mean 7.00 place by place in an order by lot (p + 1 = 7), 8.70 readings by lot
+2  L = 6, looks [0, 0, 0, 1, 1, 2]: p = 3; worst case without the twin {'place by place': 12, 'one reading of each first': 12, 'by lot': 12}; with it {'place by place': 6, 'one reading of each first': 6, 'by lot': 6}; with it, live place by lot: mean 4.02 place by place in an order by lot (p + 1 = 4), 4.65 readings by lot
+2  L = 6, looks [0, 1, 2, 3, 4, 5]: p = 1; worst case without the twin {'place by place': 12, 'one reading of each first': 12, 'by lot': 12}; with it {'place by place': 2, 'one reading of each first': 2, 'by lot': 2}; with it, live place by lot: mean 2.00 place by place in an order by lot (p + 1 = 2), 2.00 readings by lot
+2  L = 10, looks [0, 0, 0, 0, 1, 1, 1, 2, 2, 2]: p = 4; worst case without the twin {'place by place': 20, 'one reading of each first': 20, 'by lot': 20}; with it {'place by place': 8, 'one reading of each first': 8, 'by lot': 8}; with it, live place by lot: mean 5.04 place by place in an order by lot (p + 1 = 5), 5.99 readings by lot
+3  {'worlds': 60, 'plan_axes': 60, 'q_support_is_plan': 60, 'prices_same': 60}
+2 s
