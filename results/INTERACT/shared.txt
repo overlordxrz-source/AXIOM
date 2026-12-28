@@ -1,0 +1,8 @@
+1 shared-facts bound: {'worlds': 300, 'saving': 109, 'reached': 225, 'broken': 0, 'saving_without_shared': 0}
+2 Astra's family, r = 2: alone 5, both 6, shared facts learned on the way 2, each when a and b are known [2, 2]: bound 6
+2 Astra's family, r = 3: alone 7, both 8, shared facts learned on the way 2, each when a and b are known [3, 3]: bound 8
+3 order, n = 3, k = 2: one after the other, each time the cheapest way, 6; planned together 4
+3 order, n = 4, k = 2: one after the other, each time the cheapest way, 8; planned together 5
+3 order, n = 3, k = 3: one after the other, each time the cheapest way, 9; planned together 5
+4 hidden triple: alone, two, three, four cost [[2], [4], [4], [4]]
+5 nothing in common, calculated: {(2, 2): (5, 5, True), (3, 3): (13, 10, True), (4, 4): (25, 17, True), (6, 5): (50, 31, True)} (apart, together, identity holds)
