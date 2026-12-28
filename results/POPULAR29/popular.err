@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/bridge29/popular.py", line 14, in <module>
+    assert np.array_equal(cols[opt],saved[tag][key][view][1])
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
