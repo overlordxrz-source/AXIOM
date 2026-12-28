@@ -1,0 +1,4 @@
+{'n': 3, 'f_reps': 256, 'pairs_nonconst': 64516, 'stats': {('F', 0): 64516, ('G', 0): 64516}, 'viol_linear_bound': 0, 'viol_30a': 0, 'examples_above_linear': [], 'maxP': {}, 'cntP': {}, 'untouched_everytree_but_saving': 0, 'ex': [], 'untouched_everybesttree_but_saving': 192, 'exb': [(3, 27, 2, 2, 3), (3, 39, 2, 2, 3)], 'secs': 0.1}
+python3 freebits.py n3  0.15s user 0.02s system 91% cpu 0.181 total
+{'n': 4, 'f_reps': 222, 'pairs_nonconst': 14483014, 'stats': {('F', 0): 14482198, ('G', 0): 14482756, ('G', 1): 258, ('F', 1): 816}, 'viol_linear_bound': 0, 'viol_30a': 0, 'examples_above_linear': [], 'maxP': {('F', 2, 2): 1, ('F', 2, 3): 1, ('G', 2, 2): 1, ('G', 2, 3): 1}, 'cntP': {('F', 2, 2): 4, ('F', 2, 3): 812, ('G', 2, 2): 4, ('G', 2, 3): 254}, 'untouched_everytree_but_saving': 0, 'ex': [], 'untouched_everybesttree_but_saving': 2892, 'exb': [(3, 335, 3, 3, 4), (3, 371, 3, 3, 4)], 'secs': 5.7}
+python3 freebits.py n4  5.68s user 0.12s system 99% cpu 5.830 total

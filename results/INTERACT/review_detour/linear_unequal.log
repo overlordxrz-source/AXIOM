@@ -1,0 +1,9 @@
+sums a=2 b=3 J=3: A B C = (2, 3, 3) P_F = 1 (formula 1) P_G = 0; min(A,B)-1 = 1
+sums a=2 b=4 J=4: A B C = (2, 4, 4) P_F = 1 (formula 1) P_G = 0; min(A,B)-1 = 1
+sums a=3 b=2 J=4: A B C = (3, 2, 4) P_F = 1 (formula 1) P_G = 1; min(A,B)-1 = 1
+sums a=3 b=4 J=4: A B C = (3, 4, 4) P_F = 2 (formula 2) P_G = 0; min(A,B)-1 = 2
+sums a=4 b=3 J=5: A B C = (4, 3, 5) P_F = 2 (formula 2) P_G = 2; min(A,B)-1 = 2
+sums a=2 b=5 J=5: A B C = (2, 5, 5) P_F = 1 (formula 1) P_G = 0; min(A,B)-1 = 1
+sums a=3 b=5 J=5: A B C = (3, 5, 5) P_F = 2 (formula 2) P_G = 0; min(A,B)-1 = 2
+sums a=4 b=2 J=5: A B C = (4, 2, 5) P_F = 1 (formula 1) P_G = 1; min(A,B)-1 = 1
+[unequal] 1.7 s

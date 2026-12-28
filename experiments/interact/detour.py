@@ -180,6 +180,16 @@ def part4(rng):
             bad += total > bound; pos += total > C
     print("random linear worlds with 3 questions", worlds, "; greedy runs above C:", pos, "; above the bound:", bad)
 
+def part5():
+    print("== 5 the reviewer's gadget: a description w of N bits decides whether d = b AND c holds; F = d, G = b OR c")
+    tied = [(b, c, b & c) for b, c in itertools.product((0, 1), repeat=2)]; free = list(itertools.product((0, 1), repeat=3))
+    for name, insts in (("w not 0 (tied)", tied), ("w = 0 (free)", free)):
+        costs, _ = solver(insts); A, B, C, EF, EG = costs(tuple(x[2] for x in insts), tuple(x[0] | x[1] for x in insts))
+        print(name, "A B C E_F E_G", (A, B, C, EF, EG))
+    # a solver that has not settled whether w is 0 must be right on the union of both families
+    costs, _ = solver(free); print("not knowing w (must be right on both):", costs(tuple(x[2] for x in free), tuple(x[0] | x[1] for x in free))[2])
+
 if __name__ == "__main__":
     rng = random.Random(int(sys.argv[1]) if len(sys.argv) > 1 else 1)
-    part1(rng); part2(); part3(); part4(rng)
+    if len(sys.argv) > 2 and sys.argv[2] == "5": part5()
+    else: part1(rng); part2(); part3(); part4(rng)

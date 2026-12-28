@@ -1,0 +1,10 @@
+sums r=2 J=2: A B C E_F E_G = (2, 2, 2, 2, 2)  table (2, 2, 2, 2, 2)  same
+sums r=2 J=3: A B C E_F E_G = (2, 2, 3, 4, 4)  table (2, 2, 3, 4, 4)  same
+sums r=2 J=4: A B C E_F E_G = (2, 2, 4, 4, 4)  table (2, 2, 4, 4, 4)  same
+sums r=3 J=3: A B C E_F E_G = (3, 3, 3, 3, 3)  table (3, 3, 3, 3, 3)  same
+sums r=3 J=4: A B C E_F E_G = (3, 3, 4, 6, 6)  table (3, 3, 4, 6, 6)  same
+sums r=3 J=5: A B C E_F E_G = (3, 3, 5, 6, 6)  table (3, 3, 5, 6, 6)  same
+sums r=3 J=6: A B C E_F E_G = (3, 3, 6, 6, 6)  table (3, 3, 6, 6, 6)  same
+sums r=4 J=5: (4, 4, 5, 8, 8) (table (4,4,5,8,8))
+control equal z-weights r=2 J=3: (2, 2, 2, 2, 2) (expect C=2, no penalty)
+[astra] 1.0 s
