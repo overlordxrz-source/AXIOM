@@ -1,0 +1,6 @@
+D one bundle k=3 n=4: f(q) {4}, f(pair) 4, f(Q) 4, d {3}, Tree 6, Tree/f(Q) 1.50; greedy over all orders and ties: 4..4
+D one bundle k=4 n=5: f(q) {5}, f(pair) 5, f(Q) 5, d {4}, Tree 12, Tree/f(Q) 2.40; greedy over all orders and ties: 5..5
+D one bundle k=5 n=6: f(q) {6}, f(pair) 6, f(Q) 6, d {5}, Tree 20, Tree/f(Q) 3.33; greedy over all orders and ties: 6..6
+D bundle world k=3 t=2 n=3: group price 4, d {3}, Tree 3, Tree/f 0.75; every solver pays t n = 6 when k >= t^2 n + t: loss 1.50; Theorem 10 allows 2.25
+D bundle world k=4 t=3 n=3: group price 5, d {3}, Tree 6, Tree/f 1.20; every solver pays t n = 9 when k >= t^2 n + t: loss 1.80; Theorem 10 allows 4.20
+timeout 115 python3 check.py D 31  114.38s user 0.24s system 99% cpu 1:55.01 total

@@ -1,0 +1,3 @@
+A {'worlds': 1440, 'with_inf_cond': 371, 'with_inf_q': 451, 'dependent': 289, 'orders': 34956, 'tri_broken': 0, 'cond_tri_broken': 0, 'a_max_broken': 0, 'a_min_broken': 0, 'b_broken': 0, 'b_sharp_broken': 0, 'greedy_inf_bound_finite': 0, 'need_more_than_1tree': 0, 'greedy_above_joint': 383, 'dmin_tri_broken_ctrl': 1024, 'joint_above_sum_ctrl': 973} | largest greedy/bound 0.833 | largest (greedy - f(q1))/Tree 1.0 | largest greedy/joint 1.667 (3, 5, 3, 3)
+95 s
+timeout 118 python3 check.py A 21 95  95.03s user 0.15s system 99% cpu 1:35.23 total

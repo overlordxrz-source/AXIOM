@@ -1,0 +1,8 @@
+B k=5 t=3 n=2 readings=50: K_max 5/5 cost exactly n; random K (search over up to 42 readings) 6/6 exactly n; control touched -> 1 (expect 1); control non-generic own bundle -> 2 (expect 2); 0 s
+B k=5 t=3 n=3 readings=65: K_max 5/5 cost exactly n; random K (search over up to 53 readings) 6/6 exactly n; control touched -> 2 (expect 2); control non-generic own bundle -> 2 (expect 2); 2 s
+B k=4 t=2 n=4 readings=46: K_max 4/4 cost exactly n; random K (search over up to 37 readings) 6/6 exactly n; control touched -> 3 (expect 3); control non-generic own bundle -> 2 (expect 2); 7 s
+B k=4 t=3 n=4 readings=40: K_max 4/4 cost exactly n; random K (search over up to 32 readings) 6/6 exactly n; control touched -> 3 (expect 3); control non-generic own bundle -> 2 (expect 2); 6 s
+B point 2, k=4 t=2 n=3: group price 4 (n+t-1 = 4); cheapest plans 1, of which use an own-bundle reading: 0
+B point 2, k=3 t=2 n=1: group price 2 (n+t-1 = 2); cheapest plans 6, of which use an own-bundle reading: 5
+22 s
+timeout 115 python3 check.py B 11  21.85s user 0.04s system 99% cpu 21.902 total
