@@ -1,0 +1,38 @@
+26b f=~a: D = 1, fixed-order N = 1   expected D 1
+26b g=c?~a:~b: D = 2, fixed-order N = 3   expected D 2
+26b (f,g): D = 3, fixed-order N = 3   expected D 3
+26d g: D = 2, fixed-order N = 2   expected D 2
+26d f,g: D = 2, fixed-order N = 3   expected D 2
+26d g,h: D = 2, fixed-order N = 3   expected D 2
+26d f,g,h: D = 3, fixed-order N = 3   expected D 3
+28d f: D = 1, fixed-order N = 1   expected D 1
+28d g: D = 2, fixed-order N = 3   expected D 2
+28d h: D = 1, fixed-order N = 1   expected D 1
+28d f,g: D = 3, fixed-order N = 3   expected D 3
+28d g,h: D = 3, fixed-order N = 3   expected D 3
+28d f,h: D = 2, fixed-order N = 2   expected D 2
+28d f,g,h: D = 3, fixed-order N = 3   expected D 3
+28c tied blocks (0,): D = 2, fixed-order N = 2
+28c tied blocks (1,): D = 2, fixed-order N = 2
+28c tied blocks (2,): D = 2, fixed-order N = 2
+28c tied blocks (0, 1): D = 4, fixed-order N = 4
+28c tied blocks (0, 2): D = 4, fixed-order N = 4
+28c tied blocks (1, 2): D = 4, fixed-order N = 4
+28c tied blocks (0, 1, 2): D = 4, fixed-order N = 4
+28c free blocks (0,): D = 2, fixed-order N = 2
+28c free blocks (1,): D = 2, fixed-order N = 2
+28c free blocks (2,): D = 2, fixed-order N = 2
+28c free blocks (0, 1): D = 4, fixed-order N = 4
+28c free blocks (0, 2): D = 4, fixed-order N = 4
+28c free blocks (1, 2): D = 4, fixed-order N = 4
+28c free blocks (0, 1, 2): D = 6, fixed-order N = 6
+mux alone: D = 2, fixed-order N = 3   expected D 2
+mux, mux: D = 2, fixed-order N = 3   expected D 2
+mux, a&c: D = 2, fixed-order N = 3   expected D 2
+a&c alone: D = 2, fixed-order N = 2   expected D 2
+relation 'tell a or tell b': D = 1 N = (1, (0,))
+relations 'tell x_i or tell (a,b)' (0,) : D = 1  N = (1, (0,))
+relations 'tell x_i or tell (a,b)' (0, 1) : D = 2  N = (2, (0, 1))
+relations 'tell x_i or tell (a,b)' (0, 2) : D = 2  N = (2, (0, 2))
+relations 'tell x_i or tell (a,b)' (1, 2) : D = 2  N = (2, (1, 2))
+relations 'tell x_i or tell (a,b)' (0, 1, 2) : D = 2  N = (2, (3, 4))

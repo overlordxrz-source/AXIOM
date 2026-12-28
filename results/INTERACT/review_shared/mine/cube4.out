@@ -1,0 +1,3 @@
+4 bits: functions by D: [(0, 2), (1, 8), (2, 156), (3, 8240), (4, 57130)]
+literals 8 | D = 2: 156 | D = 3 depending on all 4: 7464
+candidates (all pairs that can lack a saving while sharing a bit, with D >= 1): 73200 | no saving, by (D(f), D(g), |union of relevant bits|): {(1, 2, 3): 384, (1, 3, 4): 34944, (2, 2, 4): 8832} | examples (truth tables): {(1, 2, 3): (255, 975), (1, 3, 4): (255, 267), (2, 2, 4): (15, 4539)}

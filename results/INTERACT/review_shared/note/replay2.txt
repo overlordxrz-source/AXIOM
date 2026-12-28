@@ -1,0 +1,4 @@
+3  3 bits: {'pairs': 65536, 'disjoint': 1164, 'disjoint_not_sum': 0, 'shared': 64372, 'shared_sum': 192} | first shared pair with no saving (truth tables, D(f), D(g), D(f,g)): (15, 27, 1, 2, 3) | classes with the same costs and the same variables read whose joint cost still varies: 19 of 81
+3  triples sampled 40000: D(f,g,h) + D(g) > D(f,g) + D(g,h) in 29 | first: (216, 136, 153, 3, 2, 2, 2)
+3  3 free bits, non-constant triples whose every pair costs the sum: 104 | of them the three together save: 96 | first: (15, 139, 170)
+3  4 bits, random pairs sharing a variable: 3000 | with no saving: 0

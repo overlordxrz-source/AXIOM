@@ -1,0 +1,5 @@
+3 bits: ordered pairs 65536 | disjoint 1164 of which not the sum 0 | sharing a bit 64372 | of these no saving 192
+26c groups 81 | with varying joint cost 19 | groups containing both the max and the sum: 6 e.g. [(1, 2, [0], [0, 1, 2], [2, 3]), (2, 1, [0, 1, 2], [0], [2, 3]), (2, 1, [0, 1, 2], [1], [2, 3])]
+identity D(f,g) = min over f-trees of max over leaves (depth + D(g | leaf)): exceptions in 65,536 pairs: 0
+28d non-constant triples with every pair at its sum: 104 | of these saving together: 96
+28d check, same bound: hidden saving never exceeds the cheapest:

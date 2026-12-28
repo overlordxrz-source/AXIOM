@@ -1,0 +1,27 @@
+Mutating both bad entries to 2 creates unwanted pair (3, 4).
+Depth order: choose one, count, list
+L=3 sizes=(2,) depths=(2, 0, 2)
+L=3 sizes=(3,) depths=(0, 0, 0)
+L=3 sizes=(2, 3) depths=(2, 3, 3)
+L=3 distinct menus=4 promises=3
+L=4 sizes=(2,) depths=(3, 0, 3)
+L=4 sizes=(4,) depths=(0, 0, 0)
+L=4 sizes=(2, 4) depths=(3, 3, 3)
+L=4 sizes=(3, 4) depths=(2, 4, 4)
+L=4 distinct menus=11 promises=7
+L=5 sizes=(2,) depths=(4, 0, 4)
+L=5 sizes=(5,) depths=(0, 0, 0)
+L=5 sizes=(2, 5) depths=(4, 3, 4)
+L=5 sizes=(4, 5) depths=(2, 5, 5)
+L=5 distinct menus=26 promises=15
+L=6 sizes=(2,) depths=(5, 0, 5)
+L=6 sizes=(6,) depths=(0, 0, 0)
+L=6 sizes=(2, 6) depths=(5, 3, 5)
+L=6 sizes=(5, 6) depths=(2, 6, 6)
+L=6 distinct menus=57 promises=31
+L=7 sizes=(2,) depths=(6, 0, 6)
+L=7 sizes=(7,) depths=(0, 0, 0)
+L=7 sizes=(2, 7) depths=(6, 3, 6)
+L=7 sizes=(6, 7) depths=(2, 7, 7)
+L=7 distinct menus=120 promises=63
+Total distinct menus and promises: 218 119
