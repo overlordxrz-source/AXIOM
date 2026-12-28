@@ -1,0 +1,16 @@
+1  pairs answer x exactly when both readings are good, L = 3..6, all patterns: exceptions 0
+1  promises tested: 119 | brute force differs from Astra's formulas in 0
+2  separate family, m = 2..5, n = 1..4: 16 cases | differ from (m-1, n, m-1+n, m-1+n): 0
+4  k = 3 n = 1 tied | single: 1 | every smaller group costs the sum: True | all k: 2 against the sum 3
+4  k = 3 n = 1 free | single: 1 | every smaller group costs the sum: True | all k: 3 against the sum 3
+4  k = 3 n = 2 tied | single: 2 | every smaller group costs the sum: True | all k: 4 against the sum 6
+4  k = 3 n = 2 free | single: 2 | every smaller group costs the sum: True | all k: 6 against the sum 6
+4  k = 4 n = 1 tied | single: 1 | every smaller group costs the sum: True | all k: 3 against the sum 4
+4  k = 4 n = 1 free | single: 1 | every smaller group costs the sum: True | all k: 4 against the sum 4
+4  k = 3 n = 3 tied | single: 3 | every smaller group costs the sum: True | all k: 6 against the sum 9
+4  k = 3 n = 3 free | single: 3 | every smaller group costs the sum: True | all k: 9 against the sum 9
+4  promise x <= y: D(x) = 1 D(y) = 1 D(x, y) = 2
+3  3 bits: {'pairs': 65536, 'disjoint': 1164, 'disjoint_not_sum': 0, 'shared': 64372, 'shared_sum': 192} | first shared pair with no saving (truth tables, D(f), D(g), D(f,g)): (15, 27, 1, 2, 3) | classes with the same costs and the same variables read whose joint cost still varies: 19 of 81
+3  triples sampled 40000: D(f,g,h) + D(g) > D(f,g) + D(g,h) in 21 | first: (160, 3, 187, 3, 2, 2, 2)
+3  3 free bits, non-constant triples whose every pair costs the sum: 104 | of them the three together save: 96 | first: (15, 139, 170)
+3  4 bits, random pairs sharing a variable: 3000 | with no saving: 0
