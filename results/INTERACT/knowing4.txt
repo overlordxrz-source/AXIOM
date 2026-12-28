@@ -1,0 +1,8 @@
+1  2 facts: 4 patterns, 4 are ports by the axioms, 4 found with vectors by lot, of these not allowed by the axioms: 0
+1  3 facts: 18 patterns, 18 are ports by the axioms, 18 found with vectors by lot, of these not allowed by the axioms: 0
+   patterns over 3 facts that are no port: []
+1  4 facts: 166 patterns, 126 are ports by the axioms, 126 found with vectors by lot, of these not allowed by the axioms: 0
+2  worlds built for the 126 ports over 4 facts: 0 with other prices than 1 (cheap sets) and never (the rest)
+   control: the pattern 12, 23, 34 is refused as a port: True | price 1 on it and 4 elsewhere breaks (b): True | 3 elsewhere: False
+   readings q+x1+x2, q+x2+x3, q+x3+x4: prices {'0000': None, '1000': None, '0100': None, '1100': 1, '0010': None, '1010': None, '0110': 1, '1110': 1, '0001': None, '1001': 3, '0101': None, '1101': 1, '0011': 1, '1011': 1, '0111': 1, '1111': 1}
+3  {'worlds': 3000, 'thresholds': 6352, 'no_port': 311, 'broken': 0, 'reached': 0, 'pairs': 1067, 'pair_union_helps': 1018, 'pair_tied': 49, 'pair_broken': 0} 22 s

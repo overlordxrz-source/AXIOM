@@ -7,14 +7,14 @@
 
 **VC** (every question has N best ways; shared structure decides which)
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
-- *Structure decides:* F018 (simplified problems keep the best cost in 74%), F026 (no shared simple scale), F028 (no), SAME_MAP (same laws and goal: same cheapest bills, under conditions), CARRY1 (one look more moves the best start). [By others](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md): build decides if finite puzzles are easy; LOOK2: the cheapest way only in part. By Astra: [two open problems pay for each other](research/reviews/REVIEW_ASTRA_BATCH.md), [not if unsure](research/foundations/H1/PARTNER_UNSURE.md). [All joint prices of questions](research/foundations/H1/INTERACTING_QUESTIONS.md) (INTERACT, in review): savings can hide from every pair; finding them is hard in general. [Why a question can be skipped](research/foundations/H1/SKIP_REASONS.md). [Views with exceptions](research/foundations/H1/USEFUL_VIEWS.md): found by a vote; pay open ([VIEWS2](research/preregistrations/VIEWS2.md)).
-- **Never done: problems from different fields in which the outward look and the hidden build point to different best methods.**
+- *Structure decides:* F018 (simplified problems keep the best cost in 74%), F026 (no shared simple scale), F028 (no), SAME_MAP (same laws and goal: same cheapest bills, under conditions), CARRY1 (one look more moves the best start). [By others](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md): build decides if finite puzzles are easy; LOOK2: the cheapest way only in part. By Astra: [two open problems pay for each other](research/reviews/REVIEW_ASTRA_BATCH.md), [not if unsure](research/foundations/H1/PARTNER_UNSURE.md). [All joint prices of questions](research/foundations/H1/INTERACTING_QUESTIONS.md) (INTERACT, proofs reviewed): savings can hide from every pair; finding them is hard in general. [Which knowledge helps](research/foundations/H1/KNOWING.md) (KNOWING): follows a small map if facts add up, not if they chain. [Skipping](research/foundations/H1/SKIP_REASONS.md). [Views with exceptions](research/foundations/H1/USEFUL_VIEWS.md): found by a vote; pay open ([VIEWS2](research/preregistrations/VIEWS2.md)).
+- *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md), 27 textbook problems: "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
-- *Practice with the right pairs supplied:* X12, X14: matching +13 points between made surfaces, mainly for practised items; X16: does not carry to other items.
+- *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Cheap to check: trying everything wins.
-- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24, also when the problem does not state its law. Use of a link not tested.
+- *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24. Use not tested.
 - *Preparation:* KNOWN1, MATCH1, RECALL1, BARE1, HARD1, STRIP1, LINKS1, OEIS1, ROOM1, CALC1, WHY1, LOOP1, SHELF1.
 - *Made-up machines (26 December):* BOXES, STUDY1, FORM1, CHAIN1: a plain model uses one fitting note by itself, two mostly when *told* the sort of link ([SEEK1](research/preregistrations/SEEK1.md), undecided).
 - *Whole chain, made-up world:* SHELF2: relative found, a quarter of the work (same process retold). WAY1: the *way* of a near relative saves nothing.
@@ -27,13 +27,13 @@
 - **Never done: the wipe test.** Stopped by a safety filter; not to be asked again in other words.
 
 **Before the Ding** (is the right answer on its way before it shows?)
-- *During training:* CROSS1, ORIGIN1 (well tuned: jump nearly gone), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
+- *During training:* CROSS1, ORIGIN1 (well tuned: jump nearly gone), METHOD1, DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): a little more than a wrong output (76.7 against 72.9).
 - *Language model, slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](research/preregistrations/LOST2.md) runs.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (28 December 2026, 11:23 EET)
+## NOW (28 December 2026, 11:42 EET)
 **One writer:** the session "Project AXIOM research initiation" (first account). Others: do not write, commit or start programs.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
@@ -41,7 +41,7 @@
 |---|---|---|
 |**INNER4, INNER5** ([4](research/preregistrations/INNER4.md), [5](research/preregistrations/INNER5.md))|**yes, with caveats** ([review](research/reviews/REVIEW_NIGHT2.md)): nearest true far relative after 6 to 9 tries of 190 (blind 47)|texts by someone who does not know the law|
 |**HRLR loop**|a far note in view **is used** ([HOLE1](research/preregistrations/HOLE1.md)); finders are coarse ([pay?](research/assessments/2026-12-27_DO_LINKS_PAY.md))|[NAT1](research/preregistrations/NAT1.md): *not tested*. AXIOM only ([19:35](research/directives/2026-12-27_USEFUL_VIEWS_WITH_EXCEPTIONS.md)). [FAR2](research/preregistrations/FAR2.md): **parked** (filter). [28 Dec](research/directives/2026-12-28_BEFORE_THE_DING_REACHED_AND_LOST.md): Ding: LOST2, then written attempts|
-|**VC first** ([roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md))|28 Dec: **VC 50**, HRLR 25, 15, 10. **[Five questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md)**: best ways; what makes a view easy; shared build; questions helping each other; finding links unsolved|INTERACT reviews (`research/reviews/REVIEW_INTERACTING_*`); crossing test: drafts in `scratch/vc_cross`. [SKIP1](research/preregistrations/SKIP1.md): the kind of puzzle saves under 5%. [Clues together](research/foundations/H1/CLUES_TOGETHER.md). Made-to-measure following: stopped by a filter, parked|
+|**VC first** ([roadmap](research/reviews/REVIEW_ASTRA_ROADMAP.md))|28 Dec: **VC 50**, HRLR 25, 15, 10. **[Five questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md)**: best ways; what makes a view easy; shared build; questions helping each other; finding links unsolved|review of KNOWING. **Stopped by a filter on 28 Dec, parked:** second crossing design, source review of INTERACT. [SKIP1](research/preregistrations/SKIP1.md): under 5%. Made-to-measure following: filter, parked|
 |**OEIS1**|paused. Judge b's second half: stopped by a safety filter: no third agent, no new wording, I do not judge. **Do not tell the first-half counts to anybody who judges, nor to the owner**|waits for `~/Downloads/answers.json`; data: `scratch/oeis1_keep/`; [steps](HANDOFF-ARCHIVE.md)|
 
 **Waits for the owner:** any larger download, money, publication. *Rests:* X13, X15, I-2, I-3, fair Ding training test, package v4 (after the 50 cards).

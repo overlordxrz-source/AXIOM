@@ -1,0 +1,64 @@
+
+## all 107 cases; winners {'first': 0.22, 'table': 0.57, 'repair': 0.03, 'middle': 0.02, 'cutoff': 0.16}
+most frequent elsewhere      0.57  x3.96
+winner of the small run      0.66  x1.14
+build (exchange, width)      0.72  x1.35
+exchange alone               0.63  x1.59
+width alone                  0.53  x2.35
+number of allowed sets       0.65  x1.49
+look                         0.64  x2.25
+look and build               0.70  x1.95
+small run, learned           0.66  x1.79
+small run and build          0.76  x1.40
+   build minus most frequent elsewhere    +0.15  95% over problems [-0.01, +0.32]
+   build minus look                       +0.08  95% over problems [-0.10, +0.26]
+   build minus number of allowed sets     +0.07  95% over problems [-0.03, +0.15]
+   build minus winner of the small run    +0.06  95% over problems [-0.10, +0.21]
+   build minus small run, learned         +0.06  95% over problems [-0.08, +0.19]
+   different fields, build near, look far   same best method 0.42 of 182
+   different fields, build far, look near   same best method 0.15 of 209
+   different fields, any pair               same best method 0.38 of 4760
+
+exchange exactly 1 in: ['Forest', 'Quota', 'UnitJobs', 'Workers', 'Xor']
+
+## without the five problems where exchange always works 87 cases; winners {'table': 0.7, 'repair': 0.03, 'middle': 0.02, 'cutoff': 0.2, 'first': 0.05}
+most frequent elsewhere      0.70  x1.74
+winner of the small run      0.59  x1.18
+build (exchange, width)      0.77  x1.22
+exchange alone               0.54  x1.78
+width alone                  0.74  x1.55
+number of allowed sets       0.68  x1.37
+look                         0.69  x1.63
+look and build               0.76  x1.45
+small run, learned           0.69  x1.56
+small run and build          0.74  x1.42
+   build minus most frequent elsewhere    +0.07  95% over problems [-0.06, +0.21]
+   build minus look                       +0.08  95% over problems [-0.06, +0.23]
+   build minus number of allowed sets     +0.09  95% over problems [-0.01, +0.19]
+   build minus winner of the small run    +0.18  95% over problems [+0.03, +0.33]
+   build minus small run, learned         +0.08  95% over problems [-0.02, +0.20]
+   different fields, build near, look far   same best method 0.52 of 108
+   different fields, build far, look near   same best method 0.32 of 100
+   different fields, any pair               same best method 0.51 of 3128
+
+rank correlation, width with the bill of the table method on the same small cases: 0.68 | with its bill relative to the cheapest: 0.89
+
+## and without three problems that are another one in disguise 75 cases; winners {'table': 0.65, 'repair': 0.04, 'middle': 0.03, 'cutoff': 0.23, 'first': 0.05}
+most frequent elsewhere      0.65  x1.90
+winner of the small run      0.57  x1.18
+build (exchange, width)      0.72  x1.31
+exchange alone               0.48  x1.89
+width alone                  0.68  x1.67
+number of allowed sets       0.65  x1.46
+look                         0.65  x1.66
+look and build               0.72  x1.53
+small run, learned           0.67  x1.65
+small run and build          0.67  x1.51
+   build minus most frequent elsewhere    +0.07  95% over problems [-0.07, +0.22]
+   build minus look                       +0.07  95% over problems [-0.08, +0.24]
+   build minus number of allowed sets     +0.07  95% over problems [-0.04, +0.18]
+   build minus winner of the small run    +0.15  95% over problems [-0.01, +0.30]
+   build minus small run, learned         +0.05  95% over problems [-0.08, +0.19]
+   different fields, build near, look far   same best method 0.44 of 84
+   different fields, build far, look near   same best method 0.32 of 63
+   different fields, any pair               same best method 0.47 of 2340
