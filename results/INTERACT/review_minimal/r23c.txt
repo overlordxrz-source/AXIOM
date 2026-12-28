@@ -1,0 +1,10 @@
+23c draw 0 | paired: three lines only: True | concurrent: three lines only: True | same 512 ranks: True
+   support patterns with these dependencies: m=3: 6 m=4: 24
+   m=3 realisable from paired drawing: 6 | from concurrent drawing: 0 of 6
+   m=4 realisable from paired drawing: 24 | from concurrent drawing: 0 of 24
+23c draw 1 | paired: three lines only: False | concurrent: three lines only: True | same 512 ranks: False
+   m=3 realisable from paired drawing: 6 | from concurrent drawing: 0 of 6
+   m=4 realisable from paired drawing: 24 | from concurrent drawing: 0 of 24
+23c draw 2 | paired: three lines only: True | concurrent: three lines only: True | same 512 ranks: True
+   m=3 realisable from paired drawing: 6 | from concurrent drawing: 0 of 6
+   m=4 realisable from paired drawing: 24 | from concurrent drawing: 0 of 24

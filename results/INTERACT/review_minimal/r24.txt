@@ -1,0 +1,15 @@
+24d m=5 | prices {3} | {e1,e2,e3} cheapest in all: True | distinct sets of optima: 32 of 32 | N(all 0) = 6, N(one b_k = 1) = [11]
+     one optimum  adaptive inspections D = 0, certificate C = 0
+     all optima   adaptive inspections D = 5, certificate C = 5
+     N            adaptive inspections D = 5, certificate C = 5
+     price        adaptive inspections D = 0, certificate C = 0
+24d m=6 | prices {3} | {e1,e2,e3} cheapest in all: True | distinct sets of optima: 64 of 64 | N(all 0) = 7, N(one b_k = 1) = [13]
+     one optimum  adaptive inspections D = 0, certificate C = 0
+     all optima   adaptive inspections D = 6, certificate C = 6
+     N            adaptive inspections D = 6, certificate C = 6
+     price        adaptive inspections D = 0, certificate C = 0
+24e m=4 | promise 'exactly one b_k = 1': one optimum D = 3, C = 1 | no promise: D = 4, C = 4
+24e m=5 | promise 'exactly one b_k = 1': one optimum D = 4, C = 1 | no promise: D = 5, C = 5
+24e m=6 | promise 'exactly one b_k = 1': one optimum D = 5, C = 1 | no promise: D = 6, C = 6
+Astra t=1: price 3, cheapest plans 16, ABC among them: True
+Astra t=3: price 3, cheapest plans 17, ABC among them: True

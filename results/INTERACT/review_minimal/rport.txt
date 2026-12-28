@@ -1,0 +1,10 @@
+pairs of readings whose plane contains q: [] | sets answering q are exactly the sets of rank 3: True
+Astra q=(1,2,4) m=3 mode=triples patterns showing the port: 0
+Astra q=(1,2,4) m=3 mode=all     patterns showing the port: 0
+Astra q=(1,2,4) m=4 mode=triples patterns showing the port: 0
+Astra q=(1,2,4) m=4 mode=all     patterns showing the port: 0
+Astra q=(1,2,4) m=5 mode=triples patterns showing the port: 0
+Astra q=(1,2,4) m=5 mode=all     patterns showing the port: 0
+control (Astra's six + G = e4, q = e4) m=4: port shown by a pattern: True (frozenset({0}), {0: frozenset({1}), 1: frozenset({1}), 2: frozenset({1}), 3: frozenset({1}), 4: frozenset({1}), 5: frozenset({1}), 6: frozenset({0})})
+control: patterns showing EVERY dependency of the same seven readings in m=4: 0
+changed menu: dependent triples [(0, 1, 3), (0, 4, 5), (1, 2, 4)] | in basis (c, a, b-c) rank = nu for all 63 sets: True
