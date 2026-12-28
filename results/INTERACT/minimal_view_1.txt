@@ -1,0 +1,11 @@
+1  {'worlds': 100, 'bases': 400, 'transparent': 236, 'rule_true': 236, 'disagree': 0}
+2  bases made of three of the four plane normals: dependent triples that look independent: [1, 1, 1, 1]
+2  random bases: 2000 | fewest dependent triples that look independent: 4 | bases showing every dependency: 0 | prefix-sum view: sets whose rank differs from the graph rule: 0 of 63
+4  same rank for all 511 sets in both drawings: True | lines meeting in pairs: shows every dependency in its own basis: True in the basis of its line planes: True in random bases: 0 of 300 | all three through one point: rank of the three line normals: 2 (3 would be needed), random bases showing every dependency: 0 of 300
+3  m = 3 | support patterns with Astra's dependencies: 0 | control (two lines through a point): found | control's dependencies: 11 circuits
+3  m = 4 | support patterns with Astra's dependencies: 0 | control (two lines through a point): found | control's dependencies: 11 circuits
+3  m = 5 | support patterns with Astra's dependencies: 0 | control (two lines through a point): found | control's dependencies: 11 circuits
+5  m = 1 | prices: {3} | {e1, e2, e3} cheapest in every case: True | distinct sets of cheapest plans: 2 of 2 | number of cheapest plans by how many b_k = 1: {0: [2], 1: [3]}
+5  m = 2 | prices: {3} | {e1, e2, e3} cheapest in every case: True | distinct sets of cheapest plans: 4 of 4 | number of cheapest plans by how many b_k = 1: {0: [3], 1: [5], 2: [5]}
+5  m = 3 | prices: {3} | {e1, e2, e3} cheapest in every case: True | distinct sets of cheapest plans: 8 of 8 | number of cheapest plans by how many b_k = 1: {0: [4], 1: [7], 2: [8], 3: [7]}
+5  m = 4 | prices: {3} | {e1, e2, e3} cheapest in every case: True | distinct sets of cheapest plans: 16 of 16 | number of cheapest plans by how many b_k = 1: {0: [5], 1: [9], 2: [11], 3: [11], 4: [9]}
