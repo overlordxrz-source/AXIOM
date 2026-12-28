@@ -1,4 +1,4 @@
-"""bundles.py: facts that consist of several numbers (KNOWING.md, Theorem 7).
+"""bundles.py: facts that consist of several numbers (KNOWING.md, Theorem 8).
 Claim: if every fact holds one number for each smallest set it belongs to, EVERY pattern has a world with price 1 on it and never outside. Checked for all patterns over 3 and 4 facts by exact ranks.
 Control: the same readings with one number per fact (all numbers of a fact made equal) must fail for the patterns without a map."""
 import itertools

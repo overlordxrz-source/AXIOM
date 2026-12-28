@@ -1,0 +1,13 @@
+n=2, 1500 worlds: {'cases': 33745, 'first arrow broken': 0, 'second arrow broken': 0, 'sharper d broken': 0, 'control: R of a-1 breaks first': 4110, 'steps': 2, 'nested': 1500, 'ratio': {2: 2.0, 1: 1.0}} | groups with equal single and pair prices 41, tables differ 15, differ although ALL prices without knowledge agree 15
+n=3, 1500 worlds: {'cases': 127832, 'first arrow broken': 0, 'second arrow broken': 0, 'sharper d broken': 0, 'control: R of a-1 breaks first': 10354, 'steps': 3, 'nested': 1500, 'ratio': {2: 2.0, 1: 1.0, 3: 3.0}} | groups with equal single and pair prices 289, tables differ 87, differ although ALL prices without knowledge agree 78
+n=4, 1500 worlds: {'cases': 440960, 'first arrow broken': 0, 'second arrow broken': 0, 'sharper d broken': 0, 'control: R of a-1 breaks first': 24542, 'steps': 3, 'nested': 1500, 'ratio': {2: 2.0, 1: 1.0, 4: 4.0, 3: 3.0}} | groups with equal single and pair prices 687, tables differ 81, differ although ALL prices without knowledge agree 68
+chain n=2: dim R_1 = 2, price of the one question q with nothing known 2; with the last thing known 1
+chain n=3: dim R_1 = 3, price of the one question q with nothing known 3; with the last thing known 2
+chain n=4: dim R_1 = 4, price of the one question q with nothing known 4; with the last thing known 3
+chain n=5: dim R_1 = 5, price of the one question q with nothing known 5; with the last thing known 4
+chain n=6: dim R_1 = 6, price of the one question q with nothing known 6; with the last thing known 5
+n=2, two relations of price 1: f(q) = 2; dims of R_a [0, 2, 2]
+n=2, two relations of price 2: f(q) = 4; dims of R_a [0, 0, 2, 2, 2]
+n=2, two relations of price 3: f(q) = 6; dims of R_a [0, 0, 0, 2, 2, 2, 2]
+n=2, two relations of price 4: f(q) = 8; dims of R_a [0, 0, 0, 0, 2, 2, 2, 2, 2]
+22 s

@@ -1,4 +1,4 @@
-"""onemap.py WORLDS SEED: one map for all questions at once (KNOWING.md, Theorem 8).
+"""onemap.py WORLDS SEED: one map for all questions at once (KNOWING.md, Theorem 7).
 n things (questions or facts, one number each), readings by lot. f(A|K) = fewest readings that give all of A when K is known. R_a = span of all relations (weighted sums of the n things alone) that some a readings give.
 Claim, for every A and K: f(A|K) <= a  =>  A lies in R_a + K  =>  f(A|K) <= dim(R_a) * a.      Counted: breaks, and how far apart the two sides get.
 Also: how often do worlds with the SAME single prices f(q) and the same pair prices differ in some f(A|K)?   Path control: q+x1+x2, q+x2+x3, ... needs m-1 readings for x1, xm known."""
