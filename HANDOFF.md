@@ -30,7 +30,7 @@
 - *During training:* CROSS1, ORIGIN1 (well tuned: jump nearly gone), METHOD1 (practice picks the route), DEPTH1, BLOCK1, PICK, ROUTE1, LETTERS1, SIDE1.
 - *Inside a small network:* [Answer Geometry](research/reviews/REVIEW_ANSWER_GEOMETRY.md): the hidden state tells a little more than a wrong output (76.7 against 72.9; chance 50).
 - *Language model, slip in a sum:* [SLIP1](research/preregistrations/SLIP1.md): **no**, nothing beyond the output, whose second choice is right in 88%.
-- *Yardstick (draft):* [honest machines lose some right early answers; only the excess counts](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](research/preregistrations/LOST2.md) runs.
+- *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](research/preregistrations/LOST2.md) runs.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW (28 December 2026, 11:05 EET)
