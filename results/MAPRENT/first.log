@@ -1,0 +1,49 @@
+r q price iid4 stable-limit redraw4
+2 1 0 1/4 1/4 1
+2 1 1/4 1/4 1/4 1
+2 1 2/3 1/4 1/4 1
+2 1 1 1/4 1/4 1
+2 2 0 0 0 0
+2 2 1/4 1/8 1/8 1/2
+2 2 2/3 1/4 1/4 1
+2 2 1 1/4 1/4 1
+3 1 0 37/54 25/36 16/9
+3 1 1/4 37/54 25/36 16/9
+3 1 2/3 37/54 25/36 16/9
+3 1 1 37/54 25/36 16/9
+3 2 0 1/9 1/9 4/9
+3 2 1/4 23/54 31/72 11/9
+3 2 2/3 37/54 25/36 16/9
+3 2 1 37/54 25/36 16/9
+3 3 0 0 0 0
+3 3 1/4 31/108 7/24 2/3
+3 3 2/3 37/54 25/36 16/9
+3 3 1 37/54 25/36 16/9
+4 1 0 149/128 181/144 9/4
+4 1 1/4 149/128 181/144 9/4
+4 1 2/3 149/128 181/144 9/4
+4 1 1 149/128 181/144 9/4
+4 2 0 23/64 13/36 1
+4 2 1/4 109/128 259/288 15/8
+4 2 2/3 149/128 181/144 9/4
+4 2 1 149/128 181/144 9/4
+4 3 0 1/16 1/16 1/4
+4 3 1/4 131/256 107/192 17/16
+4 3 2/3 149/128 181/144 9/4
+4 3 1 149/128 181/144 9/4
+4 4 0 0 0 0
+4 4 1/4 111/256 23/48 3/4
+4 4 2/3 141/128 43/36 2
+4 4 1 149/128 181/144 9/4
+r 4 perfect value ceiling 1.256944
+jobs 1 unaided 0.5625 with quarter 0.1875 build ceiling 0.375
+jobs 10 unaided 1.25548 with quarter 0.478435 build ceiling 0.777045
+jobs 100 unaided 1.256944 with quarter 0.479167 build ceiling 0.777778
+r 8 perfect value ceiling 4.091708
+jobs 1 unaided 0.765625 with quarter 0.21875 build ceiling 0.546875
+jobs 10 unaided 3.72706 with quarter 1.161762 build ceiling 2.565298
+jobs 100 unaided 4.091708 with quarter 1.320536 build ceiling 2.771172
+r 42 perfect value ceiling 34.96792
+jobs 1 unaided 0.952948 with quarter 0.244048 build ceiling 0.7089
+jobs 10 unaided 8.523988 with quarter 2.188937 build ceiling 6.335051
+jobs 100 unaided 33.728654 with quarter 8.961839 build ceiling 24.766815
