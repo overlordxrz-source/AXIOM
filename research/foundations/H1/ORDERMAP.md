@@ -1,6 +1,6 @@
 # The file plan that cannot cut the board
 
-29 December 2026 · [registered checks](../../preregistrations/ORDERMAP.md) · draft.
+29 December 2026 · [registered checks](../../preregistrations/ORDERMAP.md) · [independent review](../../reviews/REVIEW_ORDERMAP.md), established in the stated model.
 
 ## What the library conflates
 
@@ -42,3 +42,5 @@ The provisional depths cost the source price plus the first sum. Every unary nod
 |Ordered optimum costs strictly more|11,843|
 
 This artificial grid says nothing about prevalence in the literature. Verification should ask what the caller needs to transfer, then keep the exact condition, a failing witness and a fallback.
+
+The original legality checks included one logically duplicate assertion. The reviewer independently simulated adjacent merging and confirmed the classifications.
