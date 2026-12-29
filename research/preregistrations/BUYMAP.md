@@ -1,0 +1,5 @@
+# BUYMAP · 29 December 2026
+
+Nearest tried: [MAPRENT](MAPRENT.md) permits only information about the failed item. Its reviewer obtained the optimal value 5/24 for a single price and three pairs with full-map access instead. Now allow both local access at λ and permanent acquisition at B. Shared candidate orders. Alert at the first negative, no fee for declining. Fixed bijection and exact completion as before. No other information.
+
+Prediction: for u unseen pairs and no time limit, value V(1)=0. V(u)=V(u−1)+min(a²,aλ,a(B−V(u−1))) where a=1−1/u. For B≤1/2 without cheaper local access, total B(1−1/r!). Extend to finite horizon. Verify by minimizing over all side orders, mixed choices and prices for u≤6 and computing uniform occupancy cases. Require agreement with reviewed special case, no-buy, free, paid-only and one-job controls. Register whether a conditional acquisition strictly beats every fixed strategy among immediate purchase, no service, and always permitting only local advice. Stop on mismatch. These are check units in a formal model.
