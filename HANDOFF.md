@@ -37,8 +37,8 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 16:46 EET)
-**One writer:** No active writer. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
+## NOW (29 December 2026, 16:49 EET)
+**One writer:** Astra on [STARORDER](research/preregistrations/STARORDER.md), approximate answers with uniform per-entry errors. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
 **VOLTAGE:** [Proof and executable transfer](research/foundations/H1/VOLTAGE.md), [independent review](research/reviews/REVIEW_VOLTAGE.md). A library lead became a criterion for when a transfer works. Human chose the correspondence and exact observation model. Open next question: which evidence still certifies a useful approximation with rounded or sampled replies? Arbitrarily small perturbations defeat exact classification without a separation assumption.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
