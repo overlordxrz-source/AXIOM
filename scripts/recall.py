@@ -3,6 +3,7 @@
 
   recall.py WORDS...            what do we know about this? the best places in all notes and commit titles
   recall.py --reviewer WORDS... the same for an independent reviewer: without the owner's messages and the ideas ledger
+  recall.py papers "idea" ["second idea"]    project records plus local scientific leads, opt-in only
   recall.py tried WORDS...      which experiments came nearest to this? one line each: tried, outcome, what was supplied, file
   recall.py brief               text for the start of a session and after every compression of the memory (hook)
   recall.py guard               refuses commands that would open the files nobody may open (hook)
@@ -417,6 +418,45 @@ def selftest():
     print(f"selftest passed, {n} checks")
 
 
+def papers(concepts):
+    """User-supplied concepts only. Do not send project records to the library."""
+    if not 1 <= len(concepts) <= 2 or any(
+        not s.strip() or "|" in s or FORBIDDEN.search(s) or len(s) > 250 for s in concepts
+    ):
+        sys.exit('Use papers "first concept" ["second concept"] with plain text.')
+    local = tried(concepts, most=3)
+    print("AXIOM records from the experiment index")
+    for d in local:
+        print(f"  {d['id']} [{d['status']}] {d['outcome']}  {d['file']}")
+    if not local:
+        print("  No matching experiment tags.")
+    path = os.path.join(os.path.dirname(ROOT), "AXIOM-Library", "library")
+    if not os.access(path, os.X_OK):
+        sys.exit("Local library unavailable. Existing project search still works.")
+    searches = [("statements", "Author wording, including possible qualifications or denials")]
+    if len(concepts) == 2:
+        searches.append(("bridge", "Two-idea similarity"))
+    searches.append(("find", "Combined keyword and semantic search"))
+    for mode, heading in searches:
+        query = (" " if mode == "find" else "|").join(concepts)
+        try:
+            run = subprocess.run([path, mode, "-n", "3", "--", query],
+                                 capture_output=True, text=True, timeout=60, check=True)
+            rows = json.loads(run.stdout)
+        except (OSError, subprocess.SubprocessError, ValueError):
+            sys.exit("Local library lookup failed. Check the sibling library and its indexes.")
+        print("\n" + heading + " · unverified leads")
+        if not rows:
+            print("  No candidates.")
+        for row in rows:
+            signal = row.get("signal")
+            cue = f" · cue at character {signal['at']}" if signal else ""
+            print(f"  {row['ref']}  {row['title']}{cue}")
+            print("   ", " ".join(row["snippet"].split()))
+            print("   ", row["url"])
+    print("\nRead the source. Identify the map, assumptions, preserved answers and a counterexample before relying on a transfer.")
+
+
 def main(a):
     if not a or a[0] in ("-h", "--help"):
         print(__doc__)
@@ -434,6 +474,8 @@ def main(a):
             print(f"(scripts/recall.py {a[0]}: {type(e).__name__}: {e})", file=sys.stderr)
     elif a == ["check"]:
         sys.exit(0 if check() else 1)
+    elif a[0] == "papers":
+        papers(a[1:])
     elif a[0] == "tried":
         hits = tried(a[1:])
         for d in hits:

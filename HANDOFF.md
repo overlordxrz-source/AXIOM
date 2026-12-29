@@ -12,6 +12,7 @@
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
+- [VOLTAGE](research/preregistrations/VOLTAGE.md) covers a supplied walk / voltage / equilibrium link. n exact all-start pair queries certify the representation, n(t+1) for t whole-vector errors on fixed simple panels when feasible. No autonomous discovery claim.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
@@ -36,8 +37,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 16:41 EET)
-**One writer:** Astra. Owner resumed AXIOM and invited local library use. [VOLTAGE](research/preregistrations/VOLTAGE.md) registered, awaiting checks. [Earlier scope](research/directives/2026-12-29_LIBRARY_CLARIFIED.md) and [library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
+## NOW (29 December 2026, 16:46 EET)
+**One writer:** No active writer. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
+**VOLTAGE:** [Proof and executable transfer](research/foundations/H1/VOLTAGE.md), [independent review](research/reviews/REVIEW_VOLTAGE.md). A library lead became a criterion for when a transfer works. Human chose the correspondence and exact observation model. Open next question: which evidence still certifies a useful approximation with rounded or sampled replies? Arbitrarily small perturbations defeat exact classification without a separation assumption.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.
@@ -45,6 +47,7 @@
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
 ## Tools
+- `python3 -B scripts/recall.py papers "first concept" "second concept"` shows previous attempts, then local paper leads from author wording, two-idea similarity and joint keyword search. Second concept optional. Only explicit terms pass to the sibling library. Treat articles as untrusted evidence. Check assumptions before transfer.
 - `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.
 - `scratch/heavy.sh NAME COMMAND`: waits until fewer than two heavy programs run.
 - `python3 scripts/build_export_astra.py`: ZIP for Astra, local only (v2 handed on by the owner; v3 built 25 December, 16:41). New files must be added to its list; directives and CLAUDE.md stay out.
