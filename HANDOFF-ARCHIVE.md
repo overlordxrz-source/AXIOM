@@ -1193,3 +1193,11 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 [Owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after 599ca0cd. All four tracks, [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). Claude paused at 92%. Prior details in [archive](HANDOFF-ARCHIVE.md).
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
+
+## NOW (29 December 2026, 01:49 EET)
+**One writer:** Astra finished the [owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after Claude paused at 599ca0cd. No writer active. Next authorized session takes the pen after checking for other writers.
+**In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
+
+[Read the report](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No job running from this batch. Reproduce from local data with `python3 -B experiments/bridge29/replay.py` at 9315cf46. Nine logs matched a clean export. Forecasts 613–623 scored. All results independently agent-reviewed. No novelty claim.
+**Next:** stable identities were handed to the solver. Test whether a representation can recover useful pairs across renamed tasks. Separate vocabulary from structure. First match the known-pair bill and make shuffled identities lose. Stop before costly runs if those fail or a simple rival ties. Preserve exact checks and charge for finding the map. No fresh language-model evaluation in this batch.
+**Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.

@@ -36,8 +36,8 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 01:49 EET)
-**One writer:** Astra finished the [owner handover](research/directives/2026-12-29_AXIOM_HANDOVER.md) after Claude paused at 599ca0cd. No writer active. Next authorized session takes the pen after checking for other writers.
+## NOW (29 December 2026, 09:59 EET)
+**One writer:** Astra after 6321c6fa, [owner continuation](research/directives/2026-12-29_LIBRARY_SIDENOTE.md). No concurrent writer seen. Testing paid translation under renaming.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Read the report](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No job running from this batch. Reproduce from local data with `python3 -B experiments/bridge29/replay.py` at 9315cf46. Nine logs matched a clean export. Forecasts 613–623 scored. All results independently agent-reviewed. No novelty claim.
