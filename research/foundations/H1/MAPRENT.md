@@ -1,12 +1,14 @@
 # The most a reusable translation index can be worth
 
-29 December 2026 · [registered checks](../../preregistrations/MAPRENT.md) · draft for independent review.
+29 December 2026 · [registered checks](../../preregistrations/MAPRENT.md) · [independent review](../../reviews/REVIEW_MAPRENT.md), with an information condition corrected below.
 
 ## Why the bill eventually stops growing
 
 Suppose a scientific correspondence database charges for access. Each time we solve a problem we find out which connection we needed anyway. How much could it ever be worth paying to have the connection sooner?
 
 Use the [ASKMAP](ASKMAP.md) cycle with r left and r right labels. The unknown bijection now persists across jobs. Each time there are 2r edge checks, and exact reports are required on all vertex partitions even for inputs outside the scoring model. On scored jobs a matched pair is negative and everything else is positive. Earlier jobs reveal their full reports. Label recognition, retaining notes and planning are free. The information budget concerns checks and advice alone. No external novelty claim.
+
+**Correction after review.** The original statement did not specify who sees the randomized orders. The adversarial minimax theorem here uses **public permutations**, independently drawn after the adversary fixes the input sequence and shared with the reader before checking. The broader private-randomness reading is withdrawn. With only private coins and a visible checked prefix the reviewer gives r=5, q=4, λ=0, T=1 with cost 1/20 instead of 1/25. The price cap using no advice versus full replies needs no secret choice of a candidate subset.
 
 At the first negative in each job, the solver can pay λ≥0 for one reply from an alphabet of q≥1 symbols. Its content must be a function **only** of public history, the current prefix, and the mate of this failed label, with optional independent randomness. The reader cannot leak other map entries. At the end of a scored job the mate becomes public anyway. This restriction matters when asking about a future job.
 
