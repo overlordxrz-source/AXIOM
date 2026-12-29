@@ -6,6 +6,7 @@
 *Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. Every experiment on one line: [list](research/EXPERIMENTS.jsonl), asked with `python3 scripts/recall.py tried WORDS`. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md), [older order](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
+- [STARORDER](research/preregistrations/STARORDER.md) supplied stars: at 7x bounded input error, all fixed pairs vs adaptive order m log m for unrestricted weights.
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) exact minimum evidence for equivalence links and optimal checking order on a cycle.
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
 - *Structure decides:* F018, F026, F028, SAME_MAP, CARRY1, LOOK2 (partial). [VC background](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). [Joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) hide savings from every pair. KNOWING, LOCAL_LINKS, ONLINE_QUESTIONS, FORETELL, MINIMAL_VIEW, FACTS_AND_METHODS, EXIST_PAY. [Shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md) show how deadlines lose savings. VIEWS2 finds views with exceptions by vote.
@@ -37,9 +38,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 16:49 EET)
-**One writer:** Astra on [STARORDER](research/preregistrations/STARORDER.md), approximate answers with uniform per-entry errors. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
-**VOLTAGE:** [Proof and executable transfer](research/foundations/H1/VOLTAGE.md), [independent review](research/reviews/REVIEW_VOLTAGE.md). A library lead became a criterion for when a transfer works. Human chose the correspondence and exact observation model. Open next question: which evidence still certifies a useful approximation with rounded or sampled replies? Arbitrarily small perturbations defeat exact classification without a separation assumption.
+## NOW (29 December 2026, 17:28 EET)
+**One writer:** No active writer. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
+**STARORDER:** [Noisy predictions](research/foundations/H1/STARORDER.md), [fixed optimum](research/foundations/H1/STARORDER_RANGE.md), [review](research/reviews/REVIEW_STARORDER.md). Structure supplied. Next: detect whether a shared model fits without reading every pair. Separate average and worst case. Adaptive gap near 2 to 6.7 times input error open.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.

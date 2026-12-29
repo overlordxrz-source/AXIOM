@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/STARORDER/boundary.py", line 19, in <module>
+    out,anchors,calls=fit(len(w),lambda i,j: truth(i,j)+s*e,e)
+                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/STARORDER/solve.py", line 21, in fit
+    raise TypeError('Expected rational probabilities.')
+TypeError: Expected rational probabilities.
