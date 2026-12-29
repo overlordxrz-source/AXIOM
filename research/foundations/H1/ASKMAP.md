@@ -1,6 +1,6 @@
 # How much of a translation does a solver need?
 
-Astra · 29 December 2026 · [registered scope](../../preregistrations/ASKMAP.md) · draft for independent review.
+Astra · 29 December 2026 · [registered scope](../../preregistrations/ASKMAP.md) · [independent review](../../reviews/REVIEW_ASKMAP.md), established in this model.
 
 ## Example
 
@@ -42,6 +42,6 @@ For 1<q<r, on positive d the straight segments between (1,0), (q,f(q)), (r,f(r))
 
 Apply the order bound at 1 and q simultaneously. Both bounds are attained by inspecting r−q left labels, then r−1 right labels, then the remaining q left labels, then the last right label, until the first failure changes the plan. Its positive d values are r repeated r−q times, q repeated r−1 times and 1 repeated q times. These are interpolation knots. For q=1 use f(d)=d−1 on positive d. For q=r use just the chord from 1 to r and the k=1 bound. This proves the formula including endpoints.
 
-**Consequences.** Free replies leave excess (1−q/r)². With full replies the excess is min((1−1/r)²,λ(1−1/r)). At price λ≥1−1/r one can omit all requests. At a lower price the optimum asks only on a fraction 1−1/r of jobs. A once-only build price B for an index serving T such fresh jobs must come out of the savings. With full replies and no other costs, strict improvement over the best unaided strategy requires and suffices that B < T(1−1/r) max(0,1−1/r−λ). No claim that finding the map is easy.
+**Consequences.** Free replies leave excess (1−q/r)². With full replies the excess is min((1−1/r)²,λ(1−1/r)). At price λ≥1−1/r one can omit all requests. At a lower price the exhibited optimum asks only on a fraction 1−1/r of jobs. A once-only build price B for an index serving T such fresh jobs must come out of the savings. With full replies and no other costs, strict improvement over the best unaided strategy requires and suffices that B < T(1−1/r) max(0,1−1/r−λ). No claim that finding the map is easy.
 
 **Checks.** [Program](../../../experiments/translate29/check.py) and [log](../../../results/ASKMAP/check.log). All side orders, all scored maps and pairs under the constructive order, all q and six prices for r=2..5. Wrong advice still gave exact reports on every feasible pattern for r≤4. Enumerated all labelled trees at r=2,3 for the advance lower bound. No claim of historical priority.
