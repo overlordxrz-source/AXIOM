@@ -1,0 +1,6 @@
+P4 SAME FIELD OR OTHER FIELDS, equal number of training tables, five parts, fields with 150 tables or more
+  astronomy    176 build: own 0.5662 other 0.5741; look: own 0.6194 other 0.6153 ; winner 0.6152
+  learning     554 build: own 0.5339 other 0.5424; look: own 0.5510 other 0.5491 ; winner 0.5503
+  P4 build: training on the own field saves +1.47% [-0.10, +3.01] against other fields
+  P4 look: training on the own field saves -0.52% [-1.93, +0.74] against other fields
+held back by {'build': Counter({3000.0: 10, 300.0: 9, 30000.0: 1}), 'look': Counter({30000.0: 11, 3000.0: 9})} seconds 7.3
