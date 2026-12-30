@@ -1,0 +1,27 @@
+ok   added law a=1 spread 0.7: [15.99, 16.57, 16.66], formula 16.66
+ok      measured quantity of the same spread: [5.479, 5.48, 5.489], formula 5.479
+ok   added law a=0.5 spread 1: [0.2498, 0.2513, 0.25], formula 0.25
+FAIL    measured quantity of the same spread: [0.2, 0.201, 0.2103], formula 0.2
+ok   added law a=2 spread 1: [8.769, 8.974, 8.997], formula 9
+ok      measured quantity of the same spread: [1.8, 1.801, 1.81], formula 1.8
+f(0) = 0.6666666666666665 (2/3)
+ok   sign of x: [0.4919, 0.5375, 0.5552], formula 0.5625
+ok   x exactly: [0.7111, 0.7362, 0.7553], formula 0.75
+ok   same way, not which: [-1.123e-11, 1.137e-13, -1.819e-12], formula 0
+ok   same way and which: [8.11, 25.32, 79.87, 252.4], formula 252.3
+FAIL tries follow "same way?": bill, stakes 1e4 to 1e10: [0.9501, 0.8791, 0.8216, 0.7812], formula 0.7071
+ok   border along T for x < -0.4: jump: [0.3], formula 0.3
+FAIL    worth per try: [0.4931, 0.1036, 0.07355, 0.06915], formula 0.06716
+ok   border along T for x < 0.3: jump: [0.65], formula 0.65
+FAIL    worth per try: [1.113, 0.5499, 0.4681, 0.4467], formula 0.4374
+ok   border along T for x < 0.8: jump: [0.9], formula 0.9
+ok      worth per try: [2.771, 2.769, 2.769, 2.769], formula 2.769
+ok   border only crosses T: [12.11, 3.855, 1.436], formula 1.442
+ok   border is T everywhere, but the halves cancel: worth per try: [-1.06e-13, 0.0, 1.819e-16], formula 0
+ok   switch, law misprinted with chance 0.1: worth per try: [0.9565, 0.9565, 0.9565], formula 0.9565
+ok   switch, law misprinted with chance 0.3: worth per try: [0.1181, 0.1181, 0.1181], formula 0.1181
+ok   switch, x measured with error 1.0: worth per try: [2.195, 2.195, 2.195], formula 2.195
+ok   switch, x measured with error 2.0: worth per try: [0.3748, 0.3748, 0.3748], formula 0.3747
+ok   sign read with error .1: [390.0, 318.3, 261.4, 255.3, 254.8], formula 254.6
+the guess, added law, worth per try: [0.00997, 0.001, 0.0001] REFUTED
+4 FAILED
