@@ -1,5 +1,6 @@
-"""Clean number tables from the local library (read only). usage: extract.py dev|test part parts out.pkl
-dev = spans with id % 16 in (0, 1), the slice already looked at; test = all others, minus papers seen in dev. Nothing is scored here."""
+"""Clean number tables from the local library (read only). usage: extract.py dev|test|wide part parts out.pkl [seen.pkl,...]
+dev = spans with id % 16 in (0, 1), the slice already looked at; test = all others, minus papers seen in dev. Nothing is scored here.
+wide (added 30 December after counting, before any verdict) = passages with id % 16 > 1 of papers that gave no table to the files named last."""
 import sqlite3, zlib, re, sys, collections, time, pickle, hashlib
 import numpy as np
 which, part, parts, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
@@ -32,7 +33,7 @@ def tables(x):
             run = []
         pos += len(line)
 d = sqlite3.connect('file:/Users/overlord/Projects/AXIOM-Library/data/pass.db?mode=ro', uri=True); t0 = time.time()
-dev_docs = {r[0] for r in d.execute('select distinct doc from spans where id%16 in (0,1)')} if which == 'test' else set()
+dev_docs = {r[0] for r in d.execute('select distinct doc from spans where id%16 in (0,1)')} if which == 'test' else {r['doc'] for f in sys.argv[5].split(',') for r in pickle.load(open(f, 'rb'))} if which == 'wide' else set()
 cond = 's.id%16 in (0,1)' if which == 'dev' else 's.id%16>1'
 res = {}; seen = set(); cnt = collections.Counter()
 for sid, doc, blob, field, kind in d.execute(f"select s.id,s.doc,s.text,d.field,d.kind from spans s join docs d on s.doc=d.id where {cond} and (s.doc%?)=?", (parts, part)):
