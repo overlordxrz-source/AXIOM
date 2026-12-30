@@ -1,0 +1,47 @@
+1143 tables, 13913 questions, {'learning': 300, 'computing': 144, 'astronomy': 237, 'statistics': 84, 'particles': 96, 'physics': 76, 'mathematics': 100, 'economy': 40, 'engineering': 25, 'matter': 41}
+LOSS OF EACH WAY (every field the same weight)
+  column mean              0.8981
+  row score                0.7306
+  row + column             1.3725
+  row x column             1.1072
+  one factor               0.6357
+  two factors              0.6113
+  best column, line        0.5229
+  best column, power law   0.5150
+  two nearest rows         0.5818
+  rows above and below     0.7641
+  columns left and right   1.5427
+LOSS OF EACH CHOOSER, trained on the other fields only
+  always the winner            0.5150 [('best column, power law', 1.0)]
+  look                         0.5177 [('best column, power law', 0.6), ('best column, line', 0.34), ('rows above and below', 0.03), ('two nearest rows', 0.01)]
+  build                        0.4800 [('best column, power law', 0.35), ('best column, line', 0.24), ('rows above and below', 0.15), ('columns left and right', 0.07)]
+  judge                        0.4706 [('best column, power law', 0.29), ('best column, line', 0.22), ('rows above and below', 0.16), ('columns left and right', 0.08)]
+  look and build               0.4855 [('best column, power law', 0.34), ('best column, line', 0.25), ('rows above and below', 0.15), ('two nearest rows', 0.06)]
+  build, mixed up (control)    0.5172 [('best column, power law', 0.75), ('best column, line', 0.24), ('two nearest rows', 0.01), ('two factors', 0.0)]
+  trial run                    0.4901 [('rows above and below', 0.22), ('best column, line', 0.13), ('two nearest rows', 0.12), ('columns left and right', 0.12)]
+ROOM: each column its own best way (found on other hidings) saves 20.4% [18.6, 22.1] against best column, power law
+  ways within 5% of the best, share of columns: {1: 0.631, 2: 0.288, 3: 0.055, 4: 0.019, 5: 0.005, 6: 0.001}
+COMPARISONS
+  P1 build against always the winner: saves +6.79% [+4.86, +8.72], fields helped 10 of 10
+  P2 build against look: saves +7.29% [+5.34, +9.25], fields helped 10 of 10
+  P3 look and build disagree in 0.628 of the questions; there build is better in 0.494, look in 0.376; mean gain of build 0.0490 [0.0336, 0.0655]
+  P5 judge against trial run: saves +3.98% [+2.08, +6.03], fields helped 10 of 10
+  trial run against always the winner: saves +4.82% [+2.23, +7.47], fields helped 8 of 10
+  build against trial run: saves +2.07% [-0.12, +4.35], fields helped 7 of 10
+  judge against build: saves +1.95% [+0.39, +3.56], fields helped 8 of 10
+  judge against always the winner: saves +8.61% [+6.69, +10.66], fields helped 10 of 10
+  look against always the winner: saves -0.53% [-1.45, +0.31], fields helped 7 of 10
+  look and build against build: saves -1.14% [-2.43, +0.20], fields helped 3 of 10
+  control: build, mixed up (control) against always the winner: saves -0.43% [-0.84, -0.02], fields helped 4 of 10
+BY FIELD
+  astronomy      always the winner 0.657; look 0.647; build 0.604; trial run 0.601; judge 0.592;
+  computing      always the winner 0.543; look 0.538; build 0.515; trial run 0.524; judge 0.508;
+  economy        always the winner 0.404; look 0.417; build 0.382; trial run 0.404; judge 0.393;
+  engineering    always the winner 0.488; look 0.481; build 0.458; trial run 0.458; judge 0.440;
+  learning       always the winner 0.521; look 0.517; build 0.495; trial run 0.502; judge 0.490;
+  mathematics    always the winner 0.510; look 0.508; build 0.475; trial run 0.468; judge 0.464;
+  matter         always the winner 0.524; look 0.562; build 0.492; trial run 0.525; judge 0.479;
+  particles      always the winner 0.511; look 0.517; build 0.456; trial run 0.467; judge 0.457;
+  physics        always the winner 0.522; look 0.521; build 0.475; trial run 0.486; judge 0.450;
+  statistics     always the winner 0.471; look 0.468; build 0.449; trial run 0.468; judge 0.434;
+held back by {'look': Counter({30000.0: 6, 3000.0: 4}), 'build': Counter({300.0: 7, 3000.0: 3}), 'judge': Counter({3000.0: 7, 300.0: 3}), 'look and build': Counter({3000.0: 7, 300.0: 3}), 'build mixed': Counter({30000.0: 9, 300.0: 1})} seconds 12.4
