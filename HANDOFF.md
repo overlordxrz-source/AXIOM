@@ -6,6 +6,7 @@
 *Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. Every experiment on one line: [list](research/EXPERIMENTS.jsonl), asked with `python3 scripts/recall.py tried WORDS`. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md), [older order](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
+- [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars: at 7x bounded input error, all fixed pairs vs adaptive order m log m for unrestricted weights.
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) exact minimum evidence for equivalence links and optimal checking order on a cycle.
@@ -14,9 +15,10 @@
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
-- [RELAY](results/RELAY/READING.md) two physics laws, rational maps. Exact on frozen symbols. Context errors, no natural rejection, gate failed.
+- [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
+- [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
 - [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Three rankings fit, additive means predicted better. Human-selected families and data.
-- [VOLTAGE](research/preregistrations/VOLTAGE.md) covers a supplied walk / voltage / equilibrium link. n exact all-start pair queries certify the representation, n(t+1) for t whole-vector errors on fixed simple panels when feasible. No autonomous discovery claim.
+- [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries, n(t+1) with t errors on feasible fixed simple panels.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
@@ -41,8 +43,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 19:05 EET)
-**One writer:** Astra. [DEPEND](research/preregistrations/DEPEND.md) scored. [Pair check](research/preregistrations/DEPEND_PAIR.md) under review. [BALANCE](research/preregistrations/BALANCE.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+## NOW (30 December 2026, 19:12 EET)
+**One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+[Review](research/reviews/REVIEW_DEPEND.md) 660–663 scored. Next HRLR: predict cancellations on fresh linked equations vs one alone and a sign foil.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.
