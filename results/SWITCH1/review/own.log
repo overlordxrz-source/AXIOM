@@ -1,0 +1,132 @@
+
+sort
+  as registered                     BALANCE    inner +0.05 outer +0.93 n   267  inner-half [-0.52,-0.30] feature [1, 0] room 0.50
+  inner ring to 0.0125              TOO FEW    inner -0.01 outer +0.93 n    93  inner-half [-0.68,-0.25] feature [4, 0] room 0.70
+  inner ring to 0.05                MIXED      inner +0.19 outer +0.93 n   667  inner-half [-0.35,-0.21] feature [0, 0] room 0.32
+  inner ring to 0.1                 MIXED      inner +0.29 outer +0.93 n  1448  inner-half [-0.23,-0.12] feature [0, 0] room 0.31
+  outer ring .8 to 1.6              BALANCE    inner +0.05 outer +1.00 n   267  inner-half [-0.55,-0.33] feature [1, 0] room 0.50
+  outer ring 1.6 to 3.2             BALANCE    inner +0.05 outer +1.00 n   267  inner-half [-0.55,-0.33] feature [1, 0] room 0.50
+  outer ring .2 to .4               BALANCE    inner +0.05 outer +0.68 n   267  inner-half [-0.40,-0.18] feature [1, 0] room 0.50
+  4 slices                          BALANCE    inner +0.02 outer +0.93 n   267  inner-half [-0.55,-0.35] feature [4, 0] room 0.73
+  16 slices                         BALANCE    inner -0.06 outer +0.90 n   267  inner-half [-0.63,-0.39] feature [1, 0] room 0.50
+  32 slices                         BALANCE    inner -0.06 outer +0.90 n   267  inner-half [-0.63,-0.38] feature [1, 0] room 0.50
+  cut one third                     BALANCE    inner +0.05 outer +0.93 n   267  inner-half [-0.36,-0.15] feature [1, 0] room 0.50
+  cut two thirds                    BALANCE    inner +0.05 outer +0.93 n   267  inner-half [-0.67,-0.46] feature [1, 0] room 0.50
+  cost above quantile 0.5           ONE-SIDED  inner +0.15 outer +0.73 n    99  inner-half [-0.41,-0.02] feature [3, 4] room 0.86
+  cost above quantile 0.75          fewer than 60 close calls
+  n above median                    fewer than 60 close calls
+  n at least 200                    fewer than 60 close calls
+  code only                         TOO FEW    inner +0.12 outer +0.99 n   101  inner-half [-0.56,-0.20] feature [0, 0] room 0.08
+  text only                         TOO FEW    inner +0.01 outer +0.99 n    84  inner-half [-0.69,-0.29] feature [2, 0] room 0.72
+  binary only                       TOO FEW    inner -0.07 outer +0.80 n    82  inner-half [-0.68,-0.27] feature [0, 0] room 0.15
+  repeated rows once                BALANCE    inner +0.05 outer +0.93 n   267  inner-half [-0.52,-0.30] feature [1, 0] room 0.53
+
+smallest k
+  as registered                     SWITCH     inner +0.43 outer +0.68 n   705  inner-half [+0.02,+0.17] feature [5, 5] room 0.61
+  inner ring to 0.0125              UNDECIDED  inner +0.45 outer +0.68 n   251  inner-half [-0.03,+0.23] feature [5, 5] room 0.65
+  inner ring to 0.05                SWITCH     inner +0.45 outer +0.68 n  1505  inner-half [+0.06,+0.14] feature [5, 5] room 0.58
+  inner ring to 0.1                 SWITCH     inner +0.43 outer +0.68 n  3048  inner-half [+0.05,+0.12] feature [5, 5] room 0.60
+  outer ring .8 to 1.6              UNDECIDED  inner +0.43 outer +0.90 n   705  inner-half [-0.09,+0.06] feature [5, 5] room 0.61
+  outer ring 1.6 to 3.2             UNDECIDED  inner +0.43 outer +0.99 n   705  inner-half [-0.13,+0.02] feature [5, 5] room 0.61
+  outer ring .2 to .4               SWITCH     inner +0.43 outer +0.45 n   705  inner-half [+0.13,+0.28] feature [5, 5] room 0.61
+  4 slices                          SWITCH     inner +0.43 outer +0.68 n   705  inner-half [+0.02,+0.17] feature [5, 5] room 0.61
+  16 slices                         SWITCH     inner +0.45 outer +0.68 n   705  inner-half [+0.03,+0.18] feature [5, 5] room 0.61
+  32 slices                         SWITCH     inner +0.45 outer +0.68 n   705  inner-half [+0.03,+0.18] feature [5, 5] room 0.61
+  cut one third                     SWITCH     inner +0.43 outer +0.68 n   705  inner-half [+0.13,+0.28] feature [5, 5] room 0.61
+  cut two thirds                    UNDECIDED  inner +0.43 outer +0.68 n   705  inner-half [-0.10,+0.05] feature [5, 5] room 0.61
+  cost above quantile 0.5           UNDECIDED  inner +0.47 outer +0.79 n   631  inner-half [-0.00,+0.16] feature [5, 5] room 0.45
+  cost above quantile 0.75          SWITCH     inner +0.52 outer +0.82 n   383  inner-half [+0.00,+0.20] feature [5, 5] room 0.46
+  n above median                    SWITCH     inner +0.47 outer +0.76 n   643  inner-half [+0.02,+0.17] feature [5, 5] room 0.47
+  n at least 200                    SWITCH     inner +0.57 outer +0.78 n   345  inner-half [+0.07,+0.29] feature [5, 5] room 0.46
+  code only                         TOO FEW    inner -0.07 outer +0.67 n   107  inner-half [-0.57,-0.24] feature [2, 5] room 0.71
+  text only                         UNDECIDED  inner +0.44 outer +0.70 n   191  inner-half [-0.04,+0.22] feature [5, 5] room 0.65
+  binary only                       SWITCH     inner +0.63 outer +0.71 n   407  inner-half [+0.18,+0.36] feature [5, 5] room 0.58
+  repeated rows once                SWITCH     inner +0.43 outer +0.68 n   693  inner-half [+0.01,+0.16] feature [5, 5] room 0.60
+  k at least 2                      SWITCH     inner +0.42 outer +0.66 n   645  inner-half [+0.01,+0.17] feature [5, 5] room 0.68
+  k at least 3                      UNDECIDED  inner +0.30 outer +0.59 n   462  inner-half [-0.10,+0.10] feature [5, 5] room 0.70
+
+find in tree
+  as registered                     SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.13,+0.30] feature [0, 0] room 0.60
+  inner ring to 0.0125              TOO FEW    inner +0.40 outer +0.46 n    65  inner-half [+0.03,+0.32] feature [0, 0] room 0.60
+  inner ring to 0.05                SWITCH     inner +0.39 outer +0.46 n   586  inner-half [+0.10,+0.22] feature [0, 0] room 0.60
+  inner ring to 0.1                 SWITCH     inner +0.43 outer +0.46 n  1439  inner-half [+0.17,+0.23] feature [0, 0] room 0.60
+  outer ring .8 to 1.6              UNDECIDED  inner +0.45 outer +0.74 n   207  inner-half [-0.01,+0.17] feature [0, 0] room 0.60
+  outer ring 1.6 to 3.2             SWITCH     inner +0.45 outer +0.72 n   207  inner-half [+0.01,+0.17] feature [0, 0] room 0.60
+  outer ring .2 to .4               SWITCH     inner +0.45 outer +0.47 n   207  inner-half [+0.13,+0.30] feature [0, 0] room 0.60
+  4 slices                          UNDECIDED  inner +0.40 outer +0.70 n   207  inner-half [-0.07,+0.18] feature [2, 0] room 0.55
+  16 slices                         SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.13,+0.30] feature [0, 0] room 0.60
+  32 slices                         SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.13,+0.30] feature [0, 0] room 0.60
+  cut one third                     SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.21,+0.38] feature [0, 0] room 0.60
+  cut two thirds                    SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.06,+0.23] feature [0, 0] room 0.60
+  cost above quantile 0.5           SWITCH     inner +0.45 outer +0.55 n   207  inner-half [+0.08,+0.25] feature [0, 0] room 0.80
+  cost above quantile 0.75          SWITCH     inner +0.54 outer +0.60 n   156  inner-half [+0.14,+0.34] feature [0, 0] room 0.90
+  code only                         TOO FEW    inner +0.45 outer +0.49 n    76  inner-half [-0.01,+0.40] feature [2, 0] room 0.61
+  text only                         TOO FEW    inner +0.48 outer +0.45 n    66  inner-half [+0.09,+0.40] feature [0, 0] room 0.60
+  binary only                       TOO FEW    inner +0.41 outer +0.45 n    65  inner-half [+0.04,+0.36] feature [0, 0] room 0.61
+  repeated rows once                SWITCH     inner +0.45 outer +0.46 n   207  inner-half [+0.13,+0.30] feature [0, 0] room 0.60
+  without depth 5                   TOO FEW    inner -0.15 outer +0.50 n   149  inner-half [-0.55,-0.25] feature [4, 2] room 0.62
+  without depth 1 and 5             TOO FEW    inner -0.15 outer +0.50 n   149  inner-half [-0.55,-0.25] feature [4, 2] room 0.62
+  only depth 3 and 4                TOO FEW    inner -0.11 outer +0.63 n   149  inner-half [-0.59,-0.26] feature [1, 2] room 0.62
+
+find text
+  as registered                     UNDECIDED  inner +0.28 outer +0.44 n  1203  inner-half [-0.00,+0.11] feature [2, 0] room 0.84
+  inner ring to 0.0125              SWITCH     inner +0.31 outer +0.44 n   703  inner-half [+0.01,+0.16] feature [2, 0] room 0.84
+  inner ring to 0.05                UNDECIDED  inner +0.25 outer +0.44 n  1970  inner-half [-0.02,+0.09] feature [2, 0] room 0.83
+  inner ring to 0.1                 UNDECIDED  inner +0.21 outer +0.44 n  2826  inner-half [-0.06,+0.03] feature [2, 0] room 0.80
+  outer ring .8 to 1.6              MIXED      inner +0.28 outer +0.78 n  1203  inner-half [-0.17,-0.06] feature [2, 3] room 0.84
+  outer ring 1.6 to 3.2             MIXED      inner +0.28 outer +0.91 n  1203  inner-half [-0.23,-0.12] feature [2, 3] room 0.84
+  outer ring .2 to .4               NOT SEEN   inner +0.28 outer +0.23 n  1203  inner-half [+0.10,+0.22] feature [2, 0] room 0.84
+  4 slices                          UNDECIDED  inner +0.24 outer +0.44 n  1203  inner-half [-0.05,+0.08] feature [2, 0] room 0.84
+  16 slices                         UNDECIDED  inner +0.28 outer +0.44 n  1203  inner-half [-0.01,+0.12] feature [2, 0] room 0.84
+  32 slices                         SWITCH     inner +0.29 outer +0.44 n  1203  inner-half [+0.01,+0.14] feature [2, 0] room 0.84
+  cut one third                     SWITCH     inner +0.28 outer +0.44 n  1203  inner-half [+0.07,+0.18] feature [2, 0] room 0.84
+  cut two thirds                    UNDECIDED  inner +0.28 outer +0.44 n  1203  inner-half [-0.08,+0.04] feature [2, 0] room 0.84
+  cost above quantile 0.5           UNDECIDED  inner +0.33 outer +0.62 n  1090  inner-half [-0.04,+0.08] feature [2, 0] room 0.86
+  cost above quantile 0.75          UNDECIDED  inner +0.40 outer +0.70 n   740  inner-half [-0.02,+0.12] feature [2, 0] room 0.86
+  code only                         SWITCH     inner +0.32 outer +0.38 n   289  inner-half [+0.02,+0.23] feature [2, 0] room 0.73
+  text only                         MIXED      inner +0.20 outer +0.72 n   484  inner-half [-0.26,-0.07] feature [0, 3] room 0.70
+  binary only                       SWITCH     inner +0.48 outer +0.35 n   430  inner-half [+0.23,+0.38] feature [2, 0] room 0.76
+  repeated rows once                UNDECIDED  inner +0.28 outer +0.44 n  1203  inner-half [-0.00,+0.11] feature [2, 0] room 0.84
+  without m = 2                     UNDECIDED  inner +0.29 outer +0.63 n   440  inner-half [-0.13,+0.08] feature [0, 3] room 0.81
+  m at least 4                      BALANCE    inner +0.10 outer +0.57 n   234  inner-half [-0.30,-0.07] feature [4, 3] room 0.69
+
+common part
+  as registered                     BALANCE    inner +0.03 outer +0.48 n   502  inner-half [-0.30,-0.13] feature [3, 0] room 0.74
+  inner ring to 0.0125              BALANCE    inner +0.05 outer +0.48 n   175  inner-half [-0.34,-0.05] feature [0, 0] room 0.46
+  inner ring to 0.05                BALANCE    inner +0.00 outer +0.48 n  1127  inner-half [-0.29,-0.19] feature [3, 0] room 0.75
+  inner ring to 0.1                 BALANCE    inner +0.03 outer +0.48 n  2311  inner-half [-0.26,-0.17] feature [1, 0] room 0.68
+  outer ring .8 to 1.6              BALANCE    inner +0.03 outer +0.65 n   502  inner-half [-0.39,-0.21] feature [3, 0] room 0.74
+  outer ring 1.6 to 3.2             NOT SEEN   inner +0.03 outer -0.25 n   502  inner-half [+0.06,+0.23] feature [3, 0] room 0.74
+  outer ring .2 to .4               BALANCE    inner +0.03 outer +0.25 n   502  inner-half [-0.19,-0.01] feature [3, 0] room 0.74
+  4 slices                          BALANCE    inner +0.01 outer +0.50 n   502  inner-half [-0.33,-0.16] feature [3, 0] room 0.74
+  16 slices                         BALANCE    inner +0.02 outer +0.48 n   502  inner-half [-0.31,-0.14] feature [3, 0] room 0.74
+  32 slices                         BALANCE    inner +0.04 outer +0.50 n   502  inner-half [-0.29,-0.13] feature [3, 0] room 0.74
+  cut one third                     BALANCE    inner +0.03 outer +0.48 n   502  inner-half [-0.22,-0.05] feature [3, 0] room 0.74
+  cut two thirds                    BALANCE    inner +0.03 outer +0.48 n   502  inner-half [-0.39,-0.21] feature [3, 0] room 0.74
+  cost above quantile 0.5           BALANCE    inner +0.08 outer +0.79 n   317  inner-half [-0.42,-0.21] feature [3, 0] room 0.81
+  cost above quantile 0.75          BALANCE    inner +0.07 outer +0.91 n   169  inner-half [-0.53,-0.24] feature [0, 0] room 0.41
+  code only                         BALANCE    inner +0.03 outer +0.51 n   188  inner-half [-0.36,-0.08] feature [1, 0] room 0.69
+  text only                         BALANCE    inner +0.05 outer +0.63 n   164  inner-half [-0.38,-0.15] feature [3, 0] room 0.75
+  binary only                       BALANCE    inner +0.03 outer +0.40 n   150  inner-half [-0.31,-0.01] feature [0, 0] room 0.50
+  repeated rows once                BALANCE    inner +0.03 outer +0.48 n   502  inner-half [-0.30,-0.13] feature [3, 0] room 0.77
+
+compare
+  as registered                     NOT SEEN   inner +0.07 outer +0.19 n   207  inner-half [-0.16,+0.10] feature [4, 3] room 0.53
+  inner ring to 0.0125              TOO FEW    inner +0.02 outer +0.19 n    77  inner-half [-0.31,+0.14] feature [1, 3] room 0.72
+  inner ring to 0.05                NOT SEEN   inner +0.06 outer +0.19 n   469  inner-half [-0.13,+0.05] feature [4, 3] room 0.52
+  inner ring to 0.1                 NOT SEEN   inner +0.02 outer +0.19 n   943  inner-half [-0.14,-0.01] feature [4, 3] room 0.55
+  outer ring .8 to 1.6              BALANCE    inner +0.07 outer +0.41 n   207  inner-half [-0.27,-0.01] feature [4, 4] room 0.53
+  outer ring 1.6 to 3.2             BALANCE    inner +0.07 outer +0.56 n   207  inner-half [-0.34,-0.08] feature [4, 4] room 0.53
+  outer ring .2 to .4               NOT SEEN   inner +0.07 outer +0.04 n   207  inner-half [-0.08,+0.18] feature [4, 4] room 0.53
+  4 slices                          NOT SEEN   inner +0.03 outer +0.19 n   207  inner-half [-0.19,+0.08] feature [4, 3] room 0.53
+  16 slices                         UNDECIDED  inner +0.01 outer +0.23 n   207  inner-half [-0.24,+0.03] feature [1, 3] room 0.86
+  32 slices                         NOT SEEN   inner +0.08 outer +0.21 n   207  inner-half [-0.16,+0.11] feature [4, 3] room 0.53
+  cut one third                     NOT SEEN   inner +0.07 outer +0.19 n   207  inner-half [-0.12,+0.13] feature [4, 3] room 0.53
+  cut two thirds                    NOT SEEN   inner +0.07 outer +0.19 n   207  inner-half [-0.19,+0.07] feature [4, 3] room 0.53
+  cost above quantile 0.5           TOO FEW    inner -0.02 outer +0.21 n   142  inner-half [-0.29,+0.05] feature [4, 3] room 0.54
+  cost above quantile 0.75          TOO FEW    inner +0.01 outer +0.24 n    89  inner-half [-0.31,+0.11] feature [4, 4] room 0.52
+  code only                         TOO FEW    inner -0.07 outer +0.22 n   100  inner-half [-0.38,+0.01] feature [1, 3] room 0.88
+  text only                         TOO FEW    inner -0.04 outer +0.17 n    65  inner-half [-0.35,+0.09] feature [4, 1] room 0.51
+  binary only                       fewer than 60 close calls
+  repeated rows once                NOT SEEN   inner +0.07 outer +0.20 n   206  inner-half [-0.17,+0.09] feature [4, 3] room 0.54
+8 s

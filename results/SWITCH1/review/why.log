@@ -1,0 +1,45 @@
+A. near-copies: test files with over 30% shared pieces left out
+  sort                              BALANCE    inner +0.03 outer +0.93 n   212  inner-half [-0.57,-0.30] feature [1, 0] room 0.40
+  smallest k                        UNDECIDED  inner +0.36 outer +0.68 n   508  inner-half [-0.07,+0.11] feature [5, 5] room 0.61
+  find in tree                      SWITCH     inner +0.41 outer +0.46 n   165  inner-half [+0.09,+0.28] feature [0, 0] room 0.60
+  find text                         SWITCH     inner +0.30 outer +0.43 n   899  inner-half [+0.03,+0.15] feature [2, 0] room 0.85
+  common part                       BALANCE    inner +0.02 outer +0.48 n   415  inner-half [-0.31,-0.13] feature [3, 0] room 0.76
+  compare                           NOT SEEN   inner +0.11 outer +0.19 n   176  inner-half [-0.14,+0.17] feature [4, 3] room 0.58
+
+B. find in tree without the deepest level (deep first can never lose there)
+  depth 1-4, ring to 0.03           BALANCE    inner -0.03 outer +0.50 n   201  inner-half [-0.41,-0.14] feature [2, 2] room 0.46
+  depth 1-4, ring to 0.05           BALANCE    inner +0.05 outer +0.50 n   433  inner-half [-0.29,-0.11] feature [1, 2] room 0.66
+  depth 1-4, ring to 0.1            BALANCE    inner +0.10 outer +0.50 n  1061  inner-half [-0.21,-0.09] feature [2, 2] room 0.62
+  depth 1-4, depth only, 0.025      BALANCE    inner -0.05 outer +0.50 n   149  inner-half [-0.45,-0.16] feature [0, 0] room 0.50
+  depth 1-4, depth only, 0.05       BALANCE    inner +0.10 outer +0.50 n   433  inner-half [-0.24,-0.07] feature [0, 0] room 0.50
+  depth 1-4, depth only, 0.1        BALANCE    inner -0.01 outer +0.50 n  1061  inner-half [-0.32,-0.21] feature [0, 0] room 0.50
+  rule "depth 5 -> deep first, else level by level": K inner 0.45  K outer 0.46
+  draws D=0 by depth {1: 0.2, 2: 0.05, 3: 0.05, 4: 0.05, 5: 0.08}
+
+C. smallest k with a second test charged in the split; larger inputs
+  as charged                        SWITCH     inner +0.43 outer +0.68 n   705  inner-half [+0.02,+0.17] feature [5, 5] room 0.61
+  second test charged               BALANCE    inner +0.01 outer +0.61 n   268  inner-half [-0.42,-0.17] feature [0, 5] room 0.63
+  second test charged, ring .05     BALANCE    inner +0.07 outer +0.61 n   690  inner-half [-0.31,-0.16] feature [1, 5] room 0.76
+  second test, n at least 200       fewer than 60 close calls
+  code only, ring to 0.05           BALANCE    inner +0.06 outer +0.67 n   277  inner-half [-0.36,-0.18] feature [5, 5] room 0.48
+  code only, ring to 0.1            MIXED      inner +0.17 outer +0.67 n   728  inner-half [-0.21,-0.11] feature [5, 5] room 0.60
+  n 400-6400, as charged            SWITCH     inner +0.65 outer +0.71 n   673  inner-half [+0.23,+0.35] feature [3, 3] room 0.46
+  n 400-6400, ring .05, as charged  SWITCH     inner +0.51 outer +0.71 n   902  inner-half [+0.09,+0.22] feature [3, 3] room 0.49
+  n 400-6400, second test charged   TOO FEW    inner +0.03 outer +0.62 n    70  inner-half [-0.52,-0.02] feature [0, 3] room 0.80
+  n 400-6400, ring .05, second test chargedTOO FEW    inner +0.04 outer +0.62 n   144  inner-half [-0.43,-0.10] feature [0, 3] room 0.81
+  large n, inner ring: n 673 split done after one pass 0.85 steps apart (median) 4.0 of 1950.0
+  one-pass questions left out       BALANCE    inner -0.07 outer +0.74 n   237  inner-half [-0.57,-0.33] feature [4, 5] room 0.72
+  one-pass left out, ring .05       BALANCE    inner -0.02 outer +0.74 n   589  inner-half [-0.48,-0.31] feature [5, 5] room 0.52
+  only one-pass questions           SWITCH     inner +0.57 outer +0.91 n   468  inner-half [+0.04,+0.19] feature [5, 5] room 0.54
+
+D. find text without the charge per shift
+  no charge per shift               TOO FEW    inner +0.16 outer +0.11 n   148  inner-half [-0.05,+0.25] feature [4, 4] room 0.12
+  same, ring .05                    NOT SEEN   inner +0.13 outer +0.11 n   321  inner-half [-0.04,+0.19] feature [5, 4] room 0.67
+
+E. made-up: what else does the rule call SWITCH?
+  plain                             BALANCE    inner -0.06 outer +0.30 n   526  inner-half [-0.30,-0.13] feature [0, 1] room 0.68
+  share                             SWITCH     inner +0.43 outer +0.40 n   526  inner-half [+0.17,+0.28] feature [4, 4] room 1.00
+  lump                              SWITCH     inner +0.78 outer +0.31 n  1423  inner-half [+0.60,+0.65] feature [4, 1] room 1.00
+  bounded                           BALANCE    inner +0.04 outer +1.00 n  1239  inner-half [-0.51,-0.40] feature [2, 0] room 0.79
+  narrow                            NOT SEEN   inner +0.99 outer -0.23 n   752  inner-half [+1.08,+1.12] feature [1, 1] room 0.05
+  slowborder                        MIXED      inner +0.18 outer +1.00 n  1143  inner-half [-0.38,-0.27] feature [0, 0] room 0.25

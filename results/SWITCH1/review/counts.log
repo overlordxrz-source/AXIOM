@@ -1,0 +1,21 @@
+insertion                                tried  6000 wrong     0  
+merge                                    tried  6000 wrong     0  
+heap k                                   tried  6000 wrong     0  
+split                                    tried  6000 wrong     0  
+naive                                    tried  6000 wrong     0  
+horspool                                 tried  6000 wrong     0  
+gallop place                             tried  6000 wrong     0  
+side by side                             tried  6000 wrong     0  
+myers >= rounds                          tried  6000 wrong     0  
+tree bfs                                 tried  6000 wrong     0  
+tree dfs                                 tried  6000 wrong     0  
+depth 5: deep first never loses          tried  1202 wrong     0  
+depth 1: level by level never loses      tried  1150 wrong     0  
+all equal, n 50 k=1,2,5: heap [49, 50, 53] split [53, 53, 53]
+random    n 50 k=1,2,5: heap [49, 53, 86] split [105, 105, 138]
+all equal, n 400 k=1,2,5: heap [399, 400, 403] split [403, 403, 403]
+random    n 400 k=1,2,5: heap [399, 407, 468] split [599, 599, 599]
+no letter of the pattern in the text, m 2 naive 3999 skip 4002
+no letter of the pattern in the text, m 3 naive 3998 skip 2669
+no letter of the pattern in the text, m 4 naive 3997 skip 2004
+no letter of the pattern in the text, m 8 naive 3993 skip 1008

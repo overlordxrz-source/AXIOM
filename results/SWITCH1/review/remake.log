@@ -1,0 +1,10 @@
+practice smallest k rebuild identical: True
+practice find text rebuild identical: True
+practice {'code': 260, 'text': 260, 'binary': 260} 42 s
+test smallest k rebuild identical: True
+test find text rebuild identical: True
+test {'code': 260, 'text': 236, 'binary': 260} 80 s
+test files whose contents are in practice: 1
+test files with over 30% of their 32-byte pieces in practice: {'code': 35, 'text': 73, 'binary': 55}
+test files with over 50% of their 32-byte pieces in practice: {'code': 20, 'text': 51, 'binary': 26}
+test files with over 80% of their 32-byte pieces in practice: {'code': 6, 'text': 10, 'binary': 4}
