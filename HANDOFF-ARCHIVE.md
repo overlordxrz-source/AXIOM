@@ -1227,3 +1227,7 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 ## NOW (30 December 2026, 19:14 EET)
 **One writer:** Astra. [KEEP](research/preregistrations/KEEP.md) missed. [KEEP_RATIO](research/preregistrations/KEEP_RATIO.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+
+## NOW (30 December 2026, 19:23 EET)
+**One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+[KEEP review](research/reviews/REVIEW_KEEP.md) 664–670 scored. Next VC: minimum degree when a ratio must be defined on the target states.
