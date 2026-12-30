@@ -42,7 +42,7 @@ def require(test,reason='grammar'):
         raise Skip(reason)
 
 
-def parse(form):
+def parse(form, *, return_names=False):
     hits=list(re.finditer(DER,form))
     require(len(hits)==1 and form.count('=')==1,'multiple')
     y,t=hits[0].groups()
@@ -132,4 +132,6 @@ def parse(form):
     require(law!=0 and not law.has(s.zoo,s.nan),'zero')
     require(max(s.degree(p,x) for p in law.as_numer_denom())<=8 and
             len(law.free_symbols-{x})<=3,'size')
+    if return_names:
+        return law,{symbol:key for key,symbol in variables.items() if key!='@'}
     return law
