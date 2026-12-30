@@ -21,7 +21,7 @@ def require(ok, why):
 def compile_one(folder, module, reject=None):
     cmd = [lean, "-DwarningAsError=true", "-o", module+".olean", module+".lean"]
     result = subprocess.run(cmd, cwd=folder, env={**os.environ, "LEAN_PATH": str(folder)},
-                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=60)
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", timeout=60)
     if reject:
         errors = [line for line in result.stdout.splitlines() if ": error:" in line]
         require(result.returncode == 1 and errors and any(reject in e for e in errors),
@@ -35,13 +35,13 @@ def compile_one(folder, module, reject=None):
 
 def replay(folder, mutation=None):
     for module in MODULES:
-        src = (ROOT / (module+".lean")).read_text()
+        src = (ROOT / (module+".lean")).read_text(encoding="utf-8")
         if module == "Spec" and mutation:
             old, new, reason = mutation
             require(src.count(old) == 1, "Stale control")
             src = src.replace(old, new)
             print("Control", old, "=>", new)
-        (folder / (module+".lean")).write_text(src)
+        (folder / (module+".lean")).write_text(src, encoding="utf-8", newline="\n")
         if mutation and module == "Examples":
             compile_one(folder, module, reason)
             return
@@ -60,7 +60,7 @@ if __name__ == "__main__":
         require(sha256((ROOT / name).read_bytes()).hexdigest() == digest,
                 name+" changed. Reopen CHART and review the contract before updating hashes.")
     pin = (ROOT / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
-    lean = Path.home() / ".elan" / "toolchains" / pin / "bin" / "lean"
+    lean = Path.home() / ".elan" / "toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
     require(lean.is_file(), "Missing local compiler "+str(lean))
     print(subprocess.check_output([lean, "--version"], text=True).strip())
     for change in (None, ("y*y - 1", "y*y + 1", "grind"),
