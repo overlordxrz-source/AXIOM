@@ -1,0 +1,16 @@
+ok   size only, "is |d| above 1?": exactly nothing for normal differences, small and falling to 0 for others [-0.0, -0.0, 0.0] and [0.114861, 0.019497, 8e-06, -0.0, 0.0] at 10, 30, 100, 1000, 10000
+ok   size only, graded: exactly nothing for normal differences, small and falling to 0 for others [-0.0, -0.0, 0.0] and [0.000534, 0.000308, 4.8e-05, 0.0, 0.0] at 10, 30, 100, 1000, 10000
+ok   unequal reliability in the two directions: corrected constant [2.251, 2.281, 2.314], corrected formula 2.333, first version 1.960
+ok   certain with chance .4|d|^1, silent otherwise: follows n^0.5, against the first version [9.363, 27.678, 85.845], formula at the last 85.108; the same with a coin toss in place of silence [0.6468, 0.6407, 0.6401]
+ok   certain with chance .4|d|^1.5, silent otherwise: follows n^0.25, against the first version [4.604, 7.88, 13.92], formula at the last 13.900; the same with a coin toss in place of silence [0.1931, 0.0615, 0.0195]
+ok   certain with chance .4|d|^2, silent otherwise: follows n^0, against the first version [2.449, 2.405, 2.4], formula at the last 2.400; the same with a coin toss in place of silence [0.0638, 0.0065, 0.0007]
+ok   certain with chance .4|d|^3, silent otherwise: follows n^-0.5, against the first version [0.811, 0.258, 0.082], formula at the last 0.082; the same with a coin toss in place of silence [0.0088, 0.0001, 0.0]
+ok   fades like distance^0.5: saving in tries grows like the fourth root of the stakes [2.14, 6.61, 20.76, 65.53] at stakes (10000.0, 1000000.0, 100000000.0, 10000000000.0), exponent 0.249
+ok   fades like distance^1: saving in tries fixed [0.65, 0.64, 0.64, 0.64] at stakes (10000.0, 1000000.0, 100000000.0, 10000000000.0), exponent -0.000
+ok   size only ("is |d| above 1?", always right), tries allotted by the answer: saves a fixed share of the bill [0.108, 0.162, 0.172, 0.1735], formula 0.1737
+ok   size only ("is |d| above 1?", right 9 times in 10), tries allotted by the answer: saves a fixed share of the bill [0.0495, 0.0494, 0.0493, 0.0493], formula 0.0493
+     free stopping, tries saved: {0.001: {'bill': 0.019674, 'twice': 0.019674, 'q7': 1.59, 'k2': 0.231, 'half': 0.288, 'size': 2.725, 'free': 1.0}, 0.0001: {'bill': 0.005035, 'twice': 0.005035, 'q7': 3.862, 'k2': 0.196, 'half': 1.652, 'size': 7.716, 'free': 1.0}}
+ok   free stopping: the length allowed makes no difference; one free try is worth at most one 
+ok   free stopping: a relation about size only keeps a worth, and it grows (the class "nothing" does not survive) told exactly, told whether |d| is above .5, and leader known with (1+d^2)/2
+ok   free stopping: right 7 times in 10 even at a tie still saves a share 0.081, 0.077 of the bill
+failures 0
