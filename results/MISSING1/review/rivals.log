@@ -1,0 +1,82 @@
+1. RIVALS: gain of as many pairs as the flag marks (pairs 47, phrases 12, bits 43), together | correlation with gain | chance to order right who beats ten
+   flag itself  +0.24 -0.15 +0.26 | together +0.12
+   flag_max        +0.24 -0.15 +0.26 | together +0.12 | +0.82 +0.43 +0.75 | +0.98 +0.94 +0.93
+   unseen_mass     +0.18 -0.37 +0.26 | together +0.02 | +0.71 +0.20 +0.67 | +0.89 +0.59 +0.90
+   unseen_objects  +0.14 -0.43 +0.11 | together -0.06 | +0.59 +0.25 +0.38 | +0.84 +0.53 +0.82
+   entropy_step    +0.02 -0.32 +0.13 | together -0.05 | +0.22 +0.27 +0.54 | +0.61 +0.54 +0.76
+   more_symbols    +0.13 -0.38 +0.24 | together -0.00 | +0.66 -0.11 +0.85 | +0.83 +0.43 +0.92
+   KL              +0.16 -0.12 +0.03 | together +0.03 | +0.56 +0.53 +0.42 | +0.85 +0.80 +0.86
+   JS              -0.08 -0.22 -0.21 | together -0.17 | +0.26 +0.46 -0.02 | +0.74 +0.82 +0.67
+   L1_theirs       -0.06 -0.23 -0.21 | together -0.17 | +0.21 +0.47 -0.02 | +0.73 +0.82 +0.66
+   text_to_binary  +0.23 -0.43 +0.30 | together +0.03 | +0.80 -0.27 +0.79 | +0.95 +0.37 +0.90
+   without any list: "a byte or sign the home never shows, in at least x of the other objects": n, flagged gain, difference
+     0.2 (155, '-0.15', '+0.09') (99, '-0.36', '+0.11') (131, '-0.21', '-0.10')
+     0.5 (122, '-0.09', '+0.28') (77, '-0.34', '+0.11') (112, '-0.18', '+0.19')
+     0.8 (70, '+0.07', '+0.41') (47, '-0.35', '+0.03') (58, '-0.02', '+0.33')
+     0.9 (50, '+0.13', '+0.42') (23, '-0.42', '-0.06') (39, '+0.14', '+0.50')
+2. RANDOM TRAITS instead of the list: ten traits "holds one of c random byte values", 300 lists
+   c= 4 pairs  usable lists 297; median n, gain, difference 22.0 0.07 0.27
+   c= 4 bits   usable lists 78; median n, gain, difference 12.0 0.27 0.53
+   c=16 pairs  usable lists 103; median n, gain, difference 12.0 -0.12 0.03
+   c=16 bits   usable lists 58; median n, gain, difference 12.0 0.36 0.64
+   c=64 pairs  usable lists 0; median n, gain, difference
+   c=64 bits   usable lists 0; median n, gain, difference
+3. IS THE FLAG INFORMATIVE BEYOND family / home / other?
+   pairs    difference +0.57; types dealt out freely p 0.0002 (mean +0.00); within text and within binary p 0.0015 (mean of dealt-out +0.53)
+            flag against no flag inside the same family cell +0.16, p 0.001
+            within each home, flagged minus not: [('.ctb', 6, np.float64(0.35)), ('.dectest', 8, np.float64(0.44)), ('.man', 8, np.float64(0.45)), ('.mfl', 7, np.float64(0.31)), ('.pak', 2, np.float64(0.11)), ('.pyi', 8, np.float64(0.38)), ('.tcl', 8, np.float64(0.4))] mean +0.35
+            home mean + other mean explain 0.93 of the variance; flag effect left +0.22
+   phrases  difference +0.24; types dealt out freely p 0.0002 (mean +0.00); within text and within binary p 0.0002 (mean of dealt-out +0.00)
+            within each home, flagged minus not: [('.adml', 1, np.float64(0.41)), ('.cdxml', 5, np.float64(0.16)), ('.msg', 5, np.float64(-0.09)), ('.resx', 1, np.float64(0.26))] mean +0.18
+            home mean + other mean explain 0.93 of the variance; flag effect left +0.04
+   bits     difference +0.69; types dealt out freely p 0.0002 (mean -0.00); within text and within binary p 0.0010 (mean of dealt-out +0.65)
+            flag against no flag inside the same family cell +0.15, p 0.001
+            within each home, flagged minus not: [('.ctb', 6, np.float64(0.33)), ('.dectest', 7, np.float64(0.39)), ('.man', 6, np.float64(0.39)), ('.mfl', 6, np.float64(0.35)), ('.pnf', 4, np.float64(-0.21)), ('.pyi', 7, np.float64(0.4)), ('.tcl', 7, np.float64(0.41))] mean +0.29
+            home mean + other mean explain 0.98 of the variance; flag effect left +0.10
+   bits, other = .mfl, by home: {'.ctb': 0.11, '.dectest': 0.17, '.man': 0.09, '.mun': -0.35, '.pak': -0.34, '.pnf': -0.7, '.pyd': -0.76, '.pyi': 0.2, '.sys': -0.78, '.tcl': 0.19, '.ttf': -0.71}
+   pairs, other = .mfl, by home: {'.ctb': -0.26, '.cur': -0.18, '.dectest': -0.07, '.man': -0.04, '.mun': -0.64, '.pak': -0.2, '.pnf': -0.58, '.pyd': -0.52, '.pyi': -0.13, '.sys': -0.55, '.tcl': -0.17, '.ttf': -0.54}
+4. RANGES: functions and types redrawn, a type drawn once for all worlds that use it (600 draws)
+   types redrawn freely | flagged +0.12 [-0.06, +0.25] | difference +0.50 [+0.29, +0.66] | flag minus: their rival +0.28 [+0.16, +0.41] , objects with an unseen symbol +0.18 [+0.03, +0.34] , entropy step +0.17 [+0.01, +0.32] , more symbols +0.12 [-0.01, +0.26]
+      pairs and bits only: flagged +0.25 [+0.05, +0.43] | text->binary +0.33 [+0.13, +0.50] | flag minus text->binary -0.08 [-0.17, +0.02] | difference made by flag minus difference made by the family rule -0.07 [-0.18, +0.02]
+   types redrawn within text and binary | flagged +0.12 [-0.06, +0.28] | difference +0.50 [+0.31, +0.68] | flag minus: their rival +0.28 [+0.15, +0.41] , objects with an unseen symbol +0.18 [+0.03, +0.32] , entropy step +0.17 [+0.03, +0.31] , more symbols +0.12 [-0.00, +0.23]
+      pairs and bits only: flagged +0.25 [+0.04, +0.46] | text->binary +0.33 [+0.10, +0.49] | flag minus text->binary -0.08 [-0.15, +0.03] | difference made by flag minus difference made by the family rule -0.07 [-0.16, +0.02]
+5. FACTS: what refutes, for flagged pairs of kinds
+   pairs   .ctb      pairs of chains    659, different patterns of refuting    398, effective number      24 | share refuted only by objects with the trait: {'zero': 0.1}
+   pairs   .dectest  pairs of chains    805, different patterns of refuting    494, effective number      17 | share refuted only by objects with the trait: {'over_32767': 0.21, 'zero': 0.1}
+   pairs   .man      pairs of chains    658, different patterns of refuting    398, effective number      14 | share refuted only by objects with the trait: {'over_32767': 0.24, 'zero': 0.12}
+   pairs   .mfl      pairs of chains   3416, different patterns of refuting    985, effective number      30 | share refuted only by objects with the trait: {'over_32767': 0.13, 'zero': 0.06}
+   pairs   .pak      pairs of chains    778, different patterns of refuting    482, effective number      38 | share refuted only by objects with the trait: {}
+   pairs   .pyi      pairs of chains    606, different patterns of refuting    367, effective number      22 | share refuted only by objects with the trait: {'over_32767': 0.16, 'zero': 0.08}
+   pairs   .tcl      pairs of chains    548, different patterns of refuting    325, effective number      20 | share refuted only by objects with the trait: {'over_32767': 0.18, 'zero': 0.09}
+   phrases .adml     pairs of chains   6275, different patterns of refuting   1925, effective number      27 | share refuted only by objects with the trait: {'repeat': 0.04}
+   phrases .cdxml    pairs of chains   7281, different patterns of refuting   2306, effective number      40 | share refuted only by objects with the trait: {}
+   phrases .msg      pairs of chains   4465, different patterns of refuting   1414, effective number     143 | share refuted only by objects with the trait: {}
+   phrases .resx     pairs of chains   6279, different patterns of refuting   1845, effective number      90 | share refuted only by objects with the trait: {}
+   bits    .ctb      pairs of chains   5543, different patterns of refuting   2023, effective number      20 | share refuted only by objects with the trait: {'empty_byte': 0.05}
+   bits    .dectest  pairs of chains   5603, different patterns of refuting   2035, effective number      19 | share refuted only by objects with the trait: {'top_bit': 0.57, 'empty_byte': 0.04, 'first': 0.11}
+   bits    .man      pairs of chains   5500, different patterns of refuting   2057, effective number      14 | share refuted only by objects with the trait: {'top_bit': 0.68, 'first': 0.13}
+   bits    .mfl      pairs of chains   6112, different patterns of refuting   2332, effective number      12 | share refuted only by objects with the trait: {'top_bit': 0.74, 'first': 0.15}
+   bits    .pnf      pairs of chains  10670, different patterns of refuting   3449, effective number     158 | share refuted only by objects with the trait: {}
+   bits    .pyi      pairs of chains   3813, different patterns of refuting   1642, effective number      18 | share refuted only by objects with the trait: {'top_bit': 0.59, 'empty_byte': 0.04, 'first': 0.11}
+   bits    .tcl      pairs of chains   3775, different patterns of refuting   1615, effective number      18 | share refuted only by objects with the trait: {'top_bit': 0.59, 'empty_byte': 0.04, 'first': 0.12}
+5b. SHARE of what one other object refutes (flagged pairs) that comes from chains no object refutes without a byte over 127 / a zero byte / either; and share of flagged other objects having either
+   pairs {'.ctb': [0.18, 0.13, 0.53, 0.96], '.dectest': [0.26, 0.13, 0.71, 0.9], '.man': [0.29, 0.15, 0.79, 0.9], '.mfl': [0.16, 0.07, 0.41, 0.89], '.pak': [0.0, 0.1, 0.1, 1.0], '.pyi': [0.2, 0.1, 0.53, 0.9], '.tcl': [0.22, 0.11, 0.59, 0.9]}
+   bits {'.ctb': [0.55, 0.05, 0.88, 0.87], '.dectest': [0.57, 0.04, 0.87, 0.83], '.man': [0.68, 0.03, 0.9, 0.8], '.mfl': [0.74, 0.0, 0.74, 0.8], '.pnf': [0.01, 0.0, 0.01, 0.01], '.pyi': [0.59, 0.04, 0.89, 0.83], '.tcl': [0.59, 0.04, 0.9, 0.83]}
+6. FUNCTIONS written next to a trait left out
+   flagged +0.20 -0.02 +0.07 | not -0.37 -0.31 -0.44 | text->binary +0.28 -0.37 +0.14 | together flagged +0.08 difference +0.46
+7. INSIDE each family cell: flagged minus not flagged (counts)
+   pairs  text->text      +0.01 (5 / 25) not flagged: 
+   pairs  text->binary    +0.36 (40 / 2) not flagged: {'.ctb<.pak': -0.05, '.ctb<.ttf': -0.05}
+   pairs  binary->text    +0.26 (1 / 41) not flagged: 
+   pairs  binary->binary  +0.42 (1 / 41) not flagged: 
+   bits   text->text      +0.21 (4 / 26) not flagged: 
+   bits   text->binary    +0.11 (35 / 1) not flagged: {'.ctb<.pak': 0.25}
+   bits   binary->text    +0.09 (4 / 32) not flagged: 
+   bits   binary->binary  none (0 / 30) not flagged: 
+8. FLAG after home mean and other mean are taken out, types dealt out freely
+   pairs effect +0.22, p 0.000 (dealt-out mean -0.00)
+   phrases effect +0.04, p 0.015 (dealt-out mean +0.00)
+   bits effect +0.10, p 0.000 (dealt-out mean +0.00)
+9. ONE-TRAIT list "a byte over 127" (never in home, 20% of other) against the whole list, difference flagged minus not
+   pairs 35 pairs, gain +0.32 difference +0.61 | whole list +0.57 | flagged by the list only: {'.ctb<.cur': 0.4, '.ctb<.mfl': -0.26, '.ctb<.mun': 0.11, '.ctb<.pnf': 0.17, '.ctb<.pyd': 0.2, '.ctb<.sys': 0.23, '.dectest<.mfl': -0.07, '.man<.mfl': -0.04, '.pak<.mfl': -0.2, '.pak<.pnf': 0.11, '.pyi<.mfl': -0.13, '.tcl<.mfl': -0.17}
+   bits 30 pairs, gain +0.37 difference +0.76 | whole list +0.69 | flagged by the list only: {'.ctb<.mfl': 0.11, '.ctb<.mun': 0.45, '.ctb<.pnf': 0.25, '.ctb<.pyd': 0.42, '.ctb<.sys': 0.35, '.ctb<.ttf': 0.23, '.dectest<.mfl': 0.17, '.pnf<.ctb': -0.64, '.pnf<.dectest': -0.67, '.pnf<.man': -0.63, '.pnf<.pyi': -0.62, '.pyi<.mfl': 0.2, '.tcl<.mfl': 0.19}

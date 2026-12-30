@@ -18,7 +18,7 @@
 - *Structure:* [prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). See archive.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
-- [OTHERKIND](results/OTHERKIND/READING.md) false links: one check of another kind is worth 1 to 5 of the same, over 50 in one case. MISSING1 registered.
+- [OTHERKIND](results/OTHERKIND/READING.md) false links: one check of another kind is worth 1 to 5 of the same, over 50 for text against binary. [MISSING1](results/MISSING1/READING.md): a missing trait foretells no more than that contrast; rests.
 - [KEEP](results/KEEP/READING.md) both gates failed. [Ratios](research/foundations/H1/KEEP.md) explain the sign misses afterwards.
 - [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
 - [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
@@ -49,7 +49,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 01:35):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Now: MISSING1. VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 02:05):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: paper work, CONTINUE_HERE.md 7, point 3. VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
