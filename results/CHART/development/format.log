@@ -1,0 +1,7 @@
+Lean.Grind.Field.{u} (α : Type u) : Type u
+Lean.Grind.Field.mul_inv_cancel.{u} {α : Type u} [self : Field α] {a : α} : a ≠ 0 → a * a⁻¹ = 1
+Lean.Grind.Field.div_eq_mul_inv.{u} {α : Type u} [self : Field α] (a b : α) : a / b = a * b⁻¹
+Lean.Grind.Field.inv_mul_cancel.{u_1} {α : Type u_1} [Field α] {a : α} (h : a ≠ 0) : a⁻¹ * a = 1
+scratch/chart/format.lean:7:7: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Field.mul_div_cancel`
+instFieldRat
+scratch/chart/format.lean:10:60: error: `grind` has failed, use `+verbose` to obtain diagnostic information

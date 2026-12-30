@@ -1,0 +1,4 @@
+# CHART review packet
+Read research/preregistrations/CHART.md, research/foundations/H1/CHART.md, formal/VC files, results/CHART/replay.log. For the prior alternative result use research/foundations/H1/KEEP.md §§2,6 and research/reviews/REVIEW_KEEP.md §6. Work locally.
+
+Replay python3 -B formal/VC/check.py from the root, compare with the log, inspect the frozen statements and axiom lists. Review all proof steps. Attack complex coordinates and the constant field, real descent, cancellation and degree, equilibrium claims, coverage and finite versus uniform quantifiers, flipped-field comparison. Independently recompute at least one crucial step another way. Test the README's scope against actual Lean definitions and the controls against what they reject. Check drift in a disposable copy if helpful. Challenge any overclaim on VC or automated discovery. Check the even-degree lower bound independently of numerical examples. State exactly what Lean leaves open.

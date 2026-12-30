@@ -1,0 +1,25 @@
+Lean (version 4.38.0-rc1, arm64-apple-darwin24.6.0, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+Checked Spec
+Checked Examples
+Checked Proof
+Checked Audit
+'AxiomVC.linear_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.quadratic_safety' does not depend on any axioms
+'AxiomVC.derivatives89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.coverage89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.obstruction89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.noUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.twoAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVC.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Control y*y - 1 => y*y + 1
+Checked Spec
+Rejected Examples.lean:31:73: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+Control A s * v = B s * u => A s * v = -(B s * u)
+Checked Spec
+Rejected Examples.lean:9:26: error: 'change' tactic failed, pattern
+Control ∃ c d : K, (c ≠ 0 ∨ d ≠ 0) ∧ ∀ s, => ∀ s, ∃ c d : K, (c ≠ 0 ∨ d ≠ 0) ∧
+Checked Spec
+Rejected Examples.lean:19:9: error: Tactic `rcases` failed: `a✝ : ∀ (s : Directions),
+CHART passed. Degree minimality and the real-field interpretation require the written proof.

@@ -1,0 +1,74 @@
+Examples.lean:15:25: error: unsolved goals
+p : Directions
+ha : a p ≠ 0
+⊢ ¬a p + 0 = 0
+Examples.lean:16:25: error: unsolved goals
+p : Directions
+hb : b p ≠ 0
+⊢ ¬0 + b p = 0
+Examples.lean:15:34: error: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Examples.lean:16:34: error: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Examples.lean:20:47: error: Tactic `decide` failed to reduce
+  @decide (1 * (fun p => if p = true then 1 else 0) false + 1 * (fun p => if p = true then 0 else 1) false ≠ 0)
+    instDecidableNot
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqRat`, `instDecidableNot`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at
+  match ((1 * (fun p => if p = true then 1 else 0) false).add (1 * (fun p => if p = true then 0 else 1) false)).num,
+    ↑0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Examples.lean:20:47: error: Tactic `decide` failed to reduce
+  @decide (1 * (fun p => if p = true then 1 else 0) true + 1 * (fun p => if p = true then 0 else 1) true ≠ 0)
+    instDecidableNot
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqRat`, `instDecidableNot`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at
+  match ((1 * (fun p => if p = true then 1 else 0) true).add (1 * (fun p => if p = true then 0 else 1) true)).num,
+    ↑0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Examples.lean:24:49: error: Tactic `decide` failed to reduce
+  @decide (A89 0 0 = -1 ∧ B89 0 0 = 0 ∧ A89 1 0 = 0 ∧ B89 1 0 = 1 ∧ F89 1 2 = 0 ∧ G89 1 2 = -6) instDecidableAnd
+to `true` or `false`.
+
+After unfolding the instances `instDecidableAnd`, `instDecidableEqRat`, `Int.decEq`, `Int.instDecidableEq`, and `instDecidableEqRat.decEq`, reduction got stuck at
+  match ((0 * 0 + 0 * 0).sub 1).num, -Rat.num 1 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
