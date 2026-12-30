@@ -9,6 +9,8 @@
 | verdict | `python3 -B verdict.py S/freshc0.pkl,S/freshc1.pkl main` and `fields` | the two logs |
 | controls | `python3 -B controls.py` | `controls.log` |
 
+Slice B (added after counting, before any verdict; see the end of the registration): `extract.py wide 0 2 S/wide0.pkl dev0.pkl,dev1.pkl,test0.pkl,test1.pkl` and so on; logs `wide_tables.log`, `wide_main.log`, `wide_fields.log`. The pickles I used are in `/private/tmp/claude-501/s/723110316957/scratchpad/tables/` (dev0/1, test0/1, fresh0/1, freshc0/1, wide0/1, wideb0/1, widec0/1), read only. The clock times written inside the registration run one to two minutes ahead; the commit times are right.
+
 **Where I would attack**
 1. Leak: does any way, build measure or trial run see a hidden cell, or the choosers a table of the field they are judged on (the same paper, the same table printed twice under another field)?
 2. Is the look a fair rival? Same learner, same tuning, but is its material poor? Try to make a better look without comparing cells (field name, nearest tables by words, trees).

@@ -1,0 +1,5 @@
+P4 SAME FIELD OR OTHER FIELDS, equal number of training tables, five parts, fields with 150 tables or more
+  learning     373 build: own 0.5360 other 0.5417; look: own 0.5563 other 0.5567 ; winner 0.5511
+  P4 build: training on the own field saves +1.06% [-0.80, +2.97] against other fields
+  P4 look: training on the own field saves +0.07% [-2.21, +1.99] against other fields
+held back by {'build': Counter({3000.0: 6, 300.0: 4}), 'look': Counter({3000.0: 5, 30000.0: 4, 300.0: 1})} seconds 2.0

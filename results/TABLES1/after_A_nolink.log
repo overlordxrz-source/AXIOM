@@ -1,0 +1,44 @@
+694 tables, 7820 questions, {'learning': 373, 'mathematics': 24, 'matter': 31, 'computing': 54, 'textbook': 73, 'physics': 37, 'particles': 24, 'astronomy': 56, 'small fields': 22}
+LOSS OF EACH WAY (every field the same weight)
+  column mean              0.9005
+  row score                0.7272
+  row + column             1.3389
+  row x column             1.0700
+  one factor               0.6342
+  two factors              0.6108
+  best column, line        0.5318
+  best column, power law   0.5299
+  two nearest rows         0.5787
+  rows above and below     0.7093
+  columns left and right   1.5897
+LOSS OF EACH CHOOSER, trained on the other fields only
+  always the winner            0.5320 [('best column, power law', 0.93), ('best column, line', 0.07)]
+  look                         0.5314 [('best column, power law', 0.5), ('best column, line', 0.48), ('two nearest rows', 0.01), ('rows above and below', 0.01)]
+  build                        0.5046 [('best column, line', 0.37), ('best column, power law', 0.18), ('rows above and below', 0.15), ('row x column', 0.1)]
+  judge                        0.4893 [('best column, line', 0.27), ('best column, power law', 0.17), ('rows above and below', 0.16), ('row x column', 0.09)]
+  look and build               0.5110 [('best column, line', 0.27), ('best column, power law', 0.26), ('rows above and below', 0.13), ('row + column', 0.09)]
+  build, mixed up (control)    0.5405 [('best column, power law', 0.53), ('best column, line', 0.42), ('two nearest rows', 0.04), ('two factors', 0.01)]
+  trial run                    0.4874 [('rows above and below', 0.24), ('best column, line', 0.11), ('columns left and right', 0.1), ('two nearest rows', 0.09)]
+COMPARISONS
+  P1 build against always the winner: saves +5.15% [+2.36, +8.01], fields helped 8 of 9
+  P2 build against look: saves +5.04% [+2.36, +7.79], fields helped 8 of 9
+  P3 look and build disagree in 0.668 of the questions; there build is better in 0.481, look in 0.435; mean gain of build 0.0300 [0.0040, 0.0557]
+  P5 judge against trial run: saves -0.39% [-2.80, +2.04], fields helped 4 of 9
+  trial run against always the winner: saves +8.39% [+4.81, +11.83], fields helped 9 of 9
+  build against trial run: saves -3.53% [-6.73, -0.22], fields helped 2 of 9
+  judge against build: saves +3.03% [+0.37, +5.58], fields helped 8 of 9
+  judge against always the winner: saves +8.03% [+4.97, +11.04], fields helped 9 of 9
+  look against always the winner: saves +0.12% [-1.54, +1.74], fields helped 7 of 9
+  look and build against build: saves -1.26% [-3.14, +0.58], fields helped 2 of 9
+  control: build, mixed up (control) against always the winner: saves -1.59% [-3.06, -0.27], fields helped 0 of 9
+BY FIELD
+  astronomy      always the winner 0.659; look 0.643; build 0.573; trial run 0.592; judge 0.557;
+  computing      always the winner 0.585; look 0.581; build 0.574; trial run 0.567; judge 0.573;
+  learning       always the winner 0.551; look 0.550; build 0.562; trial run 0.543; judge 0.533;
+  mathematics    always the winner 0.412; look 0.408; build 0.374; trial run 0.332; judge 0.345;
+  matter         always the winner 0.515; look 0.513; build 0.495; trial run 0.513; judge 0.509;
+  particles      always the winner 0.523; look 0.554; build 0.505; trial run 0.470; judge 0.500;
+  physics        always the winner 0.523; look 0.522; build 0.503; trial run 0.461; judge 0.470;
+  small fields   always the winner 0.458; look 0.451; build 0.449; trial run 0.447; judge 0.423;
+  textbook       always the winner 0.561; look 0.561; build 0.508; trial run 0.463; judge 0.493;
+held back by {'look': Counter({30000.0: 7, 3000.0: 2}), 'build': Counter({300.0: 6, 3000.0: 3}), 'judge': Counter({300.0: 7, 3000.0: 2}), 'look and build': Counter({3000.0: 5, 300.0: 3, 30000.0: 1}), 'build mixed': Counter({30000.0: 4, 300.0: 3, 3000.0: 2})} seconds 8.0
