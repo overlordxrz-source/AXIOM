@@ -1,0 +1,14 @@
+ok   reliability at a near-tie fades like distance^0.25: tries saved grow like n^0.75 saved [11.62, 28.15, 63.47, 155.3] at (300, 1000, 3000, 10000), exponent 0.742, formula at the last 151.93
+ok   reliability at a near-tie fades like distance^0.5: tries saved grow like n^0.5 saved [4.2, 7.58, 13.05, 23.76] at (300, 1000, 3000, 10000), exponent 0.496, formula at the last 23.67
+ok   reliability at a near-tie fades like distance^0.75: tries saved grow like n^0.25 saved [1.61, 2.16, 2.84, 3.83] at (300, 1000, 3000, 10000), exponent 0.249, formula at the last 3.83
+ok   reliability at a near-tie fades like distance^1.0: tries saved grow like n^0.0 saved [0.64, 0.64, 0.64, 0.64] at (300, 1000, 3000, 10000), exponent -0.000, formula at the last 0.64
+ok   fades like distance^2: tries saved go to 0 [0.0216, 0.0065, 0.0022, 0.0007]
+ok   right with chance 0.6 even at a tie: a fixed share [0.027, 0.0264, 0.0264] more tries per try in hand, formula 0.0264
+ok   right with chance 0.7 even at a tie: a fixed share [0.1209, 0.1183, 0.1181] more tries per try in hand, formula 0.1181
+ok   right with chance 0.9 even at a tie: a fixed share [0.9818, 0.959, 0.9567] more tries per try in hand, formula 0.9565
+ok   right with chance 0.99 even at a tie: a fixed share [8.9099, 8.6296, 8.6017] more tries per try in hand, formula 8.5986
+ok   a relation that tells only how far apart the ways are, not which leads: worth 0 losses 0.1527617352 and 0.1527617352
+ok   three ways: worth near the tie formula at 30,000 tries, 12 random cases largest gap 0.09%
+ok   three ways: worth always between the smallest and largest ratio of information smallest, largest, worth: [(np.float64(0.07), np.float64(4.51), 1.5), (np.float64(0.0), np.float64(7.49), 4.55), (np.float64(0.16), np.float64(7.15), 5.18), (np.float64(-0.0), np.float64(81.34), 72.39)]
+ok   explains most of the variation, about a way that never leads: worth almost nothing explains 97% and is worth 0.0189 tries; one about the two leaders explains 0.06% and is worth 0.999
+failures 0

@@ -1,0 +1,18 @@
+ok   normal: relation and n* tries save the same (simulated, 12 random cases) largest difference 0.0034
+ok   control: three times n* saves more in every case smallest lead 0.0023
+ok   normal: tries saved do not depend on the precision asked for 1.5686 tries at every precision
+ok   yes/no tries right 0.60, relation right 0.600: saves exactly 1.000 tries at every error level error from 0.400 to 1.4e-07
+ok   yes/no tries right 0.60, relation right 0.692: saves exactly 3.846 tries at every error level error from 0.308 to 1.4e-07
+ok   yes/no tries right 0.60, relation right 0.771: saves exactly 8.143 tries at every error level error from 0.229 to 1.4e-07
+ok   yes/no tries right 0.75, relation right 0.750: saves exactly 1.000 tries at every error level error from 0.250 to 2.5e-19
+ok   yes/no tries right 0.75, relation right 0.900: saves exactly 3.200 tries at every error level error from 0.100 to 2.5e-19
+ok   yes/no tries right 0.75, relation right 0.964: saves exactly 5.571 tries at every error level error from 0.036 to 2.5e-19
+ok   yes/no tries right 0.90, relation right 0.900: saves exactly 1.000 tries at every error level error from 0.100 to 6.1e-38
+ok   yes/no tries right 0.90, relation right 0.988: saves exactly 2.439 tries at every error level error from 0.012 to 6.1e-38
+ok   yes/no tries right 0.90, relation right 0.999: saves exactly 3.740 tries at every error level error from 0.001 to 6.1e-38
+ok   best possible plan, wrong answer costs 300, 3,000, 30,000 tries: same number saved [np.float64(3.8462), np.float64(3.8462), np.float64(3.8462)] against 3.8462
+ok   sure relation, 11 separate yes/no doubts cut to 4: share saved is the same at every error level 7/11
+ok   rehearsal: tries saved grow with the tries in hand 4.6, 6.0, 12.4, 37.4 at 1, 2, 5, 10 in hand
+ok   rehearsal: finite just before n0, never replaced after it n0 = 18.67
+ok   exact tries: tries saved stay the same 2.400 = rho x noise
+failures 0

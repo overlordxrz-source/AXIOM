@@ -1,0 +1,10 @@
+1158 tables 14254 questions {'textbook': 32, 'astronomy': 176, 'computing': 91, 'statistics': 51, 'physics': 55, 'economy': 31, 'particles': 71, 'mathematics': 69, 'learning': 554, 'small fields': 28}
+LOSS  winner 0.5151  relations 0.4938  tries1 0.5268 tries2 0.5162 tries3 0.5049 tries5 0.4973 tries8 0.4934 tries12 0.4925 tries20 0.4866 both1 0.4947 both2 0.4923 both3 0.4889 both5 0.4852
+WORTH OF THE RELATIONS IN TRIES  foretold 0.8   measured 7.6 [3.5, over 20]
+FORETOLD LOSS relations 0.4036  tries1 0.3930 tries2 0.3656 tries3 0.3534 tries5 0.3418 tries8 0.3337 tries12 0.3286 tries20 0.3243 endless tries 0.3162  both1 0.3544 both2 0.3390 both3 0.3314 both5 0.3233
+  with 1 tries in hand the relations save: foretold 1.9 more tries, measured: 1 + relations = 6.8 [3.2, over 20] tries alone
+  with 2 tries in hand the relations save: foretold 3.8 more tries, measured: 2 + relations = 12.2 [4.0, over 20] tries alone
+  with 3 tries in hand the relations save: foretold 6.5 more tries, measured: 3 + relations = 16.3 [5.5, over 20] tries alone
+  with 5 tries in hand the relations save: foretold 18.2 more tries, measured: 5 + relations = over 20 [11.7, over 20] tries alone
+relations against one try: saves 6.27% [4.06, 8.71]
+seconds 3.8

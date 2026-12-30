@@ -1,0 +1,10 @@
+real 694 tables 7820 questions 9 fields, alphas {'relations': 1000.0, 'tries': 1000.0, 'both': 1000.0}
+LOSS winner 0.5320 relations 0.4948 tries1 0.5205 both1 0.4946 tries2 0.5039 both2 0.4884 tries3 0.4992 both3 0.4851 tries5 0.4892 both5 0.4843 tries10 0.4832 both10 0.4767
+  HELP(1) = 0.0259 [0.0121, 0.0393]
+  HELP(2) = 0.0155 [0.0049, 0.0261]
+  HELP(3) = 0.0141 [0.0033, 0.0252]
+  HELP(5) = 0.0049 [-0.0049, 0.0150]
+  HELP(10) = 0.0065 [-0.0036, 0.0162]
+  control, relations of other questions: HELP(1) = -0.0051 [-0.0151, 0.0055]
+  LEFT = HELP(10) / HELP(1) = 0.2499 [-0.2102, 0.5756]  HELP(5) / HELP(1) = 0.1893 [-0.2860, 0.5262]
+seconds 1.0
