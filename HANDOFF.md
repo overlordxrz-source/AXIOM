@@ -40,7 +40,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW (30 December 2026, 15:35 EET)
-**One writer:** Astra. [PANEL](research/preregistrations/PANEL.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+**One writer:** Astra. [PANEL](research/preregistrations/PANEL.md) in review. [PANEL_TURN](research/preregistrations/PANEL_TURN.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
 **LINKFORM** [proof](research/foundations/H1/LINKFORM.md), [results](results/LINKFORM/READING.md), [review](research/reviews/REVIEW_LINKFORM.md). Learned scales within supplied forms. Fit did not ensure prediction.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
