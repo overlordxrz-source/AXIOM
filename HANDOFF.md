@@ -19,10 +19,11 @@
 - *Structure:* [prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). Joint savings can elude pairwise checks. Deadlines lose savings. See archive for IDs.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
-- [KEEP](results/KEEP/READING.md) both gates failed. [Ratios](research/foundations/H1/KEEP.md) explain all three sign misses after inspection.
+- [OTHERKIND](results/OTHERKIND/READING.md) refuting false links: one check of another kind is worth 1 to 5 of the same on average, over 50 where the first kind lacks a trait (one case).
+- [KEEP](results/KEEP/READING.md) both gates failed. [Ratios](research/foundations/H1/KEEP.md) explain the sign misses afterwards.
 - [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
 - [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
-- [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Three rankings fit, additive means predicted better. Human-selected families and data.
+- [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Additive means predicted better. Human-selected data.
 - [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries, n(t+1) with t errors on feasible fixed simple panels.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
@@ -49,7 +50,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 01:05):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: CONTINUE_HERE.md 7, point 2 (a check of another kind). VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 01:35):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: OTHERKIND's last paragraph (missing trait foretells worth). VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 

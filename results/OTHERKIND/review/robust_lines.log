@@ -1,0 +1,25 @@
+===== lines 24 starts per home
+  all                                          after 5: worth   2.4 minus ten -0.20 ( 1778.4 pairs a start) | after 30: worth   5.9 minus ten -0.03 ( 800.4)
+  weight per pair                              after 5: worth   2.4 minus ten -0.21 ( 1778.4 pairs a start) | after 30: worth   6.6 minus ten -0.03 ( 800.4)
+  only pairs failing on at least 1% overall    after 5: worth   2.4 minus ten -0.23 ( 1552.2 pairs a start) | after 30: worth   5.6 minus ten -0.05 ( 599.7)
+  only pairs failing on at least 5% overall    after 5: worth   2.6 minus ten -0.30 (  914.9 pairs a start) | after 30: worth   8.8 minus ten -0.02 ( 166.5)
+  only pairs failing on at least 20% overall   after 5: worth   2.7 minus ten -0.33 (  696.3 pairs a start) | after 30: worth  18.5 minus ten +0.12 (  74.1)
+  one pair per chain (1/partners)              after 5: worth   2.4 minus ten -0.19 ( 1778.4 pairs a start) | after 30: worth   6.2 minus ten -0.03 ( 800.4)
+  one per set of refuting objects              after 5: worth   2.3 minus ten -0.21 ( 1778.4 pairs a start) | after 30: worth   5.3 minus ten -0.04 ( 800.4)
+  both chains a single function                after 5: worth   2.4 minus ten -0.19 (   24.4 pairs a start) | after 30: worth   5.8 minus ten -0.04 (  11.6)
+  leave out one function, after 5: lowest [('strip', np.float64(2.2)), ('lstrip', np.float64(2.2)), ('first', np.float64(2.3))] highest [('no_digit', np.float64(2.4)), ('dash', np.float64(2.5)), ('rstrip', np.float64(2.5))]
+  leave out one function, after 30: lowest [('lstrip', np.float64(5.2)), ('capital', np.float64(5.5)), ('strip', np.float64(5.5))] highest [('nfkd', np.float64(6.2)), ('tabs', np.float64(6.2)), ('rstrip', np.float64(7.0))]
+  without file type .py                        after 5: worth   2.4 minus ten -0.21 ( 1540.7 pairs a start) | after 30: worth   6.3 minus ten -0.03 ( 658.0)
+  without file type .h                         after 5: worth   2.7 minus ten -0.19 ( 1549.0 pairs a start) | after 30: worth   6.7 minus ten -0.03 ( 688.8)
+  without file type .json                      after 5: worth   2.2 minus ten -0.23 ( 1522.7 pairs a start) | after 30: worth   5.0 minus ten -0.05 ( 618.4)
+  without file type .inf                       after 5: worth   1.9 minus ten -0.24 ( 1468.1 pairs a start) | after 30: worth   2.6 minus ten -0.06 ( 630.7)
+  without file type .txt                       after 5: worth   2.3 minus ten -0.20 ( 1463.4 pairs a start) | after 30: worth   8.3 minus ten -0.01 ( 727.2)
+  without file type .html                      after 5: worth   2.5 minus ten -0.19 ( 1475.3 pairs a start) | after 30: worth   6.7 minus ten -0.03 ( 673.4)
+  without file type .yaml                      after 5: worth   2.7 minus ten -0.18 ( 1575.7 pairs a start) | after 30: worth   5.8 minus ten -0.03 ( 730.3)
+  after 5: worth 2.4, registered way [2.16, 2.68]; minus ten -0.20 [-0.23, -0.18]. Factor (1.96 se of log): functions x1.2, kinds x1.7, objects x1.4; minus ten +-: functions 0.09, kinds 0.10, objects 0.07
+  after 30: worth 5.9, registered way [4.79, 7.59]; minus ten -0.03 [-0.05, -0.02]. Factor (1.96 se of log): functions x1.6, kinds x5.1, objects x1.6; minus ten +-: functions 0.03, kinds 0.07, objects 0.03
+  growth factor 30 against 5: 2.5, same chains and starts drawn together [2.07, 3.07]; factor by functions x1.4, kinds x3.6, objects x1.8
+  after 5: kind chosen on half the chains, judged on the other half: worth 4.2 (4.0 to 4.5), minus ten -0.13; by lot, same halves 2.4. Picks {'.h>.txt': 20, '.inf>.json': 20, '.txt>.json': 20, '.yaml>.inf': 20, '.json>.inf': 19, '.html>.txt': 19, '.py>.txt': 15}
+          one object of each of the 6 other kinds together catches 0.44: worth 15.6 home objects (top of the scale 50)
+  after 30: kind chosen on half the chains, judged on the other half: worth 13.7 (12.1 to 16.1), minus ten +0.03; by lot, same halves 5.9. Picks {'.py>.yaml': 20, '.h>.yaml': 20, '.json>.inf': 20, '.inf>.json': 20, '.html>.yaml': 20, '.yaml>.inf': 20, '.txt>.yaml': 19}
+          one object of each of the 6 other kinds together catches 0.20: worth 28.4 home objects (top of the scale 50)

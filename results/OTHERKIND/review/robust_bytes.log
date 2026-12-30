@@ -1,0 +1,31 @@
+===== bytes 100 starts per home
+  all                                          after 5: worth   3.8 minus ten -0.18 (   50.0 pairs a start) | after 30: worth  12.6 minus ten +0.04 (  31.2)
+  weight per pair                              after 5: worth  50.0 minus ten +0.19 (   50.0 pairs a start) | after 30: worth  50.0 minus ten +0.49 (  31.2)
+  only pairs failing on at least 1% overall    after 5: worth   3.8 minus ten -0.18 (   50.0 pairs a start) | after 30: worth  12.6 minus ten +0.04 (  31.2)
+  only pairs failing on at least 5% overall    after 5: worth   3.5 minus ten -0.21 (   48.2 pairs a start) | after 30: worth  50.0 minus ten +0.25 (  30.1)
+  only pairs failing on at least 20% overall   after 5: worth   4.4 minus ten -0.14 (   44.3 pairs a start) | after 30: worth  50.0 minus ten +0.35 (  28.1)
+  one pair per chain (1/partners)              after 5: worth   3.8 minus ten -0.18 (   50.0 pairs a start) | after 30: worth  12.6 minus ten +0.04 (  31.2)
+  one per set of refuting objects              after 5: worth   3.7 minus ten -0.18 (   50.0 pairs a start) | after 30: worth  11.7 minus ten +0.03 (  31.2)
+  both chains a single function                after 5: worth  50.0 minus ten +0.40 (    0.3 pairs a start) | after 30: worth  50.0 minus ten +0.58 (   0.2)
+  leave out one function, after 5: lowest [('runs', np.float64(3.4)), ('cap', np.float64(3.5)), ('half', np.float64(3.7))] highest [('low', np.float64(4.0)), ('count', np.float64(4.2)), ('double', np.float64(4.3))]
+  leave out one function, after 30: lowest [('cap', np.float64(11.7)), ('xors', np.float64(12.5)), ('gray', np.float64(12.5))] highest [('low', np.float64(13.6)), ('runs', np.float64(15.4)), ('signed', np.float64(50.0))]
+  without cap and signed                       after 5: worth   3.0 minus ten -0.25 (   11.0 pairs a start) | after 30: worth  50.0 minus ten +0.17 (   2.0)
+  without file type .py                        after 5: worth   3.0 minus ten -0.25 (   34.9 pairs a start) | after 30: worth   8.7 minus ten -0.02 (  16.3)
+  without file type .dll                       after 5: worth   4.4 minus ten -0.15 (   49.4 pairs a start) | after 30: worth  14.7 minus ten +0.06 (  31.2)
+  without file type .cat                       after 5: worth   4.4 minus ten -0.15 (   48.6 pairs a start) | after 30: worth  14.6 minus ten +0.06 (  31.2)
+  without file type .png                       after 5: worth   4.0 minus ten -0.16 (   48.8 pairs a start) | after 30: worth  13.3 minus ten +0.05 (  31.1)
+  without file type .gz                        after 5: worth   3.3 minus ten -0.19 (   45.4 pairs a start) | after 30: worth  12.4 minus ten +0.03 (  31.0)
+  without file type .mui                       after 5: worth   4.0 minus ten -0.16 (   42.7 pairs a start) | after 30: worth  15.5 minus ten +0.07 (  30.7)
+  without file type .json                      after 5: worth   3.0 minus ten -0.25 (   34.9 pairs a start) | after 30: worth   8.7 minus ten -0.02 (  16.3)
+  without file type .exe                       after 5: worth   4.4 minus ten -0.15 (   49.3 pairs a start) | after 30: worth  14.8 minus ten +0.06 (  31.1)
+  without file type .pyc                       after 5: worth   4.3 minus ten -0.15 (   46.3 pairs a start) | after 30: worth  13.1 minus ten +0.04 (  30.9)
+  home a text type                             after 5: worth  50.0 minus ten +0.51 (   30.2 pairs a start) | after 30: worth  50.0 minus ten +0.53 (  29.8)
+  home a binary type                           after 5: worth   2.0 minus ten -0.38 (   19.8 pairs a start) | after 30: worth   3.2 minus ten -0.14 (   1.5)
+  file types merged into text and binary: after 5: worth 12.8, home text 50.0, home binary 0.7 | after 30: worth 50.0, home text 50.0, home binary 0.0
+  after 5: worth 3.8, registered way [2.45, 9.71]; minus ten -0.18 [-0.31, -0.00]. Factor (1.96 se of log): functions x1.5, kinds x2.3, objects x1.3; minus ten +-: functions 0.11, kinds 0.21, objects 0.05
+  after 30: worth 12.6, registered way [3.34, 50.00]; minus ten +0.04 [-0.13, 0.43]. Factor (1.96 se of log): functions x13.6, kinds x3.2, objects x1.4; minus ten +-: functions 0.50, kinds 0.17, objects 0.06
+  growth factor 30 against 5: 3.3, same chains and starts drawn together [1.03, 17.08]; factor by functions x13.9, kinds x1.7, objects x1.6
+  after 5: kind chosen on half the chains, judged on the other half: worth 11.9 (6.5 to 50.0), minus ten +0.05; by lot, same halves 4.3. Picks {'.py>.gz': 20, '.mui>.gz': 20, '.json>.gz': 20, '.pyc>.gz': 20, '.gz>.mui': 18, '.cat>.exe': 12, '.dll>.gz': 9}
+          one object of each of the 8 other kinds together catches 0.77: worth 50.0 home objects (top of the scale 50)
+  after 30: kind chosen on half the chains, judged on the other half: worth 50.0 (45.3 to 50.0), minus ten +0.59; by lot, same halves 50.0. Picks {'.py>.gz': 20, '.json>.gz': 20, '.mui>.gz': 16, '.pyc>.gz': 13, '.cat>.exe': 10, '.dll>.gz': 9, '.png>.gz': 8}
+          one object of each of the 8 other kinds together catches 0.52: worth 50.0 home objects (top of the scale 50)

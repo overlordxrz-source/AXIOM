@@ -1,0 +1,1 @@
+import os,sys; R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..')); sys.path[:0]=[os.path.join(R,'experiments','OTHERKIND'),os.path.join(R,'experiments','SWITCH1')]

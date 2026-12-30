@@ -1,0 +1,30 @@
+lines answers recomputed by name agree with the merged classes: True ; objects that occur in two or more kinds: 0
+   kinds shuffled, exact: after 5: worth 1.0 (one other 0.07, ten home 0.34, starts 1.00); after 30: worth 1.0 (one other 0.02, ten home 0.14, starts 1.00);
+bytes answers recomputed by name agree with the merged classes: True ; objects that occur in two or more kinds: 6
+   kinds shuffled, exact: after 5: worth 1.0 (one other 0.19, ten home 0.66, starts 1.00); after 30: worth 1.0 (one other 0.02, ten home 0.21, starts 0.80);
+orders answers recomputed by name agree with the merged classes: True ; objects that occur in two or more kinds: 77
+   kinds shuffled, exact: after 5: worth 1.0 (one other 0.31, ten home 0.90, starts 0.99); after 30: worth 1.0 (one other 0.10, ten home 0.66, starts 0.11);
+tables answers recomputed by name agree with the merged classes: True ; objects that occur in two or more kinds: 6
+   kinds shuffled, exact: after 5: worth 1.0 (one other 0.34, ten home 0.98, starts 0.49); after 30: none left;
+bytes: pairs refuted only by objects with a byte over 127: 134 of 130305
+  bytes after 5: all worth 3.9 (one other 0.34, ten home 0.52, starts 1.00); without the pairs only a byte over 127 refutes: worth 2.4 (one other 0.52, ten home 0.89, starts 0.73); those alone: worth 3.2 (one other 0.22, ten home 0.41, starts 1.00)
+  bytes after 30: all worth 13.2 (one other 0.21, ten home 0.17, starts 0.81); without the pairs only a byte over 127 refutes: worth 6.9 (one other 0.51, ten home 0.64, starts 0.04); those alone: worth 13.4 (one other 0.20, ten home 0.15, starts 0.80)
+  lines after 5: 411027 pairs counted in 240 starts, 13211 different ones; the 150 most frequent make up 9%
+  lines after 30: 189515 pairs counted in 240 starts, 2538 different ones; the 150 most frequent make up 17%
+  bytes after 5: 12005 pairs counted in 240 starts, 695 different ones; the 150 most frequent make up 84%
+  bytes after 30: 7527 pairs counted in 240 starts, 148 different ones; the 150 most frequent make up 100%
+  orders after 5: 4286 pairs counted in 240 starts, 485 different ones; the 150 most frequent make up 86%
+  orders after 30: 128 pairs counted in 240 starts, 38 different ones; the 150 most frequent make up 100%
+power of the registered judge in small made-up worlds (real: bytes 7,436 pairs after 30, 11,910 after 5; orders 3,723)
+  chains 60, traits 60, difference 1, after 5: median pairs 6433; worth 3 7 7 5 6 7 5 2 {'BETTER THAN ONE, NOT THAN TEN': 2, 'BETTER THAN ONE, TEN OPEN': 6}
+  chains 60, traits 60, difference 1, after 30: median pairs 2448; worth 12 35 42 44 30 30 18 13 {'TOO FEW': 2, 'BEATS TEN': 4, 'BETTER THAN ONE, TEN OPEN': 2}
+  chains 60, traits 60, difference 2, after 5: median pairs 12566; worth 35 50 50 50 47 50 50 26 {'BETTER THAN ONE, TEN OPEN': 1, 'BEATS TEN': 7}
+  chains 60, traits 60, difference 2, after 30: median pairs 9906; worth 50 50 50 50 50 50 50 50 {'BEATS TEN': 8}
+  chains 60, traits 10, difference 1, after 5: median pairs 9395; worth 2 22 2 11 7 50 6 2 {'BETTER THAN ONE, NOT THAN TEN': 3, 'BETTER THAN ONE, TEN OPEN': 5}
+  chains 60, traits 10, difference 1, after 30: median pairs 4036; worth 6 50 12 33 50 50 11 11 {'BETTER THAN ONE, TEN OPEN': 3, 'BEATS TEN': 4, 'TOO FEW': 1}
+  chains 60, traits 10, difference 2, after 5: median pairs 15554; worth 44 50 50 50 50 50 10 14 {'BEATS TEN': 6, 'BETTER THAN ONE, TEN OPEN': 2}
+  chains 60, traits 10, difference 2, after 30: median pairs 10394; worth 50 50 50 50 50 50 50 50 {'BEATS TEN': 8}
+  chains 30, traits 10, difference 1, after 5: median pairs 2912; worth 1 7 2 22 18 50 6 1 {'NO BETTER THAN ONE': 2, 'TOO FEW': 2, 'BETTER THAN ONE, TEN OPEN': 4}
+  chains 30, traits 10, difference 1, after 30: median pairs 1232; worth 4 35 13 44 45 50 17 10 {'TOO FEW': 7, 'BEATS TEN': 1}
+  chains 30, traits 10, difference 2, after 5: median pairs 3812; worth 50 50 50 50 50 50 14 7 {'BETTER THAN ONE, TEN OPEN': 4, 'BEATS TEN': 4}
+  chains 30, traits 10, difference 2, after 30: median pairs 2510; worth 50 50 50 50 50 50 50 50 {'BEATS TEN': 7, 'TOO FEW': 1}

@@ -1,0 +1,120 @@
+===== lines pairs of chains 114960 kinds {'.py': 150, '.h': 150, '.json': 150, '.inf': 150, '.txt': 150, '.html': 150, '.yaml': 119}
+  start  3 weight per start other 0.245 home 1:0.15 2:0.24 5:0.38 10:0.49 20:0.58 50:0.69 worth 2.1; starts with survivors 1.00
+  start  3 weight per pair  other 0.321 home 1:0.21 2:0.32 5:0.47 10:0.57 20:0.66 50:0.74 worth 2.0; starts with survivors 1.00
+  start  5 weight per start other 0.161 home 1:0.08 2:0.14 5:0.25 10:0.35 20:0.46 50:0.58 worth 2.5; starts with survivors 1.00
+  start  5 weight per pair  other 0.195 home 1:0.10 2:0.17 5:0.29 10:0.40 20:0.50 50:0.62 worth 2.5; starts with survivors 1.00
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 1.00 1702 0.14 0.06 w=2.6; .h 1.00 1476 0.10 0.07 w=1.6; .json 1.00 1852 0.14 0.05 w=4.4; .inf 1.00 1854 0.27 0.07 w=6.7; .txt 1.00 1715 0.17 0.10 w=2.0; .html 1.00 1939 0.17 0.08 w=2.3; .yaml 1.00 1288 0.13 0.11 w=1.2
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.h'), np.str_('.json'), np.str_('.inf'), np.str_('.txt'), np.str_('.html'), np.str_('.yaml')]
+            .py    -      1.6    1.7    3.5    4.4    2.0    3.2
+             .h    1.0    -      1.2    2.1    2.5    1.1    2.3
+          .json    2.3    2.9    -      9.5    8.5    1.9    5.7
+           .inf   10.9    3.5   19.7    -      2.1    5.1    6.8
+           .txt    2.5    1.5    3.0    1.1    -      1.5    2.2
+          .html    2.0    2.0    1.5    3.1    3.1    -      2.2
+          .yaml    1.2    1.2    1.1    1.9    1.4    0.8    -  
+  start 10 weight per start other 0.102 home 1:0.04 2:0.07 5:0.14 10:0.22 20:0.32 50:0.46 worth 3.2; starts with survivors 1.00
+  start 10 weight per pair  other 0.124 home 1:0.04 2:0.08 5:0.16 10:0.25 20:0.35 50:0.49 worth 3.3; starts with survivors 1.00
+  start 30 weight per start other 0.061 home 1:0.01 2:0.02 5:0.05 10:0.09 20:0.15 50:0.26 worth 6.3; starts with survivors 1.00
+  start 30 weight per pair  other 0.070 home 1:0.01 2:0.02 5:0.05 10:0.10 20:0.16 50:0.28 worth 6.7; starts with survivors 1.00
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 1.00 899 0.03 0.01 w=4.2; .h 1.00 791 0.02 0.01 w=3.0; .json 1.00 1292 0.07 0.00 w=23.3; .inf 1.00 892 0.22 0.01 w=23.9; .txt 1.00 546 0.02 0.02 w=0.9; .html 1.00 684 0.04 0.01 w=2.7; .yaml 1.00 429 0.03 0.01 w=2.9
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.h'), np.str_('.json'), np.str_('.inf'), np.str_('.txt'), np.str_('.html'), np.str_('.yaml')]
+            .py    -      1.4    0.4    6.2    4.8    2.3   12.5
+             .h    0.5    -      0.6    3.1    3.5    2.1   10.5
+          .json   13.9   17.6    -     44.6   22.3   14.1   30.0
+           .inf   45.1   12.0   50.0    -      6.2   16.7   27.1
+           .txt    0.3    0.5    0.2    1.5    -      0.8    2.2
+          .html    1.2    1.5    0.9    4.0    3.3    -      6.3
+          .yaml    1.1    2.0    0.8   10.2    3.1    2.5    -  
+===== bytes pairs of chains 130305 kinds {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150}
+  start  3 weight per start other 0.441 home 1:0.22 2:0.35 5:0.53 10:0.64 20:0.71 50:0.76 worth 3.2; starts with survivors 1.00
+  start  3 weight per pair  other 0.578 home 1:0.22 2:0.33 5:0.48 10:0.55 20:0.59 50:0.61 worth 16.0; starts with survivors 1.00
+  start  5 weight per start other 0.352 home 1:0.14 2:0.23 5:0.40 10:0.53 20:0.63 50:0.72 worth 3.9; starts with survivors 1.00
+  start  5 weight per pair  other 0.538 home 1:0.11 2:0.18 5:0.29 10:0.35 20:0.39 50:0.41 worth 50.0; starts with survivors 1.00
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 1.00 136 0.53 0.01 w=50.0; .dll 0.97 6 0.15 0.19 w=0.8; .cat 1.00 13 0.28 0.20 w=1.5; .png 1.00 17 0.32 0.21 w=1.7; .gz 1.00 46 0.49 0.17 w=4.3; .mui 1.00 83 0.44 0.15 w=4.7; .json 1.00 136 0.53 0.01 w=50.0; .exe 1.00 8 0.17 0.18 w=1.0; .pyc 1.00 23 0.26 0.12 w=2.6
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -     50.0   50.0   50.0   50.0   50.0    1.0   50.0   50.0
+           .dll    0.5    -      1.1    1.2    1.2    0.5    0.5    0.9    0.6
+           .cat    1.4    2.0    -      1.1    0.9    1.5    1.4    2.1    1.6
+           .png    1.9    2.1    1.1    -      0.7    2.1    1.9    2.2    2.0
+            .gz    5.2    5.4    2.2    1.7    -      6.6    5.2    5.5    5.4
+           .mui    1.9    5.6    6.5    9.6   12.5    -      2.0    4.7    2.4
+          .json    1.0   50.0   50.0   50.0   50.0   50.0    -     50.0   50.0
+           .exe    0.6    1.1    1.3    1.5    1.6    0.5    0.7    -      0.7
+           .pyc    0.4    3.6    4.1    7.0    8.4    0.7    0.4    3.2    -  
+  start 10 weight per start other 0.264 home 1:0.06 2:0.12 5:0.24 10:0.37 20:0.50 50:0.66 worth 5.7; starts with survivors 0.98
+  start 10 weight per pair  other 0.491 home 1:0.02 2:0.04 5:0.07 10:0.11 20:0.13 50:0.16 worth 50.0; starts with survivors 0.98
+  start 30 weight per start other 0.214 home 1:0.02 2:0.04 5:0.10 10:0.18 20:0.30 50:0.49 worth 12.1; starts with survivors 0.81
+  start 30 weight per pair  other 0.508 home 1:0.00 2:0.00 5:0.01 10:0.01 20:0.02 50:0.03 worth 50.0; starts with survivors 0.81
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 1.00 134 0.53 0.00 w=50.0; .dll 0.46 1 0.02 0.04 w=0.4; .cat 0.51 1 0.04 0.05 w=0.8; .png 0.72 1 0.02 0.03 w=0.7; .gz 0.90 2 0.11 0.03 w=3.9; .mui 1.00 6 0.13 0.03 w=5.4; .json 1.00 134 0.53 0.00 w=50.0; .exe 0.67 1 0.02 0.03 w=0.7; .pyc 1.00 3 0.22 0.02 w=11.2
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -     50.0   50.0   50.0   50.0   50.0   50.0   50.0   50.0
+           .dll    0.0    -      0.9    0.8    0.5    0.2    0.0    0.5    0.5
+           .cat    0.6    1.2    -      0.8    0.5    0.6    0.6    1.1    1.0
+           .png    0.1    1.1    1.2    -      1.0    0.2    0.1    0.9    0.8
+            .gz    3.5    4.9    2.8    2.8    -      5.6    3.2    4.6    4.6
+           .mui    1.3    6.1    8.1    9.6   11.6    -      1.3    5.3    2.3
+          .json   50.0   50.0   50.0   50.0   50.0   50.0    -     50.0   50.0
+           .exe    0.0    1.2    1.3    1.4    0.7    0.3    0.0    -      0.6
+           .pyc    0.0   14.0   17.4   36.3   43.5    1.6    0.0   12.8    -  
+===== orders pairs of chains 93528 kinds {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150}
+  start  3 weight per start other 0.460 home 1:0.44 2:0.64 5:0.86 10:0.94 20:0.98 50:1.00 worth 1.1; starts with survivors 1.00
+  start  3 weight per pair  other 0.521 home 1:0.47 2:0.67 5:0.87 10:0.95 20:0.98 50:1.00 worth 1.2; starts with survivors 1.00
+  start  5 weight per start other 0.330 home 1:0.31 2:0.49 5:0.75 10:0.89 20:0.96 50:1.00 worth 1.1; starts with survivors 0.99
+  start  5 weight per pair  other 0.412 home 1:0.31 2:0.49 5:0.74 10:0.88 20:0.96 50:1.00 worth 1.5; starts with survivors 0.99
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 1.00 14 0.30 0.28 w=1.1; .dll 0.99 16 0.33 0.32 w=1.0; .cat 0.99 11 0.31 0.34 w=0.9; .png 0.99 8 0.32 0.36 w=0.9; .gz 0.97 7 0.31 0.35 w=0.9; .mui 1.00 59 0.42 0.19 w=3.0; .json 0.99 14 0.34 0.33 w=1.0; .exe 0.98 16 0.32 0.30 w=1.1; .pyc 0.99 17 0.32 0.29 w=1.1
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -      1.1    1.3    1.3    1.4    0.7    1.1    1.0    1.0
+           .dll    1.0    -      1.2    1.3    1.4    0.7    1.1    1.0    0.9
+           .cat    0.9    0.9    -      1.1    1.1    0.7    0.9    0.9    0.9
+           .png    0.8    0.9    1.0    -      1.0    0.8    0.9    0.9    0.8
+            .gz    0.9    0.9    1.0    1.0    -      0.8    0.9    0.9    0.9
+           .mui    2.7    2.5    3.5    3.9    4.6    -      3.2    2.4    2.3
+          .json    1.0    1.0    1.2    1.2    1.3    0.8    -      1.0    1.0
+           .exe    1.0    1.1    1.2    1.3    1.4    0.7    1.1    -      1.0
+           .pyc    1.0    1.1    1.3    1.4    1.5    0.7    1.1    1.0    -  
+  start 10 weight per start other 0.194 home 1:0.17 2:0.30 5:0.55 10:0.75 20:0.91 50:0.99 worth 1.1; starts with survivors 0.74
+  start 10 weight per pair  other 0.266 home 1:0.16 2:0.28 5:0.52 10:0.73 20:0.89 50:0.99 worth 1.9; starts with survivors 0.74
+  start 30 weight per start other 0.143 home 1:0.08 2:0.15 5:0.34 10:0.55 20:0.78 50:0.97 worth 1.8; starts with survivors 0.18
+  start 30 weight per pair  other 0.214 home 1:0.08 2:0.16 5:0.35 10:0.56 20:0.79 50:0.97 worth 2.6; starts with survivors 0.18
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 0.18 0 0.10 0.09 w=1.1; .dll 0.16 0 0.09 0.09 w=1.0; .cat 0.02 0 0.08 0.14 w=0.6; .png 0.03 0 0.11 0.20 w=0.6; .gz 0.02 0 0.14 0.17 w=0.8; .mui 0.75 4 0.19 0.06 w=3.2; .json 0.12 0 0.09 0.07 w=1.2; .exe 0.10 0 0.13 0.13 w=1.0; .pyc 0.20 0 0.11 0.10 w=1.1
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -      0.9    1.3    1.5    1.6    0.4    1.0    1.0    0.9
+           .dll    0.7    -      1.2    1.4    1.5    0.3    0.9    1.0    0.8
+           .cat    0.5    0.5    -      0.9    1.1    0.2    0.3    0.7    0.5
+           .png    0.5    0.6    0.7    -      0.8    0.3    0.6    0.5    0.5
+            .gz    0.6    0.9    0.9    1.1    -      0.5    1.1    0.7    0.8
+           .mui    2.5    2.9    4.0    4.5    5.0    -      3.1    2.5    2.3
+          .json    1.0    1.0    1.6    1.9    2.2    0.4    -      1.2    1.0
+           .exe    0.7    1.1    1.3    1.4    1.3    0.2    1.0    -      0.7
+           .pyc    0.8    1.1    1.3    1.5    1.6    0.3    1.0    1.0    -  
+===== tables pairs of chains 94830 kinds {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150}
+  start  3 weight per start other 0.447 home 1:0.40 2:0.61 5:0.87 10:0.97 20:1.00 50:1.00 worth 1.2; starts with survivors 0.86
+  start  3 weight per pair  other 0.866 home 1:0.56 2:0.79 5:0.96 10:0.99 20:1.00 50:1.00 worth 3.0; starts with survivors 0.86
+  start  5 weight per start other 0.407 home 1:0.32 2:0.53 5:0.83 10:0.95 20:0.99 50:1.00 worth 1.3; starts with survivors 0.54
+  start  5 weight per pair  other 0.865 home 1:0.52 2:0.75 5:0.94 10:0.98 20:1.00 50:1.00 worth 3.5; starts with survivors 0.54
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 0.57 1 0.35 0.33 w=1.1; .dll 0.52 1 0.36 0.35 w=1.0; .cat 0.47 1 0.33 0.37 w=0.9; .png 0.45 1 0.31 0.33 w=0.9; .gz 0.44 1 0.32 0.33 w=1.0; .mui 0.84 58 0.69 0.24 w=5.8; .json 0.35 0 0.33 0.36 w=0.9; .exe 0.63 1 0.35 0.34 w=1.0; .pyc 0.62 1 0.40 0.34 w=1.2
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -      1.0    1.1    1.2    1.2    1.0    1.1    1.0    0.9
+           .dll    1.0    -      1.1    1.2    1.3    0.9    1.1    1.0    0.9
+           .cat    0.8    0.9    -      1.0    1.0    0.8    0.9    0.9    0.8
+           .png    0.9    1.0    1.0    -      1.0    1.0    1.0    0.9    0.9
+            .gz    0.9    1.0    1.0    1.0    -      1.0    1.0    0.9    1.0
+           .mui    6.3    4.4    7.2    8.0    9.7    -      6.6    3.9    3.4
+          .json    0.9    0.9    1.0    1.0    1.1    0.9    -      0.9    0.9
+           .exe    1.0    1.0    1.1    1.1    1.2    0.9    1.1    -      0.9
+           .pyc    1.1    1.2    1.3    1.4    1.5    1.0    1.2    1.1    -  
+  start 10 weight per start other 0.462 home 1:0.24 2:0.41 5:0.69 10:0.85 20:0.95 50:1.00 worth 2.3; starts with survivors 0.16
+  start 10 weight per pair  other 0.569 home 1:0.21 2:0.37 5:0.64 10:0.83 20:0.95 50:1.00 worth 4.0; starts with survivors 0.16
+  start 30 weight per start other 0.632 home 1:0.12 2:0.22 5:0.45 10:0.69 20:0.90 50:1.00 worth 8.4; starts with survivors 0.01
+  start 30 weight per pair  other 0.657 home 1:0.12 2:0.23 5:0.48 10:0.72 20:0.91 50:1.00 worth 8.4; starts with survivors 0.01
+      per home (share of starts with survivors, mean pairs, one other, one home, worth): .py 0.00 0 -; .dll 0.00 0 -; .cat 0.00 0 -; .png 0.00 0 -; .gz 0.00 0 -; .mui 0.13 0 0.63 0.12 w=8.4; .json 0.00 0 -; .exe 0.00 0 -; .pyc 0.00 0 -
+      worth per pair, rows home, columns other: [np.str_('.py'), np.str_('.dll'), np.str_('.cat'), np.str_('.png'), np.str_('.gz'), np.str_('.mui'), np.str_('.json'), np.str_('.exe'), np.str_('.pyc')]
+            .py    -      -      -      -      -      -      -      -      -  
+           .dll    -      -      -      -      -      -      -      -      -  
+           .cat    -      -      -      -      -      -      -      -      -  
+           .png    -      -      -      -      -      -      -      -      -  
+            .gz    -      -      -      -      -      -      -      -      -  
+           .mui    8.0    6.7    8.8   12.4   14.3    -      9.0    6.9    5.0
+          .json    -      -      -      -      -      -      -      -      -  
+           .exe    -      -      -      -      -      -      -      -      -  
+           .pyc    -      -      -      -      -      -      -      -      -  

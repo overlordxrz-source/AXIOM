@@ -1,0 +1,59 @@
+===== lines share of objects with a trait, per kind
+                amp angle_quot      digit lead_space  non_ascii    percent        tab tail_space two_spaces underscore      upper
+     .py       0.00       0.21       0.11       0.77       0.00       0.00       0.00       0.03       0.03       0.45       0.56
+      .h       0.15       0.31       0.18       0.33       0.00       0.00       0.01       0.03       0.05       0.44       0.67
+   .json       0.00       0.99       0.12       1.00       0.00       0.00       0.00       0.01       0.00       0.32       0.70
+    .inf       0.02       0.32       0.45       0.00       0.00       0.14       0.04       0.03       0.26       0.30       0.93
+    .txt       0.00       0.49       0.67       0.15       0.02       0.00       0.01       0.04       0.07       0.30       0.56
+   .html       0.02       0.92       0.12       0.42       0.01       0.00       0.00       0.06       0.03       0.08       0.38
+   .yaml       0.00       0.54       0.32       0.44       0.14       0.00       0.00       0.02       0.00       0.13       0.42
+  home .py: pairs equal on ALL 150 home objects but refuted elsewhere: 707, one object of another kind refutes 0.02; all refuting objects share: {'no single trait': 381, 'non_ascii': 142, 'digit+upper': 36, 'tab': 35}
+  home .h: pairs equal on ALL 150 home objects but refuted elsewhere: 467, one object of another kind refutes 0.02; all refuting objects share: {'no single trait': 194, 'non_ascii': 142, 'digit+upper': 36, 'amp+angle_quote+digit+upper': 34}
+  home .json: pairs equal on ALL 150 home objects but refuted elsewhere: 900, one object of another kind refutes 0.06; all refuting objects share: {'no single trait': 566, 'non_ascii': 142, 'digit+upper': 36, 'tab': 35}
+  home .inf: pairs equal on ALL 150 home objects but refuted elsewhere: 497, one object of another kind refutes 0.22; all refuting objects share: {'no single trait': 235, 'non_ascii': 142, 'lead_space': 62, 'amp+angle_quote+digit+upper': 34}
+  home .txt: pairs equal on ALL 150 home objects but refuted elsewhere: 138, one object of another kind refutes 0.00; all refuting objects share: {'digit+upper': 36, 'amp+angle_quote+digit+upper': 34, 'digit+percent+two_spaces+upper': 28, 'tab+upper': 12}
+  home .html: pairs equal on ALL 150 home objects but refuted elsewhere: 319, one object of another kind refutes 0.02; all refuting objects share: {'no single trait': 143, 'non_ascii': 69, 'tab': 35, 'digit+percent+two_spaces+upper': 28}
+  home .yaml: pairs equal on ALL 119 home objects but refuted elsewhere: 291, one object of another kind refutes 0.02; all refuting objects share: {'no single trait': 114, 'digit+upper': 36, 'tab': 35, 'amp+angle_quote+digit+upper': 34}
+===== bytes share of objects with a trait, per kind
+           all_same   max_zero    over127    repeats       zero
+     .py       0.01       0.00       0.00       0.97       0.00
+    .dll       0.02       0.01       0.76       0.91       0.57
+    .cat       0.00       0.00       0.70       0.55       0.18
+    .png       0.01       0.00       0.93       0.45       0.21
+     .gz       0.00       0.00       0.99       0.25       0.05
+    .mui       0.01       0.01       0.21       0.98       0.91
+   .json       0.00       0.00       0.00       1.00       0.00
+    .exe       0.01       0.01       0.72       0.89       0.65
+    .pyc       0.01       0.01       0.35       0.93       0.56
+  home .py: pairs equal on ALL 150 home objects but refuted elsewhere: 134, one object of another kind refutes 0.53; all refuting objects share: {'over127': 134}
+     classes in most of these pairs: [('xors', 4), ('signed of xors', 4), ('cap of xors', 4), ('xors of signed', 4), ('once', 4), ('signed of once', 4), ('once of signed', 4), ('cap of once', 4)]
+     examples [('sort', 'signed of sort'), ('sums', 'sums of cap'), ('signed of high', 'high of signed'), ('signed of once', 'cap of once'), ('hi of signed', 'hi of cap'), ('ranks', 'ranks of cap'), ('cap of runs', 'runs of cap'), ('count', 'count of signed'), ('double of sort', 'sort of double')]
+     functions that differ between the two sides [('signed', 80), ('cap', 76), ('double', 6), ('back', 3)]
+  home .dll: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .cat: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .png: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .gz: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .mui: pairs equal on ALL 150 home objects but refuted elsewhere: 1, one object of another kind refutes 0.02; all refuting objects share: {'over127': 1}
+  home .json: pairs equal on ALL 150 home objects but refuted elsewhere: 134, one object of another kind refutes 0.53; all refuting objects share: {'over127': 134}
+  home .exe: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .pyc: pairs equal on ALL 150 home objects but refuted elsewhere: 1, one object of another kind refutes 0.39; all refuting objects share: {'over127': 1}
+===== orders share of objects with a trait, per kind
+               zero
+     .py       1.00
+    .dll       1.00
+    .cat       1.00
+    .png       1.00
+     .gz       1.00
+    .mui       1.00
+   .json       1.00
+    .exe       1.00
+    .pyc       1.00
+  home .py: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .dll: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .cat: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .png: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .gz: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .mui: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .json: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .exe: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
+  home .pyc: pairs equal on ALL 150 home objects but refuted elsewhere: 0, one object of another kind refutes 0.00; all refuting objects share: {}
