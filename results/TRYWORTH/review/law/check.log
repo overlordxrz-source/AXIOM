@@ -1,0 +1,59 @@
+--- 1. jump formula: Monte Carlo shells, D = (y - .3 sin 2x)(1 + x^2/2), x,y normal; law = {D>0} for x<.2, {y>x} elsewhere
+  f(0): shells / formula                                                       0.2961 0.29581
+  jump: shells / formula                                                       0.60743 0.60595
+--- 1. counterexamples and edge cases (s = 1; worths at n = 1e2..1e6)
+  rho jumps across T, f flat; law "x>0" crosses T at a right angle: worth/n    0.3338 0.3338 0.3338 0.3338 0.3338 limit 0.33381
+  tangent border y>x^3 (one point of T): worth                                 19.092 76.781 336.06 1520 6972.9 /n^(2/3) 0.88618 0.76781 0.72402 0.70552 0.69729 WORTH formula 0.69033
+  wedge y>|x| (straight lines, one point of T): worth/sqrt n                   0.59226 0.54942 0.53731 0.53361 0.53246 b s E|Z|^3/3 = 0.53192
+  border y>exp(-x), never meets T, x density (1+x)^-2: worth                   20.6 137.76 1039.6 8361.6 69985 /n 0.206 0.13776 0.10396 0.083616 0.069985
+  kink, slopes .3/.1 (not differentiable): worth                               0.16059 0.16006 0.16001 0.16 0.16 4*.2^2 = 0.16
+  cancelling halves, lopsided smooth rho: worth                                0.001028 0.00010195 1.0187e-05 1.0186e-06 1.0256e-07
+  infinitely many pieces piling up at T: worth/n over one period               0.40298 0.40623 0.16057 0.012501 0.026736 0.18227 0.40298
+--- 2. Lambda: 3 and 4 answers, unequal a, b
+  worth/n: own loss, formula, simulated tries                                  0.19407 0.19406 0.1966
+  worth/n: own loss, formula, simulated tries                                  0.25255 0.25256 0.25561
+--- 3. d = x + y
+  x=+-1, y uniform(-1,1), independent: f and P(x>0|d) at -.5,-.001,.001,.5     0.25 0.25 0.25 0.25 0 0 1 1
+  same, y half uniform half normal: worth/n                                    0.29068 0.23425 0.21852 0.21374 0.21225
+  y = 0 with chance .3, else normal; x normal; sign x: worth/n                 0.134 0.11235 0.10607 0.10414 0.10353
+  y uniform(-1,1), x normal (jumps harmless): sign x, worth                    0.51767 0.504 0.50265 0.50252 0.50251 s^2 J = 0.5025
+  y uniform(-1,1), x uniform(-2,2), asked "x>1, x<-1 or between": worth/sqrt n 0.56181 0.54102 0.53477 0.53282 0.53221 formula 0.53192
+--- 3. switch d = x w, w uniform(0,1)
+  x in +-(1,2) read with error 1: worth/n                                      2.1954 2.1954 2.1954 2.1954 2.1954
+  x in (1,2) or (-4,-2): f(0+), f(0-)                                          0.34657 0.17329 worth/n 9.1298 9.1298 9.1298 9.1298 9.1298 Lambda formula 9.15
+  x uniform(-1,1) (goes through 0), error .3: worth/n at 1e3,1e5,1e7,1e9       0.49418 0.16967 0.090545 0.058332
+  switch plus a small addend of spread .01, sign x: worth                      9900 9009.8 6804.3 6406 6370.1 (2/pi)/eps^2 = 6366.2
+--- 4. law +-a against measured x ~ N(0,a^2), J for different y (s = 1)
+  y normal, a = 0.5: law, measured, ratio of worths, ratio of loss saved       0.25 0.2 1.25 1.2333
+  y normal, a = 1: law, measured, ratio of worths, ratio of loss saved         1 0.5 2 1.7155
+  y normal, a = 2: law, measured, ratio of worths, ratio of loss saved         4 0.8 5 1.5131
+  y normal, a = 3: law, measured, ratio of worths, ratio of loss saved         9 0.9 10 0.3513
+  y Laplace, a = 0.5: law, measured, ratio of worths, ratio of loss saved      1 1 1 0.86742
+  y Laplace, a = 1: law, measured, ratio of worths, ratio of loss saved        1 1 1 0.70319
+  y Laplace, a = 2: law, measured, ratio of worths, ratio of loss saved        1 1 1 0.40254
+  y Laplace, a = 3: law, measured, ratio of worths, ratio of loss saved        1 1 1 0.20486
+  y Cauchy, a = 0.5: law, measured, ratio of worths, ratio of loss saved       0.64 0.36608 1.7483 1.6596
+  y Cauchy, a = 1: law, measured, ratio of worths, ratio of loss saved         1 0.52514 1.9043 1.4521
+  y Cauchy, a = 2: law, measured, ratio of worths, ratio of loss saved         0.64 0.57534 1.1124 0.50773
+  y Cauchy, a = 3: law, measured, ratio of worths, ratio of loss saved         0.36 0.57188 0.6295 0.19291
+  normal: loss-saved ratio (1+k)^1.5 exp(-k/2), k=a^2/tau^2, falls below 1 at a/tau = 2.3899
+  y Cauchy, a=3, from losses: law                                              0.36 0.36 0.36 0.36 measured 0.56492 0.57117 0.57181 0.57187
+  y normal .7, a=1: law                                                        4.1121 4.1592 4.1644 4.1649 4.1649 measured 1.3697 1.3697 1.3697 1.3697 1.3697 formulas 4.1649 1.3697
+--- 5. three tables
+  cost1-cost2 over pqtu minus stated d (max abs)                               1.1102e-16
+  f(0)                                                                         0.66667
+  f(0) and P(same way | |d|<.02) simulated                                     0.66772 0.01492 expected 0.66667 0.015
+  sign of x: worth/s^2                                                         1.9675 2.1451 2.215 2.2387 2.2464 9/4
+  x exactly: worth/s^2                                                         2.844 2.9406 2.9806 2.9931 3.0009 3
+  same way, not which: worth                                                   -4.2633e-14 6.8212e-13 -9.0949e-12 2.0373e-10 -4.6566e-10
+  same way and which: worth/(s sqrt n)                                         1.6219 1.6016 1.5974 1.5962 1.5959 1.5958
+  tries follow "same way?", s = 0.5, price 1: bill ratio at 1e4,1e6,1e8,1e10,1e14 0.95012 0.87914 0.8216 0.78116 0.7371
+  tries follow "same way?", s = 1.0, price 1: bill ratio at 1e4,1e6,1e8,1e10,1e14 0.97098 0.89968 0.83705 0.7917 0.74152
+--- 6. reading d with an error (s = 2, sigma = .1; s^2/sigma^2 = 400)
+  sign, normal error, flat f, n = 1..1e6                                       399 390 318.28 255.28 254.65 2/pi*400 = 254.65
+  sign, Laplace error of the same spread                                       399 390 339.8 572.32 765.89 4h(0)^2 s^2 = 800
+  reading itself, normal error, lumpy f, n = 1e2, 1e4                          400 400 400
+  misprint 0.1: worth/n                                                        0.95645
+  misprint 0.3: worth/n                                                        0.11805
+--- the example of point 1: square, d = y - .4 sin 3x - .1, law = {d>0} for x<-.4, {y>.9x} elsewhere (s = 1)
+  worth/n at 1e3..1e6                                                          0.10363 0.073547 0.069149 0.067794 limit 0.067162

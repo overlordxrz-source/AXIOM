@@ -7,8 +7,9 @@
 
 **VC** (every question has N best ways; shared structure decides which)
 - [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [review](research/reviews/REVIEW_CHART.md): established as stated. [Lean](formal/VC/README.md): CHART core and BALANCE core.
-- [FILEWAYS](results/FILEWAYS/READING.md) near-ties between two ways of packing files: failed, control failed too, new fields one-sided. No support.
-- TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, similar to five trials per method. On disagreements both win sometimes, relations ahead on A,C, inconclusive B. C reused 82% of papers. Gain uncertain on new papers. Own field may do better.
+- [FILEWAYS](results/FILEWAYS/READING.md) near-ties, two ways of packing files: failed, control too, fields one-sided.
+- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md) on paper: in close calls a law keeps its worth if it outweighs the rest (switch); in a balance it fades.
+- TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, like five trials per method. C reused 82% of papers; gain uncertain on new ones.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars at 7x error, fixed all pairs vs adaptive m log m for unrestricted weights.
@@ -47,11 +48,10 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 00:12):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean installed, no Mathlib. FILEWAYS closed. Next, proposed to the owner: CONTINUE_HERE.md section 7, point 4 (yes-or-no laws at near-ties, on paper). VOLTAGE in Lean waits: needs linear algebra without Mathlib. **Mac, 30 December, 20:03:**
-Astra writes the main folder there. Library: AXIOM-Library, Mac only. Pricing stopped.
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 00:12):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: in real choices, does one influence outweigh the rest or do several balance? Check first that material is not one-sided. VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
-[Founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). BUYMAP unreviewed.
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
 ## Tools
