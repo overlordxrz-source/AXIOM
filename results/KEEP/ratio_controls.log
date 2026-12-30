@@ -1,0 +1,5 @@
+{'factors': ['y', 'x**2 + y**2'], 'tried': 9, 'base': False, 'best': (2, '(x**2 + y**2)/y')}
+{'factors': ['x - 2', 'y', 'x**2 - 4*x + y**2 + 4'], 'tried': 22, 'base': False, 'best': (4, '(x**4 - 8*x**3 + 2*x**2*y**2 + 24*x**2 - 8*x*y**2 - 32*x + y**4 + 8*y**2 + 16)/(x*y - 2*y)')}
+{'factors': ['x**2 + y**2'], 'tried': 3, 'base': True, 'best': (2, '1/(x**2 + y**2)')}
+{'factors': ['x'], 'tried': 5, 'base': False, 'best': None}
+PASS
