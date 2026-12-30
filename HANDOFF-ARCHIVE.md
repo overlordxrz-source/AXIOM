@@ -1,5 +1,10 @@
 > **Archive.** This was the live handoff until 25 December 2026, 07:15 EET; nothing in it was changed. The live one is [HANDOFF.md](HANDOFF.md). Search here with `python3 scripts/recall.py WORDS`; newer blocks stand higher and replace older ones.
 
+## Moved here 31 December 2026 from NOW of 30 December, 20:03 (Mac)
+**One writer:** Astra. [CHART](research/preregistrations/CHART.md) in review. Check local letters/ for Claude's updates, separate checkout. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Library: separate folder AXIOM-Library on the first Mac, not in this package. Pricing stopped.
+[Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.
+- [ORDERMAP](research/foundations/H1/ORDERMAP.md) separates plan, depths and optimum. ASKSHELF missed. BUYMAP unreviewed, forecast 630 open. Pricing stopped.
+
 # AXIOM handoff, live (25 December 2026, about 05:10 EET)
 
 

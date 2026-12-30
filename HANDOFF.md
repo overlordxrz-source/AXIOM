@@ -6,7 +6,8 @@
 *Read before any new claim. [List](research/EXPERIMENTS.jsonl) via scripts/recall.py tried WORDS. [HRLR](research/assessments/hrlr/OWN_RECORD.md), [roadmap](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
-- [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [Lean scope](formal/VC/README.md). Review pending.
+- [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [review](research/reviews/REVIEW_CHART.md): established as stated. [Lean](formal/VC/README.md): CHART core and BALANCE core.
+- [FILEWAYS](results/FILEWAYS/READING.md) near-ties between two ways of packing files: failed, control failed too, new fields one-sided. No support.
 - TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, similar to five trials per method. On disagreements both win sometimes, relations ahead on A,C, inconclusive B. C reused 82% of papers. Gain uncertain on new papers. Own field may do better.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
@@ -45,12 +46,12 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 20:03 EET)
-**One writer:** Astra. [CHART](research/preregistrations/CHART.md) in review. Check local letters/ for Claude's updates, separate checkout. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Library: separate folder AXIOM-Library on the first Mac, not in this package. Pricing stopped.
+## NOW
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 00:12):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean installed, no Mathlib. FILEWAYS closed. Next: VOLTAGE panel rule in Lean; then CONTINUE_HERE.md section 7, points 2 to 4. **Mac, 30 December, 20:03:**
+Astra writes the main folder there. Library: AXIOM-Library, Mac only. Pricing stopped.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
-[Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.
-- [ORDERMAP](research/foundations/H1/ORDERMAP.md) separates plan, depths and optimum. ASKSHELF missed. BUYMAP unreviewed, forecast 630 open. Pricing stopped.
+[Founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). BUYMAP unreviewed.
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
 ## Tools
@@ -65,6 +66,7 @@
 - Tune step size and decay on both sides before any claim about speed of learning (ORIGIN1).
 - Control the starting block in every run with chains of symbols (BLOCK1).
 - Search from both ends is a mandatory rival in later registrations (STRAT1).
+- A shuffled control inside leave-one-field-out training still knows the field, upside down: take field means out (FILEWAYS). Before registering, say what happens if the new material is one-sided.
 - One lucky blind draw is no control: use the mean over many (ARRANGE1).
 - A rule must say what happens to cases that fit no class (the loop gate did not).
 - Times in notes come from `date`, never from a guess.

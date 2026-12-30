@@ -459,13 +459,34 @@ def papers(concepts):
     print("\nRead the source. Identify the map, assumptions, preserved answers and a counterexample before relying on a transfer.")
 
 
+def hook_input(wait=2):
+    """what the hook sends; a pipe that stays open and silent must not hold the brief up (it did, 26 and 31 December; select() knows no pipes on Windows)"""
+    if sys.stdin is None or sys.stdin.isatty():
+        return ""
+    import threading
+    got, begun, done = [], threading.Event(), threading.Event()
+
+    def read():
+        try:
+            while b := os.read(0, 1 << 16):
+                got.append(b)
+                begun.set()
+        except OSError:
+            pass
+        begun.set()
+        done.set()
+    threading.Thread(target=read, daemon=True).start()
+    if begun.wait(wait) and got:
+        done.wait(5)
+    return b"".join(got).decode("utf-8")
+
+
 def main(a):
     if not a or a[0] in ("-h", "--help"):
         print(__doc__)
     elif a[0] in ("brief", "guard") and len(a) == 1:
         try:
-            import select      # a pipe that stays open and silent must not hold the brief up (it did, 26 December)
-            d = json.loads(sys.stdin.read() or "{}") if not sys.stdin.isatty() and (os.name == "nt" or select.select([sys.stdin], [], [], 2)[0]) else {}      # Windows: select knows only sockets
+            d = json.loads(hook_input() or "{}")
             if a[0] == "brief":
                 print(brief(d.get("transcript_path"), d.get("source", "")))
             else:
