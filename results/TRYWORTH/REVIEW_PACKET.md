@@ -1,9 +1,9 @@
 # Review packet TRYWORTH
-**Claims.** (a) [WORTH_IN_TRIES](../../research/foundations/H1/WORTH_IN_TRIES.md), points 1 to 4, in the two settings named there. (b) The registered table test [TRYWORTH](../../research/preregistrations/TRYWORTH.md): with the same tables, relations, tries and learner, the help of the relations stays when tries are a rehearsal and fades when tries are the very thing asked.
+**Claims.** (a) [WORTH_IN_TRIES](../../research/foundations/H1/WORTH_IN_TRIES.md), points 1 to 4, in the two settings named there. (b) The registered table test [TRYWORTH](../../research/preregistrations/TRYWORTH.md): does the help of the relations stay when tries are only a rehearsal and fade when they are the very thing asked? *(Corrected after the review: this stood here as if it had passed. The registered test failed.)*
 
 |step|file|replay|expected|
 |---|---|---|---|
-|theory checks|`experiments/TRYWORTH/theory.py`|`python3 -B experiments/TRYWORTH/theory.py`|18 or more lines "ok", failures 0|
+|theory checks|`experiments/TRYWORTH/theory.py`|`python3 -B experiments/TRYWORTH/theory.py`|17 lines "ok", failures 0|
 |single tries|`experiments/TRYWORTH/tries.py`|not needed again (3 minutes on two processes)|its losses equal the stored ones, checked inside lasting.py|
 |test|`experiments/TRYWORTH/lasting.py`|see below|logs `ABC_*.log`, `A_*.log`, `B_*.log`, `C_*.log` here|
 
