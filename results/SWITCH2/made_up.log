@@ -1,0 +1,31 @@
+
+== made up
+balance                                  BALANCE    n [360, 1366, 1755, 3522, 6136] side 0.51 room 0.69
+      one influence -0.08 +0.02 +0.08 +0.14 +0.30  inner [-0.18,+0.03] inner-outer/2 [-0.33,-0.12] calls 0.47 0.45 0.50 0.52 lowest limit 0.37  a .. b
+      all together  +0.10 +1.00 +1.00 +1.00 +1.00
+strong but balanced                      BALANCE    n [317, 1330, 1738, 3422, 6132] side 0.50 room 0.79
+      one influence +0.10 +0.12 +0.31 +0.57 +0.87  inner [-0.01,+0.21] inner-outer/2 [-0.45,-0.23] calls 0.53 0.57 0.56 0.56 lowest limit 0.46  c .. a
+      all together  +0.43 +1.00 +1.00 +1.00 +1.00
+one way never wins in a quarter          UNCLEAR    n [346, 1319, 1757, 3469, 5939] side 0.61 room 0.78
+      one influence +0.42 +0.40 +0.41 +0.42 +0.42  inner [+0.35,+0.49] inner-outer/2 [+0.14,+0.28] calls 0.98 0.48 0.99 0.51 lowest limit 0.42  e .. e
+      all together  +0.40 +0.91 +0.91 +0.98 +0.94
+3% ties by a few steps                   BALANCE    n [346, 1326, 1710, 3400, 5963] side 0.50 room 0.70
+      one influence -0.05 +0.02 +0.09 +0.14 +0.32  inner [-0.17,+0.06] inner-outer/2 [-0.32,-0.10] calls 0.47 0.47 0.50 0.52 lowest limit 0.39  a .. c
+      all together  +0.12 +1.00 +1.00 +1.00 +1.00
+3% ties within 1.7%                      UNCLEAR    n [828, 1325, 1710, 3400, 5963] side 0.50 room 0.78
+      one influence +0.56 -0.05 -0.01 +0.17 +0.32  inner [+0.51,+0.62] inner-outer/2 [+0.35,+0.47] calls 0.79 0.78 0.47 0.48 lowest limit 0.43  e .. c
+      all together  +0.45 +0.13 +0.91 +1.00 +1.00
+switch                                   SWITCH     n [356, 1317, 1810, 3636, 6373] side 0.51 room 0.80
+      one influence +0.93 +0.99 +1.00 +1.00 +0.99  inner [+0.89,+0.96] inner-outer/2 [+0.40,+0.47] calls 1.00 0.93 1.00 0.98 lowest limit 0.89  a .. a
+      all together  +0.88 +0.92 +0.97 +0.98 +0.99
+switch, nine in ten                      SWITCH     n [356, 1317, 1810, 3636, 6373] side 0.51 room 0.80
+      one influence +0.77 +0.78 +0.80 +0.81 +0.78  inner [+0.71,+0.83] inner-outer/2 [+0.32,+0.44] calls 0.91 0.86 0.91 0.87 lowest limit 0.81  a .. a
+      all together  +0.73 +0.73 +0.77 +0.79 +0.77
+border                                   BORDER     n [324, 1357, 1875, 3629, 6432] side 0.50 room 0.01
+      one influence +0.98 +1.00 +1.00 +1.00 +1.00  inner [+0.95,+0.99] inner-outer/2 [+0.45,+0.49] calls 0.98 0.99 1.00 1.00 lowest limit 0.96  a .. a
+      all together  +1.00 +1.00 +1.00 +1.00 +1.00
+nothing                                  NOT SEEN   n [384, 1411, 1880, 3695, 6390] side 0.50 room 0.77
+      one influence +0.04 -0.06 -0.01 +0.01 +0.00  inner [-0.06,+0.14] inner-outer/2 [-0.06,+0.14] calls 0.55 0.49 0.47 0.47 lowest limit 0.43  d .. d
+      all together  -0.09 +0.01 +0.00 -0.01 -0.02
+
+gates passed
