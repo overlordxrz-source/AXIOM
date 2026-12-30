@@ -6,6 +6,7 @@
 *Shown at every start. Read it before writing "first", "new" or "never". Tried, what came out, never done. Every experiment on one line: [list](research/EXPERIMENTS.jsonl), asked with `python3 scripts/recall.py tried WORDS`. More: [HRLR record](research/assessments/hrlr/OWN_RECORD.md), [older order](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
+- [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars: at 7x bounded input error, all fixed pairs vs adaptive order m log m for unrestricted weights.
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) exact minimum evidence for equivalence links and optimal checking order on a cycle.
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
@@ -39,12 +40,13 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 15:35 EET)
-**One writer:** Astra. [PANEL](research/preregistrations/PANEL.md) in review. [PANEL_TURN](research/preregistrations/PANEL_TURN.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
-**LINKFORM** [proof](research/foundations/H1/LINKFORM.md), [results](results/LINKFORM/READING.md), [review](research/reviews/REVIEW_LINKFORM.md). Learned scales within supplied forms. Fit did not ensure prediction.
+## NOW (30 December 2026, 15:43 EET)
+**One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+[PANEL review](research/reviews/REVIEW_PANEL.md) passed. Targeting missed. 652–656 scored.
+**Next HRLR:** infer a link from library sources. Charge for the map. Require an unseen prediction, deceptive near-match and wording rival.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
-[Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.
+[Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.
 - [ORDERMAP](research/foundations/H1/ORDERMAP.md) separates plan, depths and optimum. ASKSHELF missed. BUYMAP unreviewed, forecast 630 open. Pricing stopped.
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
