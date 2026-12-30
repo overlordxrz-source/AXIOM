@@ -1,0 +1,101 @@
+files {np.str_('certificates'): 200, np.str_('compiled'): 200, np.str_('drivers_index'): 21, np.str_('fonts'): 173, np.str_('packs'): 159, np.str_('programs'): 120, np.str_('resources'): 200, np.str_('setup'): 130, np.str_('sound'): 74, np.str_('source'): 120, np.str_('tables'): 134, np.str_('web'): 120} exact ties dropped 1
+== real
+  resources      n  200 close   3 first way better 0.01 hit all: usual 0.99 look 0.98 build 0.97 close: build 0.50 plan [24, 1, 1, 1] tries 2.3 loss at 8 0.00065 allot 0.00033 by itself 0.00030 at 6.0
+  compiled       n  200 close   0 first way better 0.00 hit all: usual 1.00 look 0.99 build 0.99 close: build nan plan [16, 12, 1, 1] tries 10.7 loss at 8 0.00002 allot 0.00000 by itself 0.00000 at 2.8
+  setup          n  130 close   3 first way better 0.02 hit all: usual 0.98 look 0.99 build 0.99 close: build 0.61 plan [16, 12, 1, 1] tries 7.2 loss at 8 0.00001 allot 0.00001 by itself 0.00001 at 10.7
+  certificates   n  200 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [24, 1, 1, 1] tries 1.0 loss at 8 0.00001 allot 0.00000 by itself 0.00000 at 6.9
+  packs          n  159 close  26 first way better 0.05 hit all: usual 0.95 look 0.73 build 0.93 close: build 0.69 plan [16, 12, 1, 1] tries 11.5 loss at 8 0.01398 allot 0.00431 by itself 0.00525 at 11.1
+  fonts          n  173 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [24, 4, 1, 1] tries 3.8 loss at 8 0.00208 allot 0.00198 by itself 0.00138 at 3.6
+  tables         n  134 close  95 first way better 0.07 hit all: usual 0.93 look 0.93 build 0.93 close: build 0.91 plan [24, 4, 1, 1] tries 1.1 loss at 8 0.00008 allot 0.00009 by itself 0.00014 at 17.9
+  sound          n   74 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [16, 12, 1, 1] tries 2.8 loss at 8 0.00000 allot 0.00000 by itself 0.00000 at 2.8
+  usual_hit@0.1            0.843  [0.779, 0.903]  fields too [0.414, 0.927]
+  look_hit@0.1             0.776  [0.711, 0.838]  fields too [0.296, 0.927]
+  build_hit@0.1            0.845  [0.783, 0.904]  fields too [0.513, 0.927]
+  build-usual@0.1          0.003  [-0.011, 0.017]  fields too [-0.063, 0.186]
+  build-look@0.1           0.069  [0.035, 0.108]  fields too [-0.051, 0.366]
+  usual_hit@0.2            0.917  [0.881, 0.950]  fields too [0.849, 0.978]
+  look_hit@0.2             0.842  [0.802, 0.878]  fields too [0.619, 0.964]
+  build_hit@0.2            0.905  [0.871, 0.936]  fields too [0.825, 0.970]
+  build-usual@0.2         -0.013  [-0.024, -0.001]  fields too [-0.057, 0.007]
+  build-look@0.2           0.063  [0.037, 0.090]  fields too [-0.013, 0.222]
+  usual_hit@all            0.982  [0.974, 0.989]  fields too [0.962, 0.997]
+  look_hit@all             0.952  [0.943, 0.961]  fields too [0.881, 0.994]
+  build_hit@all            0.976  [0.969, 0.983]  fields too [0.954, 0.994]
+  self_tries               7.743  [7.522, 7.951]  fields too [4.615, 11.262]
+  self_allot_saves         0.599  [0.550, 0.645]  fields too [0.106, 0.760]
+  look_tries               5.950  [5.662, 6.230]  fields too [2.854, 9.911]
+  look_allot_saves         0.779  [0.751, 0.803]  fields too [0.470, 0.882]
+  look_free@1            -68.727  [-219.813, -32.801]  fields too [-330.774, -3.427]
+  look_free@2              0.121  [0.059, 0.175]  fields too [-11.646, 0.232]
+  look_free@4              0.185  [0.163, 0.209]  fields too [0.138, 0.508]
+  look_free@8              0.039  [0.024, 0.055]  fields too [0.018, 0.290]
+  look_free@16             0.021  [0.005, 0.038]  fields too [-0.003, 0.143]
+  look_free@32             0.018  [-0.023, 0.060]  fields too [-0.035, 0.321]
+  look_paid@2              0.007  [-0.051, 0.063]  fields too [-9.401, 0.086]
+  look_paid@3             -0.071  [-0.157, 0.004]  fields too [-11.646, 0.088]
+  look_paid@4              0.045  [0.012, 0.079]  fields too [-0.003, 0.418]
+  look_paid@8             -0.118  [-0.141, -0.095]  fields too [-0.148, 0.194]
+  look_paid@16            -0.126  [-0.153, -0.099]  fields too [-0.162, 0.064]
+  build_tries              5.038  [4.874, 5.197]  fields too [2.366, 8.057]
+  build_allot_saves        0.760  [0.713, 0.800]  fields too [-0.335, 0.845]
+  build_free@1           -70.422  [-223.485, -34.213]  fields too [-273.508, -2.377]
+  build_free@2            -0.068  [-0.103, -0.038]  fields too [-7.055, 0.005]
+  build_free@4            -0.000  [-0.006, 0.005]  fields too [-0.051, 0.039]
+  build_free@8            -0.020  [-0.028, -0.012]  fields too [-0.065, 0.013]
+  build_free@16            0.001  [-0.007, 0.010]  fields too [-0.028, 0.053]
+  build_free@32            0.024  [-0.000, 0.051]  fields too [-0.022, 0.283]
+  build_paid@2            -0.017  [-0.069, 0.039]  fields too [-11.906, 0.893]
+  build_paid@3            -0.301  [-0.366, -0.244]  fields too [-7.055, -0.179]
+  build_paid@4            -0.216  [-0.238, -0.195]  fields too [-0.715, -0.101]
+  build_paid@8            -0.212  [-0.232, -0.192]  fields too [-0.357, -0.109]
+  build_paid@16           -0.154  [-0.178, -0.130]  fields too [-0.189, 0.127]
+== wrong files
+  resources      n  200 close   3 first way better 0.01 hit all: usual 0.99 look 0.99 build 0.99 close: build 0.67 plan [1, 1, 16, 12] tries 7.5 loss at 8 0.00065 allot 0.00039 by itself 0.00044 at 4.9
+  compiled       n  200 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [1, 1, 16, 12] tries 8.3 loss at 8 0.00002 allot 0.00000 by itself 0.00000 at 2.8
+  setup          n  130 close   3 first way better 0.02 hit all: usual 0.98 look 0.98 build 0.98 close: build 0.33 plan [1, 1, 12, 16] tries 8.3 loss at 8 0.00001 allot 0.00002 by itself 0.00001 at 10.6
+  certificates   n  200 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [1, 1, 12, 16] tries 8.2 loss at 8 0.00001 allot 0.00000 by itself 0.00000 at 6.9
+  packs          n  159 close  26 first way better 0.05 hit all: usual 0.95 look 0.95 build 0.95 close: build 0.69 plan [8, 8, 8, 8] tries 8.0 loss at 8 0.01398 allot 0.01398 by itself 0.00517 at 11.2
+  fonts          n  173 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [1, 1, 12, 16] tries 7.1 loss at 8 0.00208 allot 0.00057 by itself 0.00137 at 3.7
+  tables         n  134 close  95 first way better 0.07 hit all: usual 0.93 look 0.93 build 0.93 close: build 0.91 plan [1, 1, 12, 16] tries 9.5 loss at 8 0.00008 allot 0.00015 by itself 0.00014 at 17.9
+  sound          n   74 close   0 first way better 0.00 hit all: usual 1.00 look 1.00 build 1.00 close: build nan plan [1, 1, 16, 12] tries 9.2 loss at 8 0.00000 allot 0.00000 by itself 0.00000 at 2.8
+  usual_hit@0.1            0.843  [0.779, 0.903]  fields too [0.414, 0.927]
+  look_hit@0.1             0.839  [0.774, 0.900]  fields too [0.414, 0.921]
+  build_hit@0.1            0.842  [0.779, 0.903]  fields too [0.414, 0.927]
+  build-usual@0.1         -0.000  [-0.000, 0.000]  fields too [-0.000, 0.000]
+  build-look@0.1           0.003  [-0.000, 0.010]  fields too [-0.000, 0.011]
+  usual_hit@0.2            0.917  [0.881, 0.950]  fields too [0.849, 0.978]
+  look_hit@0.2             0.916  [0.879, 0.949]  fields too [0.848, 0.978]
+  build_hit@0.2            0.917  [0.881, 0.949]  fields too [0.848, 0.977]
+  build-usual@0.2         -0.000  [-0.001, 0.000]  fields too [-0.001, 0.000]
+  build-look@0.2           0.001  [-0.001, 0.005]  fields too [-0.001, 0.007]
+  usual_hit@all            0.982  [0.974, 0.989]  fields too [0.962, 0.997]
+  look_hit@all             0.981  [0.974, 0.989]  fields too [0.959, 0.997]
+  build_hit@all            0.981  [0.974, 0.989]  fields too [0.961, 0.997]
+  self_tries               7.595  [7.378, 7.801]  fields too [4.426, 11.181]
+  self_allot_saves         0.607  [0.560, 0.653]  fields too [0.063, 0.754]
+  look_tries               7.885  [7.651, 8.105]  fields too [7.533, 8.178]
+  look_allot_saves         0.101  [0.041, 0.161]  fields too [-0.019, 0.591]
+  look_free@1             -0.096  [-0.409, -0.012]  fields too [-0.602, 0.000]
+  look_free@2              0.058  [0.021, 0.104]  fields too [-0.361, 0.980]
+  look_free@4             -0.021  [-0.030, -0.013]  fields too [-0.603, 0.000]
+  look_free@8             -0.033  [-0.041, -0.025]  fields too [-0.850, 0.002]
+  look_free@16            -0.005  [-0.010, -0.001]  fields too [-0.096, 0.003]
+  look_free@32             0.002  [-0.007, 0.012]  fields too [-0.047, 0.039]
+  look_paid@2              0.984  [0.970, 0.994]  fields too [-0.166, 0.996]
+  look_paid@3             -0.148  [-0.178, -0.108]  fields too [-0.361, 0.958]
+  look_paid@4             -0.005  [-0.086, 0.082]  fields too [-0.195, 0.984]
+  look_paid@8             -0.225  [-0.246, -0.204]  fields too [-1.150, -0.175]
+  look_paid@16            -0.160  [-0.183, -0.138]  fields too [-0.193, -0.106]
+  build_tries              8.268  [8.027, 8.499]  fields too [7.750, 8.845]
+  build_allot_saves        0.076  [0.008, 0.146]  fields too [-0.111, 0.723]
+  build_free@1            -0.187  [-0.788, -0.033]  fields too [-3.876, -0.024]
+  build_free@2             0.061  [0.023, 0.106]  fields too [-0.047, 0.981]
+  build_free@4            -0.021  [-0.031, -0.013]  fields too [-0.611, 0.000]
+  build_free@8            -0.034  [-0.042, -0.026]  fields too [-0.866, -0.001]
+  build_free@16           -0.007  [-0.013, -0.003]  fields too [-0.097, -0.001]
+  build_free@32            0.003  [-0.006, 0.013]  fields too [-0.020, 0.048]
+  build_paid@2             0.983  [0.968, 0.993]  fields too [-0.760, 0.995]
+  build_paid@3            -0.144  [-0.175, -0.106]  fields too [-0.197, 0.958]
+  build_paid@4            -0.004  [-0.085, 0.084]  fields too [-0.194, 0.994]
+  build_paid@8            -0.224  [-0.245, -0.204]  fields too [-1.134, -0.180]
+  build_paid@16           -0.160  [-0.183, -0.138]  fields too [-0.191, -0.103]
