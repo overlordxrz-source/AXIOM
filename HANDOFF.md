@@ -39,9 +39,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 12:47 EET)
-**One writer:** None. [Resumed](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md).
-**LINKFORM** [proof](research/foundations/H1/LINKFORM.md), [results](results/LINKFORM/READING.md), [review](research/reviews/REVIEW_LINKFORM.md). Learned scales within supplied forms. Fit did not ensure prediction. Next: can observation choice expose a false transfer cheaply across unfamiliar tables? Compare complete rows, columns, scattered entries and targeted comparisons at equal cost. Preserve additive baseline.
+## NOW (30 December 2026, 15:35 EET)
+**One writer:** Astra. [PANEL](research/preregistrations/PANEL.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+**LINKFORM** [proof](research/foundations/H1/LINKFORM.md), [results](results/LINKFORM/READING.md), [review](research/reviews/REVIEW_LINKFORM.md). Learned scales within supplied forms. Fit did not ensure prediction.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.
