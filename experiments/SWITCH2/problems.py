@@ -1,10 +1,12 @@
 """SWITCH2, step 1. Ten new problems, two textbook methods each, every cost counted in two ways (A, B).
-python problems.py OUT.npz      reads installed system files of 8 to 16 KB (never used by FILEWAYS or SWITCH1) once; prints no cost and no winner."""
+python problems.py OUT.npz      reads installed system files of 8 to 16 KB (never used by FILEWAYS or SWITCH1) once; prints no cost and no winner.
+python problems.py OUT.npz more     the extension registered after run 1: 90 new questions per file (another seed), without 'shortest ways', whose race is hardly ever close"""
 import os, sys, math, hashlib, heapq, time, bisect, numpy as np
 from multiprocessing import Pool
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'SWITCH1'))
 from choices import ROOTS, SKIP, FIELD
 LO, HI, EACH, PER_EXT, PER_FIELD = 8192, 16384, 30, 150, 420
+MORE = sys.argv[2:3] == ['more']; EACH = 90 if MORE else EACH
 
 
 def merge_cost(a, less=None):
@@ -116,6 +118,7 @@ def questions(raw, r):
     out.append(('list that reorders', (F, M, F, M + moved), dict(n=n, letters=len(fix), commonest=top(z), again=float(np.mean(np.diff(np.frombuffer(z, np.uint8).astype(int)) == 0)))))
     n = U(16, 1000); z = bytearray(cut(n)); z[0] |= 128; ones = int(np.unpackbits(np.frombuffer(bytes(z), np.uint8)).sum()); nz = n - z.count(0); sq = 8 * n - 1
     out.append(('powers', (sq + ones - 1, 254 + sq - 7 + nz - 1, .8 * sq + ones - 1, 254 + .8 * (sq - 7) + nz - 1), dict(n=n, ones=ones / 8 / n, not_zero=nz / n)))
+    if MORE: return out
     n = U(10, 150); m = U(2 * n, max(2 * n + 1, min(3000, n * n // 3))); ww = cut(m); E = [(int(a), int(b), int(c) + 1) for (a, b), c in zip(r.integers(0, n, (m, 2)), ww)]; d, D, a1, a2, h1, h2 = paths(n, E); assert d == D
     out.append(('shortest ways', (a1, h1, a2, h2), dict(places=n, roads=m, commonest=top(ww), mean_length=sum(ww) / m)))
     return out
@@ -130,7 +133,7 @@ def one(a):
     try: raw = open(p, 'rb').read()
     except OSError: return None
     if not LO <= len(raw) < HI: return None
-    h = hashlib.sha256(raw).hexdigest(); r = np.random.default_rng(int(h[:12], 16)); return f, half, pieces(raw), [q for _ in range(EACH) for q in questions(raw, r)]
+    h = hashlib.sha256(raw).hexdigest(); r = np.random.default_rng(int(h[12:24] if MORE else h[:12], 16)); return f, half, pieces(raw), [q for _ in range(EACH) for q in questions(raw, r)]
 
 
 if __name__ == '__main__':

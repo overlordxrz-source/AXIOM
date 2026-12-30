@@ -1,0 +1,134 @@
+
+== made up
+balance                                  BALANCE    n [360, 1366, 1755, 3522, 6136] side 0.51 room 0.69
+      one influence -0.08 +0.02 +0.08 +0.14 +0.30  inner [-0.18,+0.03] inner-outer/2 [-0.33,-0.12] calls 0.47 0.45 0.50 0.52 lowest limit 0.37  a .. b
+      all together  +0.10 +1.00 +1.00 +1.00 +1.00
+strong but balanced                      BALANCE    n [317, 1330, 1738, 3422, 6132] side 0.50 room 0.79
+      one influence +0.10 +0.12 +0.31 +0.57 +0.87  inner [-0.01,+0.21] inner-outer/2 [-0.45,-0.23] calls 0.53 0.57 0.56 0.56 lowest limit 0.46  c .. a
+      all together  +0.43 +1.00 +1.00 +1.00 +1.00
+one way never wins in a quarter          UNCLEAR    n [346, 1319, 1757, 3469, 5939] side 0.61 room 0.78
+      one influence +0.42 +0.40 +0.41 +0.42 +0.42  inner [+0.35,+0.49] inner-outer/2 [+0.14,+0.28] calls 0.98 0.48 0.99 0.51 lowest limit 0.42  e .. e
+      all together  +0.40 +0.91 +0.91 +0.98 +0.94
+3% ties by a few steps                   BALANCE    n [346, 1326, 1710, 3400, 5963] side 0.50 room 0.70
+      one influence -0.05 +0.02 +0.09 +0.14 +0.32  inner [-0.17,+0.06] inner-outer/2 [-0.32,-0.10] calls 0.47 0.47 0.50 0.52 lowest limit 0.39  a .. c
+      all together  +0.12 +1.00 +1.00 +1.00 +1.00
+3% ties within 1.7%                      UNCLEAR    n [828, 1325, 1710, 3400, 5963] side 0.50 room 0.78
+      one influence +0.56 -0.05 -0.01 +0.17 +0.32  inner [+0.51,+0.62] inner-outer/2 [+0.35,+0.47] calls 0.79 0.78 0.47 0.48 lowest limit 0.43  e .. c
+      all together  +0.45 +0.13 +0.91 +1.00 +1.00
+switch                                   SWITCH     n [356, 1317, 1810, 3636, 6373] side 0.51 room 0.80
+      one influence +0.93 +0.99 +1.00 +1.00 +0.99  inner [+0.89,+0.96] inner-outer/2 [+0.40,+0.47] calls 1.00 0.93 1.00 0.98 lowest limit 0.89  a .. a
+      all together  +0.88 +0.92 +0.97 +0.98 +0.99
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\SWITCH2\judge.py:14: RuntimeWarning: divide by zero encountered in divide
+  ok = lambda c: abs(c[:, 0] - c[:, 1]) > HAIR; lg = lambda c: np.log2(c[:, 1] / c[:, 0]); a, b = ok(c), ok(ct); X, d, f, Xt, dt, ft = X[a], lg(c[a]), f[a], Xt[b], lg(ct[b]), ft[b]
+switch, nine in ten                      SWITCH     n [356, 1317, 1810, 3636, 6373] side 0.51 room 0.80
+      one influence +0.77 +0.78 +0.80 +0.81 +0.78  inner [+0.71,+0.83] inner-outer/2 [+0.32,+0.44] calls 0.91 0.86 0.91 0.87 lowest limit 0.81  a .. a
+      all together  +0.73 +0.73 +0.77 +0.79 +0.77
+border                                   BORDER     n [324, 1357, 1875, 3629, 6432] side 0.50 room 0.01
+      one influence +0.98 +1.00 +1.00 +1.00 +1.00  inner [+0.95,+0.99] inner-outer/2 [+0.45,+0.49] calls 0.98 0.99 1.00 1.00 lowest limit 0.96  a .. a
+      all together  +1.00 +1.00 +1.00 +1.00 +1.00
+nothing                                  NOT SEEN   n [384, 1411, 1880, 3695, 6390] side 0.50 room 0.77
+      one influence +0.04 -0.06 -0.01 +0.01 +0.00  inner [-0.06,+0.14] inner-outer/2 [-0.06,+0.14] calls 0.55 0.49 0.47 0.47 lowest limit 0.43  d .. d
+      all together  -0.09 +0.01 +0.00 -0.01 -0.02
+
+== real
+three tables, count A                    BALANCE    n [194, 852, 1187, 2219, 3969] side 0.50 room 0.86
+      one influence +0.03 -0.02 +0.06 +0.10 +0.26  inner [-0.06,+0.11] inner-outer/2 [-0.19,-0.01] calls 0.58 0.50 0.49 0.48 lowest limit 0.29  empty_first .. q
+      all together  +0.03 +0.50 +0.81 +0.94 +0.99
+three tables, count B                    UNCLEAR    n [186, 840, 1164, 2217, 3925] side 0.51 room 0.80
+      one influence +0.05 +0.03 -0.02 +0.11 +0.25  inner [-0.10,+0.21] inner-outer/2 [-0.23,+0.08] calls 0.49 0.56 0.52 0.51 lowest limit 0.38  s .. q
+      all together  -0.06 +0.32 +0.70 +0.87 +0.98
+sums of stretches, count A               TOO FEW    n [73, 286, 378, 779, 1610] side 0.50
+sums of stretches, count B               TOO FEW    n [78, 238, 333, 692, 1334] side 0.50
+first repeat, count A                    TOO FEW    n [1, 37, 139, 307, 598] side 0.56
+first repeat, count B                    TOO FEW    n [1, 50, 114, 253, 345] side 0.58
+long numbers, count A                    ONE-SIDED  n [455, 1408, 1414, 5477, 5528] side 0.70
+long numbers, count B                    UNCLEAR    n [575, 2644, 3995, 3566, 2587] side 0.59 room 0.67
+      one influence +0.26 +0.43 +0.56 +0.62 +0.78  inner [+0.18,+0.35] inner-outer/2 [-0.22,-0.04] calls 0.50 0.75 0.88 0.55 lowest limit 0.45  b .. a
+      all together  +0.18 +0.74 +0.90 +0.96 +1.00
+many lookups, count A                    TOO FEW    n [67, 359, 454, 980, 2008] side 0.51
+many lookups, count B                    BALANCE    n [106, 381, 480, 1006, 1928] side 0.51 room 0.72
+      one influence -0.06 +0.06 +0.14 +0.35 +0.54  inner [-0.25,+0.12] inner-outer/2 [-0.51,-0.15] calls 0.41 0.52 0.53 0.53 lowest limit 0.26  distinct .. asked
+      all together  +0.11 +0.15 +0.20 +0.51 +0.78
+code a text, count A                     BALANCE    n [530, 2291, 3153, 4611, 3667] side 0.54 room 0.30
+      one influence +0.11 +0.40 +0.75 +0.83 +0.69  inner [+0.02,+0.20] inner-outer/2 [-0.33,-0.15] calls 0.53 0.59 0.65 0.75 lowest limit 0.47  n .. n
+      all together  +0.22 +0.64 +0.96 +0.98 +0.99
+code a text, count B                     NOT SEEN   n [300, 2698, 4259, 5152, 1212] side 0.56 room 0.62
+      one influence +0.16 +0.53 +0.84 +0.88 -0.24  inner [+0.04,+0.28] inner-outer/2 [+0.16,+0.40] calls 0.50 0.66 0.75 0.78 lowest limit 0.42  commonest .. n
+      all together  +0.26 +0.66 +0.97 +1.00 +0.00
+word list, count A                       TOO FEW    n [69, 545, 768, 1738, 3582] side 0.71
+word list, count B                       BALANCE    n [147, 659, 948, 1828, 3273] side 0.64 room 0.72
+      one influence -0.12 +0.08 +0.27 +0.45 +0.69  inner [-0.29,+0.04] inner-outer/2 [-0.64,-0.30] calls 0.45 0.41 0.62 0.47 lowest limit 0.31  firsts .. length
+      all together  +0.04 +0.46 +0.80 +0.96 +0.99
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\SWITCH2\judge.py:14: RuntimeWarning: divide by zero encountered in divide
+  ok = lambda c: abs(c[:, 0] - c[:, 1]) > HAIR; lg = lambda c: np.log2(c[:, 1] / c[:, 0]); a, b = ok(c), ok(ct); X, d, f, Xt, dt, ft = X[a], lg(c[a]), f[a], Xt[b], lg(ct[b]), ft[b]
+list that reorders, count A              BALANCE    n [927, 3096, 3239, 3447, 2790] side 0.60 room 0.60
+      one influence +0.01 +0.12 +0.31 +0.53 +0.79  inner [-0.05,+0.08] inner-outer/2 [-0.45,-0.31] calls 0.48 0.53 0.52 0.60 lowest limit 0.44  letters .. letters
+      all together  -0.01 +0.14 +0.34 +0.62 +0.76
+list that reorders, count B              BALANCE    n [986, 2908, 3289, 3921, 2657] side 0.53 room 0.67
+      one influence -0.01 +0.10 +0.25 +0.55 +0.79  inner [-0.07,+0.06] inner-outer/2 [-0.46,-0.34] calls 0.51 0.48 0.57 0.54 lowest limit 0.44  commonest .. letters
+      all together  +0.03 +0.16 +0.31 +0.62 +0.83
+powers, count A                          BALANCE    n [350, 2136, 3202, 5178, 2321] side 0.68 room 0.35
+      one influence +0.19 +0.54 +0.83 +0.99 +0.95  inner [+0.09,+0.30] inner-outer/2 [-0.38,-0.18] calls 0.56 0.65 0.92 0.76 lowest limit 0.47  n .. n
+      all together  +0.95 +0.98 +0.99 +0.99 +0.93
+powers, count B                          BALANCE    n [286, 1790, 2641, 5655, 2370] side 0.70 room 0.36
+      one influence +0.17 +0.52 +0.78 +0.98 +0.94  inner [+0.05,+0.29] inner-outer/2 [-0.42,-0.19] calls 0.55 0.62 0.89 0.74 lowest limit 0.46  n .. n
+      all together  +0.88 +0.99 +0.99 +1.00 +0.96
+shortest ways, count A                   TOO FEW    n [3, 55, 247, 1105, 3895] side 0.96
+shortest ways, count B                   TOO FEW    n [0, 0, 1, 3, 334] side 1.00
+
+== shuffled
+three tables, count A SHUFFLED           NOT SEEN   n [194, 852, 1187, 2219, 3969] side 0.50 room 0.87
+      one influence +0.01 -0.07 +0.05 -0.01 +0.00  inner [-0.12,+0.15] inner-outer/2 [-0.13,+0.15] calls 0.51 0.50 0.46 0.47 lowest limit 0.39  q .. q
+      all together  +0.00 -0.01 +0.02 +0.00 -0.03
+three tables, count B SHUFFLED           NOT SEEN   n [186, 840, 1164, 2217, 3925] side 0.51 room 0.82
+      one influence -0.07 -0.02 -0.03 -0.01 -0.00  inner [-0.22,+0.06] inner-outer/2 [-0.22,+0.07] calls 0.42 0.50 0.50 0.47 lowest limit 0.31  p .. empty_second
+      all together  -0.01 -0.04 +0.02 +0.01 +0.00
+sums of stretches, count A SHUFFLED      TOO FEW    n [73, 286, 378, 779, 1610] side 0.50
+sums of stretches, count B SHUFFLED      TOO FEW    n [78, 238, 333, 692, 1334] side 0.50
+first repeat, count A SHUFFLED           TOO FEW    n [1, 37, 139, 307, 598] side 0.56
+first repeat, count B SHUFFLED           TOO FEW    n [1, 50, 114, 253, 345] side 0.58
+long numbers, count A SHUFFLED           ONE-SIDED  n [455, 1408, 1414, 5477, 5528] side 0.70
+long numbers, count B SHUFFLED           NOT SEEN   n [575, 2644, 3995, 3566, 2587] side 0.59 room 0.80
+      one influence -0.02 +0.03 -0.02 +0.01 -0.04  inner [-0.10,+0.06] inner-outer/2 [-0.08,+0.09] calls 0.37 0.61 0.64 0.39 lowest limit 0.30  a .. b
+      all together  -0.04 +0.00 +0.00 -0.02 +0.00
+many lookups, count A SHUFFLED           TOO FEW    n [67, 359, 454, 980, 2008] side 0.51
+many lookups, count B SHUFFLED           NOT SEEN   n [106, 381, 480, 1006, 1928] side 0.51 room 0.79
+      one influence -0.05 -0.03 -0.01 -0.04 +0.00  inner [-0.21,+0.10] inner-outer/2 [-0.21,+0.11] calls 0.43 0.50 0.49 0.48 lowest limit 0.32  commonest .. asked
+      all together  -0.02 +0.03 +0.01 -0.00 -0.03
+code a text, count A SHUFFLED            NOT SEEN   n [530, 2291, 3153, 4611, 3667] side 0.54 room 0.79
+      one influence +0.06 +0.05 -0.00 +0.02 -0.01  inner [-0.02,+0.14] inner-outer/2 [-0.02,+0.15] calls 0.51 0.55 0.48 0.57 lowest limit 0.45  n .. commonest
+      all together  +0.01 -0.00 -0.01 +0.00 +0.00
+code a text, count B SHUFFLED            NOT SEEN   n [300, 2698, 4259, 5152, 1212] side 0.56 room 0.78
+      one influence +0.02 +0.02 -0.01 +0.02 -0.38  inner [-0.09,+0.14] inner-outer/2 [+0.09,+0.33] calls 0.44 0.59 0.51 0.51 lowest limit 0.36  n .. commonest
+      all together  +0.03 -0.03 +0.01 +0.00 -0.00
+word list, count A SHUFFLED              TOO FEW    n [69, 545, 768, 1738, 3582] side 0.71
+word list, count B SHUFFLED              NOT SEEN   n [147, 659, 948, 1828, 3273] side 0.64 room 0.79
+      one influence +0.08 +0.03 +0.01 +0.02 +0.01  inner [-0.07,+0.22] inner-outer/2 [-0.08,+0.21] calls 0.57 0.52 0.58 0.45 lowest limit 0.38  asked .. commonest
+      all together  +0.05 +0.02 -0.03 -0.02 -0.01
+list that reorders, count A SHUFFLED     NOT SEEN   n [927, 3096, 3239, 3447, 2790] side 0.60 room 0.80
+      one influence +0.01 +0.00 +0.01 -0.01 -0.02  inner [-0.05,+0.07] inner-outer/2 [-0.06,+0.11] calls 0.48 0.53 0.47 0.53 lowest limit 0.44  letters .. letters
+      all together  -0.04 -0.03 -0.00 -0.00 -0.00
+list that reorders, count B SHUFFLED     NOT SEEN   n [986, 2908, 3289, 3921, 2657] side 0.53 room 0.80
+      one influence -0.05 +0.02 +0.01 -0.02 -0.04  inner [-0.11,+0.02] inner-outer/2 [-0.09,+0.04] calls 0.49 0.46 0.54 0.48 lowest limit 0.42  n .. letters
+      all together  -0.06 +0.00 +0.02 +0.00 +0.00
+powers, count A SHUFFLED                 NOT SEEN   n [350, 2136, 3202, 5178, 2321] side 0.68 room 0.89
+      one influence -0.07 +0.04 -0.01 -0.02 +0.10  inner [-0.15,+0.01] inner-outer/2 [-0.20,-0.03] calls 0.32 0.56 0.44 0.60 lowest limit 0.20  not_zero .. not_zero
+      all together  -0.02 +0.02 +0.01 -0.02 +0.00
+powers, count B SHUFFLED                 NOT SEEN   n [286, 1790, 2641, 5655, 2370] side 0.70 room 0.81
+      one influence +0.02 +0.01 -0.00 -0.01 +0.03  inner [-0.09,+0.14] inner-outer/2 [-0.11,+0.13] calls 0.46 0.56 0.44 0.57 lowest limit 0.39  ones .. not_zero
+      all together  +0.01 +0.04 +0.00 -0.00 +0.00
+shortest ways, count A SHUFFLED          TOO FEW    n [3, 55, 247, 1105, 3895] side 0.96
+shortest ways, count B SHUFFLED          TOO FEW    n [0, 0, 1, 3, 334] side 1.00
+
+gates passed
+  three tables         DEPENDS ON THE COUNT BALANCE/UNCLEAR
+  sums of stretches    TOO FEW
+  first repeat         TOO FEW
+  long numbers         DEPENDS ON THE COUNT ONE-SIDED/UNCLEAR
+  many lookups         DEPENDS ON THE COUNT TOO FEW/BALANCE
+  code a text          DEPENDS ON THE COUNT BALANCE/NOT SEEN
+  word list            DEPENDS ON THE COUNT TOO FEW/BALANCE
+  list that reorders   BALANCE
+  powers               BALANCE
+  shortest ways        TOO FEW
+usable 4, SWITCH 0, BALANCE 2: too few problems

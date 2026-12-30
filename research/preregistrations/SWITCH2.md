@@ -36,3 +36,10 @@ Installed system files of 8 to 16 KB (FILEWAYS used 64 KB and more, SWITCH1 16 t
 
 ## What this cannot show
 The problems, methods, counts, sizes and influences are my choice, so shares do not carry over to the world. An influence I did not list can still decide. Agreement supports LAW_AT_THE_TIE on real counts; it is no evidence for VC.
+
+## Addition after run 1, before run 2 (31 December 2026)
+**Run 1 did not reach its own floor:** 4 usable problems, 5 needed ([test.log](../../results/SWITCH2/test.log)). It stays "too few problems". Gates passed, no SWITCH in any count. Seen: which verdicts came out. Three problems lacked close calls narrowly in at least one count (sums of stretches 73 and 78, many lookups 67, word list 69; 100 needed).
+
+**Run 2, the only extension:** the same files, halves, counts and judge, not one line of the rule changed; **new questions only**, 90 per file by another seed, run 1's questions not reused. "Shortest ways" is left out (3 and 0 close calls). "First repeat" (1 and 1) stays in and will be too few again. The decision to extend was made on numbers of cases, but after seeing the verdicts, and the files are no longer unseen. Whatever comes out, there is no run 3.
+
+Forecasts: gates pass .9; at least five usable .75; no SWITCH .93; more than half of the usable BALANCE .55 (long numbers and code a text stand in the way).
