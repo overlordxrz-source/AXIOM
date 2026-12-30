@@ -15,3 +15,14 @@ Read [the question](../../research/preregistrations/CHART.md) and [the theorem](
 If Spec or the examples change, the hash check stops replay. Reopen the dependent claims and compare with the source by hand before updating the hashes. Treat a changed proof as pending replay and independent review. This is a local drift check, not a security boundary or automatic invalidation of other notes.
 
 The real-field interpretation, classification of all rational invariants, degree lower bounds, continuous extension argument and comparison with KEEP are **written mathematics**. Never cite Lean as checking them. Source-reading mistakes, failed experiments and open research decisions still belong in the handoff and experiment index.
+
+## BALANCE core ([balance/](balance/))
+Run `python3 -B formal/VC/balance/check.py`. The [statement](balance/Spec.lean) was committed at 1cf722e7, before the [proof](balance/Proof.lean).
+
+| Claim | What Lean gives | What still needs the written note |
+|---|---|---|
+| loop_test | On a connected graph with two-way edges and inverse ratios: weights agreeing with every edge exist exactly if every closed walk multiplies to one | The note says *simple cycles*; going from those to all closed walks is written mathematics. So is the link to motions, invariants and random walks (points 1 to 3) |
+| one_scale | Two sets of weights differ by one common factor | Normalizing it away |
+| bridge_matters | On two joined vertices, two different readings both allow weights, and those differ in more than scale | The count "deciding costs m − b, constructing costs m" on every graph |
+
+Ratios live in any group; positive numbers under multiplication are one case. Two wrong versions (no connection; return ratio not the inverse) break the proof. That shows the proof uses these conditions, not that the wrong versions are false. No independent reader has yet put the statement back into plain words.
