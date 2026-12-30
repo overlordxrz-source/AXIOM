@@ -1,0 +1,51 @@
+registered       three tab BAL/BAL | sums of s NOT/NOT | long numb ONE/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 4 SW 0: balance usual
+hair 0           three tab BAL/BAL | sums of s NOT/NOT | long numb BAL/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/BAL || usable 8 BAL 4 SW 0: neither
+hair 5           three tab UNC/BAL | sums of s NOT/NOT | long numb BAL/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 8 BAL 3 SW 0: neither
+hair 20          three tab BAL/UNC | sums of s NOT/NOT | long numb ONE/BAL | many look BAL/BAL | code a te BAL/NOT | word list ONE/BAL | list that BAL/BAL | powers BAL/ONE || usable 5 BAL 2 SW 0: neither
+inner .0125      three tab BAL/BAL | sums of s few/few | long numb ONE/UNC | many look few/BAL | code a te BAL/few | word list few/BAL | list that BAL/BAL | powers UNC/BAL || usable 3 BAL 2 SW 0: too few
+inner .05        three tab BAL/BAL | sums of s NOT/NOT | long numb ONE/UNC | many look BAL/BAL | code a te UNC/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 4 SW 0: balance usual
+outer .2-.4      three tab NOT/NOT | sums of s NOT/NOT | long numb ONE/UNC | many look UNC/BAL | code a te BAL/BAL | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 3 SW 0: neither
+outer .8-1.6     three tab BAL/BAL | sums of s BAL/BAL | long numb ONE/NOT | many look BAL/BAL | code a te NOT/NOT | word list BAL/BAL | list that NOT/NOT | powers NOT/UNC || usable 7 BAL 4 SW 0: balance usual
+slices 4         three tab BAL/BAL | sums of s NOT/NOT | long numb ONE/BAL | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 4 SW 0: balance usual
+slices 16        three tab BAL/BAL | sums of s NOT/NOT | long numb ONE/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 4 SW 0: balance usual
+slices 40        three tab BAL/BAL | sums of s NOT/NOT | long numb ONE/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers UNC/UNC || usable 7 BAL 4 SW 0: balance usual
+only code        three tab UNC/UNC | sums of s NOT/NOT | long numb ONE/UNC | many look BAL/BAL | code a te BAL/NOT | word list BAL/BAL | list that BAL/BAL | powers ONE/ONE || usable 6 BAL 3 SW 0: neither
+only text        three tab few/few | sums of s few/few | long numb BAL/BAL | many look few/few | code a te BAL/NOT | word list few/few | list that BAL/ONE | powers few/few || usable 2 BAL 1 SW 0: too few
+only binary      three tab UNC/BAL | sums of s few/few | long numb BAL/BAL | many look few/BAL | code a te BAL/NOT | word list few/BAL | list that ONE/BAL | powers BAL/BAL || usable 4 BAL 2 SW 0: too few
+dear half        three tab BAL/BAL | sums of s BAL/few | long numb BAL/ONE | many look BAL/BAL | code a te BAL/ONE | word list ONE/BAL | list that BAL/BAL | powers ONE/ONE || usable 3 BAL 3 SW 0: too few
+dear quarter     three tab UNC/UNC | sums of s few/few | long numb ONE/few | many look few/few | code a te ONE/ONE | word list few/ONE | list that ONE/BAL | powers ONE/few || usable 1 BAL 0 SW 0: too few
+halves swapped
+  swapped three tables A                      BALANCE                n0 703   side 0.506 K [-0.02, 0.04, 0.26] inn [-0.098  0.056] half [-0.228 -0.075] calls [0.51, 0.47, 0.52, 0.51] low 0.42 room 0.77 ['s', 's', 'r']
+  swapped three tables B                      UNCLEAR                n0 743   side 0.500 K [0.06, 0.06, 0.26] inn [-0.014  0.137] half [-0.146  0.004] calls [0.53, 0.53, 0.53, 0.53] low 0.48 room 0.76 ['r', 's', 'r']
+  swapped sums of stretches A                 NOT SEEN               n0 266   side 0.515 K [-0.04, 0.0, 0.14] inn [-0.153  0.096] half [-0.221  0.024] calls [0.45, 0.51, 0.51, 0.49] low 0.36 room 0.76 ['place', 'n', 'asked']
+  swapped sums of stretches B                 NOT SEEN               n0 197   side 0.510 K [-0.07, -0.0, 0.21] inn [-0.204  0.076] half [-0.308 -0.029] calls [0.42, 0.51, 0.47, 0.53] low 0.31 room 0.57 ['changes', 'stretch', 'changes']
+  swapped long numbers A                      ONE-SIDED(BALANCE)     n0 1562  side 0.708 K [0.12, 0.37, 0.72] inn [0.072 0.174] half [-0.291 -0.188] calls [0.49, 0.63, 0.61, 0.77] low 0.45 room 0.41 ['a', 'a', 'b']
+  swapped long numbers B                      BALANCE                n0 2026  side 0.581 K [0.13, 0.43, 0.79] inn [0.089 0.169] half [-0.313 -0.224] calls [0.53, 0.62, 0.9, 0.54] low 0.49 room 0.67 ['a', 'b', 'b']
+  swapped many lookups A                      BALANCE                n0 239   side 0.501 K [-0.01, -0.06, 0.53] inn [-0.141  0.114] half [-0.406 -0.15 ] calls [0.49, 0.5, 0.46, 0.47] low 0.4 room 0.37 ['asked', 'n', 'asked']
+  swapped many lookups B                      BALANCE                n0 323   side 0.509 K [0.03, 0.03, 0.58] inn [-0.077  0.122] half [-0.363 -0.163] calls [0.48, 0.55, 0.54, 0.49] low 0.41 room 0.34 ['asked', 'asked', 'asked']
+  swapped code a text A                       BALANCE                n0 1551  side 0.541 K [0.13, 0.39, 0.81] inn [0.075 0.184] half [-0.329 -0.219] calls [0.53, 0.59, 0.64, 0.75] low 0.5 room 0.29 ['n', 'n', 'n']
+  swapped code a text B                       NOT SEEN               n0 973   side 0.553 K [0.13, 0.47, -0.17] inn [0.071 0.194] half [0.154 0.278] calls [0.52, 0.61, 0.74, 0.73] low 0.48 room 0.32 ['n', 'n', 'n']
+  swapped word list A                         ONE-SIDED(BALANCE)     n0 246   side 0.701 K [-0.13, 0.15, 0.64] inn [-0.264  0.006] half [-0.583 -0.313] calls [0.49, 0.38, 0.71, 0.49] low 0.29 room 0.59 ['commonest', 'asked', 'asked']
+  swapped word list B                         BALANCE                n0 427   side 0.645 K [-0.03, 0.06, 0.66] inn [-0.113  0.064] half [-0.445 -0.267] calls [0.5, 0.47, 0.6, 0.47] low 0.41 room 0.67 ['asked', 'asked', 'length']
+  swapped list that reorders A                BALANCE                n0 3342  side 0.596 K [0.02, 0.12, 0.8] inn [-0.013  0.06 ] half [-0.417 -0.337] calls [0.5, 0.52, 0.54, 0.58] low 0.48 room 0.71 ['again', 'letters', 'letters']
+  swapped list that reorders B                BALANCE                n0 3259  side 0.536 K [0.03, 0.1, 0.77] inn [-0.008  0.062] half [-0.395 -0.323] calls [0.52, 0.51, 0.58, 0.52] low 0.48 room 0.68 ['again', 'letters', 'letters']
+  swapped powers A                            UNCLEAR                n0 1355  side 0.675 K [0.2, 0.5, 0.97] inn [0.151 0.249] half [-0.331 -0.23 ] calls [0.58, 0.63, 0.93, 0.75] low 0.54 room 0.33 ['n', 'n', 'n']
+  swapped powers B                            UNCLEAR                n0 1054  side 0.694 K [0.21, 0.47, 0.98] inn [0.162 0.266] half [-0.328 -0.221] calls [0.63, 0.61, 0.91, 0.73] low 0.58 room 0.33 ['n', 'n', 'n']
+usable 6 BAL 2 SW 0: neither
+side (limit .70), 95% by files, and share of inner-ring cases removed by the 10-step rule; sign of A = sign of B inside
+  three tables        A side 0.5049 [0.500,0.514] P(side>.7) 0.00  removed 0.16 of 733, exact ties 130; other count same sign 0.83; |D| of the kept inner ones: 10% 0.0055
+  three tables        B side 0.5052 [0.500,0.514] P(side>.7) 0.00  removed 0.21 of 744, exact ties 118; other count same sign 0.85; |D| of the kept inner ones: 10% 0.0055
+  sums of stretches   A side 0.5155 [0.502,0.529] P(side>.7) 0.00  removed 0.23 of 305, exact ties 3; other count same sign 0.58; |D| of the kept inner ones: 10% 0.0050
+  sums of stretches   B side 0.5187 [0.504,0.534] P(side>.7) 0.00  removed 0.12 of 225, exact ties 3; other count same sign 0.49; |D| of the kept inner ones: 10% 0.0045
+  long numbers        A side 0.7003 [0.695,0.706] P(side>.7) 0.55  removed 0.09 of 1537, exact ties 1458; other count same sign 0.60; |D| of the kept inner ones: 10% 0.0047
+  long numbers        B side 0.5836 [0.578,0.589] P(side>.7) 0.00  removed 0.29 of 2523, exact ties 1546; other count same sign 0.42; |D| of the kept inner ones: 10% 0.0061
+  many lookups        A side 0.5081 [0.500,0.521] P(side>.7) 0.00  removed 0.37 of 356, exact ties 7; other count same sign 0.50; |D| of the kept inner ones: 10% 0.0044
+  many lookups        B side 0.5049 [0.500,0.518] P(side>.7) 0.00  removed 0.23 of 367, exact ties 6; other count same sign 0.51; |D| of the kept inner ones: 10% 0.0043
+  code a text         A side 0.5445 [0.537,0.552] P(side>.7) 0.00  removed 0.38 of 2393, exact ties 65; other count same sign 0.50; |D| of the kept inner ones: 10% 0.0087
+  code a text         B side 0.5555 [0.548,0.563] P(side>.7) 0.00  removed 0.65 of 2658, exact ties 163; other count same sign 0.44; |D| of the kept inner ones: 10% 0.0126
+  word list           A side 0.6951 [0.685,0.705] P(side>.7) 0.16  removed 0.56 of 518, exact ties 34; other count same sign 0.48; |D| of the kept inner ones: 10% 0.0090
+  word list           B side 0.6390 [0.630,0.648] P(side>.7) 0.00  removed 0.39 of 664, exact ties 18; other count same sign 0.50; |D| of the kept inner ones: 10% 0.0072
+  list that reorders  A side 0.5987 [0.582,0.615] P(side>.7) 0.00  removed 0.09 of 3225, exact ties 37; other count same sign 0.50; |D| of the kept inner ones: 10% 0.0044
+  list that reorders  B side 0.5320 [0.515,0.550] P(side>.7) 0.00  removed 0.09 of 3027, exact ties 37; other count same sign 0.49; |D| of the kept inner ones: 10% 0.0040
+  powers              A side 0.6767 [0.669,0.685] P(side>.7) 0.00  removed 0.40 of 2130, exact ties 37; other count same sign 1.00; |D| of the kept inner ones: 10% 0.0100
+  powers              B side 0.6949 [0.687,0.703] P(side>.7) 0.10  removed 0.45 of 1839, exact ties 0; other count same sign 1.00; |D| of the kept inner ones: 10% 0.0105
