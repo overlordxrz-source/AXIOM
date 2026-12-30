@@ -8,18 +8,17 @@
 **VC** (every question has N best ways; shared structure decides which)
 - [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [review](research/reviews/REVIEW_CHART.md): established as stated. [Lean](formal/VC/README.md): CHART core and BALANCE core.
 - [FILEWAYS](results/FILEWAYS/READING.md) near-ties, two packers: failed, control too.
-- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md) on paper: in close calls a law keeps its worth only if it outweighs the rest (switch).
-- [SWITCH1](results/SWITCH1/READING.md) real choices: two balances. [SWITCH2](results/SWITCH2/READING.md): no switch, weak test; closed.
+- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md): in close calls a law keeps its worth only if it outweighs the rest. SWITCH1, SWITCH2: two balances, no switch, weak tests; closed.
 - TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, like five trials per method. C reused 82% of papers; gain uncertain on new ones.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars at 7x error, fixed all pairs vs adaptive m log m for unrestricted weights.
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) minimum equivalence evidence, optimal cycle checks.
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
-- *Structure:* [prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). Joint savings can elude pairwise checks. Deadlines lose savings. See archive for IDs.
+- *Structure:* [prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). See archive.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
-- [OTHERKIND](results/OTHERKIND/READING.md) refuting false links: one check of another kind is worth 1 to 5 of the same on average, over 50 where the first kind lacks a trait (one case).
+- [OTHERKIND](results/OTHERKIND/READING.md) false links: one check of another kind is worth 1 to 5 of the same, over 50 in one case. MISSING1 registered.
 - [KEEP](results/KEEP/READING.md) both gates failed. [Ratios](research/foundations/H1/KEEP.md) explain the sign misses afterwards.
 - [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
 - [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
@@ -50,7 +49,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 01:35):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: OTHERKIND's last paragraph (missing trait foretells worth). VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 01:35):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Now: MISSING1. VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 

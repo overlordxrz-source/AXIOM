@@ -1,0 +1,18 @@
+made-up, listed: single worlds {'HELD': 45, 'TOO FEW': 1, 'OPEN': 2} | four together {'HELD': 12}
+   for example             HELD     flagged 122 of 132 (12 homes): one other minus ten home +0.21 [+0.09,+0.33], worth 20.0, beats ten in 86% | not flagged -0.14 [-0.27,-0.01], worth 2.0, 20% | difference +0.35 [+0.15,+0.52] p 0.000 | rival worth 20.0, flag minus rival +0.03 [+0.00,+0.05], overlap 93%
+   four together           HELD     4 worlds together, one other minus ten home: flagged +0.25 [+0.15,+0.30] | not flagged -0.16 [-0.26,-0.08] | difference +0.41 [+0.29,+0.49] p 0.000 | flag minus rival +0.08 [+0.03,+0.11]
+made-up, fewer: single worlds {'OPEN': 36, 'HELD': 12} | four together {'HELD': 11, 'OPEN': 1}
+   for example             OPEN     flagged 96 of 132 (11 homes): one other minus ten home +0.21 [-0.04,+0.33], worth 20.0, beats ten in 86% | not flagged -0.24 [-0.39,-0.07], worth 2.5, 8% | difference +0.45 [+0.15,+0.63] p 0.000 | rival worth 20.0, flag minus rival +0.13 [+0.02,+0.25], overlap 72%
+   four together           HELD     4 worlds together, one other minus ten home: flagged +0.21 [+0.06,+0.28] | not flagged -0.32 [-0.41,-0.24] | difference +0.53 [+0.38,+0.62] p 0.000 | flag minus rival +0.21 [+0.12,+0.29]
+made-up, weak: single worlds {'OPEN': 36, 'TOO FEW': 12} | four together {'OPEN': 11, 'TOO FEW': 1}
+   for example             OPEN     flagged 29 of 132 (5 homes): one other minus ten home -0.05 [-0.21,+0.08], worth 8.2, beats ten in 28% | not flagged -0.14 [-0.23,-0.05], worth 5.6, 19% | difference +0.09 [-0.07,+0.23] p 0.046 | rival worth 6.3, flag minus rival +0.07 [-0.08,+0.24], overlap 34%
+   four together           OPEN     4 worlds together, one other minus ten home: flagged -0.03 [-0.16,+0.05] | not flagged -0.12 [-0.19,-0.07] | difference +0.09 [-0.04,+0.20] p 0.006 | flag minus rival +0.06 [-0.05,+0.16]
+made-up, other: single worlds {'OPEN': 39, 'HELD': 2, 'TOO FEW': 2, 'FAILED': 5} | four together {'OPEN': 8, 'FAILED': 4}
+   for example             OPEN     flagged 122 of 132 (12 homes): one other minus ten home +0.20 [-0.00,+0.35], worth 20.0, beats ten in 75% | not flagged +0.24 [-0.44,+0.66], worth 20.0, 70% | difference -0.04 [-0.47,+0.55] p 0.620 | rival worth 20.0, flag minus rival -0.00 [-0.05,+0.03], overlap 93%
+   four together           OPEN     4 worlds together, one other minus ten home: flagged +0.20 [+0.11,+0.24] | not flagged +0.20 [+0.01,+0.33] | difference +0.00 [-0.14,+0.17] p 0.478 | flag minus rival +0.00 [-0.03,+0.03]
+made-up, idle: single worlds {'FAILED': 48} | four together {'FAILED': 12}
+   for example             FAILED   flagged 94 of 132 (11 homes): one other minus ten home -0.62 [-0.66,-0.56], worth 1.0, beats ten in 0% | not flagged -0.61 [-0.67,-0.58], worth 1.0, 0% | difference -0.00 [-0.04,+0.05] p 0.607 | rival worth 1.0, flag minus rival -0.00 [-0.02,+0.01], overlap 71%
+   four together           FAILED   4 worlds together, one other minus ten home: flagged -0.61 [-0.64,-0.57] | not flagged -0.60 [-0.63,-0.57] | difference -0.01 [-0.04,+0.03] p 0.745 | flag minus rival -0.00 [-0.02,+0.02]
+made-up, even: single worlds {'TOO FEW': 48} | four together {'TOO FEW': 12}
+   for example             TOO FEW   flagged 0 pairs of kinds from 0 homes, not flagged 132; connections per home [443, 551, 469, 452, 579, 433, 439, 396, 710, 436, 673, 370]
+   four together           TOO FEW (0 usable worlds)

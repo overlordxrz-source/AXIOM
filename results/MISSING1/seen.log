@@ -1,0 +1,7 @@
+lines                      TOO FEW   flagged 5 pairs of kinds from 1 homes, not flagged 67; connections per home [3080, 4065, 3359, 2909, 3738, 2545, 5016, 3852, 3233]
+     objects {'.admx': 121, '.h': 150, '.html': 150, '.inf': 150, '.json': 150, '.py': 150, '.svg': 119, '.txt': 150, '.yaml': 150} chains 870 different 481
+bytes                      OPEN     flagged 18 of 81 (4 homes): one other minus ten home +0.47 [-0.27,+0.69], worth 20.0, beats ten in 89% | not flagged -0.33 [-0.51,-0.18], worth 2.3, 10% | difference +0.81 [+0.08,+1.09] p 0.016 | rival worth 20.0, flag minus rival +0.27 [-0.01,+0.47], overlap 56%
+     objects {'.cat': 150, '.dll': 150, '.exe': 150, '.fon': 150, '.gz': 150, '.json': 150, '.mui': 150, '.png': 150, '.py': 150, '.pyc': 150} chains 650 different 511
+     flags (home < other, one minus ten): .cat < .fon -0.51; .gz < .fon -0.08; .json < .cat +0.55; .json < .dll +0.65; .json < .exe +0.60; .json < .fon +0.49; .json < .gz +0.90; .json < .mui +0.08; .json < .png +0.88; .json < .pyc +0.38; .py < .cat +0.56; .py < .dll +0.66; .py < .exe +0.61; .py < .fon +0.50; .py < .gz +0.91; .py < .mui +0.08; .py < .png +0.89; .py < .pyc +0.38
+     traits never seen: .cat: all_same, in_order, odd_none; .dll: ; .exe: ; .fon: ; .gz: all_same, in_order, odd_none; .json: over_127, zero, all_same; .mui: ; .png: ; .py: over_127, zero; .pyc: 
+30 s

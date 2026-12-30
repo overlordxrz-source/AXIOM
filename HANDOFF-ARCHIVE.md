@@ -1244,3 +1244,10 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 - *Structure decides:* F018, F026, F028, SAME_MAP, CARRY1, LOOK2 (partial). [VC background](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). [Joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) hide savings from every pair. KNOWING, LOCAL_LINKS, ONLINE_QUESTIONS, FORETELL, MINIMAL_VIEW, FACTS_AND_METHODS, EXIST_PAY. [Shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md) show how deadlines lose savings. VIEWS2 finds views with exceptions by vote.
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. ~~Never done: look and build pointing to different best methods, either able to win.~~ Superseded by TABLES1 d4a35101. Both can win in disagreements. The advantage in mean loss failed on B.
+
+## Shortened in HANDOFF.md, 31 December 2026 (old wording)
+- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md) on paper: in close calls a law keeps its worth only if it outweighs the rest (switch).
+- [SWITCH1](results/SWITCH1/READING.md) real choices: two balances. [SWITCH2](results/SWITCH2/READING.md): no switch, weak test; closed.
+- refuting false links: one check of another kind is worth 1 to 5 of the same on average, over 50 where the first kind lacks a trait (one case).
+- Next: OTHERKIND's last paragraph (missing trait foretells worth). VOLTAGE in Lean waits.
+- Joint savings can elude pairwise checks. Deadlines lose savings. See archive for IDs.
