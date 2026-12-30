@@ -1,0 +1,60 @@
+real 1158 tables 14254 questions 10 fields, alphas {'relations': 1000.0, 'tries': 1000.0, 'both': 1000.0}
+LOSS winner 0.5151 relations 0.4970 tries1 0.5245 both1 0.4973 tries2 0.5150 both2 0.4907 tries3 0.5034 both3 0.4880 tries5 0.4975 both5 0.4877 tries10 0.4916 both10 0.4823
+  HELP(1) = 0.0272 [0.0159, 0.0386]
+  HELP(2) = 0.0243 [0.0144, 0.0339]
+  HELP(3) = 0.0153 [0.0071, 0.0239]
+  HELP(5) = 0.0098 [0.0019, 0.0176]
+  HELP(10) = 0.0093 [0.0023, 0.0163]
+  control, relations of other questions: HELP(1) = -0.0011 [-0.0065, 0.0044]
+  LEFT = HELP(10) / HELP(1) = 0.3419 [0.1025, 0.5871]  HELP(5) / HELP(1) = 0.3595 [0.0868, 0.6454]
+seconds 2.5
+real 1158 tables 14254 questions 10 fields, alphas {'relations': 300.0, 'tries': 3000.0, 'both': 300.0}
+LOSS winner 0.5151 relations 0.4970 tries1 0.5237 both1 0.4992 tries2 0.5130 both2 0.4902 tries3 0.5002 both3 0.4879 tries5 0.4968 both5 0.4888 tries10 0.4929 both10 0.4834
+  HELP(1) = 0.0245 [0.0129, 0.0369]
+  HELP(2) = 0.0227 [0.0136, 0.0319]
+  HELP(3) = 0.0123 [0.0030, 0.0219]
+  HELP(5) = 0.0080 [-0.0016, 0.0176]
+  HELP(10) = 0.0095 [0.0002, 0.0187]
+  control, relations of other questions: HELP(1) = -0.0014 [-0.0072, 0.0045]
+  LEFT = HELP(10) / HELP(1) = 0.3886 [0.0072, 0.7566]  HELP(5) / HELP(1) = 0.3252 [-0.0835, 0.6929]
+seconds 2.3
+real 1158 tables 14254 questions 10 fields, alphas {'relations': 3000.0, 'tries': 300.0, 'both': 3000.0}
+LOSS winner 0.5151 relations 0.4938 tries1 0.5268 both1 0.4947 tries2 0.5162 both2 0.4923 tries3 0.5049 both3 0.4889 tries5 0.4973 both5 0.4852 tries10 0.4910 both10 0.4834
+  HELP(1) = 0.0321 [0.0217, 0.0438]
+  HELP(2) = 0.0239 [0.0155, 0.0327]
+  HELP(3) = 0.0159 [0.0080, 0.0241]
+  HELP(5) = 0.0121 [0.0048, 0.0194]
+  HELP(10) = 0.0075 [0.0009, 0.0137]
+  control, relations of other questions: HELP(1) = 0.0031 [-0.0025, 0.0086]
+  LEFT = HELP(10) / HELP(1) = 0.2343 [0.0339, 0.4203]  HELP(5) / HELP(1) = 0.3773 [0.1706, 0.6073]
+seconds 2.5
+rehearsal 1158 tables 14254 questions 10 fields, alphas {'relations': 1000.0, 'tries': 1000.0, 'both': 1000.0}
+LOSS winner 0.6991 relations 0.5681 tries1 0.5844 both1 0.5453 tries2 0.5514 both2 0.5310 tries3 0.5340 both3 0.5229 tries5 0.5197 both5 0.5146 tries10 0.5057 both10 0.5059
+  HELP(1) = 0.0392 [0.0329, 0.0454]
+  HELP(2) = 0.0205 [0.0162, 0.0250]
+  HELP(3) = 0.0112 [0.0080, 0.0145]
+  HELP(5) = 0.0051 [0.0026, 0.0076]
+  HELP(10) = -0.0001 [-0.0017, 0.0014]
+  control, relations of other questions: HELP(1) = -0.0023 [-0.0050, 0.0005]
+  LEFT = HELP(10) / HELP(1) = -0.0031 [-0.0463, 0.0360]  HELP(5) / HELP(1) = 0.1301 [0.0700, 0.1965]
+seconds 2.4
+rehearsal 1158 tables 14254 questions 10 fields, alphas {'relations': 300.0, 'tries': 3000.0, 'both': 300.0}
+LOSS winner 0.6991 relations 0.5661 tries1 0.5858 both1 0.5477 tries2 0.5523 both2 0.5305 tries3 0.5361 both3 0.5232 tries5 0.5223 both5 0.5143 tries10 0.5104 both10 0.5046
+  HELP(1) = 0.0381 [0.0313, 0.0449]
+  HELP(2) = 0.0217 [0.0172, 0.0264]
+  HELP(3) = 0.0129 [0.0093, 0.0165]
+  HELP(5) = 0.0080 [0.0054, 0.0108]
+  HELP(10) = 0.0059 [0.0039, 0.0080]
+  control, relations of other questions: HELP(1) = -0.0013 [-0.0047, 0.0024]
+  LEFT = HELP(10) / HELP(1) = 0.1546 [0.1006, 0.2192]  HELP(5) / HELP(1) = 0.2103 [0.1421, 0.2932]
+seconds 2.4
+rehearsal 1158 tables 14254 questions 10 fields, alphas {'relations': 3000.0, 'tries': 300.0, 'both': 3000.0}
+LOSS winner 0.6991 relations 0.5685 tries1 0.5858 both1 0.5476 tries2 0.5512 both2 0.5334 tries3 0.5338 both3 0.5247 tries5 0.5185 both5 0.5170 tries10 0.5050 both10 0.5101
+  HELP(1) = 0.0381 [0.0320, 0.0444]
+  HELP(2) = 0.0178 [0.0131, 0.0228]
+  HELP(3) = 0.0090 [0.0057, 0.0125]
+  HELP(5) = 0.0015 [-0.0013, 0.0044]
+  HELP(10) = -0.0051 [-0.0072, -0.0033]
+  control, relations of other questions: HELP(1) = -0.0012 [-0.0048, 0.0024]
+  LEFT = HELP(10) / HELP(1) = -0.1345 [-0.1983, -0.0800]  HELP(5) / HELP(1) = 0.0394 [-0.0369, 0.1142]
+seconds 2.5

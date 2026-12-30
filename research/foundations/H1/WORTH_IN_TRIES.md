@@ -1,0 +1,20 @@
+# How many tries is one known relation worth? (30 December 2026, 20:06)
+**Status: derived by Claude, checked by [program](../../../experiments/TRYWORTH/theory.py) ([log](../../../results/TRYWORTH/theory.log)). NOT REVIEWED.** The parts are textbook (Bayes with normal errors, Wald's sequential test). No claim that the combination is new. Question left open in [HINT_WORTH](HINT_WORTH.md), which prices a hint that may be wrong when *making sure* costs a fixed number of readings. Different now: making sure is itself uncertain, one try at a time. Target error, source of each try and Astra's two controls are as she proposed (letter, 19:59).
+
+**Setting.** Several ways to answer a question; one of them is best. A *try* tests every way once and gives a noisy result. A *relation* is something known about the question before any try. Costs are counted in tries. The rival without the relation knows everything about the population except the relation.
+
+**1. The rule: worth = what the relation tells / what one try tells, both about the same choice.**
+- *Two ways, normal errors.* Difference between the ways: variance s² over the population, noise σ² per try. The relation guesses it with error variance t². It is worth **n\* = σ² (1/t² - 1/s²)** tries. With R² = 1 - t²/s² this is (σ²/s²) · R²/(1 - R²). Proof: the expected loss of the best choice depends only on the variance of the best guess, R² s² for the relation and s²/(1 + σ²/(n s²)) for n tries, and it falls strictly in it; set them equal.
+- *Two states, stop when sure enough.* The proof you need, in log odds, is fixed by the error a you allow: on average ln((1-a)/a)·(1-2a). Each try brings D (its Kullback-Leibler divergence), the relation brings J. Worth: **J / D** tries, as long as the relation alone does not already pass the bar.
+
+**2. Exact tries: the worth is a fixed number, whatever precision you ask for.** Both formulas are free of the target. So the *share* of the bill it saves goes to 0 as the target gets stricter. Checked in fractions for 9 cases up to 39 tries of evidence, and against the best possible plan for wrong answers costing 300 to 30,000 tries.
+
+**3. The ends.** Relation true but silent about the choice: J = 0, worth 0. Relation that names the best way for certain: worth the whole bill. Tries that cannot tell the cases apart: D = 0, no number of tries replaces it. A relation that rules out some ways *for certain* saves a fixed share, not a number (example: 11 separate doubts cut to 4 saves 7/11 at every precision). With more than two ways and an uncertain relation the general statement is **not proved here**.
+
+**4. Rehearsals: the worth grows.** Often a try is not the question itself but something like it (visible cells instead of hidden ones, a model instead of the thing). Then it has an error b² that repeating does not remove. Let r = 1/t² - 1/s², with the relation's error independent of the rehearsal's. n tries and the relation are as exact as n' tries alone, where 1/(b² + σ²/n') = 1/(b² + σ²/n) + r. For b = 0, n' - n = rσ², point 2. For b > 0, n' - n grows with n, and from **n0 = σ² (1 - r b²) / (r b⁴)** on there is no such n': **the relation is worth more than any number of further tries.**
+
+**In words.** If trying is the real thing, knowing gives a head start of fixed length. If trying is only a rehearsal, knowing is worth more the more you have rehearsed, because it can remove an error that rehearsing cannot.
+
+**Pays when** the price of finding, checking and learning to read the relation, per question it is used on, is below its worth in tries times the price of a try.
+
+**Where the formula of point 1 already failed.** On the 1,158 practice tables of TABLES1, with eleven ways, the normal formula put the relations at 0.8 tries; measured were 7.6 [3.5, over 20] ([log](../../../results/TRYWORTH/practice_formula.log)). It also foretold losses far too low (.40 for .49). Real losses are not normal. So point 1 is a rule for the two clean settings, not a calculator for real tables. Point 4 makes a prediction that does not need normal errors; it is tested in [TRYWORTH](../../preregistrations/TRYWORTH.md).
