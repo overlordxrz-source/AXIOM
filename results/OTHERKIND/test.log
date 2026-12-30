@@ -1,0 +1,41 @@
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OTHERKIND\judge.py:28: RuntimeWarning: invalid value encountered in divide
+  s = hit / tot; q = lambda v: (float(v[0]), *np.quantile(v[1:], [.025, .975]).round(3)); worth = np.array([np.interp(s[-1, b], np.r_[0, s[:-1, b]], np.r_[0, np.log2(MANY) + 1]) for b in range(BOOT + 1)]); worth = np.where(worth < 1, worth, 2 ** (worth - 1))  # objects of the home kind that catch as much
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OTHERKIND\judge.py:28: RuntimeWarning: invalid value encountered in divide
+  s = hit / tot; q = lambda v: (float(v[0]), *np.quantile(v[1:], [.025, .975]).round(3)); worth = np.array([np.interp(s[-1, b], np.r_[0, s[:-1, b]], np.r_[0, np.log2(MANY) + 1]) for b in range(BOOT + 1)]); worth = np.where(worth < 1, worth, 2 ** (worth - 1))  # objects of the home kind that catch as much
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OTHERKIND\judge.py:28: RuntimeWarning: invalid value encountered in divide
+  s = hit / tot; q = lambda v: (float(v[0]), *np.quantile(v[1:], [.025, .975]).round(3)); worth = np.array([np.interp(s[-1, b], np.r_[0, s[:-1, b]], np.r_[0, np.log2(MANY) + 1]) for b in range(BOOT + 1)]); worth = np.where(worth < 1, worth, 2 ** (worth - 1))  # objects of the home kind that catch as much
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OTHERKIND\judge.py:28: RuntimeWarning: invalid value encountered in divide
+  s = hit / tot; q = lambda v: (float(v[0]), *np.quantile(v[1:], [.025, .975]).round(3)); worth = np.array([np.interp(s[-1, b], np.r_[0, s[:-1, b]], np.r_[0, np.log2(MANY) + 1]) for b in range(BOOT + 1)]); worth = np.where(worth < 1, worth, 2 ** (worth - 1))  # objects of the home kind that catch as much
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OTHERKIND\judge.py:28: RuntimeWarning: invalid value encountered in divide
+  s = hit / tot; q = lambda v: (float(v[0]), *np.quantile(v[1:], [.025, .975]).round(3)); worth = np.array([np.interp(s[-1, b], np.r_[0, s[:-1, b]], np.r_[0, np.log2(MANY) + 1]) for b in range(BOOT + 1)]); worth = np.where(worth < 1, worth, 2 ** (worth - 1))  # objects of the home kind that catch as much
+lines                              BETTER THAN ONE, NOT THAN TEN  caught by one of another kind 0.157 [0.13,0.19]; home 1:0.08 2:0.14 5:0.26 10:0.36 20:0.46 50:0.57; worth 2.3 [1.8,2.8] home objects; minus ten [-0.24,-0.17] (395695 pairs)
+   after 30                        BETTER THAN ONE, NOT THAN TEN  caught by one of another kind 0.055 [0.04,0.07]; home 1:0.02 2:0.03 5:0.06 10:0.10 20:0.15 50:0.25; worth 4.2 [2.3,7.7] home objects; minus ten [-0.07,-0.01] (186613 pairs)
+     worth after 30 against after 5: NOT SHOWN
+     objects {'.py': 150, '.h': 150, '.json': 150, '.inf': 150, '.txt': 150, '.html': 150, '.yaml': 119} chains 870 different 480
+bytes                              BETTER THAN ONE, TEN OPEN      caught by one of another kind 0.365 [0.23,0.56]; home 1:0.13 2:0.21 5:0.38 10:0.52 20:0.65 50:0.73; worth 4.5 [2.5,15.6] home objects; minus ten [-0.32,+0.05] (11910 pairs)
+   after 30                        BETTER THAN ONE, TEN OPEN      caught by one of another kind 0.226 [0.08,0.59]; home 1:0.02 2:0.04 5:0.11 10:0.18 20:0.28 50:0.46; worth 13.9 [2.6,50.0] home objects; minus ten [-0.17,+0.51] (7436 pairs)
+     worth after 30 against after 5: NOT SHOWN
+     objects {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150} chains 650 different 511
+tables                             TOO FEW                        caught by one of another kind 0.318 [0.16,0.92]; home 1:0.32 2:0.54 5:0.77 10:0.91 20:0.98 50:1.00; worth 1.0 [0.4,19.2] home objects; minus ten [-0.81,+0.11] (607 pairs)
+   after 30                        TOO FEW                        caught by one of another kind 0.500 [nan,nan]; home 1:0.50 2:0.50 5:0.75 10:0.75 20:0.75 50:1.00; worth 2.0 [nan,nan] home objects; minus ten [+nan,+nan] (11 pairs)
+     worth after 30 against after 5: TOO FEW
+     objects {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150} chains 650 different 436
+orders                             NO BETTER THAN ONE             caught by one of another kind 0.318 [0.23,0.46]; home 1:0.29 2:0.47 5:0.74 10:0.87 20:0.96 50:1.00; worth 1.1 [0.8,1.6] home objects; minus ten [-0.62,-0.44] (3723 pairs)
+   after 30                        TOO FEW                        caught by one of another kind 0.152 [nan,nan]; home 1:0.06 2:0.14 5:0.26 10:0.47 20:0.73 50:0.93; worth 2.1 [nan,nan] home objects; minus ten [+nan,+nan] (90 pairs)
+     worth after 30 against after 5: TOO FEW
+     objects {'.py': 150, '.dll': 150, '.cat': 150, '.png': 150, '.gz': 150, '.mui': 150, '.json': 150, '.exe': 150, '.pyc': 150} chains 506 different 433
+lines KINDS SHUFFLED               NO BETTER THAN ONE             caught by one of another kind 0.076 [0.06,0.10]; home 1:0.07 2:0.13 5:0.25 10:0.36 20:0.50 50:0.69; worth 1.1 [0.8,1.4] home objects; minus ten [-0.33,-0.25] (303221 pairs)
+   after 30                        NO BETTER THAN ONE             caught by one of another kind 0.013 [0.01,0.02]; home 1:0.02 2:0.03 5:0.08 10:0.16 20:0.25 50:0.44; worth 0.6 [0.2,1.6] home objects; minus ten [-0.18,-0.11] (133618 pairs)
+     worth after 30 against after 5: NOT SHOWN
+bytes KINDS SHUFFLED               NO BETTER THAN ONE             caught by one of another kind 0.149 [0.09,0.31]; home 1:0.19 2:0.33 5:0.53 10:0.66 20:0.79 50:0.91; worth 0.8 [0.5,1.1] home objects; minus ten [-0.71,-0.31] (2803 pairs)
+   after 30                        TOO FEW                        caught by one of another kind 0.040 [nan,nan]; home 1:0.04 2:0.07 5:0.15 10:0.23 20:0.35 50:0.68; worth 1.1 [nan,nan] home objects; minus ten [+nan,+nan] (280 pairs)
+     worth after 30 against after 5: TOO FEW
+tables KINDS SHUFFLED              TOO FEW                        caught by one of another kind 0.318 [nan,nan]; home 1:0.31 2:0.51 5:0.86 10:0.98 20:1.00 50:1.00; worth 1.0 [nan,nan] home objects; minus ten [+nan,+nan] (183 pairs)
+   after 30                        TOO FEW                        caught by one of another kind nan [nan,nan]; home 1:nan 2:nan 5:nan 10:nan 20:nan 50:nan; worth nan [nan,nan] home objects; minus ten [+nan,+nan] (0 pairs)
+     worth after 30 against after 5: TOO FEW
+orders KINDS SHUFFLED              NO BETTER THAN ONE             caught by one of another kind 0.323 [0.22,0.47]; home 1:0.29 2:0.45 5:0.73 10:0.89 20:0.97 50:1.00; worth 1.2 [0.8,1.7] home objects; minus ten [-0.65,-0.46] (3269 pairs)
+   after 30                        TOO FEW                        caught by one of another kind 0.146 [nan,nan]; home 1:0.08 2:0.12 5:0.33 10:0.58 20:0.83 50:0.96; worth 2.2 [nan,nan] home objects; minus ten [+nan,+nan] (26 pairs)
+     worth after 30 against after 5: TOO FEW
+38 s
+
+real	0m38.534s
