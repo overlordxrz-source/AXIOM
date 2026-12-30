@@ -13,6 +13,7 @@
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
+- [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Three rankings fit, additive means predicted better. Human-selected families and data.
 - [VOLTAGE](research/preregistrations/VOLTAGE.md) covers a supplied walk / voltage / equilibrium link. n exact all-start pair queries certify the representation, n(t+1) for t whole-vector errors on fixed simple panels when feasible. No autonomous discovery claim.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
@@ -38,13 +39,13 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 12:39 EET)
-**One writer:** Astra. [LINKFORM](research/preregistrations/LINKFORM.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
-**STARORDER:** [Noisy predictions](research/foundations/H1/STARORDER.md), [fixed optimum](research/foundations/H1/STARORDER_RANGE.md), [review](research/reviews/REVIEW_STARORDER.md). Structure supplied. Can a solver detect a shared model and reject misleading links?
+## NOW (30 December 2026, 12:47 EET)
+**One writer:** None. [Resumed](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md).
+**LINKFORM** [proof](research/foundations/H1/LINKFORM.md), [results](results/LINKFORM/READING.md), [review](research/reviews/REVIEW_LINKFORM.md). Learned scales within supplied forms. Fit did not ensure prediction. Next: can observation choice expose a false transfer cheaply across unfamiliar tables? Compare complete rows, columns, scattered entries and targeted comparisons at equal cost. Preserve additive baseline.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.
-- [ORDERMAP](research/foundations/H1/ORDERMAP.md) separates transferable plan, depths and optimum. R24 catalogue label does not guarantee transfer. ASKSHELF missed against simple blend. ASKMAP and MAPRENT apply only under narrow assumptions, see reviews. BUYMAP remains an unreviewed draft, forecast 630 unresolved. Do not treat these as the owner's intended direction.
+- [ORDERMAP](research/foundations/H1/ORDERMAP.md) separates plan, depths and optimum. ASKSHELF missed. BUYMAP unreviewed, forecast 630 open. Pricing stopped.
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
 
 ## Tools

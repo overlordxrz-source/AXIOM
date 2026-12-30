@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/overlord/Projects/AXIOM/experiments/LINKFORM/run.py", line 17, in <module>
+    print(json.dumps(run(*source)),flush=True)
+                     ~~~^^^^^^^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/LINKFORM/run.py", line 9, in run
+    result=fit(n,table,name)
+  File "/Users/overlord/Projects/AXIOM/experiments/LINKFORM/solve.py", line 87, in fit
+    trial,conflict=feasible(records,t)
+                   ~~~~~~~~^^^^^^^^^^^
+  File "/Users/overlord/Projects/AXIOM/experiments/LINKFORM/solve.py", line 72, in feasible
+    s.assert_and_track(dot(theta,diff(records,a,b))>=1,name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/z3/z3.py", line 7360, in assert_and_track
+    _z3_assert(isinstance(a, BoolRef), "Boolean expression expected")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/z3/z3.py", line 115, in _z3_assert
+    raise Z3Exception(msg)
+z3.z3types.Z3Exception: Boolean expression expected

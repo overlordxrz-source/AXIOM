@@ -1,0 +1,20 @@
+competition Counter({3: 272})
+midpoint MAE 3463/272 12.7316 max 43 within10 126
+flat MAE 3415/136 25.1103 max 50 within10 56
+row MAE 42247/2040 20.7093 max 352/5 within10 68
+column MAE 2661/170 15.6529 max 839/15 within10 116
+add MAE 9578227/1105680 8.6627 max 178814/4065 within10 177
+reverse MAE 817/68 12.0147 max 63 within10 176
+blend MAE 1155619/130080 8.8839 max 167774/4065 within10 182
+midpoint projected MAE 3463/272 12.73162 improved 0 worse 0 max 43 within10 126
+flat projected MAE 5947/272 21.86397 improved 68 worse 0 max 50 within10 60
+largest gain 26 bounds, row, column (0, 24, 16, 0)
+row projected MAE 16259/816 19.92525 improved 42 worse 0 max 352/5 within10 70
+largest gain 138/5 bounds, row, column (0, 29, 9, 2)
+column projected MAE 20381/1360 14.98603 improved 21 worse 0 max 839/15 within10 121
+largest gain 419/15 bounds, row, column (75, 100, 0, 8)
+add projected MAE 9578227/1105680 8.66275 improved 0 worse 0 max 178814/4065 within10 177
+reverse projected MAE 3135/272 11.52574 improved 17 worse 0 max 56 within10 177
+largest gain 20 bounds, row, column (21, 63, 13, 6)
+blend projected MAE 19602613/2211360 8.86451 improved 1 worse 0 max 167774/4065 within10 183
+largest gain 4291/813 bounds, row, column (21, 63, 13, 6)
