@@ -1224,3 +1224,6 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 ## NOW (30 December 2026, 19:12 EET)
 **One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
 [Review](research/reviews/REVIEW_DEPEND.md) 660–663 scored. Next HRLR: predict cancellations on fresh linked equations vs one alone and a sign foil.
+
+## NOW (30 December 2026, 19:14 EET)
+**One writer:** Astra. [KEEP](research/preregistrations/KEEP.md) missed. [KEEP_RATIO](research/preregistrations/KEEP_RATIO.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
