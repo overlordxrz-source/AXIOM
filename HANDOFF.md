@@ -38,9 +38,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (29 December 2026, 17:28 EET)
-**One writer:** No active writer. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
-**STARORDER:** [Noisy predictions](research/foundations/H1/STARORDER.md), [fixed optimum](research/foundations/H1/STARORDER_RANGE.md), [review](research/reviews/REVIEW_STARORDER.md). Structure supplied. Next: detect whether a shared model fits without reading every pair. Separate average and worst case. Adaptive gap near 2 to 6.7 times input error open.
+## NOW (30 December 2026, 12:39 EET)
+**One writer:** Astra. [LINKFORM](research/preregistrations/LINKFORM.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Continue core research with optional [local library](../AXIOM-Library/HANDOFF.md). Pricing remains stopped.
+**STARORDER:** [Noisy predictions](research/foundations/H1/STARORDER.md), [fixed optimum](research/foundations/H1/STARORDER_RANGE.md), [review](research/reviews/REVIEW_STARORDER.md). Structure supplied. Can a solver detect a shared model and reject misleading links?
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running. Public scientific sources downloaded separately for the library.
