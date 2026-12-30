@@ -42,7 +42,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW (30 December 2026, 19:05 EET)
-**One writer:** Astra. [DEPEND](research/preregistrations/DEPEND.md) scored. [Pair check](research/preregistrations/DEPEND_PAIR.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+**One writer:** Astra. [DEPEND](research/preregistrations/DEPEND.md) scored. [Pair check](research/preregistrations/DEPEND_PAIR.md) under review. [BALANCE](research/preregistrations/BALANCE.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.
