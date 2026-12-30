@@ -1213,3 +1213,7 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 
 ## NOW (30 December 2026, 15:50 EET)
 **One writer:** Astra. [RELAY](research/preregistrations/RELAY.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+
+## NOW (30 December 2026, 15:56 EET)
+**One writer:** Astra. [RELAY review](research/reviews/REVIEW_RELAY.md) done. 657–659 scored. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+**Next HRLR:** infer which symbols vary. Withhold a definition, test abstention vs rejecting every unknown symbol. Keep RELAY failed.
