@@ -1231,3 +1231,11 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 ## NOW (30 December 2026, 19:23 EET)
 **One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
 [KEEP review](research/reviews/REVIEW_KEEP.md) 664–670 scored. Next VC: minimum degree when a ratio must be defined on the target states.
+
+## NOW (30 December 2026, 19:56 EET)
+**One writer:** Astra. [CHART](research/preregistrations/CHART.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+
+### VC detail before TABLES1 (30 December)
+
+- *Structure decides:* F018, F026, F028, SAME_MAP, CARRY1, LOOK2 (partial). [VC background](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). [Joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) hide savings from every pair. KNOWING, LOCAL_LINKS, ONLINE_QUESTIONS, FORETELL, MINIMAL_VIEW, FACTS_AND_METHODS, EXIST_PAY. [Shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md) show how deadlines lose savings. VIEWS2 finds views with exceptions by vote.
+- *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. ~~Never done: look and build pointing to different best methods, either able to win.~~ Superseded by TABLES1 d4a35101. Both can win in disagreements. The advantage in mean loss failed on B.

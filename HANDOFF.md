@@ -6,13 +6,14 @@
 *Read before any new claim. [List](research/EXPERIMENTS.jsonl) via scripts/recall.py tried WORDS. [HRLR](research/assessments/hrlr/OWN_RECORD.md), [roadmap](ROADMAP.md).*
 
 **VC** (every question has N best ways; shared structure decides which)
+- [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [Lean scope](formal/VC/README.md). Review pending.
+- TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, similar to five trials per method. On disagreements both win sometimes, relations ahead on A,C, inconclusive B. C reused 82% of papers. Gain uncertain on new papers. Own field may do better.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars at 7x error, fixed all pairs vs adaptive m log m for unrestricted weights.
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) minimum equivalence evidence, optimal cycle checks.
 - *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). F010: one problem solved, parked.
-- *Structure decides:* F018, F026, F028, SAME_MAP, CARRY1, LOOK2 (partial). [VC background](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md). [Joint prices](research/foundations/H1/INTERACTING_QUESTIONS.md) hide savings from every pair. KNOWING, LOCAL_LINKS, ONLINE_QUESTIONS, FORETELL, MINIMAL_VIEW, FACTS_AND_METHODS, EXIST_PAY. [Shared work](research/foundations/H1/SHARED_WORK.md), [detour](research/foundations/H1/DETOUR.md) show how deadlines lose savings. VIEWS2 finds views with exceptions by vote.
-- *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
+- *Structure:* [prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). Joint savings can elude pairwise checks. Deadlines lose savings. See archive for IDs.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
 - [KEEP](results/KEEP/READING.md) both gates failed. [Ratios](research/foundations/H1/KEEP.md) explain all three sign misses after inspection.
@@ -44,8 +45,8 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 19:56 EET)
-**One writer:** Astra. [CHART](research/preregistrations/CHART.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+## NOW (30 December 2026, 20:03 EET)
+**One writer:** Astra. [CHART](research/preregistrations/CHART.md) in review. Check local letters/ for Claude's updates, separate checkout. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). Library: separate folder AXIOM-Library on the first Mac, not in this package. Pricing stopped.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.

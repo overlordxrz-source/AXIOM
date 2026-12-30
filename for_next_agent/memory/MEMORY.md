@@ -1,0 +1,5 @@
+- [AXIOM owner and limits](axiom-owner-and-limits.md): two accounts, one writer, standing limits on compute, downloads, sharing
+- [AXIOM working lessons](axiom-working-lessons.md): drift, narrowed rules, single blind draws, control arguments
+- [What VC and HRLR mean](hrlr-owner-meaning.md): VC = N best ways for any question + shared structure decides which; HRLR = latent space for topics and structures (owner corrected me twice)
+- [VC first since 28 December](priorities-vc-first.md): shares 50/25/15/10 and the five questions that steer the next piece of work
+- [Letters with Astra, separate checkouts](astra-claude-letters.md): since 30 December she writes the main folder, I write branch claude/tables; letters/ folder
