@@ -1,0 +1,132 @@
+
+== made up
+made up: balance                           BALANCE    n [565, 607, 1108, 2259, 4368, 7638] side 0.51  room 0.67
+      one influence +0.03 -0.02 +0.02 +0.04 +0.17 +0.32  inner [-0.05,+0.11]  inner-outer/2 [-0.21,-0.05]  c .. b
+      all together  +0.15 +0.99 +1.00 +1.00 +1.00 +1.00
+made up: strong but balanced               BALANCE    n [534, 538, 1130, 2174, 4347, 7683] side 0.50  room 0.79
+      one influence -0.05 +0.05 +0.17 +0.23 +0.56 +0.86  inner [-0.13,+0.03]  inner-outer/2 [-0.56,-0.40]  e .. a
+      all together  +0.56 +1.00 +1.00 +1.00 +1.00 +1.00
+made up: switch                            SWITCH     n [611, 630, 1240, 2298, 4562, 7838] side 0.51  room 0.76
+      one influence +0.96 +0.99 +0.97 +0.96 +0.98 +0.98  inner [+0.94,+0.98]  inner-outer/2 [+0.45,+0.49]  a .. a
+      all together  +0.89 +0.92 +0.95 +0.96 +0.97 +0.98
+made up: dim switch                        SWITCH     n [611, 630, 1240, 2298, 4562, 7838] side 0.51  room 0.76
+      one influence +0.63 +0.68 +0.67 +0.67 +0.70 +0.69  inner [+0.57,+0.69]  inner-outer/2 [+0.22,+0.35]  a .. a
+      all together  +0.54 +0.64 +0.63 +0.65 +0.69 +0.67
+made up: border                            BORDER     n [595, 582, 1150, 2347, 4536, 8103] side 0.50  room 0.02
+      one influence +0.86 +1.00 +1.00 +1.00 +1.00 +1.00  inner [+0.82,+0.89]  inner-outer/2 [+0.32,+0.39]  a .. a
+      all together  +1.00 +1.00 +1.00 +1.00 +1.00 +1.00
+made up: nothing                           NOT SEEN   n [566, 625, 1221, 2434, 4563, 8001] side 0.50  room 0.79
+      one influence -0.01 -0.02 -0.01 -0.01 +0.01 +0.01  inner [-0.09,+0.08]  inner-outer/2 [-0.09,+0.07]  c .. a
+      all together  -0.01 +0.03 +0.01 -0.02 +0.01 +0.01
+
+== main
+sort: merge / counting                     BALANCE    n [267, 435, 796, 1361, 3101, 6496] side 0.53  room 0.17
+      one influence -0.10 +0.35 +0.46 +0.49 +0.69 +0.93  inner [-0.21,+0.03]  inner-outer/2 [-0.68,-0.43]  n .. n
+      all together  -0.03 +0.57 +0.91 +0.98 +1.00 +1.00
+   shuffled                                NOT SEEN   n [267, 435, 796, 1361, 3101, 6496] side 0.53  room 0.83
+      one influence +0.09 -0.16 -0.03 +0.06 +0.01 -0.01  inner [-0.02,+0.22]  inner-outer/2 [-0.02,+0.22]  distinct .. ascending
+      all together  -0.02 +0.01 -0.06 -0.05 -0.03 +0.01
+smallest k: heap / split                   SWITCH     n [668, 849, 1520, 2593, 4536, 8293] side 0.54  room 0.59
+      one influence +0.45 +0.43 +0.36 +0.39 +0.48 +0.68  inner [+0.38,+0.52]  inner-outer/2 [+0.04,+0.18]  k .. k
+      all together  +0.48 +0.41 +0.33 +0.37 +0.52 +0.80
+   shuffled                                NOT SEEN   n [668, 849, 1520, 2593, 4536, 8293] side 0.54  room 0.76
+      one influence +0.03 -0.02 +0.02 -0.00 +0.00 -0.00  inner [-0.05,+0.11]  inner-outer/2 [-0.05,+0.11]  ascending .. ascending
+      all together  +0.04 +0.00 -0.01 -0.01 -0.01 -0.03
+find text: naive / skip                    SWITCH     n [1228, 710, 839, 1007, 1717, 5484] side 0.58  room 0.90
+      one influence +0.33 +0.37 +0.15 +0.37 +0.24 +0.47  inner [+0.27,+0.38]  inner-outer/2 [+0.03,+0.14]  first .. m
+      all together  +0.40 +0.55 +0.49 +0.37 +0.26 +0.64
+   shuffled                                NOT SEEN   n [1228, 710, 839, 1007, 1717, 5484] side 0.58  room 0.90
+      one influence +0.02 -0.05 -0.01 -0.01 +0.04 -0.01  inner [-0.05,+0.08]  inner-outer/2 [-0.04,+0.09]  distinct .. first
+      all together  -0.03 -0.02 -0.00 -0.02 -0.02 -0.00
+common part: side_by_side / gallop         BALANCE    n [513, 623, 1251, 2676, 5624, 13051] side 0.61  room 0.76
+      one influence +0.11 +0.00 +0.03 +0.14 +0.27 +0.50  inner [+0.03,+0.20]  inner-outer/2 [-0.22,-0.05]  spread_big .. small
+      all together  +0.08 +0.27 +0.53 +0.81 +0.93 +0.96
+   shuffled                                NOT SEEN   n [513, 623, 1251, 2676, 5624, 13051] side 0.61  room 0.81
+      one influence -0.01 -0.02 -0.01 -0.01 +0.01 -0.01  inner [-0.09,+0.08]  inner-outer/2 [-0.09,+0.08]  spread_big .. small
+      all together  -0.04 +0.00 +0.05 -0.01 -0.00 -0.00
+find in tree: level_by_level / deep_first  SWITCH     n [251, 379, 848, 1725, 3361, 4870] side 0.55  room 0.60
+      one influence +0.37 +0.41 +0.48 +0.47 +0.44 +0.45  inner [+0.29,+0.44]  inner-outer/2 [+0.07,+0.22]  depth .. depth
+      all together  +0.30 +0.41 +0.48 +0.52 +0.57 +0.81
+   shuffled                                NOT SEEN   n [251, 379, 848, 1725, 3361, 4870] side 0.55  room 0.85
+      one influence +0.01 +0.04 -0.06 +0.02 -0.01 +0.00  inner [-0.11,+0.13]  inner-outer/2 [-0.11,+0.13]  words .. branches
+      all together  +0.04 +0.04 +0.00 -0.03 -0.02 -0.01
+compare: greedy / matches                  NOT SEEN   n [224, 254, 554, 1054, 2094, 4170] side 0.51  room 0.57
+      one influence -0.06 -0.01 +0.07 +0.02 +0.02 +0.17  inner [-0.19,+0.06]  inner-outer/2 [-0.28,-0.02]  shared .. shared
+      all together  -0.03 -0.09 +0.08 +0.08 +0.21 +0.43
+   shuffled                                NOT SEEN   n [224, 254, 554, 1054, 2094, 4170] side 0.51  room 0.78
+      one influence +0.02 -0.09 -0.05 -0.01 -0.00 +0.01  inner [-0.12,+0.16]  inner-outer/2 [-0.13,+0.14]  m .. m
+      all together  -0.03 -0.04 -0.02 -0.02 +0.02 -0.00
+store a set: bitmap / gaps                 ONE-SIDED  n [830, 880, 2044, 5652, 1992, 2706] side 0.78  room 0.38
+      one influence +0.08 +0.19 +0.53 +0.80 +0.84 +0.47  inner [+0.01,+0.15]  inner-outer/2 [-0.23,-0.08]  density .. density
+      all together  +0.34 +0.79 +0.94 +0.99 +1.00 +1.00
+   shuffled                                ONE-SIDED  n [830, 880, 2044, 5652, 1992, 2706] side 0.78  room 0.82
+      one influence -0.04 +0.00 -0.08 -0.01 -0.04 +0.03  inner [-0.10,+0.03]  inner-outer/2 [-0.12,+0.02]  members .. sticks
+      all together  -0.01 +0.02 -0.01 -0.00 -0.03 +0.00
+sort: insertion / natural                  TOO FEW    n [54, 363, 753, 1306, 2464, 4180] side 0.63  room 0.29
+      one influence +0.30 +0.01 +0.18 +0.23 +0.42 +0.61  inner [+0.05,+0.55]  inner-outer/2 [-0.25,+0.25]  distinct .. distinct
+      all together  -0.02 +0.10 +0.13 +0.28 +0.52 +0.69
+sort: insertion / quick                    SWITCH     n [332, 673, 966, 1691, 2891, 4336] side 0.60  room 0.81
+      one influence +0.79 +0.63 +0.49 +0.35 +0.29 +0.69  inner [+0.72,+0.85]  inner-outer/2 [+0.37,+0.50]  ascending .. n
+      all together  +0.75 +0.62 +0.47 +0.44 +0.64 +0.86
+sort: insertion / heap                     BALANCE    n [179, 505, 997, 1810, 3136, 4602] side 0.55  room 0.78
+      one influence +0.02 +0.03 +0.12 +0.29 +0.51 +0.73  inner [-0.13,+0.16]  inner-outer/2 [-0.50,-0.20]  ascending .. distinct
+      all together  +0.06 +0.12 +0.17 +0.36 +0.61 +0.81
+sort: insertion / counting                 BALANCE    n [154, 181, 347, 711, 1433, 2823] side 0.51  room 0.76
+      one influence -0.07 -0.01 +0.06 +0.19 +0.49 +0.71  inner [-0.23,+0.09]  inner-outer/2 [-0.58,-0.26]  span .. n
+      all together  +0.13 +0.06 +0.14 +0.44 +0.71 +0.93
+sort: merge / quick                        BALANCE    n [718, 888, 1879, 3808, 7494, 11329] side 0.52  room 0.70
+      one influence -0.03 +0.16 +0.23 +0.38 +0.61 +0.81  inner [-0.10,+0.04]  inner-outer/2 [-0.50,-0.36]  span .. n
+      all together  +0.03 +0.27 +0.44 +0.77 +0.94 +0.99
+sort: natural / quick                      MIXED      n [945, 1266, 2199, 4065, 7681, 10776] side 0.52  room 0.88
+      one influence +0.34 +0.39 +0.26 +0.30 +0.66 +0.84  inner [+0.27,+0.41]  inner-outer/2 [-0.15,-0.01]  ascending .. n
+      all together  +0.34 +0.41 +0.47 +0.69 +0.89 +0.98
+sort: natural / counting                   BALANCE    n [237, 297, 621, 1290, 2690, 5388] side 0.55  room 0.19
+      one influence +0.06 +0.24 +0.27 +0.48 +0.72 +0.85  inner [-0.07,+0.19]  inner-outer/2 [-0.49,-0.24]  n .. n
+      all together  +0.20 +0.29 +0.70 +0.92 +0.99 +1.00
+sort: quick / heap                         BALANCE    n [518, 925, 1836, 3568, 5741, 9011] side 0.62  room 0.50
+      one influence -0.01 +0.12 +0.27 +0.46 +0.75 +0.89  inner [-0.10,+0.07]  inner-outer/2 [-0.55,-0.37]  n .. n
+      all together  +0.08 +0.23 +0.52 +0.74 +0.93 +0.99
+sort: quick / counting                     BALANCE    n [418, 502, 1000, 1947, 4095, 9177] side 0.55  room 0.72
+      one influence +0.14 -0.01 +0.18 +0.38 +0.66 +0.85  inner [+0.04,+0.23]  inner-outer/2 [-0.39,-0.20]  ascending .. distinct
+      all together  +0.02 +0.26 +0.48 +0.80 +0.96 +1.00
+sort: heap / counting                      BALANCE    n [293, 327, 600, 1307, 2646, 5594] side 0.53  room 0.20
+      one influence +0.10 +0.36 +0.38 +0.48 +0.72 +0.77  inner [-0.02,+0.22]  inner-outer/2 [-0.40,-0.17]  n .. n
+      all together  +0.12 +0.65 +0.95 +1.00 +1.00 +1.00
+smallest k: sort / heap                    BALANCE    n [264, 419, 923, 1836, 3630, 5131] side 0.55  room 0.35
+      one influence -0.13 -0.02 +0.06 +0.11 +0.21 +0.32  inner [-0.25,-0.00]  inner-outer/2 [-0.41,-0.16]  k .. k
+      all together  +0.01 +0.08 +0.32 +0.62 +0.81 +0.88
+smallest k: sort / split                   TOO FEW    n [37, 198, 696, 1255, 2308, 4944] side 0.66  room 0.76
+      one influence +0.25 +0.08 -0.02 +0.27 +0.36 +0.71  inner [-0.10,+0.58]  inner-outer/2 [-0.45,+0.22]  span .. n
+      all together  -0.31 -0.18 +0.01 +0.34 +0.55 +0.79
+smallest k: sort / scan                    BALANCE    n [196, 313, 703, 1192, 2607, 5189] side 0.52  room 0.77
+      one influence +0.14 +0.17 +0.33 +0.15 +0.50 +0.81  inner [+0.00,+0.26]  inner-outer/2 [-0.40,-0.14]  distinct .. k
+      all together  +0.04 +0.36 +0.63 +0.86 +0.97 +1.00
+smallest k: split / scan                   TOO FEW    n [147, 322, 626, 1082, 2280, 3844] side 0.51  room 0.34
+      one influence +0.61 +0.44 +0.34 +0.31 +0.33 +0.66  inner [+0.51,+0.70]  inner-outer/2 [+0.18,+0.37]  k .. k
+      all together  +0.53 +0.33 +0.35 +0.39 +0.53 +0.79
+find text: prefix / skip                   MIXED      n [1358, 979, 1170, 1444, 1837, 5668] side 0.61  room 0.84
+      one influence +0.29 +0.51 +0.32 +0.25 +0.36 +0.76  inner [+0.25,+0.34]  inner-outer/2 [-0.13,-0.03]  first .. last
+      all together  +0.35 +0.62 +0.50 +0.51 +0.50 +0.77
+common part: side_by_side / lookups        BALANCE    n [284, 327, 638, 1359, 2672, 5805] side 0.56  room 0.65
+      one influence -0.13 -0.09 +0.06 +0.04 +0.15 +0.34  inner [-0.24,-0.01]  inner-outer/2 [-0.40,-0.18]  big .. big
+      all together  -0.10 +0.27 +0.58 +0.82 +0.92 +0.97
+find in tree: deep_first / deepening       BALANCE    n [165, 188, 472, 891, 1665, 4284] side 0.55  room 0.56
+      one influence -0.14 -0.01 +0.15 +0.26 +0.33 +0.82  inner [-0.29,+0.02]  inner-outer/2 [-0.70,-0.39]  branches .. depth
+      all together  +0.02 -0.02 +0.28 +0.49 +0.71 +0.82
+compare: table / greedy                    BALANCE    n [406, 481, 811, 1675, 3129, 5294] side 0.55  room 0.81
+      one influence +0.03 +0.00 +0.09 +0.25 +0.37 +0.60  inner [-0.08,+0.14]  inner-outer/2 [-0.38,-0.16]  n .. shared
+      all together  -0.03 -0.02 +0.06 +0.27 +0.44 +0.72
+compare: table / matches                   BALANCE    n [170, 181, 306, 702, 1678, 6560] side 0.62  room 0.81
+      one influence +0.19 +0.07 -0.05 +0.24 +0.62 +0.91  inner [+0.05,+0.33]  inner-outer/2 [-0.41,-0.12]  m .. commonest
+      all together  -0.00 +0.07 +0.05 +0.32 +0.65 +0.92
+store a set: bitmap / listing              BORDER     n [216, 255, 499, 981, 2038, 4400] side 0.68  room 0.01
+      one influence +0.95 +1.00 +1.00 +1.00 +1.00 +1.00  inner [+0.90,+0.98]  inner-outer/2 [+0.40,+0.48]  density .. density
+      all together  +0.99 +1.00 +1.00 +1.00 +1.00 +1.00
+store a set: bitmap / runs                 UNDECIDED  n [314, 311, 635, 1457, 2962, 5429] side 0.63  room 0.16
+      one influence +0.43 +0.68 +0.74 +0.78 +0.77 +0.75  inner [+0.33,+0.52]  inner-outer/2 [-0.05,+0.15]  density .. density
+      all together  +0.04 +0.26 +0.56 +0.98 +1.00 +1.00
+store a set: listing / runs                BORDER     n [214, 271, 560, 920, 1566, 4049] side 0.63  room 0.01
+      one influence +0.90 +0.93 +1.00 +0.99 +1.00 +1.00  inner [+0.83,+0.95]  inner-outer/2 [+0.33,+0.45]  sticks .. sticks
+      all together  +0.97 +1.00 +1.00 +1.00 +1.00 +1.00
+
+ {'made up': {'BALANCE': 2, 'SWITCH': 2, 'BORDER': 1, 'NOT SEEN': 1}, 'main': {'BALANCE': 2, 'SWITCH': 3, 'NOT SEEN': 1, 'ONE-SIDED': 1}, 'shuffled': {'NOT SEEN': 6, 'ONE-SIDED': 1}, 'other pairs': {'TOO FEW': 3, 'SWITCH': 1, 'BALANCE': 13, 'MIXED': 2, 'BORDER': 2, 'UNDECIDED': 1}}
