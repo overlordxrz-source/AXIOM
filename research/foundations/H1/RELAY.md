@@ -13,7 +13,7 @@ Consider x' = F(x) ≠ 0 as a rational function over K, the rationals with any f
 
 Any nonzero constant velocity can be rescaled to one for free. A map need only be invertible locally at the evaluation point. It may merge states globally. Exclude singularities, equilibria and points where the inverse branch fails. Formal identities hold for generic parameters. Specializing parameters can change the answer.
 
-This distinction is classical. See [Noordman, van der Put and Top, §2, exact and exponential types](https://www.math.rug.nl/~top/AutonomDiffEqs.pdf#page=2) for the broader differential-form formulation. We restrict coefficients to K and give the elementary decision and cost arguments used here. No historical priority claim.
+This distinction is classical. See [Noordman, van der Put and Top, §2, exact and exponential types](https://www.math.rug.nl/~top/AutonomDiffEqs.pdf#page=3) for the broader differential-form formulation. We restrict coefficients to K and give the elementary decision and cost arguments used here. No historical priority claim.
 
 ## Exact decision and minimum degree
 

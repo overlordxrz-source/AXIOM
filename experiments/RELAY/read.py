@@ -1,4 +1,4 @@
-"""Narrow, fail-closed grammar. Library text is data, never Python."""
+"""Narrow grammar for exploratory extraction. Review source notation manually. Library text is data, never Python."""
 import re,sqlite3,zlib
 from pathlib import Path
 import sympy as s
@@ -47,6 +47,8 @@ def parse(form):
     require(len(hits)==1 and form.count('=')==1,'multiple')
     y,t=hits[0].groups()
     require(y!=t and len(form)<=144,'scope')
+    require('@' not in form,'notation')
+    require(not re.search(r'\d(?:\s|\\[,;! ])+\d',form),'notation')
     f=re.sub(DER,'@',form)
     f=re.sub(r'\\(?:label|tag)\{[^{}]*\}|\\(?:nonumber|displaystyle|left|right)\b|\\[,;! ]','',f)
     f=re.sub(r'\\(?:cdot|times)\b','*',f).replace('−','-').replace(' ','').strip().rstrip('.,')
@@ -89,7 +91,7 @@ def parse(form):
                 take()
             sign=-1 if brace and tokens[0]=='-' and take() else 1
             e=take()
-            require(e.isdigit() and 1<=int(e)<=6,'power')
+            require(e.isdigit() and (brace or len(e)==1) and 1<=int(e)<=6,'power')
             if brace:
                 require(take()=='}')
             require(not v.has(deriv) and s.count_ops(v)<7,'power')

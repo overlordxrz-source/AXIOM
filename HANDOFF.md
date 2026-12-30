@@ -14,6 +14,7 @@
 - *Over fields:* [looked at](research/assessments/2026-12-28_CROSSING_LOOK.md): "always the same method" did as well as the build. **Never done: look and build pointing to different best methods, either able to win.**
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
+- [RELAY](results/RELAY/READING.md) two physics laws, rational maps. Exact on frozen symbols. Context errors, no natural rejection, gate failed.
 - [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Three rankings fit, additive means predicted better. Human-selected families and data.
 - [VOLTAGE](research/preregistrations/VOLTAGE.md) covers a supplied walk / voltage / equilibrium link. n exact all-start pair queries certify the representation, n(t+1) for t whole-vector errors on fixed simple panels when feasible. No autonomous discovery claim.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
@@ -40,8 +41,9 @@
 - *Yardstick:* [honest machines lose right early answers too; fair rival: an output set right](research/foundations/DING/REACHED_AND_LOST.md). LOST1: none after round one. [LOST2](results/LOST2/READING.md): not shown, the reader was blind; the last state holds more than is written.
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
-## NOW (30 December 2026, 15:50 EET)
-**One writer:** Astra. [RELAY](research/preregistrations/RELAY.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+## NOW (30 December 2026, 15:56 EET)
+**One writer:** Astra. [RELAY review](research/reviews/REVIEW_RELAY.md) done. 657–659 scored. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
+**Next HRLR:** infer which symbols vary. Withhold a definition, test abstention vs rejecting every unknown symbol. Keep RELAY failed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 [Prior batch](research/assessments/2026-12-29_AXIOM.md) · [founding questions](research/directives/2026-12-28_VC_MATHEMATICS_OF_CONNECTING_QUESTIONS.md). No AXIOM job running.

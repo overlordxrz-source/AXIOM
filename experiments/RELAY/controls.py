@@ -10,7 +10,8 @@ for f in (r'2\frac{dz}{dt}=2z(1-z)',r'\frac{dz}{dt}=z-z^2'):
     else:
         assert s.cancel(g-x*(1-x))==0
 assert parse(r'\frac{dz}{dt}=\frac{1}{z}')==1/x
-for bad in (r'\frac{dz}{dt}=t',r'\frac{dz}{dt}=\sin z',r'\frac{dz}{dt}=z=1',
+for bad in (r'\frac{dz}{dt}=2\,3z',r'\frac{dz}{dt}=2@+1',r'\frac{dz}{dt}=a^02',
+            r'\frac{dz}{dt}=t',r'\frac{dz}{dt}=\sin z',r'\frac{dz}{dt}=z=1',
             r'\frac{dz}{dt}=z/2z',r'\frac{dz}{dt}=z^0'):
     try:
         parse(bad)

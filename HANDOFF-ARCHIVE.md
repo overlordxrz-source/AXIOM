@@ -1210,3 +1210,6 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 **One writer:** Astra. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
 [PANEL review](research/reviews/REVIEW_PANEL.md) passed. Targeting missed. 652–656 scored.
 **Next HRLR:** infer a link from library sources. Charge for the map. Require an unseen prediction, deceptive near-match and wording rival.
+
+## NOW (30 December 2026, 15:50 EET)
+**One writer:** Astra. [RELAY](research/preregistrations/RELAY.md) registered. [Owner resumed AXIOM](research/directives/2026-12-29_LIBRARY_RETURN.md). [Library](../AXIOM-Library/HANDOFF.md). Pricing stopped.
