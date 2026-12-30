@@ -47,7 +47,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 00:12):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean installed, no Mathlib. FILEWAYS closed. Next: VOLTAGE panel rule in Lean; then CONTINUE_HERE.md section 7, points 2 to 4. **Mac, 30 December, 20:03:**
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 00:12):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean installed, no Mathlib. FILEWAYS closed. Next, proposed to the owner: CONTINUE_HERE.md section 7, point 4 (yes-or-no laws at near-ties, on paper). VOLTAGE in Lean waits: needs linear algebra without Mathlib. **Mac, 30 December, 20:03:**
 Astra writes the main folder there. Library: AXIOM-Library, Mac only. Pricing stopped.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
