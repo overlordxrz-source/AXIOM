@@ -1,0 +1,7 @@
+PROVED
+'AxiomBalance.loop_test' depends on axioms: [propext, Classical.choice]
+'AxiomBalance.one_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomBalance.bridge_matters' does not depend on any axioms
+'AxiomBalance.loop_test_conn' depends on axioms: [propext, Classical.choice]
+wrong version refused: connection dropped
+wrong version refused: return ratio not inverse

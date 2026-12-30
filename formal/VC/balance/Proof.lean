@@ -84,7 +84,24 @@ theorem bridge_matters : BridgeMatters := by
   rw [hc, hc, h1, ← assoc] at h2
   exact hxy (cancel h2)
 
+/-- Added after a blind reading of the statement: connection alone is enough; no return edge or inverse ratio is needed. -/
+theorem loop_test_conn (V G : Type) [Grp G] (E : V → V → Prop) (r : V → V → G) (o : V) (conn : ∀ a b, Nonempty (Walk E a b)) :
+    (∃ p, Weights E r p) ↔ ∀ (a : V) (w : Walk E a a), prod r w = one := by
+  constructor
+  · intro ⟨p, hp⟩ a w
+    exact cancel (c := p a) ((along hp w).symm.trans (mul_one _).symm)
+  · intro H
+    refine ⟨fun v => prod r (Classical.choice (conn o v)), fun a b h => ?_⟩
+    obtain ⟨v⟩ := conn b o
+    have h1 := H o ((Classical.choice (conn o a)).append (.cons h v))
+    have h2 := H o ((Classical.choice (conn o b)).append v)
+    rw [prod_append, prod, ← assoc] at h1
+    rw [prod_append] at h2
+    have h3 := congrArg (fun x => mul x (inv (prod r v))) (h2.trans h1.symm)
+    simpa only [assoc, mul_inv, mul_one] using h3
+
 end AxiomBalance
 #print axioms AxiomBalance.loop_test
 #print axioms AxiomBalance.one_scale
 #print axioms AxiomBalance.bridge_matters
+#print axioms AxiomBalance.loop_test_conn
