@@ -1,6 +1,7 @@
 """Clean number tables from the local library (read only). usage: extract.py dev|test|wide part parts out.pkl [seen.pkl,...]
 dev = spans with id % 16 in (0, 1), the slice already looked at; test = all others, minus papers seen in dev. Nothing is scored here.
-wide (added 30 December after counting, before any verdict) = passages with id % 16 > 1 of papers that gave no table to the files named last."""
+wide (added 30 December after counting, before any verdict) = passages with id % 16 > 1 of papers that gave no table to the files named last.
+second (added after the verdicts on A and B) = one other table, never scored, from papers that gave no table to the seen slice; files named last: dev0,dev1 first, then all others."""
 import sqlite3, zlib, re, sys, collections, time, pickle, hashlib
 import numpy as np
 which, part, parts, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
@@ -33,7 +34,8 @@ def tables(x):
             run = []
         pos += len(line)
 d = sqlite3.connect('file:/Users/overlord/Projects/AXIOM-Library/data/pass.db?mode=ro', uri=True); t0 = time.time()
-dev_docs = {r[0] for r in d.execute('select distinct doc from spans where id%16 in (0,1)')} if which == 'test' else {r['doc'] for f in sys.argv[5].split(',') for r in pickle.load(open(f, 'rb'))} if which == 'wide' else set()
+dev_docs = {r[0] for r in d.execute('select distinct doc from spans where id%16 in (0,1)')} if which == 'test' else {r['doc'] for f in sys.argv[5].split(',') for r in pickle.load(open(f, 'rb'))} if which == 'wide' else {r['doc'] for f in sys.argv[5].split(',')[:2] for r in pickle.load(open(f, 'rb'))} if which == 'second' else set()
+used = {r['h'] for f in sys.argv[5].split(',') for r in pickle.load(open(f, 'rb'))} if which == 'second' else set()
 cond = 's.id%16 in (0,1)' if which == 'dev' else 's.id%16>1'
 res = {}; seen = set(); cnt = collections.Counter()
 for sid, doc, blob, field, kind in d.execute(f"select s.id,s.doc,s.text,d.field,d.kind from spans s join docs d on s.doc=d.id where {cond} and (s.doc%?)=?", (parts, part)):
@@ -49,6 +51,7 @@ for sid, doc, blob, field, kind in d.execute(f"select s.id,s.doc,s.text,d.field,
         ok = [j for j in ok if len({v[j] for v in V}) >= 3][:15]
         if len(ok) < 4: continue
         X = np.array([[v[j] for j in ok] for v in V]); h = hashlib.md5(np.sort(X.ravel()).tobytes()).hexdigest(); cnt['tables'] += 1
+        if h in used: cnt['scored before'] += 1; continue
         if h in seen: cnt['same numbers again'] += 1; continue
         seen.add(h); raw = [[r[j] for j in ok] for r in body]
         words = ' '.join([x[max(0, start - 300):start]] + head + [r[0] for r in body if val(r[0]) is None])
