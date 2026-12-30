@@ -238,8 +238,8 @@ def refuse(tool, inp, cwd=ROOT, closed=None):
     if tool not in ("Grep", "Bash"):
         return None
     closed = closed_files() if closed is None else closed
-    full = [os.path.join(ROOT, f) for f in closed]
-    under = lambda d: [f for f in full if f == d or f.startswith(d.rstrip("/") + "/")]
+    full = [os.path.normpath(os.path.join(ROOT, f)) for f in closed]
+    under = lambda d: [f for f in full if f == d or f.startswith(d.rstrip(os.sep) + os.sep)]
     fits = lambda f, pats: any(fnmatch.fnmatch(os.path.basename(f), x) or fnmatch.fnmatch(f, "*" + x) for x in pats)
     if tool == "Grep":
         g = [x for x in [inp.get("glob")] if x]
@@ -301,10 +301,12 @@ def refuse(tool, inp, cwd=ROOT, closed=None):
         targets = [t for x in plain for t in (glob.glob(os.path.join(cwd, os.path.expanduser(x))) or [os.path.join(cwd, os.path.expanduser(x))])]
         if whole and not [x for x in plain if x != "--"]:
             targets = [cwd]
+        if not whole and any(fnmatch.fnmatch(f, os.path.normpath(os.path.join(cwd, os.path.expanduser(x)))) for f in full for x in plain):
+            return "This command would open a closed file." + TIP      # also when a package leaves the closed files out
         for t in map(os.path.normpath, targets):
             if FORBIDDEN.search(os.path.basename(t)) and not (whole and fits(t, skip)):
                 return "This command would open a closed file." + TIP
-            if whole and [f for f in under(t) if not fits(f, skip) and (not only or fits(f, only)) and not any(fnmatch.fnmatch(d, x) for d in os.path.relpath(f, t).split("/")[:-1] for x in dirs)]:
+            if whole and [f for f in under(t) if not fits(f, skip) and (not only or fits(f, only)) and not any(fnmatch.fnmatch(d, x) for d in os.path.relpath(f, t).split(os.sep)[:-1] for x in dirs)]:
                 return "This search would open closed files." + TIP
     return None
 
@@ -390,7 +392,7 @@ def selftest():
             print("FAILED:", what)
             sys.exit(1)
     b = lambda s: refuse("Bash", dict(command=s))
-    for s in ("cat research/reviews/REVIEW_LOOP_DESIGN.md", "grep -rn foo research", "grep -rIn -i 'a b' .", "rg memory", "sed -n 1,5p experiments/loop/SEAL.md", "cd ~/Projects/AXIOM; grep -r x experiments/ | head",
+    for s in ("cat research/reviews/REVIEW_LOOP_DESIGN.md", "grep -rn foo research", "grep -rIn -i 'a b' .", "rg memory", "sed -n 1,5p experiments/loop/SEAL.md", "cd '" + ROOT.replace(os.sep, "/") + "'; grep -r x experiments/ | head",
               "head -3 research/reviews/*.md", "git grep links", "cat experiments/loop3/LIVE2.md", "grep -rn foo research | grep -v REVIEW_LOOP_DESIGN", "cd research; grep -r 'a|b' reviews", "grep -rIl -i 'x\\|y' . --include='*.md' --exclude-dir=.git", "git show HEAD:experiments/loop/SEAL.md", "for f in 1; do cat experiments/loop/SEAL.md; done"):
         ok(b(s), "must be refused: " + s)
     for s in ("grep -rIn --exclude=REVIEW_LOOP_DESIGN.md --exclude=SEAL.md --exclude='LIVE2*' foo research", "cat HANDOFF.md", "grep -n foo HANDOFF.md", "git log --oneline | head", "grep -rn foo experiments/pairs", "python3 scripts/recall.py SEAL",
@@ -463,7 +465,7 @@ def main(a):
     elif a[0] in ("brief", "guard") and len(a) == 1:
         try:
             import select      # a pipe that stays open and silent must not hold the brief up (it did, 26 December)
-            d = json.loads(sys.stdin.read() or "{}") if not sys.stdin.isatty() and select.select([sys.stdin], [], [], 2)[0] else {}
+            d = json.loads(sys.stdin.read() or "{}") if not sys.stdin.isatty() and (os.name == "nt" or select.select([sys.stdin], [], [], 2)[0]) else {}      # Windows: select knows only sockets
             if a[0] == "brief":
                 print(brief(d.get("transcript_path"), d.get("source", "")))
             else:
