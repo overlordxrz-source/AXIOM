@@ -1,6 +1,7 @@
 # CONTEXT1: does the project see its own earlier work before it starts something? (31 December 2026)
 **Question (owner, 31 December, 22:13):** how do we make sure that what is being done now has not been done, and that an A already solved is not forgotten when we are stuck on B and C lies behind it? Words: [directive](../../research/directives/2026-12-31_CONTEXT_PROBLEM_AGAIN.md).
-**Status:** measured on past cases; the tool was chosen among five variants on the same cases, so expect a little less on new ones. Review: see the end.
+**Answer: read the whole list, do not search it.** Two fresh agents who read all 263 lines once recognised **36 of 36** old ideas put in other words. The best search I could build found 15, the old one 6.
+**Status:** [reviewed](../../research/reviews/REVIEW_CONTEXT1.md) by a fresh agent, whose fresh test broke my first headline (that the new search is the cure). The reading test below came after the review and is not reviewed.
 
 ## What was wrong
 1. **The automatic parts never ran on this PC.** The start page and the lock on closed files load only when a session starts in the AXIOM folder. The app starts sessions in Downloads. In this session a Read of a made-up SEAL.md was not refused, and no session record in that folder shows the start page being put in by itself.
@@ -13,10 +14,20 @@
 - `recall.py before "sentence"`: closed lines first (all of them, by name), then the nearest work from index, full notes and the links between notes, split into "holds" and "did not work", then open questions touched.
 - `recall.py links NAME`: what a result rests on and what was built on it. Read from the notes, kept by nobody.
 - `research/MAP.jsonl`, `recall.py open`, `unlocks NAME`: closed lines with who closed them and what reopens them; open questions with what they need. READY, WAITS or BLOCKED is computed. Every line carries a quote that `check` looks up, so a line whose source changes is reported.
-- The commit check refuses a registration, or a new folder in experiments/, that does not mention the two nearest closed lines and four nearest works. It checks this itself and does not trust a sentence saying "I looked". When a result changes status, it prints which open questions needed it.
-- `recall.py all`: the whole list, about 25,000 tokens, small enough to be read.
+- The commit check refuses a newly added registration or folder in experiments/ if the whole list was not made ready in the last 12 hours, or if the text says nothing about the two nearest closed lines and four nearest works. It checks that names and reasons stand there, not that anybody thought about them, and it does not see work that only lands in results/ or in an old folder. When a result changes status, it prints which open questions needed it.
+- `recall.py all`: writes the whole list to one file, about 25,000 tokens, to be read once per session.
 
-## Measured (42 links seen too late; only notes that existed on that day)
+## The deciding test: an old idea in new words
+36 past pieces of work drawn by lot (12 by the reviewer, 24 by me), each reworded by an agent as a new proposal, without its typical words. Is the original shown or named?
+|way|reviewer's 12|24 more|all|
+|---|---|---|---|
+|old lookup, eight lines|0|6|6 of 36|
+|new `before`, twelve lines and closed ones|3|12|15 of 36|
+|a fresh agent that read the whole list once (two agents, two models, under 20 seconds each)|12, 12|24, 24|**36 of 36, both**|
+
+I checked which files the readers opened: only the list and the proposals. *Limits:* every proposal had an original, so false alarms were not tested; each was one clear sentence, real ideas are vaguer; what has no line in the list cannot be recognised. The list grows: at four times its size it is about 100,000 tokens, still readable, later not.
+
+## Measured before the review (42 links seen too late; only notes that existed on that day)
 |way|among 8|among 12|
 |---|---|---|
 |lookup until today|12 (29%)|15|
@@ -27,8 +38,10 @@
 Links to results that hold (the forgotten A): 8 of 32 before, 20 of 32 now among eight, 23 among twelve. Links the registrations did name: 88 of 179 before, 100 now among eight.
 **Not counted as proof:** the slip of 31 December is now caught, but I wrote the pricing line after knowing it. While I filled the map, I first marked "is a found link used?" as ready, as the handoff suggests; the new lookup showed LOOP1, which had already looked for room and found none.
 
+**Corrected after the review.** Three of the 42 links were false (they came from remarks about closed files). Without them: old 12, new 23 among eight and 25 among twelve, of 39. In the 16 links since the index exists (26 December) the new lookup had only 6 among eight (old 2): most of its success lies in early, small pools. ~~Expect a little less on new cases.~~ Expect much less.
+
 ## What it does not do
-- About one link in six is missed by reader and search together (7 of 42). Wording and a link nobody wrote down are the reasons I can see.
+- About one link in six is missed by reader and search together (7 of 42, on the cases also used to choose the tool). Wording and a link nobody wrote down are the reasons I can see.
 - "Seen later in a note" is a stand-in for "would have helped". Not every such link would have.
 - That A unlocks C is only computed for open questions somebody wrote into the map: 12 today, chosen by me from the notes. New unlocks nobody thought of are not found.
 - It cannot make anybody think about what it shows. It can refuse the commit.

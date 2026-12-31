@@ -6,7 +6,8 @@
   recall.py papers "idea" ["second idea"]    project records plus local scientific leads, opt-in only
   recall.py before "what I am about to do, in a sentence" ["the same in other words"]
                                 RUN THIS BEFORE RECOMMENDING OR STARTING ANYTHING: closed lines, nearest work, work linked to it, open questions it touches
-  recall.py all                 every experiment in one line each (about 25,000 tokens): read it when the step matters, a reader sees what a search misses
+  recall.py all                 writes everything in one line each to scratch/ALL.txt (about 25,000 tokens): READ IT once per session before new work,
+                                a reader sees what a search misses (36 of 36 against 15 of 36)
   recall.py links NAME          what this result rests on and what was built on it later
   recall.py open                open questions: which are ready, which wait and for what, which are blocked
   recall.py unlocks NAME        which open questions needed this result
@@ -33,7 +34,7 @@ LIMIT = 9500  # a hook may hand over 10,000 characters
 
 
 def git(*a):
-    return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
+    return subprocess.run(["git", "-C", ROOT, "-c", "core.quotepath=off", *a], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
 
 
 def allowed(path):
@@ -404,7 +405,28 @@ def before(sentences, most=12):
     print("\nOPEN QUESTIONS this may touch:")
     for e in connect.nearest_lines(opened, q, 3):
         print(f"  {e['name']}: {e['what']}\n    {connect.state(e, w.rows, {c['name'] for c in lines})}")
-    print("\nA search shows about two of three things that matter. For a step that takes more than an hour, also read `recall.py all`. Then write down the nearest thing and what is different now.")
+    print("\nTHIS SEARCH MISSES REWORDED WORK, and showing nothing proves nothing. Before a new piece of work read `recall.py all` once in this session. Then write down the nearest thing and what is different now.")
+
+
+WHOLE = os.path.join("scratch", "ALL.txt")
+
+
+def whole():
+    """everything in one file, short enough to be read; two readers recognised 36 of 36 reworded ideas from it, the search 15 (results/CONTEXT1)"""
+    lines, opened = the_map()
+    rows = {d["id"]: d for d in experiments()}
+    out = ["CLOSED LINES"] + [f"{e['name']}: {e['what']} WHY CLOSED: {e['why']} REOPEN: {e['reopen']}" for e in lines]
+    out += ["", "OPEN QUESTIONS"] + [f"{e['name']}: {e['what']} {connect.state(e, rows, {c['name'] for c in lines})}" for e in opened]
+    out += ["", "EVERYTHING TRIED"] + [f"{d['id']} [{d['question']}, {d['status']}] {d['tried']} CAME OUT: {d['outcome']}" for d in rows.values()]
+    text = "\n".join(out) + "\n"
+    with open(os.path.join(ROOT, WHOLE), "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+    print(f"Written: {os.path.join(ROOT, WHOLE)} ({len(text) // 4000},000 tokens or so, {len(rows)} experiments).\nNow READ THAT FILE COMPLETELY, in parts if the reader cuts it. A grep over it is a search again and misses reworded work.")
+
+
+def not_read():
+    p = os.path.join(ROOT, WHOLE)
+    return not os.path.exists(p) or time.time() - os.path.getmtime(p) > 12 * 3600
 
 
 def links(name):
@@ -460,15 +482,17 @@ def map_faults():
 
 def unnamed(text, own=()):
     """what the search finds for a new piece of work and its text does not mention: the two nearest closed lines of the map and the four nearest experiments"""
-    w = connect.Work([d for d in experiments() if d["id"] not in own], note, STOP)
+    own = {n.lower() for n in own}
+    w = connect.Work([d for d in experiments() if d["id"].lower() not in own], note, STOP)
     q = " ".join([l for l in text.split("\n") if l.strip() and not re.search(r"Nearest tried|Also near", l, re.I)][:4])[:900]
-    need = [e["name"] for e in connect.nearest_lines([e for e in the_map()[0] if e["name"] not in own], q, 2)] + w.nearest(q)[:4]
-    return [n for n in dict.fromkeys(need) if n.lower() not in text.lower()]
+    need = [e["name"] for e in connect.nearest_lines([e for e in the_map()[0] if e["name"].lower() not in own], q, 2)] + w.nearest(q)[:4]
+    rest = "\n".join(l for l in text.split("\n") if not re.match(r"\W*Also near:", l, re.I))  # a bare name on that line does not count, it needs a reason
+    return [n for n in dict.fromkeys(need) if not connect.mentions(rest, n) and n not in connect.reasons(text)]
 
 
 def new_work():
     """registrations added by this commit, and folders under experiments/ that did not exist before it"""
-    added = [f for f in git("diff", "--cached", "--name-only", "--diff-filter=A").split("\n") if f]
+    added = [f for f in git("diff", "--cached", "--name-only", "--no-renames", "--diff-filter=A").split("\n") if f]
     regs = [f for f in added if re.match(r"research/preregistrations/.+\.md$", f)]
     names = {os.path.basename(f)[:-3].lower() for f in regs}
     old = {l.lower() for l in git("ls-tree", "--name-only", "HEAD", "experiments/").split("\n")}
@@ -497,16 +521,18 @@ def nameless(text):
 
 
 def precommit():
-    new = [f for f in git("diff", "--cached", "--name-only", "--diff-filter=A").split("\n") if re.match(r"research/preregistrations/.+\.md$", f)]
+    new = [f for f in git("diff", "--cached", "--name-only", "--no-renames", "--diff-filter=A").split("\n") if re.match(r"research/preregistrations/.+\.md$", f)]
     bad = [f for f in new if nameless(git("show", ":" + f))]
     regs, folders = new_work()
     more = []
+    if (regs or folders) and not_read():
+        more.append("new work, but the whole list was not made ready to read in the last 12 hours: run scripts/recall.py all, read the file, then commit")
     for d in folders:
         text = git("show", f":experiments/{d}/NOTE.md")
         if nameless(text):
             more.append(f"experiments/{d}/ is new work without a registration: it needs a NOTE.md that says what it asks and has a line 'Nearest tried: ...'. Run scripts/recall.py before \"...\" first")
         elif miss := unnamed(text, (d,)):
-            more.append(f"experiments/{d}/NOTE.md does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter)'")
+            more.append(f"experiments/{d}/NOTE.md does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter); NAME (why)'")
     for f in regs:
         if f not in bad and (miss := unnamed(git("show", ":" + f), (os.path.basename(f)[:-3],))):
             more.append(f"{f} does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter)'")
@@ -657,8 +683,7 @@ def main(a):
     elif a[0] == "before" and len(a) > 1:
         before(a[1:])
     elif a == ["all"]:
-        for d in experiments():
-            print(one(d, 2000))
+        whole()
     elif a[0] == "links" and len(a) == 2:
         links(a[1])
     elif a == ["open"]:

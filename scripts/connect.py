@@ -21,7 +21,7 @@ class Work:
         self.short = {i: stem(" ".join([i, *d["also"], d["question"], d["tried"], d["outcome"], d["supplied"]])) for i, d in self.rows.items()}
         self.raw = {i: "\n".join(read(f) for f in dict.fromkeys([d["file"], d.get("review"), f"research/preregistrations/{i}.md"]) if f) for i, d in self.rows.items()}
         self.full = {i: stem(t) for i, t in self.raw.items()}
-        self.name = {i.upper(): i for i in self.rows if len(i) >= 3}
+        self.name = {v: i for i in self.rows if len(i) >= 3 for v in (i, i.upper())}
         self.rx = re.compile(r"(?<![A-Za-z0-9_])(" + "|".join(map(re.escape, sorted(self.name, key=len, reverse=True))) + r")(?![A-Za-z0-9])") if self.name else re.compile(r"(?!)")
         self.says = {i: self.names(t) - {i} for i, t in self.raw.items()}
         self.near = collections.defaultdict(set)
@@ -68,6 +68,16 @@ class Work:
     def nearest(self, q):
         own = self.join(self.by_index(q), self.by_notes(q))
         return self.join(own, self.linked(own[:8]))
+
+
+def mentions(text, name):
+    """is this name written there as a name: whole and with its own capitals"""
+    return bool(re.search(r"(?<![A-Za-z0-9_])" + re.escape(name) + r"(?![A-Za-z0-9_])", text))
+
+
+def reasons(text):
+    """what a note says about each work it names under 'Also near: NAME (why); NAME (why)', and the names on its line 'Nearest tried'"""
+    return {m[1]: m[2] for l in re.findall(r"^\W*Also near:(.*)$", text, re.M | re.I) for m in re.finditer(r"([A-Za-z0-9_/]+)\s*\(([^()]{8,})\)", l)}
 
 
 def nearest_lines(entries, q, most):

@@ -14,7 +14,7 @@ def blob(r):
 rows=R.experiments(); out=[]
 for c in cases:
     com=reg[f"research/preregistrations/{c['id']}.md"]+"^:"
-    w=R.connect.Work([d for d in rows if born[d['id']]<c['t']-600],lambda f:blob(com+f),R.STOP)
+    w=R.connect.Work([d for d in rows if born.get(d['id'],9e18)<c['t']-600],lambda f:blob(com+f),R.STOP)
     a=w.nearest(c['q']); o=w.by_index(c['q'])
     for k in('late','near'):
         for y in c[k]: out.append((k,c['id'],y,o.index(y) if y in o else 999,a.index(y) if y in a else 999,w.rows[y]['status']))
