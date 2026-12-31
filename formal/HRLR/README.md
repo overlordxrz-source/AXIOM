@@ -23,3 +23,6 @@ Added after the proofs ([Audit](voltage/Audit.lean); all but the first by the re
 **Check:** `python -B formal/HRLR/voltage/check.py` ([output](../../results/VOLTAGE/lean_after_review.log)). It compares the hash of the statements with the commit, rebuilds, lets Lean compare each theorem with its statement, lists the axioms (Lean's three standard ones) and tries seven wrong versions. "Refused" means that the given proofs break; proved false is only "one question more". ~~The first checker compared the types by a text search ([first output](../../results/VOLTAGE/lean.log)); the reviewer fooled it.~~ Mended.
 
 **Forecast before the proofs:** all six proved as stated .75 (came true); one statement wrong or empty .15 (no).
+
+## VOLTAGE, wrong replies
+[Statements](voltage/SpecErrors.lean) fixed on 31 December 2026 **before any Lean proof**: RepairIsCut, SettleIsCut, PriceAtLeast, PriceReached, TooSmall. Panels are lists, so repeated questions are allowed, which the note leaves out. **Forecast:** all five proved as stated .7; the lower bound n(t+1) with repeated questions is the one I am least sure of.
