@@ -1,11 +1,11 @@
 """Compare.lean loads the finished theorems as data and compares them with the fixed statements (Types.lean and AlikeTypes.lean can be disarmed by a proof file). Offline check of BEST_VIEWS, Theorem 2: the statements, the proofs, and wrong versions that must fail in the proof. python formal/VC/views/check.py"""
-import os, pathlib, re, subprocess, sys, tempfile, hashlib
+import concurrent.futures, os, pathlib, re, subprocess, sys, tempfile, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
-SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17"}          # sha256 of the statements as committed before any proof, at 8a5fd087 and f3f3c68f
-MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "Audit")
-NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across"]
+SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17", "PriceSpec": "87a29c1bfb02b027887090fc23d98c9461e864b22228250bd49324f0e4cfe7aa"}          # sha256 of the statements as committed before any proof, at 8a5fd087, f3f3c68f and a64cd8d4
+MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "PriceSpec", "PriceProof", "PriceCompare", "Audit")
+NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough"]
 WRONG = [("one question dearer", "Least f (2 ^ (n + 1) - 2 ^ (v + 1))", "Least f (2 ^ (n + 1) - 2 ^ (v + 1) + 1)", "Spec", "Proof"),
          ("v need not be the largest", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "2 ^ v ∣ count f → 2 ^ v ∣ count f →", "Spec", "Proof"),
          ("v need not divide", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "¬ 2 ^ (v + 1) ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "Spec", "Proof"),
@@ -25,6 +25,10 @@ macro_rules
 theorem all_best_alike : AllBestAlike := by
   right
 """, "AlikeProof", "Compare")]                    # found by the reviewer of LEANALIKE: passed the checker until Compare.lean
+WRONG += [("best for any price, also a falling one", "Rising phi → Best f s → BestAt phi f s", "(∀ d, phi d ≤ phi d) → Best f s → BestAt phi f s", "PriceSpec", "PriceProof"),
+          ("rising is enough for the same best ones", "Strict phi → (BestAt phi f s ↔ Best f s)", "Rising phi → (BestAt phi f s ↔ Best f s)", "PriceSpec", "PriceProof"),
+          ("one idea although one price is only rising", "Strict phi → Strict psi →", "Strict phi → Rising psi →", "PriceSpec", "PriceProof"),
+          ("one question fewer in the worst world", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w ≤ K", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w < K", "PriceSpec", "PriceProof")]
 
 
 KERNEL_OFF = ("Lean's kernel switched off for one theorem", "theorem price_formula : PriceFormula := by\n", """theorem fake_ : True := trivial
@@ -71,6 +75,6 @@ if __name__ == "__main__":
     print("replayed by Lean's separate checker:", ok)
     if not ok: sys.exit("the proof itself fails, so the wrong versions say nothing")
     bad = []; r = build(KERNEL_OFF, True); trick = not r[0] and r[1] == "replay"; print("wrong version refused:" if trick else f"WRONG VERSION NOT REFUSED ({r[1]}):", KERNEL_OFF[0], "| by the replay:", r[2][:160])
-    for w in WRONG:
-        r = build(w); good = not r[0] and r[1] == w[4]; bad += [] if good else [w]; print("wrong version refused:" if good else f"WRONG VERSION NOT REFUSED WHERE EXPECTED ({r[1]}):", w[0], "| breaks", ", ".join(broken(r[2], r[1])) or "the comparison of types")
+    for w, r in zip(WRONG, concurrent.futures.ThreadPoolExecutor(2).map(build, WRONG)):   # two at a time
+        good = not r[0] and r[1] == w[4]; bad += [] if good else [w]; print("wrong version refused:" if good else f"WRONG VERSION NOT REFUSED WHERE EXPECTED ({r[1]}):", w[0], "| breaks", ", ".join(broken(r[2], r[1])) or "the comparison of types")
     sys.exit(not (spec and clean and trick) or bool(bad))

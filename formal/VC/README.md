@@ -57,3 +57,14 @@ A refused wrong version shows that *this proof* uses the condition, not that the
 **Boundary, not support:** in that setting the build of a question plays no part (`across`). With xor views only, there often are several ideas ([BEST_VIEWS](../../research/foundations/H1/BEST_VIEWS.md)). ~~So VC's first half has content only once the allowed representations are named.~~ *Withdrawn (review):* the price rule decides as well. With every renaming still allowed but the *worst* world as the price, several ideas return (n = 3, 3 yes worlds: 3 of 3; n = 4, 7 yes worlds: 56 of 56; [counts](../../experiments/LEANALIKE_REVIEW/worst.log), by program, not in Lean). Nor is there one best way to *ask*: the one best table can have several cheapest trees. With only affine q as "same", n = 3 gives 4 to 18 ideas.
 
 **The checker was fooled once more:** a proof file could give `run_meta` another meaning and pass with a weaker theorem. [Compare.lean](views/Compare.lean) now loads the finished proofs as data; the attack is a permanent control. Attacks through files written during the build were not tried.
+
+### Does the best representation change with the price? (PRICERULE, 1 January 2027, not reviewed yet)
+[Statements](views/PriceSpec.lean) committed at a64cd8d4, before the [proof](views/PriceProof.lean). [Registration](../../research/preregistrations/PRICERULE.md) with the argument on paper, [output](../../results/PRICERULE/check.log), [counts up to n = 4](../../results/PRICERULE/seen.log).
+
+| Claim | What Lean gives (every renaming allowed, all worlds counted equally, price = phi(number of questions), added up) | What still needs the written note |
+|---|---|---|
+| best_for_all | What is cheapest on average is cheapest for every phi that never falls | – |
+| same_for_strict | If each further question costs more, the cheapest representations are exactly those that are cheapest on average | – |
+| one_idea_for_all_prices | So two different strict prices have the same single best idea | – |
+| best_in_worst | It also asks no more than necessary in the worst world | There other ideas may do as well: exactly one is best if the number of yes worlds or of no worlds is 0 or a power of 2 (paper) |
+| rising_not_enough | Guard: with a price that is only rising, a cheapest representation can be another idea | – |
