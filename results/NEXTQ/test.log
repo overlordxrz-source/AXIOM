@@ -1,0 +1,22 @@
+trained 100 s
+extra price in % of the best way
+field       best |          lot |      decides |        tells |          sum |        sum30 |         list |   far fields |     no field | dealt by lot |    own field
+signposts   1.99 |        29.28 |         3.08 |         3.25 |         3.14 |         5.81 |         5.39 |         0.09 |         0.04 |       285.98 |         0.06   176 s
+diagnosis   3.30 |        17.04 |        14.85 |         2.74 |         4.39 |         6.23 |        13.04 |         2.71 |         2.28 |         9.00 |         0.84   239 s
+board       3.85 |        45.29 |         0.59 |         0.34 |         0.45 |         3.56 |        19.96 |         0.30 |         0.52 |       123.99 |         0.17   424 s
+percolation 3.60 |        44.09 |         0.33 |         0.32 |         0.30 |         4.47 |        20.52 |         0.24 |         0.51 |       111.81 |         0.09   608 s
+machine     2.99 |        52.75 |         0.45 |         0.11 |         0.23 |         3.74 |         6.95 |         0.12 |         0.26 |       136.28 |         0.02   683 s
+game        2.26 |        60.27 |         1.70 |         2.02 |         1.72 |         2.33 |         5.71 |         0.15 |         0.16 |       185.83 |         0.15   729 s
+automaton   3.48 |        52.13 |         3.33 |         2.12 |         1.85 |         3.74 |         4.91 |         0.33 |         0.39 |       172.87 |         0.26   816 s
+row         2.91 |        25.05 |         9.01 |         1.40 |         1.05 |         2.19 |         6.42 |         0.48 |         1.96 |        21.00 |         0.14   877 s
+puzzle      1.69 |        23.05 |         1.96 |         0.26 |         0.66 |         3.74 |         1.95 |         0.12 |         0.01 |       278.54 |         0.01   942 s
+jobs        3.41 |        49.09 |         0.66 |         0.26 |         0.41 |         5.48 |        23.33 |         0.16 |         0.34 |       120.53 |         0.08   1028 s
+
+mean over fields: {'lot': 39.8, 'decides': 3.6, 'tells': 1.28, 'sum': 1.42, 'sum30': 4.13, 'list': 10.82, 'far fields': 0.47, 'no field': 0.65, 'dealt by lot': 144.58, 'own field': 0.18} | best simple measure of each field, seen afterwards: 1.17
+C1 share of the avoidable got by the sum: {'signposts': 0.89, 'diagnosis': 0.74, 'board': 0.99, 'percolation': 0.99, 'machine': 1.0, 'game': 0.97, 'automaton': 0.96, 'row': 0.96, 'puzzle': 0.97, 'jobs': 0.99}
+   at least .80 in 9 of 10 -> HOLDS
+C2 far-fields network below the best simple measure in 9 of 10; mean ratio 0.40 -> HOLDS
+C3 share of the own-field gain reached from far fields: 0.71 -> FAILS
+C4 share of the far-fields gain reached from no field at all: 0.75 -> both
+control, dealt by lot: 144.58 against by lot 39.80
+1028 s
