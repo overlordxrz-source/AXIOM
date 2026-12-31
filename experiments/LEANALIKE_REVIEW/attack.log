@@ -1,0 +1,27 @@
+statements as fixed before the proofs: True
+PROVED, each theorem of the fixed type (compared by Lean)
+'AxiomViews.price_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.constants_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.only_count_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.small_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.odd_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.all_best_alike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.alike_is_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.not_all_alike' depends on axioms: [propext, Classical.choice, Quot.sound]
+exactly these theorems, only Lean's three standard axioms: True
+replayed by Lean's separate checker: True
+wrong version refused: Lean's kernel switched off for one theorem | by the replay: Lean default kernel rejects the solution: while replaying declaration 'AxiomViews.price_formula':
+(kernel) declaration type mismatch, 'AxiomViews.price_formula'
+wrong version refused: one question dearer | breaks price_formula
+wrong version refused: v need not be the largest | breaks price_formula
+wrong version refused: v need not divide | breaks price_formula
+wrong version refused: two worlds may get one name | breaks total_rename, same_count, Renaming.then
+wrong version refused: different numbers of yes worlds | breaks only_count_matters
+wrong version refused: a theorem that says less than its name | breaks the comparison of types
+wrong version refused: a name bent by a notation | breaks the comparison of types
+wrong version refused: alike without renaming any world | breaks idea_of_look, alike_is_best
+wrong version refused: yes and no of a thing may not be swapped | breaks Turn.ren, act_inv, inv_act, act_flip0, turned_result, turned_asked
+wrong version refused: only one of the two is cheapest | breaks idea_of_look
+wrong version refused: alike to anything is best | breaks alike_is_best
+wrong version refused: a theorem that says less than its name (alike) | breaks the comparison of types

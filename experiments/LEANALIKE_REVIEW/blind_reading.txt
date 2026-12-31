@@ -1,0 +1,19 @@
+BLIND READING, written after seeing only Spec.lean and AlikeSpec.lean with comments stripped.
+
+Setting: a world is n bits. A question f is ANY yes/no table on the 2^n worlds. A representation s is ANY
+permutation of the 2^n worlds. Its asker does not see f but the table f(s(w)). A tree asks single bits of w;
+its cost is the number of bits asked, summed over all 2^n worlds. Least f P: P is the smallest sum over all
+permutations and all trees. Best f s: some tree for the table f(s(.)) reaches that smallest sum.
+SameIdea f s r: there are a reorder-and-flip p of the n bits and a permutation q of the worlds that never
+changes f's answer, with r(p(w)) = q(s(w)) for all w. Since r, p, s are bijections q is forced
+(q = r p s^-1), and "q keeps f" says just f(r(p(w))) = f(s(w)). So SameIdea = "the two answer tables are
+equal after reordering/flipping bits". Nothing about price or trees is in it.
+
+AllBestAlike: for every n and f, any two cheapest representations have the same answer table up to
+  reordering and flipping bits. (At most one cheapest idea.)
+AlikeIsBest: if s is cheapest and r is alike to s, r is cheapest too. (The class is closed; easy direction.)
+BestExists: every f, constants and n = 0 included, has a cheapest representation. (Guards against emptiness.)
+NotAllAlike: there is at least ONE n, one f and one pair s cheapest, r anything, not alike. Only an
+  existence statement: says nothing on how many f have more than one idea.
+Together (first three): for each f the cheapest representations are exactly one non-empty class.
+Not said: anything about D > 1, weighted worlds, restricted permutations, non-boolean answers, tree shape.

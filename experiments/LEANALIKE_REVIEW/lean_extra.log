@@ -1,0 +1,17 @@
+== true proof
+Spec 0 
+Proof 0 
+AlikeSpec 0 
+AlikeProof 0 
+Compare 0 types as stated
+Extra 0 'AxiomViews.w1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.w2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.w3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.w4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomViews.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+== attacked copy
+Spec 0 
+Proof 0 
+AlikeSpec 0 
+AlikeProof 0 
+Compare 1 Compare.lean:4:0: error: all_best_alike does not prove AllBestAlike

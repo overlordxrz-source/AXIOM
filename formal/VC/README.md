@@ -42,13 +42,18 @@ The lower half of price_formula holds for *every* renaming, so also for the line
 
 A refused wrong version shows that *this proof* uses the condition, not that the version is false. ~~Eight wrong versions refused~~ (first commit): two of those were true statements (constant questions included; only one of the two laws of a renaming dropped, which on finitely many worlds implies the other). They were replaced. The first checker could also be fooled by a notation; Types.lean now compares the finished constants.
 
-### Second half: all cheapest representations are one idea (1 January 2027, not reviewed yet)
-[Statements](views/AlikeSpec.lean) committed at f3f3c68f, before the [proof](views/AlikeProof.lean). Same checker ([output](../../results/LEANALIKE/check.log)). [Registration](../../research/preregistrations/LEANALIKE.md).
+### Second half: all cheapest representations are one idea (1 January 2027, [reviewed](../../research/reviews/REVIEW_LEANALIKE.md): sound, with caveats)
+[Statements](views/AlikeSpec.lean) committed at f3f3c68f, before the [proof](views/AlikeProof.lean). Same checker ([output after the review](../../results/LEANALIKE/check_after_review.log)). [Registration](../../research/preregistrations/LEANALIKE.md).
 
 | Claim | What Lean gives | What still needs the written note |
 |---|---|---|
 | all_best_alike | If every renaming of the 2^n worlds counts as a representation, any two cheapest ones of a question differ only by a turn (order of the things, yes and no of single things swapped) and a renaming that keeps every answer: D = 1 | That this is the right meaning of "same idea" |
 | alike_is_best | The other way round: the same idea as a cheapest one is a cheapest one | – |
 | best_exists, not_all_alike | Guards: a cheapest one always exists; for "is thing 0 true" on two things one representation is not alike to it | – |
+| across (by the reviewer, not fixed beforehand) | Two questions with equally many yes worlds have the same best table, up to a turn | – |
 
-**Boundary, not support:** with every renaming allowed, the build of a question plays no part (only the number of yes worlds does). With xor views only, there often are several ideas ([BEST_VIEWS](../../research/foundations/H1/BEST_VIEWS.md)). So VC's first half has content only once the allowed representations are named.
+**Fair sentence:** for one yes/no question on n yes/no things, all worlds counted equally, price = *average* number of things asked, every permutation of the worlds allowed, there is exactly one cheapest representation up to a turn and a renaming that keeps the answers; which one depends only on the number of yes worlds.
+
+**Boundary, not support:** in that setting the build of a question plays no part (`across`). With xor views only, there often are several ideas ([BEST_VIEWS](../../research/foundations/H1/BEST_VIEWS.md)). ~~So VC's first half has content only once the allowed representations are named.~~ *Withdrawn (review):* the price rule decides as well. With every renaming still allowed but the *worst* world as the price, several ideas return (n = 3, 3 yes worlds: 3 of 3; n = 4, 7 yes worlds: 56 of 56; [counts](../../experiments/LEANALIKE_REVIEW/worst.log), by program, not in Lean). Nor is there one best way to *ask*: the one best table can have several cheapest trees. With only affine q as "same", n = 3 gives 4 to 18 ideas.
+
+**The checker was fooled once more:** a proof file could give `run_meta` another meaning and pass with a weaker theorem. [Compare.lean](views/Compare.lean) now loads the finished proofs as data; the attack is a permanent control. Attacks through files written during the build were not tried.

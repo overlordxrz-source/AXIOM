@@ -1,11 +1,11 @@
-"""Lean compares the finished theorems with the fixed statements in Types.lean. Offline check of BEST_VIEWS, Theorem 2: the statements, the proofs, and wrong versions that must fail in the proof. python formal/VC/views/check.py"""
+"""Compare.lean loads the finished theorems as data and compares them with the fixed statements (Types.lean and AlikeTypes.lean can be disarmed by a proof file). Offline check of BEST_VIEWS, Theorem 2: the statements, the proofs, and wrong versions that must fail in the proof. python formal/VC/views/check.py"""
 import os, pathlib, re, subprocess, sys, tempfile, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
 SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17"}          # sha256 of the statements as committed before any proof, at 8a5fd087 and f3f3c68f
-MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Audit")
-NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike"]
+MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "Audit")
+NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across"]
 WRONG = [("one question dearer", "Least f (2 ^ (n + 1) - 2 ^ (v + 1))", "Least f (2 ^ (n + 1) - 2 ^ (v + 1) + 1)", "Spec", "Proof"),
          ("v need not be the largest", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "2 ^ v ∣ count f → 2 ^ v ∣ count f →", "Spec", "Proof"),
          ("v need not divide", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "¬ 2 ^ (v + 1) ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "Spec", "Proof"),
@@ -17,7 +17,14 @@ WRONG += [("alike without renaming any world", "(∀ w, f (q.to w) = f w) ∧", 
           ("yes and no of a thing may not be swapped", "xor (w (p.order i)) (p.flip i)", "w (p.order i)", "AlikeSpec", "AlikeProof"),
           ("only one of the two is cheapest", "Best f s → Best f r → SameIdea f s r", "Best f s → Best f s → SameIdea f s r", "AlikeSpec", "AlikeProof"),
           ("alike to anything is best", "Best f s → SameIdea f s r → Best f r", "SameIdea f s s → SameIdea f s r → Best f r", "AlikeSpec", "AlikeProof"),
-          ("a theorem that says less than its name (alike)", "theorem all_best_alike : AllBestAlike := by\n", "theorem all_best_alike : True ∨ AllBestAlike := by\n  right\n", "AlikeProof", "AlikeTypes")]
+          ("a theorem that says less than its name (alike)", "theorem all_best_alike : AllBestAlike := by\n", "theorem all_best_alike : True ∨ AllBestAlike := by\n  right\n", "AlikeProof", "AlikeTypes"),
+          ("a proof file that disarms the comparison", "theorem all_best_alike : AllBestAlike := by\n", """notation "AllBestAlike" => (True ∨ AxiomViews.AllBestAlike)
+open Lean in
+macro_rules
+  | `(command| run_meta $_) => `(command| example : True := trivial)
+theorem all_best_alike : AllBestAlike := by
+  right
+""", "AlikeProof", "Compare")]                    # found by the reviewer of LEANALIKE: passed the checker until Compare.lean
 
 
 KERNEL_OFF = ("Lean's kernel switched off for one theorem", "theorem price_formula : PriceFormula := by\n", """theorem fake_ : True := trivial
