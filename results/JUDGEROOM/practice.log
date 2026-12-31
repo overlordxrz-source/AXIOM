@@ -1,0 +1,53 @@
+add mul max 5          true 1 in 130, proof 125, refuting 1.41; without judge 460 = 1; perfect judge 0.58; best of 17344 0.61 (same letters + same outer operation), finds needed by formula 3.6; carried over alone 0.73 (NOT three letters)
+    plain                      after 3: 0.74 (worst tenth 0.84) after 10: 0.69 (worst tenth 0.75) after 30: 0.66 (worst tenth 0.66) after 100: 0.66 (worst tenth 0.66)
+    naive                      after 3: 0.83 (worst tenth 1.02) after 10: 0.67 (worst tenth 0.73) after 30: 0.62 (worst tenth 0.66) after 100: 0.61 (worst tenth 0.61)
+    experienced                after 3: 0.64 (worst tenth 0.65) after 10: 0.63 (worst tenth 0.65) after 30: 0.61 (worst tenth 0.62) after 100: 0.61 (worst tenth 0.61)
+    random short check         after 3: 0.71 (3 steps, 76.8% wrong) after 10: 0.74 (4 steps, 63.2% wrong) after 30: 0.73 (5 steps, 41.2% wrong) after 100: 0.73 (7 steps, 23.6% wrong)
+    short check                after 3: 0.69 (3 steps, 61.7% wrong) after 10: 0.70 (4 steps, 34.4% wrong) after 30: 0.69 (5 steps, 10.9% wrong) after 100: 0.70 (7 steps, 2.6% wrong)
+    experienced + short check  after 3: 0.37 (3 steps, 26.3% wrong) after 10: 0.36 (4 steps, 12.0% wrong) after 30: 0.35 (5 steps, 3.0% wrong) after 100: 0.34 (7 steps, 0.9% wrong)
+min max gap 6          true 1 in 29, proof 216, refuting 1.55; without judge 291 = 1; perfect judge 0.85; best of 17344 0.92 (NOT three letters), finds needed by formula 16.0; carried over alone 0.96 (same outer operation + NOT three letters)
+    plain                      after 3: 1.05 (worst tenth 1.22) after 10: 0.95 (worst tenth 1.06) after 30: 0.92 (worst tenth 0.92) after 100: 0.92 (worst tenth 0.92)
+    naive                      after 3: 1.34 (worst tenth 1.51) after 10: 1.05 (worst tenth 1.22) after 30: 0.93 (worst tenth 0.95) after 100: 0.92 (worst tenth 0.92)
+    experienced                after 3: 0.96 (worst tenth 0.96) after 10: 0.97 (worst tenth 1.01) after 30: 0.93 (worst tenth 0.96) after 100: 0.92 (worst tenth 0.92)
+    random short check         after 3: 0.24 (2 steps, 64.4% wrong) after 10: 0.26 (4 steps, 55.3% wrong) after 30: 0.27 (4 steps, 43.8% wrong) after 100: 0.28 (5 steps, 22.2% wrong)
+    short check                after 3: 0.23 (2 steps, 48.6% wrong) after 10: 0.23 (4 steps, 19.2% wrong) after 30: 0.23 (4 steps, 5.9% wrong) after 100: 0.24 (5 steps, 2.4% wrong)
+    experienced + short check  after 3: 0.21 (2 steps, 21.0% wrong) after 10: 0.24 (4 steps, 4.2% wrong) after 30: 0.19 (4 steps, 1.8% wrong) after 100: 0.18 (5 steps, 0.4% wrong)
+sub next mean 5        true 1 in 133, proof 125, refuting 1.28; without judge 410 = 1; perfect judge 0.61; best of 17344 0.74 (same outer operation + NOT three letters), finds needed by formula 8.5; carried over alone 0.74 (same outer operation + NOT three letters)
+    plain                      after 3: 0.98 (worst tenth 1.24) after 10: 0.82 (worst tenth 0.85) after 30: 0.78 (worst tenth 0.84) after 100: 0.78 (worst tenth 0.83)
+    naive                      after 3: 1.44 (worst tenth 2.20) after 10: 0.89 (worst tenth 0.99) after 30: 0.79 (worst tenth 0.89) after 100: 0.76 (worst tenth 0.77)
+    experienced                after 3: 0.77 (worst tenth 0.85) after 10: 0.76 (worst tenth 0.77) after 30: 0.76 (worst tenth 0.77) after 100: 0.76 (worst tenth 0.77)
+    random short check         after 3: 0.70 (3 steps, 50.5% wrong) after 10: 0.70 (4 steps, 30.6% wrong) after 30: 0.70 (4 steps, 23.7% wrong) after 100: 0.70 (5 steps, 6.7% wrong)
+    short check                after 3: 0.69 (3 steps, 42.6% wrong) after 10: 0.69 (4 steps, 25.6% wrong) after 30: 0.69 (4 steps, 11.1% wrong) after 100: 0.69 (5 steps, 2.8% wrong)
+    experienced + short check  after 3: 0.49 (3 steps, 12.7% wrong) after 10: 0.47 (4 steps, 8.1% wrong) after 30: 0.46 (4 steps, 3.4% wrong) after 100: 0.46 (5 steps, 1.1% wrong)
+first add keepbig 4    true 1 in 23, proof 64, refuting 1.59; without judge 122 = 1; perfect judge 0.71; best of 17344 0.90 (same first letter + NOT without op 1), finds needed by formula 23.6; carried over alone 1.03 (NOT three letters)
+    plain                      after 3: 1.07 (worst tenth 1.35) after 10: 0.96 (worst tenth 1.09) after 30: 0.93 (worst tenth 0.92) after 100: 0.91 (worst tenth 0.92)
+    naive                      after 3: 1.43 (worst tenth 1.72) after 10: 1.04 (worst tenth 1.26) after 30: 0.94 (worst tenth 1.00) after 100: 0.91 (worst tenth 0.91)
+    experienced                after 3: 0.95 (worst tenth 1.03) after 10: 0.96 (worst tenth 1.03) after 30: 0.92 (worst tenth 0.97) after 100: 0.91 (worst tenth 0.91)
+    random short check         after 3: 0.44 (2 steps, 68.4% wrong) after 10: 0.48 (3 steps, 42.5% wrong) after 30: 0.52 (5 steps, 22.8% wrong) after 100: 0.53 (6 steps, 18.1% wrong)
+    short check                after 3: 0.42 (2 steps, 57.7% wrong) after 10: 0.45 (3 steps, 23.5% wrong) after 30: 0.46 (5 steps, 7.6% wrong) after 100: 0.48 (6 steps, 3.3% wrong)
+    experienced + short check  after 3: 0.41 (2 steps, 44.1% wrong) after 10: 0.42 (3 steps, 17.4% wrong) after 30: 0.41 (5 steps, 6.3% wrong) after 100: 0.41 (6 steps, 3.0% wrong)
+circle mul min 5       true 1 in 141, proof 125, refuting 1.58; without judge 472 = 1; perfect judge 0.55; best of 17344 0.59 (same letters + same outer operation), finds needed by formula 3.6; carried over alone 0.73 (NOT three letters)
+    plain                      after 3: 0.77 (worst tenth 0.97) after 10: 0.67 (worst tenth 0.72) after 30: 0.64 (worst tenth 0.64) after 100: 0.64 (worst tenth 0.64)
+    naive                      after 3: 0.92 (worst tenth 1.19) after 10: 0.63 (worst tenth 0.69) after 30: 0.60 (worst tenth 0.61) after 100: 0.59 (worst tenth 0.59)
+    experienced                after 3: 0.64 (worst tenth 0.64) after 10: 0.61 (worst tenth 0.64) after 30: 0.59 (worst tenth 0.59) after 100: 0.59 (worst tenth 0.59)
+    random short check         after 3: 0.78 (4 steps, 83.9% wrong) after 10: 0.72 (5 steps, 56.5% wrong) after 30: 0.73 (5 steps, 53.7% wrong) after 100: 0.74 (6 steps, 33.7% wrong)
+    short check                after 3: 0.66 (4 steps, 57.4% wrong) after 10: 0.66 (5 steps, 25.1% wrong) after 30: 0.66 (5 steps, 13.2% wrong) after 100: 0.66 (6 steps, 3.2% wrong)
+    experienced + short check  after 3: 0.36 (4 steps, 27.4% wrong) after 10: 0.35 (5 steps, 10.5% wrong) after 30: 0.32 (5 steps, 5.1% wrong) after 100: 0.33 (6 steps, 1.1% wrong)
+cap drop max 6         true 1 in 39, proof 216, refuting 1.61; without judge 316 = 1; perfect judge 0.81; best of 17344 0.93 (NOT three letters), finds needed by formula 24.0; carried over alone 0.95 (same outer operation + NOT three letters)
+    plain                      after 3: 1.08 (worst tenth 1.32) after 10: 0.95 (worst tenth 0.99) after 30: 0.94 (worst tenth 0.94) after 100: 0.93 (worst tenth 0.94)
+    naive                      after 3: 1.37 (worst tenth 1.73) after 10: 1.05 (worst tenth 1.14) after 30: 0.95 (worst tenth 0.99) after 100: 0.93 (worst tenth 0.94)
+    experienced                after 3: 0.99 (worst tenth 1.08) after 10: 0.97 (worst tenth 1.02) after 30: 0.95 (worst tenth 0.95) after 100: 0.94 (worst tenth 0.95)
+    random short check         after 3: 0.30 (3 steps, 69.5% wrong) after 10: 0.30 (4 steps, 52.7% wrong) after 30: 0.32 (4 steps, 56.8% wrong) after 100: 0.31 (6 steps, 36.3% wrong)
+    short check                after 3: 0.28 (3 steps, 41.9% wrong) after 10: 0.28 (4 steps, 17.9% wrong) after 30: 0.28 (4 steps, 8.3% wrong) after 100: 0.28 (6 steps, 3.7% wrong)
+    experienced + short check  after 3: 0.28 (3 steps, 22.7% wrong) after 10: 0.29 (4 steps, 9.6% wrong) after 30: 0.25 (4 steps, 4.3% wrong) after 100: 0.25 (6 steps, 2.7% wrong)
+MEAN OVER WORLDS, ranges draw worlds again: perfect judge 0.684 [0.597,0.777] | best of all descriptions 0.782 [0.669,0.892] | carried over alone 0.857 [0.768,0.954]
+    plain                      after 3: 0.947 [0.836,1.052] after 10: 0.840 [0.740,0.932] after 30: 0.812 [0.712,0.905] after 100: 0.807 [0.711,0.900]
+    naive                      after 3: 1.220 [1.022,1.403] after 10: 0.888 [0.744,1.020] after 30: 0.805 [0.685,0.916] after 100: 0.787 [0.674,0.897]
+    experienced                after 3: 0.825 [0.708,0.936] after 10: 0.818 [0.696,0.933] after 30: 0.794 [0.677,0.907] after 100: 0.787 [0.674,0.898]
+    random short check         after 3: 0.527 [0.358,0.688] 68.9% wrong after 10: 0.534 [0.371,0.685] 50.1% wrong after 30: 0.546 [0.393,0.690] 40.3% wrong after 100: 0.548 [0.396,0.695] 23.4% wrong
+    short check                after 3: 0.494 [0.337,0.641] 51.6% wrong after 10: 0.502 [0.347,0.649] 24.3% wrong after 30: 0.504 [0.350,0.649] 9.5% wrong after 100: 0.508 [0.355,0.653] 3.0% wrong
+    experienced + short check  after 3: 0.354 [0.281,0.422] 25.7% wrong after 10: 0.354 [0.297,0.412] 10.3% wrong after 30: 0.331 [0.258,0.402] 4.0% wrong after 100: 0.330 [0.255,0.404] 1.5% wrong
+    combined minus perfect judge after 3: -0.330 [-0.489,-0.189] after 10: -0.330 [-0.471,-0.202] after 30: -0.353 [-0.510,-0.215] after 100: -0.354 [-0.512,-0.213]
+    wrong share, learned check: found, foretold steps/(steps + finds) after 3: 0.516, 0.489 after 10: 0.243, 0.282 after 30: 0.095, 0.136 after 100: 0.030, 0.055 | random minus learned after 3: 0.173 [0.117,0.232] after 10: 0.258 [0.164,0.334] after 30: 0.308 [0.202,0.410] after 100: 0.204 [0.128,0.277]
+    naive minus experienced    after 3: 0.396 [0.281,0.523] after 10: 0.070 [0.042,0.097] after 30: 0.011 [0.003,0.020] after 100: -0.000 [-0.001,0.000]
+80 s

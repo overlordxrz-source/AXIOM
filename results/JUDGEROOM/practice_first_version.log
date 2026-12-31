@@ -1,0 +1,29 @@
+add mul max 5          true 1 in 130, proof 125, refuting 1.41; without judge 460 = 1; perfect judge 0.58; best of 17344 0.61 (same letters + same outer operation), finds needed by formula 3.6; carried over 0.65 (same outer operation + NOT three letters)
+    plain    after 3: 0.75 (worst tenth 0.90) after 10: 0.67 (worst tenth 0.75) after 30: 0.66 (worst tenth 0.66) after 100: 0.66 (worst tenth 0.66)
+    naive    after 3: 0.85 (worst tenth 1.07) after 10: 0.68 (worst tenth 0.74) after 30: 0.61 (worst tenth 0.62) after 100: 0.61 (worst tenth 0.61)
+    trust    after 3: 0.87 (worst tenth 1.07) after 10: 0.68 (worst tenth 0.74) after 30: 0.61 (worst tenth 0.62) after 100: 0.61 (worst tenth 0.61)
+min max gap 6          true 1 in 29, proof 216, refuting 1.55; without judge 291 = 1; perfect judge 0.85; best of 17344 0.92 (NOT three letters), finds needed by formula 16.0; carried over 0.96 (same outer operation + NOT three letters)
+    plain    after 3: 1.05 (worst tenth 1.22) after 10: 0.95 (worst tenth 1.05) after 30: 0.92 (worst tenth 0.92) after 100: 0.92 (worst tenth 0.92)
+    naive    after 3: 1.31 (worst tenth 1.42) after 10: 1.03 (worst tenth 1.20) after 30: 0.93 (worst tenth 0.95) after 100: 0.92 (worst tenth 0.92)
+    trust    after 3: 1.14 (worst tenth 1.26) after 10: 1.06 (worst tenth 1.09) after 30: 0.93 (worst tenth 0.95) after 100: 0.92 (worst tenth 0.92)
+sub next mean 5        true 1 in 133, proof 125, refuting 1.28; without judge 410 = 1; perfect judge 0.61; best of 17344 0.74 (same outer operation + NOT three letters), finds needed by formula 8.5; carried over 0.74 (same outer operation + NOT three letters)
+    plain    after 3: 0.95 (worst tenth 1.16) after 10: 0.83 (worst tenth 0.89) after 30: 0.78 (worst tenth 0.82) after 100: 0.77 (worst tenth 0.77)
+    naive    after 3: 1.57 (worst tenth 2.20) after 10: 0.91 (worst tenth 1.05) after 30: 0.78 (worst tenth 0.84) after 100: 0.76 (worst tenth 0.77)
+    trust    after 3: 1.28 (worst tenth 1.87) after 10: 0.92 (worst tenth 1.05) after 30: 0.78 (worst tenth 0.84) after 100: 0.76 (worst tenth 0.77)
+first add keepbig 4    true 1 in 23, proof 64, refuting 1.59; without judge 122 = 1; perfect judge 0.71; best of 17344 0.90 (same first letter + NOT without op 1), finds needed by formula 23.6; carried over 1.06 (same outer operation + NOT three letters)
+    plain    after 3: 1.07 (worst tenth 1.35) after 10: 0.96 (worst tenth 1.08) after 30: 0.94 (worst tenth 1.02) after 100: 0.91 (worst tenth 0.92)
+    naive    after 3: 1.36 (worst tenth 1.64) after 10: 1.03 (worst tenth 1.16) after 30: 0.96 (worst tenth 1.04) after 100: 0.91 (worst tenth 0.92)
+    trust    after 3: 1.02 (worst tenth 1.00) after 10: 1.24 (worst tenth 1.62) after 30: 0.95 (worst tenth 1.02) after 100: 0.91 (worst tenth 0.92)
+circle mul min 5       true 1 in 141, proof 125, refuting 1.58; without judge 472 = 1; perfect judge 0.55; best of 17344 0.59 (same letters + same outer operation), finds needed by formula 3.6; carried over 0.73 (NOT three letters)
+    plain    after 3: 0.75 (worst tenth 0.97) after 10: 0.66 (worst tenth 0.72) after 30: 0.64 (worst tenth 0.64) after 100: 0.64 (worst tenth 0.64)
+    naive    after 3: 0.80 (worst tenth 0.97) after 10: 0.64 (worst tenth 0.70) after 30: 0.60 (worst tenth 0.61) after 100: 0.59 (worst tenth 0.59)
+    trust    after 3: 0.84 (worst tenth 1.00) after 10: 0.64 (worst tenth 0.70) after 30: 0.60 (worst tenth 0.61) after 100: 0.59 (worst tenth 0.59)
+cap drop max 6         true 1 in 39, proof 216, refuting 1.61; without judge 316 = 1; perfect judge 0.81; best of 17344 0.93 (NOT three letters), finds needed by formula 24.0; carried over 0.95 (same outer operation + NOT three letters)
+    plain    after 3: 1.07 (worst tenth 1.30) after 10: 0.95 (worst tenth 0.99) after 30: 0.94 (worst tenth 0.94) after 100: 0.93 (worst tenth 0.94)
+    naive    after 3: 1.57 (worst tenth 2.16) after 10: 1.04 (worst tenth 1.20) after 30: 0.96 (worst tenth 1.02) after 100: 0.93 (worst tenth 0.94)
+    trust    after 3: 1.03 (worst tenth 1.06) after 10: 1.07 (worst tenth 1.30) after 30: 0.96 (worst tenth 1.02) after 100: 0.93 (worst tenth 0.94)
+mean over worlds: perfect 0.684 best 0.782 carried 0.849
+    plain    after 3: 0.939 after 10: 0.839 after 30: 0.815 after 100: 0.806
+    naive    after 3: 1.246 after 10: 0.888 after 30: 0.807 after 100: 0.787
+    trust    after 3: 1.031 after 10: 0.935 after 30: 0.806 after 100: 0.787
+66 s
