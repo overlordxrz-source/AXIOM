@@ -8,11 +8,11 @@
 **VC** (every question has N best ways; shared structure decides which)
 - [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [review](research/reviews/REVIEW_CHART.md): established as stated. [Lean](formal/VC/README.md): CHART core and BALANCE core.
 - Close calls: [FILEWAYS](results/FILEWAYS/READING.md), [CLOSECALL1](results/CLOSECALL1/READING.md) failed; [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md), [STOPWORTH](research/foundations/H1/WORTH_WHEN_STOPPING.md) on paper; SWITCH1, SWITCH2 closed.
-- TABLES1 (claude/tables, d4a35101): relations saved 4–7%, like five trials per method.
+- TABLES1 (claude/tables): relations saved 4–7%.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md), [STARORDER](research/preregistrations/STARORDER.md): asking step by step beats a fixed list (1/6 vs 1/9; m log m vs all pairs).
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) minimum equivalence evidence, optimal cycle checks.
-- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). [ONEIDEA](research/foundations/H1/ONE_IDEA.md): one idea unless prices coincide. [BESTVIEWS](research/foundations/H1/BEST_VIEWS.md): best representations, often several. F010 parked.
+- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). [ONEIDEA](research/foundations/H1/ONE_IDEA.md): one idea unless prices coincide. [BESTVIEWS](research/foundations/H1/BEST_VIEWS.md): often several best views; [rarely shared](research/foundations/H1/ONE_VIEW.md). F010 parked.
 - *Structure:* [NEXTQ](results/NEXTQ/READING.md): one measure nearly decides. [OWNPROP2](results/OWNPROP2/READING.md): rests. [Prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). See archive.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
@@ -48,7 +48,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Next: open. **Mac, 30 December, 20:03:**
+**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Next, not begun: cost of finding the map between twins. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
