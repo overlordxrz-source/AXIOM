@@ -20,7 +20,7 @@ Added after the proofs ([Audit](voltage/Audit.lean); all but the first by the re
 
 **How the hard direction goes.** Row i of P minus row i of Q is a combination z of the rows of 1−P. One chosen row o is a combination of the others, so z can be made 0 at o. Each reply to a pair avoiding i carries this zero from one end to the other, so z vanishes everywhere but at i, and there too since no walk stays put. The note counts ranks and uses a positive stationary row; here neither is needed, only that row o depends on the others. That a reply exists is proved by algebra as well.
 
-**Check, all parts:** `python -B formal/HRLR/voltage/check.py` ([output](../../results/VOLTAGE/lean_repair.log)). It compares the hashes of the statements with the commits, rebuilds, lets Lean compare each finished theorem with the constant of its statement ([Types](voltage/Types.lean)), lists the axioms (Lean's three standard ones) and tries sixteen wrong versions. "Refused" means that something given breaks; five of the ten wrong statements are also proved false. ~~The first checker searched text ([output](../../results/VOLTAGE/lean.log)), the second read the names after the proofs ([output](../../results/VOLTAGE/lean_errors.log)).~~ Reviewers fooled both; their tricks are now among the wrong versions.
+**Check, all parts:** `python -B formal/HRLR/voltage/check.py` ([output](../../results/VOLTAGE/lean_repair_after_review.log)). It compares the hashes of the statements with the commits, rebuilds, lets Lean compare each finished theorem with the constant of its statement ([Types](voltage/Types.lean)), lists the axioms (Lean's three standard ones) and replays every proof with Lean's separate checker, and tries seventeen wrong versions. "Refused" means that something given breaks; five of the fourteen wrong statements are also proved false in Lean. ~~The first checker searched text ([output](../../results/VOLTAGE/lean.log)), the second read the names after the proofs ([output](../../results/VOLTAGE/lean_errors.log)).~~ Reviewers fooled both, and the third, before the replay, with a proof file that switches Lean's kernel off; their tricks are now among the wrong versions.
 
 **Forecast before the proofs:** all six proved as stated .75 (came true); one statement wrong or empty .15 (no).
 
@@ -40,15 +40,15 @@ Added afterwards: `price` both halves of the price in one theorem; `strong_zero`
 **Forecast before the proofs:** all five as stated .7 (came true).
 
 ## VOLTAGE, a method that repairs
-[Method and statements](voltage/SpecRepair.lean) committed at 51ffe886 **before any Lean proof**, all four proved exactly as fixed ([Repair](voltage/Repair.lean)). *Review pending.* The method is a program that runs: leave out up to t replies in every way, solve the linear equations the rest put on each row, take the first way that can be solved for all rows.
+[Method and statements](voltage/SpecRepair.lean) committed at 51ffe886 **before any Lean proof**, all four proved exactly as fixed ([Repair](voltage/Repair.lean)). [Independent review](../../research/reviews/REVIEW_VOLTAGE_LEAN_REPAIR.md): pass with corrections, 31 December 2026; they are worked in here. The method is a program that runs: leave out up to t replies in every way, solve the linear equations the rest put on each row, take the first way in which every row has exactly one solution. Throughout n ≥ 3, and every question names two different labels.
 
 | Claim | What Lean gives |
 |---|---|
-| RepairWorks | with at most t wrong replies, on every panel that meets the cut condition of RepairIsCut, the method returns exactly the walk |
+| RepairWorks | with at most t wrong replies, whatever the wrong ones are, on every panel that meets the cut condition of RepairIsCut, the method returns exactly the walk |
 | VerdictWorks | for every walk its second step says "network" exactly if there is one |
-| RepairIsBest | on any panel fixed in advance where *some* rule could always name the walk, this method gives the same answers |
-| TriesAtMost | it leaves out replies in at most (questions + 1)^t ways |
+| RepairIsBest | on any panel fixed in advance where *some* rule names every walk despite any t wrong replies, this method gives the same answer whenever at most t are wrong; nothing about speed or fewer questions |
+| TriesAtMost | it leaves out replies in at most (questions + 1)^t ways (tries, not computing time; a loose bound: 56 against 121 for ten questions, t = 2) |
 
 [At work](voltage/RepairTests.lean), checked while the files are built: five states, ten questions, one walk with and one without a network, each reply spoiled in turn by one fixed wrong reply. Tried on small walks before the statements were fixed.
-**Not in Lean:** the note's own code, which grows the weights along a tree (here they come from one more linear system); the number of arithmetic steps; what happens when more than t replies are wrong (it may then name a wrong walk, or none); rounded replies, since "equal" means exactly equal; noticing by itself that a panel is too weak.
+**Not in Lean:** the note's own [code](../../experiments/VOLTAGE/recover.py), which finds the weights as the stationary vector, checks the panel and the replies, rejects results that are not walks and names the wrong replies: this program does none of these checks (~~which grows the weights along a tree~~: that is the note's written proof); the number of arithmetic steps; what happens when more than t replies are wrong (it may then name a wrong walk, numbers that are no walk, or none; the review has a case of each of the first two); rounded replies, since "equal" means exactly equal; noticing by itself that a panel is too weak.
 **Forecast:** all four proved as stated .8 (came true).
