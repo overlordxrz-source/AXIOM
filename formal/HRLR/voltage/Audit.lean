@@ -1,4 +1,4 @@
-import Proof
+import Errors
 /- Lean itself compares each theorem with its fixed statement; then small walks and additions by the independent reviewer (REVIEW_VOLTAGE_LEAN.md), 31 December 2026.
    They were not among the statements fixed before the proofs. -/
 set_option linter.unusedSectionVars false
@@ -13,6 +13,11 @@ example : PanelDecides := panel_decides
 example : NetworkIsBalance := network_is_balance
 example : CycleEnough := cycle_enough
 example : NeedsN := needs_n
+example : RepairIsCut := repair_is_cut
+example : SettleIsCut := settle_is_cut
+example : PriceAtLeast := price_at_least
+example : PriceReached := price_reached
+example : TooSmall := too_small
 /-- some solver is always right, always finishes, and asks exactly n questions -/
 example : ∀ (K : Type) [Field K] [LE K] [LT K] [Std.IsLinearOrder K] [Std.LawfulOrderLT K] [OrderedRing K] (n : Nat), 3 ≤ n →
     ∃ S : Solver n K, ∀ Q, Chain Q → (∃ l v, Run Q S l v) ∧ ∀ l v, Run Q S l v → l.length = n ∧ (v = true ↔ Represented Q) := n_enough
@@ -122,3 +127,10 @@ end AxiomVoltage
 #print axioms AxiomVoltage.voltages
 #print axioms AxiomVoltage.needs_distinct
 #print axioms AxiomVoltage.finishes
+#print axioms AxiomVoltage.repair_is_cut
+#print axioms AxiomVoltage.settle_is_cut
+#print axioms AxiomVoltage.price_at_least
+#print axioms AxiomVoltage.price_reached
+#print axioms AxiomVoltage.too_small
+#print axioms AxiomVoltage.strong_zero
+#print axioms AxiomVoltage.price

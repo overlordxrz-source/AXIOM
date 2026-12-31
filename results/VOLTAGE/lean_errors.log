@@ -1,0 +1,35 @@
+statements as fixed before the proofs: True
+PROVED, each theorem of the fixed type (compared by Lean)
+'AxiomVoltage.one_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.network_is_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.cycle_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.needs_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.n_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.ring_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.ring_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.w_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.same_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.voltages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.needs_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.repair_is_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.settle_is_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.price_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.price_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.too_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.strong_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+exactly these theorems, only Lean's three standard axioms: True
+wrong version refused: panel need only be connected | breaks determines, to_balance, impostor, few_fail, cycle_enough
+wrong version refused: one question more is needed | breaks needs_n
+wrong version refused: circle with a gap | breaks cycle_enough, n_enough
+wrong version refused: states need not reach each other | breaks peak_on, of_balance, to_balance, chain_of_pos
+wrong version refused: steps may stay put | breaks row_same, of_balance, chain_of_pos
+wrong version refused: conductances need not be symmetric | breaks of_balance, to_balance
+wrong version refused: a theorem that says less than its name | breaks the comparison of types
+wrong version refused: one crossing fewer | breaks strong_repairs, busy, strong_zero
+wrong version refused: no label taken away | breaks cross_yes, cross_no, alone_less
+wrong version refused: one label fewer | breaks price_reached, price
+wrong version refused: a dearer lower price | breaks price_at_least, price
