@@ -1,0 +1,8 @@
+practice worlds 11-20
+old random             bill    29883 tree look-ups    16105 one by one      1230876 laws 56 | geomean to random: as billed 1.00, with tree 1.00, one by one 1.00
+frozen                 bill    24332 tree look-ups    15043 one by one      1351641 laws 53 | geomean to random: as billed 0.59, with tree 0.60, one by one 0.55
+len2 many letters@1    bill    21926 tree look-ups    12443 one by one      1203817 laws 40 | geomean to random: as billed 0.53, with tree 0.54, one by one 0.44
+lex                    bill    53263 tree look-ups    32953 one by one      5584598 laws 75 | geomean to random: as billed 1.46, with tree 1.50, one by one 2.44
+learned order after 20 worlds, 20 lives. All of length <=2 before any of length 3: 8 ; first length-2 kind has three letters: 15 ; first two: 9 ; mean place (0-1) of length-2 kinds by letters {1: np.float64(0.59), 2: np.float64(0.41), 3: np.float64(0.5)} length-3 kinds {1: np.float64(0.21), 2: np.float64(0.47), 3: np.float64(0.85)}
+first six kinds, most common: [((2, 1, 0, 3, 1, 0), 8), ((2, 0, 1, 3, 1, 0), 6), ((2, 0, 1, 2, 1, 0), 4), ((2, 0, 1, 3, 2, 0), 1), ((2, 1, 0, 2, 1, 0), 1)]
+[(1, 0, 0, 2, 1, 0), (1, 0, 0, 1, 1, 1), (0, -1, 1, 0, 0), (2, 1, 0, 3, 1, 0), (2, 0, 1, 3, 1, 0), (2, 1, 0, 2, 1, 0), (2, 0, 1, 2, 1, 0), (2, 0, 1, 2, 2, 0), (2, 0, 1, 1, 1, 0), (2, 1, 0, 1, 2, 0), (2, 1, 0, 2, 2, 0), (2, 0, 1, 1, 2, 0), (2, 1, 0, 1, 1, 0), (3, 1, 1, 1, 1, 1), (3, 1, 1, 2, 1, 1), (3, 1, 1, 2, 2, 1)]

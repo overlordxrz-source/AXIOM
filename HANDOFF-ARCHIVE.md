@@ -1262,3 +1262,7 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 - free to stop, knowing a close call's winner or closeness saves a share. [CLOSECALL1](results/CLOSECALL1/READING.md): real files hardly show it (under 1%); rests.
 - a law counts in close calls only if it outweighs the rest. SWITCH1, SWITCH2: weak tests; closed.
 - X8 stored pieces made search dearer
+
+## Shortened in HANDOFF.md, 31 December 2026, 05:45 (old wording)
+- near-ties, two packers: failed, control too.
+- false links: a check of another kind is worth 1 to 5 of the same. MISSING1: no general rule; rests.
