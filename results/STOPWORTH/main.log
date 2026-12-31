@@ -1,0 +1,24 @@
+tries saved (bill without minus bill with, divided by the price of a try)
+                                         1e-03     1e-04     1e-05     1e-06     1e-07   last step: minus, times
+flat    whole bill in tries            19.674    50.352   120.322   275.604   615.150
+flat    coin toss                       0.0000    0.0000    0.0000    0.0000    0.0000   +0.000  0.000
+flat    one free try                    1.0000    1.0000    1.0000    1.0000    1.0000   +0.000  1.000
+flat    leader, k = 0                   7.8250   18.7465   43.1362   96.3595  211.3485   +114.989  2.193
+flat    leader, k = 1/4                 3.6749    6.2353   10.2739   16.1540   24.7230   +8.569  1.530
+flat    leader, k = 1/2                 1.8386    2.5718    3.2741    4.0152    4.7423   +0.727  1.181
+flat    leader, k = 3/4                 1.0429    1.1833    1.2960    1.3733    1.4106   +0.037  1.027
+flat    leader, k = 1                   0.6501    0.6097    0.6444    0.6448    0.6267   -0.018  0.972
+flat    leader, k = 2                   0.1693    0.1365    0.1284    0.1462    0.1271   -0.019  0.869
+flat    leader 9 in 10 beyond 1/2       0.2559    0.2129    0.2790    0.3376    0.3700   +0.032  1.096
+flat    size, 9 in 10                   0.2088    0.8295    1.3517    1.6998    1.9127   +0.213  1.125
+flat    size, 7 in 10                   0.0913    0.1738    0.2530    0.3129    0.3542   +0.041  1.132
+flat    size, certain                   0.2883    1.6521    3.8009    6.1988    8.6862   +2.487  1.401
+peaked  whole bill in tries            27.639    79.212   204.518   495.017  1148.244
+peaked  one free try                    1.0000    1.0000    1.0000    1.0000    1.0000   -0.000  1.000
+peaked  leader, k = 1/2                 2.2301    3.4623    4.7629    6.1830    7.6289   +1.446  1.234
+peaked  leader, k = 1                   0.6200    0.6355    0.6302    0.6370    0.6402   +0.003  1.005
+peaked  size, 9 in 10                   0.0205    0.4069    0.6580    0.8585    1.0137   +0.155  1.181
+peaked  size, certain                   0.0608    1.0862    2.6063    4.3216    6.0617   +1.740  1.403
+window touched: 0 times
+twice the horizon, wider window, c = 1e-4: leader, k = 1: 0.6097 size, certain: 1.6521
+1262 s
