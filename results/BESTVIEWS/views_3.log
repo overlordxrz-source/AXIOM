@@ -1,0 +1,12 @@
+n 3: 28 views, 6 kinds of question (f and not-f together, constant included), 1 s
+done, 1 s
+questions that need all 3 things in every view: 3 of 5
+all: one idea 5 of 5, most ideas 1; best view reaches the floor (any sum at any moment) 5; share of views that are best, middle 0.4286; best/mean price, middle 0.831; best equals the chain bound 4
+needing all: one idea 3 of 3, most ideas 1; best view reaches the floor (any sum at any moment) 3; share of views that are best, middle 0.4286; best/mean price, middle 0.875; best equals the chain bound 2
+questions drawn by lot (4,000): one idea 1.000, floor reached 1.000, mean best/mean price 0.830
+ideas: number of kinds {1: 5} | kinds by number of yes worlds {1: 1, 2: 1, 3: 1, 4: 2}
+{'share': 0.06125, 'f': 1, 'yes': 1, 'rank': 3, 'best': 14, 'mean': 14.0, 'worst': 14, 'N': 28, 'ideas': 1, 'floor': 14, 'chain': 14, 'lookcount': 1}
+{'share': 0.218, 'f': 3, 'yes': 2, 'rank': 2, 'best': 12, 'mean': 14.857142857142858, 'worst': 20, 'N': 12, 'ideas': 1, 'floor': 12, 'chain': 12, 'lookcount': 3}
+{'share': 0.43525, 'f': 7, 'yes': 3, 'rank': 3, 'best': 14, 'mean': 16.857142857142858, 'worst': 22, 'N': 12, 'ideas': 1, 'floor': 14, 'chain': 14, 'lookcount': 3}
+{'share': 0.0615, 'f': 15, 'yes': 4, 'rank': 1, 'best': 8, 'mean': 13.714285714285714, 'worst': 24, 'N': 12, 'ideas': 1, 'floor': 8, 'chain': 8, 'lookcount': 3}
+{'share': 0.215, 'f': 23, 'yes': 4, 'rank': 3, 'best': 16, 'mean': 18.285714285714285, 'worst': 20, 'N': 12, 'ideas': 1, 'floor': 16, 'chain': 8, 'lookcount': 3}
