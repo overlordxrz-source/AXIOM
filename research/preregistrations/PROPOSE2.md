@@ -30,3 +30,5 @@ Room in hindsight (S without its useless terms, practice 0-23): .48. **New forec
 ## S fixed, check worlds still unopened
 The second hunt ([note](../../results/PROPOSE2/rules/NOTE3.md), 247 trials) found untrained rules level with T on practice. **S = "halves, operations, drawers + dry spell"** (rule 3, best on all 120 practice worlds, as announced; T/S there 1.01). It is longer than two sentences, so the plainly simple rule 1 (T/rule 1 on practice .94) runs beside it. The verdict goes by S. With either rule as S, practice already speaks against the gate; [check.py](../../experiments/PROPOSE2/check.py) runs each once.
 **Forecast:** gate passed .02; T/S between .93 and 1.07: .85; T/rule 1 above .85: .95.
+
+**Outcome:** gate not passed, T/S 1.021 [.996, 1.046]; stopped. [Reading](../../results/PROPOSE2/READING.md), [review](../reviews/REVIEW_PROPOSE2.md).

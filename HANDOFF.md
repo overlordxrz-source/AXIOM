@@ -38,7 +38,7 @@
 
 **Learning to discover** (wipe test: does the finder stay better after its finds are erased?)
 - BRIDGE29 learner and FARORDER transfer missed. [PAIRLEARN](research/foundations/H1/PAIRLEARN.md) gives bounded total extra checks for fixed hidden pairings with memory, linear under random turnover.
-- [JUDGEROOM](results/JUDGEROOM/READING.md): a filter saves only failed checks. [PROPOSE1](results/PROPOSE1/READING.md): learned proposing lost to a one-line rule.
+- [JUDGEROOM](results/JUDGEROOM/READING.md): a filter saves only failed checks. [PROPOSE1](results/PROPOSE1/READING.md): lost to a one-line rule. [PROPOSE2](results/PROPOSE2/READING.md): level with a written rule, stopped.
 - H2-E1 inconclusive, H2-E2 failed; X8 made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: a simpler rival did as well. Seven fields counted, none passed.
 - **Never done: the wipe test.** Stopped by a safety filter; not to be asked again in other words.
 
@@ -51,7 +51,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Now: PROPOSE2 gate, check worlds unopened. **Mac, 30 December, 20:03:**
+**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. PROPOSE2 stopped at its gate. Next: open; VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
