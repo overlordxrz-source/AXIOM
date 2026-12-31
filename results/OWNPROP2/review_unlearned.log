@@ -1,0 +1,47 @@
+# stock.py (reviewer), rerun by the author
+rights   pairs 12.04 alone 17.18 match 13.19 triples 14.50
+rings    pairs 15.52 alone 17.96 match 18.43 triples 17.46
+spread   pairs 10.01 alone 14.43 match 12.81 triples 13.43
+stages   pairs 13.08 alone 14.08 match 18.49 triples 15.40
+seats    pairs 17.63 alone 19.03 match 19.97 triples 19.17
+dials    pairs 9.73 alone 10.61 match 16.75 triples 10.61
+routes   pairs 16.37 alone 17.48 match 19.16 triples 18.10
+shifts   pairs 22.85 alone 21.41 match 20.63 triples 21.33
+checks   pairs 29.75 alone 20.07 match 21.54 triples 8.00 exact knower 8.00 (states 256)
+paths    pairs 30.79 alone 20.10 match 21.37 triples 9.62 exact knower 9.00 (states 512)
+mirrors  pairs 30.82 alone 20.09 match 26.02 triples 6.62 exact knower 6.00 (states 64)
+loops    pairs 29.75 alone 19.50 match 20.77 triples 14.63 exact knower 10.00 (states 1024)
+# stock2.py
+rights   pairs 12.04 soft1 12.98 soft2 13.24 soft4 13.28 bayes1 8.81 bayes2 8.78 bayes4 8.93
+rings    pairs 15.52 soft1 16.05 soft2 16.11 soft4 16.32 bayes1 12.40 bayes2 12.12 bayes4 12.05
+spread   pairs 10.01 soft1 10.83 soft2 10.61 soft4 10.72 bayes1 8.28 bayes2 8.30 bayes4 8.27
+stages   pairs 13.08 soft1 13.51 soft2 13.23 soft4 12.90 bayes1 10.98 bayes2 10.99 bayes4 10.75
+seats    pairs 17.63 soft1 17.86 soft2 17.89 soft4 17.77 bayes1 15.02 bayes2 14.74 bayes4 14.77
+dials    pairs 9.73 soft1 9.85 soft2 9.77 soft4 9.84 bayes1 9.85 bayes2 9.96 bayes4 9.91
+routes   pairs 16.37 soft1 16.83 soft2 16.77 soft4 16.35 bayes1 14.67 bayes2 14.07 bayes4 13.71
+shifts   pairs 22.85 soft1 23.61 soft2 23.36 soft4 22.77 bayes1 19.14 bayes2 18.32 bayes4 17.77
+# sum2.py
+nb 1 R: [] stock cond: [] other<b ['rights', 'rings', 'stages', 'shifts']
+{'rights': np.float64(0.875), 'rings': np.float64(0.912), 'spread': np.float64(0.935), 'stages': np.float64(0.969), 'seats': np.float64(0.921), 'dials': np.float64(1.117), 'routes': np.float64(0.916), 'shifts': np.float64(0.942), 'checks': np.float64(1.094), 'paths': np.float64(1.049), 'mirrors': np.float64(1.209), 'loops': np.float64(1.01)}
+implies nb/tr mean 10.1175 best 10.1175 same 9.349166666666665 other 10.037500000000001
+one of nb/tr mean 14.67 best 14.640833333333333 same 14.0425 other 15.139166666666668
+even sums nb/tr mean 9.7175 best 9.7175 same 10.405000000000001 other 25.441666666666666
+nb 2 R: [] stock cond: [] other<b ['rights', 'stages']
+{'rights': np.float64(0.878), 'rings': np.float64(0.933), 'spread': np.float64(0.933), 'stages': np.float64(0.968), 'seats': np.float64(0.939), 'dials': np.float64(1.117), 'routes': np.float64(0.955), 'shifts': np.float64(0.984), 'checks': np.float64(1.094), 'paths': np.float64(1.049), 'mirrors': np.float64(1.209), 'loops': np.float64(1.01)}
+implies nb/tr mean 10.0475 best 10.0475 same 9.349166666666665 other 10.037500000000001
+one of nb/tr mean 14.2725 best 14.215833333333334 same 14.0425 other 15.139166666666668
+even sums nb/tr mean 9.7175 best 9.7175 same 10.405000000000001 other 25.441666666666666
+# long_all.log, as the reviewer left it
+trained 904.6136157512665
+rights 7.54 929.4551055431366
+rings 11.76 947.8603982925415
+spread 8.3 967.1388423442841
+stages 10.913333333333334 985.677323102951
+seats 14.413333333333334 1007.8853635787964
+dials 9.753333333333334 1012.0072937011719
+routes 14.213333333333333 1030.6643028259277
+shifts 17.54 1049.209190607071
+checks 9.306666666666667 1067.9666497707367
+paths 10.94 1087.4595506191254
+mirrors 8.313333333333333 1107.0053827762604
+loops 16.593333333333334 1133.3953630924225

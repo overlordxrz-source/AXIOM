@@ -1,0 +1,1 @@
+The reviewer's programs (31 December 2026), as left. They expect a folder 'code' beside them: copies of the programs of experiments/OWNPROP2 and OWNPROP, with test.py as t2.py. Output: results/OWNPROP2/review_unlearned.log

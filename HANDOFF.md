@@ -12,8 +12,8 @@
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md), [STARORDER](research/preregistrations/STARORDER.md): asking step by step beats a fixed list (1/6 vs 1/9; m log m vs all pairs).
 - [Deadline follow-up](research/foundations/H1/DETOUR_FOLLOWUP.md) closes 30(c,d). [LINKBILL](research/foundations/H1/LINKBILL.md) minimum equivalence evidence, optimal cycle checks.
-- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). [ONEIDEA](research/foundations/H1/ONE_IDEA.md): no price coincidences, one idea; symmetry can force more. F010: one problem solved, parked.
-- *Structure:* [NEXTQ](results/NEXTQ/READING.md): one measure nearly decides; support missed. [OWNPROP2](results/OWNPROP2/READING.md): finding the property, rests. [Prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). See archive.
+- *Best ways exist:* [condition proved](research/foundations/H1/ATTAINED_OPTIMUM.md). [ONEIDEA](research/foundations/H1/ONE_IDEA.md): one idea unless prices coincide. F010: one problem solved, parked.
+- *Structure:* [NEXTQ](results/NEXTQ/READING.md): one measure nearly decides. [OWNPROP2](results/OWNPROP2/READING.md): rests. [Prior cases](research/ideas/2026-12-27_VC_LOOK_AGAINST_BUILD.md), [earlier tie](research/assessments/2026-12-28_CROSSING_LOOK.md). See archive.
 
 **HRLR** (a hidden space for structure: finds links between far fields itself, rejects false ones, uses them)
 - [OTHERKIND](results/OTHERKIND/READING.md) a check of another kind is worth 1 to 5 of the same. MISSING1: rests.
