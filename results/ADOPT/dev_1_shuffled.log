@@ -1,0 +1,21 @@
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ADOPT\adopt.py:55: RuntimeWarning: Mean of empty slice
+  E, L = np.log(early_rate), np.log(late_rate); D = lambda M: M - np.nanmean(M, 1, keepdims=True); A2 = D(A - np.nanmean(A, 0))  # a subfield that looks open to every method gets no credit for it
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ADOPT\adopt.py:63: RuntimeWarning: Mean of empty slice
+  R = {"other fields' papers (words)": hit(A2), "habit: neighbour subfields": hit(nb), "own early use": hit(E)}; z = lambda M: np.nan_to_num((M - np.nanmean(np.where(low, M, np.nan), 0)) / np.nanstd(np.where(low, M, np.nan), 0)); R["both together"] = hit(z(A2) + z(nb)); near = np.abs(z(nb)[x, m] - z(nb)[y, m]) < .5
+C:\Users\ovrlrd\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1998: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ADOPT\adopt.py:63: RuntimeWarning: divide by zero encountered in divide
+  R = {"other fields' papers (words)": hit(A2), "habit: neighbour subfields": hit(nb), "own early use": hit(E)}; z = lambda M: np.nan_to_num((M - np.nanmean(np.where(low, M, np.nan), 0)) / np.nanstd(np.where(low, M, np.nan), 0)); R["both together"] = hit(z(A2) + z(nb)); near = np.abs(z(nb)[x, m] - z(nb)[y, m]) < .5
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ADOPT\adopt.py:63: RuntimeWarning: invalid value encountered in divide
+  R = {"other fields' papers (words)": hit(A2), "habit: neighbour subfields": hit(nb), "own early use": hit(E)}; z = lambda M: np.nan_to_num((M - np.nanmean(np.where(low, M, np.nan), 0)) / np.nanstd(np.where(low, M, np.nan), 0)); R["both together"] = hit(z(A2) + z(nb)); near = np.abs(z(nb)[x, m] - z(nb)[y, m]) < .5
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ADOPT\adopt.py:63: RuntimeWarning: overflow encountered in add
+  R = {"other fields' papers (words)": hit(A2), "habit: neighbour subfields": hit(nb), "own early use": hit(E)}; z = lambda M: np.nan_to_num((M - np.nanmean(np.where(low, M, np.nan), 0)) / np.nanstd(np.where(low, M, np.nan), 0)); R["both together"] = hit(z(A2) + z(nb)); near = np.abs(z(nb)[x, m] - z(nb)[y, m]) < .5
+2005 2006 2012 shuffle : 48 subfields, 328 cells, 675 pairs
+other fields' papers (words)                 0.479 [0.410, 0.557]  (675 pairs)
+habit: neighbour subfields                   0.511 [0.432, 0.591]  (675 pairs)
+own early use                                0.582 [0.505, 0.664]  (675 pairs)
+both together                                0.483 [0.405, 0.566]  (675 pairs)
+words, where neighbours are about equal      0.455 [0.333, 0.594]  (255 pairs)
+both minus habit -0.028 [-0.089, +0.038]
+   math 360 {'other fields': 0.475, 'habit: neigh': 0.486, 'own early us': 0.597, 'both togethe': 0.478}
+   physics 315 {'other fields': 0.483, 'habit: neigh': 0.54, 'own early us': 0.565, 'both togethe': 0.489}

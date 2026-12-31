@@ -1,0 +1,22 @@
+2005 2006 2012 : 48 subfields, 328 cells, 675 pairs; groups {np.str_('physics'): 27, np.str_('computing'): 1, np.str_('math'): 20}
+words of other fields        0.521 [+0.450, +0.592]
+neighbour subfields          0.511 [+0.432, +0.592]
+own early use                0.582 [+0.505, +0.668]
+habit (own + neighbours)     0.560 [+0.478, +0.644]
+habit + words                0.538 [+0.451, +0.620]
+words add to habit -0.022 [-0.104, +0.053]
+control: words 0.501 [+0.443, +0.556], as good as the real one in 0.234; added -0.030 [-0.071, +0.013], as good in 0.358
+   math 360 {'words of other fields': 0.547, 'neighbour subfields': 0.486, 'own early use': 0.597, 'habit (own + neighbours)': 0.561, 'habit + words': 0.572}
+   physics 315 {'words of other fields': 0.492, 'neighbour subfields': 0.54, 'own early use': 0.565, 'habit (own + neighbours)': 0.559, 'habit + words': 0.498}
+      renormalization 80 0.66
+      message passing 26 0.46
+      Monte Carlo chain 21 0.57
+      mean field 82 0.61
+      principal components 63 0.51
+      wavelets 46 0.57
+      perturbation 55 0.36
+      large deviations 47 0.53
+      replica 52 0.52
+      random matrices 39 0.62
+      game theory 23 0.26
+      percolation 108 0.47
