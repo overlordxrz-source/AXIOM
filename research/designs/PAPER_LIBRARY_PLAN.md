@@ -1,4 +1,5 @@
 # Paper library on the PC: a plan (31 December 2026)
+**Decided by the owner, 31 December, 22:16:** the context fix comes first; "if u really need the library if u think itll take too long to rebuild it here ill transfger the files". So step 1 (copy from the Mac) stands; steps 2 and 3 have no yes and wait.
 **Status:** plan only. Nothing downloaded or built; every download needs the owner's yes. Outside papers only, not AXIOM's own notes. The owner's words: [sidenote](../directives/2026-12-29_LIBRARY_SIDENOTE.md), [clarification](../directives/2026-12-29_LIBRARY_CLARIFIED.md): many papers, and the best way to see the relationships between them, across distant subjects.
 
 ## What exists
