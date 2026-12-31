@@ -1,0 +1,39 @@
+planted in practice files, |d| told with error 0.05: 1 other kinds: HELD saves +5.3% [+2.9,+7.8], in close files +3.6 [+1.9,+5.0]
+planted in practice files, |d| told with error 0.15: 1 other kinds: OPEN saves +1.4% [-0.2,+3.0], in close files +1.4 [+0.5,+2.3]
+planted in practice files, |d| told with error 0.4: 1 other kinds: FAILED saves -0.6% [-1.7,+0.3], in close files +0.0 [-0.3,+0.4]
+practice, price 1e-03 (decides)
+  1 other kinds: FAILED, 2 own kind known: HELD, 3 of it in close files: FAILED   bill without, tries: [26.3 31.9 14.1 30.7 15.4 25.6]  close files (|d| <= 0.1): [0.14 0.17 0.06 0.16 0.07 0.16]
+  look         saves   +0.1% [-0.7,+0.9], in close files  -0.2 [-0.4,+0.1] | pack +0.4 [-0,+1] sort +0.1 [-1,+2] guess -1.8 [-6,+3] reorder -0.2 [-3,+2] store +2.4 [-2,+5] repeat -0.1 [-2,+2]
+  look+side    saves   -2.8% [-22.9,+15.8], in close files  +1.2 [+0.3,+2.0] | pack -21.8 [-56,+1] sort +17.0 [-22,+45] guess -36.4 [-81,+9] reorder +8.1 [-7,+22] store +12.1 [-2,+30] repeat +3.9 [-52,+43]
+  text or not  saves   -0.5% [-1.7,+0.8], in close files  -0.4 [-0.9,+0.1] | pack -0.7 [-2,+0] sort -4.5 [-10,-1] guess +0.1 [-2,+4] reorder +0.6 [-2,+4] store +2.1 [+0,+3] repeat -0.7 [-4,+3]
+  kind         saves   +1.4% [+0.2,+3.8], in close files  +0.8 [-0.3,+1.9] | pack +1.5 [+0,+4] sort +2.5 [+0,+5] guess +1.6 [-2,+9] reorder +2.1 [-2,+5] store +0.7 [-5,+15] repeat +0.2 [-5,+8]
+  kind+side    saves  +29.3% [+16.3,+48.5], in close files  +2.9 [+1.7,+4.0] | pack +24.1 [+7,+48] sort +43.1 [+15,+75] guess +21.8 [+6,+56] reorder +30.5 [+7,+58] store +28.0 [+15,+45] repeat +27.9 [+11,+58]
+  look, kind known saves   +1.5% [+0.8,+2.9], in close files  +0.4 [+0.1,+0.7] | pack +0.4 [-0,+1] sort +1.5 [+0,+3] guess -0.2 [-3,+2] reorder +0.9 [-0,+2] store +4.8 [+1,+15] repeat +1.2 [-1,+6]
+  none, kind known saves   +7.9% [+2.9,+13.5], in close files  +0.1 [-0.1,+0.3] | pack +3.2 [-2,+9] sort +10.2 [+3,+19] guess +5.5 [+1,+16] reorder +9.8 [+1,+19] store +10.5 [+4,+17] repeat +8.2 [+3,+18]
+  |d| exactly  saves  +20.9% [+19.0,+23.4], in close files  +7.9 [+5.2,+9.7] | pack +19.6 [+16,+25] sort +21.2 [+13,+30] guess +20.2 [+15,+31] reorder +22.0 [+15,+28] store +24.6 [+14,+36] repeat +18.1 [+5,+29]
+  by field (look): programs +0 python -2 setup_binary +3 sounds -1 tables -1 web +2
+  36 s
+practice, price 1e-02
+  1 other kinds: OPEN, 2 own kind known: HELD, 3 of it in close files: HELD   bill without, tries: [ 8.  10.5  5.4  9.3  5.9  9.4]  close files (|d| <= 0.1): [0.14 0.17 0.06 0.16 0.07 0.16]
+  look         saves   -1.5% [-4.8,+1.0], in close files  -0.0 [-0.3,+0.3] | pack -4.2 [-10,-0] sort -2.2 [-12,+5] guess -0.8 [-4,+2] reorder -1.7 [-9,+4] store +0.6 [-1,+3] repeat -0.5 [-6,+3]
+  look+side    saves  +19.8% [-1.9,+35.8], in close files  +2.3 [+1.1,+3.5] | pack -22.8 [-45,-1] sort +56.8 [+8,+88] guess -16.7 [-49,+9] reorder +29.8 [+8,+49] store +37.1 [+21,+55] repeat +34.7 [-30,+75]
+  text or not  saves   +1.6% [-0.6,+3.9], in close files  -0.4 [-0.8,-0.1] | pack +0.7 [-0,+2] sort -1.9 [-8,+1] guess -5.4 [-13,+0] reorder +3.4 [+0,+8] store +10.1 [+6,+13] repeat +3.0 [-1,+8]
+  kind         saves   +6.8% [+0.6,+11.9], in close files  +1.5 [+0.0,+3.7] | pack +9.2 [+0,+22] sort +4.1 [-2,+9] guess -5.3 [-15,+0] reorder +4.4 [-2,+12] store +3.1 [-5,+18] repeat +25.2 [+3,+48]
+  kind+side    saves  +53.4% [+33.5,+70.9], in close files  +3.8 [+2.1,+5.7] | pack +43.9 [+11,+73] sort +69.5 [+31,+93] guess +41.8 [+9,+87] reorder +47.3 [+22,+72] store +53.1 [+31,+80] repeat +65.0 [+30,+90]
+  look, kind known saves   +6.2% [+3.1,+9.4], in close files  +1.4 [+0.5,+2.6] | pack +1.3 [-1,+4] sort +5.3 [-5,+15] guess -0.1 [-0,+0] reorder +2.3 [-1,+7] store +13.2 [+4,+25] repeat +15.5 [+0,+30]
+  none, kind known saves  +15.7% [+8.2,+21.9], in close files  +0.2 [-0.3,+0.7] | pack +11.9 [-2,+28] sort +21.0 [+5,+35] guess +3.9 [+0,+11] reorder +15.8 [+5,+25] store +17.1 [+9,+25] repeat +24.7 [+4,+48]
+  |d| exactly  saves  +27.3% [+21.8,+31.1], in close files  +5.3 [+2.8,+8.2] | pack +26.5 [+15,+41] sort +31.9 [+14,+47] guess +15.2 [+10,+20] reorder +28.6 [+20,+38] store +26.4 [+8,+44] repeat +35.4 [+10,+57]
+  by field (look): programs -3 python -1 setup_binary +2 sounds -2 tables -0 web -9
+  47 s
+practice, price 1e-04
+  1 other kinds: FAILED, 2 own kind known: OPEN, 3 of it in close files: FAILED   bill without, tries: [72.  81.7 33.  80.2 40.  73.7]  close files (|d| <= 0.1): [0.14 0.17 0.06 0.16 0.07 0.16]
+  look         saves   -0.6% [-1.8,+0.4], in close files  +0.0 [-0.3,+0.4] | pack -0.4 [-1,+0] sort -0.3 [-2,+2] guess -3.6 [-7,-0] reorder -0.5 [-1,+0] store +1.9 [-4,+6] repeat -0.5 [-1,+0]
+  look+side    saves   -5.2% [-14.9,+4.2], in close files  -0.6 [-3.6,+1.6] | pack -12.6 [-24,-1] sort -3.5 [-27,+18] guess -15.2 [-26,+5] reorder +1.5 [-7,+11] store +1.0 [-16,+10] repeat -2.6 [-25,+15]
+  text or not  saves   -0.2% [-1.1,+0.5], in close files  -0.1 [-0.4,+0.3] | pack +0.0 [-0,+0] sort -0.2 [-1,+1] guess -1.0 [-3,+0] reorder +0.0 [-0,+0] store +1.0 [-3,+4] repeat -1.2 [-2,-1]
+  kind         saves   +1.7% [+1.3,+3.2], in close files  +0.0 [-0.3,+0.4] | pack +0.6 [+0,+2] sort +0.2 [-1,+1] guess +2.9 [+2,+6] reorder +1.0 [+0,+2] store +4.0 [+1,+14] repeat +1.8 [+1,+5]
+  kind+side    saves  +18.3% [+10.3,+34.5], in close files  +3.5 [+1.2,+6.6] | pack +15.2 [+5,+32] sort +24.3 [+7,+54] guess +13.3 [+6,+39] reorder +18.1 [+3,+43] store +23.5 [+11,+38] repeat +15.7 [+6,+41]
+  look, kind known saves   +0.4% [-0.2,+1.7], in close files  -0.2 [-0.5,+0.2] | pack -0.2 [-1,+1] sort -0.1 [-1,+1] guess +0.3 [-2,+5] reorder +0.4 [-0,+1] store +1.2 [-1,+7] repeat +0.8 [-0,+4]
+  none, kind known saves   +4.0% [+1.7,+6.9], in close files  +0.3 [-0.3,+0.9] | pack +1.3 [-2,+5] sort +3.3 [+0,+8] guess +2.7 [+1,+5] reorder +4.3 [-0,+11] store +9.1 [+2,+13] repeat +3.4 [+2,+7]
+  |d| exactly  saves  +20.0% [+18.5,+22.1], in close files  +8.9 [+6.2,+10.6] | pack +15.7 [+12,+21] sort +17.2 [+14,+22] guess +22.9 [+18,+34] reorder +19.4 [+16,+23] store +28.3 [+20,+38] repeat +16.6 [+9,+24]
+  by field (look): programs -1 python -2 setup_binary -1 sounds -0 tables -2 web +1
+  104 s

@@ -24,7 +24,7 @@ LIMIT = 9500  # a hook may hand over 10,000 characters
 
 
 def git(*a):
-    return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout
+    return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
 
 
 def allowed(path):

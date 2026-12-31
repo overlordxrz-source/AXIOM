@@ -1251,3 +1251,9 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 - refuting false links: one check of another kind is worth 1 to 5 of the same on average, over 50 where the first kind lacks a trait (one case).
 - Next: OTHERKIND's last paragraph (missing trait foretells worth). VOLTAGE in Lean waits.
 - Joint savings can elude pairwise checks. Deadlines lose savings. See archive for IDs.
+
+## Shortened in HANDOFF.md, 31 December 2026, 03:10 (old wording)
+- false links: one check of another kind is worth 1 to 5 of the same, over 50 for text against binary. [MISSING1](results/MISSING1/READING.md): no general rule; rests.
+- : in close calls a law keeps its worth only if it outweighs the rest. SWITCH1, SWITCH2: no switch, weak tests; closed.
+- knowing a close call's winner or its closeness saves a share.
+- Next: can structure foretell hopeless close calls? VOLTAGE
