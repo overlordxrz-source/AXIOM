@@ -1,0 +1,38 @@
+first sentence has jargon of its OWN method: 0.142 ; of any method: 0.347
+   dynamic programming        own jargon 0.18  same list in other papers 0.01
+   renormalization            own jargon 0.05  same list in other papers 0.00
+   message passing            own jargon 0.19  same list in other papers 0.01
+   simulated annealing        own jargon 0.11  same list in other papers 0.01
+   Monte Carlo chain          own jargon 0.16  same list in other papers 0.02
+   variational inference      own jargon 0.14  same list in other papers 0.02
+   mean field                 own jargon 0.09  same list in other papers 0.01
+   linear programming         own jargon 0.10  same list in other papers 0.02
+   semidefinite programming   own jargon 0.09  same list in other papers 0.01
+   Kalman filter              own jargon 0.26  same list in other papers 0.01
+   EM algorithm               own jargon 0.14  same list in other papers 0.02
+   Gaussian process           own jargon 0.07  same list in other papers 0.01
+   principal components       own jargon 0.06  same list in other papers 0.01
+   wavelets                   own jargon 0.09  same list in other papers 0.01
+   Fourier                    own jargon 0.15  same list in other papers 0.04
+   perturbation               own jargon 0.12  same list in other papers 0.02
+   large deviations           own jargon 0.07  same list in other papers 0.01
+   replica                    own jargon 0.31  same list in other papers 0.01
+   optimal transport          own jargon 0.14  same list in other papers 0.03
+   random matrices            own jargon 0.10  same list in other papers 0.00
+   game theory                own jargon 0.45  same list in other papers 0.02
+   percolation                own jargon 0.14  same list in other papers 0.03
+   genetic algorithm          own jargon 0.09  same list in other papers 0.02
+   coupling                   own jargon 0.12  same list in other papers 0.01
+as registered                                                  papers  30426 cases 92 mean 0.695 [0.672 0.719] above .55: 0.98
+C no paper with jargon of any method                           papers  19868 cases 92 mean 0.655 [0.637 0.675] above .55: 0.95
+own-method jargon dropped only: cases 92 mean 0.670 [0.649 0.692] above .55 0.96
+papers whose wording says the method is used: 0.48
+D used only (training and test)                                papers  14598 cases 92 mean 0.668 [0.647 0.69 ] above .55: 0.96
+D clean 11 methods only, others taken out entirely             papers  14667 cases 47 mean 0.688 [0.658 0.723] above .55: 0.98
+D clean methods, used only                                     papers   7965 cases 47 mean 0.668 [0.637 0.7  ] above .55: 0.98
+D+C clean, used, no jargon                                     papers   5630 cases 47 mean 0.640 [0.609 0.673] above .55: 0.87
+E style of the sentence only                                   papers  30426 cases 92 mean 0.546 [0.537 0.556] above .55: 0.39
+E year only                                                    papers  30426 cases 92 mean 0.533 [0.516 0.554] above .55: 0.38
+E style and year                                               papers  30426 cases 92 mean 0.559 [0.546 0.577] above .55: 0.51
+E pairs of one subfield and the same three years               papers  30426 cases 92 mean 0.693 [0.669 0.717] above .55: 0.98
+E cap 200 in place of 600                                      papers  14289 cases 92 mean 0.695 [0.673 0.72 ] above .55: 0.98

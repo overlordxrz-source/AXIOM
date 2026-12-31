@@ -1,0 +1,108 @@
+cs.SI nearest: [(np.str_('physics.soc-ph'), 0.57), (np.str_('cs.CY'), 0.24), (np.str_('cs.IR'), 0.13), (np.str_('cs.DL'), 0.13), (np.str_('cs.LG'), 0.13), (np.str_('physics.data-an'), 0.12), (np.str_('cs.AI'), 0.1)]
+physics.soc-ph nearest: [(np.str_('cs.SI'), 0.57), (np.str_('q-bio.PE'), 0.24), (np.str_('physics.data-an'), 0.22), (np.str_('q-fin.GN'), 0.16), (np.str_('cs.DL'), 0.15), (np.str_('cond-mat.stat-mech'), 0.13), (np.str_('cs.CY'), 0.13)]
+q-fin.PM nearest: [(np.str_('q-fin.RM'), 0.29), (np.str_('q-fin.MF'), 0.23), (np.str_('q-fin.CP'), 0.22), (np.str_('q-fin.ST'), 0.16), (np.str_('q-fin.TR'), 0.14), (np.str_('q-fin.PR'), 0.13), (np.str_('q-fin.GN'), 0.13)]
+math.OC nearest: [(np.str_('eess.SY'), 0.33), (np.str_('cs.LG'), 0.18), (np.str_('stat.ML'), 0.18), (np.str_('math.PR'), 0.11), (np.str_('math.DS'), 0.1), (np.str_('cs.GT'), 0.09), (np.str_('math.AP'), 0.08)]
+stat.ME nearest: [(np.str_('stat.AP'), 0.43), (np.str_('stat.CO'), 0.39), (np.str_('stat.ML'), 0.24), (np.str_('econ.EM'), 0.22), (np.str_('cs.LG'), 0.13), (np.str_('stat.OT'), 0.1), (np.str_('q-bio.QM'), 0.06)]
+computing  EM algorithm               full 0.602 far 0.559 control 0.585 pairs 544209
+computing  Fourier                    full 0.692 far 0.671 control 0.690 pairs 467396
+computing  Gaussian process           full 0.619 far 0.587 control 0.611 pairs 356563
+computing  Kalman filter              full 0.773 far 0.751 control 0.780 pairs 401566
+computing  Monte Carlo chain          full 0.628 far 0.609 control 0.620 pairs 438391
+computing  coupling                   full 0.683 far 0.727 control 0.549 pairs 11135
+computing  dynamic programming        full 0.672 far 0.677 control 0.654 pairs 351171
+computing  game theory                full 0.779 far 0.761 control 0.781 pairs 228810
+computing  genetic algorithm          full 0.683 far 0.624 control 0.668 pairs 270836
+computing  large deviations           full 0.536 far 0.560 control 0.557 pairs 46412
+computing  linear programming         full 0.672 far 0.598 control 0.669 pairs 263790
+computing  mean field                 full 0.709 far 0.664 control 0.706 pairs 50470
+computing  message passing            full 0.752 far 0.735 control 0.745 pairs 581869
+computing  optimal transport          full 0.625 far 0.598 control 0.609 pairs 629901
+computing  percolation                full 0.757 far 0.715 control 0.743 pairs 20959
+computing  perturbation               full 0.624 far 0.616 control 0.633 pairs 108118
+computing  principal components       full 0.603 far 0.568 control 0.601 pairs 586526
+computing  random matrices            full 0.690 far 0.645 control 0.698 pairs 124187
+computing  semidefinite programming   full 0.741 far 0.698 control 0.725 pairs 271041
+computing  simulated annealing        full 0.643 far 0.634 control 0.634 pairs 171270
+computing  variational inference      full 0.590 far 0.579 control 0.564 pairs 641581
+computing  wavelets                   full 0.695 far 0.663 control 0.691 pairs 532581
+economy    Fourier                    full 0.670 far 0.641 control 0.669 pairs 1620
+economy    Kalman filter              full 0.693 far 0.571 control 0.686 pairs 1491
+economy    Monte Carlo chain          full 0.649 far 0.624 control 0.642 pairs 3778
+economy    dynamic programming        full 0.746 far 0.605 control 0.733 pairs 3251
+economy    game theory                full 0.798 far 0.779 control 0.789 pairs 9387
+economy    linear programming         full 0.716 far 0.672 control 0.700 pairs 4381
+economy    optimal transport          full 0.696 far 0.648 control 0.694 pairs 5377
+economy    principal components       full 0.695 far 0.689 control 0.692 pairs 5154
+economy    random matrices            full 0.713 far 0.557 control 0.728 pairs 1289
+economy    wavelets                   full 0.636 far 0.590 control 0.646 pairs 980
+life       Fourier                    full 0.694 far 0.669 control 0.695 pairs 2847
+life       Monte Carlo chain          full 0.778 far 0.757 control 0.764 pairs 6108
+life       game theory                full 0.786 far 0.753 control 0.778 pairs 5332
+life       genetic algorithm          full 0.766 far 0.734 control 0.763 pairs 4915
+life       mean field                 full 0.728 far 0.706 control 0.727 pairs 5993
+life       principal components       full 0.667 far 0.660 control 0.647 pairs 7765
+life       wavelets                   full 0.770 far 0.761 control 0.753 pairs 3792
+math       Fourier                    full 0.685 far 0.666 control 0.690 pairs 227342
+math       Kalman filter              full 0.924 far 0.879 control 0.902 pairs 201883
+math       Monte Carlo chain          full 0.666 far 0.620 control 0.668 pairs 104837
+math       coupling                   full 0.568 far 0.583 control 0.549 pairs 281647
+math       dynamic programming        full 0.693 far 0.642 control 0.651 pairs 897464
+math       game theory                full 0.829 far 0.816 control 0.844 pairs 849632
+math       genetic algorithm          full 0.816 far 0.805 control 0.830 pairs 178364
+math       large deviations           full 0.636 far 0.576 control 0.643 pairs 791132
+math       linear programming         full 0.698 far 0.635 control 0.694 pairs 824383
+math       mean field                 full 0.738 far 0.661 control 0.747 pairs 333161
+math       optimal transport          full 0.678 far 0.581 control 0.685 pairs 732314
+math       percolation                full 0.749 far 0.680 control 0.753 pairs 791321
+math       perturbation               full 0.677 far 0.563 control 0.648 pairs 196318
+math       principal components       full 0.750 far 0.638 control 0.752 pairs 185172
+math       random matrices            full 0.763 far 0.713 control 0.768 pairs 553854
+math       semidefinite programming   full 0.738 far 0.725 control 0.720 pairs 678012
+math       simulated annealing        full 0.681 far 0.692 control 0.641 pairs 77456
+math       wavelets                   full 0.738 far 0.718 control 0.743 pairs 123741
+physics    EM algorithm               full 0.715 far 0.668 control 0.676 pairs 19992
+physics    Fourier                    full 0.677 far 0.659 control 0.677 pairs 266970
+physics    Gaussian process           full 0.615 far 0.617 control 0.623 pairs 123950
+physics    Kalman filter              full 0.831 far 0.824 control 0.800 pairs 68282
+physics    Monte Carlo chain          full 0.569 far 0.580 control 0.562 pairs 163667
+physics    coupling                   full 0.533 far 0.552 control 0.602 pairs 36723
+physics    dynamic programming        full 0.684 far 0.634 control 0.655 pairs 39872
+physics    game theory                full 0.900 far 0.895 control 0.901 pairs 136233
+physics    genetic algorithm          full 0.644 far 0.629 control 0.646 pairs 225018
+physics    large deviations           full 0.647 far 0.615 control 0.648 pairs 266096
+physics    linear programming         full 0.639 far 0.631 control 0.648 pairs 150596
+physics    mean field                 full 0.560 far 0.561 control 0.543 pairs 212707
+physics    message passing            full 0.743 far 0.666 control 0.737 pairs 204651
+physics    optimal transport          full 0.664 far 0.662 control 0.657 pairs 101463
+physics    percolation                full 0.684 far 0.634 control 0.612 pairs 242609
+physics    perturbation               full 0.584 far 0.598 control 0.595 pairs 219013
+physics    principal components       full 0.638 far 0.643 control 0.637 pairs 184233
+physics    random matrices            full 0.668 far 0.606 control 0.643 pairs 316563
+physics    semidefinite programming   full 0.617 far 0.613 control 0.609 pairs 443063
+physics    simulated annealing        full 0.771 far 0.739 control 0.746 pairs 267430
+physics    variational inference      full 0.653 far 0.647 control 0.638 pairs 13517
+physics    wavelets                   full 0.642 far 0.622 control 0.643 pairs 149522
+statistics EM algorithm               full 0.553 far 0.511 control 0.523 pairs 548308
+statistics Fourier                    full 0.718 far 0.685 control 0.712 pairs 47577
+statistics Gaussian process           full 0.684 far 0.616 control 0.649 pairs 184230
+statistics Kalman filter              full 0.850 far 0.804 control 0.854 pairs 88768
+statistics Monte Carlo chain          full 0.620 far 0.586 control 0.625 pairs 512338
+statistics dynamic programming        full 0.686 far 0.659 control 0.699 pairs 73390
+statistics genetic algorithm          full 0.735 far 0.672 control 0.767 pairs 32570
+statistics linear programming         full 0.814 far 0.764 control 0.833 pairs 60734
+statistics optimal transport          full 0.695 far 0.654 control 0.709 pairs 164943
+statistics principal components       full 0.715 far 0.655 control 0.692 pairs 391070
+statistics random matrices            full 0.758 far 0.682 control 0.738 pairs 79869
+statistics variational inference      full 0.643 far 0.611 control 0.635 pairs 160813
+statistics wavelets                   full 0.732 far 0.708 control 0.729 pairs 131617
+A 92 cases. full/far/control [0.694 0.66  0.687]
+ranges [[0.671, 0.639, 0.663], [0.719, 0.685, 0.713]]
+kept against full 0.825 [0.784 0.865] against control 0.857
+far > .5: 92 far > .55: 91
+computing [0.671 0.647 0.66 ]
+economy [0.701 0.638 0.698]
+life [0.741 0.72  0.733]
+math [0.724 0.677 0.718]
+physics [0.667 0.65  0.659]
+statistics [0.708 0.662 0.705]
+223 s

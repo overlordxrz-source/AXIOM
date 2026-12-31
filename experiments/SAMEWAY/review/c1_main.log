@@ -1,0 +1,10 @@
+92 cases; largest difference from their log 0.0005012125105051668
+mean [reader, mean difference, subfields equal] [0.695 0.678 0.684]
+range by methods [0.672 0.719]
+range by groups [0.678 0.72 ] range by drawing cases [0.68 0.71]
+> .55: 90
+by method: [(np.str_('coupling'), 0.592), (np.str_('large deviations'), 0.608), (np.str_('EM algorithm'), 0.616), (np.str_('perturbation'), 0.63), (np.str_('Gaussian process'), 0.641), (np.str_('variational inference'), 0.644), (np.str_('Monte Carlo chain'), 0.652), (np.str_('optimal transport'), 0.668), (np.str_('principal components'), 0.676), (np.str_('mean field'), 0.684), (np.str_('dynamic programming'), 0.686), (np.str_('Fourier'), 0.692), (np.str_('simulated annealing'), 0.697), (np.str_('semidefinite programming'), 0.7), (np.str_('linear programming'), 0.707), (np.str_('wavelets'), 0.708), (np.str_('genetic algorithm'), 0.729), (np.str_('random matrices'), 0.731), (np.str_('percolation'), 0.739), (np.str_('message passing'), 0.746), (np.str_('game theory'), 0.809), (np.str_('Kalman filter'), 0.817)]
+without best five methods 0.673
+clean methods 47 cases 0.693 [0.663 0.728] others 0.697
+
+real	0m31.646s
