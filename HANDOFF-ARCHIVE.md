@@ -1257,3 +1257,8 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 - : in close calls a law keeps its worth only if it outweighs the rest. SWITCH1, SWITCH2: no switch, weak tests; closed.
 - knowing a close call's winner or its closeness saves a share.
 - Next: can structure foretell hopeless close calls? VOLTAGE
+
+## Shortened in HANDOFF.md, 31 December 2026, 04:50 (old wording)
+- free to stop, knowing a close call's winner or closeness saves a share. [CLOSECALL1](results/CLOSECALL1/READING.md): real files hardly show it (under 1%); rests.
+- a law counts in close calls only if it outweighs the rest. SWITCH1, SWITCH2: weak tests; closed.
+- X8 stored pieces made search dearer

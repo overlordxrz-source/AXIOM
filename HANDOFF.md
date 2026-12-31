@@ -8,8 +8,8 @@
 **VC** (every question has N best ways; shared structure decides which)
 - [CHART](research/foundations/H1/CHART.md) domain-dependent minimum degree, [review](research/reviews/REVIEW_CHART.md): established as stated. [Lean](formal/VC/README.md): CHART core and BALANCE core.
 - [FILEWAYS](results/FILEWAYS/READING.md) near-ties, two packers: failed, control too.
-- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md): a law counts in close calls only if it outweighs the rest. SWITCH1, SWITCH2: weak tests; closed.
-- [STOPWORTH](research/foundations/H1/WORTH_WHEN_STOPPING.md): free to stop, knowing a close call's winner or closeness saves a share. [CLOSECALL1](results/CLOSECALL1/READING.md): real files hardly show it (under 1%); rests.
+- [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md): in close calls a law counts only if it outweighs the rest. SWITCH1, SWITCH2: closed.
+- [STOPWORTH](research/foundations/H1/WORTH_WHEN_STOPPING.md): a close call's winner or closeness saves a share. [CLOSECALL1](results/CLOSECALL1/READING.md): hardly in real files; rests.
 - TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, like five trials per method. C reused 82% of papers; gain uncertain on new ones.
 - [BALANCE](research/foundations/H1/BALANCE.md) reversible walks and rotation invariants. Decide via nonbridges.
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
@@ -38,7 +38,8 @@
 
 **Learning to discover** (wipe test: does the finder stay better after its finds are erased?)
 - BRIDGE29 learner and FARORDER transfer missed. [PAIRLEARN](research/foundations/H1/PAIRLEARN.md) gives bounded total extra checks for fixed hidden pairings with memory, linear under random turnover.
-- H2-E1 inconclusive, H2-E2 failed; X8 stored pieces made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: a simpler rival did as well. Seven fields counted, none passed.
+- [JUDGEROOM](results/JUDGEROOM/READING.md): a filtering judge saves at most the failed checks.
+- H2-E1 inconclusive, H2-E2 failed; X8 made search dearer; X9 did not pay back; EXTEND1, MAPS1, STRAT1: a simpler rival did as well. Seven fields counted, none passed.
 - **Never done: the wipe test.** Stopped by a safety filter; not to be asked again in other words.
 
 **Before the Ding** (is the right answer on its way before it shows?)
@@ -50,7 +51,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**On the owner's Windows PC, branch pc2/start (31 December 2026, 03:45):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Now: JUDGEROOM. VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 04:50):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Next: a learner that steers proposing (JUDGEROOM). VOLTAGE waits. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 

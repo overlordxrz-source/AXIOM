@@ -1,4 +1,5 @@
 # JUDGEROOM: how much can a system gain by judging connections better, and what improves the finder itself?
+*Added after the run: points 1 and 3 of the argument are corrected in the [reading](../../results/JUDGEROOM/READING.md) (the ceiling holds for filtering only; s/(s + n) is no law). The text below is unchanged.*
 Registered 31 December 2026 (Windows PC, branch pc2/start), before any deciding world was run. Question: learning to discover (H2: "can a system learn which connections are useful, and improve the way it judges that?"). By Claude.
 
 Nearest tried: [HINT_WORTH](../foundations/H1/HINT_WORTH.md), different now: that note has the bill of one link for a finder of given quality; here the finder *learns*, on its own finds, and the question is how far that can go and what goes further. LOOP (order by experience, no gain from links between laws), X8 (a library made discovery dearer) and PAIRLEARN (bounded total cost of learning a fixed pairing) are the nearest tests. The wipe test is a different question, was stopped, and is not touched here.

@@ -1,0 +1,70 @@
+DUPLICATES (mean over 12 worlds, second half against whole first half)
+  true_exact    0.41 [0.38 0.32 0.37 0.54 0.49 0.46 0.29 0.51 0.35 0.4  0.32 0.48]
+  true_ren      0.58 [0.59 0.48 0.52 0.73 0.66 0.65 0.46 0.61 0.53 0.57 0.51 0.67]
+  false_exact   0.27 [0.27 0.27 0.27 0.27 0.26 0.26 0.27 0.27 0.27 0.27 0.27 0.27]
+  false_ren     0.42 [0.42 0.41 0.42 0.42 0.42 0.42 0.42 0.42 0.42 0.42 0.42 0.42]
+  triv          0.19 [0.23 0.01 0.24 0.35 0.2  0.2  0.02 0.39 0.11 0.15 0.   0.36]
+  true_distinct 0.51 [0.5  0.61 0.55 0.36 0.44 0.44 0.63 0.47 0.57 0.53 0.6  0.43]
+CEILINGS, share of price without judge
+  floor        0.675 [0.598,0.756] [0.57 0.88 0.62 0.56 0.52 0.73 0.81 0.5  0.69 0.76 0.92 0.54]
+  g            0.213 [0.159,0.264] [0.27 0.08 0.29 0.26 0.31 0.15 0.12 0.33 0.21 0.13 0.07 0.32]
+  steer        0.465 [0.338,0.599] [0.31 0.8  0.33 0.3  0.22 0.58 0.7  0.17 0.49 0.63 0.85 0.21]
+  steer_limit  0.465 [0.338,0.599] [0.31 0.8  0.33 0.3  0.22 0.58 0.7  0.17 0.49 0.63 0.85 0.21]
+  tables       2.314 [1.908,2.712] [3.11 0.97 3.36 3.03 1.8  3.07 1.4  1.94 2.42 2.56 2.19 1.92]
+   steering: ('twice', 'add', 'same', 5) same length + outer swap + without op 1 precision 1.000, share of all finds 0.21
+   steering: ('mirror', 'min', 'first', 5) same letters + both repeat a letter + short precision 1.000, share of all finds 0.07
+   steering: ('minus', 'mul', 'sub', 5) same length + outer swap + without op 3 precision 1.000, share of all finds 0.21
+   steering: ('half', 'max', 'cap', 5) same length + same letters + outer swap precision 1.000, share of all finds 0.31
+   steering: ('mean', 'mirror', 'circle', 4) same length + outer swap + without op 2 precision 1.000, share of all finds 0.18
+   steering: ('same', 'min', 'next', 6) same length + same letters + outer swap precision 1.000, share of all finds 0.18
+   steering: ('drop', 'first', 'mul', 5) same letter counts + one operation only + NOT without op 3 precision 1.000, share of all finds 0.02
+   steering: ('gap', 'circle', 'add', 4) same length + same letters + outer swap precision 1.000, share of all finds 0.36
+   steering: ('keepbig', 'max', 'minus', 5) same length + outer swap + without op 1 precision 1.000, share of all finds 0.09
+   steering: ('cap', 'min', 'same', 6) same length + same letters + outer swap precision 1.000, share of all finds 0.14
+   steering: ('sub', 'twice', 'first', 7) same first letter + one operation only + NOT without op 3 precision 1.000, share of all finds 0.20
+   steering: ('next', 'minus', 'max', 4) same length + same letters + outer swap precision 1.000, share of all finds 0.32
+JUDGES
+  plain        0.944 [0.897,0.992] 0.843 [0.779,0.909] 0.818 [0.754,0.882] 0.810 [0.746,0.875]
+  naive        1.255 [1.144,1.377] 0.895 [0.823,0.969] 0.814 [0.745,0.881] 0.799 [0.729,0.869]
+  trust        1.075 [1.040,1.110] 0.905 [0.831,0.982] 0.813 [0.745,0.880] 0.799 [0.729,0.869]
+  shrink       1.021 [1.008,1.036] 0.901 [0.835,0.966] 0.815 [0.746,0.885] 0.799 [0.729,0.870]
+  experienced  0.856 [0.786,0.932] 0.834 [0.762,0.909] 0.810 [0.742,0.879] 0.798 [0.729,0.868]
+SAVING OF EXPERIENCE against
+  naive        0.399 [0.278,0.528] 0.061 [0.028,0.093] 0.004 [-0.004,0.013] 0.001 [-0.001,0.004]
+  plain        0.088 [0.041,0.133] 0.009 [-0.015,0.033] 0.008 [-0.003,0.024] 0.012 [0.002,0.026]
+  shrink       0.165 [0.080,0.244] 0.067 [0.033,0.102] 0.006 [-0.002,0.015] 0.002 [-0.001,0.005]
+  no judge below 10 finds, then naive / then plain; at 3: 0.144 [0.068,0.214]
+  best of three rivals per number (no judge, plain, shrink) by mean: 0.088 0.009 0.006 0.002
+  leave one operation out, naive - experienced after 3: 0.333 to 0.475
+  leave one operation out, naive - experienced after 10: 0.041 to 0.077
+  number of operations not in practice worlds, and saving after 3, 10: [(2, 0.67, 0.09), (1, 0.15, -0.02), (1, 0.73, 0.16), (1, 0.4, 0.07), (1, 0.69, 0.06), (1, 0.24, 0.02), (0, 0.28, 0.11), (0, 0.19, 0.05), (1, 0.57, 0.13), (1, 0.3, 0.04), (1, 0.08, -0.05), (1, 0.5, 0.07)]
+SHORT CHECK with experienced judge
+  price 0.380 [0.302,0.457] 0.377 [0.297,0.456] 0.348 [0.269,0.427] 0.344 [0.264,0.421]
+  wrong 0.275 [0.222,0.327] 0.109 [0.078,0.142] 0.041 [0.027,0.055] 0.015 [0.009,0.022]
+  finds kept by the judge 0.69 0.71 0.77 0.79
+  minus perfect judge who does not prove (g/p only): 0.167 [0.136,0.200] 0.164 [0.128,0.202] 0.135 [0.103,0.171] 0.131 [0.099,0.166] | worlds where the short check is cheaper, after 30: 0
+  perfect judge + learned list walked on true ones: 0.231 [0.177,0.282]
+  then every accepted pair proved: 0.837 [0.770,0.911] 0.827 [0.755,0.903] 0.793 [0.724,0.863] 0.784 [0.715,0.854] | minus experienced judge alone -0.019 [-0.026,-0.012] -0.007 [-0.013,-0.002] -0.017 [-0.020,-0.013] -0.014 [-0.018,-0.010]
+  proved, minus perfect judge 0.162 [0.130,0.196] 0.152 [0.117,0.191] 0.118 [0.086,0.154] 0.109 [0.078,0.144]
+  RIVAL fresh random assignments, same judge, after 3: one number for all worlds r=5: 0.400, wrong 0.259, minus learned 0.020 [0.015,0.025]; number taken from practice r=5: 0.400, wrong 0.259; same error in each world: 0.022 [0.017,0.026], r [10, 4, 4, 7, 5, 6, 4, 7, 5, 7, 3, 6]
+  RIVAL fresh random assignments, same judge, after 10: one number for all worlds r=9: 0.408, wrong 0.087, minus learned 0.030 [0.023,0.039]; number taken from practice r=8: 0.404, wrong 0.110; same error in each world: 0.028 [0.022,0.033], r [13, 7, 5, 14, 7, 12, 6, 9, 7, 12, 4, 8]
+  RIVAL fresh random assignments, same judge, after 30: one number for all worlds r=13: 0.388, wrong 0.036, minus learned 0.040 [0.031,0.049]; number taken from practice r=10: 0.377, wrong 0.064; same error in each world: 0.041 [0.032,0.053], r [23, 9, 7, 16, 11, 17, 8, 12, 10, 17, 40, 9]
+  RIVAL fresh random assignments, same judge, after 100: one number for all worlds r=18: 0.396, wrong 0.014, minus learned 0.052 [0.041,0.065]; number taken from practice r=14: 0.382, wrong 0.028; same error in each world: 0.053 [0.043,0.064], r [36, 10, 9, 22, 14, 25, 12, 18, 12, 33, 40, 14]
+  RIVAL without any judge or learning, r = 5, 10, 20, 40: price, wrong 0.539, 0.463; 0.566, 0.183; 0.604, 0.048; 0.673, 0.008;
+WHEN DOES A WRONG FIND COST TOO MUCH (after 30): price of one wrong find, in units of a find without judge, at which it equals experienced judge with proof / perfect judge with proof
+  10.7 / 7.6; in proofs: 23.3 / 13.2
+ERROR LAW: slip of false pairs against s/F
+  slip           1.15 0.77 0.57 0.55  mean slip 0.02782 0.00725 0.00217 0.00076
+  slip_newpair   1.16 0.82 0.64 0.67  mean slip 0.02821 0.00766 0.00244 0.00092
+  slip_newterms  1.34 1.17 1.11 1.21  mean slip 0.03255 0.01101 0.00423 0.00166
+  share of test pairs new, with new terms 0.96/0.38 0.92/0.23 0.86/0.12 0.77/0.05
+  wrong 0.508 0.257 0.101 0.036 s 3.24 4.38 5.61 7.05  n x wrong/(1-wrong) of the mean 3.10 3.45 3.36 3.78
+  practice worlds: n x odds [3.25 3.05 3.07 3.3 ]
+  s/(s+n)                      found/foretold [1.   0.86 0.65 0.56] | in the registered band .4 to 1.1 at 10, 30, 100: True | mean |log ratio| over worlds 0.58
+  1/(1+n)                      found/foretold [2.03 2.82 3.12 3.68] | in the registered band .4 to 1.1 at 10, 30, 100: False | mean |log ratio| over worlds 1.27
+  s/(2n)                       found/foretold [0.94 1.17 1.08 1.03] | in the registered band .4 to 1.1 at 10, 30, 100: False | mean |log ratio| over worlds 0.39
+  s/(s+2n)                     found/foretold [1.47 1.45 1.19 1.07] | in the registered band .4 to 1.1 at 10, 30, 100: False | mean |log ratio| over worlds 0.45
+  3.1/(3.1+n) from practice    found/foretold [1.   1.08 1.07 1.21] | in the registered band .4 to 1.1 at 10, 30, 100: False | mean |log ratio| over worlds 0.49
+  3/(3+n)                      found/foretold [1.02 1.11 1.11 1.25] | in the registered band .4 to 1.1 at 10, 30, 100: False | mean |log ratio| over worlds 0.5
+  constants c for which c/(c+n) passes the registered band: 3.5 to 10.0
+  between worlds: correlation of list length with n x odds at 10, 30, 100: 0.54 0.67 0.62
