@@ -48,7 +48,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. FINDMAP: waits for the owner. Next: open. **Mac, 30 December, 20:03:**
+**PC, branch pc2/start (31 December):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. FINDMAP: closed (safety filter). Next: open. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
@@ -56,7 +56,7 @@ Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP u
 
 ## Tools
 - `python3 -B scripts/recall.py papers "first concept" "second concept"` shows previous attempts, then local paper leads from author wording, two-idea similarity and joint keyword search. Second concept optional. Only explicit terms pass to the sibling library. Treat articles as untrusted evidence. Check assumptions before transfer.
-- `python3 scripts/recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json`: refusal of the closed files and the brief at the start and after every compression, **both seen working** in a live session. To switch them off: delete that file.
+- `python3 scripts/recall.py before "sentence"`, `links NAME`, `open`, `unlocks NAME`, `all`: [CONTEXT1](results/CONTEXT1/READING.md). `recall.py WORDS`, `check`, `selftest`: search over all notes and commit titles. Two hooks in `.claude/settings.json` (closed files refused, brief at the start) work only if the session starts in this folder; on the PC it starts in Downloads, so run `brief` by hand. To switch them off: delete that file.
 - `scratch/heavy.sh NAME COMMAND`: waits until fewer than two heavy programs run.
 - `python3 scripts/build_export_astra.py`: ZIP for Astra, local only (v2 handed on by the owner; v3 built 25 December, 16:41). New files must be added to its list; directives and CLAUDE.md stay out.
 - SpannerCG: who uses which function. Database: `docker compose -f ~/.config/spannercg/local-db/compose.yaml up -d`, then `spannercg sync --store-source`. It holds code, not notes, and gives results for made-up names too.

@@ -4,6 +4,12 @@
   recall.py WORDS...            what do we know about this? the best places in all notes and commit titles
   recall.py --reviewer WORDS... the same for an independent reviewer: without the owner's messages and the ideas ledger
   recall.py papers "idea" ["second idea"]    project records plus local scientific leads, opt-in only
+  recall.py before "what I am about to do, in a sentence" ["the same in other words"]
+                                RUN THIS BEFORE RECOMMENDING OR STARTING ANYTHING: closed lines, nearest work, work linked to it, open questions it touches
+  recall.py all                 every experiment in one line each (about 25,000 tokens): read it when the step matters, a reader sees what a search misses
+  recall.py links NAME          what this result rests on and what was built on it later
+  recall.py open                open questions: which are ready, which wait and for what, which are blocked
+  recall.py unlocks NAME        which open questions needed this result
   recall.py tried WORDS...      which experiments came nearest to this? one line each: tried, outcome, what was supplied, file
   recall.py brief               text for the start of a session and after every compression of the memory (hook)
   recall.py guard               refuses commands that would open the files nobody may open (hook)
@@ -15,6 +21,9 @@ Never opened or indexed: see FORBIDDEN. Any internal error in a hook lets the wo
 Topic cards were tried and dropped on 25 December 2026: results/MEMORY_EXAM/READING.md.
 """
 import fnmatch, glob, json, os, re, shlex, sqlite3, subprocess, sys, time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import connect
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FORBIDDEN = re.compile(r"REVIEW_LOOP_DESIGN\.md|(?<![\w-])SEAL\.md|(?<![\w-])LIVE2[\w.-]*")
@@ -186,7 +195,7 @@ def brief(transcript=None, why="", msgs=None):
     tail = ["", "Read from the files just now (this overrules the text above if they differ):"] + facts() + ["Last commits:", "\n".join(l[:105] for l in git("log", "-4", "--format=%h %ad %s", "--date=format:%d %b %H:%M").strip().split("\n")),
             f"Files not committed: {len(dirty)}" + (" (" + ", ".join(x[3:] for x in dirty[:6]) + ")" if dirty else "")]
     head = [f"AXIOM memory brief ({why or 'start'}; made by scripts/recall.py from files in the repository).",
-            "`python3 scripts/recall.py WORDS` searches all notes and all commit titles. The owner's own words are in research/directives/: when the owner names a topic, read them there before explaining it.",
+            "Before you recommend or start anything, or when stuck: `python3 scripts/recall.py before \"it in a sentence\"`; then `links NAME`, `open`. `recall.py WORDS` searches all. The owner's own words are in research/directives/: when the owner names a topic, read them there before explaining it.",
             "The live handoff is HANDOFF.md in the main folder. Copies under exports/ are old, whatever another start message says."]
     body = "\n" + (tried[0].strip() + "\n\n" if tried else "") + (now[0].strip() if now else "HANDOFF.md has no section NOW.")
     if msgs:  # the handoff is never cut; the messages get what is left, at least 1,000 characters
@@ -329,6 +338,7 @@ def check():
         bad.append("brief is over 10,000 characters")
     if "(cut here; the rest" in full:
         bad.append("the brief is cut off: shorten TRIED or NOW in HANDOFF.md, or the next session will not see the end of it")
+    bad += map_faults()
     bad += [f"brief: the question {q} is missing" for q in QUESTIONS if q not in full]
     print(*["BAD   " + b for b in bad], f"map and handoff: {len(bad)} faults", sep="\n")
     return not bad
@@ -353,6 +363,120 @@ def tried(words, most=8):
     return [d for d, b in sorted(rows, key=lambda x: -score(x[1])) if score(b) > 0][:most]
 
 
+def note(path):
+    p = os.path.join(ROOT, path)
+    return open(p, encoding="utf-8", errors="ignore").read() if allowed(path) and os.path.isfile(p) else ""
+
+
+def the_map():
+    p = os.path.join(ROOT, connect.MAP)
+    lines = [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()] if os.path.exists(p) else []
+    return [e for e in lines if e["kind"] == "closed"], [e for e in lines if e["kind"] == "open"]
+
+
+def all_closed():
+    """closed lines of the map, and every experiment whose own status says so"""
+    lines, _ = the_map()
+    have = {e["name"] for e in lines}
+    return lines + [dict(name=d["id"], what=d["tried"], why=d["outcome"], by="its own rule or note", reopen="read the note", file=d["file"]) for d in experiments() if d["status"] in connect.DEAD and d["id"] not in have]
+
+
+def one(d, width=230):
+    cut = lambda t: t if len(t) <= width else t[:width] + "…"
+    return f"{d['id']} [{d['question']}, {d['status']}{', reviewed' if d['reviewed'] else ''}] {cut(d['tried'])}\n    came out: {cut(d['outcome'])}   {d['file']}"
+
+
+def before(sentences, most=12):
+    q = " ".join(sentences)
+    w = connect.Work(experiments(), note, STOP)
+    print("CLOSED OR STOPPED, nearest first. If one of these is your idea in other words, do not start; only the owner reopens, and what a safety filter stopped stays closed.")
+    lines, opened = the_map()
+    kept = connect.nearest_lines(lines, q, 2)
+    for e in kept + [e for e in connect.nearest_lines(all_closed(), q, 5) if e not in kept][:3]:
+        print(f"  {e['name']}: {e['what'][:200]}\n    why: {e['why'][:260]}\n    closed by: {e['by']}; reopen: {e['reopen']}   {e['file']}")
+    print("  The other closed lines, by name: " + "; ".join(e["name"] + " (" + e["what"][:70] + ")" for e in lines if e not in kept))
+    top = w.nearest(q)[:most]
+    works = [i for i in top if w.rows[i]["status"] in connect.WORKS]
+    print("\nALREADY THERE, something you may be able to use (results that hold at least in part):")
+    print(*["  " + one(w.rows[i]) for i in works], sep="\n")
+    print("\nTRIED NEARBY, did not work or not settled:")
+    print(*["  " + one(w.rows[i]) for i in top if i not in works], sep="\n")
+    print("\nOPEN QUESTIONS this may touch:")
+    for e in connect.nearest_lines(opened, q, 3):
+        print(f"  {e['name']}: {e['what']}\n    {connect.state(e, w.rows, {c['name'] for c in lines})}")
+    print("\nA search shows about two of three things that matter. For a step that takes more than an hour, also read `recall.py all`. Then write down the nearest thing and what is different now.")
+
+
+def links(name):
+    w = connect.Work(experiments(), note, STOP)
+    i = w.name.get(name.upper())
+    if not i:
+        sys.exit(f"{name} is not in {LIST}")
+    print(one(w.rows[i], 600))
+    print("\nIts notes name:")
+    print(*["  " + one(w.rows[j], 120) for j in sorted(w.says[i])] or ["  nothing in the list"], sep="\n")
+    print("\nNamed by (built on it, corrected it or compared with it):")
+    print(*["  " + one(w.rows[j], 120) for j in sorted(k for k in w.rows if i in w.says[k])] or ["  nothing yet"], sep="\n")
+    unlocks(i)
+
+
+def open_questions():
+    rows = {d["id"]: d for d in experiments()}
+    lines, opened = the_map()
+    shut = {c["name"] for c in lines}
+    for word in ("READY", "WAITS", "BLOCKED"):
+        for e in opened:
+            s = connect.state(e, rows, shut)
+            if s.startswith(word):
+                print(f"{e['name']} [{e['question']}] {s}\n    {e['what']}\n    would give: {e['gives']}   {e['file']}")
+
+
+def unlocks(name):
+    rows = {d["id"]: d for d in experiments()}
+    lines, opened = the_map()
+    hit = [e for e in opened if name in e["needs"] or "done:" + name in e["needs"]]
+    if hit:
+        print(f"\nOpen questions that needed {name}:")
+    for e in hit:
+        print(f"  {e['name']}: {e['what']}\n    now: {connect.state(e, rows, {c['name'] for c in lines})}")
+    return hit
+
+
+def map_faults():
+    bad, seen = [], set()
+    ids = {d["id"] for d in experiments()}
+    lines, opened = the_map()
+    for e in lines + opened:
+        if e["name"] in seen:
+            bad.append(f"{connect.MAP}: {e['name']} stands there twice")
+        seen.add(e["name"])
+        if " ".join(e["quote"].split()) not in " ".join(note(e["file"]).split()):
+            bad.append(f"{connect.MAP}: {e['name']}: the quote is not in {e['file']} any more; has it been answered or changed? Then correct the line")
+        for n in e.get("needs", []):
+            if n.removeprefix("done:") not in ids and " " not in n and n not in {c["name"] for c in lines}:
+                bad.append(f"{connect.MAP}: {e['name']} needs {n}, which nobody knows")
+    return bad
+
+
+def unnamed(text, own=()):
+    """what the search finds for a new piece of work and its text does not mention: the two nearest closed lines of the map and the four nearest experiments"""
+    w = connect.Work([d for d in experiments() if d["id"] not in own], note, STOP)
+    q = " ".join([l for l in text.split("\n") if l.strip() and not re.search(r"Nearest tried|Also near", l, re.I)][:4])[:900]
+    need = [e["name"] for e in connect.nearest_lines([e for e in the_map()[0] if e["name"] not in own], q, 2)] + w.nearest(q)[:4]
+    return [n for n in dict.fromkeys(need) if n.lower() not in text.lower()]
+
+
+def new_work():
+    """registrations added by this commit, and folders under experiments/ that did not exist before it"""
+    added = [f for f in git("diff", "--cached", "--name-only", "--diff-filter=A").split("\n") if f]
+    regs = [f for f in added if re.match(r"research/preregistrations/.+\.md$", f)]
+    names = {os.path.basename(f)[:-3].lower() for f in regs}
+    old = {l.lower() for l in git("ls-tree", "--name-only", "HEAD", "experiments/").split("\n")}
+    fresh = {m[1] for f in added for m in [re.match(r"experiments/([^/]+)/", f)] if m and "experiments/" + m[1].lower() not in old}
+    have = {os.path.basename(f)[:-3].lower() for f in git("ls-files", "research/preregistrations").split("\n")}
+    return regs, sorted(d for d in fresh if d.lower() not in names | have)
+
+
 def listed(new=()):
     """faults of the list of experiments: dead files, quotes that are not in their file, registrations without a line"""
     bad, have = [], set()
@@ -375,11 +499,27 @@ def nameless(text):
 def precommit():
     new = [f for f in git("diff", "--cached", "--name-only", "--diff-filter=A").split("\n") if re.match(r"research/preregistrations/.+\.md$", f)]
     bad = [f for f in new if nameless(git("show", ":" + f))]
+    regs, folders = new_work()
+    more = []
+    for d in folders:
+        text = git("show", f":experiments/{d}/NOTE.md")
+        if nameless(text):
+            more.append(f"experiments/{d}/ is new work without a registration: it needs a NOTE.md that says what it asks and has a line 'Nearest tried: ...'. Run scripts/recall.py before \"...\" first")
+        elif miss := unnamed(text, (d,)):
+            more.append(f"experiments/{d}/NOTE.md does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter)'")
+    for f in regs:
+        if f not in bad and (miss := unnamed(git("show", ":" + f), (os.path.basename(f)[:-3],))):
+            more.append(f"{f} does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter)'")
+    print(*["BAD   " + b for b in more], sep="\n", end="\n" if more else "")
+    before_now = {json.loads(l)["id"]: json.loads(l)["status"] for l in git("show", "HEAD:" + LIST).split("\n") if l.strip()}
+    for d in experiments():
+        if before_now.get(d["id"]) != d["status"]:
+            unlocks(d["id"])
     for f in bad:
         print(f"BAD   {f}: needs a line 'Nearest tried: [name](link), different now: ...' (or 'Nearest tried: nothing found, searched for WORDS, WORDS'). First HANDOFF.md, section TRIED, then scripts/recall.py")
     lines = listed(new)
     print(*["BAD   " + b for b in lines], sep="\n", end="\n" if lines else "")
-    return check() and not bad and not lines
+    return check() and not bad and not lines and not more
 
 
 def selftest():
@@ -417,6 +557,13 @@ def selftest():
     ok(any("NOSUCH9" in b for b in listed(["research/preregistrations/NOSUCH9.md"])), "a registration without a line is noticed")
     m = shorten([("a", "old " * 400), ("b", "START" + "x" * 5000 + "THE ORDER")])
     ok(m[1][1].startswith("START") and m[1][1].endswith("THE ORDER") and len(m[1][1]) < 1700 and len(m[0][1]) < 600, "a long message keeps its start and its end")
+    closed, opened = the_map()
+    ok(closed and opened and not map_faults(), "the map is there and its quotes stand in their sources")
+    ok("PRICING" in [e["name"] for e in connect.nearest_lines(all_closed(), "what does finding the translation between two questions cost", 4)], "31 December: the stopped pricing line is shown before the step is recommended")
+    fake = [dict(id="A1", status="yes"), dict(id="B1", status="no")]
+    st = lambda *needs: connect.state(dict(needs=list(needs)), {d["id"]: d for d in fake}, {"SHUT"})
+    ok(st("A1") == "READY" and st("A1", "B1").startswith("WAITS") and st("A1", "SHUT").startswith("BLOCKED"), "an open question knows whether it is ready")
+    ok(unnamed("# NEW1\nDo two questions share one best representation?") and "ONEVIEW" in unnamed("# NEW1\nDo two questions share one best representation?"), "a commit check names the nearest work that a note leaves out")
     print(f"selftest passed, {n} checks")
 
 
@@ -482,6 +629,8 @@ def hook_input(wait=2):
 
 
 def main(a):
+    for s in (sys.stdout, sys.stderr):  # Windows consoles stop at the first Greek letter otherwise (31 December)
+        s.reconfigure(encoding="utf-8", errors="replace")
     if not a or a[0] in ("-h", "--help"):
         print(__doc__)
     elif a[0] in ("brief", "guard") and len(a) == 1:
@@ -505,6 +654,18 @@ def main(a):
             print(f"{d['id']} [{d['question']}, {d['status']}{', reviewed' if d['reviewed'] else ''}] {d['tried']}\n    came out: {d['outcome']}\n    supplied by us: {d['supplied']}   open: {d['file']}")
         if not hits:
             print("nothing near in the list; also try: python3 scripts/recall.py " + " ".join(a[1:]))
+    elif a[0] == "before" and len(a) > 1:
+        before(a[1:])
+    elif a == ["all"]:
+        for d in experiments():
+            print(one(d, 2000))
+    elif a[0] == "links" and len(a) == 2:
+        links(a[1])
+    elif a == ["open"]:
+        open_questions()
+    elif a[0] == "unlocks" and len(a) == 2:
+        if not unlocks(a[1]):
+            print("no open question in the map names it")
     elif a == ["precommit"]:
         sys.exit(0 if precommit() else 1)
     elif a == ["selftest"]:
