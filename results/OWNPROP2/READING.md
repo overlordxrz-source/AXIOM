@@ -27,6 +27,18 @@
 3. The mean share .88 comes almost wholly from the even sums. It must not be quoted as "the system finds 88% by itself".
 4. "Knows the arrangement" is no lower limit: it asks greedily from 2,000 sampled states, and the told net beats it in three fields.
 
+## Follow-up, exploratory: trained on one sort alone ([program with forecast](../../experiments/OWNPROP2/cross.py), e6751ab6; [output](cross.log); same twelve fields, two new seeds)
+|played on|trained on implies|on exactly one of|on even sums|best without stock|
+|---|---|---|---|---|
+|implies|**9.44**|11.48|12.42|12.66|
+|exactly one of|14.62|**13.96**|17.97|15.94|
+|even sums|22.49|26.56|**10.14**|19.88|
+
+- **Forecast half right.** Even sums alone on the one-of fields: above 17 expected, 17.97 came. On the implies fields above 13 expected, 12.42 came: **missed.** The rival (within 15% of the own sort on both, "one way of reading fits everything") fails too: 32% and 29% dearer.
+- Experience with *implies* serves the one-of fields nearly as well as their own (5% dearer), as a shared structure would have it. The other way round it is 22% dearer, so the sharing is lopsided.
+- So the nearness of the two sorts in the main run is at least partly a structure they share, and my choice of three "different" sorts was a mistake: it made room harder to find. The gate stays failed.
+- **This is no support for VC:** we put the structures into the fields ourselves, and that experience with a structure helps where the same structure recurs is what one would expect.
+
 ## Forecasts
 R holds 45%: **no**. F's conditions 65%: **no**. Means same 14.5, all 15.0, other 20.5, best without stock 18, knows 8: came 11.3, 11.9, 16.9, 16.2, 8.2 (all easier than I thought, the order right). Weakest for R implies: yes, though "one of" failed just as fully.
 
