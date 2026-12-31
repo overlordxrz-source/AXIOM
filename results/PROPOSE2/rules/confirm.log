@@ -1,0 +1,34 @@
+seeds 0 to 59 shuffles 3
+random within size                        2.527 million = 1.000 [1.000, 1.000] of random; typical world 1.000; single shuffles 0.992 to 1.014; cheaper in 0.00
+one line (PROPOSE1)                       2.479 million = 0.981 [0.962, 0.993] of random; typical world 0.963; single shuffles 0.969 to 0.994; cheaper in 0.70
+queue, deepest parts, sure ones jump      1.325 million = 0.524 [0.499, 0.554] of random; typical world 0.622; single shuffles 0.523 to 0.525; cheaper in 0.92
+queue, success x deepest parts            1.378 million = 0.545 [0.517, 0.575] of random; typical world 0.629; single shuffles 0.544 to 0.547; cheaper in 0.92
+queue only                                1.479 million = 0.585 [0.553, 0.618] of random; typical world 0.673; single shuffles 0.580 to 0.590; cheaper in 0.93
+seeds 0 to 59
+random within size                      full proof on all assignments  0.970 [0.957, 0.986] of random (clean.bill)
+random within size                      enough assignments             0.897 [0.880, 0.915] of random (clean.bill)
+queue, deepest parts, sure ones jump    full proof on all assignments  0.498 [0.468, 0.533] of random (clean.bill)
+queue, deepest parts, sure ones jump    enough assignments             0.261 [0.238, 0.287] of random (clean.bill)
+queue, success x deepest parts          full proof on all assignments  0.511 [0.480, 0.547] of random (clean.bill)
+queue, success x deepest parts          enough assignments             0.229 [0.206, 0.255] of random (clean.bill)
+queue only                              full proof on all assignments  0.554 [0.520, 0.592] of random (clean.bill)
+queue only                              enough assignments             0.257 [0.230, 0.288] of random (clean.bill)
+random within size: bill 2.512 million: hits 0.40 (4433, 228 each), misses 0.55 (68016, 20 each), looks 0.043; size-3 hits 0.33, size-3 misses 0.48; spent on terms of one or two operations (parts and candidates) 0.38
+queue, deepest parts, sure ones jump: bill 1.322 million: hits 0.69 (5005, 181 each), misses 0.29 (22185, 17 each), looks 0.022; size-3 hits 0.56, size-3 misses 0.22; spent on terms of one or two operations (parts and candidates) 0.39
+seeds 60 to 119 shuffles 3
+random within size                        2.075 million = 1.000 [1.000, 1.000] of random; typical world 1.000; single shuffles 0.997 to 1.002; cheaper in 0.00
+one line (PROPOSE1)                       2.015 million = 0.971 [0.951, 0.983] of random; typical world 0.916; single shuffles 0.968 to 0.974; cheaper in 0.83
+queue, deepest parts, sure ones jump      1.195 million = 0.576 [0.525, 0.637] of random; typical world 0.638; single shuffles 0.575 to 0.577; cheaper in 0.95
+queue, success x deepest parts            1.225 million = 0.591 [0.536, 0.649] of random; typical world 0.638; single shuffles 0.586 to 0.593; cheaper in 0.95
+queue only                                1.332 million = 0.642 [0.584, 0.703] of random; typical world 0.696; single shuffles 0.641 to 0.643; cheaper in 0.92
+seeds 60 to 119
+random within size                      full proof on all assignments  0.986 [0.963, 1.007] of random (clean.bill)
+random within size                      enough assignments             0.899 [0.874, 0.922] of random (clean.bill)
+queue, deepest parts, sure ones jump    full proof on all assignments  0.549 [0.503, 0.604] of random (clean.bill)
+queue, deepest parts, sure ones jump    enough assignments             0.287 [0.253, 0.326] of random (clean.bill)
+queue, success x deepest parts          full proof on all assignments  0.560 [0.511, 0.615] of random (clean.bill)
+queue, success x deepest parts          enough assignments             0.277 [0.241, 0.316] of random (clean.bill)
+queue only                              full proof on all assignments  0.606 [0.553, 0.662] of random (clean.bill)
+queue only                              enough assignments             0.310 [0.270, 0.352] of random (clean.bill)
+random within size: bill 2.077 million: hits 0.42 (4457, 197 each), misses 0.53 (61655, 18 each), looks 0.046; size-3 hits 0.33, size-3 misses 0.44; spent on terms of one or two operations (parts and candidates) 0.39
+queue, deepest parts, sure ones jump: bill 1.195 million: hits 0.68 (5174, 157 each), misses 0.30 (22129, 16 each), looks 0.025; size-3 hits 0.52, size-3 misses 0.22; spent on terms of one or two operations (parts and candidates) 0.38

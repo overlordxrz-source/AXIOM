@@ -14,3 +14,13 @@ Nearest tried: [PROPOSE1](../../results/PROPOSE1/READING.md), different now: eve
 - A stop shows only that this well-fed learner found too little, not that nobody could. The floor (told the best laws) is reported beside it.
 
 **Forecast:** S beats the one-line rule by more than 5% on check: .7. Gate passed: .35.
+
+## Amended before any check world was opened (31 December 2026)
+The rule hunter ([note](../../results/PROPOSE2/rules/NOTE.md)) and my first learner showed three faults of mine; the limits .85 and .95 stay.
+1. **The drawers paid twice.** Terms without z were charged m³ instead of m² assignments, and the same term was worked out again in every naming. [mended.py](../../experiments/PROPOSE2/mended.py) pays each once. Practice worlds 0-23: random order .64, best simple rule **.19** of last night's random order.
+2. **S is now, on the mended drawers: "queue, success x deepest parts"** (short first; x and y before z; letters in the order x, y, z; one-letter terms last in their group; inside a group the highest success of the same operations-and-brackets times the depth of its parts).
+3. **My first learner was handicapped** (letters renamed, no depth of the weaker part): 1.07 of random order on the old drawers ([train.log](../../results/PROPOSE2/train.log), [where.log](../../results/PROPOSE2/where.log)). The second ([learner2.py](../../experiments/PROPOSE2/learner2.py)) sees everything S uses, S's own score, and the facts known about the operations; trained on 1,200 other worlds, free. Among nine ways to use its forecasts the best on the practice worlds is T; then S and T run once on the check worlds.
+
+Room in hindsight (S without its useless terms, practice 0-23): .48. **New forecast: gate passed .3.**
+
+**A leak, found before any check world was opened.** The second learner ([train2.log](../../results/PROPOSE2/train2.log)) reached .773 of S on practice (gain weight 1, free order), but one trait, the gain so far, was divided by the world's true number of connections, which no rule may see. That .773 does not count. [noleak.py](../../experiments/PROPOSE2/noleak.py) replaces it by a visible count over a fixed constant, same net; T is the best of its three variants on practice. (The training ran before this amendment was committed: a commit had been refused for the length of the handoff.)

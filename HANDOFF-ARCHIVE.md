@@ -1266,3 +1266,8 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 ## Shortened in HANDOFF.md, 31 December 2026, 05:45 (old wording)
 - near-ties, two packers: failed, control too.
 - false links: a check of another kind is worth 1 to 5 of the same. MISSING1: no general rule; rests.
+
+## Shortened in HANDOFF.md on 31 December 2026 (old wording)
+- TABLES1 (claude/tables d4a35101, results/TABLES1/READING.md) relations saved 4–7% vs usual winner, like five trials per method. C reused 82% of papers; gain uncertain on new ones.
+- [STOPWORTH](research/foundations/H1/WORTH_WHEN_STOPPING.md): a close call's winner or closeness saves a share. [CLOSECALL1](results/CLOSECALL1/READING.md): hardly in real files; rests.
+**On the owner's Windows PC, branch pc2/start (31 December 2026, 05:45):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Lean, no Mathlib. Now: PROPOSE2. VOLTAGE waits. **Mac, 30 December, 20:03:**

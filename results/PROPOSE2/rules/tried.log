@@ -1,0 +1,116 @@
+Every rule tried, seeds 0-59, one shuffle. First line of each block = 1.000.
+== r1
+random within size                          2.512M 1.000 [1.000,1.000] typ 1.000
+one line                                    2.474M 0.985 [0.971,0.995] typ 0.971
+random, skip known                          2.478M 0.986 [0.983,0.989] typ 0.982
+renamed last                                2.176M 0.866 [0.842,0.889] typ 0.900
+renamed last (any vs none)                  2.174M 0.865 [0.841,0.891] typ 0.904
+canonical first                             1.751M 0.697 [0.668,0.735] typ 0.797
+canonical last                              2.423M 0.964 [0.950,0.979] typ 0.960
+big class first                             2.933M 1.168 [1.107,1.250] typ 1.180
+small class first                           3.572M 1.422 [1.260,1.569] typ 1.271
+deep parts first                            2.692M 1.072 [0.967,1.164] typ 0.925
+few letters first                           2.509M 0.999 [0.926,1.080] typ 1.017
+most letters first                          3.833M 1.526 [1.427,1.621] typ 1.253
+size3: 2 letters first                      2.543M 1.012 [0.927,1.088] typ 0.943
+sec 364
+
+== r2
+random within size                          2.512M 1.000 [1.000,1.000] typ 1.000
+canonical first                             1.751M 0.697 [0.668,0.735] typ 0.797
+canon, then gapless                         1.744M 0.694 [0.665,0.731] typ 0.783
+gapped very last, canon                     1.708M 0.680 [0.652,0.715] typ 0.801
+canon, no z, gapless, gapped                1.731M 0.689 [0.657,0.728] typ 0.778
+gap very last, canon, no z                  1.691M 0.673 [0.642,0.712] typ 0.796
+stage first, then size                      4.609M 1.834 [1.459,2.429] typ 3.590
+gap last, canon first, size                 4.320M 1.720 [1.376,2.263] typ 3.394
+canon, few letters                          1.640M 0.653 [0.618,0.694] typ 0.747
+canon, many letters                         1.687M 0.671 [0.634,0.718] typ 0.754
+gap; canon; shape 1+1                       1.670M 0.665 [0.635,0.700] typ 0.782
+gap; shape 1+1;canon                        2.045M 0.814 [0.775,0.860] typ 0.901
+gap; no z; canon                            1.507M 0.600 [0.567,0.638] typ 0.715
+== r3
+random within size                          2.512M 1.000 [1.000,1.000] typ 1.000
+S0 gap,size,no z,canon                      1.507M 0.600 [0.567,0.638] typ 0.715
+S0 + one letter last                        1.468M 0.584 [0.552,0.621] typ 0.676
+S0 + shape11 first                          1.473M 0.586 [0.556,0.623] typ 0.701
+S0 top op                                   1.479M 0.589 [0.557,0.625] typ 0.691
+S0 multiset                                 1.459M 0.581 [0.550,0.616] typ 0.679
+S0 skeleton                                 1.435M 0.571 [0.539,0.607] typ 0.679
+S0 left part                                1.487M 0.592 [0.562,0.628] typ 0.704
+S0 left*right                               1.490M 0.593 [0.561,0.627] typ 0.698
+S0 left*right*op                            1.476M 0.587 [0.555,0.622] typ 0.684
+S0 L*R*op*MS                                1.444M 0.575 [0.544,0.608] typ 0.670
+canon,(op,letters)                          1.570M 0.625 [0.594,0.660] typ 0.728
+canon,op,letters                            1.544M 0.614 [0.582,0.652] typ 0.716
+canon, op*3letters                          1.545M 0.615 [0.584,0.652] typ 0.726
+sec 211
+== r4
+S0 skeleton                                 1.435M 1.000 [1.000,1.000] typ 1.000
+S0 skeleton, one letter last                1.411M 0.983 [0.977,0.989] typ 0.963
+S0 one letter last, skeleton*op             1.411M 0.984 [0.974,0.994] typ 0.960
+canon, skeleton, many letters               1.663M 1.159 [1.085,1.246] typ 1.144
+canon, skeleton, few letters                1.583M 1.104 [1.060,1.149] typ 1.111
+canon, skeleton                             1.642M 1.144 [1.089,1.207] typ 1.130
+canon, skel*(op,letters)                    1.513M 1.054 [1.018,1.090] typ 1.031
+canon, skel*(op,letters) gain               1.545M 1.077 [1.045,1.113] typ 1.052
+canon, (op,letters) gain                    1.585M 1.105 [1.069,1.147] typ 1.083
+canon, (multiset,letters) gain              1.559M 1.087 [1.050,1.124] typ 1.062
+S0 skeleton gain                            1.455M 1.014 [1.002,1.026] typ 1.018
+canon,few letters, z other last             1.597M 1.113 [1.085,1.145] typ 1.115
+size2 S0,size3 canon first                  1.546M 1.078 [1.051,1.109] typ 1.070
+sec 183
+== r6
+S1 skeleton (one letter last)               1.411M 1.000 [1.000,1.000] typ 1.000
+S1 deep                                     1.393M 0.988 [0.965,1.009] typ 0.986
+S1 deep (sum)                               1.393M 0.988 [0.965,1.009] typ 0.986
+S1 deep,no canon                            1.498M 1.061 [1.020,1.104] typ 1.027
+S1 deep,canon first, one letter free        1.433M 1.016 [0.991,1.038] typ 1.021
+S1 op, deep                                 1.402M 0.993 [0.978,1.007] typ 0.992
+S1 multiset, deep                           1.390M 0.985 [0.968,1.002] typ 0.975
+S1 skeleton, deep                           1.381M 0.979 [0.966,0.991] typ 0.987
+S1 skeleton x depth                         1.374M 0.974 [0.956,0.990] typ 0.980
+S1 multiset x depth                         1.376M 0.975 [0.956,0.993] typ 0.974
+S1 op x depth                               1.384M 0.981 [0.962,1.000] typ 0.979
+S1 skel.op.ms x depth                       1.364M 0.967 [0.949,0.982] typ 0.968
+S1 skel x min(depth,30)                     1.365M 0.968 [0.952,0.982] typ 0.976
+sec 171
+== r7
+S1 skeleton (one letter last)               1.411M 1.000 [1.000,1.000] typ 1.000
+S1 skel x depth                             1.374M 0.974 [0.956,0.990] typ 0.980
+S1 skel x depth, 2-letter mixes canon       1.452M 1.029 [0.995,1.068] typ 1.012
+stages by success, skel x depth             1.457M 1.032 [0.995,1.065] typ 1.024
+canon; letters by success, skel, depth      1.475M 1.045 [1.013,1.079] typ 1.041
+S1 SK,L,R x depth                           1.366M 0.968 [0.946,0.988] typ 0.967
+S1 L,R x depth                              1.368M 0.970 [0.948,0.988] typ 0.967
+S1 OP,opL,opR x depth                       1.367M 0.969 [0.950,0.985] typ 0.967
+S1 L,R,OP,MS,SK x depth                     1.360M 0.964 [0.942,0.982] typ 0.951
+S1 shape-op x depth                         1.375M 0.975 [0.953,0.994] typ 0.972
+S1 pattern,SK x depth                       1.364M 0.967 [0.948,0.983] typ 0.969
+S1 + sure 3 letters (2 of 3), canon         1.404M 0.995 [0.955,1.041] typ 1.029
+S1 + sure 3 letters (3 of 3), canon         1.350M 0.957 [0.933,0.984] typ 0.986
+sec 136
+== r8
+S1 skeleton (one letter last)               1.411M 1.000 [1.000,1.000] typ 1.000
+S1 skel x depth                             1.374M 0.974 [0.956,0.990] typ 0.980
+S1 +3of3                                    1.389M 0.985 [0.958,1.016] typ 1.014
+S1 skel +3of3                               1.350M 0.957 [0.933,0.984] typ 0.986
+S1 depth +3of3                              1.324M 0.939 [0.915,0.964] typ 0.968
+S1 skel x depth +3of3                       1.319M 0.935 [0.911,0.960] typ 0.963
+S1 op x depth +3of3                         1.316M 0.933 [0.908,0.959] typ 0.957
+S1 skel x depth +3of3 trivial counts        1.317M 0.933 [0.910,0.959] typ 0.963
+S1 skel x depth +3of3 all namings           1.439M 1.020 [0.983,1.060] typ 1.020
+S1 skel x depth +2of3                       1.369M 0.970 [0.938,1.007] typ 1.017
+sec 198
+== r9
+A                                           1.324M 1.000 [1.000,1.000] typ 1.000
+A one letter after swapped                  1.366M 1.031 [1.001,1.065] typ 1.009
+A one letter very last in size              1.408M 1.063 [1.008,1.127] typ 1.023
+A one letter free                           1.357M 1.025 [1.014,1.034] typ 1.030
+A one letter first                          1.404M 1.060 [1.047,1.074] typ 1.083
+A one letter last only size 3               1.340M 1.012 [1.008,1.017] typ 1.028
+A z canon before swapped                    1.340M 1.012 [0.993,1.035] typ 1.007
+A z canon before swapped, size 3            1.340M 1.012 [0.994,1.035] typ 1.008
+A swapped mixed in size 2                   1.334M 1.007 [0.996,1.019] typ 1.004
+A size2 z others after size3 xy canon       1.616M 1.220 [1.146,1.312] typ 1.200
+sec 284
