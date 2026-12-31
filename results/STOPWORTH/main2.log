@@ -1,0 +1,14 @@
+(A) gap world, tries saved, mean of five prices within a tenfold from 1e-10, 1e-20, 1e-40, 1e-59
+  one free try          1.0000    1.0000    1.0000    1.4143   per tenfold, last stretch 0.0218
+  leader, k = 0         6.7729    6.9396    6.9994   11.2307   per tenfold, last stretch 0.2227
+  leader, k = 1/2       1.6806    1.6860    1.6835    2.4231   per tenfold, last stretch 0.0389
+  leader, k = 1         0.6220    0.6245    0.6236    0.9540   per tenfold, last stretch 0.0174
+  leader, k = 2         0.1670    0.1752    0.1786    0.2479   per tenfold, last stretch 0.0037
+  size, 9 in 10         1.8697    2.0823    2.1999    2.2438   per tenfold, last stretch 0.0023
+  size, 7 in 10         0.3505    0.3946    0.4196    0.4287   per tenfold, last stretch 0.0005
+  size, certain        10.7744   25.3035   54.3518   81.9763   per tenfold, last stretch 1.4539
+(B) tries saved at 1e-5, 1e-6, 1e-7 and the two steps
+  flat, k = .5, C = .4       0.8057   0.9982   1.1600   steps 0.192 0.162
+  flat, k = .6, C = .8       2.1953   2.5141   2.7650   steps 0.319 0.251
+  peaked, k = .4, C = .5     2.9336   4.2215   5.7582   steps 1.288 1.537
+290 s

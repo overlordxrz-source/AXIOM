@@ -1,5 +1,7 @@
 # What is a relation worth if you may stop trying at any time? (31 December 2026)
-**Status: derived by Claude on the second computer; formulas and forecasts committed BEFORE the exact check was run. Not reviewed.**
+**Status: derived by Claude on the second computer; forecasts committed before each of two exact checks. Both checks had misses, listed below. Not reviewed yet.**
+
+**In one line:** if you may stop trying at any time, a relation is worth, in the limit, the evidence its answer gives against a tie, divided by the evidence one try gives, averaged over all questions. That is usually a fixed number of tries. A fixed *share* of the work is saved only by a relation that still names the winner in close calls.
 Nearest tried: [WORTH_AT_THE_TIE](WORTH_AT_THE_TIE.md) point 5, different now: that note has the classification for one preset number of tries and says "the full classification for free stopping is open"; this one derives it. Known to me, not looked up: Wald's sequential test, Chernoff's and Schwarz's asymptotic shapes of sequential tests. No claim of novelty.
 
 **Setting.** As there, but every question is tried until its solver chooses to stop. Two ways, difference d with density f, f(0) > 0. A try costs c. The worse way costs |d|. A relation answers r with chances p(r|d). *Worth* = bill without it minus bill with it, in tries.
@@ -50,3 +52,29 @@ With a preset number of tries the border lay at k = 1 and size was worth nothing
 - (A) A world without close calls (|d| flat on .2 to 1), where the hardest rival is -.2 and prices can go to 10⁻⁶⁰. Limits: leader k = 0 / ½ / 1 / 2: 7.045 / 1.681 / .622 / .181; size 9 in 10 / 7 in 10: 2.419 / .466; size certain +1.458 per tenfold. *Held* if the last value is within 5% for each.
 - (B) Mean step from 10⁻⁵ to 10⁻⁷, per tenfold: flat k = .5, C = .4: .172; flat k = .6: .297; peaked k = .4, C = .5: 1.226. *Held* if within 15%.
 - Chances: (A) all seven .7; (B) all three .65.
+
+## Second check ([main2.log](../../../results/STOPWORTH/main2.log), repaired column in [repair.log](../../../results/STOPWORTH/repair.log))
+**A fault of mine, caught by the control.** At 10⁻⁵⁹ one free try came out as 1.41 instead of 1: the calculation was cut off after 6,000 tries. With 10,000 and 13,000 it is 1.0000 and both agree. The column at 10⁻⁴⁰ was right. The failed log stays.
+
+(A) world without close calls, repaired:
+|relation|foretold|10⁻²⁰|10⁻⁴⁰|10⁻⁵⁹|10⁻¹²⁰ (extra, not forecast)|within 5% at 10⁻⁵⁹|
+|---|---|---|---|---|---|---|
+|leader k = 0|7.045|6.940|6.999|7.016|7.031|yes|
+|k = 1/2|1.681|1.686|1.684|1.683|1.683|yes|
+|k = 1|.622|.625|.624|.623|.622|yes|
+|k = 2|.181|.175|.179|.181|.180|yes|
+|size certain, per tenfold|+1.458||+1.452|+1.454|+1.450|yes|
+|size 9 in 10|2.419|2.082|2.200|2.244|2.300|**no** (7%), still rising|
+|size 7 in 10|.466|.395|.420|.429|.440|**no** (8%), still rising|
+
+(B) mean step per tenfold: flat k = .5, C = .4: .177 (foretold .172, held). Flat k = .6: .285 (.297, held). Peaked k = .4: 1.412 (1.226, **missed**, 15.2% with 15% allowed): below k = 1/2 the growth comes from close calls, which the mean path leaves out.
+
+**So:** the rule is right where its limit can be reached and the relation is smooth in d. Size relations with errors creep towards it; that they arrive is argued, not shown. At prices anyone would pay, use the exact calculation: near k = 1/2 the limit is off by nearly half.
+
+## What it says about the north star (interpretation)
+- **VC, "structure decides which way is best".** With one preset number of tries, structure could save a share in two ways: know the winner in close calls, or know which calls are close. With free stopping only the first is left. Being told how close the call is, even for certain, saves a number of tries that grows like log(1/c), a vanishing share: trying finds that out by itself. So the strong half of VC again needs structure that acts like a switch, and now against the stronger rival, who stops when sure.
+- **Clear cases are not worthless.** Structure that fades towards a tie still saves a fixed number of tries per question. Over many easy questions that can be most of what is saved.
+- **HRLR.** A doubtful link between fields is worth about as many tries as its evidence outweighs one try's. If finding and checking it costs more than that number, it does not pay, however large the stakes, unless it still names the winner in close calls.
+- It is no evidence that such structure exists.
+
+**Limits.** Two ways, tries of +1 or -1, a known relation with known chances, d with f(0) > 0 or a gap. The derivation is a sketch, not a proof: that the order of limits (price to 0, average over d) may be exchanged for k > 1/2 is assumed.
