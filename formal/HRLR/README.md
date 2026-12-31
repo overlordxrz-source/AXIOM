@@ -16,11 +16,11 @@ Walks have n ≥ 3 states (OneReply: any n), never stay put, and every state can
 
 Added after the proofs ([Audit](voltage/Audit.lean); all but the first by the reviewer): `n_enough` an always-right solver with exactly n questions exists, so NeedsN is not empty · `voltages` "network" may be read as in the note, the replies are exactly its voltages · `needs_distinct` repeated and reversed questions do not help · `same_turn`, `finishes` · examples over the rationals: the 3-ring is a walk without a network, and there two questions already show it.
 
-**Not in Lean:** that the replies are hitting probabilities; minimum panels being only cycles, and their number; the dimension formula; uniqueness of the network up to scale; the recovery procedure; the transfer to opinions. Wrong replies: below.
+**Not in Lean:** that the replies are hitting probabilities; minimum panels being only cycles, and their number; the dimension formula; uniqueness of the network up to scale; the transfer to opinions. Wrong replies and a recovery procedure: below.
 
 **How the hard direction goes.** Row i of P minus row i of Q is a combination z of the rows of 1−P. One chosen row o is a combination of the others, so z can be made 0 at o. Each reply to a pair avoiding i carries this zero from one end to the other, so z vanishes everywhere but at i, and there too since no walk stays put. The note counts ranks and uses a positive stationary row; here neither is needed, only that row o depends on the others. That a reply exists is proved by algebra as well.
 
-**Check, both parts:** `python -B formal/HRLR/voltage/check.py` ([output](../../results/VOLTAGE/lean_errors_after_review.log)). It compares the hashes of the statements with the commits, rebuilds, lets Lean compare each finished theorem with the constant of its statement ([Types](voltage/Types.lean)), lists the axioms (Lean's three standard ones) and tries twelve wrong versions. "Refused" means that something given breaks; five of the ten wrong statements are also proved false. ~~The first checker searched text ([output](../../results/VOLTAGE/lean.log)), the second read the names after the proofs ([output](../../results/VOLTAGE/lean_errors.log)).~~ Reviewers fooled both; their tricks are now among the wrong versions.
+**Check, all parts:** `python -B formal/HRLR/voltage/check.py` ([output](../../results/VOLTAGE/lean_repair.log)). It compares the hashes of the statements with the commits, rebuilds, lets Lean compare each finished theorem with the constant of its statement ([Types](voltage/Types.lean)), lists the axioms (Lean's three standard ones) and tries sixteen wrong versions. "Refused" means that something given breaks; five of the ten wrong statements are also proved false. ~~The first checker searched text ([output](../../results/VOLTAGE/lean.log)), the second read the names after the proofs ([output](../../results/VOLTAGE/lean_errors.log)).~~ Reviewers fooled both; their tricks are now among the wrong versions.
 
 **Forecast before the proofs:** all six proved as stated .75 (came true); one statement wrong or empty .15 (no).
 
@@ -36,9 +36,19 @@ Added after the proofs ([Audit](voltage/Audit.lean); all but the first by the re
 | TooSmall | for n < 2t+3 no panel without repetition does it |
 
 Added afterwards: `price` both halves of the price in one theorem; `strong_zero` for t = 0 the condition is that of the first part. By the reviewer ([Tests](voltage/Tests.lean)): `distance`, the note's exact distance formula, for two different walks; the panel for n = 5, t = 1 stands one wrong reply, no longer when a question is removed, and two wrong replies confuse two given walks. The proofs follow the note; for the circle, the removed label and one end of each crossing question are counted together, and two gaps of t+1 labels need 2t+2 of them.
-**Not in Lean:** a procedure that repairs; noticing errors without repairing them; lost replies; the distance formula for the verdict alone; solvers that choose adaptively when replies may be wrong (the note claims nothing there either); any statement about chances; rounded replies.
+**Not in Lean:** noticing errors without repairing them; lost replies; the distance formula for the verdict alone; solvers that choose adaptively when replies may be wrong (the note claims nothing there either); any statement about chances; rounded replies.
 **Forecast before the proofs:** all five as stated .7 (came true).
 
 ## VOLTAGE, a method that repairs
-[Method and statements](voltage/SpecRepair.lean) fixed **before any Lean proof**: a program that runs (leave out up to t replies in every way, solve the linear equations for each row) and four claims: it returns the walk on every panel that allows it, its verdict is right, no other method does better on any panel, at most (questions + 1)^t tries. Tried on small walks before fixing it: five states, ten questions, each reply spoiled in turn. The note's own code grows the network's weights along a tree; here they come from one more linear system.
-**Forecast:** all four proved as stated .8.
+[Method and statements](voltage/SpecRepair.lean) committed at 51ffe886 **before any Lean proof**, all four proved exactly as fixed ([Repair](voltage/Repair.lean)). *Review pending.* The method is a program that runs: leave out up to t replies in every way, solve the linear equations the rest put on each row, take the first way that can be solved for all rows.
+
+| Claim | What Lean gives |
+|---|---|
+| RepairWorks | with at most t wrong replies, on every panel that meets the cut condition of RepairIsCut, the method returns exactly the walk |
+| VerdictWorks | for every walk its second step says "network" exactly if there is one |
+| RepairIsBest | on any panel fixed in advance where *some* rule could always name the walk, this method gives the same answers |
+| TriesAtMost | it leaves out replies in at most (questions + 1)^t ways |
+
+[At work](voltage/RepairTests.lean), checked while the files are built: five states, ten questions, one walk with and one without a network, each reply spoiled in turn by one fixed wrong reply. Tried on small walks before the statements were fixed.
+**Not in Lean:** the note's own code, which grows the weights along a tree (here they come from one more linear system); the number of arithmetic steps; what happens when more than t replies are wrong (it may then name a wrong walk, or none); rounded replies, since "equal" means exactly equal; noticing by itself that a panel is too weak.
+**Forecast:** all four proved as stated .8 (came true).

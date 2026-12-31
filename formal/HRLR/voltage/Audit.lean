@@ -1,4 +1,5 @@
 import Tests
+import Repair
 /- Lean itself compares each theorem with its fixed statement; then small walks and additions by the independent reviewer (REVIEW_VOLTAGE_LEAN.md), 31 December 2026.
    They were not among the statements fixed before the proofs. -/
 set_option linter.unusedSectionVars false
@@ -18,6 +19,10 @@ example : SettleIsCut := settle_is_cut
 example : PriceAtLeast := price_at_least
 example : PriceReached := price_reached
 example : TooSmall := too_small
+example : RepairWorks := repair_works
+example : VerdictWorks := verdict_works
+example : RepairIsBest := repair_is_best
+example : TriesAtMost := tries_at_most
 /-- some solver is always right, always finishes, and asks exactly n questions -/
 example : ∀ (K : Type) [Field K] [LE K] [LT K] [Std.IsLinearOrder K] [Std.LawfulOrderLT K] [OrderedRing K] (n : Nat), 3 ≤ n →
     ∃ S : Solver n K, ∀ Q, Chain Q → (∃ l v, Run Q S l v) ∧ ∀ l v, Run Q S l v → l.length = n ∧ (v = true ↔ Represented Q) := n_enough
@@ -138,3 +143,7 @@ end AxiomVoltage
 #print axioms AxiomVoltage.mP
 #print axioms AxiomVoltage.mQ
 #print axioms AxiomVoltage.distance
+#print axioms AxiomVoltage.repair_works
+#print axioms AxiomVoltage.verdict_works
+#print axioms AxiomVoltage.repair_is_best
+#print axioms AxiomVoltage.tries_at_most
