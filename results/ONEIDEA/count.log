@@ -1,0 +1,43 @@
+
+LOGIC, 3 things: 10 classes
+ equal prices: D = 1 in 10 of 10 (1.000); N = 1 in 1 ; one Q in 3
+ of 9 classes with N > 1: D = 1 in 9
+ D: [(1, 10)]
+ largest N, Q, D: 12 9 1
+ symmetric, near: draws with D > 1: 0 of 50 ; classes concerned: 0 ; draws with N > 1: 45 ; largest N, Q: 12 9
+ symmetric, wide: draws with D > 1: 0 of 50 ; classes concerned: 0 ; draws with N > 1: 47 ; largest N, Q: 12 9
+ classes with D = 1 in all ten draws: 10
+ free prices (control, must be one Q): 20 of 20 ; N > 1 in 11
+
+LOGIC, 4 things: 208 classes
+ equal prices: D = 1 in 183 of 208 (0.880); N = 1 in 3 ; one Q in 19
+ of 205 classes with N > 1: D = 1 in 180
+ D: [(1, 183), (2, 23), (3, 2)]
+ largest N, Q, D: 576 232 3
+ symmetric, near: draws with D > 1: 0 of 1040 ; classes concerned: 0 ; draws with N > 1: 941 ; largest N, Q: 576 232
+ symmetric, wide: draws with D > 1: 0 of 1040 ; classes concerned: 0 ; draws with N > 1: 944 ; largest N, Q: 576 232
+ classes with D = 1 in all ten draws: 208
+ free prices (control, must be one Q): 416 of 416 ; N > 1 in 288
+
+OTHER FIELDS, equal prices: worlds, questions, N best ways, different Q, D ideas
+ sort 3: 6, 3 | N 12 | Q 9 | D 1   (0 s)
+ sort 4: 24, 6 | N 27744 | Q 9639 | D 3   (0 s)
+ largest of 4: 24, 6 | N 54 | Q 51 | D 3   (0 s)
+ second largest of 4: 24, 6 | N 6 | Q 3 | D 1   (0 s)
+ largest and smallest of 4: 24, 6 | N 96 | Q 3 | D 1   (0 s)
+ middle of 3: 6, 3 | N 12 | Q 9 | D 1   (0 s)
+ place in a row of 4: 4, 3 | N 1 | Q 1 | D 1   (0 s)
+ place in a row of 5: 5, 4 | N 4 | Q 4 | D 1   (0 s)
+ place in a row of 6: 6, 5 | N 6 | Q 6 | D 2   (0 s)
+ place in a row of 7: 7, 6 | N 4 | Q 4 | D 1   (0 s)
+ place in a row of 8: 8, 7 | N 1 | Q 1 | D 1   (0 s)
+ marked thing among 5, any group: 5, 15 | N 7680 | Q 7440 | D 1   (14 s)
+ network on 4 points: connected: 64, 6 | N 6635520 | Q None | D 1   (0 s)
+ network on 4 points: triangle: 64, 6 | N 1536 | Q 1536 | D 1   (0 s)
+ network on 4 points: lone point: 64, 6 | N 1536 | Q 1536 | D 1   (0 s)
+ network on 4 points: cycle: 64, 6 | N 6635520 | Q None | D 1   (0 s)
+ with N > 1: 14, of them D = 1: 11
+
+real	0m26.788s
+user	0m0.000s
+sys	0m0.015s

@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\count.py", line 85, in <module>
+    C, U, S, G, ex = logic_part(n, rnd); k = len(C)
+                     ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\count.py", line 40, in logic_part
+    w2, c2 = logic(n, t, [a[o] for o in ow], [b[o] for o in ot]); r = trio(w2, c2); S[kind].append((t,) + r)
+                                                                      ~~~~^^^^^^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\count.py", line 11, in trio
+    try: d = a.count()
+             ~~~~~~~^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 149, in count
+    return len(self.classes(R)[1])
+               ~~~~~~~~~~~~^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 95, in classes
+    n = [len(self.classes(R)[1]) for R, _ in kids[t]]
+             ~~~~~~~~~~~~^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 95, in classes
+    n = [len(self.classes(R)[1]) for R, _ in kids[t]]
+             ~~~~~~~~~~~~^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 94, in classes
+    kids[t] = [self.rep(p) for p in self.split(S, t)]
+               ~~~~~~~~^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 82, in rep
+    m = next(self.maps(S, R), None)
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 74, in maps
+    yield from go(0, frozenset(), {}, {i: s0[i] for i in S}, {i: r0[i] for i in R})
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\ONEIDEA\ideas.py", line 63, in go
+    if len(a) != 1 or len(b) != 1: raise ValueError("worlds not told apart")
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: worlds not told apart
+
+real	0m0.190s
+user	0m0.000s
+sys	0m0.060s
