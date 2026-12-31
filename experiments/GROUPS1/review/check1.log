@@ -1,0 +1,34 @@
+problems 23037 starts 3000
+file order                         0.284  share +0.000 [+0.000, +0.000]
+all-knowing                        0.469  share +1.000 [+1.000, +1.000]
+grown                              0.295  share +0.058 [+0.017, +0.101]
+grown, no nearness                 0.283  share -0.010 [-0.059, +0.038]
+start only                         0.258  share -0.142 [-0.191, -0.097]
+better all-knowing                 0.501  share +1.173 [+1.146, +1.211]
+by lot anywhere                    0.034  share -1.361 [-1.651, -1.126]
+share of better room, grown: +0.050 [+0.015, +0.086]
+grown - no nearness -0.002 [-0.011, +0.007]
+bootstrap in blocks of 5 neighbouring files: +0.058 [+0.012, +0.098]
+bootstrap in blocks of 10 neighbouring files: +0.058 [+0.016, +0.099]
+-- groups better/equal/worse 1362 532 1106 median 0.0
+files up/down 111 94 top file gains [5.35 4.82 4.   3.82 2.92 2.88] bottom [-1.46 -1.49 -1.51 -2.17 -2.59 -2.68] total 32.28
+without the 1 best files +0.052 [+0.010, +0.096] | without the 1 biggest files +0.052 [+0.010, +0.096]
+without the 3 best files +0.037 [-0.003, +0.076] | without the 3 biggest files +0.059 [+0.011, +0.104]
+without the 5 best files +0.026 [-0.014, +0.068] | without the 5 biggest files +0.051 [+0.003, +0.096]
+without the 10 best files +0.001 [-0.039, +0.041] | without the 10 biggest files +0.047 [-0.015, +0.105]
+each file counted once: gain 0.012 +- 0.0127
+family 0 715 +0.082 [+0.012, +0.157] without it +0.048 [-0.008, +0.099]
+family 1 1111 +0.007 [-0.058, +0.063] without it +0.089 [+0.036, +0.150]
+family 2 1112 +0.089 [-0.003, +0.200] without it +0.045 [-0.002, +0.087]
+family 3 62 +0.179 [-0.153, +0.297] without it +0.055 [+0.010, +0.096]
+part of a window in seen files 0.194
+-- candidates from unseen files only
+file order                         0.283  share +0.000 [+0.000, +0.000]
+all-knowing                        0.462  share +1.000 [+1.000, +1.000]
+grown                              0.295  share +0.065 [+0.022, +0.109]
+-- 6,000 other unseen starts
+file order                         0.282  share +0.000 [+0.000, +0.000]
+all-knowing                        0.466  share +1.000 [+1.000, +1.000]
+grown                              0.290  share +0.043 [+0.007, +0.076]
+repeated needs o existing before the first problem: 0.891
+repeated needs k existing before the first problem: 0.854

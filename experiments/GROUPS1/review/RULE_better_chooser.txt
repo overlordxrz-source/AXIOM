@@ -1,0 +1,13 @@
+Fri Jan  1 00:37:54 FLEST 2027
+Rule for check 4, written before any learned chooser was trained and before any review number other than an exact rerun of run.py.
+Chooser: small neural net (CPU) that adds one problem at a time; inputs only statements (symbol sets, rarities, embeddings of symbols made from all statements) and places (distance, file, position).
+Training labels: needed facts of problems in SEEN files only (files[::4]); candidates from unseen files are masked out in training.
+Choices (target, nearness, epochs): on seen files only, fitting on 2/3 of them, validating on 1/3. Then refit on all seen files, 3 seeds averaged into one chooser.
+Test: once, on the same 3,000 start problems and windows as the registered run. Same share of the room (greedy all-knowing) and whole-file bootstrap.
+Reading:
+ share >= .15 and paired lower end above the registered chooser -> "order holds most of what can be foreseen" FAILS as a sentence about the room; "little" is a fact about that chooser.
+ share .10 to .15 (and paired lower end above the registered chooser) -> PARTIAL: G2-size foresight exists, the word "little" belongs to the chooser only.
+ share < .10 -> not contradicted (still not proved).
+ Also shown: order's part of (best chooser minus by lot in the file). Below 2/3 -> "most" FAILS in that sense too.
+
+Amendment (Fri Jan  1 00:53:57 FLEST 2027, after the seen-file cross-validation learned_cv.log, before any learned chooser touched the unseen test): the first net does worse than the registered chooser on held-out SEEN files (it learns the files by heart). Second kind, learned2.py: starts from the registered score and learns a correction; only relative inputs (no family, no file size); trained to raise the expected covered share of the next pick; files weighted by root of size. Four versions compared on seen files; the best by overlap goes to the one test. Reading rule unchanged. If none beats the registered chooser on held-out seen files, the best is tested all the same and reported so.

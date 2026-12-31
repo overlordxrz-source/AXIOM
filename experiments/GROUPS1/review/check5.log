@@ -1,0 +1,22 @@
+== registered pool ; starts with 9 later problems in the file: 2684
+file order                         0.288  share +0.000 [+0.000, +0.000]
+all-knowing                        0.473  share +1.000 [+1.000, +1.000]
+grown (.2 nearness)                0.297  share +0.051 [+0.006, +0.094]
+grown, statements only             0.284  share -0.019 [-0.075, +0.034]
+start only                         0.261  share -0.144 [-0.196, -0.095]
+start only, inside the file        0.270  share -0.097 [-0.139, -0.052]
+by lot in the file                 0.135  share -0.825 [-1.064, -0.617]
+by lot anywhere                    0.035  share -1.368 [-1.684, -1.111]
+order - lot in file +0.153 [+0.116, +0.183] start only - lot in file +0.126 [+0.090, +0.156] start only inside file - lot +0.135 [+0.101, +0.162]
+files with 50 or more left: 1889 {'file order': np.float64(0.287), 'all-knowing': np.float64(0.479), 'grown (.2 nearness)': np.float64(0.298), 'grown, statements only': np.float64(0.286), 'start only': np.float64(0.263), 'start only, inside the file': np.float64(0.267), 'by lot in the file': np.float64(0.099), 'by lot anywhere': np.float64(0.037)}
+== without likeness>=.8 and samename ; starts with 9 later problems in the file: 2199
+file order                         0.246  share +0.000 [+0.000, +0.000]
+all-knowing                        0.470  share +1.000 [+1.000, +1.000]
+grown (.2 nearness)                0.251  share +0.023 [-0.012, +0.061]
+grown, statements only             0.230  share -0.068 [-0.118, -0.017]
+start only                         0.197  share -0.216 [-0.272, -0.170]
+start only, inside the file        0.222  share -0.103 [-0.141, -0.052]
+by lot in the file                 0.146  share -0.445 [-0.536, -0.306]
+by lot anywhere                    0.020  share -1.006 [-1.225, -0.876]
+order - lot in file +0.100 [+0.064, +0.124] start only - lot in file +0.051 [+0.016, +0.077] start only inside file - lot +0.077 [+0.050, +0.096]
+files with 50 or more left: 1054 {'file order': np.float64(0.246), 'all-knowing': np.float64(0.497), 'grown (.2 nearness)': np.float64(0.254), 'grown, statements only': np.float64(0.229), 'start only': np.float64(0.2), 'start only, inside the file': np.float64(0.211), 'by lot in the file': np.float64(0.094), 'by lot anywhere': np.float64(0.021)}

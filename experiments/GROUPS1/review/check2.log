@@ -1,0 +1,28 @@
+== near-copies taken out of the pool
+as registered, new draw                                    pool  23037 starts 3000 order 0.281 all 0.465 grown 0.288 share +0.043 [+0.006, +0.077] gain +0.008 [+0.001, +0.014]
+no samename                                                pool  13845 starts 3000 order 0.283 all 0.492 grown 0.295 share +0.057 [+0.017, +0.102] gain +0.012 [+0.004, +0.020]
+no problem with likeness>=0.95 to one of the 1000 before   pool  19403 starts 3000 order 0.261 all 0.453 grown 0.272 share +0.055 [+0.021, +0.086] gain +0.011 [+0.004, +0.016]
+no problem with likeness>=0.8 to one of the 1000 before    pool  11921 starts 3000 order 0.233 all 0.431 grown 0.240 share +0.033 [-0.003, +0.068] gain +0.006 [-0.000, +0.013]
+  the same and no samename                                 pool   7191 starts 3000 order 0.234 all 0.456 grown 0.241 share +0.036 [+0.005, +0.071] gain +0.008 [+0.001, +0.015]
+no problem with likeness>=0.6 to one of the 1000 before    pool   4179 starts 2205 order 0.194 all 0.409 grown 0.220 share +0.121 [+0.071, +0.168] gain +0.026 [+0.015, +0.038]
+same needed facts as one of the 1000 before: 0.079
+(uses the outcome) without those                           pool  21223 starts 3000 order 0.256 all 0.443 grown 0.271 share +0.079 [+0.043, +0.117] gain +0.015 [+0.008, +0.021]
+== needed facts that show in the statement: fact f where some statement symbol goes only with proofs that use f
+facts so marked 1060
+without them                                               pool  22217 starts 3000 order 0.245 all 0.443 grown 0.247 share +0.011 [-0.028, +0.044] gain +0.002 [-0.005, +0.009]
+== limits
+window 30                                                  pool  23037 starts 3000 order 0.269 all 0.362 grown 0.276 share +0.080 [+0.015, +0.147] gain +0.008 [+0.001, +0.013]
+window 100                                                 pool  23037 starts 3000 order 0.268 all 0.408 grown 0.279 share +0.081 [+0.039, +0.126] gain +0.011 [+0.006, +0.017]
+window 300                                                 pool  23037 starts 3000 order 0.277 all 0.435 grown 0.285 share +0.053 [+0.017, +0.091] gain +0.008 [+0.003, +0.014]
+window 1000                                                pool  23037 starts 3000 order 0.281 all 0.465 grown 0.288 share +0.043 [+0.006, +0.077] gain +0.008 [+0.001, +0.014]
+window 3000                                                pool  23037 starts 3000 order 0.290 all 0.506 grown 0.300 share +0.046 [+0.008, +0.083] gain +0.010 [+0.002, +0.017]
+facts used by at most 10                                   pool  20120 starts 3000 order 0.165 all 0.320 grown 0.163 share -0.012 [-0.072, +0.042] gain -0.002 [-0.011, +0.006]
+facts used by at most 30                                   pool  22322 starts 3000 order 0.224 all 0.405 grown 0.231 share +0.036 [+0.003, +0.068] gain +0.007 [+0.001, +0.013]
+facts used by at most 100                                  pool  23037 starts 3000 order 0.281 all 0.465 grown 0.288 share +0.043 [+0.006, +0.077] gain +0.008 [+0.001, +0.014]
+facts used by at most 1000                                 pool  23445 starts 3000 order 0.351 all 0.534 grown 0.361 share +0.052 [+0.018, +0.085] gain +0.009 [+0.003, +0.015]
+facts used by at most 1000000                              pool  23533 starts 3000 order 0.369 all 0.555 grown 0.382 share +0.073 [+0.030, +0.113] gain +0.014 [+0.006, +0.021]
+group of 3 [0.148 0.297 0.161] share +0.092 [+0.013, +0.190] gain +0.014 [+0.002, +0.029]
+group of 5 [0.211 0.383 0.224] share +0.076 [+0.023, +0.136] gain +0.013 [+0.004, +0.023]
+group of 10 [0.284 0.469 0.295] share +0.058 [+0.017, +0.101] gain +0.011 [+0.003, +0.018]
+group of 20 [0.347 0.532 0.357] share +0.056 [+0.016, +0.094] gain +0.010 [+0.003, +0.018]
+group of 40 [0.402 0.583 0.415] share +0.074 [+0.031, +0.119] gain +0.013 [+0.005, +0.022]
