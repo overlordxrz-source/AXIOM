@@ -1,0 +1,49 @@
+pairs with no later paper on either side: 1264 0.273; at most 2 papers together 0.472; at most 5 0.619; no EARLY paper on either side 0.470
+inside the no-paper pairs: {'words': np.float64(0.514), 'words, subfield mean kept': np.float64(0.515), 'own': np.float64(0.59), 'neighbours': np.float64(0.428), 'habit': np.float64(0.454), 'habit+words': np.float64(0.48), 'size only: fewer later papers': np.float64(1.0), 'size only: fewer early papers': np.float64(0.656), 'plain early rate': np.float64(0.434)}
+-- registered, with size: 4638 pairs, 118 subfields
+   words                       0.528 [0.496, 0.560]
+   words, subfield mean kept   0.534 [0.498, 0.571]
+   own                         0.553 [0.517, 0.592]
+   neighbours                  0.536 [0.498, 0.573]
+   habit                       0.546 [0.506, 0.584]
+   habit+words                 0.545 [0.508, 0.582]
+   size only: fewer later papers0.620 [0.568, 0.671]
+   size only: fewer early papers0.526 [0.480, 0.573]
+   plain early rate            0.510 [0.482, 0.540]
+   words added to habit        -0.001 [-0.030, 0.027]
+-- without the no-paper pairs: 3374 pairs, 118 subfields
+   words                       0.533 [0.498, 0.568]
+   words, subfield mean kept   0.541 [0.502, 0.581]
+   own                         0.539 [0.506, 0.572]
+   neighbours                  0.576 [0.536, 0.617]
+   habit                       0.580 [0.540, 0.622]
+   habit+words                 0.569 [0.531, 0.610]
+   size only: fewer later papers0.478 [0.426, 0.531]
+   size only: fewer early papers0.477 [0.431, 0.524]
+   plain early rate            0.539 [0.504, 0.575]
+   words added to habit        -0.011 [-0.045, 0.022]
+-- plain rates k/N: 3374 pairs, 118 subfields
+   words                       0.521 [0.483, 0.557]
+   words, subfield mean kept   0.544 [0.502, 0.586]
+   own                         0.537 [0.501, 0.572]
+   neighbours                  0.595 [0.551, 0.642]
+   habit                       0.597 [0.553, 0.643]
+   habit+words                 0.579 [0.537, 0.625]
+   size only: fewer later papers0.370 [0.319, 0.423]
+   size only: fewer early papers0.394 [0.345, 0.441]
+   plain early rate            0.610 [0.571, 0.649]
+   words added to habit        -0.017 [-0.052, 0.016]
+   shrunk rates order, redrawn plain rates judge     0.750
+     same, judged the registered way                 0.778
+   CEILING fresh true rates order, plain rates judge 0.827
+     same, judged the registered way                 0.753
+   half orders, half judges, plain rates             0.750
+own recount equal: True True True
+   2016-2020 orders, 2021-2026 judges, plain: 0.699; registered way 0.741
+control, clear pairs: 0.500 [0.432, 0.568], as good as 0.601 in 0.000; plain rates: 0.500, as good as 0.521 in 0.069
+   threshold 1: 1585 pairs 0.567 [0.515, 0.619], methods drawn too [0.490, 0.646]
+   threshold 1.5: 893 pairs 0.572 [0.508, 0.639], methods drawn too [0.474, 0.670]
+   threshold 2: 514 pairs 0.601 [0.522, 0.684], methods drawn too [0.477, 0.730]
+   threshold 2.5: 297 pairs 0.596 [0.485, 0.701], methods drawn too [0.447, 0.747]
+   threshold 3: 179 pairs 0.559 [0.421, 0.684], methods drawn too [0.366, 0.753]
+   clear pairs by group {'computing': (127, np.float64(0.65)), 'life': (2, np.float64(0.0)), 'math': (59, np.float64(0.8)), 'physics': (322, np.float64(0.56)), 'statistics': (4, np.float64(0.0))} by method {'dynamic programming': (2, np.float64(0.0)), 'renormalization': (28, np.float64(0.79)), 'message passing': (28, np.float64(0.5)), 'simulated annealing': (6, np.float64(0.33)), 'Monte Carlo chain': (33, np.float64(0.58)), 'variational inference': (12, np.float64(0.5)), 'mean field': (34, np.float64(0.59)), 'linear programming': (9, np.float64(1.0)), 'semidefinite programming': (17, np.float64(0.76)), 'Kalman filter': (10, np.float64(0.6)), 'EM algorithm': (3, np.float64(0.67)), 'Gaussian process': (33, np.float64(0.64)), 'principal components': (33, np.float64(0.52)), 'wavelets': (13, np.float64(0.38)), 'Fourier': (18, np.float64(0.56)), 'perturbation': (39, np.float64(0.69)), 'large deviations': (50, np.float64(0.68)), 'replica': (3, np.float64(1.0)), 'optimal transport': (57, np.float64(0.47)), 'random matrices': (21, np.float64(0.62)), 'game theory': (3, np.float64(1.0)), 'percolation': (44, np.float64(0.61)), 'genetic algorithm': (14, np.float64(0.57)), 'coupling': (4, np.float64(0.25))}

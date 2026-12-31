@@ -1,0 +1,48 @@
+-- registered: 4638 pairs, 118 subfields
+   words                       0.528 [0.496, 0.560]
+   words, subfield mean kept   0.534 [0.498, 0.571]
+   own                         0.553 [0.517, 0.592]
+   neighbours                  0.536 [0.498, 0.573]
+   habit                       0.546 [0.506, 0.584]
+   habit+words                 0.545 [0.508, 0.582]
+   words added to habit        -0.001 [-0.030, 0.027]
+== intervals for words
+   product  [0.496, 0.560] se 0.0163 share<=.5 0.042
+   product  [0.495, 0.560] se 0.0164 share<=.5 0.047
+   product  [0.497, 0.560] se 0.0161 share<=.5 0.042
+   group    [0.497, 0.560] se 0.0159 share<=.5 0.039
+   group    [0.497, 0.559] se 0.0157 share<=.5 0.037
+   group    [0.497, 0.559] se 0.0156 share<=.5 0.036
+   both     [0.479, 0.576] se 0.0246 share<=.5 0.132
+   both     [0.479, 0.576] se 0.0244 share<=.5 0.122
+   both     [0.480, 0.575] se 0.0241 share<=.5 0.121
+   methods only [0.504, 0.549] se 0.0115
+   jackknife se 0.0148: [0.499, 0.557]; leave-one-out 0.525 (cs.CV) to 0.531 (math.AG)
+   pairs per subfield, top: [('math.QA', 178), ('math.RA', 170), ('physics.gen-ph', 170), ('physics.atom-ph', 168), ('math.CV', 164), ('math.GR', 153)] top ten in 0.29 of pairs
+   every method x group equal: 0.514; every method equal: 0.522
+== ceiling
+   half orders, half judges                        0.794
+   CEILING true rate orders, redrawn counts judge  0.777
+   later papers naming the method, per cell, quartiles: [ 0.  0.  1.  5. 16.] ; early: [0. 0. 1.]
+== fairer (exploratory)
+share of pairs with clearly different later rates 0.111
+-- clear pairs (MAIN exploratory): 514 pairs, 107 subfields
+   words                       0.601 [0.515, 0.687]
+   words, subfield mean kept   0.572 [0.472, 0.671]
+   own                         0.585 [0.513, 0.655]
+   neighbours                  0.572 [0.478, 0.668]
+   habit                       0.617 [0.530, 0.703]
+   habit+words                 0.611 [0.524, 0.703]
+   words added to habit        -0.006 [-0.081, 0.067]
+-- growth: 4639 pairs, 118 subfields
+   words                       0.529 [0.497, 0.561]
+   words, subfield mean kept   0.537 [0.502, 0.573]
+   own                         0.483 [0.447, 0.519]
+   neighbours                  0.530 [0.492, 0.568]
+   habit                       0.528 [0.490, 0.567]
+   habit+words                 0.534 [0.498, 0.574]
+   words added to habit        +0.006 [-0.021, 0.034]
+== weights fitted, judged on held-out subfields
+   all pairs: habit 0.548, with words 0.546; weights own, neighbours, words [0.693 0.17  0.089]
+   clear pairs: habit 0.582, with words 0.596; weights own, neighbours, words [1.215 0.314 0.367]
+   weight ranges, subfields drawn: ['[0.152, 1.246]', '[0.001, 0.377]', '[-0.057, 0.242]']

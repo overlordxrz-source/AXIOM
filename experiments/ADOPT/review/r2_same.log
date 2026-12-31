@@ -1,0 +1,39 @@
+2015 2016 2026 : 118 subfields, 1570 cells, 4638 pairs; groups {np.str_('physics'): 44, np.str_('computing'): 31, np.str_('math'): 30, np.str_('life'): 6, np.str_('economy'): 3, np.str_('statistics'): 4}
+words of other fields        0.528 [+0.496, +0.560]
+neighbour subfields          0.536 [+0.497, +0.573]
+own early use                0.553 [+0.518, +0.591]
+habit (own + neighbours)     0.546 [+0.507, +0.584]
+habit + words                0.545 [+0.508, +0.583]
+words add to habit -0.001 [-0.030, +0.028]
+control: words 0.500 [+0.475, +0.522], as good as the real one in 0.006; added -0.008 [-0.024, +0.008], as good in 0.216
+   computing 970 {'words of other fields': 0.572, 'neighbour subfields': 0.547, 'own early use': 0.553, 'habit (own + neighbours)': 0.553, 'habit + words': 0.569}
+   economy 3 {'words of other fields': 0.667, 'neighbour subfields': 0.667, 'own early use': 1.0, 'habit (own + neighbours)': 0.667, 'habit + words': 0.667}
+   life 16 {'words of other fields': 0.375, 'neighbour subfields': 0.5, 'own early use': 0.625, 'habit (own + neighbours)': 0.625, 'habit + words': 0.438}
+   math 1450 {'words of other fields': 0.512, 'neighbour subfields': 0.525, 'own early use': 0.581, 'habit (own + neighbours)': 0.539, 'habit + words': 0.541}
+   physics 2191 {'words of other fields': 0.52, 'neighbour subfields': 0.539, 'own early use': 0.532, 'habit (own + neighbours)': 0.547, 'habit + words': 0.538}
+   statistics 8 {'words of other fields': 0.25, 'neighbour subfields': 0.375, 'own early use': 0.75, 'habit (own + neighbours)': 0.5, 'habit + words': 0.375}
+      dynamic programming 208 0.45
+      renormalization 323 0.53
+      message passing 180 0.46
+      simulated annealing 137 0.54
+      Monte Carlo chain 227 0.52
+      variational inference 170 0.55
+      mean field 283 0.58
+      linear programming 179 0.63
+      semidefinite programming 208 0.6
+      Kalman filter 149 0.51
+      EM algorithm 184 0.45
+      Gaussian process 168 0.51
+      principal components 129 0.41
+      wavelets 119 0.43
+      Fourier 102 0.55
+      perturbation 228 0.58
+      large deviations 410 0.56
+      replica 250 0.59
+      optimal transport 158 0.51
+      random matrices 201 0.53
+      game theory 160 0.42
+      percolation 248 0.53
+      genetic algorithm 156 0.47
+      coupling 61 0.62
+seconds 51
