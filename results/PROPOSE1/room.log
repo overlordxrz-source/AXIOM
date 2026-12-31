@@ -1,0 +1,34 @@
+add mul max 5 proof 125 per operation; laws found by sorting 11; textbook alone knows 1.00; told 8: (x+y)=(y+x) (x*y)=(y*x) (x#y)=(y#x) x=(x#x) (x#y)=(x#(x#y)) (x+(y+z))=(y+(x+z)) (x*(y*z))=(y*(x*z))
+    sorting                  [np.int64(533), np.int64(932), np.int64(1883), np.int64(4301)]
+    textbook, then sorting   [np.int64(502), np.int64(753), np.int64(1259), np.int64(2011)]
+    told the best laws       [np.int64(502), np.int64(753), np.int64(1506), np.int64(2508)]
+    random pairs             [np.int64(4175), np.int64(6625)]
+min max gap 6 proof 216 per operation; laws found by sorting 15; textbook alone knows 0.98; told 14: (x+y)=(y+x) (x*y)=(y*x) (x#y)=(y#x) x=(x+x) x=(x*(x+y)) (x#x)=(y#y) (x+y)=(x+(x+y))
+    sorting                  [np.int64(885), np.int64(1773), np.int64(2675), np.int64(6068)]
+    textbook, then sorting   [np.int64(866), np.int64(1299), np.int64(3482), np.int64(6531)]
+    told the best laws       [np.int64(866), np.int64(1299), np.int64(2383), np.int64(5414)]
+    random pairs             [np.int64(5459), np.int64(8556)]
+sub next mean 5 proof 125 per operation; laws found by sorting 18; textbook alone knows 0.87; told 10: (x*y)=(y*x) (x#y)=(y#x) x=(x#x) (x*(y+z))=((x*y)+z) (x+x)=(y+y) y=(x+(x+y)) ((x+y)+z)=((x+z)+y)
+    sorting                  [np.int64(679), np.int64(936), np.int64(5019), np.int64(5817)]
+    textbook, then sorting   [np.int64(505), np.int64(1015), np.int64(4701), np.int64(5499)]
+    told the best laws       [np.int64(502), np.int64(1004), np.int64(1882), np.int64(3260)]
+    random pairs             [np.int64(8570), np.int64(79601)]
+first add keepbig 4 proof 64 per operation; laws found by sorting 12; textbook alone knows 0.95; told 8: x=(x+y) (x*y)=(y*x) (x#x)=(y#y) (x#x)=((x#y)#x) (x#y)=((x#y)#y) ((x#y)#z)=((x#z)#y) (x*(y*z))=(y*(x*z))
+    sorting                  [np.int64(133), np.int64(280), np.int64(909), np.int64(2724)]
+    textbook, then sorting   [np.int64(460), np.int64(674), np.int64(811), np.int64(2738)]
+    told the best laws       [np.int64(65), np.int64(194), np.int64(452), np.int64(1032)]
+    random pairs             [np.int64(123), np.int64(506)]
+circle mul min 5 proof 125 per operation; laws found by sorting 9; textbook alone knows 1.00; told 7: (x+y)=(y+x) (x*y)=(y*x) (x#y)=(y#x) x=(x#x) (x#y)=(x#(x#y)) (x+(y+z))=(y+(x+z)) (x*(y*z))=(y*(x*z))
+    sorting                  [np.int64(536), np.int64(936), np.int64(1417), np.int64(3354)]
+    textbook, then sorting   [np.int64(502), np.int64(753), np.int64(1259), np.int64(2011)]
+    told the best laws       [np.int64(502), np.int64(753), np.int64(1005), np.int64(2007)]
+    random pairs             [np.int64(1168), np.int64(6852)]
+cap drop max 6 proof 216 per operation; laws found by sorting 45; textbook alone knows 0.86; told 29: (x+y)=(y+x) (x#y)=(y#x) x=(x#x) (x*x)=(y*y) (x*(y+z))=((x*y)*z) (x+y)=(x#(x+y)) (x#y)=(x+(y*x))
+    sorting                  [np.int64(1131), np.int64(1572), np.int64(9238), np.int64(35306)]
+    textbook, then sorting   [np.int64(869), np.int64(2392), np.int64(8850), np.int64(33420)]
+    told the best laws       [np.int64(866), np.int64(1516), np.int64(4114), np.int64(14933)]
+    random pairs             [np.int64(4489), np.int64(19189)]
+mean to 50%: {'sorting': 650, 'textbook, then sorting': 617, 'told the best laws': 550, 'random pairs': 3997} | floor / sorting 0.81 | textbook / sorting 1.3
+mean to 80%: {'sorting': 1072, 'textbook, then sorting': 1148, 'told the best laws': 920, 'random pairs': 20222} | floor / sorting 0.85 | textbook / sorting 1.23
+mean to 95%: {'sorting': 3524, 'textbook, then sorting': 3394, 'told the best laws': 1890} | floor / sorting 0.62 | textbook / sorting 0.94
+mean to 99%: {'sorting': 9595, 'textbook, then sorting': 8702, 'told the best laws': 4859} | floor / sorting 0.57 | textbook / sorting 0.84

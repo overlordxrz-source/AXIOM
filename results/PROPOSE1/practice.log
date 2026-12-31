@@ -1,0 +1,38 @@
+6 lives of 20 worlds; geometric mean of bill / sorting, worlds 1-5, 6-10, 11-20; [95% drawing lives again] for 11-20; thinking per world in 11-20
+known 80%, sorting pays 8349
+    textbook         checks only 1.66 1.41 1.44 [1.30, 1.61]   all charged 1.66 1.41 1.44   thinking 0
+    told             checks only 0.58 0.49 0.51 [0.45, 0.56]   all charged 0.58 0.49 0.51   thinking 0
+    random within size checks only 0.83 0.82 0.87 [0.83, 0.93]   all charged 0.83 0.82 0.87   thinking 0
+    few letters first checks only 1.02 0.96 0.95 [0.90, 1.00]   all charged 1.02 0.96 0.95   thinking 0
+    letters before size checks only 9.50 4.88 6.38 [5.07, 7.92]   all charged 9.50 4.88 6.38   thinking 0
+    frozen best order checks only 0.85 0.72 0.74 [0.69, 0.79]   all charged 0.85 0.72 0.74   thinking 0
+    own laws         checks only 1.17 1.08 1.01 [0.87, 1.18]   all charged 2.60 5.67 9.26   thinking 13468
+    kinds            checks only 1.44 0.74 0.75 [0.69, 0.82]   all charged 4.43 1.68 1.54   thinking 1891
+    kinds, mislabelled checks only 16.01 17.82 18.84 [14.47, 23.34]   all charged 32.72 19.39 20.18   thinking 2597
+    this world only  checks only 1.08 1.12 1.04 [0.93, 1.16]   all charged 9.40 7.55 7.44   thinking 9763
+    kinds, adapting  checks only 1.16 0.77 0.75 [0.68, 0.82]   all charged 6.53 4.58 4.14   thinking 7061
+known 95%, sorting pays 53263
+    textbook         checks only 1.27 1.03 1.09 [1.00, 1.20]   all charged 1.27 1.03 1.09   thinking 0
+    told             checks only 0.42 0.28 0.29 [0.24, 0.36]   all charged 0.42 0.28 0.29   thinking 0
+    random within size checks only 0.80 0.71 0.69 [0.61, 0.76]   all charged 0.80 0.71 0.69   thinking 0
+    few letters first checks only 0.91 0.80 0.80 [0.72, 0.86]   all charged 0.91 0.80 0.80   thinking 0
+    letters before size checks only 4.03 1.68 1.73 [1.32, 2.31]   all charged 4.03 1.68 1.73   thinking 0
+    frozen best order checks only 0.65 0.47 0.40 [0.34, 0.48]   all charged 0.65 0.47 0.40   thinking 0
+    own laws         checks only 1.34 1.10 1.06 [0.98, 1.15]   all charged 1.88 1.64 2.37   thinking 13468
+    kinds            checks only 1.00 0.55 0.41 [0.33, 0.50]   all charged 2.12 0.61 0.50   thinking 1891
+    kinds, mislabelled checks only 8.01 3.17 3.78 [2.46, 5.86]   all charged 13.89 3.29 3.90   thinking 2597
+    this world only  checks only 1.04 0.96 0.91 [0.84, 0.99]   all charged 4.22 1.65 1.91   thinking 9763
+    kinds, adapting  checks only 0.79 0.55 0.41 [0.34, 0.49]   all charged 2.54 0.90 0.86   thinking 7061
+known 99%, sorting pays 84589
+    textbook         checks only 1.00 1.00 0.96 [0.92, 0.99]   all charged 1.00 1.00 0.96   thinking 0
+    told             checks only 0.31 0.27 0.28 [0.26, 0.31]   all charged 0.31 0.27 0.28   thinking 0
+    random within size checks only 0.75 0.70 0.71 [0.67, 0.75]   all charged 0.75 0.70 0.71   thinking 0
+    few letters first checks only 0.88 0.87 0.92 [0.88, 0.97]   all charged 0.88 0.87 0.92   thinking 0
+    letters before size checks only 1.54 1.08 1.13 [1.02, 1.24]   all charged 1.54 1.08 1.13   thinking 0
+    frozen best order checks only 0.36 0.50 0.49 [0.39, 0.59]   all charged 0.36 0.50 0.49   thinking 0
+    own laws         checks only 1.26 1.09 1.00 [0.94, 1.08]   all charged 1.35 1.21 1.30   thinking 13468
+    kinds            checks only 0.75 0.54 0.50 [0.40, 0.61]   all charged 1.00 0.56 0.52   thinking 1891
+    kinds, mislabelled checks only 2.24 1.48 1.48 [1.30, 1.68]   all charged 2.94 1.52 1.51   thinking 2597
+    this world only  checks only 0.94 0.91 0.98 [0.94, 1.03]   all charged 1.45 1.07 1.16   thinking 9763
+    kinds, adapting  checks only 0.54 0.56 0.50 [0.39, 0.62]   all charged 0.84 0.66 0.59   thinking 7061
+256 s
