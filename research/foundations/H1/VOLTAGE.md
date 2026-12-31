@@ -1,6 +1,6 @@
 # How many observations certify a change of representation?
 
-VOLTAGE · 29 December 2026 · [Registration](../../preregistrations/VOLTAGE.md)
+VOLTAGE · 29 December 2026 · [Registration](../../preregistrations/VOLTAGE.md) · error-free part [checked in Lean](../../../formal/HRLR/README.md), 31 December 2026
 
 The local library surfaced [random walks and resistor grids](https://arxiv.org/abs/physics/0405135). That paper provided the analogy. This note asks the inverse question. Can a solver decide from test answers alone whether the entire walk admits an ordinary resistor representation? All arguments below are self-contained. No claim to historical priority.
 

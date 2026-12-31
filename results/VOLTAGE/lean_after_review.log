@@ -1,0 +1,24 @@
+statements as fixed before the proofs: True
+PROVED, each theorem of the fixed type (compared by Lean)
+'AxiomVoltage.one_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.network_is_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.cycle_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.needs_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.n_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.ring_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.ring_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.w_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.same_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.voltages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.needs_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+exactly these theorems, only Lean's three standard axioms: True
+wrong version refused: panel need only be connected | breaks determines, to_balance, impostor, few_fail, cycle_enough
+wrong version refused: one question more is needed | breaks needs_n
+wrong version refused: circle with a gap | breaks cycle_enough, n_enough
+wrong version refused: states need not reach each other | breaks peak_on, of_balance, to_balance, chain_of_pos
+wrong version refused: steps may stay put | breaks row_same, of_balance, chain_of_pos
+wrong version refused: conductances need not be symmetric | breaks of_balance, to_balance
+wrong version refused: a theorem that says less than its name | breaks the comparison of types

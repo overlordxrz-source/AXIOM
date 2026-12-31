@@ -24,7 +24,7 @@
 - [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
 - [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
 - [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Additive means predicted better. Human-selected data.
-- [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries, n(t+1) with t errors on feasible fixed simple panels.
+- [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries ([in Lean](formal/HRLR/README.md)), n(t+1) with t errors, fixed simple panels.
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
@@ -51,7 +51,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. PROPOSE2 stopped at its gate. Next: open; VOLTAGE in Lean waits. **Mac, 30 December, 20:03:**
+**Windows PC, branch pc2/start (31 December 2026):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. PROPOSE2 stopped at its gate, VOLTAGE in Lean done. Next: open. **Mac, 30 December, 20:03:**
 Astra writes the main folder. AXIOM-Library: Mac only. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 

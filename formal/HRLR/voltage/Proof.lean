@@ -777,10 +777,3 @@ theorem n_enough (K : Type) [Field K] [LE K] [LT K] [Std.IsLinearOrder K] [Std.L
   · exact fun R => ⟨Q, CQ, R, t⟩
 
 end AxiomVoltage
-#print axioms AxiomVoltage.one_reply
-#print axioms AxiomVoltage.panel_determines
-#print axioms AxiomVoltage.panel_decides
-#print axioms AxiomVoltage.network_is_balance
-#print axioms AxiomVoltage.cycle_enough
-#print axioms AxiomVoltage.needs_n
-#print axioms AxiomVoltage.n_enough
