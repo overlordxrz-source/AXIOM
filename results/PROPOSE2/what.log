@@ -1,0 +1,23 @@
+terms sorted                         S     307.54   learner     270.25
+share that hit                       S       0.30   learner       0.40
+bill hits                            S    2981.29   learner    3580.54
+bill misses                          S    4379.42   learner    2685.58
+operation patterns touched           S      85.25   learner      74.79
+count size 1 no z                    S       5.96   learner       5.96
+bill size 1 no z                     S      79.21   learner      75.67
+count size 1 with z                  S       0.00   learner       0.00
+bill size 1 with z                   S       0.00   learner       0.00
+count size 2 no z                    S      43.92   learner      38.62
+bill size 2 no z                     S     825.46   learner     640.50
+count size 2 with z                  S      12.71   learner       4.42
+bill size 2 with z                   S    1743.00   learner     682.88
+count size 3 no z                    S     242.42   learner     218.46
+bill size 3 no z                     S    4570.54   learner    4537.96
+count size 3 with z                  S       1.54   learner       1.79
+bill size 3 with z                   S     142.50   learner     325.58
+terms before the first of size 3     S      63.58   learner      47.25
+steps back to a shorter term         S       0.00   learner       3.71
+learner order: (x+y) (x*y) (x#y) (x+x) (x*x) (x#x) x* ((x+y)+x)* ((x+y)+y)* (x+(x+y)) (x+(y+x))* ((x#x)#y) ((x*x)*y)* (x*(x*y)) (x+(x*x)) ((x*x)*x) ((x*y)*x)* ((x*y)*y) ((x*x)+x) (x+(x#x)) (x*(x*x)) (x*(x+y)) ((x*y)*z)* ((x#x)+x)* ((x#x)+y) ((x#x)#x) (x#(x#x)) ((x#x)*x)* ((x#x)*y) (x*(x#x)) ((x*x)+y) (x+(x*y)) (x#(x*x)) ((x*x)#x) (x*(y*x)) (x#(x#y)) ((x*y)+x) (x*(y*y)) ((x*y)+y) (x#(x+y)) ((x+y)*y) ((x#y)+x) ((x#y)#x) ((x+y)*x) ((x#y)+y)
+learner order: (x+y)* (x#y) (x*y) x (x*x)* (x#x) (x+x)* (x+(x+y))* ((x*x)+y)* ((x*y)+x) ((x*y)+y)* ((x#y)+x)* ((x#y)#x)* ((x#x)#y)* ((x#y)#y)* ((x#y)#z)* (x#(x#y))* (x#(y#x))* (x#(y#y))* ((x#y)*x) ((x#y)+z) ((x+y)#x) (x#(y+x)) ((x#x)+y) ((x*y)#x)* ((x*y)#y) (x*(y+x)) (x#(y#z))* (x*(x#x))* (x*(y#x)) (x*(x#y))* (x*(y#y)) (x*(y*y))* (x*(x*y))* (x*(y*x))* ((x*y)*x) (x*(y*z)) (x#(y*y))* (x#(x*y))* (x#(y*x))* (x#(y*z)) ((x*y)+z) ((x#x)*x)* ((x#x)*y) ((x#y)*y)
+learner order: (x+y) (x*y) (x#y)* x (x+x) (x*x) (x#x)* ((x#x)#y)* ((x*x)*y) (x#(x#y)) ((x#x)*y) ((x#x)+y)* ((x*x)+y) ((x+x)+y) ((x+y)+x) (x+(x*x))* (x+(x#x))* (x+(x#y)) (x+(x+x)) (x+(y+y)) (x+(x+y)) ((x+y)+y) ((x+x)+x) (x*(x#x))* (x*(x#y)) (x+(y+x)) ((x*y)*x) ((x*x)+x) ((x+x)*y) (x*(x+x)) (x*(x*x)) (x*(y*y)) ((x+x)#x)* ((x+y)#x) (x+(y*y)) ((x+x)#y) ((x*y)#x) (x#(x*x)) ((x+x)*x)* ((x*y)*y) (x*(x*y)) ((x*x)*x) ((x+y)*x) ((x#x)*x) (x+(x*y))
+learner order: (x+y) (x*y)* (x#y) x (x#x)* (x+x) ((x#y)#x)* ((x#y)#y)* (x#(x#y)) (x*x)* (x#(y#x))* (x#(x*y)) (x#(x*x)) ((x*x)#y)* (x+(x+y)) (x#(x+x)) ((x#y)*x) ((x+x)#x)* ((x+x)#y) ((x+y)#x)* ((x+y)#y) ((x+x)+y)* ((x+y)+x)* ((x+y)+y)* ((x#y)+x)* ((x#y)+y)* (x+(y+y))* (x+(y+x))* (x+(x#y)) (x#(x+y)) (x+(y#x)) ((x+y)+z)* (x#(y+x)) (x#(y+y)) (x+(y+z))* ((x*x)+y)* ((x#y)#z) ((x+x)*x) ((x+x)*y) (x+(x*y)) ((x*x)*x)* ((x*y)*x) ((x#y)+z) ((x*y)*z) ((x*y)#x)
