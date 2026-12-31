@@ -1,0 +1,25 @@
+listed way by way: N, Q, swap classes, ideas, ideas by quotient
+  largest of 4 (54, 51, 51, 3, 3)
+  second of 4 (6, 3, 3, 1, 1)
+  largest and smallest of 4 (96, 3, 3, 1, 1)
+  sort 3 (12, 9, 9, 1, 1)
+  middle of 3 (12, 9, 9, 1, 1)
+  row 5 (4, 4, 4, 1, 1)
+  row 6 (6, 6, 6, 2, 2)
+  row 7 (4, 4, 4, 1, 1)
+  row 8 (1, 1, 1, 1, 1)
+  row 10 (28, 28, 28, 3, 3)
+  row 12 (70, 70, 70, 5, 5)
+3 things: [(6, 6, 6, 1, 1), (2, 1, 1, 1, 1), (2, 2, 2, 1, 1), (12, 3, 3, 1, 1), (12, 9, 9, 1, 1), (12, 9, 9, 1, 1), (4, 3, 3, 1, 1), (1, 1, 1, 1, 1), (8, 4, 4, 1, 1), (12, 1, 1, 1, 1)]
+4 things: classes 208
+ all listed; D: Counter({1: 183, 2: 23, 3: 2}) largest N, Q 576 232 disagreements inside 0 29 s
+quotient only: N, D
+  sort 4 27744 3 0 s
+  row 24 12870 35 0 s
+  marked of 5 7680 1 0 s
+  network connected 6635520 1 0 s
+  network cycle 6635520 1 0 s
+  network lone 1536 1 0 s
+  network triangle 1536 1 0 s
+  largest of 5 29160 20 11 s
+  sort 5: N 2418647040
