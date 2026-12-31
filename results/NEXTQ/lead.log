@@ -1,0 +1,20 @@
+share of problems in which every question pulls one way only:
+  practice {'network': 1.0, 'vote': 1.0, 'pattern': 0.225, 'rules': 1.0, 'arithmetic': 0.425, 'cells': 0.25, 'order': 0.0}
+  new {'signposts': 0.8, 'diagnosis': 0.0, 'board': 1.0, 'percolation': 1.0, 'machine': 1.0, 'game': 0.15, 'automaton': 0.7, 'row': 0.0, 'puzzle': 0.0, 'jobs': 1.0}
+  no field 0.11
+trained 275 s
+signposts   best simple 1.77 | far 0.17 0.17 0.09 | none 0.15 0.15 0.15 | monotone 1.41 1.26 1.41 | half none, half monotone 0.15 0.15 0.19 | own 0.32 0.08 0.12  439 s
+diagnosis   best simple 2.74 | far 3.00 3.07 3.14 | none 2.25 2.23 2.27 | monotone 2.59 2.14 2.22 | half none, half monotone 2.28 2.65 2.21 | own 0.60 0.53 0.59  601 s
+board       best simple 0.35 | far 0.26 0.29 0.27 | none 0.80 0.66 0.74 | monotone 0.32 0.34 0.35 | half none, half monotone 0.98 1.03 0.58 | own 0.23 0.26 0.26  995 s
+percolation best simple 0.22 | far 0.17 0.14 0.15 | none 0.44 0.38 0.47 | monotone 0.07 0.10 0.07 | half none, half monotone 0.42 0.37 0.29 | own 0.08 0.10 0.09  1444 s
+machine     best simple 0.17 | far 0.06 0.04 0.06 | none 0.25 0.25 0.30 | monotone 0.05 0.05 0.05 | half none, half monotone 0.22 0.19 0.14 | own 0.04 0.03 0.05  1618 s
+game        best simple 2.65 | far 0.27 0.20 0.25 | none 0.21 0.17 0.19 | monotone 1.59 1.43 1.59 | half none, half monotone 0.32 0.27 0.27 | own 0.30 0.37 0.29  1724 s
+automaton   best simple 1.52 | far 0.16 0.28 0.24 | none 0.20 0.19 0.24 | monotone 0.82 0.80 1.06 | half none, half monotone 0.17 0.32 0.24 | own 0.28 0.25 0.28  1935 s
+row         best simple 1.02 | far 0.43 0.68 0.73 | none 2.12 2.12 1.62 | monotone 0.47 0.66 0.97 | half none, half monotone 2.33 2.36 1.77 | own 0.12 0.16 0.11  2122 s
+puzzle      best simple 0.32 | far 0.18 0.18 0.18 | none 0.08 0.11 0.11 | monotone 0.39 0.39 0.25 | half none, half monotone 0.04 0.00 0.00 | own 0.00 0.00 0.00  2298 s
+jobs        best simple 0.23 | far 0.18 0.27 0.18 | none 0.42 0.46 0.38 | monotone 0.06 0.08 0.08 | half none, half monotone 0.24 0.35 0.24 | own 0.06 0.06 0.06  2462 s
+all ten: best simple 1.10 | far 0.517 (0.49 0.53 0.53) | none 0.671 (0.69 0.67 0.65) | monotone 0.769 (0.78 0.72 0.81) | half none, half monotone 0.693 (0.72 0.77 0.59) | own 0.191 (0.20 0.19 0.18)
+the four monotone: best simple 0.24 | far 0.174 (0.17 0.19 0.17) | none 0.463 (0.48 0.44 0.47) | monotone 0.134 (0.12 0.14 0.14) | half none, half monotone 0.423 (0.47 0.49 0.31) | own 0.109 (0.10 0.11 0.11)
+the six others: best simple 1.67 | far 0.745 (0.70 0.76 0.77) | none 0.809 (0.84 0.83 0.76) | monotone 1.193 (1.21 1.11 1.25) | half none, half monotone 0.873 (0.88 0.96 0.78) | own 0.245 (0.27 0.23 0.23)
+C3 (far/own) by seed: [0.68 0.62 0.62] | C4 (none/far) by seed: [0.66 0.75 0.79] | (half and half)/own: [0.43 0.36 0.55]
+2462 s
