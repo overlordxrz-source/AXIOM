@@ -29,6 +29,20 @@ Mean extra price over the best way, ten fields: asking by lot 39.8%, a list made
 4. **Small sums:** all this happens within 1 or 2% of the price. The big step, from 40% to about 1%, needs no learning.
 *Supplied by us:* the common table for every field, the nine traits, the fields. The traits are computed from the full table, which costs far more than it saves; two of the nine look two questions ahead. **Nothing here finds the common form by itself; that is the hard part of the conjecture, and it is untouched.** The pattern for support is not met; there is a small, real sign (about .2% of the price), found by us and not by a system.
 
+## Could a system find the property itself? Stopped at the check for room (31 December, exploratory, not reviewed)
+Before registering such a test: does it help if we simply *tell* the chooser the property? Same net, one extra number per problem, all 17 fields seen so far, each held out in turn, 20 new problems a field, two training seeds. [Program](../../experiments/NEXTQ/room2.py), [output](room2.log), [differences](room2_read.log). No forecast was committed for it; the rule to stop unless telling clearly beats telling nothing, a longer trained net and a random number was set before the numbers were read, but only in the working notes.
+
+|held-out fields|told nothing|same, wider and longer|told: share of questions pulling one way|told also: possible worlds, number of results|random number|
+|---|---|---|---|---|---|
+|all 17|.432%|.408%|.436%|.463%|.455%|
+|9 whose questions always pull one way|.147|.132|.101|.113|.156|
+|8 others|.754|.719|.814|.856|.791|
+
+- **No room on average:** told minus nothing +.004 points (95% from -.045 to +.051, fields redrawn). A system that found the property perfectly by itself would gain nothing measurable here, so a test of finding it could not succeed or fail for the right reason. **Not registered, not run.**
+- Where the property holds, telling it helps a little (-.046 points, -.101 to -.008), mostly in two fields (machine, jobs); where it does not hold, it seems to harm (+.060, -.009 to +.124). This split was looked at after the result.
+- **What this does not say:** nothing on whether a system can find such a property. Only one way of telling was tried (an extra input). The reason is the kind of problem: one unlearned measure already comes within 1 or 2% of the best way, so little is left for any structure to decide.
+- **What a fair test needs:** problems where the best way in one hidden class is a bad way in another, by a large factor, and where telling the class demonstrably closes that gap. Check that first.
+
 ## Forecasts
 C1 75%: yes. C2 70%: yes. C3 75%: **no**. C4 between: 40%, came so. Worst field for the sum signposts or automaton 50%: no, diagnosis. Means (30, 2.5, .9, .6, 1.1): came 39.8, 1.4, .47, .18, .65.
 

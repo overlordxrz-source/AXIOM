@@ -1,0 +1,31 @@
+stock 57 s
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\NEXTQ\room2.py:29: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\ReduceOps.cpp:1940.)
+  mu, sd = X[ok].mean(0), X[ok].std(0) + 1e-6; cm, cs = c.mean(0), c.std(0) + 1e-6; torch.manual_seed(seed); N = net(X.shape[2] + c.shape[1], h)
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\NEXTQ\room2.py:29: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\ReduceOps.cpp:1940.)
+  mu, sd = X[ok].mean(0), X[ok].std(0) + 1e-6; cm, cs = c.mean(0), c.std(0) + 1e-6; torch.manual_seed(seed); N = net(X.shape[2] + c.shape[1], h)
+group 0 ['network', 'cells', 'percolation', 'puzzle'] 853 s
+group 1 ['vote', 'order', 'machine', 'jobs'] 1597 s
+group 2 ['pattern', 'signposts', 'game'] 2339 s
+group 3 ['rules', 'diagnosis', 'automaton'] 3082 s
+group 4 ['arithmetic', 'board', 'row'] 3861 s
+extra price over the best way, %, field held out:
+            nothing | nothing, wider and longer | told: one way | told: all three | random number
+network     0.12 | 0.10 | 0.11 | 0.12 | 0.12   one way: 1.00
+vote        0.16 | 0.11 | 0.12 | 0.12 | 0.14   one way: 1.00
+pattern     0.85 | 0.99 | 0.96 | 0.90 | 0.98   one way: 0.30
+rules       0.00 | -0.00 | -0.00 | 0.00 | 0.00   one way: 1.00
+arithmetic  0.20 | 0.24 | 0.20 | 0.22 | 0.22   one way: 0.70
+cells       1.45 | 1.27 | 1.33 | 1.34 | 1.43   one way: 0.30
+order       0.24 | 0.15 | 0.41 | 0.34 | 0.33   one way: 0.55
+signposts   0.13 | 0.12 | 0.26 | 0.59 | 0.13   one way: 0.75
+diagnosis   2.83 | 2.72 | 3.01 | 3.11 | 2.92   one way: 0.80
+board       0.18 | 0.18 | 0.17 | 0.18 | 0.24   one way: 1.00
+percolation 0.17 | 0.18 | 0.15 | 0.18 | 0.18   one way: 1.00
+machine     0.26 | 0.03 | 0.02 | 0.02 | 0.27   one way: 1.00
+game        0.26 | 0.26 | 0.26 | 0.27 | 0.26   one way: 0.15
+automaton   0.07 | 0.00 | 0.08 | 0.08 | 0.06   one way: 0.40
+row         0.31 | 0.46 | 0.31 | 0.32 | 0.31   one way: 1.00
+puzzle      0.00 | 0.00 | 0.00 | 0.00 | 0.00   one way: 1.00
+jobs        0.12 | 0.13 | 0.03 | 0.08 | 0.14   one way: 1.00
+mean        0.432 | 0.407 | 0.437 | 0.463 | 0.455
+3861 s
