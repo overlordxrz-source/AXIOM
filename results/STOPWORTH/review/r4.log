@@ -1,0 +1,24 @@
+k=1: ten prices per tenfold from 1e-3: [0.6501 0.6427 0.6313 0.5827 0.647  0.6591 0.5999 0.6486 0.6563 0.6108
+ 0.6097 0.6473 0.6292 0.6025 0.6461 0.6189 0.6122 0.6433 0.6231 0.6221
+ 0.6444]
+   means of the two tenfolds: 0.6328 0.6254 swing 0.0765 0.0448
+k=2: ten prices per tenfold from 1e-3: [0.1693 0.1444 0.0987 0.1197 0.1586 0.1146 0.0927 0.1688 0.1306 0.0757
+ 0.1365 0.1354 0.0806 0.1325 0.1366 0.083  0.1335 0.1336 0.0994 0.1417
+ 0.1284]
+   means of the two tenfolds: 0.1273 0.1213 swing 0.0936 0.0611
+policy walked forward, c=1e-5, bill 119.82094212848185 backward 120.32196469464365 tries 75.8758920551524 loss 43.94505007332945
+('lead', 0.5) saved 3.2655 (backward 3.2741): tries 3.2258, loss 0.0397; part from |d|>.5: 0.268; |d|>.25: 0.462
+('lead', 0.75) saved 1.2901 (backward 1.2960): tries 1.5422, loss -0.2521; part from |d|>.5: 0.347; |d|>.25: 0.574
+('lead', 1) saved 0.6433 (backward 0.6444): tries 0.8151, loss -0.1718; part from |d|>.5: 0.682; |d|>.25: 0.928
+('lead', 2) saved 0.1282 (backward 0.1284): tries 0.4601, loss -0.3320; part from |d|>.5: 2.707; |d|>.25: 2.864
+('size', 0.9) saved 1.3520 (backward 1.3517): tries 1.5734, loss -0.2213; part from |d|>.5: 1.348; |d|>.25: 1.100
+('size', 1.0) saved 3.8033 (backward 3.8009): tries 2.9375, loss 0.8657; part from |d|>.5: 0.885; |d|>.25: 0.778
+limit, part from |d|>.5 (half of the questions):
+  k 0.55 0.065 6.4
+  k 0.6 0.125 3.194
+  k 0.75 0.283 1.264
+  k 1 0.486 0.619
+  k 2 0.866 0.195
+bill constant 2.9788 (fit), with |d| told exactly 2.3628: share in the limit 0.2068; |d|<c^1/3: about 0.0571
+k=1/2: step per tenfold = (C^2/3) ln10 (1+Gamma(2.5)/sqrt(2 log 1/c))^2, leading correction: {'1e-5': np.float64(0.82), '1e-6': np.float64(0.785), '1e-7': np.float64(0.759), '1e-12': np.float64(0.687), '1e-18': np.float64(0.647), '1e-50': np.float64(0.582), '1e-200': np.float64(0.535)}
+54.23253321647644
