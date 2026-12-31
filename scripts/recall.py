@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import connect
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FORBIDDEN = re.compile(r"REVIEW_LOOP_DESIGN\.md|(?<![\w-])SEAL\.md|(?<![\w-])LIVE2[\w.-]*")
+FORBIDDEN = re.compile(r"(?i:REVIEW_LOOP_DESIGN\.md|(?<![\w-])SEAL\.md|(?<![\w-])LIVE2[\w.-]*\.md)|(?<![\w-])LIVE2[\w.-]*")  # Windows opens a name in small letters too
 SKIP = re.compile(r"^(exports|scratch|\.venv)/|/route1_review/")
 DB = os.path.join(ROOT, "scratch", "recall.db")
 LIMIT = 9500  # a hook may hand over 10,000 characters
@@ -241,10 +241,48 @@ def closed_files():
     return [f for f in git("ls-files").split("\n") if FORBIDDEN.search(os.path.basename(f))]
 
 
+def shell_refuse(cmd, cwd, closed):
+    """PowerShell: coarser than for bash; a statement that reads and names a closed file, or walks through a folder holding one, is refused. No wall against somebody who wants to get round it"""
+    full = [os.path.normpath(os.path.join(ROOT, f)).lower() for f in closed]
+    reads = r"(?i)(?<![\w-])(get-content|gc|cat|type|tail|head|select-string|sls|findstr|more|copy-item|cp|copy|import-csv|readalltext|readalllines|opentext|streamreader|grep|rg|format-hex|git\s+(--\S+\s+)*(show|diff|grep|blame))(?![\w-])"
+    for part in re.split(r"[;\n]|&&", cmd):
+        if m := re.match(r"\s*(?:cd|set-location|sl)\s+['\"]?([^'\"]+)", part, re.I):
+            cwd = os.path.join(cwd, m[1].strip())
+            continue
+        if not re.search(reads, part) or re.match(r"\s*(git\s+(\S+\s+)*commit|python3?\s+\S*recall\.py)\b", part):
+            continue
+        if all(n in part for n in ("REVIEW_LOOP_DESIGN", "SEAL", "LIVE2")) and re.search(r"(?i)exclude|notmatch|notlike|:!", part):
+            continue
+        fil = [x.lower() for x in re.findall(r"(?i)-(?:filter|include)\s+['\"]?([^\s'\"|;]+)", part)]
+        bare = re.sub(r"(?i)-(pattern|filter|include|exclude|notmatch|notlike|ne)\s+(@\()?('[^']*'|\"[^\"]*\"|[^\s|;)]+)(\s*,\s*('[^']*'|\"[^\"]*\"|[^\s|;)]+))*", " ", part)
+        words = [w for w in re.findall(r"[^\s'\"(),|]+", bare) if not w.startswith("-")]
+        if any(FORBIDDEN.search(re.split(r"[\\/:]", w)[-1]) for w in words):
+            return "This command would open a closed file." + TIP
+        git_ = re.match(r"\s*git\s", part)
+        deep = re.search(r"(?i)\s-r(ecurse)?\b|\s/s\b|(?<![\w-])rg\s", part) or git_
+        if git_ and (re.search(r"--(stat|name-only|name-status|numstat)", part) or not re.search(r"\bgrep\b", part)):
+            continue
+        lists = deep or re.search(r"(?i)(?<![\w-])(get-childitem|gci|ls|dir|join-path)(?![\w-])", part)
+        places = [os.path.normpath(os.path.join(cwd, w)).lower() for w in words if re.search(r"[*?]", w) or lists and os.path.isdir(os.path.join(cwd, w))]
+        if lists and not places:
+            places = [os.path.normpath(cwd).lower()]
+        for f in full:
+            if fil and not any(fnmatch.fnmatch(os.path.basename(f), x) for x in fil):
+                continue
+            for d in places:
+                wild = re.search(r"[*?]", d)
+                one = fnmatch.fnmatch(f, d) and f.count(os.sep) == d.count(os.sep) if wild else os.path.dirname(f) == d
+                if one or deep and f.startswith(re.split(r"[*?]", d)[0].rstrip(os.sep) + os.sep) and (not wild or fnmatch.fnmatch(os.path.basename(f), os.path.basename(d))):
+                    return "This search would open closed files." + TIP
+    return None
+
+
 def refuse(tool, inp, cwd=ROOT, closed=None):
     """a reason to refuse, or None"""
     if tool in ("Read", "Edit", "Write", "NotebookEdit"):
         return "This file is closed." + TIP if FORBIDDEN.search(os.path.basename(inp.get("file_path") or "")) else None
+    if tool == "PowerShell":
+        return shell_refuse(inp.get("command", ""), cwd, closed_files() if closed is None else closed)
     if tool not in ("Grep", "Bash"):
         return None
     closed = closed_files() if closed is None else closed
@@ -416,7 +454,7 @@ def whole():
     lines, opened = the_map()
     rows = {d["id"]: d for d in experiments()}
     out = ["CLOSED LINES"] + [f"{e['name']}: {e['what']} WHY CLOSED: {e['why']} REOPEN: {e['reopen']}" for e in lines]
-    out += ["", "OPEN QUESTIONS"] + [f"{e['name']}: {e['what']} {connect.state(e, rows, {c['name'] for c in lines})}" for e in opened]
+    out += ["", "OPEN QUESTIONS"] + [f"{e['name']}: {e['what']} {connect.state(e, rows, {c['name'] for c in lines})}" + "".join(f" BEARS ON IT: {f['id']}, {f['how']}" for f in e.get("found", [])) for e in opened]
     out += ["", "EVERYTHING TRIED"] + [f"{d['id']} [{d['question']}, {d['status']}] {d['tried']} CAME OUT: {d['outcome']}" for d in rows.values()]
     text = "\n".join(out) + "\n"
     with open(os.path.join(ROOT, WHOLE), "w", encoding="utf-8", newline="\n") as f:
@@ -451,6 +489,8 @@ def open_questions():
             s = connect.state(e, rows, shut)
             if s.startswith(word):
                 print(f"{e['name']} [{e['question']}] {s}\n    {e['what']}\n    would give: {e['gives']}   {e['file']}")
+                for f in e.get("found", []):
+                    print(f"    BEARS ON IT, {f['id']}: {f['how']}   {f['file']}")
 
 
 def unlocks(name):
@@ -474,6 +514,9 @@ def map_faults():
         seen.add(e["name"])
         if " ".join(e["quote"].split()) not in " ".join(note(e["file"]).split()):
             bad.append(f"{connect.MAP}: {e['name']}: the quote is not in {e['file']} any more; has it been answered or changed? Then correct the line")
+        for f in e.get("found", []):
+            if f["id"] not in ids or " ".join(f["quote"].split()) not in " ".join(note(f["file"]).split()):
+                bad.append(f"{connect.MAP}: {e['name']}: what is said about {f['id']} has no such experiment or quote in {f['file']}")
         for n in e.get("needs", []):
             if n.removeprefix("done:") not in ids and " " not in n and n not in {c["name"] for c in lines}:
                 bad.append(f"{connect.MAP}: {e['name']} needs {n}, which nobody knows")
@@ -514,6 +557,20 @@ def listed(new=()):
     return bad + [f"{LIST}: {f} has no line" for f in new if os.path.basename(f)[:-3] not in have]
 
 
+def unsaid(rows, before_now, opened):
+    """finished work of this commit whose line does not say which open questions it bears on; asked while it is fresh, so that nobody has to remember it later"""
+    names, bad = {e["name"] for e in opened}, []
+    for d in rows:
+        if before_now.get(d["id"]) in ((d["status"], d.get("outcome")), d["status"]) or d["status"] in ("not run", "open"):
+            continue
+        h = d.get("helps")
+        said = lambda t: isinstance(t, str) and len(set(re.findall(r"\w{2,}", t.lower()))) > 2  # at least three different words
+        if isinstance(h, str) and h.lower().startswith("none:") and said(h[5:]) or isinstance(h, dict) and h and all(k in names and said(v) for k, v in h.items()):
+            continue
+        bad.append(f'{LIST}: {d["id"]} is finished: does it answer, open or rule out one of the open questions? Add "helps": {{"NAME": "how"}} or "helps": "none: why". The open questions:')
+    return bad + ([f"    {e['name']}: {e['what']}" for e in opened] if bad else [])
+
+
 def nameless(text):
     """a registration must say what was already tried nearby and link to it, or say that nothing was found and with which words it searched"""
     m = re.search(r"^\W*Nearest tried:(.*)$", text, re.M | re.I)
@@ -541,6 +598,8 @@ def precommit():
     for d in experiments():
         if before_now.get(d["id"]) != d["status"]:
             unlocks(d["id"])
+    more += (late := unsaid(experiments(), {json.loads(l)["id"]: (json.loads(l)["status"], json.loads(l)["outcome"]) for l in git("show", "HEAD:" + LIST).split("\n") if l.strip()}, the_map()[1]))
+    print(*["BAD   " + b for b in late], sep="\n", end="\n" if late else "")
     for f in bad:
         print(f"BAD   {f}: needs a line 'Nearest tried: [name](link), different now: ...' (or 'Nearest tried: nothing found, searched for WORDS, WORDS'). First HANDOFF.md, section TRIED, then scripts/recall.py")
     lines = listed(new)
@@ -565,6 +624,11 @@ def selftest():
               "git commit -m 'never open SEAL.md'", "cat > a.md <<'EOF'\ncat research/reviews/REVIEW_LOOP_DESIGN.md\nEOF", "ls research/reviews", "grep -rn --include='*.py' foo .", "grep -n 'SEAL.md' HANDOFF.md", "grep -rhoE '(state|start) [0-9]+' results/DING2 --include='*.txt'", "grep -rl 'directives/' --include=START_HERE.md .", "cd /tmp; grep -r foo .",
               "X=(--exclude=REVIEW_LOOP_DESIGN.md --exclude=SEAL.md --exclude='LIVE2*'); grep -rIn \"${X[@]}\" F010 .", "grep -rn foo research --exclude-dir=reviews --exclude-dir=stamps", "echo SEAL.md", "sed -i '' 's/SEAL.md/x/' ROADMAP.md"):
         ok(not b(s), "must get through: " + s + " | " + str(b(s)))
+    w = lambda s: refuse("PowerShell", dict(command=s))
+    for s in ("Get-Content experiments/loop/SEAL.md", "gc 'experiments\\loop\\SEAL.md'", "Get-ChildItem -Recurse | Select-String foo", "Select-String -Path research/reviews/*.md -Pattern x", "gci research -Recurse -Filter *.md | sls x", "gc experiments/loop/seal.md", "gc experiments/loop/SEA?.md", "git show HEAD:experiments/loop/SEAL.md", "tail experiments/loop/SEAL.md", "gci experiments/loop | gc", "rg foo research", "git grep foo"):
+        ok(w(s), "PowerShell must be refused: " + s)
+    for s in ("Get-Content HANDOFF.md", "Get-ChildItem -Recurse research", "Get-Process", "python scripts/recall.py open", "Select-String x HANDOFF.md", "gci research -Recurse -Exclude 'REVIEW_LOOP_DESIGN.md','SEAL.md','LIVE2*' | sls x", "python scripts/recall.py before \"what SEAL.md and more\"", "git commit -m \"never open SEAL.md, no more\"", "Get-ChildItem -Recurse scripts | Select-String x", "gci -Recurse -Filter *.py | sls x", "Select-String -Pattern 'SEAL.md' HANDOFF.md", "git diff --stat"):
+        ok(not w(s), "PowerShell must get through: " + s + " | " + str(w(s)))
     ok(refuse("Read", dict(file_path=ROOT + "/experiments/loop/SEAL.md")) and not refuse("Read", dict(file_path=ROOT + "/HANDOFF.md")), "Read")
     ok(refuse("Grep", dict(pattern="x")) and not refuse("Grep", dict(pattern="x", path=ROOT + "/results/DING2")), "Grep")
     c = index()
@@ -590,6 +654,9 @@ def selftest():
     st = lambda *needs: connect.state(dict(needs=list(needs)), {d["id"]: d for d in fake}, {"SHUT"})
     ok(st("A1") == "READY" and st("A1", "B1").startswith("WAITS") and st("A1", "SHUT").startswith("BLOCKED"), "an open question knows whether it is ready")
     ok(unnamed("# NEW1\nDo two questions share one best representation?") and "ONEVIEW" in unnamed("# NEW1\nDo two questions share one best representation?"), "a commit check names the nearest work that a note leaves out")
+    q = [dict(name="Q1", what="?")]
+    ok(unsaid([dict(id="N1", status="yes")], {}, q) and unsaid([dict(id="N1", status="yes", helps={"Q9": "it gives the missing collection"})], {}, q) and unsaid([dict(id="N1", status="yes", helps="none")], {"N1": "open"}, q), "finished work must say which open question it bears on")
+    ok(not unsaid([dict(id="N1", status="yes", helps={"Q1": "it gives the missing collection"}), dict(id="N2", status="no", helps="none: about packing files only"), dict(id="N3", status="yes"), dict(id="N4", status="open")], {"N3": "yes"}, q), "said, unchanged or unfinished work gets through")
     print(f"selftest passed, {n} checks")
 
 

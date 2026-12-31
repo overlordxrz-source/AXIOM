@@ -1,0 +1,132 @@
+[
+ {
+  "question": "FORESEEN_GROUPS",
+  "results": [
+   "X18",
+   "loop3/OWN10",
+   "ONLINE"
+  ],
+  "effect": "supplies",
+  "claim": "The missing natural collection of questions already exists: X18's record of 18,765 proof problems by people, each with the earlier facts its known proof uses, in library order, split into 359 files and three families, is on this disk (results/X18/record.npz). Counting shared needed facts between problems, and whether a problem's statement or place foretells which others share its facts, needs no engine, no download and no paper library.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/X18.md",
+    "quote": "for each, the symbols of its statement and the earlier facts its proof uses"
+   },
+   {
+    "file": "results/X18/READING.md",
+    "quote": "on a natural record of 18,765 proof problems"
+   },
+   {
+    "file": "experiments/loop3/OWN10.md",
+    "quote": "With the larger stock the nearest remembered problem is nearer (.76 against .66 in numbers)."
+   },
+   {
+    "file": "research/foundations/H1/ONLINE_QUESTIONS.md",
+    "quote": "Whether natural questions come in groups that can be foreseen is open"
+   }
+  ],
+  "strength": "strong",
+  "what_could_be_wrong": "The record holds ONE known proof per problem. With one fixed way per question, bought facts stay bought and a solver going one by one already pays the joint price, so ONLINE's loss from not foreseeing the group cannot show there; that half needs several ways per question (the real engine often finds other proofs). So it can answer 'do groups exist and can they be foreseen', not 'how much is lost'. One source (the Lean core library), near copies must be removed, 'needed facts' is not the thinking cost, and X18's stop rule asks for a new registration. The closed line on own proofs as memory must not be reopened under this name. I checked that the file loads and its shapes agree with the log; I did not count any groups."
+ },
+ {
+  "question": "SECOND_PROBLEM",
+  "results": [
+   "SKIP1",
+   "SAME_MAP"
+  ],
+  "effect": "supplies",
+  "claim": "The sentence 'still no second problem with three winners' is out of date: in SKIP1 (when is it worth thinking whether a question can be skipped) the best single way changes from ask all to follow to probe to budget as the price of a question rises from 1 to 10,000 looks. That is four winners with exactly counted costs, in a problem unrelated to the search-strategy world.",
+  "quotes": [
+   {
+    "file": "ROADMAP.md",
+    "quote": "Still no second problem with three winners"
+   },
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|1,000|probe|1.08|1.044|1.037|1.030|1.014 [1.001, 1.033]|"
+   },
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|10,000|budget|1.04|1.030|1.015|1.015|1.015 [1.005, 1.032]|"
+   },
+   {
+    "file": "research/designs/SAME_MAP.md",
+    "quote": "At least three winners in each, over all three prices, found by the same search with the same budget."
+   }
+  ],
+  "strength": "strong",
+  "what_could_be_wrong": "It removes the named obstacle, not the whole difficulty. SKIP1 has one price ratio (question against look); memory and waiting were not counted, so SAME_MAP's map over three prices would have to be computed for BOTH problems. On a single price line the order of winners can always be matched by renaming, so agreement there says little. 'Budget' is a mixture of the other ways and leads complete search only 1.04 to 1.06. The figures are averages over rule kinds. SAME_MAP withdrew its claim that three winners are enough and put the odds of agreement at 3%."
+ },
+ {
+  "question": "ATTEMPT_FOLLOWED",
+  "results": [
+   "METHOD1",
+   "LOST2"
+  ],
+  "effect": "supplies",
+  "claim": "A reader proved to read the state it judges exists for small looped networks: METHOD1's test (change the stored product, or average over all pairs with the same product, with the other symbols held fixed) names the inner step correctly in networks built with a known route, and tells the product itself from its ingredients, which LOST2's readers could not. On wrong answers of such networks one could follow loop by loop whether the right product was there and was then lost.",
+  "quotes": [
+   {
+    "file": "research/reviews/REVIEW_METHOD1.md",
+    "quote": "The answer survives only if the single symbols are no longer needed."
+   },
+   {
+    "file": "research/reviews/REVIEW_METHOD1.md",
+    "quote": "|planted bc first (new, was missing)|.01 / .00|1.00 / 1.00|.01 / .00|"
+   },
+   {
+    "file": "results/LOST2/READING.md",
+    "quote": "So for ratio and rest \"not reached\" is a limit of the instrument, not a finding about the model."
+   }
+  ],
+  "strength": "weak",
+  "what_could_be_wrong": "The steps are loops of a small network, not a written attempt of a language model, which is what the question asks for. The reader was proved on solved networks; solved ones make few errors, and in unsolved ones the test works on averages over many questions, not on one attempt. Whether the networks were kept was not checked."
+ },
+ {
+  "question": "FORM1_PLACEBO",
+  "results": [
+   "SEEK1",
+   "FORM1"
+  ],
+  "effect": "supplies",
+  "claim": "SEEK1 used the same machines with a general sentence and no shown exchange, and the solver found the true pair in 3 of 12 tries on the six machines that need both notes; FORM1 with the shown exchange wrote it down in 6 of 12 on the same six (my count from FORM1's list). So the pair does appear without any example, and the floor of 0 of 8 is not a safe comparison.",
+  "quotes": [
+   {
+    "file": "research/reviews/REVIEW_SEEK1.md",
+    "quote": "The link was found once in the clean arm (16) and twice in the spoiled one (13 opened, 17 named): 3 of 12 against 5 of 6 with the form (p = .04)."
+   },
+   {
+    "file": "research/preregistrations/FORM1.md",
+    "quote": "the true pair is written down in **7 of 16** tries with the exchange shown (machines 11, 13, 16; 13, 15, 16, 18)"
+   }
+  ],
+  "strength": "weak",
+  "what_could_be_wrong": "SEEK1's sentence itself advises looking for notes that belong together, so it is a hint, not a neutral placebo; two of the three finds come from the arm spoiled by the owner's message; the clean arm alone has 1 of 6. 'Found' and 'written down' were judged by different readers. 3 against 6 of 12 can be luck. The placebo note itself still has to be run."
+ },
+ {
+  "question": "NEW",
+  "results": [
+   "ONEIDEA",
+   "NEXTQ"
+  ],
+  "effect": "supplies",
+  "claim": "Next step: count N and the number of truly different best ways on the problems of NEXTQ's 17 named fields instead of on rules by lot, against rules by lot of the same size. ONEIDEA has the counting program, NEXTQ has fields written down as exact yes/no problems with known best price; together they carry the first half of VC from all small rules to problems with a meaning, and show whether fields differ in how many different best ways they have.",
+  "quotes": [
+   {
+    "file": "research/foundations/H1/ONE_IDEA.md",
+    "quote": "It is a matter of size, though"
+   },
+   {
+    "file": "experiments/ONEIDEA/ideas.py",
+    "quote": "A problem: worlds = list of (answers as tuple of 0/1, weight, label); prices per question."
+   },
+   {
+    "file": "experiments/NEXTQ/world.py",
+    "quote": "A problem: W[x] = weight of world x (x = answers as bits, 0 if impossible), F[x] = result number, price 1 per question."
+   }
+  ],
+  "strength": "weak",
+  "what_could_be_wrong": "The two formats fit by their descriptions, but I did not run them together. ONEIDEA stopped at 6 yes/no things for rules by lot; NEXTQ allows up to 10, so smaller versions of the fields may be needed. The fields were written by us. With equal prices many ties are coincidences: with free prices Theorem 2 already promises one idea, so only ties forced by symmetry would mean anything. That N exists is built into the model."
+ }
+]

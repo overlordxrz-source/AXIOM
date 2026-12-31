@@ -1,0 +1,217 @@
+[
+ {
+  "question": "NOTE_NOT_FROM_ANSWER",
+  "results": [
+   "HOLE1",
+   "SHELF3",
+   "SHELF4"
+  ],
+  "effect": "supplies",
+  "strength": "strong",
+  "claim": "A first small case exists: the paint story's 'all or nothing' rule. Haiku missed it in 4 of 6 first lists and found it in only 1 of 4 second askings, and manual passages written by strangers (git apply, git push --atomic) state the rule. So the solver has room on this rule and the note was not written from the answer.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/SHELF3.md",
+    "quote": "And the manuals do hold at least one of the rules that were \"not found\", word for word the *all or nothing* of the paint story"
+   },
+   {
+    "file": "research/preregistrations/SHELF4.md",
+    "quote": "*all or nothing* (1 of 4, 3 of 4)"
+   },
+   {
+    "file": "results/SHELF4/pays2.txt",
+    "quote": "order / all or nothing                   4 | 1 of 4 | 3 of 4 | 27"
+   },
+   {
+    "file": "experiments/shelf3/long.py",
+    "quote": "For atomicity, git apply by default fails the whole patch"
+   }
+  ],
+  "what_could_be_wrong": "Only one rule in one story clearly has room; the 3 of 4 is with a note written from the rule. The passages were picked with search words that came from the rule, so they are not written from the answer but are chosen with it. No finder brings them forward (places 682, 1,522, 2,718 of 4,000). Other passages (fund, land) belong to rules that a second asking mostly solves. The LINKPAY note says this Mac's material did not give such notes; that rested on the void SHELF3 search. MAP already names HOLE1; SHELF3 and SHELF4 are what is new. The manuals' text may not be on the Windows PC."
+ },
+ {
+  "question": "LINK_USED",
+  "results": [
+   "HOLE1",
+   "LINKPAY"
+  ],
+  "effect": "answers",
+  "strength": "strong",
+  "claim": "Partly answered on made-up stories: in 77 cases the solver's first list failed, and where a true far relative was among the six notes brought by the model's inner step it solved .54 against .27 when asked again. The whole loop with the finder was not settled, and notes by shared words cost as little.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/HOLE1.md",
+    "quote": "|41 with a far relative in view|.27|.39|**.54**|.34|.39|"
+   },
+   {
+    "file": "research/preregistrations/HOLE1.md",
+    "quote": "**Question 2 (the whole loop, finder included): NOT SETTLED**, +.14 [-.04, +.32]"
+   },
+   {
+    "file": "research/assessments/2026-12-27_DO_LINKS_PAY.md",
+    "quote": "**Notes found by shared words save as much: .71 [.55, .83] against asking again.**"
+   }
+  ],
+  "what_could_be_wrong": "The stories are invented, not natural laws, so the need for natural questions stays. The far notes tell the whole rule and were written from it. The gain rests on few rules (news, walk, order), and the lead over notes by lot is fragile."
+ },
+ {
+  "question": "FORESEEN_GROUPS",
+  "results": [
+   "X18"
+  ],
+  "effect": "supplies",
+  "strength": "strong",
+  "claim": "A natural collection of questions already exists with the needed facts of each one recorded: 42,131 theorems of the Lean core library in building order, 18,765 of them scored as problems. Shared needs between problems can be counted there, and using links to earlier problems beside other orders already saved 18% of the tries.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/X18.md",
+    "quote": "42,131 named theorems in the order in which the library builds on itself; for each, the symbols of its statement and the earlier facts its proof uses"
+   },
+   {
+    "file": "results/X18/READING.md",
+    "quote": "a running score over the last 30 problems needs 134.8 tries typically with L and 163.8 without it, 18% fewer"
+   }
+  ],
+  "what_could_be_wrong": "The record gives the facts of one known proof, not the cheapest price of a question, so savings between questions would be upper or lower guesses. File order makes groups by construction. X18's positive control failed and its foresight question was not read; the 18% is descriptive and unreviewed in this form. One field only."
+ },
+ {
+  "question": "SECOND_PROBLEM",
+  "results": [
+   "SKIP1",
+   "SAME_MAP"
+  ],
+  "effect": "supplies",
+  "strength": "strong",
+  "claim": "SKIP1 is a problem with more than three winning ways and counted costs: as a question gets dearer against a look, the best single way goes from ask all to follow, probe and budget. It can be the missing second problem, with borders on one price ratio.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|1 look|ask all|1.01|1.006|1.004|1.005|1.001 [1.000, 1.003]|"
+   },
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|10|follow|1.11|1.108|1.057|1.081|1.024 [1.003, 1.047]|"
+   },
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|1,000|probe|1.08|1.044|1.037|1.030|1.014 [1.001, 1.033]|"
+   },
+   {
+    "file": "research/preregistrations/SKIP1.md",
+    "quote": "|10,000|budget|1.04|1.030|1.015|1.015|1.015 [1.005, 1.032]|"
+   },
+   {
+    "file": "research/designs/SAME_MAP.md",
+    "quote": "No second problem with three winners is ready."
+   }
+  ],
+  "what_could_be_wrong": "SKIP1 prices two things (questions, looks), not work, memory and waiting, so its map is a line and the first problem would have to be priced the same way; its own map over three prices was never computed. Probe and budget contain follow, and the winners are means of ratios over 78 kinds at five prices, so borders are not located. With three or four winners chance agreement is a real rival. Unshared laws must still be argued."
+ },
+ {
+  "question": "FORM1_PLACEBO",
+  "results": [
+   "SEEK1"
+  ],
+  "effect": "answers",
+  "strength": "strong",
+  "claim": "Partly answered: on the same 8 machines and solver, a general sentence that shows no exchange also led to written-down pairs, in 2 or 3 of 8 tries by my count (machines 11, 16, perhaps 12) against 3 of 8 in FORM1's first tries. So the shown exchange is not shown to do more than a general push.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/SEEK1.md",
+    "quote": "|*habit*: ask whether notes belong together|2 of 8|2|0 (in 1 more both notes named, one table entry short)|"
+   },
+   {
+    "file": "research/reviews/REVIEW_NIGHT1.md",
+    "quote": "First tries alone give 3 of 8 against 0 of 8 (p = .10)"
+   }
+  ],
+  "what_could_be_wrong": "The habit sentence is a push to join notes, not a neutral extra note, so it is no true placebo. The pair count for SEEK1 is mine from cut-off answers, not a rule fixed beforehand. Different days, 8 machines, one try each; FORM1's 16 tries give 7."
+ },
+ {
+  "question": "FAR1_WHY",
+  "results": [
+   "HOLE1",
+   "PURE2"
+  ],
+  "effect": "answers",
+  "strength": "weak",
+  "claim": "Far notes are not useless as such: in HOLE1 notes that told the whole rule in another field's words helped. In the table puzzles a far note named no true mixture, and 2 of 8 when the solver was asked to translate it first. This points to how completely the note states the needed thing, not to the other field alone.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/HOLE1.md",
+    "quote": "They come from another field, but tell the *whole* rule, side cases included"
+   },
+   {
+    "file": "research/preregistrations/PURE2.md",
+    "quote": "|far note, translate first|2|2|4,380|"
+   }
+  ],
+  "what_could_be_wrong": "Different tasks, so the comparison is between experiments. FAR1's notes were exact too. The gain from translating is not shown (2 of 8). FAR2 stays closed; this proposes no new run."
+ },
+ {
+  "question": "ATTEMPT_FOLLOWED",
+  "results": [
+   "SLIP1"
+  ],
+  "effect": "supplies",
+  "strength": "weak",
+  "claim": "For chains of sums there is a checked reader of the state just before a digit is written: it names the right digit at .865 of 414 slips, and a program marks where the right path is lost. This gives a partly working instrument for one kind of written attempt.",
+  "quotes": [
+   {
+    "file": "research/preregistrations/SLIP1.md",
+    "quote": "|inside (step 43 of 44, one layer before the output, picked in all five parts)|.865|"
+   },
+   {
+    "file": "research/reviews/REVIEW_MORNING.md",
+    "quote": "So the kept states are the ones before the digit that was written"
+   }
+  ],
+  "what_could_be_wrong": "The visible digits alone give .988, so the reader cannot separate 'reached' from 'can be computed from the page'. Readers at steps 29 to 40 name only 41 to 73% of right digits, so an earlier 'reached' cannot be read. Only first slips in sums, one small model."
+ },
+ {
+  "question": "OTHER_KINDS_WIDE",
+  "results": [
+   "TABLES1"
+  ],
+  "effect": "supplies",
+  "strength": "weak",
+  "claim": "TABLES1 has thousands of number tables from fields such as astronomy, physics, computing and learning, with programs that test relations between columns. These are kinds further apart than file types.",
+  "quotes": [
+   {
+    "file": "results/TABLES1/READING.md",
+    "quote": "A number table from a paper has some cells hidden."
+   },
+   {
+    "file": "results/TABLES1/test_tables.log",
+    "quote": "'astronomy': 56"
+   }
+  ],
+  "what_could_be_wrong": "Training on the own field added only about 1 to 2% there, so fields may hardly differ in what matters. OTHERKIND's chains of functions would have to be redefined for tables, and its 3 x 3 tables were useless. 'learning' dominates the collection."
+ },
+ {
+  "question": "NEW",
+  "results": [
+   "BALANCE",
+   "LEANBALANCE",
+   "LEANVOLTAGE"
+  ],
+  "effect": "supplies",
+  "strength": "strong",
+  "claim": "Prove in Lean the reading prices of BALANCE: deciding costs all edges that are not bridges, constructing the weights costs every edge. LEANBALANCE has the loop test and LEANVOLTAGE already has a Lean statement and proof that every always-right adaptive solver needs n questions, which is the same sort of argument.",
+  "quotes": [
+   {
+    "file": "research/foundations/H1/BALANCE.md",
+    "quote": "**Deciding existence costs exactly m−b in the worst case, and on every balanced input.**"
+   },
+   {
+    "file": "formal/VC/README.md",
+    "quote": "The count \"deciding costs m − b, constructing costs m\" on every graph"
+   },
+   {
+    "file": "formal/HRLR/README.md",
+    "quote": "for each n ≥ 3 there is a walk on which every always-right solver asks at least n questions, however it chooses"
+   }
+  ],
+  "what_could_be_wrong": "The solver definition was written for walks and whole reply lists and may not carry over; I read the README files, not the Lean code. Bridges and simple cycles must be defined first. It completes a proof and adds no evidence on VC or HRLR."
+ }
+]
