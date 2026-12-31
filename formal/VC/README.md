@@ -38,6 +38,17 @@ Run `python formal/VC/views/check.py` ([output](../../results/BESTVIEWS/lean_aft
 | constants_free | A question with one answer everywhere costs nothing | – |
 | only_count_matters | Two questions with equally many yes worlds have the same least cost | The reading "structure says nothing" |
 
-The lower half of price_formula holds for *every* renaming, so also for the linear views (first part of Corollary 3); Lean does not define linear views. **Not in Lean:** the bound on the floor (any xor at any moment is not a renaming), D = 1 (with "same idea" allowing every renaming that keeps f), Lemma 1, Remark 4, the counts for 4 and 5 things.
+The lower half of price_formula holds for *every* renaming, so also for the linear views (first part of Corollary 3); Lean does not define linear views. **Not in Lean:** the bound on the floor (any xor at any moment is not a renaming), Lemma 1, Remark 4, the counts for 4 and 5 things.
 
 A refused wrong version shows that *this proof* uses the condition, not that the version is false. ~~Eight wrong versions refused~~ (first commit): two of those were true statements (constant questions included; only one of the two laws of a renaming dropped, which on finitely many worlds implies the other). They were replaced. The first checker could also be fooled by a notation; Types.lean now compares the finished constants.
+
+### Second half: all cheapest representations are one idea (1 January 2027, not reviewed yet)
+[Statements](views/AlikeSpec.lean) committed at f3f3c68f, before the [proof](views/AlikeProof.lean). Same checker ([output](../../results/LEANALIKE/check.log)). [Registration](../../research/preregistrations/LEANALIKE.md).
+
+| Claim | What Lean gives | What still needs the written note |
+|---|---|---|
+| all_best_alike | If every renaming of the 2^n worlds counts as a representation, any two cheapest ones of a question differ only by a turn (order of the things, yes and no of single things swapped) and a renaming that keeps every answer: D = 1 | That this is the right meaning of "same idea" |
+| alike_is_best | The other way round: the same idea as a cheapest one is a cheapest one | – |
+| best_exists, not_all_alike | Guards: a cheapest one always exists; for "is thing 0 true" on two things one representation is not alike to it | – |
+
+**Boundary, not support:** with every renaming allowed, the build of a question plays no part (only the number of yes worlds does). With xor views only, there often are several ideas ([BEST_VIEWS](../../research/foundations/H1/BEST_VIEWS.md)). So VC's first half has content only once the allowed representations are named.

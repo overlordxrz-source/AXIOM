@@ -1,4 +1,4 @@
-import Proof
+import AlikeProof
 /- Lean compares each theorem with its fixed statement, and tries the definitions on one small question. -/
 namespace AxiomViews
 example : PriceFormula := price_formula
@@ -19,3 +19,7 @@ end AxiomViews
 #print axioms AxiomViews.only_count_matters
 #print axioms AxiomViews.small_price
 #print axioms AxiomViews.odd_price
+#print axioms AxiomViews.all_best_alike
+#print axioms AxiomViews.alike_is_best
+#print axioms AxiomViews.best_exists
+#print axioms AxiomViews.not_all_alike
