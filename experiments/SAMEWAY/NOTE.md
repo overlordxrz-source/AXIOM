@@ -1,0 +1,1 @@
+SAMEWAY: [registration](../../research/preregistrations/SAMEWAY.md). Nearest tried: TABLES1, CROSSLOOK. `extract.py` (once), `run.py embed|score seen|fresh [shuffle]`. pilot.py and pilot2.py are exploratory, seen slice only. Needs the sibling AXIOM-Library of this PC.

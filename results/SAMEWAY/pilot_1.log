@@ -1,0 +1,58 @@
+physics      Fourier                     193  meaning, other fields 0.68   words, other fields 0.67   meaning, own field 0.78
+physics      Gaussian process             40  meaning, other fields 0.79   words, other fields 0.64   meaning, own field 0.89
+physics      Kalman filter                18  meaning, other fields 0.91   words, other fields 0.82   meaning, own field 0.93
+physics      Monte Carlo chain           180  meaning, other fields 0.67   words, other fields 0.67   meaning, own field 0.92
+C:\Users\ovrlrd\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\ovrlrd\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+physics      game theory                  15  meaning, other fields 0.91   words, other fields 0.90   meaning, own field nan
+physics      genetic algorithm            46  meaning, other fields 0.68   words, other fields 0.64   meaning, own field 0.85
+physics      large deviations             55  meaning, other fields 0.66   words, other fields 0.58   meaning, own field 0.74
+physics      mean field                  383  meaning, other fields 0.69   words, other fields 0.63   meaning, own field 0.80
+physics      message passing              29  meaning, other fields 0.83   words, other fields 0.84   meaning, own field 0.94
+physics      percolation                 165  meaning, other fields 0.73   words, other fields 0.68   meaning, own field 0.87
+physics      perturbation                698  meaning, other fields 0.61   words, other fields 0.54   meaning, own field 0.78
+physics      principal components        119  meaning, other fields 0.83   words, other fields 0.70   meaning, own field 0.87
+physics      random matrices              79  meaning, other fields 0.73   words, other fields 0.68   meaning, own field 0.81
+physics      semidefinite programming     23  meaning, other fields 0.95   words, other fields 0.73   meaning, own field 0.98
+physics      simulated annealing          20  meaning, other fields 0.86   words, other fields 0.77   meaning, own field 0.93
+physics      wavelets                    111  meaning, other fields 0.82   words, other fields 0.70   meaning, own field 0.88
+computing    EM algorithm                 42  meaning, other fields 0.66   words, other fields 0.74   meaning, own field 0.73
+computing    Fourier                      97  meaning, other fields 0.82   words, other fields 0.75   meaning, own field 0.86
+computing    Gaussian process             15  meaning, other fields 0.73   words, other fields 0.70   meaning, own field 0.73
+computing    Kalman filter               114  meaning, other fields 0.89   words, other fields 0.75   meaning, own field 0.93
+computing    Monte Carlo chain            33  meaning, other fields 0.78   words, other fields 0.77   meaning, own field 0.79
+computing    dynamic programming          89  meaning, other fields 0.66   words, other fields 0.70   meaning, own field 0.74
+computing    game theory                 242  meaning, other fields 0.89   words, other fields 0.84   meaning, own field 0.92
+computing    genetic algorithm           192  meaning, other fields 0.73   words, other fields 0.65   meaning, own field 0.84
+computing    linear programming          148  meaning, other fields 0.80   words, other fields 0.74   meaning, own field 0.84
+computing    message passing             157  meaning, other fields 0.78   words, other fields 0.72   meaning, own field 0.86
+computing    optimal transport           133  meaning, other fields 0.65   words, other fields 0.61   meaning, own field 0.81
+computing    principal components        152  meaning, other fields 0.76   words, other fields 0.71   meaning, own field 0.79
+computing    random matrices              17  meaning, other fields 0.84   words, other fields 0.70   meaning, own field 0.81
+computing    semidefinite programming     27  meaning, other fields 0.87   words, other fields 0.78   meaning, own field 0.85
+computing    simulated annealing          22  meaning, other fields 0.69   words, other fields 0.76   meaning, own field 0.55
+computing    wavelets                    119  meaning, other fields 0.85   words, other fields 0.78   meaning, own field 0.89
+math         Fourier                      89  meaning, other fields 0.86   words, other fields 0.78   meaning, own field 0.90
+math         dynamic programming          32  meaning, other fields 0.90   words, other fields 0.80   meaning, own field 0.92
+math         game theory                  42  meaning, other fields 0.86   words, other fields 0.85   meaning, own field 0.84
+math         large deviations             62  meaning, other fields 0.70   words, other fields 0.64   meaning, own field 0.83
+math         linear programming           55  meaning, other fields 0.82   words, other fields 0.78   meaning, own field 0.92
+math         mean field                   21  meaning, other fields 0.85   words, other fields 0.79   meaning, own field 0.84
+math         optimal transport            85  meaning, other fields 0.74   words, other fields 0.70   meaning, own field 0.77
+math         percolation                  47  meaning, other fields 0.86   words, other fields 0.84   meaning, own field 0.93
+math         perturbation                 19  meaning, other fields 0.82   words, other fields 0.70   meaning, own field 0.87
+math         random matrices              44  meaning, other fields 0.84   words, other fields 0.71   meaning, own field 0.91
+math         semidefinite programming     34  meaning, other fields 0.87   words, other fields 0.78   meaning, own field 0.92
+math         wavelets                     25  meaning, other fields 0.80   words, other fields 0.76   meaning, own field 0.87
+statistics   EM algorithm                 37  meaning, other fields 0.54   words, other fields 0.70   meaning, own field 0.76
+statistics   Monte Carlo chain           128  meaning, other fields 0.70   words, other fields 0.74   meaning, own field 0.79
+statistics   principal components         20  meaning, other fields 0.82   words, other fields 0.77   meaning, own field 0.78
+life+economy game theory                  24  meaning, other fields 0.87   words, other fields 0.79   meaning, own field 0.93
+mean over cases [0.783 0.729   nan]
+physics [0.773 0.699   nan]
+computing [0.774 0.73  0.807]
+math [0.827 0.76  0.877]
+statistics [0.686 0.733 0.776]
+life+economy [0.867 0.793 0.928]
