@@ -1,0 +1,11 @@
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\PROPOSE2\learner.py:69: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  return net, float(loss)
+round 0: rows 108328, hits 0.172, loss 0.709; practice worlds 0-59: learner 1.069 of random within size (summed), typical 1.048; 351 s
+round 1: rows 226842, hits 0.194, loss 0.734; practice worlds 0-59: learner 1.106 of random within size (summed), typical 1.016; 1233 s
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\PROPOSE2\learner.py:44: RuntimeWarning: overflow encountered in exp
+  p = 1 / (1 + np.exp(-o[:, 0])); return np.log(p + 1e-9) + o[:, 1] - np.log(p * np.exp(o[:, 2]) + (1 - p) * np.exp(o[:, 3]))
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\PROPOSE2\learner.py:44: RuntimeWarning: invalid value encountered in multiply
+  p = 1 / (1 + np.exp(-o[:, 0])); return np.log(p + 1e-9) + o[:, 1] - np.log(p * np.exp(o[:, 2]) + (1 - p) * np.exp(o[:, 3]))
+round 2: rows 322811, hits 0.197, loss 0.743; practice worlds 0-59: learner 1.073 of random within size (summed), typical 0.985; 1922 s
+round 3: rows 426105, hits 0.198, loss 0.734; practice worlds 0-59: learner 1.071 of random within size (summed), typical 0.954; 2700 s
