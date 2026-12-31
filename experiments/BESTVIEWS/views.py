@@ -54,21 +54,19 @@ def classes(n, draws=0, seed=1):  # one question for each affine kind (f and not
         s = 1 - 2 * f.astype(np.int64); a = np.abs(H @ s); ac = (H @ (a * a)) // N; t = np.array([np.sort(np.abs(H @ (s * s[W ^ d]))) for d in range(N)])
         rows = sorted(zip(ac.tolist(), map(bytes, t.astype(np.uint8)))); w = int(f.sum())
         def sub(g): return tuple(np.unique([sorted((int(g[H[v] > 0].sum()), int(g[H[v] < 0].sum()))) for v in range(1, N)], axis=0, return_counts=True)[1].tolist())
-        quad = np.zeros(N, np.int64); A = np.flatnonzero(f if w <= N // 2 else 1 - f)
-        for x in A: 
-            for y in A: quad[x ^ y] += 1
-        trip = np.zeros((N,), np.int64); g = np.zeros(N, np.int64); g[A] = 1
-        for x in A: trip += quad[W ^ x]
-        return (min(w, N - w), tuple(np.sort(a).tolist()), tuple(rows), sub(f), tuple(sorted(zip(trip.tolist(), g.tolist()))))
-    seen = {}; todo = [np.zeros(N, np.uint8)]; seen[key(todo[0])] = todo[0]
+        def trips(g):  # for each world: in how many ways it is a sum of three yes worlds
+            A = np.flatnonzero(g); quad = np.bincount((A[:, None] ^ A).ravel(), minlength=N); return tuple(sorted(zip(sum(quad[W ^ x] for x in A).tolist() if len(A) else [0] * N, g.tolist())))
+        t3 = trips(f if w <= N // 2 else 1 - f); other = trips(1 - f) if 2 * w == N else t3  # with half yes, f and not-f must get one key (fault of the first run)
+        return (min(w, N - w), tuple(np.sort(a).tolist()), tuple(rows), sub(f), min(t3, other)), 2 if 2 * w != N or t3 != other else 1
+    seen = {}; todo = [np.zeros(N, np.uint8)]; known = 0; k, z = key(todo[0]); seen[k] = todo[0]; known += z
     while todo:
         f = todo.pop()
         for x in range(N):
-            g = f.copy(); g[x] ^= 1; k = key(g)
-            if k not in seen: seen[k] = g; todo.append(g)
+            g = f.copy(); g[x] ^= 1; k, z = key(g)
+            if k not in seen: seen[k] = g; todo.append(g); known += z
     ks = {k: i for i, k in enumerate(seen)}; rng = np.random.default_rng(seed); hit = np.zeros(len(ks), int)  # how common each kind is among questions drawn by lot
-    for _ in range(draws): hit[ks[key(rng.integers(0, 2, N).astype(np.uint8))]] += 1
-    return list(seen.values()), hit / max(draws, 1)
+    for _ in range(draws): hit[ks[key(rng.integers(0, 2, N).astype(np.uint8))[0]]] += 1
+    print(f"kinds without merging f and not-f, at least: {known} (known: 32 for 4 things, 382 for 5)", flush=True); return list(seen.values()), hit / max(draws, 1)
 
 if __name__ == "__main__":
     n = int(sys.argv[1]); t0 = time.time(); N = 1 << n; B = bases(n); P = tables(B, n); M = look_maps(n); K, share = classes(n, 4000); R = []
