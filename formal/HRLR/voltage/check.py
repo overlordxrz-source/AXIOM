@@ -1,22 +1,23 @@
-"""Lean compares the theorems with the fixed statements in Audit.lean. Offline check of VOLTAGE: the statements, the proofs, and wrong versions that must fail in the proof. python formal/HRLR/voltage/check.py"""
+"""Lean compares the finished theorems with the fixed statements in Types.lean. Offline check of VOLTAGE: the statements, the proofs, and wrong versions that must fail in the proof. python formal/HRLR/voltage/check.py"""
 import os, pathlib, re, subprocess, sys, tempfile, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
 SPECS = {"Spec": "503d71a8eaa5e9255b87ca2d403250c893709fe62a23d5d305e636cc75e1de74", "SpecErrors": "7da7109f0f4f6792f3af4db4bcdb4fbf50ee16fb5cad5c498b0c41cc116ca9ea"}          # sha256 of the statements as committed before any proof, at e150335f and c05dd4ab
-MODULES = ("Spec", "Proof", "SpecErrors", "Errors", "Audit")
-NAMES = ["one_reply", "panel_determines", "panel_decides", "network_is_balance", "cycle_enough", "needs_n", "n_enough", "ring_not", "ring_two", "w_rep", "same_turn", "voltages", "needs_distinct", "finishes", "repair_is_cut", "settle_is_cut", "price_at_least", "price_reached", "too_small", "strong_zero", "price"]
+MODULES = ("Spec", "Proof", "SpecErrors", "Errors", "Types", "Tests", "Audit")
+NAMES = ["one_reply", "panel_determines", "panel_decides", "network_is_balance", "cycle_enough", "needs_n", "n_enough", "ring_not", "ring_two", "w_rep", "same_turn", "voltages", "needs_distinct", "finishes", "repair_is_cut", "settle_is_cut", "price_at_least", "price_reached", "too_small", "strong_zero", "price", "small_price", "mP", "mQ", "distance"]
 WRONG = [("panel need only be connected", "Joined (fun u v => u ≠ i ∧ v ≠ i ∧ (G u v ∨ G v u)) a b", "Joined (fun u v => (G u v ∨ G v u)) a b", "Spec", "Proof"),
          ("one question more is needed", "Run P S l v → n ≤ l.length", "Run P S l v → n + 1 ≤ l.length", "Spec", "Proof"),
          ("circle with a gap", "b.val = (a.val + 1) % n", "b.val = a.val + 1", "Spec", "Proof"),
          ("states need not reach each other", "reach : ∀ i j, Joined (fun a b => 0 < P a b) i j", "reach : ∀ i : Fin n, Joined (fun a b => 0 < P a b) i i", "Spec", "Proof"),
          ("steps may stay put", "hold : ∀ i, P i i = 0", "hold : ∀ i, 0 ≤ P i i", "Spec", "Proof"),
          ("conductances need not be symmetric", "symm : ∀ i j, c i j = c j i", "symm : ∀ i j, c i j = c i j", "Spec", "Proof"),
-         ("a theorem that says less than its name", "theorem needs_n : NeedsN := by\n", "theorem needs_n : True ∨ NeedsN := by\n  right\n", "Proof", "Audit"),
+         ("a theorem that says less than its name", "theorem needs_n : NeedsN := by\n", "theorem needs_n : True ∨ NeedsN := by\n  right\n", "Proof", "Types"),
          ("one crossing fewer", "2 * t + 1 ≤ crossing i A l", "2 * t ≤ crossing i A l", "SpecErrors", "Errors"),
          ("no label taken away", "(if x.1 ≠ i ∧ x.2 ≠ i ∧ (A x.1 ↔ ¬ A x.2) then 1 else 0)", "(if (A x.1 ↔ ¬ A x.2) then 1 else 0)", "SpecErrors", "Errors"),
          ("one label fewer", "∀ n t : Nat, 2 * t + 3 ≤ n → ∃ l", "∀ n t : Nat, 2 * t + 2 ≤ n → ∃ l", "SpecErrors", "Errors"),
-         ("a dearer lower price", "Strong t l → n * (t + 1) ≤ l.length", "Strong t l → n * (t + 1) + 1 ≤ l.length", "SpecErrors", "Errors")]
+         ("a dearer lower price", "Strong t l → n * (t + 1) ≤ l.length", "Strong t l → n * (t + 1) + 1 ≤ l.length", "SpecErrors", "Errors"),
+         ("a name bent by a notation", "theorem too_small : TooSmall := by\n", "notation \"TooSmall\" => (True ∨ AxiomVoltage.TooSmall)\ntheorem too_small : TooSmall := by\n  right\n", "Errors", "Types")]
 
 
 def build(change=None):

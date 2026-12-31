@@ -1,4 +1,4 @@
-import Errors
+import Tests
 /- Lean itself compares each theorem with its fixed statement; then small walks and additions by the independent reviewer (REVIEW_VOLTAGE_LEAN.md), 31 December 2026.
    They were not among the statements fixed before the proofs. -/
 set_option linter.unusedSectionVars false
@@ -134,3 +134,7 @@ end AxiomVoltage
 #print axioms AxiomVoltage.too_small
 #print axioms AxiomVoltage.strong_zero
 #print axioms AxiomVoltage.price
+#print axioms AxiomVoltage.small_price
+#print axioms AxiomVoltage.mP
+#print axioms AxiomVoltage.mQ
+#print axioms AxiomVoltage.distance

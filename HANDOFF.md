@@ -24,7 +24,7 @@
 - [DEPEND + PAIR](results/DEPEND/READING.md) reader failed, selected Coriolis pair yields speed.
 - [RELAY](results/RELAY/READING.md) exact on frozen symbols, reading gate failed.
 - [LINKFORM](results/LINKFORM/READING.md) exact refusal and ambiguity. Additive means predicted better. Human-selected data.
-- [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries ([in Lean](formal/HRLR/README.md)), n(t+1) with t errors, fixed simple panels.
+- [VOLTAGE](research/preregistrations/VOLTAGE.md) supplied walk-voltage map. Exact n all-start queries, n(t+1) with t errors on fixed panels, both [in Lean](formal/HRLR/README.md).
 - BRIDGE29 helped vs raw with one-to-one promise, much weaker vs POPULAR29. LINKBILL saved 14.24% by changing order. FOLLOWLINK saved 2.64%, missed 5%. Synthetic, ideal verification.
 - *Links on natural material:* gate C, gate R, X17 A, LIVE2: failed or dropped.
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
