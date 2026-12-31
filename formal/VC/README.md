@@ -30,12 +30,14 @@ Ratios live in any group; positive numbers under multiplication are one case. Tw
 **Blind reading.** A fresh agent that saw only the statement file put it back into plain words: loop_test and one_scale say what their names suggest. **bridge_matters is narrower than its name:** one example on two vertices, no bridge defined, no general graph, "scale" means a common factor on the left, and nothing about counting questions. The comment above it in the statement file ("knowing against constructing") is interpretation. one_scale says that weights are unique if they exist, not that they do.
 
 ## BEST_VIEWS, Theorem 2 ([views/](views/))
-Run `python formal/VC/views/check.py` ([output](../../results/BESTVIEWS/lean.log)). The [statements](views/Spec.lean) were committed at 8a5fd087, before the [proof](views/Proof.lean). Not yet reviewed.
+Run `python formal/VC/views/check.py` ([output](../../results/BESTVIEWS/lean_after_review.log)). The [statements](views/Spec.lean) were committed at 8a5fd087, before the [proof](views/Proof.lean). [Reviewed](../../research/reviews/REVIEW_LEANVIEWS.md): sound; the checker and this section were corrected.
 
 | Claim | What Lean gives | What still needs the written note |
 |---|---|---|
-| price_formula | If every renaming of the 2^n worlds counts as a representation, the least number of questions, added up over all worlds, is 2^(n+1) − 2^(v+1), 2^v the largest power of 2 dividing the number of yes worlds | Dividing by 2^n for the average; that this equals the Knuth–Yao number of coin flips |
+| price_formula | For a question with both answers (0 < yes worlds < 2^n): if every renaming of the 2^n worlds counts as a representation, the least number of questions, added up over all worlds, is 2^(n+1) − 2^(v+1), 2^v the largest power of 2 dividing the number of yes worlds | Dividing by 2^n for the average; that this equals the Knuth–Yao number of coin flips |
 | constants_free | A question with one answer everywhere costs nothing | – |
 | only_count_matters | Two questions with equally many yes worlds have the same least cost | The reading "structure says nothing" |
 
-The lower half of price_formula holds for *every* renaming, so also for the linear views of the count (Corollary 3), but Lean does not define linear views. **Not in Lean:** that all best representations look alike (D = 1), Lemma 1, the counts for 4 and 5 things.
+The lower half of price_formula holds for *every* renaming, so also for the linear views (first part of Corollary 3); Lean does not define linear views. **Not in Lean:** the bound on the floor (any xor at any moment is not a renaming), D = 1 (with "same idea" allowing every renaming that keeps f), Lemma 1, Remark 4, the counts for 4 and 5 things.
+
+A refused wrong version shows that *this proof* uses the condition, not that the version is false. ~~Eight wrong versions refused~~ (first commit): two of those were true statements (constant questions included; only one of the two laws of a renaming dropped, which on finitely many worlds implies the other). They were replaced. The first checker could also be fooled by a notation; Types.lean now compares the finished constants.

@@ -1,18 +1,18 @@
-"""Lean compares the finished theorems with the fixed statements in Audit.lean. Offline check of BEST_VIEWS, Theorem 2: the statements, the proofs, and wrong versions that must fail in the proof. python formal/VC/views/check.py"""
+"""Lean compares the finished theorems with the fixed statements in Types.lean. Offline check of BEST_VIEWS, Theorem 2: the statements, the proofs, and wrong versions that must fail in the proof. python formal/VC/views/check.py"""
 import os, pathlib, re, subprocess, sys, tempfile, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
 SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d"}          # sha256 of the statements as committed before any proof, at 8a5fd087
-MODULES = ("Spec", "Proof", "Audit")
+MODULES = ("Spec", "Proof", "Types", "Audit")
 NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price"]
 WRONG = [("one question dearer", "Least f (2 ^ (n + 1) - 2 ^ (v + 1))", "Least f (2 ^ (n + 1) - 2 ^ (v + 1) + 1)", "Spec", "Proof"),
          ("v need not be the largest", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "2 ^ v ∣ count f → 2 ^ v ∣ count f →", "Spec", "Proof"),
          ("v need not divide", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "¬ 2 ^ (v + 1) ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "Spec", "Proof"),
-         ("constant questions included in the price", "0 < count f → count f < 2 ^ n →", "0 ≤ count f → count f ≤ 2 ^ n →", "Spec", "Proof"),
-         ("a renaming may send two worlds to one", "  back_to : ∀ w, back (to w) = w\n", "  back_to : ∀ w, back (to w) = back (to w)\n", "Spec", "Proof"),
+         ("two worlds may get one name", "  back_to : ∀ w, back (to w) = w\n  to_back : ∀ w, to (back w) = w\n", "  back_to : ∀ w, back (to w) = back (to w)\n  to_back : ∀ w, to (back w) = to (back w)\n", "Spec", "Proof"),
          ("different numbers of yes worlds", "count f = count g → (Least f P", "count f ≤ count g → (Least f P", "Spec", "Proof"),
-         ("a theorem that says less than its name", "theorem only_count_matters : OnlyCountMatters := fun _ _ _ _ h =>\n", "theorem only_count_matters : True ∨ OnlyCountMatters := .inr fun _ _ _ _ h =>\n", "Proof", "Audit")]
+         ("a theorem that says less than its name", "theorem only_count_matters : OnlyCountMatters := fun _ _ _ _ h =>\n", "theorem only_count_matters : True ∨ OnlyCountMatters := .inr fun _ _ _ _ h =>\n", "Proof", "Types"),
+         ("a name bent by a notation", "theorem constants_free : ConstantsFree := by\n", "notation \"ConstantsFree\" => (True ∨ AxiomViews.ConstantsFree)\ntheorem constants_free : ConstantsFree := by\n  right\n", "Proof", "Types")]   # the last one found by the reviewer: passed the first checker
 
 
 KERNEL_OFF = ("Lean's kernel switched off for one theorem", "theorem price_formula : PriceFormula := by\n", """theorem fake_ : True := trivial
