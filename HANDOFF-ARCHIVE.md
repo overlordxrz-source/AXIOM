@@ -1276,3 +1276,7 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 - [FILEWAYS](results/FILEWAYS/READING.md) failed, control too.
 - [LAWTIE](research/foundations/H1/LAW_AT_THE_TIE.md): in close calls a law counts only if it outweighs the rest. SWITCH1, SWITCH2: closed.
 - [STOPWORTH](research/foundations/H1/WORTH_WHEN_STOPPING.md); [CLOSECALL1](results/CLOSECALL1/READING.md): hardly in real files; rests.
+
+## Shortened on 31 December 2026, noon (VC lines on PANEL and STARORDER)
+- [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
+- [STARORDER](research/preregistrations/STARORDER.md) supplied stars at 7x error, fixed all pairs vs adaptive m log m for unrestricted weights.

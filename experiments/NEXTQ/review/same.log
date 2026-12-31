@@ -1,0 +1,12 @@
+fresh draws of the same generators (price filter not applied)
+field: different rules among 560 | share of 100 test rules seen in own training | in the 560 practice problems | in 560 no-field problems | in other new fields
+signposts    146 | 0.86 | 0.67 | 0.67 | {'game': 0.37, 'automaton': 0.44}
+diagnosis    341 | 0.49 | 0.00 | 0.00 | {}
+board         28 | 1.00 | 0.00 | 0.00 | {'machine': 0.02, 'jobs': 0.13}
+percolation    3 | 1.00 | 0.00 | 0.00 | {'machine': 0.26}
+machine      100 | 1.00 | 0.00 | 0.01 | {'percolation': 0.01, 'game': 0.01}
+game          75 | 0.96 | 0.05 | 0.04 | {'signposts': 0.06, 'automaton': 0.02}
+automaton    322 | 0.52 | 0.24 | 0.13 | {'signposts': 0.13, 'game': 0.11}
+row            3 | 1.00 | 0.00 | 0.00 | {}
+puzzle       560 | 0.00 | 0.00 | 0.00 | {}
+jobs           9 | 1.00 | 0.00 | 0.00 | {'signposts': 0.02, 'board': 0.55}
