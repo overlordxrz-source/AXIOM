@@ -43,7 +43,7 @@ def slots(r, k):
 
 
 def colours(r, k):  # neighbours on a ring of 5 differ, 4 colours
-    E = [(i, (i + 1) % 5) for i in range(5)]; Z = r.integers(0, 4, (k * 12, 5)); Z = Z[np.all([Z[:, a] != Z[:, b] for a, b in E], 0)][:k]; return some(np.eye(4, dtype=bool)[Z].reshape(k, -1), r)
+    E = [(i, (i + 1) % 5) for i in range(5)]; Z = r.integers(0, 4, (k * 12 + 300, 5)); Z = Z[np.all([Z[:, a] != Z[:, b] for a, b in E], 0)][:k]; return some(np.eye(4, dtype=bool)[Z].reshape(k, -1), r)
 
 
 def boxes(r, k):  # each thing of a kind lies in one of a few boxes of different number

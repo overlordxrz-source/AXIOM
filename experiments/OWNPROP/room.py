@@ -1,4 +1,5 @@
 """CHECK FOR ROOM, before anything is registered (31 December 2026). python room.py FOLD (0 to 3)
+First start crashed before any price (field colours drew too few states in rare cases; mended, nothing else changed).
 A new field, 8 example states of a new arrangement, then a state to find out: 1 for each question, 5 for each wrong guess.
 Fold g holds out field g of each sort. Nets of one build, same steps, trained on: all 9 other fields (told nothing) | the 3 of the same sort (we tell which experience helps) | the 6 of the other sorts.
 Without stock: pairs, alone, asking everything (20). Best thinkable: knows the arrangement.

@@ -1,0 +1,16 @@
+fold 0: all, 489 s
+  implies, 1266 s
+Traceback (most recent call last):
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OWNPROP\room.py", line 16, in <module>
+    nets["same " + s] = train(ins[s], 10 * g + 1 + i, STEPS); nets["other " + s] = train(sum([ins[z] for z in SORTS if z != s], []), 10 * g + 4 + i, STEPS); print(f"  {s}, {time.time() - t0:.0f} s")
+                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OWNPROP\net.py", line 33, in train
+    ex, st, y = batch(fields, r, B); h = st == 2; l = F.binary_cross_entropy_with_logits(N(ex, st)[h], y[h].float()); opt.zero_grad(); l.backward(); nn.utils.clip_grad_norm_(N.parameters(), 1.); opt.step(); sch.step()
+                ~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OWNPROP\net.py", line 26, in batch
+    X = np.stack([fields[r.integers(len(fields))](r, M + 1) for _ in range(B)]); st = X[:, 0].copy(); st[r.random(st.shape) < r.random((B, 1))] = 2
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\OWNPROP\fields.py", line 46, in colours
+    E = [(i, (i + 1) % 5) for i in range(5)]; Z = r.integers(0, 4, (k * 12, 5)); Z = Z[np.all([Z[:, a] != Z[:, b] for a, b in E], 0)][:k]; return some(np.eye(4, dtype=bool)[Z].reshape(k, -1), r)
+                                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+ValueError: cannot reshape array of size 160 into shape (9,newaxis)
