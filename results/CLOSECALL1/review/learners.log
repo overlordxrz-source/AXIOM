@@ -1,0 +1,29 @@
+how well scores rank |d| (Spearman); own kind never used in training
+wide kernel                  across: all files 0.43 between kind means 0.52 inside kinds 0.29 | own kind known: all 0.76 inside kinds 0.38
+narrow+wide kernel mean      across: all files 0.42 between kind means 0.48 inside kinds 0.28 | own kind known: all 0.75 inside kinds 0.36
+boosted stumps               across: all files 0.33 between kind means 0.35 inside kinds 0.23 | own kind known: all 0.7 inside kinds 0.32
+mean of three                across: all files 0.41 between kind means 0.45 inside kinds 0.28 | own kind known: all 0.75 inside kinds 0.36
+d foretold, then its size    across: all files 0.43 between kind means 0.65 inside kinds 0.22 | own kind known: all 0.7 inside kinds 0.37
+both added                   across: all files 0.46 between kind means 0.62 inside kinds 0.26 | own kind known: all 0.74 inside kinds 0.4
+plans 23422
+other kinds: wide kernel                             against none           saves  +0.1 [-0.3,+0.4] close -0.1 [-0.3,+0.0] | [-0.6  1.6  0.3 -0.6 -2.   1.5]
+own kind in training: wide kernel                    against none, half     saves  +2.8 [+1.6,+4.2] close +0.3 [-0.2,+0.8] | [1.4 4.4 3.1 1.5 3.3 3.1]
+other kinds: narrow+wide kernel mean                 against none           saves  +0.0 [-0.4,+0.3] close -0.1 [-0.2,+0.1] | [-0.9  1.6  0.  -0.6 -1.6  1.7]
+own kind in training: narrow+wide kernel mean        against none, half     saves  +2.6 [+1.5,+4.1] close +0.3 [-0.2,+0.7] | [1.2 4.3 2.7 1.4 3.3 3. ]
+other kinds: boosted stumps                          against none           saves  +0.2 [-0.5,+0.9] close +0.0 [-0.1,+0.2] | [-1.   2.8  0.5  0.  -2.8  1.7]
+own kind in training: boosted stumps                 against none, half     saves  +2.5 [+1.4,+3.7] close +0.3 [-0.2,+0.8] | [1.  4.3 3.  0.9 3.2 2.5]
+other kinds: mean of three                           against none           saves  +0.1 [-0.4,+0.6] close -0.1 [-0.2,+0.1] | [-1.1  2.2  0.5 -0.8 -1.8  1.8]
+own kind in training: mean of three                  against none, half     saves  +2.8 [+1.6,+4.2] close +0.3 [-0.2,+0.8] | [1.3 4.6 3.3 1.2 3.6 2.7]
+other kinds: d foretold, then its size               against none           saves  +0.6 [+0.1,+1.2] close +0.0 [-0.2,+0.2] | [-0.7  3.5  1.6 -0.4 -0.9  0.4]
+own kind in training: d foretold, then its size      against none, half     saves  +2.2 [+1.2,+3.4] close +0.1 [-0.1,+0.3] | [0.8 4.4 1.2 1.1 2.7 2.7]
+other kinds: both added                              against none           saves  +0.6 [+0.1,+1.1] close +0.0 [-0.2,+0.2] | [-0.7  3.4  1.2 -0.3 -1.   1.1]
+own kind in training: both added                     against none, half     saves  +2.5 [+1.5,+3.9] close +0.2 [-0.1,+0.5] | [1.  4.8 2.1 1.4 3.  2.9]
+told the kind                                        against none, half     saves +20.8 [+15.6,+26.1] close +1.9 [+1.0,+2.8] | [19.  25.2 16.  22.  24.8 18. ]
+told the kind + look                                 against told the kind  saves  +3.4 [+1.8,+5.4] close +0.4 [+0.1,+0.8] | [2.5 4.6 3.4 1.9 5.1 2.8]
+other kinds: |d| with error 0.02                     against none           saves +13.7 [+12.2,+15.5] close +6.0 [+4.8,+7.1] | [12.9 15.7 16.9 11.7 13.4 11.8]
+other kinds: |d| with error 0.05                     against none           saves +11.2 [+9.9,+12.8] close +5.2 [+4.2,+6.1] | [10.7 12.7 13.9  9.7 10.2 10.3]
+other kinds: |d| with error 0.07                     against none           saves  +9.9 [+8.6,+11.2] close +4.5 [+3.6,+5.3] | [10.2 10.9 12.5  7.5  9.8  8.5]
+other kinds: |d| with error 0.1                      against none           saves  +7.4 [+6.1,+8.8] close +3.3 [+2.6,+4.0] | [ 7.9  8.5 10.3  5.5  6.2  5.7]
+other kinds: |d| with error 0.15                     against none           saves  +4.7 [+3.8,+6.0] close +1.9 [+1.5,+2.3] | [5.3 7.1 5.6 2.9 3.5 3.9]
+other kinds: |d| with error 0.25                     against none           saves  +1.6 [+1.1,+2.3] close +0.6 [+0.4,+0.8] | [0.7 2.8 3.2 0.9 0.8 1.3]
+157 s

@@ -105,7 +105,7 @@ if __name__ == '__main__':
     t0 = time.time()
     with Pool(6) as P:
         if sys.argv[1] == 'made_up':
-            for case in ('side only',):
+            for case in ('shared', 'weak', 'local', 'none', 'side only'):  # restored after the run: the log was made in two goes, the last with 'side only' alone
                 Z = [judge(P, *made_up(case, np.random.default_rng(900 + k)), None, full=False, boot=400) for k in range(6)]; v = [z['v'] for z in Z]; print(f"made-up, {case}: {({x: v.count(x) for x in dict.fromkeys(v)})}; saves", *(f"{100 * z['out']['look']['share']:+.1f}% [{100 * z['out']['look']['lo']:+.1f},{100 * z['out']['look']['hi']:+.1f}]" for z in Z), '| in close files', *(f"{100 * z['out']['look']['close']:+.1f}" for z in Z), flush=True)
         elif sys.argv[1] == 'made_up_full':
             for case in ('local', 'none', 'side only', 'shared'):
