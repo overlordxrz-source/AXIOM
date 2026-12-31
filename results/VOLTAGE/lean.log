@@ -1,0 +1,16 @@
+statements as fixed before the proofs: True
+each theorem has the fixed statement as its type: True
+PROVED
+'AxiomVoltage.one_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.panel_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.network_is_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.cycle_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.needs_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomVoltage.n_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+wrong version refused: panel need only be connected | breaks determines, to_balance, impostor, few_fail, cycle_enough
+wrong version refused: one question more is needed | breaks needs_n
+wrong version refused: circle with a gap | breaks cycle_enough, n_enough
+wrong version refused: states need not reach each other | breaks peak_on, of_balance, to_balance, chain_of_pos
+wrong version refused: steps may stay put | breaks row_same, of_balance, chain_of_pos
+wrong version refused: conductances need not be symmetric | breaks of_balance, to_balance
