@@ -1,0 +1,18 @@
+machine 0 shelf 11 street steady {'square': (1, 'NUMBERS', 24), 'placebo': (0, 'UNKNOWN', 24)}
+machine 1 shelf 11 street steady {'square': (1, 'NUMBERS', 14), 'placebo': (1, 'NUMBERS', 24)}
+machine 2 shelf 12 heap steady {'square': (1, 'NUMBERS', 24), 'placebo': (0, 'UNKNOWN', 24)}
+machine 3 shelf 12 heap steady {'square': (1, 'NUMBERS', 21), 'placebo': (1, 'NUMBERS', 24)}
+machine 4 shelf 13 grid digits {'square': (1, 'UNKNOWN', 24), 'placebo': (0, 'UNKNOWN', 12)}
+machine 5 shelf 13 grid digits {'square': (0, 'UNKNOWN', 14), 'placebo': (0, 'UNKNOWN', 18)}
+machine 6 shelf 14 mirror belt {'square': (0, 'UNKNOWN', 24), 'placebo': (0, 'UNKNOWN', 24)}
+machine 7 shelf 14 mirror belt {'square': (0, 'UNKNOWN', 24), 'placebo': (0, 'UNKNOWN', 18)}
+machine 8 shelf 15 street belt {'square': (0, 'UNKNOWN', 22), 'placebo': (0, 'UNKNOWN', 24)}
+machine 9 shelf 15 street belt {'square': (1, 'UNKNOWN', 18), 'placebo': (0, 'UNKNOWN', 19)}
+machine 10 shelf 16 street jump {'square': (0, 'UNKNOWN', 21), 'placebo': (0, 'UNKNOWN', 24)}
+machine 11 shelf 16 street jump {'square': (1, 'NUMBERS', 24), 'placebo': (0, 'UNKNOWN', 19)}
+machine 12 shelf 17 mirror jump {'square': (1, 'UNKNOWN', 24), 'placebo': (1, 'NUMBERS', 24)}
+machine 13 shelf 17 mirror jump {'square': (0, 'UNKNOWN', 22), 'placebo': (0, 'UNKNOWN', 19)}
+machine 14 shelf 18 crossings digits {'square': (0, 'UNKNOWN', 17), 'placebo': (0, 'UNKNOWN', 24)}
+machine 15 shelf 18 crossings digits {'square': (1, 'UNKNOWN', 24), 'placebo': (0, 'UNKNOWN', 17)}
+16 machines; pair written down {'square': 9, 'placebo': 3} right {'square': 5, 'placebo': 3} wrong number {'square': 0, 'placebo': 0} one-sided p over shelves 0.015625
+THE EXCHANGE DOES IT
