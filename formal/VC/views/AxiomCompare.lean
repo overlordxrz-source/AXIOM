@@ -3,7 +3,7 @@ import Lean
 open Lean in
 run_meta do
   let env ← importModules #[{module := `Audit}] {} (loadExts := false)
-  for a in ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough", "best_for_any_price", "one_way"] do
+  for a in ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough", "best_for_any_price", "one_way", "price_matters_at_four", "one_way_up_to_three"] do
     let n : Name := .str `AxiomViews a
     unless (env.find? n).isSome do throwError "{a} is missing"
     let mut todo := #[n]; let mut seen : NameSet := {}; let mut bad : Array Name := #[]

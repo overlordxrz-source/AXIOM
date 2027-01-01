@@ -3,9 +3,9 @@ import concurrent.futures, os, pathlib, re, subprocess, sys, tempfile, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
-SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17", "PriceSpec": "87a29c1bfb02b027887090fc23d98c9461e864b22228250bd49324f0e4cfe7aa"}          # sha256 of the statements as committed before any proof, at 8a5fd087, f3f3c68f and a64cd8d4
-MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "PriceSpec", "PriceProof", "PriceCompare", "PriceExtra", "Audit", "AxiomCompare")
-NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough", "best_for_any_price", "one_way"]
+SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17", "PriceSpec": "87a29c1bfb02b027887090fc23d98c9461e864b22228250bd49324f0e4cfe7aa", "FixedSpec": "25e7c14d4e013185c02d5321a68a5d0375ece4ca9135fea959caef3122ac2ee3"}          # sha256 of the statements as committed before any proof, at 8a5fd087, f3f3c68f and a64cd8d4
+MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "PriceSpec", "PriceProof", "PriceCompare", "PriceExtra", "FixedSpec", "FixedProof", "FixedCompare", "Audit", "AxiomCompare")
+NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough", "best_for_any_price", "one_way", "price_matters_at_four", "one_way_up_to_three"]
 WRONG = [("one question dearer", "Least f (2 ^ (n + 1) - 2 ^ (v + 1))", "Least f (2 ^ (n + 1) - 2 ^ (v + 1) + 1)", "Spec", "Proof"),
          ("v need not be the largest", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "2 ^ v ∣ count f → 2 ^ v ∣ count f →", "Spec", "Proof"),
          ("v need not divide", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "¬ 2 ^ (v + 1) ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "Spec", "Proof"),
@@ -30,6 +30,10 @@ WRONG += [("any representation is best for a rising price", "Rising phi → Best
           ("rising is enough for the same best ones", "Strict phi → (BestAt phi f s ↔ Best f s)", "Rising phi → (BestAt phi f s ↔ Best f s)", "PriceSpec", "PriceProof"),
           ("one idea although one price is only rising", "Strict phi → Strict psi →", "Strict phi → Rising psi →", "PriceSpec", "PriceProof"),
           ("one question fewer in the worst world", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w ≤ K", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w < K", "PriceSpec", "PriceProof")]
+
+WRONG += [("one way for every price, also with four things", "∀ (n : Nat), n ≤ 3 → ∀ f", "∀ (n : Nat), n ≤ 4 → ∀ f", "FixedSpec", "FixedProof"),
+          ("one price disagrees with itself", "BestWay phi f t ∧ BestWay psi f t", "BestWay phi f t ∧ BestWay phi f t", "FixedSpec", "FixedProof"),
+          ("the price matters with three things already", "∃ (f : World 4 → Bool) (phi psi : Nat → Nat), Strict phi ∧ Strict psi ∧ ¬ ∃ t : Tree 4,", "∃ (f : World 3 → Bool) (phi psi : Nat → Nat), Strict phi ∧ Strict psi ∧ ¬ ∃ t : Tree 3,", "FixedSpec", "FixedProof")]
 
 # two attacks by the reviewer of PRICERULE that passed comparison, replay and axiom list
 WRONG += [("an axiom, hidden by another meaning for '#print axioms'", "theorem best_for_all : BestForAll := by\n", """axiom cheat : AxiomViews.BestForAll

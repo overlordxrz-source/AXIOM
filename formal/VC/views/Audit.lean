@@ -1,5 +1,6 @@
 import Across
 import PriceExtra
+import FixedProof
 /- Lean compares each theorem with its fixed statement, and tries the definitions on one small question. -/
 namespace AxiomViews
 example : PriceFormula := price_formula
@@ -32,3 +33,5 @@ end AxiomViews
 #print axioms AxiomViews.rising_not_enough
 #print axioms AxiomViews.best_for_any_price
 #print axioms AxiomViews.one_way
+#print axioms AxiomViews.price_matters_at_four
+#print axioms AxiomViews.one_way_up_to_three

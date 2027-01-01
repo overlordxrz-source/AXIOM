@@ -74,3 +74,9 @@ A refused wrong version shows that *this proof* uses the condition, not that the
 **Fair sentence:** for one yes/no question, all worlds counted equally and every permutation of the worlds allowed, the representations that are cheapest on average are exactly the cheapest ones for every price that strictly rises with the number of questions, and they are one idea.
 **May not be said:** that every problem has one best way; that the best way never depends on the price; anything for or against shared structure. rising_not_enough rests on the price 0 only.
 **Checker, two more holes closed:** an axiom hidden behind a new meaning of `#print axioms` (AxiomCompare.lean now reads the axioms from the finished proofs), and a proof file that rewrote the finished statements (check.py compares every finished file at the end). Both attacks are permanent controls. One of my "wrong versions" was a true statement and was replaced.
+
+### No rewriting at all: when does the best way depend on the price? (FIXEDPRICE, 1 January 2027, not reviewed yet)
+[Statements](views/FixedSpec.lean) committed at 954c17ac, before the [proof](views/FixedProof.lean). [Registration](../../research/preregistrations/FIXEDPRICE.md), [checker output](../../results/FIXEDPRICE/check.log), [count](../../results/FIXEDPRICE/look.log).
+- **Three things or fewer:** for every question one way is best for every rising price.
+- **Four things:** for the question that is true in the worlds 2, 3, 5 and 8, the prices 0, 1, 4, 9, 16 and 0, 3, 6, 9, 10 (for 0 to 4 questions) have no best way in common. By count (not in Lean) 7,920 of the 65,536 questions have no way that is best for every rising price.
+- So PRICERULE's theorem (one idea at every price) needs the free choice of representation. Equal worlds only; nothing about how much is lost, other numbers of things, or shared structure.
