@@ -1,0 +1,29 @@
+kinds 205 needing all five 188 share of all 2^32 questions needing all five 0.9995422065258026
+champion                                                   kinds 113 (0.601)  by lot, exact 0.2830  by 4,000 draws 0.2750
+clash by 17 prices                                         kinds  43 (0.229)  by lot, exact 0.3292  by 4,000 draws 0.3212
+clash, exact, all strict prices                            kinds  44 (0.234)  by lot, exact 0.3323  by 4,000 draws 0.3242
+one view for all prices but the way in it changes          kinds  31 (0.165)  by lot, exact 0.3846  by 4,000 draws 0.4008
+clash among plain prices d^.25..d^4, 2^d                   kinds  35 (0.186)  by lot, exact 0.2948  by 4,000 draws 0.2857
+clash among d, d^1.5, d^2, d^3, d^4, 2^d                   kinds  18 (0.096)  by lot, exact 0.1537  by 4,000 draws 0.1441
+smallest lead of a needed corner: 0.5714285714285716
+largest weight in witnesses: 10000
+missed by the 17: [(590435085, 13, 44, 0.003)]
+kinds never drawn in 4,000: 33 | largest kinds: [(13, 0.037, 0.04, False, True), (14, 0.037, 0.037, False, False), (15, 0.037, 0.033, False, True), (15, 0.037, 0.04, False, False), (14, 0.037, 0.046, False, False), (13, 0.025, 0.024, False, False), (15, 0.025, 0.026, False, True), (12, 0.019, 0.019, False, False), (14, 0.019, 0.021, False, False), (14, 0.019, 0.017, False, True), (12, 0.019, 0.016, True, False), (13, 0.019, 0.019, True, False)]
+by yes: {1: (1, 1, 0, 'lot champion 1.00'), 3: (1, 1, 0, 'lot champion 1.00'), 4: (1, 1, 0, 'lot champion 1.00'), 5: (2, 2, 0, 'lot champion 1.00'), 6: (3, 2, 0, 'lot champion 0.50'), 7: (5, 4, 1, 'lot champion 0.87'), 8: (6, 4, 2, 'lot champion 0.42'), 9: (9, 8, 1, 'lot champion 0.76'), 10: (13, 7, 5, 'lot champion 0.15'), 11: (16, 11, 2, 'lot champion 0.39'), 12: (20, 14, 4, 'lot champion 0.62'), 13: (24, 16, 4, 'lot champion 0.46'), 14: (27, 11, 8, 'lot champion 0.09'), 15: (30, 17, 8, 'lot champion 0.18'), 16: (30, 14, 9, 'lot champion 0.25')}
+V3 if champions were dealt out blindly: numbers mixed (of 10) {7: 1, 8: 102, 9: 2708, 10: 17189}
+share of the spread in champion explained by number of yes worlds (groups of 5+): 0.069
+clash, exact 44
+   any strict price, kind choice of average-best view: unbounded in 16 | finite ones (np.float64(0.32499999999999996), np.float64(1.0))
+   lucky average-best view: plain prices middle 0.232% largest 14.799% by lot mean 2.354% | factor 2: middle 0.000% largest 10.000% by lot mean 3.888% | factor 10: middle 29.385% largest 508.475% by lot mean 62.733%
+   unlucky average-best view: plain prices middle 16.963% largest 67.901% by lot mean 19.091% | factor 2: middle 10.000% largest 28.571% by lot mean 9.874% | factor 10: middle 170.648% largest 639.810% by lot mean 184.819%
+   17 prices, lucky middle 49.285% largest 4343.478% by lot mean 879.912%
+no champion 75
+   any strict price, kind choice of average-best view: unbounded in 16 | finite ones (np.float64(0.0), np.float64(1.0))
+   lucky average-best view: plain prices middle 0.000% largest 14.799% by lot mean 1.091% | factor 2: middle 0.000% largest 10.000% by lot mean 1.802% | factor 10: middle 16.100% largest 508.475% by lot mean 29.078%
+   unlucky average-best view: plain prices middle 15.804% largest 67.901% by lot mean 18.318% | factor 2: middle 10.000% largest 28.571% by lot mean 9.212% | factor 10: middle 163.666% largest 639.810% by lot mean 194.058%
+   17 prices, lucky middle 11.078% largest 4343.478% by lot mean 407.864%
+all 188 188
+   any strict price, kind choice of average-best view: unbounded in 16 | finite ones (np.float64(0.0), np.float64(1.0))
+   lucky average-best view: plain prices middle 0.000% largest 14.799% by lot mean 0.782% | factor 2: middle 0.000% largest 10.000% by lot mean 1.292% | factor 10: middle 0.000% largest 508.475% by lot mean 20.848%
+   unlucky average-best view: plain prices middle 0.000% largest 67.901% by lot mean 13.134% | factor 2: middle 0.000% largest 28.571% by lot mean 6.605% | factor 10: middle 0.000% largest 639.810% by lot mean 139.133%
+   17 prices, lucky middle 0.000% largest 4343.478% by lot mean 292.425%

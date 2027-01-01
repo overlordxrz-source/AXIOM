@@ -48,7 +48,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**PC, branch pc2/start (31 December):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. Now: VIEWPRICE. **Mac, 30 December, 20:03:**
+**PC, branch pc2/start (31 December):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. VIEWPRICE: closed. **Mac, 30 December, 20:03:**
 Astra writes the main folder. Pricing stopped, BUYMAP unreviewed.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 

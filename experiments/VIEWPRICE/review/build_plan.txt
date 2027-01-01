@@ -1,0 +1,13 @@
+EXPLORATORY, fixed before build.py was written or run.
+Seen before: everything in results/VIEWPRICE (also champion by gap to the comb and by yes worlds for ALL kinds, so "gap" has no clean held-back half) and read_kinds.log (champions are rarer among the common, little symmetric kinds).
+Halves: kinds sorted by f, shuffled with seed 7; first 94 to choose, last 94 held back and scored once.
+Features (all computed from the question alone, same for every renaming by xors):
+ yes (min of both), symmetry (number of affine maps that keep the question, from the exact size), degree (of the xor polynomial, lower one of f / with linear part ignored),
+ top (largest |correlation| with one xor), nonzero (number of xors with a correlation), levels (number of different |correlations|),
+ flat2, flat3, flat4 (number of pieces of 4, 8, 16 worlds with one answer, all xor pieces), bigflat (largest piece with one answer), shift (largest |autocorrelation|),
+ gap (least average price - comb; needs the full search, so it is no explanation; listed separately).
+Rule A (my guess, no choosing except the cut): champion if symmetry >= cut; cut chosen on the first half.
+Rule B: best single feature with one cut, chosen on the first half (without gap). Rule C: best two-step tree of these (cut, then one cut in each side), first half. Rule G: gap <= cut.
+Score: share right on the held-back half, against always saying the commoner answer; also area under the curve for every single feature on both halves, and share right by lot (weighted by exact size).
+Forecast: A .68, B .70, C .70, G .75 held back, plain guess .60. Useful only if at least .10 above the plain guess.
+Fri Jan  1 02:28:04 FLEST 2027

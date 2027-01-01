@@ -1,0 +1,5 @@
+4 things: 46 different sets, 0 s
+trials 52 kinds 38 {'same': 28, 'CLASH': 4, 'overlap': 6}
+{('same', 'champion'): 28, ('CLASH', 'clash'): 4, ('overlap', 'one view, way changes'): 6}
+lucky {0.001: (35, 35, 0.295), 0.01: (18, 18, 0.154), 0.05: (3, 3, 0.028), 0.1: (2, 2, 0.027)} (clash kinds, all kinds, by lot) with plain-price loss above
+unlucky {0.001: (41, 67, 0.673), 0.01: (41, 67, 0.673), 0.05: (30, 51, 0.529), 0.1: (29, 46, 0.485)} (clash kinds, all kinds, by lot) with plain-price loss above

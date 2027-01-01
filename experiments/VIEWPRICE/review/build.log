@@ -1,0 +1,9 @@
+pieces of 4, 8, 16 worlds: {2: 1240, 3: 620, 4: 62}
+always 'True'                                                first half 0.606 | HELD BACK 0.596 | held back by lot 0.355
+always 'no' by lot, held back: 0.645
+A symmetry: symmetry > 26.0                                  first half 0.777 | HELD BACK 0.681 | held back by lot 0.684
+B best single: symmetry > 26.0                               first half 0.777 | HELD BACK 0.681 | held back by lot 0.684
+G gap (needs the search): gap <= 38.0                        first half 0.777 | HELD BACK 0.670 | held back by lot 0.611
+C two steps                                                  first half 0.872 | HELD BACK 0.670 | held back by lot 0.698
+   C: yes > 13.5 | below: ((0.9, np.float64(14.0), True), 'shift') | above: ((0.8409090909090909, np.float64(40.0), True), 'symmetry')
+area under the curve (first half, held back): {'yes': (0.32, 0.43), 'symmetry': (0.83, 0.75), 'degree': (0.53, 0.57), 'top': (0.57, 0.69), 'nonzero': (0.55, 0.51), 'levels': (0.38, 0.53), 'flat2': (0.75, 0.64), 'flat3': (0.79, 0.71), 'flat4': (0.61, 0.59), 'bigflat': (0.64, 0.6), 'shift': (0.79, 0.78), 'gap': (0.16, 0.25)}
