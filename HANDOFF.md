@@ -27,7 +27,7 @@
 - *Practice with the right pairs supplied:* X12, X14: matching +13 points, mainly for practised items; X16: does not carry.
 - *Method supplied by us:* X1, X1c, X7, E001 to E003b: carrying over saves a lot. Cheap to check: trying everything wins.
 - *Inside the local language model:* INNER1, INNER2, LAYER1: not shown at the fixed step. INNER4, INNER5 (new laws): **yes, with caveats**, 6 to 9 tries to the nearest true relative of about 190, shared words 14 to 24. Use not tested.
-- *Made-up machines:* BOXES, STUDY1, FORM1, CHAIN1, [SEEK1](research/preregistrations/SEEK1.md): a plain model uses one fitting note by itself, two mostly when *told* the sort of link.
+- *Made-up machines:* BOXES, STUDY1, FORM1, CHAIN1, SEEK1, [FORM1_PLACEBO](results/FORM1_PLACEBO/READING.md): a plain model uses one fitting note by itself, two mostly when *told* the link.
 - *Whole chain, made-up world:* SHELF2: relative found, a quarter of the work. WAY1: the *way* of a near relative saves nothing.
 - *Rule told in another field's words, in view:* HOLE1: used (22 of 41, alone 11). SHELF4, READER1, THREE1: no better finder.
 - *Every fact in view, link not said* ([PURE1](research/preregistrations/PURE1.md) to 3): Haiku 0 of 8; link told 8; its form in own words 7; exact far sentence 4. [FAR1](research/preregistrations/FAR1.md): notes by writers who know no puzzle 0 of 36, own words 12 of 12; why: open
@@ -48,7 +48,7 @@
 - **Never done: one written attempt followed step by step, right path reached, then lost.**
 
 ## NOW
-**PC, branch pc2/start (31 December):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. FORM1_PLACEBO: runs. THINKPRICE done. **Mac:** Astra writes the main folder.
+**PC, branch pc2/start (31 December):** Claude writes here, Astra on the Mac. [Owner's words](research/directives/2026-12-30_CONTINUE_ON_PC_AND_LEAN.md). Use `python`. FORM1_PLACEBO, THINKPRICE done. **Mac:** Astra writes the main folder.
 **In force** ([21:46](research/directives/2026-12-26_ACTUAL_ATTEMPTS_AT_DISCOVERY.md)): **F010 paper work is stopped**; the owner publishes. Real attempts. [Autonomy and its limits](research/directives/2026-12-26_EVERYTHING_YES.md).
 
 **Parked:** FAR2, second crossing design, source review of INTERACT, made-to-measure following and all previously blocked work. OEIS1 paused, no further judging or disclosure of counts. X13, X15, I-2, I-3, fair Ding training and package v4 rest. No spending, downloads or publication.
