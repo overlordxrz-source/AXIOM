@@ -1,0 +1,12 @@
+C:\Users\ovrlrd\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\ovrlrd\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\FARCHECK\check.py:35: RuntimeWarning: Mean of empty slice
+  print("far " if far else "near", f"links judged {np.mean([r['n'] for r in Q]):.0f}, carry over {np.mean([r['true'] for r in Q]):.2f} |", " ".join(f"{k} {m:.3f}" for k, m in zip(cols, M.mean(0)))); B = M[rng.integers(0, len(M), (4000, len(M)))].mean(1)
+seen shuffle 86888 papers, 5798 words, 0 homes [] | checkers 50
+Traceback (most recent call last):
+  File "C:\Users\ovrlrd\Downloads\AXIOM_CONTINUE_2026-12-30\AXIOM\experiments\FARCHECK\check.py", line 35, in <module>
+    print("far " if far else "near", f"links judged {np.mean([r['n'] for r in Q]):.0f}, carry over {np.mean([r['true'] for r in Q]):.2f} |", " ".join(f"{k} {m:.3f}" for k, m in zip(cols, M.mean(0)))); B = M[rng.integers(0, len(M), (4000, len(M)))].mean(1)
+                                                                                                                                                                                 ~~~^^^^^^^^^^^^^^^^^
+TypeError: 'numpy.float64' object is not iterable
