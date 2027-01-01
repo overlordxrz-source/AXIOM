@@ -1,0 +1,12 @@
+clean build True AxiomCompare
+refused at FixedCompare | a local name in the namespace Fixed hides the statement | FixedCompare.lean:4:0: error: price_matters_at_four does not prove PriceMattersAtFour
+refused at FixedProof | a local BestWay and Strict hide the real ones (the statement itself is already finished) | FixedProof.lean:176:102: error: Function expected at
+  BestWay
+but this term has type
+  Nat
+
+Note: Expected a function because this term is being applied to the argument
+  phi
+FixedProof.lean:186:2: error: No goals to be solved
+FixedProof.lean:269:8: error: declaration uses `sorry`
+refused at finished files | a fake Lean package in the build folder, and a false axiom | FixedProof added or changed: Lean, Lean.lean, Lean.olean

@@ -11,3 +11,5 @@
 **Held as proved only if** the checker of formal/VC accepts both with the three standard axioms, the replay agrees, and wrong versions are refused ("three" replaced by "four" in 2; only one price in 1). If only one is proved, only that one is claimed.
 **Forecasts:** 1 proved .95, 2 proved .8.
 **Not claimed:** novelty; anything about shared structure, other numbers of things, or how much is lost.
+
+**Outcome (1 January 2027):** both proved, [reviewed](../reviews/REVIEW_FIXEDPRICE.md), stands with caveats; the effect is small. [Result](../../formal/VC/README.md).

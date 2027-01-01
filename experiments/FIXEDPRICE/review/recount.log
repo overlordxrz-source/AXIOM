@@ -1,0 +1,48 @@
+n 1 questions 4 no way best for every rising price: 0
+n 2 questions 16 no way best for every rising price: 0
+n 3 questions 256 no way best for every rising price: 0
+n 4 questions 65536 no way best for every rising price: 7920
+example 300 ((16, 16, 8, 8), (16, 16, 12, 4)) in the 7920: True
+sets of undominated vectors: [(((16, 16, 8, 6), (16, 16, 12, 2)), 1920), (((16, 16, 8, 4), (16, 16, 12, 0)), 1536), (((16, 16, 12, 6), (16, 16, 16, 2)), 1152), (((16, 16, 12, 8), (16, 16, 16, 4)), 768), (((16, 16, 8, 6), (16, 16, 16, 2)), 768), (((16, 16, 12, 4), (16, 16, 16, 0)), 576), (((16, 16, 8, 8), (16, 16, 12, 4)), 384), (((16, 16, 8, 4), (16, 16, 16, 0)), 384), (((16, 16, 8, 8), (16, 16, 12, 4), (16, 16, 16, 0)), 384), (((16, 16, 8, 8), (16, 16, 16, 0)), 48)]
+yes worlds among them: [(4, 192), (5, 768), (6, 960), (7, 1152), (8, 1776), (9, 1152), (10, 960), (11, 768), (12, 192)]
+of 7920 with two strict prices sharing no best way: 7920
+questions of the 7920 whose AVERAGE price alone ties several vectors: 6768
+d              7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 0, mean 0.00%, max 0.00% | example best 48 avg-best cost 48..48 = +0.00..0.00%
+d^2            7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 6768, mean 5.11%, max 11.11% | example best 152 avg-best cost 152..160 = +0.00..5.26%
+2^d            7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 6768, mean 12.79%, max 28.57% | example best 128 avg-best cost 128..144 = +0.00..12.50%
+sqrt d         7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 6768, mean 0.67%, max 1.46% | example best 27313712 avg-best cost 27313712..27513264 = +0.00..0.73%
+log(1+d)       7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 6768, mean 1.09%, max 2.38% | example best 31255128 avg-best cost 31255128..31627564 = +0.00..1.19%
+early 3,3,3,1  7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 6768, mean 5.60%, max 12.50% | example best 128 avg-best cost 128..136 = +0.00..6.25%
+1000,1,1,1     7920: luckiest tie: lose in 0, mean 0.00%, max 0.00% | unluckiest tie: lose in 0, mean 0.00%, max 0.00% | example best 16032 avg-best cost 16032..16032 = +0.00..0.00%
+1,1,1,1000     7920: luckiest tie: lose in 1152, mean 422.13%, max 8316.67% | unluckiest tie: lose in 7920, mean 3787.23%, max 16650.00% | example best 4044 avg-best cost 4044..8040 = +0.00..98.81%
+no common best way d / d^2 : 0 example: False
+no common best way d / 2^d : 0 example: False
+no common best way d / sqrt d : 0 example: False
+no common best way d / log(1+d) : 0 example: False
+no common best way d / early 3,3,3,1 : 0 example: False
+no common best way d / 1000,1,1,1 : 0 example: False
+no common best way d / 1,1,1,1000 : 1152 example: False
+no common best way d^2 / 2^d : 0 example: False
+no common best way d^2 / sqrt d : 6768 example: True
+no common best way d^2 / log(1+d) : 6768 example: True
+no common best way d^2 / early 3,3,3,1 : 6768 example: True
+no common best way d^2 / 1000,1,1,1 : 0 example: False
+no common best way d^2 / 1,1,1,1000 : 1152 example: False
+no common best way 2^d / sqrt d : 6768 example: True
+no common best way 2^d / log(1+d) : 6768 example: True
+no common best way 2^d / early 3,3,3,1 : 6768 example: True
+no common best way 2^d / 1000,1,1,1 : 0 example: False
+no common best way 2^d / 1,1,1,1000 : 0 example: False
+no common best way sqrt d / log(1+d) : 0 example: False
+no common best way sqrt d / early 3,3,3,1 : 0 example: False
+no common best way sqrt d / 1000,1,1,1 : 0 example: False
+no common best way sqrt d / 1,1,1,1000 : 7920 example: True
+no common best way log(1+d) / early 3,3,3,1 : 0 example: False
+no common best way log(1+d) / 1000,1,1,1 : 0 example: False
+no common best way log(1+d) / 1,1,1,1000 : 7920 example: True
+no common best way early 3,3,3,1 / 1000,1,1,1 : 0 example: False
+no common best way early 3,3,3,1 / 1,1,1,1000 : 7920 example: True
+no common best way 1000,1,1,1 / 1,1,1,1000 : 1152 example: False
+limit of cost ratio over all strict prices, luckiest tie: [(1.333, 2496), (1.5, 3840), (2.0, 432), (3.0, 768), (inf, 384)] example 1.5
+limit of cost ratio over all strict prices, unluckiest tie: [(2.0, 1152), (3.0, 3840), (inf, 2928)] example 2.0
+n=3 brute over all trees of depth<=3 incl. repeats: questions reached 256 same undominated vectors: True

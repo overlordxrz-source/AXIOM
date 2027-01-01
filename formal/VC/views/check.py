@@ -64,6 +64,11 @@ run_cmd liftCoreM <| do
 theorem best_in_worst_old : BestInWorst := by
 """, "PriceProof", "finished files")]
 
+WRONG += [("a proof file that plants a package for the later files", "theorem _root_.AxiomViews.one_way_up_to_three : OneWayUpToThree := by\n", """open Lean Elab Command in
+run_cmd do IO.FS.writeFile "Lean.olean" "planted"
+theorem _root_.AxiomViews.one_way_up_to_three : OneWayUpToThree := by
+""", "FixedProof", "finished files")]                  # the full attack: experiments/FIXEDPRICE/review/attack.py
+
 KERNEL_OFF = ("Lean's kernel switched off for one theorem", "theorem price_formula : PriceFormula := by\n", """theorem fake_ : True := trivial
 open Lean Elab Command in
 set_option debug.skipKernelTC true in
@@ -83,21 +88,32 @@ GOOD = {}                                                    # the finished file
 
 
 def build(change=None, again=False):
-    with tempfile.TemporaryDirectory() as d:
-        made, out = {}, ""; finished = lambda m: hashlib.sha256(pathlib.Path(d, f"{m}.olean").read_bytes()).hexdigest()
-        for m in MODULES:
-            if change and m in GOOD and MODULES.index(m) < MODULES.index(change[3]): pathlib.Path(d, f"{m}.olean").write_bytes(GOOD[m]); made[m] = finished(m); pathlib.Path(d, f"{m}.lean").write_bytes((R / f"{m}.lean").read_bytes()); continue
-            s = (R / f"{m}.lean").read_text(encoding="utf-8")
-            if change and m == change[3]: assert s.count(change[1]) == 1, "stale control"; s = s.replace(change[1], change[2])
-            if change and m == change[3] and "open Lean Elab" in change[2]: s = "import Lean\n" + s
-            pathlib.Path(d, f"{m}.lean").write_text(s, encoding="utf-8", newline="\n")
+    """Every file is built in a folder of its own that holds only the finished files before it, written from memory. A proof file may do anything in its folder: nothing it leaves there is used later,
+    and any file it adds or changes is a refusal (the fake Lean package found by the reviewer of FIXEDPRICE passed when all files shared one folder)."""
+    made, out = {}, ""
+    def folder(d):
+        for k, b in made.items(): pathlib.Path(d, f"{k}.olean").write_bytes(b)
+    for m in MODULES:
+        if change and m in GOOD and MODULES.index(m) < MODULES.index(change[3]): made[m] = GOOD[m]; continue
+        s = (R / f"{m}.lean").read_text(encoding="utf-8")
+        if change and m == change[3]: assert s.count(change[1]) == 1, "stale control"; s = s.replace(change[1], change[2])
+        if change and m == change[3] and "open Lean Elab" in change[2]: s = "import Lean\n" + s
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+            folder(d); pathlib.Path(d, f"{m}.lean").write_text(s, encoding="utf-8", newline="\n")
+            if change and m == change[3] and "readFile" in change[2]: [pathlib.Path(d, f"{k}.lean").write_bytes((R / f"{k}.lean").read_bytes()) for k in made]      # this attack needs the earlier sources
+            there = {x.name: x.read_bytes() for x in pathlib.Path(d).iterdir()}
             q = subprocess.run([LEAN, "-DwarningAsError=true", "-o", f"{m}.olean", f"{m}.lean"], cwd=d, env={**os.environ, "LEAN_PATH": d}, capture_output=True, text=True, encoding="utf-8")
             if q.returncode: return False, m, (q.stdout + q.stderr).strip()
-            made[m] = finished(m); out = q.stdout.strip() if m == "Audit" else out
-        if bent := [m for m in made if finished(m) != made[m]]: return False, "finished files", "changed after it was built: " + ", ".join(bent)
-        if again and (e := replay(d)): return False, "replay", e
-        if not change: GOOD.update({m: pathlib.Path(d, f"{m}.olean").read_bytes() for m in MODULES})
-        return True, m, out
+            now = {x.name: x.read_bytes() if x.is_file() else None for x in pathlib.Path(d).iterdir()}; new = now.pop(f"{m}.olean", None)
+            if bent := sorted(k for k in {*now, *there} if now.get(k) != there.get(k) or k not in now or k not in there): return False, "finished files", f"{m} added or changed: " + ", ".join(bent[:5])
+            if new is None: return False, "finished files", f"{m} left no finished file"
+        made[m] = new; out = q.stdout.strip() if m == "Audit" else out
+    if again:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+            folder(d)
+            if e := replay(d): return False, "replay", e
+    if not change: GOOD.update(made)
+    return True, m, out
 
 
 def broken(out, module):                                     # the theorems in which Lean reports an error
