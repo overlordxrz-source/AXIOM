@@ -1280,3 +1280,7 @@ Moved here 27 December 2026, 18:40 (shortened in HANDOFF): |**LOOP1** ([result](
 ## Shortened on 31 December 2026, noon (VC lines on PANEL and STARORDER)
 - [PANEL + TURN](results/PANEL/READING.md) inspect to refute. On 3x3 with six reads, fixed 1/9 vs adaptive 1/6.
 - [STARORDER](research/preregistrations/STARORDER.md) supplied stars at 7x error, fixed all pairs vs adaptive m log m for unrestricted weights.
+
+## Moved 1 January 2027 (from NOW)
+**Mac, 30 December, 20:03:**
+Astra writes the main folder. Pricing stopped, BUYMAP unreviewed.
