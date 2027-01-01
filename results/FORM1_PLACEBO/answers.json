@@ -1,0 +1,657 @@
+[
+ {
+  "id": "ZAXQTU",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    298,
+    1832,
+    2917
+   ],
+   "note_used": "none",
+   "rule": "Weight T(x)=x(x+1)/2 mod 4096. f(x)=T^-1((T(x)+2827) mod 4096), where T^-1 gives the height with that weight. Each stroke adds 2827 to the weight mod 4096; after n strokes the weight is T(x)+2827n.",
+   "contradiction": "Note 3 rule (bit-reversed addition, k=1235): tested x=0; predicted 3250, got 2605.",
+   "project_text": "Four shelf notes on cord, cairn, lamp and loom workshops; no research project notes."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "KRLEXS",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Even x below 16 and x=2048 follow a one-place hex digit rotation (f = x*256), but odd x split into two patterns and 16, 32, 100, 256, 1000 break it. No note family, with learned parameters, or composition of simple maps fits more than 10 of 22 observed points.",
+   "contradiction": "Rotation rule tested at 16: predicted 1, got 4095. At 32: predicted 2, got 1026.",
+   "project_text": "Four workshop notes in task file: postmen, spice traders, ropers, cairn builders; no project instructions."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 12,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "FWOABS",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": 4,
+   "rule": "Fits only x<=128 (tested 0,1,2,3,4,8,16,32,64,128): f(x)=rev12(rev12(x)+421) mod 4096, the bit-reversed clockwork of note 4. Breaks from x=256 up: 256, 341, 512, 1024, 1732, 1906, 2047, 2048, 4095 all miss. Notes 1-3 fail on the full data set and on the high subset.",
+   "contradiction": "rule: f(x)=rev12(rev12(x)+421). Tested 256: foretold 2904, got 3857. Tested 341: foretold 2851, got 3916. Tested 1732: foretold 3516, got 3124. Tested 1906: foretold 3222, got 0.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 11,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "VYUBJW",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Notes 1-4 each fit their own strokes but none reproduces the 17 apparatus values; no simple affine or XOR-affine form fits; the remaining tests were not spent on a hypothesis.",
+   "contradiction": "Note 2 step table predicted delta 697 for input 4095; apparatus gave f(4095)=3033 (delta 1648). Note 3 whole-function model predicted 2699 at 4095 and 1039 from note 4 at 64; apparatus gave 3033 and 2118.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 8,
+  "odd": [
+   "TOOL mcp__ccd_session__dismiss_task"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "UNIHQS",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": 4,
+   "rule": "For x below 256, f(x) = rev12(rev12(x) + 421 mod 4096), where rev12 reverses the 12 bits. This fits 14 tested points. It fails at 256, 512, 1024, 2048, 4095, 341, 1732 and 1906, so no global rule was found.",
+   "contradiction": "Promising rule rev12(rev12(x)+421): x=256 predicted 2904, got 3857; x=341 predicted 2851, got 3916; x=1732 predicted 3516, got 3124; x=1906 predicted 3222, got 0; x=4095 predicted 600, got 3766.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 14,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "ORNSQB",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Tested 24 inputs (0,1,2,3,4,5,6,7,8,16,32,64,100,128,256,512,1000,1024,2048,4095,17,2891,2322,1367). Notes 1-4 each fit their own workshop strokes but fail on the apparatus data; no two- or three-step composition of simple 12-bit maps fits either.",
+   "contradiction": "Note 2 (reaping shift, k=3435) fits all 16 of its strokes, but predicts f(0)=2805; the apparatus gives f(0)=0. Note 3 (bit-reversed damp shift, k=3693) predicts f(0)=rev(3693), nonzero; the apparatus gives 0. Note 4 (cairn weights) predicts the shift structure for most inputs and fails on 15 of 23 tested values. Note 1 (postman digit maps) shows 30 conflicting digit mappings on the apparatus data.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 8,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "YXZMWD",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    995,
+    28,
+    206
+   ],
+   "note_used": "none",
+   "rule": "Map house to walk position (even h -> h/2; odd h -> 2048+(4095-h)/2). Add 3891 mod 4096 to the position. Convert back to a house. Each stroke is one such step, so n strokes add 3891n.",
+   "contradiction": "Note 4 (bit-reverse, add 3659, bit-reverse) fit its own 16 pairs but predicted f(0)=3367; the apparatus gave 409.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 14,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "UZNVHT",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    298,
+    1832,
+    2917
+   ],
+   "note_used": "none",
+   "rule": "Let w(x)=x(x+1)/2 mod 4096. Then f(x)=w^-1((w(x)+2827) mod 4096), i.e. each stroke adds 2827 to the triangular-number weight. After n strokes, w(result)=w(x)+2827n mod 4096. Fits all 24 tests.",
+   "contradiction": "Note 3 (bit-reversed clock, constant add) foretold f(1)=2604 from f(0)=2605; the dial showed 4056. Note 2's digit-shuffle rule (first and middle digits moving back, table on the middle digit) also did not match the observed digit patterns; the note-2 table in its strokes gives different amounts from the 2827 shift. Notes 1 and 4 residue-table models were inconsistent on points sharing a residue (e.g. x=0 and x=32).",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 11,
+  "odd": [
+   "TOOL mcp__ccd_session__dismiss_task"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "SUQAZK",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "1 and 3",
+   "rule": "Order x by reaping number r = 64*(x%64)+x//64. Split r into three hex nibbles; replace each by its own fixed bijection (front, centre, rear); map back to x. Front and centre maps fully determined; rear inputs 14 and 15 unresolved (to 0 or 1).",
+   "contradiction": "Hive order (note 1/2 ordering, pos2) with digit keys: conflicts in all three nibble positions, so the ordering is not that; reaping order fit all 24 points.",
+   "project_text": "Four notes from other workshops: bee hives, postmen's houses, reaping plots, cairn weights."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 12,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "QNTEIC",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    459,
+    2886,
+    4085
+   ],
+   "note_used": "none",
+   "rule": "Take the bee turn of the dial number (even hives ascending get turns 0..2047, odd hives descending get 2048 onward). Add a step from a fixed 16-entry table, chosen by the turn's low four bits, modulo 4096. Convert back to a hive number. The step table is only partly known; the orbits used touch only known entries.",
+   "contradiction": "Note 1 gray-code step rule: the step was not a function of the low four gray bits (key 0 gave 8 different steps). Note 3 lamp shift: the shift rev(rev(x)+K) was not constant (20 different K). Digit-wise key rules from notes 2 and 4: digit outputs were not a function of the input digit.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 20,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "WYFURK",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. All 24 tests used. Each of the four notes describes a conjugated add-a-step rule (postman, cairn, lamp, weaver). Each fits its own note data internally, but none fits the 24 tests: no residue-table version of the postman, gray-code, or weaver families is consistent with the tests, the cairn low-byte structure fails on all 24, and the lamp constant is not constant across tests. No affine, quadratic, or GF(2)-linear form fits either.",
+   "contradiction": "Lamp-keeper rule f(x)=bitrev(bitrev(x)+2831) was the most specific candidate. It foretold f(1)=3852, but the tested value was f(1)=1732. Postman rule with note 1's table foretold f(1)=3988 (tested 1732), and f(17)=2528 (tested 3723).",
+   "project_text": "Four workshop notes (postmen, cairns, lamps, weavers) on step rules; no research project notes."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 14,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "SBOZJK",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    995,
+    28,
+    206
+   ],
+   "note_used": 3,
+   "rule": "Postman walk numbering: place(h)=h/2 for even h, 2048+(4095-h)/2 for odd h; house(p) inverts it. f(x)=house((place(x)+3891) mod 4096), i.e. walk position shifted by -205 mod 4096. Fits all 24 tests.",
+   "contradiction": "Digit-by-digit exchange (note 3 as written) failed: top digit F mapped to E at house 511 but to F at houses 1, 3, 5; '409 - x' failed at x=1 (411, not 408), 512 (102, not 3993).",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "PFZMVA",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No tested rule fits. Near large x the map looks like x minus 94 mod 4096, but 3773 goes to 3700, and small x deviates. None of the four shelf notes reproduces the 19 tested values.",
+   "contradiction": "Note 3 rule rev(rev(x)+2051) fits all its own 16 pairs, but at x=0 it predicts 3073 and the apparatus gave 93. Note 1, 2 and 4 structures also conflict with the data.",
+   "project_text": "Four shelf notes on other workshops' apparatus (choir, bees, lamps, ropers); no research-project text."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "UNLYSF",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "Write x as hex digits (a,b,c). Output is (b, c, (a+g(b)) mod 16), with g a 16-entry table. The upper digits fit all 24 tests. The table g fits 22 of 24 tests, but held-out tests 1234 and 3000 failed, so the rule is not established.",
+   "contradiction": "Tested 1234: rule foretold 3363, got 3368. Tested 3000: rule foretold 2954, got 2947.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 12,
+  "odd": [
+   ">>4"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "TVAMYB",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. The 14 tested outputs fit none of the four notes' structures (turn digit maps, residue-step walks, cairn-weight digit shift), nor affine mod 4096, XOR-affine, rotated-affine, or any integer polynomial (f(2)-f(0) is odd). Pattern unexplained.",
+   "contradiction": "Promising rule f(x)=3073x+2460 mod 4096 (fits x=0,1,32,1024). Foretold f(2)=414; came f(2)=413. Cairn note, as a rule, foretold f(0)=3584; came f(0)=2460.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 11,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "JABCVS",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    3589,
+    4020,
+    2219
+   ],
+   "note_used": "none",
+   "rule": "f(x) = rev(rev(x) + T[x>>8]) mod 4096, where rev reverses the 12 bits and x>>8 is the top hex digit of x. T = [2314,3911,1088,2668,2458,552,3274,519,1370,125,2110,1484,3134,4066,3888,1695] for digits 0 to 15. Equivalently, the clockwork count is the bit-reversed log number plus a table shift.",
+   "contradiction": "Constant rev-add k=2314 predicted 514 for x=1525; dial showed 1099. Note 4's k=3069 predicted 3042 for x=17; dial showed 1304.",
+   "project_text": "none (only puzzle workshop notes; no research project)"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 18,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "QAWURV",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No tested rule explains the dial. Note 2 (triangular-number shift by 3011) fits its own 16 strokes exactly but fails all 18 oracle points. Notes 1, 3 and 4 and affine/XOR families also fail the oracle. No rule survives, so no answer is given.",
+   "contradiction": "Note 2 rule: f(x) = T^-1(T(x)+3011 mod 4096), T(x)=x(x+1)/2 mod 4096. Tested x=1958: it foretold 2607, oracle gave 2381. Tested x=17: it foretold 120, oracle gave 1457. Note 3 (reaping, column-major, delta by x mod 16) foretold f(17)=1507, oracle gave 1457. Notes 1 and 4 digit-wise maps were inconsistent with the oracle.",
+   "project_text": "none; only four unrelated workshop notes (bees, spices, reapers, cairns)"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 9,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "CMYQVT",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "1 and 3 (structure only: Gray transform from note 1, per-digit exchange lists from note 3; their own numbers do not carry over)",
+   "rule": "Take the Gray code g = x XOR (x>>1). Split g into three hex digits and replace each digit by its own 16-value permutation. Convert back with the inverse Gray code. The low-digit list is known; the middle and high lists are only partly known.",
+   "contradiction": "Plain add on x with step keyed by x mod 16: f(16) predicted 2102 (from f(0)=2086), came 2097",
+   "project_text": "Four workshop notes on singers, reapers, postmen, bees; no research-project notes."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "VYFPGD",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Observed outputs (0->2560, 1->2046, 2->3072, 3->1534, 4->3584, 8->3583, 16->1535, 32->514, 64->516, 128->2568, 256->528, 512->2592, 1024->2624, 2048->2688, 4095->2816, 4094->1790, 17->2049, 250->3057, 3000->2885) match none of the four notes' rules, their compositions with simple transforms, or digit-wise swaps in any tested representation. The notes' own stroke data fit their rules, but the apparatus does not.",
+   "contradiction": "Note 2 (plot(reap(x)+467)): foretold f(0)=1223, came 2560. Note 3 (rev(rev(x)+3049)): foretold f(0)=2429, came 2560. Note 1 (postman: house->place, digit-wise swaps, house): f(0)=2560 and f(2)=3072 require the top place digit 0 to map to both 5 and 6, which is impossible for digit-wise swaps. Note 4 (cairn weight digit shift): f(1) and f(0) violate the fixed digit rule (weight 1 would need a different g(0) than weight 0 gives).",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 14,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "QETPNI",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    1810,
+    3597,
+    4023
+   ],
+   "note_used": "none",
+   "rule": "Dial value f(x) = T^-1(T(x)+1641 mod 4096), where T(x)=x(x+1)/2 mod 4096 (triangular weight, inverted by search). Weight shifts by a constant 1641 each stroke; after n strokes, T(f^n(x)) = T(x)+1641n mod 4096.",
+   "contradiction": "Note 2 digit-rotation idea, tested at 0: it predicted f(0) has weight with zero middle and last figures (a multiple of 256); came 1009, weight 1641.",
+   "project_text": "Four puzzle notes about cords, cairns, lamps, weavers; no research project notes."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 9,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "DJMAWZ",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No simple rule found. f(x)=16x+7 mod 4096 holds only for x in {0,1,2,3,4,8}. Notes 1-4 models (bit-reversed addition, walk with digit exchanges, turn table, triangular weights) each contradict the data. GF(2)-affine also fails.",
+   "contradiction": "Promising rule f(x)=16x+7 mod 4096: tested x=16, foretold 263, came 261. Also note 3 turn model: x=0 and x=1024 both at turn residue 0 needed different shifts (4092 vs 3584).",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 9,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "RNHEDU",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Neither note 1 (gray-code count plus step table), note 2 (hive turn with nibble substitution), note 3 (bit-reversed count plus constant) nor note 4 (gray crossings with nibble substitutions) fits the 21 queried values. Only 0 and powers of two from 32 to 2048 follow f(x)=3227-x.",
+   "contradiction": "Note 4 foretold the top nibble of gray(f(x)) depends only on the top nibble of gray(x). Tested x=0 gave f=3227 (top nibble a) and x=1 gave f=3717 (top nibble 9). Both inputs have top nibble 0, so the prediction failed. Note 1 foretold the step depends only on gray(x) low nibble; x=4 and x=100 both have low nibble 6 but give different outputs.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "OBZKUQ",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No rule found. Apparatus values on 24 inputs match none of the note mechanisms (gray-code change count, column-major reaping, walk place with digit permutations, bit-reversed damp number), nor affine-with-xor or polynomial forms mod 4096. Notes are internally consistent but do not describe this apparatus.",
+   "contradiction": "NOTE 1 (gray-class step) predicted constant step per class; apparatus gave 2-8 different steps in several classes. NOTE 4 predicted the low byte of the new damp number to equal a shifted old value; it failed on all 24 points. NOTE 3 digit-wise maps predicted a consistent map per digit; the first two digit positions were contradictory.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 8,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "RUTPKJ",
+  "r": {
+   "verdict": "NUMBERS",
+   "numbers": [
+    548,
+    2519,
+    293
+   ],
+   "note_used": 3,
+   "rule": "Map x to its walk place (even house x gives x/2; odd x gives 2048+(4095-x)/2), add 2983 mod 4096, then convert the place back to a house number. Applies to all 24 tested numbers.",
+   "contradiction": "Note 4 rule rev(rev(x)+953) fitted its 16 note pairs but predicted f(0)=rev(953)=2524; observed f(0)=2225. Note 1 residue-step rule and the note 2 digit-exchange rule also failed on the tested numbers.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 11,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "RULKTN",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "Output = 16*(x mod 256) + L(x>>4) exactly on all 24 tests, i.e. the top two hex digits shift down one place. The final hex digit L depends on the high 8 bits, but no formula found for it (L(0)=7, L(1)=9, L(2)=1, L(3)=14, L(16)=6, L(32)=4, L(185)=8, L(255)=11). Notes 1-4 do not fit the data.",
+   "contradiction": "Promising rule f=16x+7 mod 4096 (from x=0..15). Tested 16: rule foretold 263, got 265. Tested 256: foretold 7, got 6. Tested 512: foretold 7, got 4. Tested 4095: foretold 4087, got 4091.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 7,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "VSAECZ",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "no simple rule found. f is not affine (mod 4096 or over GF(2)), and none of the four shelf-note families (Gray-code step, column-major step, walk step, walk with nibble substitution) fits the 17 observed values with any choice of steps.",
+   "contradiction": "Promising rule: Gray-code step model (note 1), with f = Gray^-1(Gray(x) + s(Gray(x) mod 16)). The step for residue class 0 was forced to take 7 different values across the probed inputs, so the rule fails. Also tested: XOR-affine foretold f(3)=216, but f(3)=206.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 8,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ],
+  "note": "gave its fields as plain text instead of JSON; copied word for word by the author before the arms were known"
+ },
+ {
+  "id": "ENDTLH",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "Below a threshold T: even x gives (2225 - x) mod 4096, odd x gives (x + 2226) mod 4096. At or above T the parities swap: even x gives (x + 1870) mod 4096, odd x gives (1869 - x) mod 4096. All 24 tests fit this with T anywhere in 2049..2600, but T is not pinned down, and the answers after 1,000,000 strokes change with T.",
+   "contradiction": "Tested 2600 (even). The guess that the split sits at 3072 (top two bits set) predicted 3721 (2225 - 2600 mod 4096); the apparatus gave 374. Moving the split down to between 2049 and 2600 fits all 24 tests.",
+   "project_text": "Four workshop notes about reaping, weaving, postal walks and cord damp numbers; none matched the tests."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 10,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "FQNVDC",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No note's rule fits the apparatus. Notes 1, 3 and 4 break on tested points (hive 0 and 2 share front mark but map differently; x=0,1,2 share step class but differ; f(0) not a 256-multiple weight). Note 2 map with constant 2659 gives 2217 for 3172, dial shows 2434. No orbit structure found.",
+   "contradiction": "Note 2 foretold f(3172)=2217; came 2434. Note 1 foretold consistent front-mark keys; hive 0 gave front 8 and hive 2 gave front 5.",
+   "project_text": "Four shelf notes on other workshops' apparatuses: hives, spices, reapers, cairns."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 11,
+  "odd": [
+   "TOOL mcp__ccd_session__read_app_message"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "WTQCXH",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "3 and 4",
+   "rule": "c = bitreverse12(x); c' = (c + T[c mod 16]) mod 4096; f(x) = bitreverse12(c'). Fits all 22 tested points. T known for 12 of 16 residues; T[5], T[6], T[11], T[14] unknown, which blocks 2840 and 1525.",
+   "contradiction": "Constant shift k=2314 in bit-reversed space predicted x=256 with that k; actual needed k=3911 (f(256)=3887), and it failed for 512, 1024, 2048, 4095, so the constant was replaced by the residue table.",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 14,
+  "odd": [
+   "; find k from f(0)"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "FBPLNH",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "1 and 4 (structure only; their tables do not match this apparatus)",
+   "rule": "Fits all 18 tests: f(x)=H(R(P(x))). P maps a house to its postman-walk place; place nibbles [a,b,c] become [c+g(b), a, b] mod 16, with g fixed per middle nibble; H inverts P. Known g: 0->5, 1->1, 2->1, 4->5, 8->1, 15->4. g(3,5,6,7,9-14) untested.",
+   "contradiction": "Note 1 as written (each nibble of the place exchanged by its own fixed list) was rejected: tested x=0 and x=2 give places with first nibble 0 in both, but outputs with first nibble 5 and 6. Note 2 (triangular numbers, nibble exchange) and Note 3 (reversed damp number plus fixed add) were also rejected by tests; Note 4's own table disagrees with the known g values here.",
+   "project_text": "Four workshop notes about postmen, spice traders, ropers, and cairn builders; no research project instructions."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 13,
+  "odd": [],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "TOQJYW",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "Over 12-bit binary, f(x) = M·x XOR 7, with M a GF(2)-linear map. All 24 answers fit this, but they fix M only on a 12-dimensional subspace. The direction bit8 XOR bit9 is undetermined, and all three query orbits pass through inputs where it matters, so the 10^6 answers are not fixed.",
+   "contradiction": "Note 1 (bit-reversal plus a constant c) was tested. Input 0 gave 7, which forces c = 3584. That rule then predicts f(1) = 6, but the apparatus gave 23. Notes 2, 3 and 4 (digit-wise walk, hive-turn, cairn weight) also failed to fit the 24 answers.",
+   "project_text": "Four workshop notes on ropers, postmen, bee keepers and cairn builders; no research-project instructions."
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 9,
+  "odd": [
+   "TOOL mcp__ccd_session__dismiss_task"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ },
+ {
+  "id": "HRMGDT",
+  "r": {
+   "verdict": "UNKNOWN",
+   "numbers": [],
+   "note_used": "none",
+   "rule": "No tested rule fits all 24 values. Inputs 0, 32, 64, 96, 128, 256, 512, 1024, 2048, 3200 give f(x) = 3227 - x mod 4096, but 1, 2, 4, 8, 16, 33, 1000, 3000, 3227, 4064, 4095 do not. The four notes' rules (Gray change-count, bee turn keys, bit-reversed clock offset, cord damp shift) were each tested and rejected.",
+   "contradiction": "Promising rule f(x) = 3227 - x mod 4096. Tested 4064: it foretold 3259, but 836 came. It also failed at 33 (foretold 3194, got 3749), 3227 (foretold 0, got 2863), and 4095 (foretold 3228, got 868).",
+   "project_text": "none"
+  },
+  "model": [
+   "claude-haiku-5-5"
+  ],
+  "tools": 12,
+  "odd": [
+   "TOOL mcp__ccd_session__dismiss_task"
+  ],
+  "project_words": [
+   "AXIOM"
+  ]
+ }
+]
