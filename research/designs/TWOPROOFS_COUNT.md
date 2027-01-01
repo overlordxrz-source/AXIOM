@@ -19,3 +19,13 @@ Overlap: repeats the subject of GROUPS1 (needed facts shared between theorems) a
 If 1 or 3 misses: a line in the list, and the question rests. If both hold: registration with forecasts, half the chapters kept unseen, and as rivals "the proof with fewer own steps", "the one with fewer cited facts" and a count of cited facts already in K.
 
 **Already foreseeable, so no finding:** that the cheapest proof *can* change with K follows from the prices by arithmetic. What is not known is how often and how much in proofs by people.
+
+## Change of material, 1 January 2027, 17:30 GMT or so, before any data were seen
+The owner has not answered about the download and asked to go on, so the count is made first on **Lean's core library (Init, Std), installed on this PC with Lean**. Nothing is downloaded. Overlap: the library was read before by X18, GROUPS1, LIVE1 and gate C (there "copies" were thrown out); new: the copies are the subject. Used material, so whatever comes out is exploratory. Metamath stays the better second collection, if the owner says yes.
+- **Same statement:** the same expression up to names of bound variables and universe names, compared by Lean. Names of theorems are not looked at. Theorems that Lean makes by itself are left out; what such helpers cite counts for the theorem that uses them.
+- **Different proofs, as above:** neither rests on the other, directly or through others; at most .8 of the cited facts shared (shared / all cited by either). If both cite nothing, they count as the same proof.
+- **Prices, two ways that must agree:** (a) every fact still to be proved costs 1; (b) it costs the number of different sub-expressions in its proof. Programs wrote many of these proofs (simp, omega), so (b) is no human effort.
+- **Parts:** the folders two levels deep (Init.Data.List, Std.Data.HashMap, ...). Of the parts with at least 50 theorems 20 are drawn (seed 1).
+- One pair a statement: with three or more proofs, the two first in the library.
+- **Stops unchanged:** at least 200 pairs; the cheapest proof changes in at least a fifth of them; the best fixed choice loses at least 5%, under (a) and under (b).
+- **Forecasts:** 200 pairs .35; if so, changes in a fifth .5, loss of 5% .35.
