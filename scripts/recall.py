@@ -8,6 +8,7 @@
                                 RUN THIS BEFORE RECOMMENDING OR STARTING ANYTHING: closed lines, nearest work, work linked to it, open questions it touches
   recall.py all                 writes everything in one line each to scratch/ALL.txt (about 25,000 tokens): READ IT once per session before new work,
                                 a reader sees what a search misses (36 of 36 against 15 of 36)
+  recall.py known               the same list in short lines (about 17,000 tokens), for a Claude that cannot open this folder, such as the project chat
   recall.py links NAME          what this result rests on and what was built on it later
   recall.py open                open questions: which are ready, which wait and for what, which are blocked
   recall.py unlocks NAME        which open questions needed this result
@@ -463,6 +464,27 @@ def whole():
     print(f"Written: {os.path.join(ROOT, WHOLE)} ({len(text) // 4000},000 tokens or so, {len(rows)} experiments).\nNow READ THAT FILE COMPLETELY, in parts if the reader cuts it. A grep over it is a search again and misses reworded work.")
 
 
+def known(wide=140):
+    """everything in one short line each, for a Claude that cannot open this folder (results/WORDS1: with this alone it knew 8 of 8 old ideas and both new ones)"""
+    lines, _ = the_map()
+    cut = lambda t, n: t if len(t := " ".join(t.split())) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+    def ran(t):
+        m = re.search(r"(Haiku|Sonnet|Opus)\D{0,3}(\d[\d,]*)?", t or "")
+        return f" [{m[1]}{' ' + m[2] if m[2] else ''}]" if m else ""
+    out = ["AXIOM, EVERYTHING ALREADY DONE OR CLOSED, one line each. Made by scripts/recall.py known from commit " + git("log", "-1", "--format=%h of %ad", "--date=format:%d %b %Y %H:%M").strip() + ".",
+           "Hold every idea, question and wish of the owner against this list BEFORE you answer or ask for a run, also when it comes in everyday words and names nothing. If it stands here in other words, open with that: what was done, what came out, what would be new. If it does not stand here, say that the list does not have it. Lines are shortened: have the note read before you rely on one. Brackets: Claude model and number of runs.",
+           "Not in the list: work on the owner's Mac after 30 December 2026, 22:16, and chats in other accounts.", "", "CLOSED, only the owner reopens; what a safety filter stopped is not asked again:"]
+    out += [f"{e['name']}: {cut(e['what'], wide)} > {cut(e['why'], wide)}" for e in lines]
+    last = None
+    for d in sorted(experiments(), key=lambda d: d["question"]):
+        if d["question"] != last:
+            last = d["question"]
+            out += ["", f"{last}:"]
+        out.append(f"{d['id']} ({d['status']}{'' if d['reviewed'] else ', not reviewed'}){ran(d.get('ran'))} {cut(d['tried'], wide)} > {cut(d['outcome'], int(wide * .85))}")
+    return "\n".join(out) + "\n"
+
+
 def not_read():
     p = os.path.join(ROOT, WHOLE)
     return not os.path.exists(p) or time.time() - os.path.getmtime(p) > 12 * 3600
@@ -660,6 +682,8 @@ def selftest():
     ok(500 < len(t) <= LIMIT and "## NOW" in t, "brief")
     ok("commits were made after" in t and "PAIRS1" in t, "the brief reads the facts from the files")
     ok(all(q in t for q in QUESTIONS), "all four questions stand in the brief")
+    k = known()
+    ok(len(k) < 120000 and all(d["id"] + " (" in k for d in experiments()) and all(e["name"] + ":" in k for e in the_map()[0]), "every experiment and every closed line stands in the short list")
     ok(nameless("# NEW1\nWe do this first.") and nameless("**Nearest tried:** nothing") and not nameless("**Nearest tried:** [X1](../experiment_reports/X1.md), different now: the solver brings the method") and not nameless("Nearest tried: nothing found, searched for black box, twin, decoy"), "a registration must name the nearest thing already tried")
     ok({"X1", "X1c"} & {d["id"] for d in tried("black box hidden lights-out puzzle supplied mechanism".split())}, "the nearest experiment is found")
     ok(not tried(["xqzzyv"]), "a made-up word finds no experiment")
@@ -771,6 +795,8 @@ def main(a):
             print("nothing near in the list; also try: python3 scripts/recall.py " + " ".join(a[1:]))
     elif a[0] == "before" and len(a) > 1:
         before(a[1:])
+    elif a == ["known"]:
+        print(known(), end="")
     elif a == ["all"]:
         whole()
     elif a[0] == "links" and len(a) == 2:
