@@ -1,0 +1,9 @@
+Written before any other file was opened (comments stripped).
+Setting: n yes/no positions, f any yes/no question on the 2^n worlds, a representation = any one-to-one relabelling s of the worlds,
+then a question tree that answers f. Price of a tree for rule phi = sum over all worlds of phi(number of questions asked there), phi: N -> N.
+1 BestForAll: if s allows the least plain total, then for every non-decreasing phi, s allows the least phi total. (The tree may differ from phi to phi: the statement chooses s first, tree after phi.)
+2 SameForStrict: for strictly rising phi, "s is best for phi" and "s is best for plain counting" are the same property.
+3 OneIdeaForAllPrices: a best s for one strict price and a best r for another strict price are the same idea (r = f-preserving relabelling after s after reorder/flip of positions).
+4 BestInWorst: if s is best for plain total and ANY relabelling has a tree never asking more than K, s also has a tree never asking more than K. (Not said: that the same tree is best on average and in the worst case.)
+5 RisingNotEnough: there is one example (n, phi non-decreasing, f) with two phi-best relabellings that are different ideas. phi constant would already do it.
+Not said: anything about unequal world weights, unequal question prices, restricted relabellings, or the cost of the relabelling itself.

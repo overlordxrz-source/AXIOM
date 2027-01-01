@@ -58,8 +58,8 @@ A refused wrong version shows that *this proof* uses the condition, not that the
 
 **The checker was fooled once more:** a proof file could give `run_meta` another meaning and pass with a weaker theorem. [Compare.lean](views/Compare.lean) now loads the finished proofs as data; the attack is a permanent control. Attacks through files written during the build were not tried.
 
-### Does the best representation change with the price? (PRICERULE, 1 January 2027, not reviewed yet)
-[Statements](views/PriceSpec.lean) committed at a64cd8d4, before the [proof](views/PriceProof.lean). [Registration](../../research/preregistrations/PRICERULE.md) with the argument on paper, [output](../../results/PRICERULE/check.log), [counts up to n = 4](../../results/PRICERULE/seen.log).
+### Does the best representation change with the price? (PRICERULE, 1 January 2027, [reviewed](../../research/reviews/REVIEW_PRICERULE.md): stands with caveats)
+[Statements](views/PriceSpec.lean) committed at a64cd8d4, before the [proof](views/PriceProof.lean). [Registration](../../research/preregistrations/PRICERULE.md) with the argument on paper, [output after the review](../../results/PRICERULE/check_after_review.log), [counts up to n = 4](../../results/PRICERULE/seen.log).
 
 | Claim | What Lean gives (every renaming allowed, all worlds counted equally, price = phi(number of questions), added up) | What still needs the written note |
 |---|---|---|
@@ -68,3 +68,9 @@ A refused wrong version shows that *this proof* uses the condition, not that the
 | one_idea_for_all_prices | So two different strict prices have the same single best idea | – |
 | best_in_worst | It also asks no more than necessary in the worst world | There other ideas may do as well: exactly one is best if the number of yes worlds or of no worlds is 0 or a power of 2 (paper) |
 | rising_not_enough | Guard: with a price that is only rising, a cheapest representation can be another idea | – |
+| best_for_any_price, one_way (by the reviewer, not fixed beforehand) | best_for_all holds for *every* phi, falling ones too (a way may ask a pointless question again). One and the same way is best on average and, for every K, leaves the fewest worlds with more than K questions | – |
+
+**It ends where rewritings are limited.** With xor views only and five things, the best view *does* change with the price: in 4 of 38 sampled kinds no view is best for all six prices tried ([witness](../../experiments/PRICERULE/review/witness.log), confirmed by a second program; exploratory, not in Lean). None up to four things. So "every renaming allowed, free of charge" carries the result: it leaves nothing of a question but its number of yes worlds. Unequal worlds or things did not break it in small cases; with three answers several ideas can tie.
+**Fair sentence:** for one yes/no question, all worlds counted equally and every permutation of the worlds allowed, the representations that are cheapest on average are exactly the cheapest ones for every price that strictly rises with the number of questions, and they are one idea.
+**May not be said:** that every problem has one best way; that the best way never depends on the price; anything for or against shared structure. rising_not_enough rests on the price 0 only.
+**Checker, two more holes closed:** an axiom hidden behind a new meaning of `#print axioms` (AxiomCompare.lean now reads the axioms from the finished proofs), and a proof file that rewrote the finished statements (check.py compares every finished file at the end). Both attacks are permanent controls. One of my "wrong versions" was a true statement and was replaced.

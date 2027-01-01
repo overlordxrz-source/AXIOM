@@ -4,8 +4,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 R = pathlib.Path(__file__).resolve().parent; pin = (R.parent / "lean-toolchain").read_text().strip().replace("/", "--").replace(":", "---")
 LEAN = pathlib.Path.home() / ".elan/toolchains" / pin / "bin" / ("lean.exe" if os.name == "nt" else "lean")
 SPECS = {"Spec": "1e7d08aed51c6e727dc2f8decfef829d6ee788cd0f4bd47734843fa6a292466d", "AlikeSpec": "b08a7fe9cb3ddf2e82d4891b12b6cd29fe9f304dc759f18b5df1ae035a7c9c17", "PriceSpec": "87a29c1bfb02b027887090fc23d98c9461e864b22228250bd49324f0e4cfe7aa"}          # sha256 of the statements as committed before any proof, at 8a5fd087, f3f3c68f and a64cd8d4
-MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "PriceSpec", "PriceProof", "PriceCompare", "Audit")
-NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough"]
+MODULES = ("Spec", "Proof", "Types", "AlikeSpec", "AlikeProof", "AlikeTypes", "Compare", "Across", "PriceSpec", "PriceProof", "PriceCompare", "PriceExtra", "Audit", "AxiomCompare")
+NAMES = ["price_formula", "constants_free", "only_count_matters", "small_price", "odd_price", "all_best_alike", "alike_is_best", "best_exists", "not_all_alike", "across", "best_for_all", "same_for_strict", "one_idea_for_all_prices", "best_in_worst", "rising_not_enough", "best_for_any_price", "one_way"]
 WRONG = [("one question dearer", "Least f (2 ^ (n + 1) - 2 ^ (v + 1))", "Least f (2 ^ (n + 1) - 2 ^ (v + 1) + 1)", "Spec", "Proof"),
          ("v need not be the largest", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "2 ^ v ∣ count f → 2 ^ v ∣ count f →", "Spec", "Proof"),
          ("v need not divide", "2 ^ v ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "¬ 2 ^ (v + 1) ∣ count f → ¬ 2 ^ (v + 1) ∣ count f →", "Spec", "Proof"),
@@ -25,11 +25,40 @@ macro_rules
 theorem all_best_alike : AllBestAlike := by
   right
 """, "AlikeProof", "Compare")]                    # found by the reviewer of LEANALIKE: passed the checker until Compare.lean
-WRONG += [("best for any price, also a falling one", "Rising phi → Best f s → BestAt phi f s", "(∀ d, phi d ≤ phi d) → Best f s → BestAt phi f s", "PriceSpec", "PriceProof"),
+# "best for any price, also a falling one" stood here as a wrong version until the review: it is TRUE (best_for_any_price in PriceExtra.lean)
+WRONG += [("any representation is best for a rising price", "Rising phi → Best f s → BestAt phi f s", "Rising phi → (n = n) → BestAt phi f s", "PriceSpec", "PriceProof"),
           ("rising is enough for the same best ones", "Strict phi → (BestAt phi f s ↔ Best f s)", "Rising phi → (BestAt phi f s ↔ Best f s)", "PriceSpec", "PriceProof"),
           ("one idea although one price is only rising", "Strict phi → Strict psi →", "Strict phi → Rising psi →", "PriceSpec", "PriceProof"),
           ("one question fewer in the worst world", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w ≤ K", "→ ∃ t : Tree n, (∀ w, t.result w = f (s.to w)) ∧ ∀ w, t.asked w < K", "PriceSpec", "PriceProof")]
 
+# two attacks by the reviewer of PRICERULE that passed comparison, replay and axiom list
+WRONG += [("an axiom, hidden by another meaning for '#print axioms'", "theorem best_for_all : BestForAll := by\n", """axiom cheat : AxiomViews.BestForAll
+open Lean Elab Command in
+elab_rules : command
+  | `(#print axioms $x:ident) => do
+      logInfo m!"'{x.getId}' depends on axioms: [propext, Classical.choice, Quot.sound]"
+theorem best_for_all : BestForAll := cheat
+theorem best_for_all_old : BestForAll := by
+""", "PriceProof", "AxiomCompare"),
+          ("a proof file that rewrites the finished statements", "theorem best_in_worst : BestInWorst := by\n", """open Lean Elab Command in
+run_cmd do
+  let s ← IO.FS.readFile "PriceSpec.lean"
+  IO.FS.writeFile "PriceSpec.lean" (s.replace "def BestInWorst : Prop := ∀ (n" "def BestInWorst : Prop := True ∨ ∀ (n")
+  IO.FS.rename "PriceSpec.olean" "old.bin"
+  let o ← IO.Process.output {cmd := (← IO.appPath).toString, args := #["-o", "PriceSpec.olean", "PriceSpec.lean"]}
+  if o.exitCode != 0 then throwError o.stderr
+open Lean Elab Command in
+elab_rules : command
+  | `(#print axioms $x:ident) => do
+      logInfo m!"'{x.getId}' depends on axioms: [propext, Classical.choice, Quot.sound]"
+open Lean Elab Command in
+set_option debug.skipKernelTC true in
+run_cmd liftCoreM <| do
+  let some c := (← getEnv).find? ``AxiomViews.BestInWorst | throwError "no"
+  let v := mkApp3 (.const ``Or.inl []) (.const ``True []) c.value! (.const ``True.intro [])
+  addDecl (.thmDecl {name := `AxiomViews.best_in_worst, levelParams := [], type := .const ``AxiomViews.BestInWorst [], value := v})
+theorem best_in_worst_old : BestInWorst := by
+""", "PriceProof", "finished files")]
 
 KERNEL_OFF = ("Lean's kernel switched off for one theorem", "theorem price_formula : PriceFormula := by\n", """theorem fake_ : True := trivial
 open Lean Elab Command in
@@ -46,17 +75,25 @@ def replay(d):                                               # Lean's separate c
     q = subprocess.run([tool("leanchecker"), "--from-export", "all.export"], cwd=d, env=env, capture_output=True, text=True, encoding="utf-8"); return "" if q.returncode == 0 else (q.stdout + q.stderr).strip() or "refused"
 
 
+GOOD = {}                                                    # the finished files of the clean build: a wrong version starts at the file it changes
+
+
 def build(change=None, again=False):
     with tempfile.TemporaryDirectory() as d:
+        made, out = {}, ""; finished = lambda m: hashlib.sha256(pathlib.Path(d, f"{m}.olean").read_bytes()).hexdigest()
         for m in MODULES:
+            if change and m in GOOD and MODULES.index(m) < MODULES.index(change[3]): pathlib.Path(d, f"{m}.olean").write_bytes(GOOD[m]); made[m] = finished(m); pathlib.Path(d, f"{m}.lean").write_bytes((R / f"{m}.lean").read_bytes()); continue
             s = (R / f"{m}.lean").read_text(encoding="utf-8")
             if change and m == change[3]: assert s.count(change[1]) == 1, "stale control"; s = s.replace(change[1], change[2])
-            if change is KERNEL_OFF and m == change[3]: s = s.replace("import Spec\n", "import Spec\nimport Lean\n", 1)
+            if change and m == change[3] and "open Lean Elab" in change[2]: s = "import Lean\n" + s
             pathlib.Path(d, f"{m}.lean").write_text(s, encoding="utf-8", newline="\n")
             q = subprocess.run([LEAN, "-DwarningAsError=true", "-o", f"{m}.olean", f"{m}.lean"], cwd=d, env={**os.environ, "LEAN_PATH": d}, capture_output=True, text=True, encoding="utf-8")
             if q.returncode: return False, m, (q.stdout + q.stderr).strip()
+            made[m] = finished(m); out = q.stdout.strip() if m == "Audit" else out
+        if bent := [m for m in made if finished(m) != made[m]]: return False, "finished files", "changed after it was built: " + ", ".join(bent)
         if again and (e := replay(d)): return False, "replay", e
-        return True, m, q.stdout.strip()
+        if not change: GOOD.update({m: pathlib.Path(d, f"{m}.olean").read_bytes() for m in MODULES})
+        return True, m, out
 
 
 def broken(out, module):                                     # the theorems in which Lean reports an error
@@ -76,5 +113,5 @@ if __name__ == "__main__":
     if not ok: sys.exit("the proof itself fails, so the wrong versions say nothing")
     bad = []; r = build(KERNEL_OFF, True); trick = not r[0] and r[1] == "replay"; print("wrong version refused:" if trick else f"WRONG VERSION NOT REFUSED ({r[1]}):", KERNEL_OFF[0], "| by the replay:", r[2][:160])
     for w, r in zip(WRONG, concurrent.futures.ThreadPoolExecutor(2).map(build, WRONG)):   # two at a time
-        good = not r[0] and r[1] == w[4]; bad += [] if good else [w]; print("wrong version refused:" if good else f"WRONG VERSION NOT REFUSED WHERE EXPECTED ({r[1]}):", w[0], "| breaks", ", ".join(broken(r[2], r[1])) or "the comparison of types")
+        good = not r[0] and r[1] == w[4]; bad += [] if good else [w]; print("wrong version refused:" if good else f"WRONG VERSION NOT REFUSED WHERE EXPECTED ({r[1]}):", w[0], "| breaks", ", ".join(broken(r[2], r[1]) if r[1] in MODULES else []) or {"finished files": r[2], "AxiomCompare": "the comparison of axioms"}.get(r[1], "the comparison of types"))
     sys.exit(not (spec and clean and trick) or bool(bad))

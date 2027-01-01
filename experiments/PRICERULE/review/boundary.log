@@ -1,0 +1,53 @@
+unequal worlds, every renaming, n=3, positive weights {'same': 24}
+unequal worlds, every renaming, n=3, some weights 0 {'same': 24}
+unequal worlds AND unequal things, every renaming, n=3 {'same': 10, 'overlap': 2}
+things unequal, equal worlds, every renaming, n=3 {'same': 50, 'overlap': 6} first clash (prices, yes worlds): []
+yes and no unequal, equal worlds, every renaming, n=3 {'CLASH': 37, 'same': 13, 'overlap': 6} first clash (prices, yes worlds): [[(2, 5), (2, 5), (2, 1)], 1]
+things unequal, equal worlds, every renaming, n=4 {'same': 10, 'overlap': 20} first clash (prices, yes worlds): []
+yes and no unequal, equal worlds, every renaming, n=4 {'CLASH': 29, 'same': 1} first clash (prices, yes worlds): [[(2, 2), (5, 1), (2, 2), (5, 5)], 1]
+THREE answers, every renaming, n=3 {'same': 5} best ideas by counts: {(5, 2, 1): 1, (3, 3, 2): 5, (6, 1, 1): 1, (4, 3, 1): 1, (4, 2, 2): 1}
+XOR VIEWS only, n=2: kinds of question 5 {'same': 5}
+XOR VIEWS only, n=3: kinds of question 10 {'same': 10}
+   yes 0 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 1 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 2 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 3 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 3} overlap
+   yes 4 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 4 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 5 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 3} overlap
+   yes 6 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 7 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 8 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+XOR VIEWS only, n=4: kinds of question 32 {'same': 32}
+   yes 0 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 1 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 2 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 3 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 6} overlap
+   yes 4 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 4 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 2} overlap
+   yes 5 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 13} overlap
+   yes 6 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 3} overlap
+   yes 7 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 4} overlap
+   yes 8 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 5 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 14} overlap
+   yes 6 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 7} overlap
+   yes 7 same {'d': 2, 'd^2': 2, '3^d': 2, '50^d': 2, 'sqrt': 2, '1-10^-d': 2, 'late': 2, 'worst': 33} overlap
+   yes 8 same {'d': 2, 'd^2': 2, '3^d': 2, '50^d': 2, 'sqrt': 2, '1-10^-d': 2, 'late': 2, 'worst': 3} overlap
+   yes 9 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 4} overlap
+   yes 8 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 6 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 4} overlap
+   yes 7 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 19} overlap
+   yes 8 same {'d': 2, 'd^2': 2, '3^d': 2, '50^d': 2, 'sqrt': 2, '1-10^-d': 2, 'late': 2, 'worst': 10} overlap
+   yes 9 same {'d': 2, 'd^2': 2, '3^d': 2, '50^d': 2, 'sqrt': 2, '1-10^-d': 2, 'late': 2, 'worst': 33} overlap
+   yes 10 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 3} overlap
+   yes 9 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 19} overlap
+   yes 10 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 7} overlap
+   yes 11 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 13} overlap
+   yes 12 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 10 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 4} overlap
+   yes 11 same {'d': 3, 'd^2': 3, '3^d': 3, '50^d': 3, 'sqrt': 3, '1-10^-d': 3, 'late': 3, 'worst': 14} overlap
+   yes 12 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 2} overlap
+   yes 13 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 6} overlap
+   yes 14 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 15 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
+   yes 16 same {'d': 1, 'd^2': 1, '3^d': 1, '50^d': 1, 'sqrt': 1, '1-10^-d': 1, 'late': 1, 'worst': 1} same
