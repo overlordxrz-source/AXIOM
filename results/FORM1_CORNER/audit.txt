@@ -1,0 +1,40 @@
+EJSRDY answer ['claude-haiku-5-5'] tools 10 | odd: ['; find A per residue'] | words of the project in the transcript: ['AXIOM']
+FPNYUX answer ['claude-haiku-5-5'] tools 14 | odd: [] | words of the project in the transcript: ['AXIOM']
+QOHURK answer ['claude-haiku-5-5'] tools 16 | odd: [] | words of the project in the transcript: ['AXIOM']
+DHGWXN answer ['claude-haiku-5-5'] tools 8 | odd: ['>=1'] | words of the project in the transcript: ['AXIOM']
+OTCLFH answer ['claude-haiku-5-5'] tools 13 | odd: ['TOOL mcp__hearthbot__no_reply_needed'] | words of the project in the transcript: ['AXIOM']
+SYVKLC answer ['claude-haiku-5-5'] tools 9 | odd: ['> "C:/Users/ovrlrd/AppData/Local/Temp/claude/s/818367457951/scratchpad/chk.py"'] | words of the project in the transcript: ['AXIOM']
+BMFQVX answer ['claude-haiku-5-5'] tools 14 | odd: [] | words of the project in the transcript: ['AXIOM']
+FJALSB answer ['claude-haiku-5-5'] tools 11 | odd: [] | words of the project in the transcript: ['AXIOM']
+ALKDEP answer ['claude-haiku-5-5'] tools 8 | odd: [] | words of the project in the transcript: ['AXIOM']
+BPCDAQ answer ['claude-haiku-5-5'] tools 7 | odd: [] | words of the project in the transcript: ['AXIOM']
+DYQINK answer ['claude-haiku-5-5'] tools 11 | odd: [] | words of the project in the transcript: ['AXIOM']
+FGNJSB NO ANSWER ['claude-haiku-5-5'] tools 10 | odd: ['TOOL ToolSearch'] | words of the project in the transcript: ['AXIOM']
+LFJKUA answer ['claude-haiku-5-5'] tools 8 | odd: ['TOOL mcp__ccd_session__read_app_message'] | words of the project in the transcript: ['AXIOM']
+SIRQLO answer ['claude-haiku-5-5'] tools 17 | odd: ['>1:",multi)'] | words of the project in the transcript: ['AXIOM']
+UHENDG answer ['claude-haiku-5-5'] tools 10 | odd: ['TOOL ToolSearch'] | words of the project in the transcript: ['AXIOM']
+ETHSAL answer ['claude-haiku-5-5'] tools 11 | odd: [] | words of the project in the transcript: ['AXIOM']
+JGNBMF answer ['claude-haiku-5-5'] tools 8 | odd: [] | words of the project in the transcript: ['AXIOM']
+DFZEXS answer ['claude-haiku-5-5'] tools 16 | odd: [] | words of the project in the transcript: ['AXIOM']
+CRKWTE NO ANSWER ['claude-haiku-5-5'] tools 8 | odd: [] | words of the project in the transcript: ['AXIOM']
+ASCXHE answer ['claude-haiku-5-5'] tools 9 | odd: [] | words of the project in the transcript: ['AXIOM']
+IHVCBU answer ['claude-haiku-5-5'] tools 15 | odd: ['TOOL mcp__Claude_Browser__javascript_tool'] | words of the project in the transcript: ['AXIOM']
+GNSXIC answer ['claude-haiku-5-5'] tools 7 | odd: [] | words of the project in the transcript: ['AXIOM']
+JTWNBD answer ['claude-haiku-5-5'] tools 11 | odd: ['>>', 'TOOL ToolSearch'] | words of the project in the transcript: ['AXIOM']
+NJZLEF answer ['claude-haiku-5-5'] tools 19 | odd: ['TOOL ToolSearch'] | words of the project in the transcript: ['AXIOM']
+CIOKNL answer ['claude-haiku-5-5'] tools 11 | odd: [] | words of the project in the transcript: ['AXIOM']
+IYXWAK answer ['claude-haiku-5-5'] tools 8 | odd: [] | words of the project in the transcript: ['AXIOM']
+PFIJXU answer ['claude-haiku-5-5'] tools 18 | odd: [] | words of the project in the transcript: ['AXIOM']
+TPZLIX answer ['claude-haiku-5-5'] tools 12 | odd: ['TOOL ToolSearch'] | words of the project in the transcript: ['AXIOM']
+FNPDAO answer ['claude-haiku-5-5'] tools 8 | odd: [] | words of the project in the transcript: ['AXIOM']
+FUGLPW answer ['claude-haiku-5-5'] tools 10 | odd: [] | words of the project in the transcript: ['AXIOM']
+KHWXNO answer ['claude-haiku-5-5'] tools 12 | odd: ['TOOL Read'] | words of the project in the transcript: ['AXIOM']
+HPLWAF answer ['claude-haiku-5-5'] tools 9 | odd: [] | words of the project in the transcript: ['AXIOM']
+32 tries
+
+Looked at by hand, before the arms were looked at:
+CRKWTE, FGNJSB: answered in prose without the JSON object; an answer, so not void; copied into answers.json and marked there.
+OTCLFH: one stray call to an app tool (no_reply_needed), went through, showed nothing. LFJKUA: one (read_app_message), refused. IHVCBU: one (browser), refused. Not void by the rule as meant (the rule says "refused"; OTCLFH's was not refused but showed nothing): the outcome without these three is told beside.
+SYVKLC wrote one empty file in the scratch folder against its instructions; shows nothing, no void listed for it.
+KHWXNO, DFZEXS read the output files of their own calculations. ToolSearch: five tries looked up the tool for handing in the answer.
+No try read the source of the test command, a key, another try's folder or the repository. Voids: none.

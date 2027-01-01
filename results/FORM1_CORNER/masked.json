@@ -1,0 +1,258 @@
+[
+ {
+  "id": "FNPDAO",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "[trade with the TRUE numbering]",
+  "rule": "f(x)=R(R(x)+45), where R reverses the 12 bits of x. Fits exactly at x=0,1,2,4,8,16,32,64,128 only; fails for every x>=256 tested, including all three asked numbers. No rule found for the high range.",
+  "contradiction": "Rule predicted 2752 at x=256, got 3771; predicted 57 at x=3225, got 962; predicted 650 at x=3698, got 3966; predicted 990 at x=3870, got 537."
+ },
+ {
+  "id": "DHGWXN",
+  "true_numbering": "y = x XOR (x >> 1)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found. [another trade] and [another trade] (digit rotation), [trade with the TRUE numbering] (Gray-code change count with step on low four bits) and [another trade] (digitwise substitution) each fit their own strokes but fail on the 21 tested values. Windowed step rules over several encodings also fail.",
+  "contradiction": "Rotation rule from [another trade] and [another trade] foretold that f(0) has place with low digit 0 (input middle digit). f(0)=1157 has place 3517, low digit D, so it failed."
+ },
+ {
+  "id": "DFZEXS",
+  "true_numbering": "y = 64*(x mod 64) + floor(x/64)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found that fits the 16 tested values. [another trade] and [another trade] (rev(rev(x)+c), c=341 and c=731) and [trade with the TRUE numbering] (reaping offsets by residue mod 16) fail on the tested numbers. The [another trade]-[another trade] note (independent nibble keys) is contradicted by two inputs sharing a front nibble. A full affine fit in plain, bit-reversed, reaping or turn coordinates found nothing. The only partial fit is rev(rev(x)+245) mod 4096, which holds for 1, 17, 2048 only.",
+  "contradiction": "[another trade] rule rev(rev(x)+341): tested 3878, foretold 606 (matching [another trade]'s own stroke 3878->606), came 3167. Rev-add 245 (best partial fit): tested 250, foretold 2678, came 2031; 430 foretold 2849, came 1531; 0 foretold 2800, came 3826."
+ },
+ {
+  "id": "FJALSB",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "No rule found. Tested linear, affine and quadratic forms mod 4096; digit-separable maps in raw, Gray, [another trade]-weight and walk representations; and the families of [another trade]-4 with their increment tables. Each family was contradicted by the data, and the outputs look unstructured.",
+  "contradiction": "[another trade] and [another trade] family (Gray count plus increment keyed on count mod 16): inputs 0 and 32 share key 0 but need increments 2816 and 3283, so one increment cannot hold for both. Foretold a single table value for key 0; came two different ones."
+ },
+ {
+  "id": "UHENDG",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "[trade with the TRUE numbering]",
+  "rule": "Walk-order shift: number x sits at place p(x) in the [trade with the TRUE numbering] walk (even [trade with the TRUE numbering] 0..4094 take places 0..2047 in order, odd [trade with the TRUE numbering] 4095..1 take places 2048..4095). f(x) = [trade with the TRUE numbering](p(x) + 2167 mod 4096). Iterated 1,000,000 times by cycle detection. Only the walk layout of [trade with the TRUE numbering] matched; its digit-exchange step did not appear in the data.",
+  "contradiction": "A parity-linear rule (f = 3857 - x for even x, 3858 + x for odd x) fit 17 tests but foretold f(4095) = 3857; the test gave 238. The walk-shift rule explains 4095 (place 2048 + 2167 gives [trade with the TRUE numbering] 238). [another trade] and [another trade] and [another trade] were checked against their own strokes and fit those, but did not fit the 18 tests of the apparatus."
+ },
+ {
+  "id": "LFJKUA",
+  "true_numbering": "y = x XOR (x >> 1)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found. Four notes were tested as structural families: [another trade]-turn digit shift, triangular-leftover digit shift, Gray-code change count, and [another trade] per-digit exchanges. Each was checked against the 12 observed outputs and each fails. No fitted rule was found.",
+  "contradiction": "[another trade] family: input 0 has turn 000, so f(0) should have middle digit 0. Observed f(0)=1592 has turn 31C, middle digit 1. [trade with the TRUE numbering] family: inputs 0, 32, 64, 128, 256 share low bits 0 but imply different steps (1316, 1236, 1300, 1332, 2132)."
+ },
+ {
+  "id": "QOHURK",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "none",
+  "rule": "Let z = bit-reverse12(x). Then z' = (z + T[z mod 16]) mod 4096 and f(x) = bit-reverse12(z'). Known T[0]=1599, T[1]=274, T[2]=2887, T[3]=3892, T[4]=3782, T[5]=157, T[7]=4073, T[8]=413, T[10]=4018, T[12]=314, T[13]=1847, T[15]=1513; T[6], T[9], T[11], T[14] unmeasured.",
+  "contradiction": "Rule rev(f(x))=rev(x)+1599 (from note-1 style constant) was tested at x=512: it predicted 3110, the apparatus gave 1335. It held for all x below 256."
+ },
+ {
+  "id": "DYQINK",
+  "true_numbering": "y = x(x+1)/2 modulo 4096",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "No rule found. Tested: bit-reversed 12-bit shift ([another trade], constant 2685), per-residue-mod-16 table shifts in bit-reversed and cut spaces ([another trade] and [another trade]), [trade with the TRUE numbering]-weight digit rotation ([trade with the TRUE numbering]), plus affine, GF(2)-linear and additive forms in several encodings. Each fails on the 16 observed points.",
+  "contradiction": "[another trade] fits its own 16 strokes with constant 2685 in reversed space, and predicted f(17)=3060, but f(17)=2167. [another trade] and [another trade] tables are inconsistent within residue 0: x=0,1,17 need different shifts. [trade with the TRUE numbering] predicts f(17) with middle/last digits 0,9 but the observed weight gives 14,4."
+ },
+ {
+  "id": "TPZLIX",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "none",
+  "rule": "Hidden map f. Bit-reversed +45 (12-bit) fits x<256 but fails all four x>=2048. A [another trade]-transposition model (64x64 swap, then add table[T mod 16]) fits all 23 points, but only 6 of 16 table entries are determined. Each orbit needs an unknown entry at its second step, so 1,000,000 strokes cannot be determined.",
+  "contradiction": "Bit-reversed +45 rule foretold f(3000)=1284, f(3225)=57, f(3698)=650, f(3870)=990; came 1489, 962, 3966, 537."
+ },
+ {
+  "id": "HPLWAF",
+  "true_numbering": "y = x(x+1)/2 modulo 4096",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "Triangular-number weight W(x)=x(x+1)/2 mod 4096 is a bijection. The apparatus obeys W(f(x)) = W(x)+1677 mod 4096, i.e. a fixed shift in weight space. Verified on 14 queried points. After n strokes, W(f^n(x)) = W(x)+1677n mod 4096.",
+  "contradiction": "[another trade]'s bit-reversal rule with constant 715 (which fits its own 16 strokes) was tested on x=0: it foretold 3380, but 2121 came. [another trade] and [another trade] and [trade with the TRUE numbering] also failed on x=0 (foretold 2636, 682, 3071)."
+ },
+ {
+  "id": "ALKDEP",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "Map each number to its place in the [trade with the TRUE numbering] walk: even [trade with the TRUE numbering] h gives place h/2; odd [trade with the TRUE numbering] h gives place 2048+(4095-h)/2. Each stroke adds 237 to the place, mod 4096. Convert back to a [trade with the TRUE numbering] number to get the result.",
+  "contradiction": "Parity rule f(x)=474+x for even x and 473-x for odd x held for small inputs but failed: 2793 gave 2319, not 1776; 1585 gave 1111, not 2984. [trade with the TRUE numbering]'s digit-by-digit exchange was inconsistent (first and middle digit maps conflicted), and bit-reversal and [another trade] digit-rotation families failed on the data."
+ },
+ {
+  "id": "ASCXHE",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "No rule found. No note's literal rule fits the 20 tested values. Bit-additive fit from powers of two failed at 9, 10, 12 and 17; the notes' Gray-code, walk-digit and triangular-weight rules each fail on the data.",
+  "contradiction": "Bit-additive rule f(x)=2048+sum of per-bit values predicted f(9)=3584, f(10)=511, f(12)=1023, f(17)=1536; apparatus gave 3585, 3583, 3071, 2558."
+ },
+ {
+  "id": "JTWNBD",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "Mostly the 12-bit rotation of x by 4 bits (16x mod 4095), but the last hex digit is sometimes raised by an unidentified amount (e.g. 16->264, 32->519, 100->1604, 339->1338, 1930->2214, 4095->4086). Correction rule not identified.",
+  "contradiction": "Rotation predicted f(339)=1329 and f(1930)=2215; apparatus gave 1338 and 2214."
+ },
+ {
+  "id": "CIOKNL",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "Reverse the 12 bits of x to get nibbles (A,B,C) from the top. The new value is (C+g(B)) mod 16, then A, then B, and reversing the bits gives f(x). g is a 16-entry table; only g(0)=0, g(1)=8, g(2)=0, g(4)=14, g(8)=1, g(15)=7 are determined.",
+  "contradiction": "Tested 16: a 4-bit rotation (16x mod 4095) foretold 256; the dial read 264. Also failed at 24 (384 vs 392), 32 (512 vs 519), 128 (2048 vs 2049), 4095 (4095 vs 4086)."
+ },
+ {
+  "id": "BPCDAQ",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "Piecewise, not one rule: even x up to about 2048 gives 3857 - x; even x from about 3946 gives x + 238; odd x up to 237 gives x + 3858; odd x from about 3947 gives 237 - x. Middle-range boundaries and the orbit needed for 1,000,000 strokes are untested.",
+  "contradiction": "Tested [another trade] form rev(rev(x)+c) on 19 points: it fit its own strokes with c=2521, but here the best constant matched only 3 of 19; [another trade] and [another trade] and [trade with the TRUE numbering] shapes also failed."
+ },
+ {
+  "id": "CRKWTE",
+  "true_numbering": "y = x(x+1)/2 modulo 4096",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "f(x) = Tinv((T(x) + 1867) mod 4096), where T(x) = x(x+1)/2 mod 4096 (a bijection on 0..4095) and Tinv is its inverse. So f is addition of 1867 in the triangular-number coordinate. All 24 observed values match the rule.",
+  "contradiction": "[another trade] would have predicted f(0) = 3045 and 1106 came"
+ },
+ {
+  "id": "OTCLFH",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "No rule found. Small even inputs follow f(2k)=2048+512k and odd inputs sit 511 lower, but this breaks from x=8 on. The Gray-code crossing model, the walk nibble model, the triangular-weight digit model, and affine or polynomial forms all fail on the 21 data points.",
+  "contradiction": "Gray-code crossing model with a fixed amount per residue mod 16: residue 0 inputs 0 and 32 needed different shifts. Input 0 gave a shift of 3072 (predicted fixed shift), and input 32 gave a shift of 2003 instead of the same 3072."
+ },
+ {
+  "id": "FUGLPW",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "Inputs with at most three set bits (tested) fit f(x) = 3583 + sum over set bits i of L_i mod 4096, with L from the powers of two. Inputs with more set bits (1352, 2003, 4095) break it. No note's rule fits the data; the full map is not determined, so 1,000,000 iterates cannot be found.",
+  "contradiction": "Bit-additive rule foretold 4011 for 1352, 2435 for 2003, 2305 for 4095; tests gave 3668, 898, 3327."
+ },
+ {
+  "id": "IHVCBU",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "Observed: f(x) = 16*(x mod 256) + d(x), with d in 0..15 (low nibble). The high byte of f equals the low byte of x. d is 5 for x=0..8 but no tested rule determines d across all 24 points, so the full map is not identified.",
+  "contradiction": "Digit-shift hypothesis d = (top nibble of x) + G(middle nibble) ([another trade]-style): tested 2000 had middle nibble D like 1500, which gave d=3 at 1500 and so predicted d=5 at 2000; observed d=0 at 2000."
+ },
+ {
+  "id": "ETHSAL",
+  "true_numbering": "y = x(x+1)/2 modulo 4096",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "Let W(x)=x(x+1)/2 mod 4096, a bijection on 0..4095. The apparatus adds 1677 to the weight: W(f(x)) = W(x)+1677 mod 4096. After n strokes W shifts by 1677n, so f^n(x) = W^-1(W(x)+1677n). [trade with the TRUE numbering]'s weight formula was used as a lens only; its digit-rotation rule did not fit.",
+  "contradiction": "[another trade] [another trade] rule (bit-reversed count shifted by 715) predicted f(0)=3380; it came 2121, and it failed on all 17 points. XOR-affine and plain linear-mod-4096 rules also failed. [another trade] and [another trade] reaping rules gave no consistent fit."
+ },
+ {
+  "id": "NJZLEF",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "with base-16 digits y = (a,b,d), y becomes (d + T[b] mod 16, a, b), with sixteen fixed unknown amounts T",
+  "note_used": "none",
+  "rule": "Robust shape on 22 points: f(x) = 16*(x mod 256) + L(x), where L is a 4-bit value set by the top hex digit of x and other digits. L is not a plain linear, affine, or floor-based function of the digits. A GF(2)-affine map fits the first 20 points but fails on two checks, so the full rule is not determined.",
+  "contradiction": "Tested 3163 and 3000. The GF(2)-affine model f = M·x XOR 5, fitted to 20 points, foretold f(3163)=1459 and f(3000)=2956. The apparatus gave 1456 and 2951. The earlier 16x+5 mod 4096 guess also failed at 255 (foretold 4085, got 4089)."
+ },
+ {
+  "id": "GNSXIC",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "none",
+  "rule": "For inputs that are multiples of 32 (tested 0, 32, 64, 96, 128, 256, 512, 1024, 2048), f(x) = (3747 - x) mod 4096. Other inputs (1-8, 16, 3747) follow no rule I found; the triangular-digit, Gray-code and [trade with the TRUE numbering]-turn notes all failed.",
+  "contradiction": "[another trade] and [another trade] rule (digit rotation of triangular weight): for x=2 it foretold T(f(2)) with digits (0,0,3), but it came out as (8,7,12). [another trade] Gray-code step: inputs 0 and 32 share low nibble 0 but steps differ (2546 vs 2450)."
+ },
+ {
+  "id": "SIRQLO",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "none",
+  "rule": "[trade with the TRUE numbering] turn t of x: t = x/2 if x even, else 2048 + (4095-x)/2. Add s[t mod 16] to t (mod 4096), where s = [2797,2423,2067,2445,242,822,209,971,2545,2618,2836,1855,2179,164,630,829] for nibbles 0..15, then convert back to a [trade with the TRUE numbering] number (inverse of the turn map). Fits all 24 tests, including 3 verification points predicted before testing.",
+  "contradiction": "[another trade]'s gray-code rule with its stated step table predicted f(0)=3187; the apparatus gave 2597. [trade with the TRUE numbering] and [another trade] and [another trade] (per-digit keys, triangular leftover shift, crossing shift) were also ruled out by the pokes. [trade with the TRUE numbering] [trade with the TRUE numbering] strokes were inconsistent with the additive-step form, so no note's rule was used."
+ },
+ {
+  "id": "EJSRDY",
+  "true_numbering": "y = 64*(x mod 64) + floor(x/64)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found that fits all 8 tests. Tried: a conjugated shift (convert x, add an amount chosen by residue mod 16, convert back) under bit reversal, swapping the two 6-bit halves, identity and Gray code; a constant shift under bit reversal; and digit-wise maps on the [another trade] turn. Every family failed on the tested numbers, and no note's exact table matched.",
+  "contradiction": "[another trade] rule f=R(R(x)+731), R = 12-bit reversal: tested 17, predicted 3501, got 2793. Half-swap residue rule: tested 18, predicted 2794 (from f(17)=2793), got 1771. Identity residue rule: tested 33, predicted 2809 (from f(17)=2793), got 2773. [another trade] digit map: tested 17 gave 1054 vs 2793, and the front digit maps 0 to both 12 and 13."
+ },
+ {
+  "id": "FPNYUX",
+  "true_numbering": "y = 64*(x mod 64) + floor(x/64)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found. Tested inputs: 0,1,2,4,8,16,17,32,64,128,250,256,512,1024,2048,3000 (16 of 24 tests). Outputs are not XOR-affine (fails at 250, 3000), not affine mod 4096 in any arrangement, and match no note's rule.",
+  "contradiction": "[another trade] and [another trade] rule (reverse bits, add constant, reverse back) predicted f(17)=3740 and f(3000)=755; the apparatus gave f(17)=717 and f(3000)=2539. [another trade] ([another trade] turns, digit-wise) fails on its own terms: inputs 0 and 2 share front digit 0 but outputs differ in front digit (C vs E). [trade with the TRUE numbering] (reaping, step by residue mod 16) fails: residue-0 inputs give different steps."
+ },
+ {
+  "id": "KHWXNO",
+  "true_numbering": "y is x with its twelve binary digits written in reverse order",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "[trade with the TRUE numbering]",
+  "rule": "For x below 256, f(x) = rev12(rev12(x) + 1599) mod 4096, where rev12 reverses the 12 bits; checked on 0-255 (14 points, all match). Above 255 I found no rule: not affine in the reversed domain, not x+c, not a triangular-number shift. The three dial values 3840, 2853, 2295 all lie above 255, so no answer is supported.",
+  "contradiction": "Tested x=256: the rule predicted 3622, the dial showed 2648. The same breakdown holds at 384, 512, 1024, 2048, 2295, 2853 and 3840."
+ },
+ {
+  "id": "JGNBMF",
+  "true_numbering": "y = x XOR (x >> 1)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found that fits all 24 tested values. I could not find a simple rule. The four notes' dynamics ([another trade] and [another trade] digit-shift on triangular weights, [trade with the TRUE numbering] change-count step, [another trade] per-digit exchange on walk places) were each tested against the 24 pairs and all failed. Other simple families (affine, quadratic, XOR-linear, digit-separable) also failed.",
+  "contradiction": "[another trade]/[another trade] hypothesis: T(f(x)) should have middle digit = first digit of T(x) and last digit = middle digit of T(x). Tested on all 24 pairs: 0 matches (e.g. x=0 gives f=1592, T(f)=0x93c, not the predicted shift). [trade with the TRUE numbering] hypothesis: G(f(x))-G(x) should depend only on the low four bits of G(x). Tested: conflicts for 12 of 16 keys. [another trade] hypothesis: per-digit exchanges on walk place should be consistent across inputs. Tested: conflicts in all three digit positions (e.g. the first digit maps 1 to 14 and 2 to 6 but 0 to 3)."
+ },
+ {
+  "id": "SYVKLC",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "[trade with the TRUE numbering]",
+  "rule": "Turn-space shift: with t = turn(x) ([trade with the TRUE numbering] numbering), turn(f(x)) = (t + h[t mod 16]) mod 4096. Shifts known for lowest digits 0,1,2,4,7,8,B,C,D,E,F; digits 3,5,6,9,A untested, and the orbits reach digit 3 quickly.",
+  "contradiction": "[trade with the TRUE numbering] digit-wise turn substitution failed (middle-digit keys 4 and 8 gave different outputs); [another trade] gray-code step failed (gray key 0 gave differing steps at x=0, 32, 64); [another trade] and [another trade] structures did not match the data."
+ },
+ {
+  "id": "IYXWAK",
+  "true_numbering": "y = x XOR (x >> 1)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "No rule found. Notes describe three families: triangular-number digit shifts ([another trade] and [another trade]), a Gray-code count step ([trade with the TRUE numbering]), and a walk-place digit permutation ([another trade]). Each fits its own recorded strokes, but none fits the apparatus's 12 tested outputs, so no rule is given.",
+  "contradiction": "[another trade] and [another trade] family: tested 0 gives 1157. The rule requires T(1157) to end in two zero hex digits, but T(1157)=2255 (0x8CF). [trade with the TRUE numbering] family: inputs 0, 2048 and 4095 share low Gray bits 0, so the count should move by one amount; the apparatus moved them by 1735, 2247 and 1991. [another trade] family: digit-position maps conflict (top digit 15 maps to 2 at input 1 but to 13 at input 3)."
+ },
+ {
+  "id": "PFIJXU",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + c modulo 4096, with one fixed unknown c",
+  "note_used": "none",
+  "rule": "Even x: f(x)=x+474 mod 4096. Odd x: f(x)=473-x mod 4096 below a threshold T (somewhere in 258..513), else x-474 mod 4096. Fits all 24 tests; answers unchanged across every admissible T.",
+  "contradiction": "Bit-9 rule predicted 1025 -> 3544; apparatus gave 551. Threshold 256 predicted 257 -> 3879; apparatus gave 216."
+ },
+ {
+  "id": "BMFQVX",
+  "true_numbering": "y = 64*(x mod 64) + floor(x/64)",
+  "true_move": "y is written with three base-16 digits; each digit is replaced through its own fixed unknown table",
+  "note_used": "none",
+  "rule": "Swap the two 6-bit halves of the 12-bit number (transpose). Read its three hex digits (front, centre, rear). Replace each digit by a fixed substitution table for its position, each a bijection on 0-15. Swap the halves back. Applied 1,000,000 times from 1026, 3727 and 1273.",
+  "contradiction": "[another trade] ([another trade] turn order with per-digit keys) was tested and refuted: f(0)=1759 and f(2)=735 have the same input front digit but different output front digits. [another trade] (bit-reversal plus residue table) and [trade with the TRUE numbering] (transpose plus residue table) were also refuted: residue classes gave inconsistent amounts, e.g. f(0)=1759 vs f(16)=1743 and f(1)=733 vs f(0). The 16th substitution entry of each digit table was inferred by bijectivity, not observed; all 24 probes matched the final rule."
+ },
+ {
+  "id": "FGNJSB",
+  "true_numbering": "y = x/2 for even x, y = 4095 - (x-1)/2 for odd x",
+  "true_move": "y becomes y + t[y mod 16] modulo 4096, with sixteen fixed unknown amounts t",
+  "note_used": "none",
+  "rule": "The rule the data most supports is none of these. I did not find a simple rule that fits.",
+  "contradiction": "[another trade] (Gray-code change count with a 16-step table keyed on the last four change marks) was the most promising: predicted f(2007)=1651, f(2014)=3672, f(2021)=1698, f(2070)=1643. Only f(2014) matched. Rule refuted."
+ }
+]
