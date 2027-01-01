@@ -1,0 +1,19 @@
+What never goes to the public repository (read by scripts/publish.py; only lines starting with a colon count).
+Closed files:
+:(exclude,icase)*REVIEW_LOOP_DESIGN*
+:(exclude,icase,glob)**/SEAL.md
+:(exclude,icase)*live2*
+Trained networks:
+:(exclude,glob)**/net/**
+:(exclude)*.pt
+OEIS1, paused: limits and partial counts are not to be disclosed:
+:(exclude)experiments/oeis
+:(exclude)results/OEIS_LOOK
+:(exclude)research/preregistrations/OEIS1.md
+:(exclude)research/reviews/CHECK_OEIS1_RULE.md
+Copies of other people's texts and code:
+:(exclude)results/SHELF3/items.json
+:(exclude)research/external/srsd_feynman
+:(exclude)experiments/SAMEWAY/review/c2_sample.txt
+List of what is installed on the first Mac:
+:(exclude)*packages_on_this_mac*

@@ -239,7 +239,8 @@ def parts(cmd):
 
 
 def closed_files():
-    return [f for f in git("ls-files").split("\n") if FORBIDDEN.search(os.path.basename(f))]
+    here = [f for f in git("ls-files").split("\n") if FORBIDDEN.search(os.path.basename(f))]
+    return here or ["research/reviews/REVIEW_LOOP_DESIGN.md", "experiments/loop/SEAL.md", "experiments/loop3/LIVE2.md"]  # copies from GitHub come without them; the rule stays
 
 
 def shell_refuse(cmd, cwd, closed):

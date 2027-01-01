@@ -4,6 +4,11 @@ Controlled experiments on whether one principle connects efficient problem-solvi
 intelligence (H2) and a relational latent-reasoning architecture (H3). The program is built so each hypothesis can
 fail on its own. Start with `HANDOFF.md` for the live state.
 
+**A Claude or other agent that starts here (Mac, other account, project chat):** first run `python scripts/recall.py known` and read
+all of it: every experiment done or closed, one line each. Then `CLAUDE.md` (rules and hard limits) and `HANDOFF.md`, section NOW.
+This is a filtered copy; commit numbers in the notes belong to the owner's working folder on the PC and differ from the ones here. Files
+left out are named in `scripts/publish_leave_out.txt`: do not try to restore them. Put new work on a branch of its own, never on `main`.
+
 | file | what |
 |---|---|
 | [H1 foundations](research/foundations/H1/README.md) | mathematical conjecture, proofs, counterexamples and boundaries |
