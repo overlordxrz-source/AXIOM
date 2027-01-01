@@ -1,0 +1,18 @@
+machine 0 shelf 11 street steady {'corner': (0, 'NUMBERS', 24), 'twin': (1, 'NUMBERS', 24)}
+machine 1 shelf 11 street steady {'corner': (1, 'NUMBERS', 23), 'twin': (0, 'UNKNOWN', 19)}
+machine 2 shelf 12 heap steady {'corner': (0, 'UNKNOWN', 16), 'twin': (1, 'NUMBERS', 24)}
+machine 3 shelf 12 heap steady {'corner': (1, 'NUMBERS', 14), 'twin': (1, 'NUMBERS', 21)}
+machine 4 shelf 13 grid digits {'corner': (1, 'NUMBERS', 24), 'twin': (0, 'UNKNOWN', 16)}
+machine 5 shelf 13 grid digits {'corner': (0, 'UNKNOWN', 8), 'twin': (0, 'UNKNOWN', 16)}
+machine 6 shelf 14 mirror belt {'corner': (1, 'UNKNOWN', 22), 'twin': (0, 'UNKNOWN', 22)}
+machine 7 shelf 14 mirror belt {'corner': (0, 'UNKNOWN', 24), 'twin': (0, 'UNKNOWN', 22)}
+machine 8 shelf 15 street belt {'corner': (0, 'UNKNOWN', 22), 'twin': (0, 'UNKNOWN', 22)}
+machine 9 shelf 15 street belt {'corner': (0, 'UNKNOWN', 20), 'twin': (0, 'UNKNOWN', 21)}
+machine 10 shelf 16 street jump {'corner': (1, 'UNKNOWN', 21), 'twin': (0, 'UNKNOWN', 19)}
+machine 11 shelf 16 street jump {'corner': (1, 'NUMBERS', 24), 'twin': (0, 'UNKNOWN', 20)}
+machine 12 shelf 17 mirror jump {'corner': (0, 'UNKNOWN', 22), 'twin': (0, 'UNKNOWN', 23)}
+machine 13 shelf 17 mirror jump {'corner': (0, 'UNKNOWN', 22), 'twin': (1, 'UNKNOWN', 24)}
+machine 14 shelf 18 crossings digits {'corner': (0, 'UNKNOWN', 21), 'twin': (0, 'UNKNOWN', 12)}
+machine 15 shelf 18 crossings digits {'corner': (0, 'UNKNOWN', 12), 'twin': (0, 'UNKNOWN', 24)}
+16 machines; pair written down {'corner': 6, 'twin': 4} right {'corner': 4, 'twin': 3} wrong number {'corner': 1, 'twin': 0} one-sided p over shelves 0.375
+UNDECIDED

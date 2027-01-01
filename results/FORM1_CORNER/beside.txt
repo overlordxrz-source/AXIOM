@@ -1,0 +1,12 @@
+stray calls: {'OTCLFH': 'twin', 'LFJKUA': 'corner', 'IHVCBU': 'corner', 'SYVKLC': 'corner'}
+prose: {'CRKWTE': 'twin', 'FGNJSB': 'twin'}
+hesitated: {'SYVKLC': ('corner', 1), 'QOHURK': ('twin', 1), 'CIOKNL': ('corner', 1), 'UHENDG': ('corner', 1), 'TPZLIX': ('twin', 0), 'PFIJXU': ('corner', 0), 'BPCDAQ': ('twin', 0), 'FNPDAO': ('corner', 0), 'KHWXNO': ('corner', 0), 'JTWNBD': ('twin', 0), 'IHVCBU': ('corner', 0), 'NJZLEF': ('twin', 0)}
+all 16 machines {'corner': 6, 'twin': 4} p 0.375 by shelf {11: 0, 12: -1, 13: 1, 14: 1, 15: 0, 16: 2, 17: -1, 18: 0}
+without the three stray calls 13 machines {'corner': 6, 'twin': 4} p 0.375 by shelf {11: 0, 12: -1, 13: 1, 14: 1, 15: 0, 16: 2, 17: -1, 18: 0}
+also without the empty file 12 machines {'corner': 5, 'twin': 4} p 0.5 by shelf {11: 0, 12: -1, 13: 1, 14: 1, 15: 0, 16: 1, 17: -1, 18: 0}
+closest zeros as ones 16 machines {'corner': 7, 'twin': 6} p 0.5 by shelf {11: 0, 12: -1, 13: 1, 14: 1, 15: 0, 16: 2, 17: -2, 18: 0}
+tests used {'corner': 319, 'twin': 329}
+steady {'corner': (2, 4), 'twin': (3, 4)}
+jump {'corner': (2, 4), 'twin': (1, 4)}
+digits {'corner': (1, 4), 'twin': (0, 4)}
+belt {'corner': (1, 4), 'twin': (0, 4)}
