@@ -395,7 +395,7 @@ def tried(words, most=8):
     """nearest experiments: rare words count more than common ones"""
     import collections, math
     stem = lambda t: {re.sub(r"(ing|ed|es|s)$", "", w) for w in re.findall(r"[a-z0-9-]{3,}", t.lower())}
-    rows = [(d, stem(" ".join([d["id"], *d["also"], d["question"], d["tried"], d["outcome"], d["supplied"]]))) for d in experiments()]
+    rows = [(d, stem(" ".join([d["id"], *d["also"], d["question"], d["tried"], d["outcome"], d["supplied"], d.get("ran", "")]))) for d in experiments()]
     seen = collections.Counter(w for _, b in rows for w in b)
     want = stem(" ".join(words))
     score = lambda b: sum(math.log(1 + len(rows) / seen[w]) for w in want & b)
@@ -422,7 +422,7 @@ def all_closed():
 
 def one(d, width=230):
     cut = lambda t: t if len(t) <= width else t[:width] + "…"
-    return f"{d['id']} [{d['question']}, {d['status']}{', reviewed' if d['reviewed'] else ''}] {cut(d['tried'])}\n    came out: {cut(d['outcome'])}   {d['file']}"
+    return f"{d['id']} [{d['question']}, {d['status']}{', reviewed' if d['reviewed'] else ''}] {cut(d['tried'])}\n    ran: {d.get('ran', 'not said')}\n    came out: {cut(d['outcome'])}   {d['file']}"
 
 
 def before(sentences, most=12):
@@ -444,6 +444,7 @@ def before(sentences, most=12):
     for e in connect.nearest_lines(opened, q, 3):
         print(f"  {e['name']}: {e['what']}\n    {connect.state(e, w.rows, {c['name'] for c in lines})}")
     print("\nTHIS SEARCH MISSES REWORDED WORK, and showing nothing proves nothing. Before a new piece of work read `recall.py all` once in this session. Then write down the nearest thing and what is different now.")
+    print("BEFORE YOU ASK THE OWNER FOR A RUN OR REPORT ONE: say first, in plain words, which earlier work it overlaps with, who ran that and how often, which part is a repeat and which is new. The same sentence is the line 'Overlap:' of the registration.")
 
 
 WHOLE = os.path.join("scratch", "ALL.txt")
@@ -455,7 +456,7 @@ def whole():
     rows = {d["id"]: d for d in experiments()}
     out = ["CLOSED LINES"] + [f"{e['name']}: {e['what']} WHY CLOSED: {e['why']} REOPEN: {e['reopen']}" for e in lines]
     out += ["", "OPEN QUESTIONS"] + [f"{e['name']}: {e['what']} {connect.state(e, rows, {c['name'] for c in lines})}" + "".join(f" BEARS ON IT: {f['id']}, {f['how']}" for f in e.get("found", [])) for e in opened]
-    out += ["", "EVERYTHING TRIED"] + [f"{d['id']} [{d['question']}, {d['status']}] {d['tried']} CAME OUT: {d['outcome']}" for d in rows.values()]
+    out += ["", "EVERYTHING TRIED"] + [f"{d['id']} [{d['question']}, {d['status']}] {d['tried']} RAN: {d.get('ran', 'not said')}. CAME OUT: {d['outcome']}" for d in rows.values()]
     text = "\n".join(out) + "\n"
     with open(os.path.join(ROOT, WHOLE), "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
@@ -554,7 +555,7 @@ def listed(new=()):
             bad.append(f"{LIST}: {d['id']}: no file {d['file']}")
         elif d.get("quote") and d["quote"] not in open(p, encoding="utf-8").read():
             bad.append(f"{LIST}: {d['id']}: the quoted result is no longer in {d['file']}; has it been corrected? Then correct the line")
-    return bad + [f"{LIST}: {f} has no line" for f in new if os.path.basename(f)[:-3] not in have]
+    return bad + unran(experiments()) + [f"{LIST}: {f} has no line" for f in new if os.path.basename(f)[:-3] not in have]
 
 
 def unsaid(rows, before_now, opened):
@@ -569,6 +570,19 @@ def unsaid(rows, before_now, opened):
             continue
         bad.append(f'{LIST}: {d["id"]} is finished: does it answer, open or rule out one of the open questions? Add "helps": {{"NAME": "how"}} or "helps": "none: why". The open questions:')
     return bad + ([f"    {e['name']}: {e['what']}" for e in opened] if bad else [])
+
+
+def unran(rows):
+    """lines that do not say who did the work and about how often (1 January 2027: the owner remembered hundreds of Haiku runs, and half of their lines did not say Haiku)"""
+    return [f'{LIST}: {d["id"]} does not say who ran it and about how often. Add "ran": "Claude Haiku, 32 tries" or "programs only, no model run"' for d in rows
+            if len(re.findall(r"\w+", d.get("ran") or "")) < 2 or re.search(r"haiku|sonnet|opus|claude", d["ran"], re.I) and not re.search(r"\d|not counted|no new", d["ran"])]
+
+
+def overlap(text):
+    """the line that says to the owner, in plain words, what is a repeat of earlier work and what is new; '' if it is missing or says only one of the two"""
+    m = re.search(r"^\W*Overlap:(.*)$", text, re.M | re.I)
+    t = re.sub(r"[*_]", "", m[1]).strip() if m else ""
+    return t if len(t.split()) >= 8 and re.search(r"\brepeat", t, re.I) and re.search(r"\bnew\b", t, re.I) else ""
 
 
 def nameless(text):
@@ -590,6 +604,11 @@ def precommit():
             more.append(f"experiments/{d}/ is new work without a registration: it needs a NOTE.md that says what it asks and has a line 'Nearest tried: ...'. Run scripts/recall.py before \"...\" first")
         elif miss := unnamed(text, (d,)):
             more.append(f"experiments/{d}/NOTE.md does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter); NAME (why)'")
+    for f, text in [(f"experiments/{d}/NOTE.md", git("show", f":experiments/{d}/NOTE.md")) for d in folders] + [(f, git("show", ":" + f)) for f in regs]:
+        if say := overlap(text):
+            print(f"TELL THE OWNER in every message that asks for or reports this run ({f}): {say}")
+        else:
+            more.append(f"{f} needs a line for the owner in plain words: 'Overlap: repeats WHAT of NAME (who ran it, how often); new: WHAT' or 'Overlap: repeats nothing found; new: WHAT'. The same sentence goes into every message that asks for or reports the run")
     for f in regs:
         if f not in bad and (miss := unnamed(git("show", ":" + f), (os.path.basename(f)[:-3],))):
             more.append(f"{f} does not mention {', '.join(miss)}, which the search finds nearest. Look at them and add 'Also near: NAME (why it does or does not matter)'")
@@ -657,6 +676,9 @@ def selftest():
     q = [dict(name="Q1", what="?")]
     ok(unsaid([dict(id="N1", status="yes")], {}, q) and unsaid([dict(id="N1", status="yes", helps={"Q9": "it gives the missing collection"})], {}, q) and unsaid([dict(id="N1", status="yes", helps="none")], {"N1": "open"}, q), "finished work must say which open question it bears on")
     ok(not unsaid([dict(id="N1", status="yes", helps={"Q1": "it gives the missing collection"}), dict(id="N2", status="no", helps="none: about packing files only"), dict(id="N3", status="yes"), dict(id="N4", status="open")], {"N3": "yes"}, q), "said, unchanged or unfinished work gets through")
+    ok(len(unran([dict(id="N1"), dict(id="N2", ran="Claude Haiku, many tries"), dict(id="N3", ran="programs")])) == 3 and not unran([dict(id="N1", ran="Claude Haiku, 32 tries"), dict(id="N2", ran="programs only, no model run")]), "every line must say who ran it and about how often")
+    ok({"FORM1", "BOXES", "SEEK1"} <= {d["id"] for d in tried(["haiku"], most=99)}, "1 January 2027: a search for Haiku finds the tests made with it")
+    ok(not overlap("# N\nNo line.") and not overlap("Overlap: all of this is new, nothing like it has been done here") and not overlap("Overlap: new, no repeat") and overlap("**Overlap:** repeats FORM1's 16 tries with the shown exchange (Claude Haiku); new: the placebo note"), "new work must say in plain words what is a repeat and what is new")
     print(f"selftest passed, {n} checks")
 
 
