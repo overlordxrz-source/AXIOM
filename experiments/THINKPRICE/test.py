@@ -1,5 +1,5 @@
 """THINKPRICE, the one run: seeds 43000-43119. test.py run|read"""
-import sys; A = sys.argv[1]; sys.argv = sys.argv[:1] + ["0", "0", "0"]
+import sys; A = (sys.argv + [""])[1]; sys.argv = sys.argv[:1] + ["0", "0", "0"]
 import rehearse as q; from think import *; FILE = ROOT / "results/THINKPRICE/test.jsonl"; q.EXTRA = (48, None); import think; think.HS = (3,)
 def both(s): a = q.one(s); b = think.one(s); assert a["S"] == b["S"]; a["all"] = [b[3][0], min(b[3][3], b[3][4])]; return a
 if __name__ == "__main__":
